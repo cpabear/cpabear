@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00201.mcq-concept.v2",
+      "id": "MCQ-TCP-00201.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Qualified long-term care insurance covers care such as nursing homes and home health aides. Its premiums are treated as medical expenses, with two limits:\n\n- Premiums count only up to an age-based amount, which is indexed.\n- Total medical expenses are an itemized deduction only to the extent they exceed 7.5% of AGI.\n\nA self-employed person can instead deduct the premiums above the line. Benefits are generally tax-free up to a daily (per diem) limit or the actual cost of care.\n\nLee is retired, so Lee's premiums go through both limits. See [Long-Term Care Insurance](/tcp/personal-financial-planning/#long-term-care-insurance).",
+      "text": "This question tests the tax treatment of qualified long-term care insurance premiums.\n\nIn plain English, long-term care insurance pays for nursing home, assisted living, and home health care that health insurance and Medicare do not cover. Because it is a kind of medical coverage, its premiums count as medical expenses, with two limits: only premiums up to an age-based amount count, and, like all medical expenses for someone who is not self-employed, they help only once total medical costs pass 7.5% of AGI.\n\nThe rules from the chapter:\n\n| Item | Treatment |\n|---|---|\n| Qualified long-term care premiums | Medical expenses up to age-based limits (indexed) |\n| Medical expense deduction | Itemized, to the extent total medical expenses exceed 7.5% of AGI |\n| Self-employed individuals | Can deduct the premiums above the line |\n| Benefits | Generally tax-free up to a per diem limit or the actual cost of care |\n\n| Lee, 2026 | Amount |\n|---|---:|\n| Premiums counted (lesser of $5,500 and $4,800) | $4,800 |\n| Other unreimbursed medical expenses | 2,000 |\n| Total medical expenses | $6,800 |\n| Less 7.5% of $60,000 AGI | (4,500) |\n| Itemized medical deduction | $2,300 |\n\nLee is retired and itemizes, so the above-the-line route is not open to Lee. See [Long-Term Care Insurance](/tcp/personal-financial-planning/#long-term-care-insurance).",
       "followups": [
         "Are disability insurance premiums medical expenses?",
         "What care does long-term care insurance cover?",
         "What if Lee's AGI were $100,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00201.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00201.mcq-explain-choices": 1,
-    "MCQ-TCP-00201.mcq-concept": 2,
+    "MCQ-TCP-00201.mcq-concept": 3,
     "MCQ-TCP-00201.mcq-steps": 1
   }
 }

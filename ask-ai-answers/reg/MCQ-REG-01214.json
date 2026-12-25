@@ -3,16 +3,16 @@
   "hash": "83f3a9463186",
   "answers": [
     {
-      "id": "MCQ-REG-01214.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01214.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0; $9,000. Both losses come off Schedule D. The net capital loss still exceeds the $3,000 annual limit, so only the carryover changes.\n\n**$0; $4,000.** This removes the boat loss but leaves the $5,000 wash sale loss in the carryover. A disallowed wash sale loss is deferred in the basis of the replacement shares, not in the carryover.\n\n**$0; $5,000.** This removes the wash sale loss but keeps the $4,000 boat loss. The boat is personal-use property, so its loss is never deductible, now or later.\n\n**$0; $9,000.** This is the answer. The net capital loss falls from $25,000 to $16,000. Remy still deducts $3,000, so the carryover falls from $22,000 to $13,000.\n\n**$9,000; $0.** This treats the removed losses as if they had all reduced 2026 taxable income. Only $3,000 was deducted on the draft, and $3,000 is still deducted.",
+      "text": "The answer is $0; $9,000. Both losses come off Schedule D, but because the net capital loss still exceeds the $3,000 annual limit, the correction changes only what carries forward.\n\n**$0; $4,000.** This gets taxable income right and removes the boat loss, but it leaves the $5,000 wash sale loss in the capital loss carryover. A disallowed wash sale loss is deferred through the basis of the replacement Polar shares, not through the carryover, so it comes out of Schedule D's net loss entirely.\n\n**$0; $5,000.** This removes the wash sale loss but keeps the $4,000 loss on the sailboat. A boat used for weekend recreation is personal-use property, and a loss on its sale is never deductible, now or later.\n\n**$0; $9,000.** This is the answer. The net capital loss falls from $25,000 to $16,000. Remy deducts $3,000 either way, so taxable income does not change. The carryover falls from $22,000 to $13,000, a $9,000 decrease.\n\n**$9,000; $0.** This treats each removed loss as if it had reduced 2026 taxable income dollar for dollar. Only $3,000 of the net capital loss was deducted on the draft, and $3,000 is still deducted after the fix.\n\n| | Draft | Corrected |\n|---|---:|---:|\n| Net capital loss | $25,000 | $16,000 |\n| Deducted in 2026 | $3,000 | $3,000 |\n| Carried to 2027 | $22,000 | $13,000 |",
       "followups": [
         "How does the wash sale loss benefit Remy later?",
         "What if the corrected net capital loss were under $3,000?",
         "How should the wash sale appear on Form 8949?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01214.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01214.mcq-explain-choices": 2,
+    "MCQ-REG-01214.mcq-explain-choices": 3,
     "MCQ-REG-01214.mcq-concept": 1,
     "MCQ-REG-01214.mcq-steps": 1
   }

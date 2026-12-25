@@ -3,16 +3,16 @@
   "hash": "3a15803e6727",
   "answers": [
     {
-      "id": "MCQ-BAR-01792.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01792.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the fence around the public works yard. An asset is depreciated or amortized only if it has a finite life and is in service. The $5,000 threshold does not separate these four, since all pass it.\n\n**A fence around the public works yard.** This is the answer. A fence is an improvement other than a building, and it wears out.\n\n**A permanent right-of-way easement.** Nothing limits its life, so it is treated like land and is not amortized.\n\n**A fire station still under construction.** This is construction in progress. Depreciation starts only after it is placed in service.\n\n**A statue that will last indefinitely.** Art is generally capitalized, but an inexhaustible item is not used up, so it is not depreciated.",
+      "text": "The answer is the fence around the public works yard. In the government-wide statements, a capital asset is depreciated or amortized only when it has a finite useful life and has been placed in service.\n\n**A fence around the public works yard.** A fence is an improvement other than a building, the class that also holds parking lots and landscaping. These improvements wear out over a finite life, so Bear depreciates the fence over that life.\n\n**A permanent right-of-way easement.** A permanent easement has no legal, contractual, or other factor that limits its life. It is grouped with land and land improvements with indefinite lives, which are neither depreciated nor amortized. The mistake is treating every intangible asset as amortizable; only finite-lived ones are.\n\n**A fire station still under construction.** This is construction in progress. Its costs accumulate until the station is finished and placed in service, and only then is it moved to buildings and depreciated. The mistake is starting depreciation before the asset is in use.\n\n**A statue that will last indefinitely.** Works of art are generally capitalized, but an inexhaustible item is not used up over time, so it is not depreciated. The mistake is assuming that anything capitalized must be depreciated.\n\n| Asset | Class | Depreciated or amortized? |\n|---|---|---|\n| Fence | Improvements other than buildings | Yes |\n| Permanent easement | Land and indefinite-lived land improvements | No |\n| Unfinished fire station | Construction in progress | Not yet |\n| Inexhaustible statue | Works of art | No |\n\nThe $5,000 capitalization threshold decides only whether an item is capitalized at all. All four items pass it, so it does not separate them.",
       "followups": [
         "Is a parking lot depreciated or treated like land?",
         "When does construction in progress start being depreciated?",
         "Are easements with a fixed term amortized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01792.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01792.mcq-explain-choices": 2,
+    "MCQ-BAR-01792.mcq-explain-choices": 3,
     "MCQ-BAR-01792.mcq-concept": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "11c9023f093a",
   "answers": [
     {
-      "id": "MCQ-AUD-00937.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00937.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Bear usually must resolve the matter to complete its filing. The SEC staff generally does not accept a qualified or adverse opinion, or a disclaimer, on financial statements in a filing.\n\n**The SEC staff accepts the filing with the qualified report included.** AS 3105 illustrates a qualified issuer report, but the SEC staff generally will not accept it in a filing.\n\n**The SEC staff requires an adverse opinion in place of the qualified one.** The misstatement is not pervasive, so qualified is correct. The problem is the modification itself.\n\n**Bear usually must resolve the matter to complete its filing.** This is the answer. Bear would record the write-down, and the firm could then issue an unqualified report.\n\n**The firm reports the matter as a critical audit matter, not a qualification.** A critical audit matter never replaces a modified opinion.",
+      "text": "The answer is that Bear usually must resolve the matter to complete its filing. In practice, the SEC staff generally does not accept a qualified opinion, an adverse opinion, or a disclaimer on financial statements included in a filing, so a company facing one usually fixes the problem and obtains an unqualified report.\n\n**The SEC staff accepts the filing with the qualified report included.** This is what the exam's illustrations might suggest, since AS 3105 shows a qualified issuer report in full. But the chapter notes that the SEC staff generally does not accept a modified opinion in a filing, which is why such reports almost never appear in a Form 10-K.\n\n**The SEC staff requires an adverse opinion in place of the qualified one.** Nothing calls for an adverse opinion. The misstatement is material but not pervasive, so a qualified opinion is the right opinion. The issue is not which modified opinion, but that the SEC staff generally will not accept a modified opinion at all.\n\n**Bear usually must resolve the matter to complete its filing.** This is the answer. Here, resolving it means recording the write-down of inventories to net realizable value. With the misstatement corrected, the firm can issue an unqualified opinion, and Bear's Form 10-K can be completed.\n\n**The firm reports the matter as a critical audit matter, not a qualification.** Reporting a matter as a critical audit matter is never a substitute for a modified opinion. A material departure from GAAP still requires one, and a critical audit matter does not alter the opinion in any way.",
       "followups": [
         "Why does the exam still test modified issuer reports?",
         "What would the qualified issuer report have said?",
         "Would the opinion change once Bear records the write-down?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00937.mcq-concept.v2",
+      "id": "MCQ-AUD-00937.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "PCAOB standards show how to word qualified, adverse, and disclaimed reports, and the exam tests them. But a public company files its audited statements with the SEC. The SEC staff generally does not accept a modified opinion in a filing.\n\nSo a company facing one usually has to fix the problem and get an unqualified report. That is why modified reports rarely appear in a 10-K.\n\nHere Bear would record the inventory write-down to net realizable value, which removes the misstatement. See [Comparing the Reports](/aud/completing-the-audit-and-reporting/sample-audit-reports#comparing-the-reports).",
+      "text": "This question tests a practical point the chapter makes about issuer reports: the difference between what the standards illustrate and what actually reaches a public filing.\n\nIn plain English: the PCAOB's standards show how to word a qualified opinion, an adverse opinion, and a disclaimer for an issuer, and the exam tests those illustrations. But a public company files its audited statements with the SEC, and in practice the SEC staff generally does not accept a modified opinion on financial statements included in a filing. So a modified report works less as a final product and more as a problem the company has to solve.\n\nThe rule, as the chapter states it:\n\n- The SEC staff generally does not accept a qualified opinion, an adverse opinion, or a disclaimer on financial statements included in a filing.\n- A public company that receives one usually has to resolve the problem and obtain an unqualified report before its filing is complete.\n- That is why these reports almost never appear in a 10-K.\n\nApplied to Bear: the auditor would qualify its opinion because the inventories are not written down to net realizable value, a misstatement that is material but not pervasive. The practical way forward is for Bear to record the write-down, which removes the misstatement and lets the firm issue an unqualified report for the Form 10-K. Neither an adverse opinion nor a critical audit matter changes that. See [Comparing the Reports](/aud/completing-the-audit-and-reporting/sample-audit-reports#comparing-the-reports).",
       "followups": [
         "Can a critical audit matter replace a qualification?",
         "What makes Bear's misstatement material but not pervasive?",
         "Does the SEC staff accept disclaimers in filings either?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00937.mcq-explain-choices": 2,
-    "MCQ-AUD-00937.mcq-concept": 2,
+    "MCQ-AUD-00937.mcq-explain-choices": 3,
+    "MCQ-AUD-00937.mcq-concept": 3,
     "MCQ-AUD-00937.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "cbb977b66cfa",
   "answers": [
     {
-      "id": "MCQ-ISC-00735.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00735.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to inspect the detection system's alert history for the whole period. The security manager's statement is inquiry, and the system's record can corroborate it.\n\n**Report \"No exceptions noted,\" since no critical alert went unhandled.** The claim is unverified, and even if true, this wording says the control was tested and worked. It was not tested.\n\n**Inspect the detection system's alert history for the whole period.** This is the answer. If it confirms no critical alerts, the results say the control was not tested. If it shows alerts, each is tested against the 1-hour requirement.\n\n**Report a deviation, since the control was never performed.** A deviation is an instance the control should have handled but did not. With no alert, there was nothing to handle.\n\n**Classify the control as a design deficiency, since it never operated.** Design asks whether the control would meet CC7.3 when an alert occurs, not whether one did.",
+      "text": "The answer is to inspect the detection system's alert history for the whole period. The security manager's statement is inquiry, and the system's own record is what can corroborate it.\n\n**Report \"No exceptions noted,\" since no critical alert went unhandled.** This fails twice. The statement that no critical alerts occurred is unverified inquiry. And even if it is true, \"No exceptions noted\" tells readers the control was tested and worked. A control that never had to operate was not tested at all.\n\n**Inspect the detection system's alert history for the whole period.** This is the answer. Management's word that the event never happened needs corroboration from the system's own records, covering the whole period. If the history confirms there were no critical alerts, the results say that the circumstances calling for the control did not occur and its operating effectiveness was not tested. If it shows critical alerts, each one becomes an item to test against the 1-hour ticket requirement.\n\n**Report a deviation, since the control was never performed.** A deviation is an instance the control should have handled but did not. If no critical alert occurred, there was nothing for the control to handle, so its silence is not a failure.\n\n**Classify the control as a design deficiency, since it never operated.** Design asks whether the control would meet CC7.3 when an alert occurs. That does not depend on whether one occurred. The design can still be evaluated by inspecting the procedure and how the system is set up to route critical alerts.\n\nThe 14 tickets for lower-priority alerts are a distractor: they fall outside this control, which covers critical alerts only, and say nothing about whether a critical alert occurred.",
       "followups": [
         "What should the results say if no critical alerts are confirmed?",
         "How could the auditor still evaluate this control's design?",
         "What if the history showed two critical alerts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00735.mcq-concept.v2",
+      "id": "MCQ-ISC-00735.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Some controls act only when something happens, such as a critical alert. If the trigger never occurs, the control never runs. That is neither an operating deviation nor a design deficiency, but it is not a passed test either.\n\nManagement's statement that the event never happened is inquiry. So the service auditor corroborates it from the system's own records for the whole period. Then the results state that the circumstances calling for the control did not occur and its operating effectiveness was not tested. Design can still be evaluated by inspecting the procedure and system setup.\n\nHere the alert history is that record. The 14 lower-priority tickets fall outside this control.\n\nSee [When the Control Never Had to Operate](/isc/soc-engagements/evaluating-soc-2-controls#when-the-control-never-had-to-operate).",
+      "text": "This question tests how the service auditor handles a control that acts only when an event happens, when management says the event never happened.\n\nThe idea: some controls sit and wait, such as escalating a critical security alert or approving an emergency change. If the trigger never occurs, the control never runs. That is not a failure, but it is not a passed test either. And before accepting that the trigger never occurred, the service auditor has to see it for itself.\n\nThe rule:\n\n- A control that never had to operate is **neither** an operating deviation nor a design deficiency.\n- Management's statement that the event never occurred is **inquiry**, so the service auditor corroborates it from the system's own records for the whole period, such as querying a system for every event of that kind.\n- Once corroborated, the results state that the circumstances that call for the control did not occur and its operating effectiveness was therefore not tested. \"No exceptions noted\" would claim a test that never happened.\n- Design can still be evaluated by inspecting the procedure and the system's setup.\n\nApplied to Polar: the security manager says no critical alerts occurred, so there are no tickets to test. The intrusion detection system's alert history is the independent record that shows whether any critical alert was raised during the period. The 14 lower-priority tickets are outside this control.\n\nSo the next step is to inspect the detection system's alert history for the whole period, before anything goes in the report. See [When the Control Never Had to Operate](/isc/soc-engagements/evaluating-soc-2-controls#when-the-control-never-had-to-operate).",
       "followups": [
         "Why can't the 14 lower-priority tickets serve as the test?",
         "What if one critical alert's ticket was opened late?",
         "How is a never-used emergency change path corroborated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00735.mcq-explain-choices": 2,
-    "MCQ-ISC-00735.mcq-concept": 2,
+    "MCQ-ISC-00735.mcq-explain-choices": 3,
+    "MCQ-ISC-00735.mcq-concept": 3,
     "MCQ-ISC-00735.mcq-remember": 1
   }
 }

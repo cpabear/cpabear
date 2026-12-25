@@ -3,33 +3,33 @@
   "hash": "a97948610509",
   "answers": [
     {
-      "id": "MCQ-AUD-00184.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00184.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to have the difference resolved under the firm's policies before dating the report. The partner may not date the report while a difference of opinion is open.\n\n**Date the report, since the partner has overall responsibility for the engagement.** Overall responsibility is no power to overrule the reviewer. The open issue also keeps the quality review incomplete.\n\n**Replace the reviewer with one who agrees with the team's conclusion on inventory.** Picking a reviewer who agrees would defeat the point of an objective review.\n\n**Have the difference resolved under the firm's policies before dating the report.** This is the answer. The partner also ensures the conclusion is documented and implemented.\n\n**Date the report and describe the disagreement in an emphasis-of-matter paragraph.** That paragraph covers properly presented matters in the statements, not firm disagreements.",
+      "text": "The answer is to have the difference resolved under the firm's policies before dating the report. Differences of opinion between the team and the engagement quality reviewer are resolved under the firm's policies, the engagement partner takes responsibility for their resolution, and the partner does not date the auditor's report until they are resolved.\n\n**Date the report, since the partner has overall responsibility for the engagement.** The partner does have overall responsibility, but that is not a power to overrule the reviewer. The partner does not date the auditor's report until every difference of opinion is resolved. On top of that, when an engagement quality review is required, the report cannot be released until the review is complete, and an open disagreement with the reviewer keeps the review from being completed.\n\n**Replace the reviewer with one who agrees with the team's conclusion on inventory.** Shopping for a reviewer who will agree would defeat the purpose of the review, which is an objective evaluation of the team's significant judgments. The difference is resolved under the firm's policies, not avoided.\n\n**Have the difference resolved under the firm's policies before dating the report.** This is the answer. The team follows the firm's policies for dealing with and resolving differences of opinion, the partner determines that the conclusion reached is documented and implemented, and only then is the report dated.\n\n**Date the report and describe the disagreement in an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph draws attention to a matter that is properly presented or disclosed in the financial statements. It is not a way to report an unresolved disagreement inside the audit firm.\n\nThe partner's confidence that the team is right does not change the answer. Whoever turns out to be right on the inventory write-down, the process is the same: resolve first, then date.",
       "followups": [
         "What if the firm's process decides the reviewer is right?",
         "Can differences of opinion arise within the team itself?",
         "What does an engagement quality reviewer evaluate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00184.mcq-concept.v2",
+      "id": "MCQ-AUD-00184.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Differences of opinion may arise within the team, or with the reviewer or someone consulted. In each case:\n\n- the team follows the **firm's policies** to resolve it;\n- the partner takes **responsibility** for resolving it and documents and implements the conclusion; and\n- the report **is not dated** until it is resolved.\n\nWhen a quality review is required, the report also cannot be **released** until the review is complete, which an open disagreement prevents. See [Consultation and Differences of Opinion](/aud/audit-planning-and-risk-assessment/planning-the-audit#consultation-and-differences-of-opinion).",
+      "text": "This question tests how differences of opinion are handled before the auditor's report goes out. Differences can arise within the engagement team, or between the team and the engagement quality reviewer or someone the team consulted. In each case:\n\n- The team follows the **firm's policies** for dealing with and resolving them.\n- The engagement partner takes **responsibility for their resolution** and determines that the conclusions are documented and implemented.\n- The partner **does not date the auditor's report** until every difference of opinion is resolved.\n\nAn engagement quality review adds a second, separate restriction: when one is required, the partner does not release the report until the review is complete. A disagreement with the reviewer keeps the review from being completed, so both restrictions bite at once.\n\nThe logic is that the report date and its release signal that the audit is finished and its conclusions are settled. An open disagreement over a judgment as significant as an inventory write-down means they are not.\n\nAt Bear Co., the reviewer disagrees with the team's conclusion that slow-moving inventory needs no write-down, and the partner thinks the team is right. The partner's overall responsibility does not let the partner date the report anyway, and swapping reviewers or explaining the disagreement in the report are not options the standards offer. The difference is resolved under the firm's policies, and only then is the report dated. See [Consultation and Differences of Opinion](/aud/audit-planning-and-risk-assessment/planning-the-audit#consultation-and-differences-of-opinion).",
       "followups": [
         "Why is an emphasis-of-matter paragraph the wrong tool here?",
         "Does the resolution have to be documented?",
         "How is releasing the report different from dating it?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00184.mcq-explain-choices": 2,
-    "MCQ-AUD-00184.mcq-concept": 2,
+    "MCQ-AUD-00184.mcq-explain-choices": 3,
+    "MCQ-AUD-00184.mcq-concept": 3,
     "MCQ-AUD-00184.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00417.mcq-concept.v2",
+      "id": "MCQ-ISC-00417.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "You cannot manage privacy risks you have not found. **Identify-P** develops the understanding needed to manage risk to individuals from data processing.\n\nThat includes inventorying systems, mapping **data actions** (collection, retention, use, sharing, disposal, and so on), and assessing which are **problematic**, with their likelihood and severity. Panda's work is exactly this. The posted notice is Communicate-P. See [NIST Privacy Framework](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-privacy-framework).",
+      "text": "This question tests the Identify-P Function of the NIST Privacy Framework Core, and how the privacy risk assessment fits into it.\n\nThe idea: an organization cannot manage privacy risks it has not found. Before deciding what to control, what to tell people, or what safeguards to add, it needs to know what personal data it processes, how, and which of those operations could cause problems for the people involved.\n\nThe rule: the Privacy Framework Core has five Functions. **Identify-P** develops the understanding needed to manage privacy risk to individuals arising from data processing. The chapter's privacy risk assessment section describes the work in detail. Processing is broken into **data actions**, the operations in the data life cycle, such as collection, retention, logging, use, disclosure, sharing, transmission, and disposal. A data action that could cause an adverse effect for individuals is a **problematic data action**, and the assessment estimates how likely and serious the resulting problems would be.\n\n| Panda's activity | Function |\n|---|---|\n| Inventory systems that process employees' personal data | Identify-P |\n| Map each system's data actions from collection through disposal | Identify-P |\n| Assess problematic data actions and their likelihood and severity | Identify-P |\n| Post a notice explaining data practices | Communicate-P |\n\nThe inventory, mapping, and assessment all serve one purpose, understanding the privacy risks employees face, so they fall in Identify-P. Their results then inform Govern-P, Control-P, Communicate-P, and Protect-P. See [NIST Privacy Framework](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-privacy-framework).",
       "followups": [
         "What responses can follow a privacy risk assessment?",
         "What does Protect-P cover?",
         "How is privacy risk defined?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00417.mcq-explain-choices": 1,
-    "MCQ-ISC-00417.mcq-concept": 2,
+    "MCQ-ISC-00417.mcq-concept": 3,
     "MCQ-ISC-00417.mcq-remember": 1
   }
 }

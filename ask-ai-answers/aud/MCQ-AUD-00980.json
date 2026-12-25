@@ -3,33 +3,33 @@
   "hash": "034422d37499",
   "answers": [
     {
-      "id": "MCQ-AUD-00980.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00980.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is in an other-matter paragraph on the supplementary information. When the auditor reports on it within the auditor's report, this paragraph says whether it is fairly stated in relation to the statements as a whole.\n\n**In an emphasis-of-matter paragraph that refers to the schedule.** That paragraph points to a matter disclosed in the statements and gives no opinion. The schedule is not part of the statements.\n\n**In the opinion section, as part of the opinion on the statements.** The main opinion does not extend to supplementary information.\n\n**In the Other Information section, with the letter to shareholders.** That section covers annual report material the auditor reads but gives no opinion on.\n\n**In an other-matter paragraph on the supplementary information.** This is the answer. It concerns what the auditor's report covers, not something disclosed in the statements.",
+      "text": "The answer is in an other-matter paragraph on the supplementary information. When the auditor reports on supplementary information in the auditor's report rather than in a separate report, an other-matter paragraph states whether the information is fairly stated, in all material respects, in relation to the financial statements as a whole.\n\n**In an emphasis-of-matter paragraph that refers to the schedule.** An emphasis-of-matter paragraph points to a matter disclosed in the financial statements and expresses no opinion. The consolidating schedule is supplementary information that accompanies the statements but is not part of them, and the lender wants an opinion, which an emphasis paragraph cannot give.\n\n**In the opinion section, as part of the opinion on the statements.** The opinion on the schedule is separate from the opinion on the financial statements. Supplementary information is not part of the basic financial statements, so the main opinion does not extend to it.\n\n**In the Other Information section, with the letter to shareholders.** The Other Information section covers other information in an annual report, which the auditor reads but gives no opinion on. Supplementary information the auditor is engaged to report on is a different category with a different result.\n\n**In an other-matter paragraph on the supplementary information.** This is the answer. The matter concerns what the auditor's report covers, not anything disclosed in the statements, which is why it is an other-matter paragraph. Reporting on supplementary information in the auditor's report is one of the situations that require such a paragraph.",
       "followups": [
         "Could the opinion on the schedule go in a separate report?",
         "Which other situations require an other-matter paragraph?",
         "How does the paragraph on RSI differ from this one?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00980.mcq-concept.v2",
+      "id": "MCQ-AUD-00980.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A consolidating schedule accompanies the statements but is not part of them. So the opinion on it is a second, narrower opinion with its own place.\n\nWhen the auditor reports on supplementary information in the auditor's report, an other-matter paragraph states whether it is fairly stated, in all material respects, in relation to the financial statements as a whole.\n\n| Place in the report | What goes there | Opinion? |\n|---|---|---|\n| Opinion section | The opinion on the financial statements | Yes, on the statements only |\n| Emphasis-of-matter paragraph | A properly disclosed matter in the statements | No |\n| Other-matter paragraph | Supplementary information the auditor reports on | Yes, in relation to the statements as a whole |\n| Other Information section | Other information in an annual report, such as a letter to shareholders | No |\n\nSee [When an Other-Matter Paragraph Is Required](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#when-an-other-matter-paragraph-is-required).",
+      "text": "This question tests where an \"in relation to\" opinion on supplementary information sits in the auditor's report. The idea: a consolidating schedule travels with the statements but is not part of them, so the auditor's opinion on it is a second, narrower opinion with a place of its own.\n\nThe rule: when the auditor reports on supplementary information in the auditor's report, rather than in a separate report, an other-matter paragraph states whether the information is fairly stated, in all material respects, in relation to the financial statements as a whole. It is an other-matter paragraph because it concerns the auditor's report, not a matter disclosed in the statements.\n\nThe places the question offers each have a different job:\n\n| Place in the report | What goes there | Opinion? |\n|---|---|---|\n| Opinion section | The opinion on the financial statements | Yes, on the statements only |\n| Emphasis-of-matter paragraph | A properly disclosed matter in the statements | No |\n| Other-matter paragraph | Supplementary information the auditor reports on | Yes, in relation to the statements as a whole |\n| Other Information section | Other information in an annual report, such as a letter to shareholders | No |\n\nKodiak's lender wants an opinion on the consolidating schedule, and the firm will give it in the auditor's report, so it goes in an other-matter paragraph on the supplementary information. See [When an Other-Matter Paragraph Is Required](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#when-an-other-matter-paragraph-is-required).",
       "followups": [
         "What does the Other Information section describe?",
         "Does this paragraph change the opinion on the statements?",
         "Is required supplementary information reported the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00980.mcq-explain-choices": 2,
-    "MCQ-AUD-00980.mcq-concept": 2,
+    "MCQ-AUD-00980.mcq-explain-choices": 3,
+    "MCQ-AUD-00980.mcq-concept": 3,
     "MCQ-AUD-00980.mcq-remember": 1
   }
 }

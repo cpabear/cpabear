@@ -3,16 +3,16 @@
   "hash": "66c6bf3a1a1a",
   "answers": [
     {
-      "id": "MCQ-FAR-01081.mcq-explain-choices.v3",
+      "id": "MCQ-FAR-01081.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the transaction price allocated to its remaining performance obligations. An entity that is not a public business entity may choose to leave this disclosure out entirely.\n\n**Opening and closing balances of receivables and contract liabilities.** Grizzly must still give these balances. The relief covers only the other contract balance details.\n\n**Revenue disaggregated by timing of transfer.** Grizzly may skip the detailed breakdown, but this split by timing is the minimum it must give.\n\n**Its revenue recognition policy in the summary of significant accounting policies.** Every entity describes how and when it recognizes revenue, so this cannot be left out.\n\n**Remaining performance obligations.** This is the answer. It can be omitted even though Grizzly has multiyear service contracts.",
+      "text": "The answer is the transaction price allocated to its remaining performance obligations. An entity that is not a public business entity may elect to omit the remaining performance obligations disclosure entirely.\n\n**Opening and closing balances of receivables and contract liabilities.** These must stay. The relief for contract balances lets such an entity give only the opening and closing balances of receivables, contract assets, and contract liabilities, so these balances are the part that remains. What it may drop is the extra detail, such as the revenue recognized from the opening contract liability.\n\n**Revenue disaggregated by timing of transfer.** This must stay. Such an entity may skip the detailed disaggregation by categories such as product line or geography, but at a minimum it splits revenue between goods and services transferred at a point in time and over time, and gives qualitative information about how economic factors affect revenue.\n\n**Revenue recognition policy in Note 1.** This must stay. The summary of significant accounting policies is required of every entity, and revenue recognition is one of its central topics: performance obligations, timing of satisfaction, and variable consideration.\n\n**Remaining performance obligations.** This is the answer. The contracted revenue still to come, and when it will be recognized, is a disclosure a private entity may omit. A public business entity must give it, though it may leave out contracts with an original expected duration of one year or less.",
       "followups": [
         "What does the contract balances disclosure show for a public entity?",
         "How is the remaining performance obligation amount measured?",
         "Which contracts may a public entity leave out of that disclosure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01081.mcq-concept.v2",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01081.mcq-explain-choices": 3,
+    "MCQ-FAR-01081.mcq-explain-choices": 4,
     "MCQ-FAR-01081.mcq-concept": 2,
     "MCQ-FAR-01081.mcq-remember": 1
   }

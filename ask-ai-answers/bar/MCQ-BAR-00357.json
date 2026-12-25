@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00357.mcq-concept.v2",
+      "id": "MCQ-BAR-00357.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The quick ratio asks whether a company could pay its current liabilities without selling inventory. It counts only assets that are cash or will turn into cash on their own:\n\nQuick ratio = (cash + short-term investments + receivables) ÷ current liabilities\n\nInventory must be sold first, and prepaid expenses are never collected, so both are left out. Long-term debt is not a current liability.\n\nPolar's $1,200,000 of quick assets covers only 0.80 of its current liabilities, although its current ratio is 1.60. To pay them all, it depends on selling inventory. See [Working Capital and How It Is Measured](/bar/business-analysis-prospective/working-capital-management#working-capital-and-how-it-is-measured).",
+      "text": "This question tests what the quick ratio measures and which current assets it leaves out.\n\nThe current ratio asks whether all current assets cover current liabilities. The quick ratio asks a stricter question: could the company pay its current liabilities without selling inventory? So it counts only assets that are cash or will turn into cash on their own:\n\nQuick ratio = (cash + short-term investments + receivables) ÷ current liabilities\n\n| Polar's item | Amount | Quick asset? |\n|---|---:|---|\n| Cash | $300,000 | Yes |\n| Treasury bills maturing in 60 days | 200,000 | Yes, a short-term investment |\n| Accounts receivable | 700,000 | Yes |\n| Inventory | 1,100,000 | No, it must be sold first |\n| Prepaid expenses | 100,000 | No, it is used up, not collected |\n\nQuick assets are $1,200,000 and current liabilities $1,500,000, so the quick ratio is 0.80. The long-term debt is not a current liability and stays out.\n\nRead beside the current ratio of $2,400,000 ÷ $1,500,000 = 1.60, the result tells a story: Polar looks well covered on the broad measure, but it depends on selling its inventory to pay all of its current liabilities. That is why the answer is 0.80. See [Working Capital and How It Is Measured](/bar/business-analysis-prospective/working-capital-management#working-capital-and-how-it-is-measured).",
       "followups": [
         "Is a quick ratio below 1.0 always a warning sign?",
         "What is Polar's working capital?",
         "Would buying inventory with cash change the quick ratio?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00357.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00357.mcq-explain-choices": 1,
-    "MCQ-BAR-00357.mcq-concept": 2,
+    "MCQ-BAR-00357.mcq-concept": 3,
     "MCQ-BAR-00357.mcq-steps": 1
   }
 }

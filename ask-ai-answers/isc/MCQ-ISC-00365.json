@@ -3,33 +3,33 @@
   "hash": "58cedf3efa7a",
   "answers": [
     {
-      "id": "MCQ-ISC-00365.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00365.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the card brands and Kodiak's acquiring bank. PCI DSS sets the security requirements, but the brands and banks decide how an entity must prove it meets them.\n\n**The PCI Security Standards Council, in PCI DSS itself.** The Council publishes the standard, but the standard does not say which merchants must use a Qualified Security Assessor (QSA).\n\n**The Qualified Security Assessor that Kodiak hires.** A QSA performs the assessment and prepares the Report on Compliance. It does not decide whether Kodiak needs one.\n\n**The Federal Trade Commission, under federal law.** PCI DSS is not a law. It is enforced by contract.\n\n**The card brands and Kodiak's acquiring bank.** This is the answer. Each brand sets merchant levels and the validation each needs, and the acquiring bank enforces this by contract. Generally, the largest merchants and service providers need a QSA's Report on Compliance, and smaller ones complete a Self-Assessment Questionnaire.",
+      "text": "The answer is the card brands and Kodiak's acquiring bank. PCI DSS sets the security requirements, but how a particular entity proves it meets them is set by the card brands and the acquiring banks, not by the standard.\n\n**The PCI Security Standards Council, in PCI DSS itself.** The Council publishes PCI DSS and the assessment forms, so it is a natural guess. But the standard does not say which merchants must use a Qualified Security Assessor. That is left to the card brands.\n\n**The Qualified Security Assessor that Kodiak hires.** A QSA performs the assessment and prepares the Report on Compliance. It does not decide whether Kodiak needs one; Kodiak would have to know the answer before hiring one.\n\n**The Federal Trade Commission, under federal law.** PCI DSS is not a law, and no federal agency sets its validation rules. It is enforced by contract.\n\n**The card brands and Kodiak's acquiring bank.** This is the answer. Each card brand runs its own compliance program, which sets merchant levels and the validation each level needs, and the acquiring bank enforces it through its contract with Kodiak. In general, the largest merchants and service providers need an annual Report on Compliance by a QSA, and smaller merchants complete a Self-Assessment Questionnaire.\n\nThe 400,000 transactions a year is there to distract. The count matters only under the card brands' programs, and their transaction thresholds are outside the exam References, so the question asks who sets the rules, not where Kodiak falls.",
       "followups": [
         "What is the difference between an SAQ and a Report on Compliance?",
         "Who founded the PCI Security Standards Council?",
         "Must a service provider also validate its compliance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00365.mcq-concept.v2",
+      "id": "MCQ-ISC-00365.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "PCI DSS says what an entity must do to protect card data. Rules outside the standard say how the entity must show that it did it.\n\n| Who | Role |\n|---|---|\n| PCI Security Standards Council | Publishes PCI DSS and the assessment forms |\n| Card brands | Set merchant levels and the validation each level needs |\n| Acquiring bank | Enforces compliance and validation through its merchant contract |\n| Qualified Security Assessor | Performs the assessment and prepares the Report on Compliance |\n\nSo the CFO's question, assessor or Self-Assessment Questionnaire, is answered by the card brands' programs, which the acquiring bank enforces. See [The 12 Requirements, Grouped by Six Goals](/isc/regulations-standards-and-frameworks/#the-12-requirements-grouped-by-six-goals).",
+      "text": "This question tests the difference between the PCI DSS requirements and the rules for proving compliance with them, and who sets each.\n\nThe idea: PCI DSS answers \"What must an entity do to protect card data?\" It does not answer \"How must this entity show that it did it?\" A second set of rules, outside the standard, answers that.\n\n| Who | Role |\n|---|---|\n| PCI Security Standards Council | Publishes PCI DSS and the assessment forms |\n| Card brands | Run compliance programs that set merchant levels and the validation each level needs |\n| Acquiring bank | Enforces compliance, and the validation the brands require, through its contract with the merchant |\n| Qualified Security Assessor | Performs the assessment and prepares the Report on Compliance |\n\nIn general, the largest merchants and service providers need an annual Report on Compliance prepared by a QSA, while smaller merchants complete a Self-Assessment Questionnaire. The transaction thresholds for these merchant levels are card-brand programs outside the exam References.\n\nKodiak's CFO wants to know which route applies. Neither PCI DSS nor a QSA nor a federal agency decides that. The card brands' programs set the levels and the validation for each, and the acquiring bank enforces them through its contract with Kodiak. So the card brands and the acquiring bank set the rules. See [The 12 Requirements, Grouped by Six Goals](/isc/regulations-standards-and-frameworks/#the-12-requirements-grouped-by-six-goals).",
       "followups": [
         "Why is PCI DSS enforced by contract rather than law?",
         "Do the merchant-level thresholds appear on the exam?",
         "Does validating with an SAQ lower the requirements Kodiak must meet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00365.mcq-explain-choices": 2,
-    "MCQ-ISC-00365.mcq-concept": 2,
+    "MCQ-ISC-00365.mcq-explain-choices": 3,
+    "MCQ-ISC-00365.mcq-concept": 3,
     "MCQ-ISC-00365.mcq-remember": 1
   }
 }

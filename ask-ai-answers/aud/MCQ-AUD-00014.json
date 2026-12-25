@@ -3,33 +3,33 @@
   "hash": "ea51bb20d3e6",
   "answers": [
     {
-      "id": "MCQ-AUD-00014.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00014.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a home mortgage obtained after the bank became an audit client. It is neither grandfathered nor a permitted loan.\n\n**A car loan collateralized by the car, obtained after the bank became a client.** An auto loan secured by the car is permitted at any time if made under normal lending terms.\n\n**A home mortgage obtained before the bank became a client and kept current.** This loan is grandfathered. It may be kept while current under its original terms.\n\n**A home mortgage obtained after the bank became an audit client.** This is the answer. The senior is a covered member. A new mortgage is not on the permitted list, and it is too late to be grandfathered.\n\n**A credit card on which she pays the balance down to $4,000 by each due date.** Cards are permitted if the balance is $10,000 or less by the payment due date.",
+      "text": "The answer is a home mortgage obtained after the bank became an audit client. A new home mortgage from an attest client is neither a grandfathered loan nor one of the permitted low-risk loans, so it impairs independence.\n\n**A car loan collateralized by the car, obtained after the bank became a client.** An automobile loan collateralized by the vehicle is a permitted loan that a covered member may obtain from a financial institution client at any time, as long as it is made under the bank's normal lending procedures, terms, and requirements, as this one was.\n\n**A home mortgage obtained before the bank became a client and kept current.** This is a grandfathered loan. A home mortgage obtained before the lender became an attest client may be kept as long as it stays current under its original terms.\n\n**A home mortgage obtained after the bank became an audit client.** This is the answer. It is the same kind of loan as the grandfathered one, but the timing changes everything. Taken out while Cub was already an audit client, it is not grandfathered, and a home mortgage is not on the list of permitted loans.\n\n**A credit card on which she pays the balance down to $4,000 by each due date.** Credit cards are permitted loans as long as the balance is reduced to $10,000 or less by the payment due date. $4,000 is well within that limit.\n\nThe senior is on the engagement team, so she is a covered member, and every loan here came from the client under its normal terms. What separates them is the kind of loan and when she obtained it.",
       "followups": [
         "What if the old mortgage fell behind on its payments?",
         "Which other loans may a covered member obtain at any time?",
         "What if her card balance stayed at $12,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00014.mcq-concept.v2",
+      "id": "MCQ-AUD-00014.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Loans between a covered member and an attest client generally impair independence. Two kinds from a financial institution client, made under normal lending terms, are excepted:\n\n- **Grandfathered:** home mortgages and other loans obtained before it became an attest client, kept current under their original terms.\n- **Permitted, at any time:** auto loans secured by the car; loans secured by insurance cash value or cash deposits; cards paid to $10,000 or less by the due date.\n\nThe new mortgage is neither. See [Financial Interests](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#financial-interests).",
+      "text": "This question tests the loan rules for covered members. A loan between a covered member and an attest client generally impairs independence, because it ties the member's own finances to the client. The Code makes two exceptions for loans from a financial institution client made under its normal lending procedures, terms, and requirements:\n\n| Kind of loan | What it covers | When it may be obtained |\n|---|---|---|\n| Grandfathered | Home mortgages and other loans obtained before the lender became an attest client, kept current under their original terms | Only before the lender became an attest client |\n| Permitted | Auto loans collateralized by the vehicle; loans secured by the cash surrender value of an insurance policy or by cash deposits; credit cards with balances paid down to $10,000 or less by the payment due date | At any time |\n\nSo each loan raises two questions: is it on the permitted list, and if not, was it obtained before the lender became an attest client and kept current?\n\nApplied to the senior's loans from Cub Savings Bank:\n\n- The car loan is a permitted loan, so its timing does not matter.\n- The old mortgage is grandfathered.\n- The credit card, paid down to $4,000, is within the $10,000 limit.\n- The new mortgage fails both questions: a mortgage is not a permitted loan, and it was obtained after Cub became an audit client.\n\nSo the new mortgage impairs the firm's independence. See [Financial Interests](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#financial-interests).",
       "followups": [
         "Are loans secured by cash deposits allowed at any time?",
         "Must a grandfathered mortgage keep its original terms?",
         "Are loans from a nonbank attest client ever allowed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00014.mcq-explain-choices": 2,
-    "MCQ-AUD-00014.mcq-concept": 2,
+    "MCQ-AUD-00014.mcq-explain-choices": 3,
+    "MCQ-AUD-00014.mcq-concept": 3,
     "MCQ-AUD-00014.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "08f7ed9c2663",
   "answers": [
     {
-      "id": "MCQ-REG-00224.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00224.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the directors may be liable, and any recovery is paid to Panda Industries. The business judgment rule protects only informed, good-faith decisions, and a derivative claim belongs to the corporation.\n\n**The directors are protected, because none of them had an interest in the buyer.** Having no conflict meets the loyalty condition only. The decision must also be informed.\n\n**The directors are protected, because the business judgment rule covers bad results.** It covers bad results of informed decisions. These directors read nothing, got no valuation, and asked nothing.\n\n**The directors may be liable, and any recovery is paid to Panda Industries.** This is the answer. An uninformed sale of a division worth about $60 million for $40 million can breach the duty of care, and the loss fell on Panda.\n\n**The directors may be liable, and any recovery is paid to the shareholder who sued.** A derivative suit enforces Panda's claim, so the recovery is Panda's.",
+      "text": "The answer is that the directors may be liable, and any recovery is paid to Panda Industries. The business judgment rule protects only decisions made in good faith and on an informed basis. These directors made no effort to inform themselves, so they can be liable for breaching the duty of care, and because the claim belongs to Panda, a derivative recovery goes to Panda.\n\n**The directors are protected, because none of them had an interest in the buyer.** Freedom from conflicts satisfies the duty of loyalty, but it is only one condition of the business judgment rule. The rule also requires an informed decision, and these directors did not read the agreement, get a valuation, or ask any questions.\n\n**The directors are protected, because the business judgment rule covers bad results.** The rule covers bad results of informed, good-faith decisions. It does not cover a $40 million sale approved in a 20-minute meeting without any information about what was being sold.\n\n**The directors may be liable, and any recovery is paid to Panda Industries.** This is the answer. The uninformed decision is not protected and can breach the duty of care. The harm, selling a division worth about $60 million for $40 million, about $20 million too little, fell on Panda, so the claim is Panda's. The shareholder made a written demand, the board refused, and the derivative suit enforces Panda's claim, with any recovery paid to Panda.\n\n**The directors may be liable, and any recovery is paid to the shareholder who sued.** The first half is right, but a derivative suit enforces the corporation's claim. The recovery goes to Panda, not to the shareholder who brought the suit.\n\nThe fact that Panda keeps several other profitable divisions shows this was not a sale of substantially all its assets, a fundamental change that shareholders vote on. The question is about the board's care, not its authority.",
       "followups": [
         "What should the directors have done before approving the sale?",
         "What if a director owned part of the buyer?",
         "Could the shareholder sue without making a demand first?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00224.mcq-concept.v2",
+      "id": "MCQ-REG-00224.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The business judgment rule protects directors who decide in good faith, on an informed basis, and in the honest belief that the action serves the corporation, even if things turn out badly. All conditions must be met. A conflict-free board that does not inform itself can still breach the duty of care, which calls for an ordinarily prudent person's care.\n\nWhen directors harm the corporation and the board will not act, a shareholder who first makes a written demand can sue derivatively. The claim, and any recovery, belong to the corporation.\n\nHere care is the problem, not loyalty, and Panda is the one harmed. See [Fiduciary Duties of Managers](/reg/business-law/business-structures#fiduciary-duties-of-managers).",
+      "text": "This question combines two rules from the chapter: the limits of the business judgment rule, and who receives the recovery in a derivative suit.\n\n**The business judgment rule.** Directors are protected from liability for decisions made in good faith, on an informed basis, and in the honest belief that the action serves the corporation's best interest, even if the decision turns out badly. Every condition must be met. A board with no conflict that does not inform itself loses the protection, and its decision can breach the duty of care, which calls for the care an ordinarily prudent person would use and for informed decisions.\n\n**Derivative suits.** When directors harm the corporation and the board will not act, a shareholder can enforce the corporation's claim. Under the RMBCA, the shareholder makes a written demand first. The claim belongs to the corporation, so any recovery goes to the corporation.\n\n| Question | Panda's facts | Result |\n|---|---|---|\n| Was the decision informed? | A 20-minute meeting; no reading of the agreement, no valuation, no questions | No, so the business judgment rule does not protect it |\n| Who was harmed? | Panda sold a division worth about $60 million for $40 million | Panda, so the suit is derivative |\n| Who gets any recovery? | The claim is Panda's | Panda |\n\nThe directors' lack of any interest in the buyer means loyalty is not the problem; care is. So the directors may be liable, and any recovery is paid to Panda Industries. See [Fiduciary Duties of Managers](/reg/business-law/business-structures#fiduciary-duties-of-managers).",
       "followups": [
         "Can Panda pay the suing shareholder's attorney's fees?",
         "What does the duty of good faith add to care?",
         "How long must the shareholder wait after the demand?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00224.mcq-explain-choices": 2,
-    "MCQ-REG-00224.mcq-concept": 2,
+    "MCQ-REG-00224.mcq-explain-choices": 3,
+    "MCQ-REG-00224.mcq-concept": 3,
     "MCQ-REG-00224.mcq-remember": 1
   }
 }

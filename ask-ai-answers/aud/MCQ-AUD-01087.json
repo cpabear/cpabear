@@ -3,33 +3,33 @@
   "hash": "3ef7802f5c10",
   "answers": [
     {
-      "id": "MCQ-AUD-01087.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01087.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to tell those charged with governance and consider seeking legal advice. Management will not correct a material misstatement found after the report date. So the auditor considers its legal rights and obligations and takes steps to tell users.\n\n**Tell those charged with governance and consider seeking legal advice.** This is the answer. The letter's $6 million conflicts with the correct $4 million, and the report is already out.\n\n**Reissue its report with an Other Information section describing the error.** That section is the route when the information is obtained by the report date. Here it arrived afterward.\n\n**Withdraw its report and ask Kodiak to notify everyone who relies on it.** Preventing reliance is for financial statements that are materially misstated. Kodiak's are correct.\n\n**Take no action, because the report was dated before the letter arrived.** The duty continues after the report date. That is why the auditor got management's representation to provide the annual report.",
+      "text": "The answer is to tell those charged with governance and consider seeking legal advice. When other information obtained after the report date contains a material misstatement that management will not correct, the auditor considers its legal rights and obligations and takes appropriate steps to bring the matter to the attention of users, for example by communicating with those charged with governance or seeking legal advice.\n\n**Tell those charged with governance and consider seeking legal advice.** This is the answer. The letter's $6 million of net income conflicts with the $4 million in the audited income statement, the statement is the correct one, and management refuses to revise the letter. Because the report is already out, the auditor responds outside it.\n\n**Reissue its report with an Other Information section describing the error.** Describing an uncorrected misstatement in the Other Information section is the response when the other information is obtained by the report date. Honeycomb & Hollow dated and issued its report on March 10, before the annual report was ready, so it responds in other ways.\n\n**Withdraw its report and ask Kodiak to notify everyone who relies on it.** Preventing reliance on the report is the response to facts showing that issued financial statements are materially misstated. Kodiak's statements are correct; only the letter is wrong.\n\n**Take no action, because the report was dated before the letter arrived.** The auditor obtained management's written representation precisely so it could read the final annual report. Its duty to read the other information, and to respond to a material misstatement that stays uncorrected, continues after the report date.",
       "followups": [
         "What if management corrects the letter after being told?",
         "Why did the auditor need a written representation here?",
         "What if the income statement had been wrong instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01087.mcq-concept.v2",
+      "id": "MCQ-AUD-01087.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Timing changes the tool. Before the report date, the auditor can use its report. Afterward, the report is out, so it must use other channels.\n\n| When obtained | Response to an uncorrected material misstatement |\n|---|---|\n| By the report date | After raising it with management and those charged with governance, describe it in the Other Information section, or in serious cases withhold the report or withdraw |\n| After the report date | Ask management to correct it; if it refuses, consider legal rights and obligations and bring it to users' attention, such as through those charged with governance or legal advice |\n\nMisstated financial statements follow different rules, which can lead to preventing reliance on the report. Kodiak's statements are right; only the letter is wrong. See [Responding to a Problem](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#responding-to-a-problem).",
+      "text": "This question tests how timing changes the auditor's response to misstated other information. Before the report date, the auditor's report itself is the tool. After the report date, the report is already issued, so the auditor has to work through other channels.\n\n| When the auditor obtains the other information | Response to an uncorrected material misstatement |\n|---|---|\n| By the report date | After going to management and those charged with governance, describe it in the Other Information section, or in serious cases withhold the report or withdraw |\n| After the report date | Ask management to correct it; if it does not, consider legal rights and obligations and take steps to bring the matter to users' attention, such as communicating with those charged with governance or seeking legal advice |\n\nA separate set of rules applies when the problem is in the financial statements themselves. Facts discovered after the report date that show issued statements are materially misstated can lead the auditor to act to prevent reliance on its report. That does not fit here, because Kodiak's statements are right.\n\nHoneycomb & Hollow dated its report March 10 and read the annual report in April. The letter overstates Year 1 net income, $6 million against the correct $4 million, and management will not revise it. So the auditor tells those charged with governance and considers seeking legal advice. See [Responding to a Problem](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#responding-to-a-problem).",
       "followups": [
         "What would change if the letter arrived before March 10?",
         "When should the auditor try to obtain the annual report?",
         "How is this different from subsequently discovered facts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01087.mcq-explain-choices": 2,
-    "MCQ-AUD-01087.mcq-concept": 2,
+    "MCQ-AUD-01087.mcq-explain-choices": 3,
+    "MCQ-AUD-01087.mcq-concept": 3,
     "MCQ-AUD-01087.mcq-remember": 1
   }
 }

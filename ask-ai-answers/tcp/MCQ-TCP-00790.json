@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00790.mcq-concept.v2",
+      "id": "MCQ-TCP-00790.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A buyer from a related party starts fresh: basis is cost, and the holding period starts at purchase. The seller's ownership does not carry over.\n\nThe seller's loss on a sale to a son is disallowed. If the son later sells to an unrelated party at a gain, that loss reduces the gain.\n\nCasey realizes $175,000 - $120,000 = $55,000. Morgan's $30,000 loss reduces it to $25,000. Casey held the land only 9 months, so the gain is short-term. A wash sale differs: there, the old holding period tacks on. See [The Buyer's Holding Period and Later Gifts](/tcp/property-transactions/related-party-transactions#the-buyers-holding-period-and-later-gifts).",
+      "text": "This question tests two limits on the buyer's benefit after a related party sale: the size of the benefit and the buyer's holding period.\n\nIn plain English, the buyer from a related party starts fresh. Its basis is what it paid, and because nothing carries over from the seller's basis, nothing carries over from the seller's holding period either. The seller's disallowed loss is the only thing that travels, and it can only shrink a later gain.\n\nThe rules:\n\n1. A loss on a sale to a related party, here a son, is disallowed to the seller.\n2. The buyer's basis is its cost, and its holding period starts on the day it buys the property.\n3. If the buyer later sells to an unrelated party at a gain, the seller's disallowed loss reduces the gain.\n\n| Item | Amount |\n|---|---:|\n| Casey's amount realized | $175,000 |\n| Casey's basis (his cost) | (120,000) |\n| Realized gain | $55,000 |\n| Less: Morgan's disallowed loss | (30,000) |\n| Recognized gain | $25,000 |\n\nCasey held the land from June 1, 2026, to March 1, 2027, 9 months. Morgan's ownership since 2015 does not count, so the $25,000 is short-term capital gain. A wash sale works differently: there the disallowed loss goes into the new shares' basis, and the old holding period tacks on. See [The Buyer's Holding Period and Later Gifts](/tcp/property-transactions/related-party-transactions#the-buyers-holding-period-and-later-gifts).",
       "followups": [
         "Why doesn't Morgan's holding period carry over to Casey?",
         "What if Casey gave the land to his daughter instead?",
         "How long must Casey hold for long-term treatment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00790.mcq-steps.v2",
+      "id": "MCQ-TCP-00790.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Test the relationship:** a son is a lineal descendant, so related under §267.\n2. **Morgan's loss:** $120,000 - $150,000 = ($30,000), disallowed.\n3. **Casey's basis:** the $120,000 he paid.\n4. **Casey's gain:** $175,000 - $120,000 = $55,000.\n5. **Apply the loss:** $55,000 - $30,000 = $25,000.\n6. **Holding period:** June 1, 2026, to March 1, 2027, is 9 months.\n7. **Answer:** **$25,000 short-term capital gain**.",
+      "text": "1. **Test the relationship.** Casey is Morgan's son, a lineal descendant, so they are related under §267.\n2. **Compute Morgan's loss.** $120,000 - $150,000 = ($30,000), disallowed.\n3. **Set Casey's basis.** His cost, $120,000.\n4. **Compute Casey's realized gain.** $175,000 - $120,000 = $55,000.\n5. **Apply the disallowed loss.** $55,000 is more than $30,000, so Casey recognizes $55,000 - $30,000 = $25,000.\n6. **Find the holding period.** It starts on Casey's purchase, June 1, 2026. To March 1, 2027, is 9 months, not more than one year.\n7. **State the character.** The land is an investment, a capital asset, held short-term: $25,000 short-term capital gain.\n\nAnswer: $25,000 short-term capital gain.\n\nWhen a question gives the seller's purchase year, ask whether it matters. After a §267 sale it does not: the buyer's clock starts at the purchase.",
       "followups": [
         "What if Casey sold the land for $140,000?",
         "Would §1239 apply if Casey bought a building instead?",
         "Does Morgan's 2015 purchase date matter for anything here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00790.mcq-explain-choices": 1,
-    "MCQ-TCP-00790.mcq-concept": 2,
-    "MCQ-TCP-00790.mcq-steps": 2
+    "MCQ-TCP-00790.mcq-concept": 3,
+    "MCQ-TCP-00790.mcq-steps": 3
   }
 }

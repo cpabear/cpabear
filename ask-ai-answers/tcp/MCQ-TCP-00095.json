@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00095.mcq-concept.v2",
+      "id": "MCQ-TCP-00095.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "For estimated tax, \"tax\" means more than income tax. A sole proprietor's self-employment tax, the Additional Medicare Tax, and the net investment income tax all count.\n\nThe required annual payment is the lesser of 90% of this year's tax or 100% of last year's tax (110% if last year's AGI exceeded $150,000), paid in four equal installments. Meeting it avoids the penalty, but the rest of the tax is still due with the return.\n\nSee [Paying Enough During the Year](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#paying-enough-during-the-year).",
+      "text": "This question tests what \"tax\" means for the estimated tax safe harbors.\n\nThe idea: a sole proprietor owes more than income tax on Form 1040. Self-employment tax, the Additional Medicare Tax, and the NIIT are all part of the year's total tax, and the estimated tax rules count them all. Leaving any of them out understates every installment.\n\nThe rule: the required annual payment is the lesser of 90% of this year's tax or 100% of last year's tax, 110% if last year's AGI exceeded $150,000, paid in four equal installments.\n\n| Reese's figures | Amount |\n|---|---:|\n| Regular income tax | $36,000 |\n| Self-employment tax | 14,000 |\n| NIIT | 1,000 |\n| 2026 tax for the safe harbors | $51,000 |\n| 90% of the 2026 tax | $45,900 |\n| 110% of the 2025 tax of $43,000 (2025 AGI $210,000) | $47,300 |\n| Required annual payment (the lesser) | $45,900 |\n\nReese has no withholding, so each quarterly estimate must be $11,475. Leaving self-employment tax out of the 90% test is a common error that would understate every one of them. Paying $45,900 avoids the penalty, but Reese still owes the rest of the $51,000 with the return. See [Paying Enough During the Year](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#paying-enough-during-the-year).",
       "followups": [
         "Why use 110% when prior-year AGI tops $150,000?",
         "How would withholding change Reese's installments?",
         "When are Reese's quarterly estimates due?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00095.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00095.mcq-explain-choices": 1,
-    "MCQ-TCP-00095.mcq-concept": 2,
+    "MCQ-TCP-00095.mcq-concept": 3,
     "MCQ-TCP-00095.mcq-steps": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00781.mcq-concept.v2",
+      "id": "MCQ-BAR-00781.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Every tagged amount needs a time, and each element's period type fixes which kind:\n\n| Period type | What it measures | Dated with | Examples |\n|---|---|---|---|\n| Instant | A balance at a point in time | A single date | Cash, inventory, total assets |\n| Duration | A flow over a span of time | A start date and an end date | Revenues, net income, depreciation, cash provided by operating activities |\n\nThe period type follows what the amount measures, not which statement shows it. The cash flow statement is mostly flows, but cash at the end of the period is a balance. So depreciation is a duration and ending cash is an instant.\n\nSee [Facts, Contexts, and Period Types](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#facts-contexts-and-period-types).",
+      "text": "This question tests the period type of an XBRL element.\n\nThe idea: every tagged amount needs a time attached, and amounts come in two kinds. Some are balances, measured at a moment. Others are flows, built up over a span of time. The taxonomy fixes which kind each element is:\n\n| Period type | What it measures | Dated with | Examples |\n|---|---|---|---|\n| Instant | A balance at a point in time | A single date | Cash, inventory, total assets |\n| Duration | A flow over a span of time | A start date and an end date | Revenues, net income, depreciation, cash provided by operating activities |\n\nThe rule that decides this question: the period type follows what the amount measures, not which statement shows it. The statement of cash flows is mostly flows, but it ends with a balance, cash at the end of the period, and that amount is an instant just as it is on the balance sheet.\n\nFor Polar, depreciation of $300,000 is an expense that built up from January 1 to December 31, Year 2, a duration. Cash of $900,000 is what Polar held on December 31, Year 2, an instant. That is why the answer is \"Duration; instant.\" See [Facts, Contexts, and Period Types](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#facts-contexts-and-period-types).",
       "followups": [
         "What else does a fact's context identify?",
         "What units can an XBRL fact carry?",
         "What is an element's data type?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00781.mcq-explain-choices": 1,
-    "MCQ-BAR-00781.mcq-concept": 2,
+    "MCQ-BAR-00781.mcq-concept": 3,
     "MCQ-BAR-00781.mcq-remember": 1
   }
 }

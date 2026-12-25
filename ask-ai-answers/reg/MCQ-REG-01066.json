@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-01066.mcq-concept.v3",
+      "id": "MCQ-REG-01066.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "How to fix a missed depreciation depends on how long the error ran.\n\n- **One return:** the taxpayer generally amends it.\n- **Two or more consecutive returns:** an impermissible method, including not depreciating at all, has been adopted. File Form 3115 with the current return, not an amended return.\n\nThe catch-up is a §481(a) adjustment: depreciation allowable minus claimed. If it reduces income, it is deducted in full that year. If it increases income, it is generally spread over four years.\n\nBear missed 2024 and 2025: $16,000 + $25,600 = $41,600, deducted in 2026. Adding 2026's $15,360 gives $56,960.\n\nSee [Errors From Earlier Years](/reg/property-transactions/how-to-review-a-depreciation-schedule#errors-from-earlier-years).",
+      "text": "The question tests how to fix a depreciation error that started in an earlier year.\n\nThe idea: some errors on a schedule did not begin this year, such as an asset that was never entered. Correcting this year's deduction is not enough, because the depreciation missed in earlier years still matters. How to recover it depends on how long the error ran.\n\nThe rule: if the wrong depreciation was claimed on only one return, the taxpayer generally amends that return. If an impermissible method, including not depreciating an asset at all, was used on two or more consecutive returns, the taxpayer has adopted it as a method of accounting and may not amend. Instead it files Form 3115 with the current year's return under the automatic consent procedures. The cumulative difference between the depreciation allowable and the depreciation claimed is a §481(a) adjustment. One that reduces income is deducted in full in the year of change; one that increases income is generally spread over four years.\n\nApplied here: the equipment was missing from both the 2024 and 2025 returns, so Bear files Form 3115 with its 2026 return. The allowable depreciation it missed, $16,000 + $25,600 = $41,600, is a negative adjustment deducted in full in 2026. Bear also claims 2026 depreciation of $15,360, for $56,960 in all.\n\nSee [Errors From Earlier Years](/reg/property-transactions/how-to-review-a-depreciation-schedule#errors-from-earlier-years).",
       "followups": [
         "Why can't Bear simply amend both returns?",
         "What does \"allowed or allowable\" mean for basis?",
         "How would an overstated depreciation error be fixed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01066.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-01066.mcq-explain-choices": 2,
-    "MCQ-REG-01066.mcq-concept": 3,
+    "MCQ-REG-01066.mcq-concept": 4,
     "MCQ-REG-01066.mcq-steps": 2
   }
 }

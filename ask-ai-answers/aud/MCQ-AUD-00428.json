@@ -3,33 +3,33 @@
   "hash": "db53960917fd",
   "answers": [
     {
-      "id": "MCQ-AUD-00428.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00428.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a SOC 1 Type 2 report for January 1 through September 30. Reliance needs a report on financial reporting controls that tests them over a period.\n\n**A SOC 1 Type 1 report on the controls as of September 30.** Type 1 covers the description and design at a date, with no tests of operating effectiveness, so it cannot support reliance.\n\n**A SOC 1 Type 2 report for January 1 through September 30.** This is the answer. It covers financial reporting controls and tests their operating effectiveness. The auditor still needs evidence about October through December, such as a bridge letter.\n\n**A SOC 2 Type 2 report on security and availability for the year.** It tests controls, but SOC 2 does not address financial reporting assertions.\n\n**A SOC 3 report on security posted on the provider's website.** This short general-use report omits the tests and results, so it gives the least support.",
+      "text": "The answer is a SOC 1 Type 2 report for January 1 through September 30. To assess control risk below the maximum by relying on controls at the service organization, Grizzly's auditor needs evidence that the controls operated effectively over a period, and it needs that evidence about controls relevant to financial reporting. Only one choice gives both.\n\n**A SOC 1 Type 1 report on the controls as of September 30.** The subject is right, but the type is wrong. A Type 1 report covers whether the description is fairly presented and the controls are suitably designed, as of a date. It includes no tests of operating effectiveness, so it cannot support reliance.\n\n**A SOC 1 Type 2 report for January 1 through September 30.** This is the answer. A SOC 1 report addresses controls relevant to user entities' internal control over financial reporting, and a Type 2 report adds the service auditor's tests of operating effectiveness throughout the period, with the results. The report stops three months before Grizzly's December 31 year-end, so the auditor still obtains evidence about October through December, for example with a bridge letter and procedures at Grizzly. That gap adds work; it does not make another report better.\n\n**A SOC 2 Type 2 report on security and availability for the year.** This one covers the full year and includes tests, which makes it tempting. But a SOC 2 report addresses the Trust Services Criteria, not financial reporting assertions, so it cannot substitute for a SOC 1 report.\n\n**A SOC 3 report on security posted on the provider's website.** A SOC 3 report is a short general-use report on the Trust Services Criteria, with no description of the tests and results. It is the least useful of the four for reliance.\n\nOn the exam, check two things in order: the SOC number (1 for financial reporting), then the type (2 for tests over a period).",
       "followups": [
         "What should the auditor do about October through December?",
         "Can a SOC 2 report ever help the user auditor?",
         "What else must the auditor check before relying on the report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00428.mcq-concept.v2",
+      "id": "MCQ-AUD-00428.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Two labels matter. The number gives the subject, and the type gives the depth.\n\nSOC 1 covers controls relevant to user entities' financial reporting. SOC 2 and SOC 3 cover the Trust Services Criteria, which are not designed to address financial reporting assertions.\n\n| | Type 1 | Type 2 |\n|---|---|---|\n| Reports on | Fair presentation of the description and suitability of design | The same, plus operating effectiveness |\n| Period | As of a specified date | Throughout a specified period |\n| Supports reliance? | No | Yes, for the controls and period it covers |\n\nTo assess control risk below the maximum, the auditor needs evidence that the controls operated effectively. That calls for SOC 1, Type 2, even though months after September 30 still need evidence. See [Type 1 and Type 2 Reports](/aud/internal-control/soc-reports#type-1-and-type-2-reports).",
+      "text": "This question tests which SOC report can support reliance on controls at a service organization. Two separate labels matter: the kind of report (SOC 1, 2, or 3) and its type (1 or 2).\n\n**The kind of report sets the subject.** A SOC 1 report covers controls relevant to user entities' internal control over financial reporting. SOC 2 and SOC 3 reports cover the Trust Services Criteria (security, plus availability, processing integrity, confidentiality, or privacy when relevant), which are not designed to address financial reporting assertions.\n\n**The type sets the depth.**\n\n| | Type 1 | Type 2 |\n|---|---|---|\n| Reports on | Fair presentation of the description and suitability of design | The same, plus operating effectiveness |\n| Period | As of a specified date | Throughout a specified period |\n| Supports reliance? | No | Yes, for the controls and period it covers |\n\nTo assess control risk below the maximum, the auditor needs evidence that the controls it relies on operated effectively. So it needs a report on financial reporting controls (SOC 1) that includes tests over a period (Type 2).\n\nBefore relying on the report, Grizzly's auditor must also be satisfied with the service auditor's competence and independence, confirm that the controls address Grizzly's relevant assertions, test any complementary user entity controls it relies on, and obtain evidence about the months after September 30. Those steps add work; they do not change which report is best.\n\nSo the SOC 1 Type 2 report for January 1 through September 30 best supports the assessment. See [Type 1 and Type 2 Reports](/aud/internal-control/soc-reports#type-1-and-type-2-reports).",
       "followups": [
         "What is a bridge letter, and who signs it?",
         "How does the auditor evaluate deviations in a Type 2 report?",
         "What are complementary user entity controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00428.mcq-explain-choices": 2,
-    "MCQ-AUD-00428.mcq-concept": 2,
+    "MCQ-AUD-00428.mcq-explain-choices": 3,
+    "MCQ-AUD-00428.mcq-concept": 3,
     "MCQ-AUD-00428.mcq-remember": 1
   }
 }

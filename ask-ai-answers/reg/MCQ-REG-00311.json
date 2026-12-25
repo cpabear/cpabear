@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00311.mcq-concept.v2",
+      "id": "MCQ-REG-00311.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**First, apply the §1202 exclusion.** For qualified small business stock acquired after July 4, 2025, an individual excludes 50% of the gain after 3 years, 75% after 4, and 100% after 5. The taxable part of a partial exclusion is in the 28% group. The exclusion applies to the stock's own gain, before any netting.\n\n**Then net the groups.** A net loss in the 0/15/20% group offsets the 28% group first, then the 25% group.\n\nSo Omar, after about 3 years, excludes 50%. The public company loss then comes off the remaining 28% gain.",
+      "text": "This question links two rules from the chapter: the §1202 exclusion for qualified small business stock, and the netting order among the long-term rate groups.\n\n**The exclusion comes first.** For stock acquired after July 4, 2025, an individual excludes 50% of the gain after 3 years, 75% after 4 years, and 100% after 5 years. The taxable part of a partial exclusion falls in the 28% group. The exclusion is a percentage of the stock's own gain, so compute it before any netting.\n\n**Then the groups are netted.** A net loss in the 0/15/20% group offsets the 28% group first, then the 25% group. The loss absorbs the most heavily taxed gain first.\n\nFor Omar:\n\n- Gain on the stock: $250,000 - $50,000 = $200,000.\n- Holding period: September 2025 to November 2028, about 3 years and 2 months, so the 50% tier.\n- Excluded: 50% × $200,000 = $100,000. Taxable in the 28% group: $100,000.\n- Loss on the public company's shares, held 2 years: $30,000 in the 0/15/20% group.\n- Netting: $100,000 - $30,000 = $70,000 left in the 28% group.\n\nSo $70,000 of Omar's gain is taxed at up to 28%, and nothing remains in the 0/15/20% group.",
       "followups": [
         "Why does the 0/15/20% loss hit the 28% group first?",
         "What if Omar had bought the stock before July 5, 2025?",
         "Which other gains fall in the 28% group?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00311.mcq-steps.v2",
+      "id": "MCQ-REG-00311.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Compute the gain.** $250,000 - $50,000 = $200,000.\n2. **Pick the tier.** Omar held the stock about 3 years and 2 months, which earns a 50% exclusion.\n3. **Exclude.** 50% × $200,000 = $100,000, leaving $100,000 in the 28% group.\n4. **Net the $30,000 loss**, which is long-term 0/15/20%, against the 28% group, which it offsets first.\n5. **Result.** $100,000 - $30,000 = **$70,000**.",
+      "text": "1. **Compute the stock's gain.** $250,000 - $50,000 = $200,000.\n2. **Pick the exclusion tier.** Acquired in September 2025, after July 4, 2025, so the 3, 4, and 5-year tiers apply. Sold in November 2028, about 3 years and 2 months later: 50%.\n3. **Apply the exclusion.** 50% × $200,000 = $100,000 excluded, and $200,000 - $100,000 = $100,000 taxable, in the 28% group.\n4. **Place the loss.** The public company's shares were held 2 years and are neither collectibles nor qualified small business stock: a $30,000 loss in the 0/15/20% group.\n5. **Net across the groups.** That loss offsets the 28% group first: $100,000 - $30,000 = $70,000.\n\nApply the §1202 exclusion before any netting. The exclusion is a percentage of the stock's gain alone, so mixing other losses in first gives the wrong base.",
       "followups": [
         "What if Omar's loss had been $120,000?",
         "How would a collectibles loss change the netting?",
         "What if Omar had held the stock 4 years and 1 month?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00311.mcq-explain-choices": 1,
-    "MCQ-REG-00311.mcq-concept": 2,
-    "MCQ-REG-00311.mcq-steps": 2
+    "MCQ-REG-00311.mcq-concept": 3,
+    "MCQ-REG-00311.mcq-steps": 3
   }
 }

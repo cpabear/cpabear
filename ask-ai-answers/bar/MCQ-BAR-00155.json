@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00155.mcq-concept.v2",
+      "id": "MCQ-BAR-00155.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When variable overhead is applied on labor hours, both efficiency variances measure the same extra hours. Only the rate differs:\n\n- **Labor efficiency** = extra hours × wage rate.\n- **Variable overhead efficiency** = extra hours × overhead rate.\n\nSo divide the labor variance by the wage rate to get hours, then multiply by the overhead rate. The labor rate variance plays no part, because overhead does not depend on what crews are paid.\n\nSee [Variable Overhead Variances](/bar/business-analysis-historical/variance-analysis#variable-overhead-variances).",
+      "text": "This question tests the link between labor efficiency and variable overhead efficiency.\n\nWhen variable overhead is applied on direct labor hours, the standard assumes each labor hour drives a set amount of overhead. So any hour worked beyond the standard brings overhead with it, and both efficiency variances measure the same extra hours:\n\n- **Labor efficiency variance** = (AH - SH allowed) × standard wage rate.\n- **Variable overhead efficiency variance** = (AH - SH allowed) × standard variable overhead rate.\n\nOnly the price per hour differs. That makes the conversion simple: divide the labor variance by the wage rate to get hours, then multiply by the overhead rate.\n\n| Step | Computation | Result |\n|---|---|---:|\n| Extra hours | $3,600 ÷ $24 | 150 hours |\n| Variable overhead efficiency | 150 × $10 | $1,500 U |\n\nThe labor rate variance plays no part. It measures paying a different wage per hour, and overhead does not depend on what the crews were paid, only on how long they worked. Despite its name, the overhead efficiency variance says nothing about how efficiently overhead itself was used; it is the overhead the extra hours are assumed to drive. See [Variable Overhead Variances](/bar/business-analysis-historical/variance-analysis#variable-overhead-variances).",
       "followups": [
         "What does the overhead spending variance capture instead?",
         "Why doesn't the rate variance affect overhead?",
         "Why isn't the 2-hour standard per bed needed here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00155.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00155.mcq-explain-choices": 1,
-    "MCQ-BAR-00155.mcq-concept": 2,
+    "MCQ-BAR-00155.mcq-concept": 3,
     "MCQ-BAR-00155.mcq-steps": 1
   }
 }

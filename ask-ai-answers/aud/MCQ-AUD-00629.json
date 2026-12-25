@@ -3,33 +3,33 @@
   "hash": "e94e6f0fa14e",
   "answers": [
     {
-      "id": "MCQ-AUD-00629.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00629.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is do not rely as planned, since 4% exceeds the 1% expected rate. A nonstatistical sample gives no upper deviation rate, so the AICPA's audit sampling guide compares the sample rate with the expected rate used in planning.\n\n**Rely, since 4% is below 6%.** The sample rate is 2 ÷ 50 = 4%. Comparing it with the 6% tolerable rate ignores sampling risk, since the true rate could be higher.\n\n**Do not rely as planned, since 4% exceeds 1%.** This is the answer. Far more deviations turned up than planned, so the risk that the true rate exceeds 6% is generally too high. The auditor assesses control risk higher and expands substantive procedures, or tests other controls.\n\n**Rely, since nonstatistical samples carry no sampling risk.** Every sample carries sampling risk. A nonstatistical one just does not measure it.\n\n**Rely after replacing the two deviations.** Replacement is only for items never subject to the control, such as voided forms.",
+      "text": "The answer is do not rely as planned, since 4% exceeds the 1% expected rate. A nonstatistical sample gives no upper deviation rate, so the AICPA's audit sampling guide uses the expected deviation rate from planning as the yardstick. A sample rate above the expected rate generally means the risk that the true rate exceeds the tolerable rate is unacceptably high.\n\n**Rely, since 4% is below 6%.** The sample rate is 2 ÷ 50 = 4%, below the 6% tolerable rate. But comparing the sample rate with the tolerable rate ignores sampling risk: the true rate could be well above the 4% the sample shows.\n\n**Do not rely as planned, since 4% exceeds 1%.** This is the answer. The sample was planned expecting a 1% deviation rate. Finding 4% means the sample no longer leaves the room for sampling risk under the 6% tolerable rate that the plan built in, so the auditor generally concludes the risk is unacceptably high. It assesses control risk higher and expands substantive procedures, or tests other controls that address the same risk.\n\n**Rely, since nonstatistical samples carry no sampling risk.** Every sample carries sampling risk. Nonstatistical sampling does not measure it, but the auditor must still allow for it.\n\n**Rely after replacing the two deviations.** Replacement is only for items never subject to the control, such as voided forms. A payroll change form without the manager's approval is a deviation.",
       "followups": [
         "What if the sample had found no deviations?",
         "What does not relying as planned mean for substantive work?",
         "Why is the expected rate the yardstick here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00629.mcq-concept.v2",
+      "id": "MCQ-AUD-00629.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A statistical sample gives an upper deviation rate to compare with the tolerable rate. A nonstatistical sample does not measure sampling risk, so the AICPA's audit sampling guide uses the **expected deviation rate** from planning:\n\n- If the sample rate **exceeds** the expected rate, the risk that the true rate exceeds the tolerable rate is generally too high. The auditor does not rely as planned.\n- If it does not, the risk is generally acceptable, after also considering the nature of the deviations.\n\nPolar's 2 missing approvals in 50 forms are a rate below the tolerable rate but above the expected rate. See [Evaluating a Nonstatistical Sample](/aud/audit-sampling/sampling-for-tests-of-controls#evaluating-a-nonstatistical-sample).",
+      "text": "This question tests how to evaluate a nonstatistical attribute sample. In a statistical sample, tables or software turn the results into an upper deviation rate, which is compared with the tolerable rate. A nonstatistical sample has no such measure of sampling risk, so the auditor needs another yardstick.\n\nThe AICPA's audit sampling guide uses the **expected deviation rate** from planning:\n\n| Sample deviation rate | Conclusion |\n|---|---|\n| Exceeds the expected rate | The risk that the true rate exceeds the tolerable rate is generally unacceptably high, so the auditor does not rely on the control as planned |\n| Does not exceed the expected rate | The risk is generally acceptable, after also considering the nature of the deviations |\n\nThe logic mirrors statistical sampling. Sample sizes are planned so that finding no more deviations than expected leaves room under the tolerable rate for sampling risk. Find more than expected, and that room is no longer assured. A sample rate below the tolerable rate is not enough on its own, because the true rate could be higher than the sample shows.\n\nFor Polar, 2 of 50 payroll change forms lack the manager's approval: 2 ÷ 50 = 4%. That is below the 6% tolerable rate but above the 1% expected rate, so the auditor does not rely on the control as planned. See [Evaluating a Nonstatistical Sample](/aud/audit-sampling/sampling-for-tests-of-controls#evaluating-a-nonstatistical-sample).",
       "followups": [
         "How would a statistical sample evaluate these results?",
         "What if the sample rate equaled the expected rate?",
         "Is nonstatistical sampling weaker evidence than statistical?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00629.mcq-explain-choices": 2,
-    "MCQ-AUD-00629.mcq-concept": 2,
+    "MCQ-AUD-00629.mcq-explain-choices": 3,
+    "MCQ-AUD-00629.mcq-concept": 3,
     "MCQ-AUD-00629.mcq-remember": 1
   }
 }

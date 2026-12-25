@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01249.mcq-concept.v2",
+      "id": "MCQ-BAR-01249.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Total asset turnover shows how many dollars of revenue each dollar of assets produces.\n\n**Total asset turnover = Net revenue ÷ Average total assets**\n\n- Use **net** revenue, after returns and allowances.\n- Use **average** assets. Revenue covers a whole year, but a balance is from one date. Use the ending balance only if it is all you have.\n\nNet income is not part of this ratio. The turnover means most when compared with past years or competitors.\n\nSee [Activity and Efficiency Ratios](/bar/business-analysis-historical/financial-statement-analysis#activity-and-efficiency-ratios).",
+      "text": "The question tests the activity ratios, which measure how hard a company makes its assets work. Total asset turnover asks how many dollars of revenue each dollar of assets produces.\n\nThe rule is: total asset turnover = net revenue ÷ average total assets. Two details matter. The numerator is net revenue, after returns and allowances, because that is the revenue the company keeps. The denominator is an average, because a turnover ratio divides a flow for the whole year by a balance sheet amount, and one balance sheet is only a snapshot. Use the average of the beginning and ending balances when both are given, and the ending balance only when it is all you have.\n\nFor Polar, net revenue is $3,160,000 - $160,000 = $3,000,000, and average total assets are ($1,800,000 + $2,200,000) ÷ 2 = $2,000,000, so the turnover is 1.50. The number means little on its own. It is most useful against Polar's own trend or against competitors in the same industry.\n\nAsset turnover is also the middle term of the DuPont model, so it links efficiency to return: Polar's net profit margin of 8.0% times its turnover of 1.50 gives its return on assets of 12.0%.\n\nSee [Activity and Efficiency Ratios](/bar/business-analysis-historical/financial-statement-analysis#activity-and-efficiency-ratios).",
       "followups": [
         "How is inventory turnover different from total asset turnover?",
         "Why do turnover ratios use average balances?",
         "What does a falling asset turnover usually signal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01249.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01249.mcq-explain-choices": 1,
-    "MCQ-BAR-01249.mcq-concept": 2,
+    "MCQ-BAR-01249.mcq-concept": 3,
     "MCQ-BAR-01249.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00339.mcq-concept.v2",
+      "id": "MCQ-FAR-00339.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An exit cost liability changes over time in two ways:\n\n- **Passage of time:** it grows by accretion expense at the original rate. Accretion is not interest cost, so it is never capitalized.\n- **Revised cash flows:** remeasure using the rate used at first measurement, whether the estimate rises or falls. Adjust the liability in the period of the change, and report the effect in the same income statement line as the original cost.\n\nAn asset retirement obligation differs: increases use the current rate, decreases the original rate.\n\nSee [Changes in Exit Cost Liabilities](/far/liabilities/current-liabilities-and-contingencies#changes-in-exit-cost-liabilities).",
+      "text": "This question tests how an exit cost liability changes after it is first recognized.\n\nIn plain English: Grizzly recorded the contract liability at the present value of the remaining payments. Two things can change that number later. Time passes, so the discount unwinds. And the expected payments can change, as they do here when an escalation clause raises them. ASC 420 handles each in its own way.\n\nThe rules:\n\n- **Passage of time.** The liability grows by accretion expense at the original rate. Accretion is not interest cost, so it is never capitalized.\n- **Revised cash flows.** Remeasure using the credit-adjusted risk-free rate **used when the liability was first measured**, whether the estimate goes up or down. Recognize the cumulative effect as an adjustment to the liability in the period of the change, in the same income statement line item as the original cost.\n\nThe contrast that the exam tests:\n\n| Liability | Increase in estimate | Decrease in estimate |\n|---|---|---|\n| Exit cost (ASC 420) | Original rate | Original rate |\n| Asset retirement obligation | Current rate | Original rate |\n\nApplied to Grizzly on January 1, Year 3: two payments remain, each $10,000 higher. At the original 5%: $10,000 × 1.859410 = $18,594. Grizzly increases the liability by $18,594, and from then on accretion at 5% grows it toward the remaining payments. See [Changes in Exit Cost Liabilities](/far/liabilities/current-liabilities-and-contingencies#changes-in-exit-cost-liabilities).",
       "followups": [
         "Why does an ARO use the current rate for increases?",
         "What if the payments had decreased by $10,000?",
         "Is accretion on this liability capitalized as interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00339.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00339.mcq-explain-choices": 1,
-    "MCQ-FAR-00339.mcq-concept": 2,
+    "MCQ-FAR-00339.mcq-concept": 3,
     "MCQ-FAR-00339.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "8dfc38f46347",
   "answers": [
     {
-      "id": "MCQ-AUD-00459.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00459.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to select receiving reports from those weeks and trace them to the purchases journal. The objective is **completeness**, so the auditor starts from evidence of what happened and traces forward to the books.\n\n**Select receiving reports and trace them to the purchases journal.** This is the answer. Receiving reports show what arrived. A report with no matching entry reveals an unrecorded purchase.\n\n**Select recorded purchases and vouch them to receiving reports.** Vouching tests whether recorded purchases occurred. An unrecorded receipt can never be picked this way.\n\n**Foot the purchases journal and agree it to the general ledger.** This tests totals and posting. A missing purchase leaves the journal still adding up.\n\n**Recompute extensions and totals on the recorded vendor invoices.** This tests the accuracy of recorded amounts, not missing ones.",
+      "text": "The answer is to select receiving reports from those weeks and trace them to the purchases journal. The objective is **completeness**: were all goods received actually recorded? Completeness is tested by starting from an independent record of what happened and tracing forward to the books.\n\n**Select receiving reports and trace them to the purchases journal.** This is the answer. Receiving reports record what actually arrived at Bear's dock. Tracing each one forward shows whether the receipt reached the purchases journal and accounts payable. A receipt that was never recorded shows up as a receiving report with no matching entry.\n\n**Select recorded purchases and vouch them to receiving reports.** Vouching starts from the records and tests whether recorded purchases occurred. It is the right test for existence or occurrence, but the wrong direction here. A receipt that was never recorded is not in the journal, so it can never be selected this way.\n\n**Foot the purchases journal and agree it to the general ledger.** Footing and agreeing test the accuracy of totals and posting. If a purchase is missing from the journal, the journal still adds up correctly and still agrees to the ledger.\n\n**Recompute extensions and totals on the recorded vendor invoices.** This tests the accuracy of amounts already recorded. Like the other wrong choices, it starts from what is in the books and so cannot find what is missing.",
       "followups": [
         "Would this test catch a purchase recorded twice?",
         "How would the auditor test for fictitious purchases instead?",
         "Does the same logic apply to sales near year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00459.mcq-concept.v2",
+      "id": "MCQ-AUD-00459.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The **direction of testing** decides which assertion is tested.\n\n| Direction | Start | End | Assertion |\n|---|---|---|---|\n| Vouching | Recorded entries | Supporting documents | Existence or occurrence |\n| Tracing | Source documents | Recorded entries | Completeness |\n\nA missing item cannot be found by looking only at the books, so completeness tests start from an independent record such as receiving reports. Here the question is whether all goods received were recorded, so the auditor traces receiving reports to the purchases journal. See [Direction of Testing: Vouching and Tracing](/aud/audit-evidence-and-procedures/audit-evidence#direction-of-testing-vouching-and-tracing).",
+      "text": "This question tests the **direction of testing**: the direction in which the auditor tests determines which assertion the test addresses.\n\n| Direction | Start | End | Question answered | Assertion |\n|---|---|---|---|---|\n| Vouching | Recorded entries | Supporting documents | Is this recorded item real? | Existence or occurrence |\n| Tracing | Source documents | Recorded entries | Was this real event recorded? | Completeness |\n\nThe logic is about where an error could hide. An item that should not be in the books is in the books, so the auditor starts there and looks for support. An item that should be in the books but is missing cannot be found by looking at the books at all. The auditor has to start from an independent record of what actually happened, such as shipping documents or receiving reports, and trace forward.\n\nBear's auditor wants evidence that all goods received in the last two weeks of the year were recorded as purchases and accounts payable. That is completeness. So the population must be the receiving reports from those weeks, not the purchases journal. Tracing each report forward to the purchases journal tests whether every receipt was recorded. Vouching recorded purchases, footing the journal, or recomputing invoices all start inside the records and cannot reveal an omission.\n\nSo the best procedure is to select receiving reports and trace them to the purchases journal. See [Direction of Testing: Vouching and Tracing](/aud/audit-evidence-and-procedures/audit-evidence#direction-of-testing-vouching-and-tracing).",
       "followups": [
         "Why must the sample come from the right population?",
         "Which assertion does footing and agreeing support?",
         "Why can't the general ledger reveal an unrecorded receipt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00459.mcq-explain-choices": 2,
-    "MCQ-AUD-00459.mcq-concept": 2,
+    "MCQ-AUD-00459.mcq-explain-choices": 3,
+    "MCQ-AUD-00459.mcq-concept": 3,
     "MCQ-AUD-00459.mcq-remember": 1
   }
 }

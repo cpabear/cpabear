@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00230.mcq-concept.v2",
+      "id": "MCQ-BAR-00230.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Payback divides the investment by the annual incremental after-tax cash flow. Count only what changes because of the decision.\n\n| Item | Annual amount |\n|---|---:|\n| Labor savings | $140,000 |\n| Added maintenance | (30,000) |\n| Pretax cash savings | $110,000 |\n| Income tax on the savings (25%) | (27,500) |\n| Tax saved by depreciation ($80,000 × 25%) | 20,000 |\n| Net cash flow | $102,500 |\n\nDepreciation is not a cash cost, so it counts only through the tax it saves. Allocated overhead stays out. Payback is $320,000 ÷ $102,500 = 3.12 years.\n\nSee [Identify and Time the Costs and Benefits](/bar/business-analysis-prospective/planning-techniques#identify-and-time-the-costs-and-benefits).",
+      "text": "This question tests incremental after-tax cash flows, the base for every cost-benefit measure in the chapter, used here for payback.\n\nThe idea: only amounts that change because of the decision count. The welder changes labor costs and maintenance, and through depreciation it changes taxes. It does not change the plant overhead Grizzly already incurs; the accounting system only reassigns part of that overhead to the welder on paper.\n\nThe rule: build the annual cash flow the way the chapter does for Bear Co.\n\n| Item | Annual amount |\n|---|---:|\n| Labor savings | $140,000 |\n| Added maintenance | (30,000) |\n| Pretax cash savings | $110,000 |\n| Income tax on the savings (25%) | (27,500) |\n| Tax saved by depreciation ($80,000 × 25%) | 20,000 |\n| Net cash flow | $102,500 |\n\nDepreciation is not a cash cost, so it enters only through the tax it saves. The $25,000 of allocated overhead stays out because it exists with or without the welder.\n\nPayback period = Investment ÷ Annual cash flow = $320,000 ÷ $102,500 = 3.12 years.\n\nThe chapter computes payback from the same cash flows as NPV and the benefit-cost ratio; for Bear Co.'s automated line it is $600,000 ÷ $187,500 = 3.2 years. See [Identify and Time the Costs and Benefits](/bar/business-analysis-prospective/planning-techniques#identify-and-time-the-costs-and-benefits).",
       "followups": [
         "Would overhead count if the welder created new overhead?",
         "How does payback differ from NPV?",
         "Why does depreciation enter only through its tax saving?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00230.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00230.mcq-explain-choices": 1,
-    "MCQ-BAR-00230.mcq-concept": 2,
+    "MCQ-BAR-00230.mcq-concept": 3,
     "MCQ-BAR-00230.mcq-steps": 1
   }
 }

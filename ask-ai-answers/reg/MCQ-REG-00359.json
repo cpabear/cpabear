@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00359.mcq-concept.v2",
+      "id": "MCQ-REG-00359.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An asset sold, scrapped, or retired during the year still gets depreciation, but only for the share of the year its convention allows. Figure a full year for the current recovery year, then take that share.\n\n| Convention | Treated as disposed of at | Share of the year |\n|---|---|---|\n| Half-year | Midpoint of the year | 50% |\n| Mid-quarter | Midpoint of the quarter of disposition | 12.5%, 37.5%, 62.5%, or 87.5% for the first through fourth quarter |\n| Mid-month | Midpoint of the month of disposition | Full months before, plus half a month, over 12 |\n\nAn asset keeps its original convention. Panda's equipment used mid-quarter, and May is in the second quarter: $80,000 × 22.80% × 37.5% = $6,840.\n\nSee [Year of Disposition](/reg/property-transactions/how-to-review-a-depreciation-schedule#year-of-disposition).",
+      "text": "This question tests depreciation in the year an asset is disposed of. An asset sold, scrapped, or retired during the year still gets depreciation for that year, but only for the part of the year its convention allows.\n\nThe method: start with a full year's depreciation for the asset's current recovery year, then take the share the convention gives.\n\n| Convention | Treated as disposed of at | Share of the year |\n|---|---|---|\n| Half-year | Midpoint of the year | 50% |\n| Mid-quarter | Midpoint of the quarter of disposition | 12.5%, 37.5%, 62.5%, or 87.5% for the first through fourth quarter |\n| Mid-month | Midpoint of the month of disposition | Full months before, plus half a month, over 12 |\n\nAn asset keeps the convention it was placed in service under, whatever convention that year's additions use.\n\nPanda's equipment went into service in November 2024 under the mid-quarter convention, so 2026 is its third recovery year: $80,000 × 22.80% = $18,240 for a full year. It was sold in May, in the second quarter, so it is treated as sold at that quarter's midpoint, 4.5 months in: $18,240 × 37.5% = $6,840. See [Year of Disposition](/reg/property-transactions/how-to-review-a-depreciation-schedule#year-of-disposition).",
       "followups": [
         "What would a building sold in May get?",
         "How does this depreciation affect the gain on the sale?",
         "Why did 2024's additions use the mid-quarter convention?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00359.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00359.mcq-explain-choices": 1,
-    "MCQ-REG-00359.mcq-concept": 2,
+    "MCQ-REG-00359.mcq-concept": 3,
     "MCQ-REG-00359.mcq-steps": 1
   }
 }

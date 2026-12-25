@@ -3,16 +3,16 @@
   "hash": "680b963fe4e1",
   "answers": [
     {
-      "id": "MCQ-FAR-01413.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01413.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the interest revenue on municipal bonds that is exempt from federal tax. Income tax basis statements use tax methods but still report every transaction, including untaxed revenue.\n\n**Deferred tax liability.** The books use the tax methods, so there are no book-tax differences to defer.\n\n**Allowance for credit losses.** Tax law deducts a loss only when a specific account is written off, so there is no allowance.\n\n**Accrued warranty expense.** Tax law deducts warranty costs when paid, not when products are sold.\n\n**Municipal bond interest.** This is the answer. It is not taxable, but it is still reported, often on a separate line or in the notes.",
+      "text": "The answer is the interest revenue on municipal bonds that is exempt from federal tax. Income tax basis statements use the methods of the tax return, but they still report every transaction, including revenue that is never taxed.\n\n**Deferred tax liability.** Deferred taxes arise from temporary differences between book and tax methods. On the income tax basis the books use the tax methods, so there are no book-tax differences to defer. Panda's higher tax depreciation is simply its depreciation expense.\n\n**Allowance for credit losses.** GAAP estimates expected credit losses through an allowance. Tax law deducts credit losses only when specific accounts are written off, so the income tax basis keeps no allowance and reports credit losses as accounts are written off.\n\n**Accrued warranty expense.** GAAP accrues warranty costs when the products are sold. Tax law deducts them when paid, so the income tax basis reports warranty expense as claims are paid.\n\n**Municipal bond interest.** This is the answer. The interest never appears on the return as taxable income, but the income tax basis still reports it so the statements reflect all of Panda's transactions. It is often shown on a separate line or disclosed in the notes.\n\n| Item | GAAP | Income tax basis |\n|---|---|---|\n| Deferred taxes | Recognized for temporary differences | None |\n| Credit losses | Allowance for expected losses | When accounts are written off |\n| Warranty costs | Accrued at sale | When paid |\n| Tax-exempt interest | Reported | Still reported |",
       "followups": [
         "How are nondeductible fines reported on this basis?",
         "Does Panda still report current income tax expense?",
         "How would statements on the tax cash method differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01413.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01413.mcq-explain-choices": 2,
+    "MCQ-FAR-01413.mcq-explain-choices": 3,
     "MCQ-FAR-01413.mcq-concept": 1,
     "MCQ-FAR-01413.mcq-remember": 1
   }

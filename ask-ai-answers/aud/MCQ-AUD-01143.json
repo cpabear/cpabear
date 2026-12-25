@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01143.mcq-concept.v2",
+      "id": "MCQ-AUD-01143.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Pro forma information shows the effect of a transaction, such as an acquisition, as if it had happened earlier. It is built on historical statements, so it can be no more reliable than they are. A practitioner may examine or review it, but the assurance cannot exceed the assurance on those statements.\n\n| Historical statements of the significant parts | Highest engagement on the pro forma information |\n|---|---|\n| All audited | Examination |\n| All audited or reviewed, at least one only reviewed | Review |\n\nIn a business combination, each significant constituent part is tested, and the lowest level sets the limit. A compilation is also possible, under SSARS (AR-C 120), with no assurance.\n\nPolar's statements were only reviewed, so Bear gets a review at most. See [Pro Forma Financial Information](/aud/attestation-and-review-engagements/attestation-engagements#pro-forma-financial-information).",
+      "text": "This question tests the limit on assurance for pro forma financial information. Pro forma information shows the effects of a transaction, such as an acquisition, on historical statements as if it had occurred at an earlier date. It is built on those historical statements, so it can be no more reliable than they are. AT-C 310 turns that into a rule: a practitioner may examine or review pro forma information, but the assurance on it cannot exceed the assurance on the historical statements behind it.\n\n| Historical statements of the significant parts | Highest engagement on the pro forma information |\n|---|---|\n| All audited | Examination |\n| All audited or reviewed, at least one only reviewed | Review |\n\nFor a business combination the test applies to each significant constituent part, and the lowest level of assurance among them sets the limit. A compilation of pro forma information is possible too, but it is an SSARS engagement under AR-C 120 and gives no assurance.\n\nBear's Year 2 statements were audited, but Polar, a significant business, had its statements reviewed and not audited. Polar's review is the lower level, so it caps the assurance. The highest level available is a review, limited by Polar's reviewed statements. See [Pro Forma Financial Information](/aud/attestation-and-review-engagements/attestation-engagements#pro-forma-financial-information).",
       "followups": [
         "What three matters does a pro forma examination cover?",
         "How is pro forma information different from a forecast?",
         "Why can't the CPA rely on Bear's audit alone?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01143.mcq-explain-choices": 1,
-    "MCQ-AUD-01143.mcq-concept": 2,
+    "MCQ-AUD-01143.mcq-concept": 3,
     "MCQ-AUD-01143.mcq-remember": 1
   }
 }

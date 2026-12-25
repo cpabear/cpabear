@@ -3,33 +3,33 @@
   "hash": "cff18f582878",
   "answers": [
     {
-      "id": "MCQ-AUD-00074.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00074.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to describe relevant relationships to the audit committee in writing and discuss them. PCAOB Rule 3526 requires this before an initial engagement, with the discussion documented.\n\n**Describe relevant relationships to the audit committee in writing and discuss them.** This is the answer. It covers relationships between the firm or its affiliates and Kodiak, or its financial reporting oversight people, that may reasonably bear on independence.\n\n**Confirm its independence orally to management at the planning meeting.** Wrong audience and form. It goes to the audit committee, in writing.\n\n**File a statement affirming its independence with the PCAOB.** The rule is a communication with the audit committee, not a filing.\n\n**Obtain written confirmation of the firm's independence from Kodiak's chief financial officer.** The firm is responsible for its own independence and communicates it to the committee.",
+      "text": "The answer is to describe relevant relationships to the audit committee in writing and discuss them. Before accepting an initial engagement, PCAOB Rule 3526 requires the firm to describe in writing to the audit committee all relationships that may reasonably be thought to bear on independence, discuss their potential effects, and document the discussion.\n\n**Describe relevant relationships to the audit committee in writing and discuss them.** This is the answer. The description covers all relationships between the firm or its affiliates and Kodiak or people in financial reporting oversight roles there that may reasonably be thought to bear on independence. The firm then discusses their potential effects with the committee and documents the discussion. It repeats the process at least annually, and the annual communication also affirms in writing that the firm is independent.\n\n**Confirm its independence orally to management at the planning meeting.** This gets both the audience and the form wrong. Rule 3526 communications go to the audit committee, not management, and the description of relationships must be in writing.\n\n**File a statement affirming its independence with the PCAOB.** Rule 3526 is a communication with the audit committee. Even the annual written affirmation of independence goes to the committee, not to the PCAOB.\n\n**Obtain written confirmation of the firm's independence from Kodiak's chief financial officer.** The firm, not the client's management, is responsible for its own independence, and the communication runs from the firm to the audit committee, not the other way around.\n\nThe common thread in the wrong choices is the wrong party: management or the regulator in place of the audit committee.",
       "followups": [
         "What does the annual Rule 3526 communication add?",
         "What must the firm communicate before tax service preapproval?",
         "Who appoints and oversees the auditor of an issuer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00074.mcq-concept.v2",
+      "id": "MCQ-AUD-00074.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "SOX puts the audit committee in charge of the auditor, so it must know what might affect independence.\n\nUnder Rule 3526, **before accepting an initial engagement**, and **at least annually** afterward, the firm must:\n\n1. describe **in writing** all relationships between the firm (or its affiliates) and the company or people in financial reporting oversight roles there that may reasonably be thought to bear on independence;\n2. **discuss** their potential effects on independence with the audit committee; and\n3. **document** the substance of that discussion.\n\nThe annual communication also **affirms in writing** that the firm is independent. The AICPA requires no such written communication for nonissuers.\n\nSee [The Audit Committee's Role](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#the-audit-committees-role).",
+      "text": "This question tests the PCAOB's independence communication with the audit committee.\n\nThe idea: SOX puts the audit committee, not management, in charge of the auditor relationship. The committee appoints, compensates, and oversees the auditor, and the auditor reports directly to it. The committee cannot oversee the auditor's independence without knowing what relationships might affect it, so PCAOB Rule 3526 makes independence part of their dialogue.\n\nThe rule: **before accepting an initial engagement**, and **at least annually** afterward, the firm must:\n\n1. describe **in writing** all relationships between the firm (or its affiliates) and the company or people in financial reporting oversight roles there that may reasonably be thought to bear on independence;\n2. **discuss** their potential effects on independence with the audit committee; and\n3. **document** the substance of that discussion.\n\nThe annual communication also **affirms in writing** that the firm is independent.\n\n| | Before the initial engagement | At least annually |\n|---|---|---|\n| Written description of relationships | Yes | Yes |\n| Discussion with the audit committee | Yes | Yes |\n| Documentation of the discussion | Yes | Yes |\n| Written affirmation of independence | No | Yes |\n\nHoneycomb & Hollow is about to accept an initial engagement for Kodiak, an issuer, so it must describe the relevant relationships to Kodiak's audit committee in writing and discuss them before it accepts. The AICPA, by contrast, has no required written independence communication for nonissuer audits. See [The Audit Committee's Role](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#the-audit-committees-role).",
       "followups": [
         "Which relationships may reasonably bear on independence?",
         "How do Rules 3524 and 3525 differ from Rule 3526?",
         "Does the AICPA require any independence communication?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00074.mcq-explain-choices": 2,
-    "MCQ-AUD-00074.mcq-concept": 2,
+    "MCQ-AUD-00074.mcq-explain-choices": 3,
+    "MCQ-AUD-00074.mcq-concept": 3,
     "MCQ-AUD-00074.mcq-remember": 1
   }
 }

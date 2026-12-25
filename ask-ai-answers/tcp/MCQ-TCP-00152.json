@@ -3,33 +3,33 @@
   "hash": "6df8c9be20a0",
   "answers": [
     {
-      "id": "MCQ-TCP-00152.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00152.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a written refusal delivered on June 1, 2026, before Riley accepts any of the account. It passes every test for a qualified disclaimer, so Riley makes no gift.\n\n**Written refusal on December 1, 2026, before accepting anything.** This is too late. The deadline is 9 months after the uncle's death on January 10, 2026, which is October 10, 2026.\n\n**Written refusal on May 1, 2026, after withdrawing the dividends.** The timing is fine, but Riley has accepted a benefit of the property. That ends the right to disclaim.\n\n**Written refusal on June 1, 2026, that directs the account to Riley's son.** The person disclaiming cannot direct where the property goes. Doing so makes it a gift by Riley.\n\n**Written refusal on June 1, 2026, before accepting anything.** This is the answer. It is written, timely, made before any benefit, and lets the account pass under the will to his sister.",
+      "text": "The answer is a written refusal delivered on June 1, 2026, before Riley accepts any of the account. It meets every test for a qualified disclaimer, so the account passes to his sister and Riley makes no gift.\n\n**Written refusal on December 1, 2026, before accepting anything.** This refusal comes too late. A qualified disclaimer must be delivered within 9 months after the transfer that created the interest. The uncle died on January 10, 2026, so the deadline was October 10, 2026. A late refusal leaves Riley treated as taking the account and then giving it to his sister, a taxable gift.\n\n**Written refusal on May 1, 2026, after withdrawing the dividends.** The timing is fine, but Riley has accepted a benefit of the property. A person who has accepted the property or any of its benefits, such as dividends, can no longer make a qualified disclaimer.\n\n**Written refusal on June 1, 2026, that directs the account to Riley's son.** The property must pass without any direction from the person disclaiming, to whoever is next in line. Under the will that is Riley's sister. Steering the account to his son makes the transfer a gift by Riley, not a disclaimer.\n\n**Written refusal on June 1, 2026, before accepting anything.** This is the answer. It is in writing, within 9 months of the January 10 death, and before Riley takes any benefit, and the account then passes to his sister under the will without direction from him. The account is treated as never having passed to Riley.",
       "followups": [
         "What if Riley were 19 when his uncle died?",
         "What if the will named Riley's son as next in line?",
         "How does a surviving spouse's disclaimer work differently?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00152.mcq-concept.v2",
+      "id": "MCQ-TCP-00152.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A person can refuse an inheritance. If the refusal is a **qualified disclaimer**, the property is treated as never having passed to them, so they make no gift when it goes to someone else.\n\nIt qualifies only if it meets all of these:\n\n1. It is irrevocable, unqualified, and in writing.\n2. It is delivered within 9 months after the transfer (or, if later, 9 months after the person turns 21).\n3. The person has accepted none of the property or its benefits.\n4. The property passes to someone else without the person's direction.\n\nRiley's deadline is October 10, 2026, and the will, not Riley, sends the account to his sister.\n\nSee [Disclaimers and Divorce Settlements](/tcp/gift-taxation/#disclaimers-and-divorce-settlements).",
+      "text": "This question tests the qualified disclaimer (§2518). A person who is left property he does not want can refuse it. If the refusal qualifies, the property is treated as never having passed to him, so when it goes to the next person in line, he has made no gift. If it does not qualify, he is treated as accepting the property and then giving it away.\n\nA disclaimer qualifies only if it meets every one of these tests:\n\n1. **Form:** irrevocable, unqualified, and in writing.\n2. **Timing:** delivered within 9 months after the transfer that created the interest (or, if later, 9 months after the person turns 21).\n3. **No acceptance:** the person has not accepted the property or any of its benefits, such as dividends or rent.\n4. **No direction:** the property passes, without any direction from the person, to someone else, usually whoever is next in line under the will, the trust, or state law.\n\nThe uncle died on January 10, 2026, so Riley's deadline is October 10, 2026. Each wrong choice fails one test: the December 1 refusal fails timing, withdrawing the dividends fails acceptance, and naming his son fails direction. The June 1 refusal, made before Riley takes anything, meets all four, and the will then sends the account to his sister. See [Disclaimers and Divorce Settlements](/tcp/gift-taxation/#disclaimers-and-divorce-settlements).",
       "followups": [
         "What happens if Riley accepts the account and then gives it away?",
         "Why can't Riley choose who receives the account?",
         "Can Riley take back a disclaimer once delivered?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00152.mcq-explain-choices": 2,
-    "MCQ-TCP-00152.mcq-concept": 2,
+    "MCQ-TCP-00152.mcq-explain-choices": 3,
+    "MCQ-TCP-00152.mcq-concept": 3,
     "MCQ-TCP-00152.mcq-remember": 1
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00127.mcq-steps.v2",
+      "id": "MCQ-TCP-00127.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Classify the Kodiak loss.** It is passive: $45,000.\n2. **Classify the rent.** Hayden works full time in the tenant, so the $36,000 is nonpassive.\n3. **Classify the other partnership.** Its $5,000 is passive.\n4. **Net the passive items.** $45,000 - $5,000 = **$40,000** suspended.",
+      "text": "1. **Confirm the Kodiak loss reaches the passive rules.** It clears the basis and at-risk limits, and Hayden does not materially participate, so it is a $45,000 passive loss.\n2. **Classify the warehouse rent.** Hayden works full time in Panda Industries, so Hayden materially participates in the business that uses the warehouse. Under the self-rental rule, the $36,000 is nonpassive.\n3. **Classify the other partnership.** No material participation, so its $5,000 of net income is passive.\n4. **Net the passive basket.** $5,000 - $45,000 = ($40,000).\n5. **Split the Kodiak loss.** $5,000 is deducted against the passive income, and $40,000 is suspended and carried forward.\n\nAnswer: $40,000.\n\nOn the exam, rent from a building leased to the taxpayer's own active business is a planted trap: it looks passive and is not.",
       "followups": [
         "What would change if Hayden did not work at Panda?",
         "What if the other partnership allocated a $5,000 loss?",
         "Could future passive income absorb the suspended $40,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00127.mcq-explain-choices": 1,
     "MCQ-TCP-00127.mcq-concept": 1,
-    "MCQ-TCP-00127.mcq-steps": 2
+    "MCQ-TCP-00127.mcq-steps": 3
   }
 }

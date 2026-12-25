@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00802.mcq-concept.v2",
+      "id": "MCQ-BAR-00802.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Segment profit is whatever the CODM uses, which may differ from GAAP. When the CODM uses more than one measure, the company may report more than one. At least one must be the measure most consistent with the measurement principles in the consolidated financial statements.\n\nSo Panda must report segment operating income and may also report adjusted EBITDA. Reporting adjusted EBITDA alone would not comply.\n\nSee [Updated Requirements (ASU 2023-07)](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#updated-requirements-asu-2023-07).",
+      "text": "This question tests how ASU 2023-07 handles a CODM who uses more than one measure of segment profit.\n\nThe idea: under the management approach, segment profit is whatever the CODM uses, which may differ from GAAP. That is useful but can make segments hard to compare with the consolidated statements. When the CODM uses several measures, the update lets the company show them, but it anchors the disclosure with the one closest to GAAP.\n\nThe rule: if the CODM uses more than one measure of segment profit or loss, the company may report more than one, but at least one reported measure must be the one most consistent with the measurement principles used in the consolidated financial statements.\n\n| Reporting choice | Allowed? |\n|---|---|\n| Segment operating income alone | Yes |\n| Segment operating income and adjusted EBITDA | Yes |\n| Adjusted EBITDA alone | No: leaves out the measure most consistent with GAAP |\n| Segment net income prepared under GAAP | Not required: it is not a measure the CODM uses |\n\nEvery reported measure still comes from what the CODM uses.\n\nFor Panda, segment operating income is the measure most consistent with its consolidated statements, so it must be reported, and adjusted EBITDA may be added. That is why the answer is that it must report operating income and may add adjusted EBITDA. See [Updated Requirements (ASU 2023-07)](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#updated-requirements-asu-2023-07).",
       "followups": [
         "What other disclosures did ASU 2023-07 add?",
         "Are segment amounts measured under GAAP or the CODM's basis?",
         "What if the CODM used only adjusted EBITDA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00802.mcq-explain-choices": 1,
-    "MCQ-BAR-00802.mcq-concept": 2,
+    "MCQ-BAR-00802.mcq-concept": 3,
     "MCQ-BAR-00802.mcq-remember": 1
   }
 }

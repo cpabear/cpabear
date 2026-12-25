@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00018.mcq-concept.v3",
+      "id": "MCQ-REG-00018.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A paid preparer must do extra checking on a return that claims any of these items, and is penalized separately for each item on which the requirements are not met:\n\n- The earned income credit\n- The child tax credit (with the additional child tax credit and the credit for other dependents)\n- The American Opportunity credit\n- Head of household filing status\n\nFor each, the preparer must complete and submit Form 8867, keep a worksheet or other record of the credit's computation, ask reasonable questions when information looks wrong or incomplete, and keep the records for 3 years.\n\nOther credits, such as the child and dependent care credit, are not covered. See [Due Diligence for Credits and Head of Household Status](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#due-diligence-for-credits-and-head-of-household-status).",
+      "text": "This question tests the due diligence rules for certain credits and head of household status. In plain English, a paid preparer must do extra homework on any return that claims these items, and is penalized item by item for skipping it.\n\nThe rules cover a return that claims:\n\n- The earned income credit\n- The child tax credit (with the additional child tax credit and the credit for other dependents)\n- The American Opportunity credit\n- Head of household filing status\n\nFor each, the preparer must complete and submit Form 8867, complete the worksheet for each credit or keep a record of the computation, make reasonable inquiries when information looks incorrect, inconsistent, or incomplete (and document them at the time), and keep these records for 3 years.\n\nThe penalty applies separately to each covered credit and to head of household status for which the requirements are not met. Credits outside the list, such as the child and dependent care credit, carry no due diligence penalty.\n\n| Item on Ava's return | Covered? |\n|---|---|\n| Head of household status | Yes |\n| Earned income credit | Yes |\n| Child tax credit | Yes |\n| Child and dependent care credit | No |\n\nJamie met none of the requirements, so three penalties apply: 3 × $665 = $1,995. See [Due Diligence for Credits and Head of Household Status](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#due-diligence-for-credits-and-head-of-household-status).",
       "followups": [
         "How long must Jamie keep Form 8867 and her computations?",
         "What must Jamie do if Ava's information looks inconsistent?",
         "What counts as the child tax credit for these rules?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00018.mcq-steps.v3",
+      "id": "MCQ-REG-00018.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Keep only the covered items.** On Ava's return, the due diligence rules cover the earned income credit, the child tax credit, and head of household status. They do not cover the child and dependent care credit.\n2. **Check for a failure on each.** Jamie completed no Form 8867 and kept no record of her computations, so she failed all three.\n3. **Multiply.** 3 × $665 = **$1,995**.\n\nCount items, not returns. The $450 fee does not matter, because the penalty is a flat amount per failure.",
+      "text": "1. **List every item on the return.** Head of household status, the earned income credit, the child tax credit, and the child and dependent care credit.\n2. **Keep only the covered items.** The due diligence rules cover the earned income credit, the child tax credit, the American Opportunity credit, and head of household status. The child and dependent care credit drops out.\n3. **Check for a failure on each.** Jamie completed no Form 8867 and kept no record of how she computed the credits, so she failed the requirements for all three covered items.\n4. **Count.** 3 penalties.\n5. **Multiply.** 3 × $665 = $1,995.\n\nOn the exam, a due diligence question usually mixes covered and uncovered credits and hides head of household status in the filing details. Count items, not returns, and ignore the fee.",
       "followups": [
         "What if Ava had filed as single instead?",
         "What if the penalty were $690 per failure?",
         "Does the child and dependent care credit need any checklist?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00018.mcq-explain-choices": 2,
-    "MCQ-REG-00018.mcq-concept": 3,
-    "MCQ-REG-00018.mcq-steps": 3
+    "MCQ-REG-00018.mcq-concept": 4,
+    "MCQ-REG-00018.mcq-steps": 4
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00220.mcq-concept.v2",
+      "id": "MCQ-TCP-00220.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The Code stops a buyer from acquiring a loss corporation just to use its NOLs. After an ownership change (an increase of more than 50 percentage points by 5% shareholders over 3 years), pre-change NOLs can be used each year only up to the §382 limitation:\n\n§382 limitation = value of the stock just before the change × long-term tax-exempt rate\n\n- Unused limitation carries forward and raises the next year's limit.\n- The 80% limit for post-2017 NOLs still applies. The deduction is the smaller of the two.\n\nSo work year by year. In 2027 the 80% limit is the smaller one, leaving part of the §382 limitation unused. That unused part makes the 2028 limit larger. See [Section 382: NOLs After an Ownership Change](/tcp/entity-tax-compliance/c-corporations#section-382-nols-after-an-ownership-change).",
+      "text": "This question tests how §382 limits a loss corporation's NOLs after an ownership change, and how it works alongside the 80% limit.\n\nThe idea: the Code stops a profitable buyer from acquiring a loss corporation just to use its NOLs. After an ownership change (an increase of more than 50 percentage points by 5% shareholders over a 3-year testing period), the corporation may use pre-change NOLs each year only up to the §382 limitation:\n\n§382 limitation = value of the stock just before the change × long-term tax-exempt rate\n\nTwo more rules decide this question:\n\n- Any limitation the corporation does not use carries forward and increases the next year's limit.\n- The §382 limitation does not replace the 80% limit for post-2017 NOLs. Each year, the deduction is the smaller of the two.\n\n| | 2027 | 2028 |\n|---|---:|---:|\n| §382 limitation | $170,000 | $260,000 |\n| 80% limit | 80,000 | 480,000 |\n| NOL deduction (smaller) | 80,000 | 260,000 |\n| Unused limitation carried forward | 90,000 | 0 |\n\nIn 2027 the 80% limit binds, so $90,000 of the §382 limitation goes unused and rolls into 2028, where the limitation becomes $170,000 + $90,000 = $260,000. That is now the tighter limit, so Panda deducts $260,000. See [Section 382: NOLs After an Ownership Change](/tcp/entity-tax-compliance/c-corporations#section-382-nols-after-an-ownership-change).",
       "followups": [
         "What counts as an ownership change under §382?",
         "What if the investor had bought only 45%?",
         "Does §382 limit the NOL forever?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00220.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00220.mcq-explain-choices": 1,
-    "MCQ-TCP-00220.mcq-concept": 2,
+    "MCQ-TCP-00220.mcq-concept": 3,
     "MCQ-TCP-00220.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "fa392a9d996b",
   "answers": [
     {
-      "id": "MCQ-AUD-00027.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00027.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is obtaining Polar's specific consent before entering its data. Disclosing client data to a third-party provider needs either a contract requiring confidentiality or the client's specific consent. There is no such contract here.\n\n**Reviewing the tool's output for accuracy before relying on it.** Checking the output is part of due care. It does nothing to protect the data that the provider has already received.\n\n**Obtaining Polar's specific consent before entering its data.** This is the answer. Consent lets the firm disclose the data, and Polar learns that a third-party provider will be used.\n\n**Relying on the privacy policy published on the provider's website.** A published policy is not a contract with the firm. Also, the provider's terms let it retain and use the data.\n\n**Limiting the upload to the ledger data the analysis needs.** A smaller upload is still a disclosure of confidential client information to a provider that may keep and use it.",
+      "text": "The answer is obtaining Polar's specific consent before entering its data. Before disclosing confidential client information to a third-party service provider, a member needs either a contract requiring the provider to keep it confidential or the client's specific consent. The firm has no such contract, so Polar's consent is what makes the use acceptable.\n\n**Reviewing the tool's output for accuracy before relying on it.** Due care and supervision do require the manager to check the tool's output. But that protects the quality of the work, not the confidentiality of the data, which would already be with the provider.\n\n**Obtaining Polar's specific consent before entering its data.** This is the answer. The rule permits disclosure of confidential client information with the client's specific consent, and with no confidentiality contract, consent is the route left.\n\n**Relying on the privacy policy published on the provider's website.** A published policy is not a contract requiring the provider to keep Polar's information confidential, and here the provider's standard terms let it retain and use what users enter.\n\n**Limiting the upload to the ledger data the analysis needs.** Uploading less data still discloses confidential client information to a third party that may retain and use it. The rule asks whether the information may be disclosed at all, not how much of it.\n\nPolar has not been told about the tool, which matters too: before using a third-party service provider that will have access to confidential information, the member should inform the client. Asking Polar for its specific consent takes care of that as well.",
       "followups": [
         "What if the firm had a confidentiality contract with the provider?",
         "Is a free public AI chatbot treated the same way?",
         "Who is responsible for errors in the tool's output?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00027.mcq-concept.v2",
+      "id": "MCQ-AUD-00027.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The Code has no separate AI rule. A tool whose provider can retain, view, or train on entered data is a third party, so entering client data discloses it. Before using one, the member should:\n\n1. **Inform the client** that a third-party provider will have access to its confidential information.\n2. **Protect the information** with either a contract requiring confidentiality (with reasonable assurance the provider has procedures to keep it) or the client's specific consent.\n\nDue care and supervision still apply to the tool's output.\n\nHere there is no contract, so only Polar's specific consent allows the use. See [Confidential Client Information, Including AI and Other Tools](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#confidential-client-information-including-ai-and-other-tools).",
+      "text": "This question tests how the Confidential Client Information Rule applies to automated and third-party tools, including artificial intelligence. The Code has no separate AI rule; its existing rules answer the question.\n\nA member in public practice may not disclose confidential client information without the client's specific consent, except as the rule permits. A cloud-based or generative AI tool whose provider can retain, view, or train on the data entered into it is a third party, so entering client data into it is a disclosure to that provider. Before using such a provider, the member should:\n\n1. **Inform the client** that it will use a third-party service provider with access to the client's confidential information.\n2. **Protect the information** before disclosing it, by either:\n   - having a contract requiring the provider to keep the information confidential, and being reasonably assured the provider has procedures to do so; or\n   - obtaining the client's specific consent.\n\nSeparately, due care and supervision apply to work produced with technology, so the member still checks the tool's output.\n\nFor Polar, the provider's standard terms let it retain and use what users enter, the firm has no separate contract, and Polar has not been told. With no contract, the manager can use the tool only with Polar's specific consent, and asking for it also tells Polar. A website privacy policy is not a contract, and trimming the upload or checking the output does not address the disclosure. See [Confidential Client Information, Including AI and Other Tools](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#confidential-client-information-including-ai-and-other-tools).",
       "followups": [
         "What must a contract with the provider require?",
         "Can the firm use its own approved AI tool instead?",
         "Which exceptions allow disclosure without the client's consent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00027.mcq-explain-choices": 2,
-    "MCQ-AUD-00027.mcq-concept": 2,
+    "MCQ-AUD-00027.mcq-explain-choices": 3,
+    "MCQ-AUD-00027.mcq-concept": 3,
     "MCQ-AUD-00027.mcq-remember": 1
   }
 }

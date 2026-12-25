@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00651.mcq-concept.v2",
+      "id": "MCQ-AUD-00651.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Misstatements in a sample must be projected to the population the sample came from. The ratio approach is:\n\nProjected misstatement = (misstatement in sample ÷ dollars sampled) × dollars in the sampled population\n\nItems tested in full are not part of the sample, so their misstatements are added as found.\n\nFor Panda, the large balances contribute their $8,000. The sample rate is $4,500 ÷ $360,000 = 1.25%, and 1.25% × $1,800,000 = $22,500. The total is $30,500, which the auditor compares with tolerable misstatement and carries to the summary of misstatements. See [Projecting Misstatements from a Nonstatistical Sample](/aud/audit-sampling/sampling-for-substantive-tests#projecting-misstatements-from-a-nonstatistical-sample).",
+      "text": "This question tests how to project misstatements from a nonstatistical sample when part of the population has been tested in full. A sample's known misstatements are never the whole answer: the auditor must project them to the population the sample was drawn from. A common approach is the ratio of misstatement to the dollars sampled.\n\nThe rule has two parts:\n\n- **Items tested in full are not part of the sample.** Their misstatements are added as found, not projected.\n- **The sample's rate applies only to the part of the population it was drawn from.** Projected misstatement = (misstatement in sample ÷ dollars sampled) × dollars in the sampled population.\n\n| Part of payables | Recorded | Treatment | Misstatement |\n|---|---:|---|---:|\n| 10 balances over $100,000 | $1,200,000 | Tested in full; as found | $8,000 |\n| Remaining balances | $1,800,000 | $360,000 sampled; 1.25% rate projected | $22,500 |\n| Total | $3,000,000 | | $30,500 |\n\nThe auditor then compares the total with tolerable misstatement and carries it, not just the $12,500 actually found, to the summary of misstatements.\n\nSo Panda's total projected misstatement is $30,500: the large balances contribute what was found in them, and only the smaller balances are projected. See [Projecting Misstatements from a Nonstatistical Sample](/aud/audit-sampling/sampling-for-substantive-tests#projecting-misstatements-from-a-nonstatistical-sample).",
       "followups": [
         "What if the projection were close to tolerable misstatement?",
         "How does difference projection differ from the ratio approach?",
         "Why can't a nonstatistical sample measure sampling risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-00651.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-00651.mcq-explain-choices": 1,
-    "MCQ-AUD-00651.mcq-concept": 2,
+    "MCQ-AUD-00651.mcq-concept": 3,
     "MCQ-AUD-00651.mcq-steps": 1
   }
 }

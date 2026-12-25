@@ -3,16 +3,16 @@
   "hash": "5b4800824ca4",
   "answers": [
     {
-      "id": "MCQ-REG-00177.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00177.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is May 13; semiweekly for the rest of 2026 and all of 2027. The $110,000 triggers the $100,000 next-day rule, which also turns a monthly depositor into a semiweekly one.\n\n**May 13; monthly for the rest of 2026.** The date is right, but the schedule changes once $100,000 builds up.\n\n**June 15; monthly for the rest of 2026.** This uses the normal monthly date. The $100,000 rule overrides it.\n\n**May 13; semiweekly for the rest of 2026 and all of 2027.** This is the answer. The liability arose Tuesday, May 12, so it is due Wednesday, May 13.\n\n**May 15; semiweekly for the rest of 2026 and all of 2027.** Friday is the usual semiweekly date for Tuesday wages, but the $100,000 rule requires the next business day.",
+      "text": "The answer is May 13; semiweekly for the rest of 2026 and all of 2027. Grizzly's $110,000 liability triggers the $100,000 next-business-day rule, and a monthly depositor that triggers it becomes a semiweekly depositor.\n\n**May 13; monthly for the rest of 2026.** The deposit date is right, but the schedule is not. A monthly depositor that accumulates $100,000 or more on any day becomes a semiweekly depositor for the rest of that year and all of the next.\n\n**June 15; monthly for the rest of 2026.** This applies the monthly schedule, under which May taxes would be due by the 15th of the following month. Any employer that accumulates $100,000 or more of taxes on a single day must deposit them by the next business day, whatever its schedule, and the schedule change is missed as well.\n\n**May 13; semiweekly for the rest of 2026 and all of 2027.** This is the answer. The $110,000 arose on Tuesday, May 12, so it must be deposited by the next business day, Wednesday, May 13. Reaching $100,000 makes Grizzly a semiweekly depositor from the next day, for the rest of 2026 and for 2027.\n\n**May 15; semiweekly for the rest of 2026 and all of 2027.** This gets the new schedule right but applies the semiweekly deadline for wages paid on a Tuesday, the following Friday. The $100,000 rule overrides both schedules and requires deposit by the next business day.\n\nThe annual bonuses are not a separate issue. They are wages like any other pay, and the withheld income tax and FICA on them count toward the $110,000.",
       "followups": [
         "What deposit schedule applies to Grizzly in 2028?",
         "What if Grizzly's liability that day were $95,000?",
         "How does a semiweekly depositor handle wages paid Tuesday?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00177.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00177.mcq-explain-choices": 2,
+    "MCQ-REG-00177.mcq-explain-choices": 3,
     "MCQ-REG-00177.mcq-concept": 1,
     "MCQ-REG-00177.mcq-remember": 1
   }

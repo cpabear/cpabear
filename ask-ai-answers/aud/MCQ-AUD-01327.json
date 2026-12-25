@@ -3,16 +3,16 @@
   "hash": "50bb71b4e085",
   "answers": [
     {
-      "id": "MCQ-AUD-01327.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01327.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"In writing to the board and management; orally or in writing to management.\" AU-C 265 sets the form by how serious the deficiency is.\n\n**In writing to the board and management; orally or in writing to management.** This is the answer. The significant deficiency goes in writing to both. The three lesser ones need only reach management.\n\n**In writing to the board only; in writing to the board and to management.** Significant deficiencies also go to management, unless that is inappropriate, such as when management is involved. The lesser ones need not go to the board.\n\n**Orally to the board and management; orally or in writing to management.** The second part is right, but talking is not enough for a significant deficiency. It must be in writing.\n\n**In writing to the board and management; no communication required.** Lesser deficiencies that merit management's attention must still be communicated, orally or in writing.",
+      "text": "The answer is \"In writing to the board and management; orally or in writing to management.\" AU-C 265 sends significant deficiencies in writing to those charged with governance and to management, and sends lesser deficiencies that merit management's attention to management, in either form.\n\n**In writing to the board and management; orally or in writing to management.** This is the answer. The journal entry deficiency goes in writing to Panda's board, which oversees its financial reporting, and in writing to management. The three lesser deficiencies merit only management's attention, so the firm may discuss them with management or put them in writing.\n\n**In writing to the board only; in writing to the board and to management.** The first part leaves out management. Significant deficiencies also go to management in writing, unless communicating them directly to management would be inappropriate, as when management is involved in the problem. Nothing here suggests that. The lesser deficiencies also need not go to the board, since they do not merit its attention.\n\n**Orally to the board and management; orally or in writing to management.** The second part is fine, but a significant deficiency must be communicated in writing. Discussing it orally, even at a board meeting, does not satisfy the requirement.\n\n**In writing to the board and management; no communication required.** The first part is right, but the second skips a requirement. Deficiencies that are not significant but are important enough to merit management's attention are communicated to management, orally or in writing.\n\n| Deficiency | To the board | To management |\n|---|---|---|\n| Significant deficiency or material weakness | In writing | In writing, unless inappropriate |\n| Other deficiencies that merit management's attention | Not required | Orally or in writing |\n\nPanda's size, 140 employees, does not change any of this.",
       "followups": [
         "When would writing to management directly be inappropriate?",
         "What must the written communication to the board include?",
         "Must a remediated significant deficiency still be reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01327.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01327.mcq-explain-choices": 2,
+    "MCQ-AUD-01327.mcq-explain-choices": 3,
     "MCQ-AUD-01327.mcq-concept": 1
   }
 }

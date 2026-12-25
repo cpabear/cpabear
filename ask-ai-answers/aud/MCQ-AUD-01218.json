@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01218.mcq-concept.v2",
+      "id": "MCQ-AUD-01218.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In Step 1 of major program determination, programs are either Type A (large) or Type B. \"Large\" depends on total federal awards expended, so the threshold slides. For fiscal years beginning on or after October 1, 2024:\n\n| Total federal awards expended | Type A threshold |\n|---|---|\n| $1,000,000 to $34 million | $1,000,000 |\n| Over $34 million to $100 million | Total expenditures × 3% |\n| Over $100 million to $1 billion | $3 million |\n| Over $1 billion to $10 billion | Total expenditures × 0.3% |\n| Over $10 billion to $20 billion | $30 million |\n| Over $20 billion | Total expenditures × 0.15% |\n\nPolar's $60 million is in the second tier: 3% × $60,000,000 = $1,800,000. Low-risk status does not change this. It matters later, lowering required coverage from 40% to 20%. See [Step 1: Classify Programs as Type A or Type B](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#step-1-classify-programs-as-type-a-or-type-b).",
+      "text": "This question tests Step 1 of major program determination: classifying programs as Type A or Type B. Type A programs are the large ones, and since \"large\" depends on the size of the auditee, the threshold slides with total federal awards expended.\n\nThe current table, for fiscal years beginning on or after October 1, 2024:\n\n| Total federal awards expended | Type A threshold |\n|---|---|\n| $1,000,000 to $34 million | $1,000,000 |\n| Over $34 million to $100 million | Total expenditures × 3% |\n| Over $100 million to $1 billion | $3 million |\n| Over $1 billion to $10 billion | Total expenditures × 0.3% |\n| Over $10 billion to $20 billion | $30 million |\n| Over $20 billion | Total expenditures × 0.15% |\n\nPrograms whose expenditures exceed the threshold are Type A; all others are Type B.\n\nFor Polar, $60 million falls in the second tier, so the threshold is 3% × $60,000,000 = $1,800,000. Any program spending more than $1,800,000, including the $12 million program, is Type A.\n\nThe threshold depends only on total federal awards expended. Low-risk auditee status comes in later, in Step 4, where it lowers the coverage requirement from 40% to 20%. So the answer is $1,800,000. See [Step 1: Classify Programs as Type A or Type B](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#step-1-classify-programs-as-type-a-or-type-b).",
       "followups": [
         "How are clusters treated when classifying programs?",
         "What happens next to the Type A programs?",
         "What was the first tier before the 2024 revision?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01218.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-01218.mcq-explain-choices": 1,
-    "MCQ-AUD-01218.mcq-concept": 2,
+    "MCQ-AUD-01218.mcq-concept": 3,
     "MCQ-AUD-01218.mcq-steps": 1
   }
 }

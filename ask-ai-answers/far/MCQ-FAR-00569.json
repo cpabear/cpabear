@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00569.mcq-concept.v2",
+      "id": "MCQ-FAR-00569.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The **short-term lease exception** removes the ROU asset and liability. It does not change the straight-line pattern: total payments are expensed evenly over the lease term.\n\nIt applies, if elected for that class of asset, when the term is 12 months or less at commencement and no purchase option is reasonably certain to be exercised.\n\nKodiak pays nothing in Year 1, so it accrues its three months of expense. See [Short-Term Lease Exception](/far/special-topics-and-transactions/lease-accounting#short-term-lease-exception).",
+      "text": "This question tests how a short-term lease is expensed. The short-term lease exception removes the balance sheet entries, the ROU asset and the lease liability, but it does not change the straight-line pattern. The lessee still recognizes the lease payments as expense on a straight-line basis over the lease term.\n\nThe exception applies to a lease with a term of 12 months or less at commencement and no purchase option the lessee is reasonably certain to exercise, when the lessee has elected it for that class of asset. Kodiak's copier lease qualifies: 12 months, with no renewal or purchase option, and Kodiak elected the exception for office equipment.\n\nStraight-line means the total payments spread evenly over the term, not the stated monthly rent:\n\n| Item | Amount |\n|---|--:|\n| Total payments (9 × $3,000) | $27,000 |\n| Monthly expense ($27,000 ÷ 12) | $2,250 |\n| Year 1 expense (3 × $2,250) | $6,750 |\n\nKodiak pays nothing in Year 1, so by year-end it has recorded the expense against an accrued liability:\n\n```journal\nDec 31, Year 1\nDr. Lease expense[x] 6,750\nCr. Accrued rent payable[l] 6,750\n```\n\nIn Year 2, each $3,000 payment covers $2,250 of expense and pays down $750 of the accrual, which clears the $6,750 by September. That is why Year 1 expense is $6,750. See [Short-Term Lease Exception](/far/special-topics-and-transactions/lease-accounting#short-term-lease-exception).",
       "followups": [
         "Would a 13-month copier lease qualify?",
         "How would a purchase option change the accounting?",
         "What is the accrued liability at the end of June, Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00569.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00569.mcq-explain-choices": 1,
-    "MCQ-FAR-00569.mcq-concept": 2,
+    "MCQ-FAR-00569.mcq-concept": 3,
     "MCQ-FAR-00569.mcq-steps": 1
   }
 }

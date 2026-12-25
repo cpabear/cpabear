@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00172.mcq-concept.v2",
+      "id": "MCQ-FAR-00172.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The **effective tax rate** is income tax expense divided by pretax income. The rate reconciliation shows why it differs from the statutory rate. It starts with tax at the statutory rate and adds or subtracts each item's tax effect.\n\n- **State and local income tax** adds tax.\n- **A research credit** reduces tax.\n- **Nondeductible fines** lower book income but save no tax, so they raise the rate.\n\nHere the items take Bear from 21% to 22.0%. Income taxes paid is a separate disclosure and plays no part. See [Income Taxes (ASU 2023-09)](/far/financial-statement-presentation/notes-to-financial-statements#income-taxes-asu-2023-09).",
+      "text": "This question tests the effective tax rate and the rate reconciliation that explains it.\n\nThe effective tax rate is income tax expense divided by pretax income. It rarely equals the statutory rate, because some items raise tax (state taxes, nondeductible expenses) and others lower it (tax credits). The rate reconciliation, which a public business entity presents in a table in both dollars and percentages, walks from tax at the statutory rate to reported income tax expense, one item at a time.\n\nEach reconciling item is a tax effect, so the direction is what it does to tax:\n\n- **State and local income tax** adds tax on top of the federal amount.\n- **A research credit** reduces tax dollar for dollar.\n- **Nondeductible fines** are expenses in pretax income that save no tax, so they push tax above 21% of pretax income.\n\nBear's reconciliation:\n\n| Rate reconciliation | Amount | Percent |\n|---|---:|---:|\n| Tax at the federal statutory rate ($2,000,000 × 21%) | $420,000 | 21.0% |\n| State and local income tax, net of federal effect | 60,000 | 3.0% |\n| Tax credits: research credit | (50,000) | (2.5%) |\n| Nondeductible items: fines | 10,000 | 0.5% |\n| Income tax expense and effective rate | $440,000 | 22.0% |\n\nEach percentage is the dollar amount divided by pretax income, and the percentages add to the effective rate just as the dollars add to expense. Income taxes paid, $400,000, is a separate disclosure and plays no part. See [Income Taxes (ASU 2023-09)](/far/financial-statement-presentation/notes-to-financial-statements#income-taxes-asu-2023-09).",
       "followups": [
         "Which reconciling items must be shown by their nature?",
         "How would a valuation allowance change affect the rate?",
         "Do private companies present this table too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00172.mcq-steps.v2",
+      "id": "MCQ-FAR-00172.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Tax at the statutory rate.** $2,000,000 × 21% = $420,000.\n2. **Apply the items.** $420,000 + $60,000 - $50,000 + $10,000 = $440,000.\n3. **Divide.** $440,000 ÷ $2,000,000 = **22.0%**.\n\nThe table shows every item as positive, so decide each direction yourself. Ignore the $400,000 paid.",
+      "text": "1. **Compute tax at the statutory rate.** $2,000,000 × 21% = $420,000.\n2. **Apply each reconciling item by its direction.** State and local tax increases tax: + $60,000. The research credit decreases it: - $50,000. Nondeductible fines increase it: + $10,000.\n3. **Compute income tax expense.** $420,000 + $60,000 - $50,000 + $10,000 = $440,000.\n4. **Divide by pretax income.** $440,000 ÷ $2,000,000 = 22.0%.\n5. **Check with percentages.** Divide each item by $2,000,000: 21.0% + 3.0% - 2.5% + 0.5% = 22.0%.\n6. **Set aside taxes paid.** The $400,000 paid is a separate disclosure. Dividing it by pretax income gives 20.0%, which is not the effective rate.\n\nThe answer is 22.0%.\n\nOn the exam, when a question lists every reconciling item as a positive amount, as this one does, decide each one's direction yourself. Credits reduce tax; state taxes and nondeductible items increase it.",
       "followups": [
         "What if the research credit were $80,000?",
         "What if the fines had been deductible?",
         "What if state taxes were $100,000 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00172.mcq-explain-choices": 1,
-    "MCQ-FAR-00172.mcq-concept": 2,
-    "MCQ-FAR-00172.mcq-steps": 2
+    "MCQ-FAR-00172.mcq-concept": 3,
+    "MCQ-FAR-00172.mcq-steps": 3
   }
 }

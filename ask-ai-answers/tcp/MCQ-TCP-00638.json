@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00638.mcq-concept.v2",
+      "id": "MCQ-TCP-00638.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A like-kind exchange defers losses as well as gains, and it is not elective. Boot received can trigger gain but never loss. The loss is carried into the new property through a higher basis.\n\n$$\\text{Basis} = \\text{Old basis} - \\text{Boot received} + \\text{Boot given} + \\text{Gain recognized}$$\n\nPolar realizes $400,000 - $500,000, a $100,000 loss, all deferred. Basis is $500,000 - $50,000 = $450,000. Check: $350,000 FMV plus the $100,000 deferred loss is $450,000.\n\nTo deduct the loss now, Polar would need to sell the land for cash separately. See [Gain Recognition, Deferral, and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-deferral-and-basis).",
+      "text": "This question tests two points: a like-kind exchange defers losses as well as gains, and boot received reduces the basis of the new property.\n\nSection 1031 is not elective. When its requirements are met, it applies to a loss just as it does to a gain, and receiving boot can trigger gain but never loss. The loss is not lost, though. It is carried into the new property through a higher basis, so Polar gets the benefit later, as a smaller gain or a larger loss when it disposes of the warehouse.\n\nThe basis rule is the same for gains and losses:\n\n$$\\text{Basis} = \\text{Old basis} - \\text{Boot received} + \\text{Boot given} + \\text{Gain recognized}$$\n\nThe quick check is the new property's FMV less a deferred gain, or plus a deferred loss.\n\n| Polar | Amount |\n|---|---:|\n| Warehouse FMV plus cash received | $400,000 |\n| Adjusted basis of land | (500,000) |\n| Realized loss, all deferred | ($100,000) |\n| Basis: $500,000 - $50,000 + $0 + $0 | $450,000 |\n| Check: $350,000 FMV + $100,000 deferred loss | $450,000 |\n\nSo the warehouse's basis is $450,000. To deduct the loss now, Polar would have had to sell the land for cash in a separate transaction. See [Gain Recognition, Deferral, and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-deferral-and-basis).",
       "followups": [
         "Why can't receiving boot ever trigger a loss?",
         "What if the land's basis had been $300,000?",
         "Is §1031 optional when a taxpayer has a loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00638.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00638.mcq-explain-choices": 1,
-    "MCQ-TCP-00638.mcq-concept": 2,
+    "MCQ-TCP-00638.mcq-concept": 3,
     "MCQ-TCP-00638.mcq-steps": 1
   }
 }

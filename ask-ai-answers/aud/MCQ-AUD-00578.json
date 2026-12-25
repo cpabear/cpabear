@@ -3,33 +3,33 @@
   "hash": "f486b959beed",
   "answers": [
     {
-      "id": "MCQ-AUD-00578.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00578.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is comparing later cash receipts with remittance advices and shipping documents. AS 2310 requires an issuer's auditor to confirm receivables or use direct access. Neither is feasible here, so the auditor performs other substantive procedures that get outside evidence indirectly.\n\n**Sending negative confirmations.** These can never be the only substantive procedure. From agencies that are barred from answering, silence would mean nothing.\n\n**Omitting tests of these receivables.** When confirmation is not feasible, other procedures are required. Material receivables still need evidence.\n\n**Comparing later cash receipts with remittance advices and shipping documents.** This is the answer. Each later payment is matched to the agency's remittance advice (the note saying what is paid) and to proof of shipment. That is outside evidence obtained indirectly.\n\n**Telling the audit committee the receivables will not be confirmed.** That communication applies when a significant risk is addressed without confirmation or direct access. None was identified here, and telling the committee never replaces testing.",
+      "text": "The answer is comparing later cash receipts with remittance advices and shipping documents. Polar is an issuer, so AS 2310 requires the auditor to confirm receivables or use direct access. Neither is feasible here, since the agencies forbid answering and no direct access is available, so the auditor performs other substantive procedures, including tests of details that obtain external evidence indirectly.\n\n**Sending negative confirmations.** Under AS 2310, negative confirmations are never the only substantive procedure. And from agencies whose policies forbid answering, silence would mean nothing at all.\n\n**Omitting tests of these receivables.** When confirmation and direct access are not feasible, AS 2310 calls for other substantive procedures, not none. Material receivables still need evidence.\n\n**Comparing later cash receipts with remittance advices and shipping documents.** This is the answer. A payment received after year-end, matched to the agency's remittance advice and to shipping documents for the goods, is a test of details that obtains external evidence indirectly, which is what AS 2310 calls for when the auditor cannot confirm or use direct access.\n\n**Telling the audit committee the receivables will not be confirmed.** The audit committee communication in AS 2310 applies when the auditor responds to a significant risk involving cash or receivables without confirming or using direct access. The stem says no significant risk was identified, and in any case the communication never replaces substantive procedures.\n\nThe risk facts in the stem matter only for that last choice. AS 2310 has no low-risk exception, so the moderate assessed risk neither helps nor hurts.",
       "followups": [
         "What would change if a significant risk had been identified?",
         "How would a nonissuer's auditor handle the same facts?",
         "What counts as external evidence obtained indirectly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00578.mcq-concept.v2",
+      "id": "MCQ-AUD-00578.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The PCAOB wants outside evidence, gathered directly if possible and indirectly if not. For an issuer's receivables:\n\n1. Confirm them, or\n2. Directly access information held by a knowledgeable outside source.\n3. If neither is feasible, perform other substantive procedures, including tests that get outside evidence indirectly, such as tracing later cash receipts.\n\nNegative confirmations are never enough alone. And if a significant risk involving cash or receivables is addressed without confirmation or direct access, the auditor also tells the audit committee.\n\nPolar's agencies cannot answer, so the third route applies. See [Issuers: PCAOB AS 2310](/aud/audit-evidence-and-procedures/external-confirmations#issuers-pcaob-as-2310).",
+      "text": "This question tests what AS 2310 requires for an issuer's receivables when confirmation will not work.\n\nThe idea: evidence from outside the company is the most persuasive, so the PCAOB wants the auditor to get it directly when it can and indirectly when it cannot. The rule for receivables has three tiers:\n\n1. Confirm the receivables, or\n2. Obtain the evidence by directly accessing information held by a knowledgeable external source, or\n3. If neither is feasible, perform other substantive procedures, including tests of details that obtain external evidence indirectly, such as examining subsequent cash receipts and comparing them with remittance advices and shipping documents.\n\nTwo other rules keep the third tier honest. Negative confirmations are never enough on their own for an issuer. And if the auditor responds to a significant risk involving cash or receivables without confirming or using direct access, it must tell the audit committee, on top of doing the substantive work.\n\nApplied to Polar: the receivables are material, most customers are government agencies whose policies forbid answering, and no direct access is available, so the first two tiers are out. The auditor moves to the third: comparing later cash receipts with remittance advices and shipping documents. Because no significant risk was identified, the audit committee communication does not apply, and it would add to the substantive procedures rather than replace them in any case. See [Issuers: PCAOB AS 2310](/aud/audit-evidence-and-procedures/external-confirmations#issuers-pcaob-as-2310).",
       "followups": [
         "How would direct access work for receivables?",
         "Would the ineffective-procedures exception apply to a nonissuer here?",
         "Why is a remittance advice useful evidence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00578.mcq-explain-choices": 2,
-    "MCQ-AUD-00578.mcq-concept": 2,
+    "MCQ-AUD-00578.mcq-explain-choices": 3,
+    "MCQ-AUD-00578.mcq-concept": 3,
     "MCQ-AUD-00578.mcq-remember": 1
   }
 }

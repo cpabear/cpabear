@@ -3,33 +3,33 @@
   "hash": "ead929538c05",
   "answers": [
     {
-      "id": "MCQ-AUD-01050.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01050.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to assess control risk higher and expand year-end cutoff testing. When a control the auditor planned to rely on fails, control risk rises, and the auditor needs more persuasive substantive evidence.\n\n**Assess control risk higher and expand year-end cutoff testing.** This is the answer. A small interim sample depended on the controls working. The auditor now needs larger samples, testing at year-end, and more reliable evidence.\n\n**Keep the planned assessment, since the controls were tested as planned.** The tests showed the controls failed. The low assessment would leave too little substantive work.\n\n**Move the substantive cutoff tests earlier to leave more time for review.** This is the wrong direction. Cutoff concerns transactions near year-end, and higher risk calls for testing there.\n\n**Modify the opinion on the financial statements because of the deficiency.** A deficiency is not a misstatement. The opinion depends on whether the statements are fairly presented.",
+      "text": "The answer is to assess control risk higher and expand year-end cutoff testing. When a control the auditor planned to rely on does not work, control risk for the related assertions rises, and the auditor responds with more persuasive substantive evidence.\n\n**Assess control risk higher and expand year-end cutoff testing.** This is the answer. The plan, a small sample at an interim date, depended on effective shipping cutoff controls. With those controls failed, the auditor needs larger samples, more testing at year-end rather than at an interim date, and more reliable types of evidence. Because inventory and receivables are both material, a cutoff error could misstate either.\n\n**Keep the planned assessment, since the controls were tested as planned.** The tests were performed as planned, but they showed that the controls failed. Keeping the low assessment would leave the remaining substantive work too thin for the higher risk.\n\n**Move the substantive cutoff tests earlier to leave more time for review.** This moves in the wrong direction. Cutoff is about the transactions near year-end, and higher risk calls for testing at or near year-end, not earlier. Testing earlier moves the work away from the cutoff it needs to cover.\n\n**Modify the opinion on the financial statements because of the deficiency.** A control deficiency is not a misstatement. The auditor responds with more substantive work, and the opinion depends on whether the statements are fairly presented. The auditor also evaluates the deficiency's severity and communicates it as required, but that is separate from the opinion.",
       "followups": [
         "Why test cutoff at year-end rather than at an interim date?",
         "Is this failed control a significant deficiency?",
         "Would an issuer's auditor also report on these controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01050.mcq-concept.v2",
+      "id": "MCQ-AUD-01050.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The auditor plans substantive work around what it expects controls to do. Low control risk allows less testing, earlier. If tests show the controls failed, that plan no longer fits.\n\nA failed control changes the **nature, timing, and extent** of the remaining work:\n\n| Dimension | Response to higher control risk |\n|---|---|\n| Extent | Larger samples |\n| Timing | More testing at year-end rather than at an interim date |\n| Nature | More reliable types of evidence |\n\nBear's small interim sample assumed low control risk for sales cutoff. With the shipping cutoff controls failed, and inventory and receivables both material, the auditor expands cutoff testing and performs it at year-end. The deficiency alone does not modify the opinion. See [Effect on the Audit](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#effect-on-the-audit).",
+      "text": "This question tests how a control deficiency changes the rest of the audit.\n\nThe plain idea: the auditor plans its substantive work around what it expects the controls to do. If it assessed control risk as low, it can rely on the controls and do less substantive testing, earlier. When tests of controls show that the controls did not work, that plan no longer fits the risk.\n\nThe rule: control deficiencies change the **nature, timing, and extent** of the remaining work. When a control the auditor planned to rely on does not work, the auditor assesses control risk higher for the related assertions and responds with more persuasive substantive evidence:\n\n| Dimension | Response to higher control risk |\n|---|---|\n| Extent | Larger samples |\n| Timing | More testing at year-end rather than at an interim date |\n| Nature | More reliable types of evidence |\n\nFor Bear, the original plan was a small cutoff sample at an interim date, built on a low assessment of control risk for the cutoff of sales. The shipping cutoff controls failed during the year, so control risk for cutoff rises. Since inventory and receivables are both material, the auditor expands cutoff testing and performs it at year-end.\n\nThe deficiency does not modify the opinion by itself: the opinion depends on whether the statements are fairly presented. Separately, the auditor evaluates how severe the deficiency is and communicates it as required. See [Effect on the Audit](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#effect-on-the-audit).",
       "followups": [
         "Why does interim testing lose value when control risk rises?",
         "How would a material weakness change an issuer's control opinion?",
         "Does the auditor still communicate this deficiency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01050.mcq-explain-choices": 2,
-    "MCQ-AUD-01050.mcq-concept": 2,
+    "MCQ-AUD-01050.mcq-explain-choices": 3,
+    "MCQ-AUD-01050.mcq-concept": 3,
     "MCQ-AUD-01050.mcq-remember": 1
   }
 }

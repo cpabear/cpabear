@@ -3,33 +3,33 @@
   "hash": "f9d873095e44",
   "answers": [
     {
-      "id": "MCQ-TCP-00472.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00472.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Publishing a statement that endorses a candidate.\" Campaign intervention has no substantiality threshold.\n\n**Lobbying for a state literacy bill with 2% of its budget.** Lobbying is allowed if it is not a substantial part of the activities, and 2% is not. That test applies because Panda has not made the §501(h) election.\n\n**Selling advertising in its monthly magazine.** This is unrelated business income, which is taxed. It risks the exemption only if unrelated business becomes a primary activity.\n\n**Paying its director what similar charities pay.** Paying an insider risks the exemption only if the pay is excessive. Comparable pay is reasonable, not private inurement.\n\n**Publishing a statement that endorses a candidate.** This is the answer. Campaigning for or against a candidate is absolutely prohibited, so one endorsement can end the exemption.",
+      "text": "The answer is \"Publishing a statement that endorses a candidate.\" Political campaign intervention is the one rule with no substantiality threshold, so doing it once can cost Panda its exemption.\n\n**Lobbying for a state literacy bill with 2% of its budget.** Lobbying on legislation is allowed as long as it is not a substantial part of the organization's activities. Panda has not made the §501(h) election, so the \"no substantial part\" test applies, and 2% of its budget is not substantial.\n\n**Selling advertising in its monthly magazine.** Advertising income is unrelated business income, taxed at the corporate rate. It threatens the exemption only if unrelated business becomes a primary activity, so that more than an insubstantial part of Panda's activities falls outside its exempt purposes.\n\n**Paying its director what similar charities pay.** Reasonable pay for services is not private inurement. Only pay above what comparable organizations pay is an excess benefit.\n\n**Publishing a statement that endorses a candidate.** This is the answer. Participating or intervening in any campaign for or against a candidate for public office is absolutely prohibited. A single published endorsement is enough for the IRS to revoke the exemption.\n\nThe fact that Panda has not elected §501(h) only sets the lobbying rule. The election would give Panda a formula for its lobbying; it does nothing for campaign activity.",
       "followups": [
         "How would the §501(h) election change Panda's lobbying limit?",
         "When does unrelated business income threaten an exemption?",
         "What pay would count as an excess benefit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00472.mcq-concept.v3",
+      "id": "MCQ-TCP-00472.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Most limits on a charity are matters of degree. Political campaigns are not.\n\n| Activity | Rule | When it costs the exemption |\n|---|---|---|\n| Lobbying on legislation | No substantial part of activities (or the §501(h) limits, if elected) | When substantial |\n| Unrelated business | Taxed as unrelated business income | When it becomes a primary activity |\n| Pay to insiders | Private inurement if excessive | Above comparable pay |\n| Campaigning for or against a candidate | Absolutely prohibited | Any time, even once |\n\nPanda's 2% lobbying is insubstantial, its advertising is only taxed, and its director's pay is reasonable. Even one published endorsement can cost the exemption. See [What Can Cost an Organization Its Exemption](/tcp/entity-tax-compliance/tax-exempt-organizations#what-can-cost-an-organization-its-exemption).",
+      "text": "This question tests what can cost a §501(c)(3) organization its exemption, and in particular which problems depend on how much and which one does not.\n\nMost limits on a charity are matters of degree. It may lobby some, run some unrelated business, and pay its people fairly, as long as these do not take over its activities or enrich insiders. Political campaigns are different: a charity may not take sides in an election at all.\n\n| Activity | Rule | When it costs the exemption |\n|---|---|---|\n| Lobbying on legislation | No substantial part of activities (or the §501(h) limits, if elected) | When substantial |\n| Unrelated business | Taxed as unrelated business income | When it becomes a primary activity |\n| Pay to insiders | Private inurement if excessive | Above comparable pay |\n| Campaigning for or against a candidate | Absolutely prohibited | Any time, even once |\n\nPanda's 2% lobbying is insubstantial, its magazine advertising is taxed but tolerated, and paying its director the going rate is reasonable compensation. Endorsing a candidate, even in one published statement, is intervening in a political campaign, and that prohibition has no threshold. That is why the endorsement is the activity that can cost Panda its exemption on its own. See [What Can Cost an Organization Its Exemption](/tcp/entity-tax-compliance/tax-exempt-organizations#what-can-cost-an-organization-its-exemption).",
       "followups": [
         "Does contributing to a campaign count as intervention too?",
         "What happens if Panda stops filing its annual returns?",
         "How is private benefit different from private inurement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00472.mcq-explain-choices": 3,
-    "MCQ-TCP-00472.mcq-concept": 3,
+    "MCQ-TCP-00472.mcq-explain-choices": 4,
+    "MCQ-TCP-00472.mcq-concept": 4,
     "MCQ-TCP-00472.mcq-remember": 1
   }
 }

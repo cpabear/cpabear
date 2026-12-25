@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00495.mcq-concept.v2",
+      "id": "MCQ-BAR-00495.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Payroll is capitalized only for employees who work directly on the project, only for the time they spend on it, and only during application development. That stage runs from the funding commitment, once completion is probable, until the software is ready for use.\n\nTraining and general administration are expensed. So the IT director's oversight is excluded, and only half of the analyst's pay counts. See [Which Costs Are Capitalized](/bar/technical-accounting-assets-and-revenue/internally-developed-software#which-costs-are-capitalized).",
+      "text": "This question tests how payroll is capitalized for internal-use software. Payroll is one of the three qualifying kinds of cost, but two limits apply: the work must fall in the application development stage, and only the time spent directly on the project counts.\n\nThe rule: during the application development stage, payroll and payroll-related costs of employees who work directly on the project are capitalized, to the extent of the time they spend on it. The stage runs from the funding commitment, once the preliminary stage is complete, until the software is ready for its intended use. Training is always expensed, and so are general and administrative costs.\n\n| Employee | Work and timing | Capitalized |\n|---|---|--:|\n| Programmer, January through March | Evaluating technologies, preliminary stage | $0 |\n| Programmer, April through September | Coding, application development | $60,000 |\n| Systems analyst, April through September | Half testing the system, half unrelated | $24,000 |\n| Trainer, October | Training, after the system was ready | $0 |\n| IT director | General management of all IT operations | $0 |\n| Total | | $84,000 |\n\nPolar's window runs from April 1, when management committed to funding, to October 1, when the system was ready for its intended use. See [Which Costs Are Capitalized](/bar/technical-accounting-assets-and-revenue/internally-developed-software#which-costs-are-capitalized).",
       "followups": [
         "Is outside consultants' work capitalized the same way?",
         "What if management had committed to funding on March 1?",
         "Why is the IT director's salary expensed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00495.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00495.mcq-explain-choices": 1,
-    "MCQ-BAR-00495.mcq-concept": 2,
+    "MCQ-BAR-00495.mcq-concept": 3,
     "MCQ-BAR-00495.mcq-steps": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "fe38eb4782dc",
   "answers": [
     {
-      "id": "MCQ-TCP-00925.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00925.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Lee. The beneficiary form on file with a 401(k) overrides the will, and federal law keeps a divorce from undoing it.\n\n**Children, because the later will overrides the form.** The order of signing does not matter. The form beats the will.\n\n**Children, because state law revoked the designation.** Many states do this for IRAs and life insurance, but federal law governs employer plans.\n\n**Dana's estate, through probate.** An account with a named beneficiary passes outside probate.\n\n**Lee.** This is the answer. The balance is still in Dana's gross estate.",
+      "text": "The answer is Lee. For a 401(k), the beneficiary designation on file with the plan overrides the will, and because federal law governs employer plans, a divorce does not undo it.\n\n**Children, because the later will overrides the form.** The order in which the documents were signed does not matter. A beneficiary designation on a retirement account overrides the will whenever the will was signed, so a newer will cannot redirect the 401(k).\n\n**Children, because state law revoked the designation.** Many states revoke a former spouse's designation at divorce for IRAs and life insurance, but federal law governs employer plans, so the 401(k) form on file controls. Even for an IRA, a client should update the form rather than rely on state law.\n\n**Dana's estate, through probate.** An account with a beneficiary designation on file passes to the named beneficiary outside the will and outside probate. It would go through probate only if the estate itself were the named beneficiary.\n\n**Lee.** This is the answer. The form names Lee, the form overrides the will, and federal law keeps the divorce from revoking the designation. The 401(k) goes to Lee without probate, though it is still included in Dana's gross estate.\n\nThe lesson is the one the chapter warns about: review beneficiary forms after every marriage, divorce, or birth of a child. One updated form would have carried out Dana's wishes.",
       "followups": [
         "What if this were an IRA instead of a 401(k)?",
         "Which assets pass under the will?",
         "What happens when an IRA names the estate as beneficiary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00925.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00925.mcq-explain-choices": 2,
+    "MCQ-TCP-00925.mcq-explain-choices": 3,
     "MCQ-TCP-00925.mcq-concept": 1
   }
 }

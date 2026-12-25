@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00284.mcq-concept.v3",
+      "id": "MCQ-TCP-00284.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Current capital gains and losses of all members net freely. A capital loss from before a member joined (a SRLY loss) is different:\n\n- It can offset only that member's own contribution to the group's capital gain net income.\n- No 80% limit applies, and the 5-year carryforward continues.\n- If the member joins within six months of an ownership change, §382 (through §383) applies instead. Here Bear Co. rose only 15 points, so SRLY applies.\n\nCub Supply's current $5,000 loss nets normally. See [Capital Loss Carryovers Brought Into the Group](/tcp/entity-tax-compliance/consolidated-returns#capital-loss-carryovers-brought-into-the-group).",
+      "text": "This question tests the SRLY rule for a net capital loss carryover that a member brings into the group.\n\nThe idea: the members' current capital gains and losses are netted together freely. A capital loss from before a member joined is different. Like a SRLY NOL, it can be used only against gains the loss member itself produces in the group, so the group cannot buy a corporation for its old capital losses.\n\nThe rules:\n\n- A net capital loss carryover from a separate return year can be used only against the loss member's own contribution to the group's capital gain net income, computed from its own capital and §1231 items and added up over its years as a member.\n- The 80% limit plays no part; it applies to NOLs, not capital losses.\n- The carryover keeps the 5-year carryforward period.\n- If the member joins within six months of an ownership change, the overlap rule applies §382 (through §383) instead. Bear Co.'s stake rose only 15 points, so the SRLY rule applies here.\n\n| | Amount |\n|---|---:|\n| Bear Co.'s long-term capital gain | $100,000 |\n| Den Builders' long-term capital gain | 25,000 |\n| Cub Supply's long-term capital loss | (5,000) |\n| Capital gain net income before the carryover | $120,000 |\n| Carryover used, limited to Den Builders' own $25,000 | (25,000) |\n| Capital gain net income | $95,000 |\n\nThe other $35,000 of the carryover remains, usable through 2029. See [Capital Loss Carryovers Brought Into the Group](/tcp/entity-tax-compliance/consolidated-returns#capital-loss-carryovers-brought-into-the-group).",
       "followups": [
         "Why doesn't the 80% limit apply to capital losses?",
         "Could Den Builders' §1231 gains absorb the carryover?",
         "Can Bear Co.'s gains ever absorb the remaining $35,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00284.mcq-steps.v3",
+      "id": "MCQ-TCP-00284.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Net current items.** $100,000 + $25,000 - $5,000 = $120,000.\n2. **Classify the carryover.** $60,000 from 2024 is SRLY; no ownership change.\n3. **Den Builders' own gain.** $25,000.\n4. **Limit.** Use the lesser of $60,000 and $25,000: $25,000.\n5. **Result.** $120,000 - $25,000 = $95,000.\n6. **Carry forward.** $60,000 - $25,000 = $35,000.\n\nThe answer is $95,000.",
+      "text": "1. **Net the members' current capital items.** $100,000 + $25,000 - $5,000 = $120,000.\n2. **Classify the carryover.** Den Builders' $60,000 arose in 2024, before it joined, so it is a SRLY loss. Bear Co.'s stake rose only 15 points, so there is no ownership change and the SRLY rule applies.\n3. **Find Den Builders' own contribution.** Its only capital item is its $25,000 gain.\n4. **Limit the carryover.** The group uses the lesser of $60,000 and $25,000, which is $25,000. No 80% limit applies to capital losses.\n5. **Compute capital gain net income.** $120,000 - $25,000 = $95,000.\n6. **Carry forward the rest.** $60,000 - $25,000 = $35,000.\n\nThe answer is $95,000.\n\nOn the exam, watch for the 80% limit creeping into a capital loss question. It belongs to NOLs only.",
       "followups": [
         "What if Den Builders' 2026 gain were $70,000?",
         "Does Cub Supply's $5,000 loss face any limit?",
         "How is the group's $95,000 taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00284.mcq-explain-choices": 2,
-    "MCQ-TCP-00284.mcq-concept": 3,
-    "MCQ-TCP-00284.mcq-steps": 3
+    "MCQ-TCP-00284.mcq-concept": 4,
+    "MCQ-TCP-00284.mcq-steps": 4
   }
 }

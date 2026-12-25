@@ -3,16 +3,16 @@
   "hash": "ed65b85ffdb7",
   "answers": [
     {
-      "id": "MCQ-FAR-01411.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01411.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $436,000; $11,000. Written-off accounts were revenue but never became cash, so add them back. Credit loss expense is whatever brings the allowance to its ending balance.\n\n**$422,000; $11,000.** Revenue omits the $14,000 written off. Those sales are in neither collections nor ending receivables.\n\n**$436,000; $11,000.** This is the answer. Revenue is $410,000 + $62,000 - $50,000 + $14,000 = $436,000. Expense is $14,000 + $6,000 - $9,000 = $11,000.\n\n**$436,000; $14,000.** This treats write-offs as the expense, which is the income tax basis. The allowance fell $3,000, so accrual expense is $3,000 less.\n\n**$439,000; $11,000.** This uses receivables net of the allowance, which rose $15,000. Revenue uses gross receivables.",
+      "text": "The answer is $436,000; $11,000. Write-offs are revenue that never became cash, so they are added back to revenue, and credit loss expense is whatever brings the allowance to its required ending balance.\n\n**$422,000; $11,000.** The expense is right, but revenue leaves out the $14,000 written off: $410,000 + $62,000 - $50,000 = $422,000. Those accounts were revenue when Grizzly made the sales. They were never collected and are no longer in ending receivables, so neither the cash nor the change in receivables picks them up.\n\n**$436,000; $11,000.** This is the answer. Revenue is $410,000 + $62,000 - $50,000 + $14,000 = $436,000. Credit loss expense is $14,000 + $6,000 - $9,000 = $11,000.\n\n**$436,000; $14,000.** Revenue is right, but this treats the write-offs as the expense, which is how the income tax basis handles credit losses. On the accrual basis, the allowance fell by $3,000: part of the write-offs used up allowance built in earlier years, so the expense is $3,000 less than the write-offs.\n\n**$439,000; $11,000.** This uses receivables net of the allowance. Net receivables rose from $41,000 to $56,000, a $15,000 change, giving $410,000 + $15,000 + $14,000. Revenue uses gross receivables; the allowance belongs in the expense computation.\n\nTwo T-account checks confirm the answer. Gross receivables: $50,000 + $436,000 - $410,000 - $14,000 = $62,000. Allowance: $9,000 + $11,000 - $14,000 = $6,000.",
       "followups": [
         "How would an increase in the allowance change the expense?",
         "How does unearned revenue fit into this formula?",
         "What would credit loss expense be on the income tax basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01411.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01411.mcq-explain-choices": 2,
+    "MCQ-FAR-01411.mcq-explain-choices": 3,
     "MCQ-FAR-01411.mcq-concept": 1,
     "MCQ-FAR-01411.mcq-steps": 1
   }

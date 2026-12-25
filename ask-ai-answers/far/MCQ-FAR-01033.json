@@ -3,28 +3,28 @@
   "hash": "c5cc165394ce",
   "answers": [
     {
-      "id": "MCQ-FAR-01033.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01033.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is ($13,500). Year 2 OCI is the change in the securities' unrealized gain during Year 2, net of its tax effect.\n\n**($18,000).** This is the fall in fair value before tax: $412,000 - $430,000. OCI is asked net of tax.\n\n**($13,500).** This is the answer. The decline is $18,000, and its tax effect is $18,000 × 25% = $4,500, leaving a $13,500 loss.\n\n**$9,000.** This is the gain still held at year end, net of tax: ($412,000 - $400,000) × 75%. It is the balance in accumulated OCI, not the year's change.\n\n**$12,000.** This is the gain since purchase, before tax. It is neither the year's change nor net of tax.",
+      "text": "The answer is ($13,500). OCI for a period is the change in the unrealized gain or loss during that period, and it carries its own tax effect, so it is reported net of tax.\n\n**($18,000).** This is the right change in fair value, $412,000 - $430,000, but before tax. The decline shrinks the taxable temporary difference, so the deferred tax liability falls by $4,500 ($18,000 × 25%). That tax effect is recorded in OCI with the loss, which leaves a net loss of $13,500.\n\n**($13,500).** This is the answer. The fair value fell $18,000 during Year 2, and the $4,500 tax benefit is recorded in OCI: $18,000 - $4,500 = $13,500 of other comprehensive loss.\n\n**$9,000.** This is the unrealized gain still held at December 31, Year 2, net of tax: ($412,000 - $400,000) × 75%. That is the ending balance in accumulated other comprehensive income for the securities. OCI is the change during the year, not the cumulative gain since purchase.\n\n**$12,000.** This is the same cumulative gain since purchase, before tax. It makes two mistakes: it uses the balance rather than the change, and it leaves out the tax effect.\n\n| Date | Unrealized gain | Deferred tax liability | AOCI, net of tax |\n|---|---:|---:|---:|\n| December 31, Year 1 | $30,000 | $7,500 | $22,500 |\n| December 31, Year 2 | 12,000 | 3,000 | 9,000 |\n| Change (Year 2 OCI) | (18,000) | (4,500) | (13,500) |",
       "followups": [
         "What entry records the decrease in the deferred tax liability?",
         "How would a credit loss on these securities be reported?",
         "Does the interest Bear collects ever affect OCI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01033.mcq-concept.v2",
+      "id": "MCQ-FAR-01033.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An AFS debt security is carried at fair value. Each year's OCI is the **change** in its unrealized gain or loss, not the total since purchase. Credit losses would go to net income instead.\n\nBecause the gain is taxed only on sale, it creates a temporary difference. The deferred tax on each change is recorded in OCI too, so OCI is net of tax.\n\nHere the unrealized gain fell from $30,000 to $12,000. See [Recording an OCI Item](/far/financial-statement-presentation/comprehensive-income#recording-an-oci-item).",
+      "text": "The question tests how an OCI item is recorded, period by period, with its tax effect. An AFS debt security is carried at fair value, and its unrealized gain or loss sits in accumulated other comprehensive income (AOCI). Each year's OCI is the change in that unrealized amount, not the total since purchase.\n\nThe rule: AFS debt securities are remeasured to fair value at each balance sheet date, and the change, other than a credit loss, goes to OCI. Because the gain or loss is taxed only when the securities are sold, it creates a temporary difference, and the deferred tax on it is recorded in OCI too. Each OCI item is therefore reported net of its tax effect.\n\nFor Bear, the unrealized gain was $30,000 at the end of Year 1 ($430,000 - $400,000) and $12,000 at the end of Year 2 ($412,000 - $400,000). The $18,000 drop is the Year 2 loss before tax. The deferred tax liability falls from $7,500 to $3,000, a $4,500 benefit recorded in OCI:\n\n```journal\nDr. OCI (unrealized loss on AFS securities)[oci]   18,000\n    Cr. Fair value adjustment (AFS)[a]                 18,000\nDr. Deferred tax liability[l]                       4,500\n    Cr. OCI (tax effect)[oci]                          4,500\n```\n\nYear 2 OCI is a $13,500 loss, and AOCI for the securities falls from $22,500 to $9,000. See [Recording an OCI Item](/far/financial-statement-presentation/comprehensive-income#recording-an-oci-item).",
       "followups": [
         "What if the fair value had risen to $445,000?",
         "Why is the tax effect not in income tax expense?",
         "How does AOCI appear in Bear's balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01033.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01033.mcq-explain-choices": 2,
-    "MCQ-FAR-01033.mcq-concept": 2,
+    "MCQ-FAR-01033.mcq-explain-choices": 3,
+    "MCQ-FAR-01033.mcq-concept": 3,
     "MCQ-FAR-01033.mcq-steps": 1
   }
 }

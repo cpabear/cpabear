@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00121.mcq-concept.v2",
+      "id": "MCQ-BAR-00121.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Operation costing** mixes job order and process costing. It suits batches that use different materials but share standard operations.\n\n- **Materials** are traced to each batch, as in job order costing.\n- **Conversion costs** (direct labor and overhead) are figured per unit for each operation, as in process costing.\n\nA batch's cost is its own materials plus the conversion cost of each operation it goes through. Batch 42 takes on Cutting and Sewing costs only. Selling costs are never part of product cost.\n\nSee [Operation Costing](/bar/business-analysis-historical/activity-based-and-variable-costing#operation-costing).",
+      "text": "This question tests operation costing, the hybrid of job order and process costing built for batches that differ in their materials but go through the same standard operations.\n\n- **Like job order costing,** it traces direct materials to each batch, or work order, because materials differ from batch to batch.\n- **Like process costing,** it accumulates conversion costs (direct labor and overhead) by operation, computes one conversion cost per unit for each operation, and charges it to every unit that passes through.\n\nA batch's cost is its own materials plus the conversion cost of each operation it goes through.\n\n| | Batch 41 (200 tents) | Batch 42 (300 tents) |\n|---|---:|---:|\n| Materials | $9,000 | $12,000 |\n| Cutting at $8 | 1,600 | 2,400 |\n| Sewing at $20 | 4,000 | 6,000 |\n| Seam Sealing at $6 | 1,200 | Not used |\n| Total | $15,800 | $20,400 |\n| Per tent | $79.00 | $68.00 |\n\nBatch 42 costs $68.00 a tent. Process costing would average both batches at ($15,800 + $20,400) ÷ 500 = $72.40, hiding the differences in materials and operations. Job order costing would get the batch costs right but track labor and overhead batch by batch, more record keeping than identical operations need. See [Operation Costing](/bar/business-analysis-historical/activity-based-and-variable-costing#operation-costing).",
       "followups": [
         "What kinds of products suit operation costing?",
         "Are selling costs ever part of a batch's cost?",
         "How is each operation's conversion cost per unit found?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00121.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00121.mcq-explain-choices": 1,
-    "MCQ-BAR-00121.mcq-concept": 2,
+    "MCQ-BAR-00121.mcq-concept": 3,
     "MCQ-BAR-00121.mcq-steps": 1
   }
 }

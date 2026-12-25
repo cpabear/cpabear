@@ -3,32 +3,32 @@
   "hash": "2ecc5a10fb67",
   "answers": [
     {
-      "id": "MCQ-AUD-01451.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01451.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is monthly statements mailed to customers by someone outside receivables. A check taken before listing leaves no trace in Kodiak's records, only in the customer's.\n\n**Monthly statements mailed by someone outside receivables.** This is the answer. The customer's account still shows the $4,800 as unpaid, so the customer complains to someone independent.\n\n**Comparison of the remittance list with the validated deposit slip.** The check was never listed, so the list and the deposit agree.\n\n**Monthly bank reconciliation by someone independent.** Neither Kodiak's records nor the bank has the check, so they agree.\n\n**Comparison of the remittance list with the postings.** Nothing was listed or posted, so these also agree.",
+      "text": "The answer is monthly statements mailed to customers by someone outside receivables. A check taken before it is listed leaves no trace in Kodiak's own records, so only the customer's view of its account can bring it out.\n\n**Monthly statements mailed by someone outside receivables.** This is the answer. The customer paid $4,800, but its account still shows the amount as unpaid, because nothing reached receivables. When the statement arrives, the customer objects, and its question goes to someone independent who can find out what happened to the payment.\n\n**Comparison of the remittance list with the validated deposit slip.** This comparison catches a check that was listed and then failed to reach the bank. Here the check was never listed, so the list and the deposit agree. The mistake is assuming the comparison covers checks taken before the list is made.\n\n**Monthly bank reconciliation by someone independent.** A reconciliation finds differences between two records. The stolen check is in neither Kodiak's cash records nor the bank's statement, so they agree. An omission that both records share is invisible to it.\n\n**Comparison of the remittance list with the postings.** This comparison exposes payments posted to the wrong customer, and lapping. The pocketed check and its remittance advice were never listed or posted, so the list and the postings agree too.\n\n| Control | Starts from | Finds a check taken before listing? |\n|---|---|---|\n| List vs. deposit slip | Remittance list | No |\n| Bank reconciliation | Cash records and bank | No |\n| List vs. postings | Remittance list | No |\n| Independent customer statements | Customer's own records | Yes |",
       "followups": [
         "How does lapping work, and which control exposes it?",
         "Why must checks be deposited intact each day?",
         "Why should customer questions go outside receivables?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01451.mcq-concept.v2",
+      "id": "MCQ-AUD-01451.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each cash receipts control starts at a point in the flow and catches only problems after that point.\n\nComparing the remittance list with the deposit slip and the postings finds losses or errors **after** a check is listed. A bank reconciliation compares the books with the bank.\n\nA check and advice taken before listing are in none of these. Only the customer knows it paid. Statements mailed by someone outside receivables let the customer spot the unpaid invoice and raise it with someone independent.\n\nSee [Controls in the Cash Receipts Process](/aud/internal-control/controls-in-business-processes#controls-in-the-cash-receipts-process).",
+      "text": "The question tests how the cash receipts controls fit together, and where each one starts.\n\nThe idea: cash is the easiest asset to steal, so the process separates the people who handle payments from those who record them and reconcile the bank. Each control watches one point in the flow, and it can only catch problems that happen after its starting point.\n\nThe rule, in the classic design: someone with no access to the records opens the mail, lists each check on a remittance list, and endorses it for deposit only. The cashier deposits the checks intact. Receivables posts from the remittance advices. Someone independent compares the list with the deposit slip and the postings, and someone who neither handles cash nor posts receivables reconciles the bank. Statements go to customers from someone outside receivables, and customers' questions go to that person.\n\nApplied to Kodiak: the mailroom clerk took the check and its advice before listing them. From that point, the list, the deposit, the postings, and the bank all agree with one another, because none of them ever had the check. The only record that disagrees is the customer's: it paid $4,800, and its statement shows the invoice still open. Independent statements turn that disagreement into a question someone outside receivables must answer.\n\nSee [Controls in the Cash Receipts Process](/aud/internal-control/controls-in-business-processes#controls-in-the-cash-receipts-process).",
       "followups": [
         "What does a restrictive endorsement prevent?",
         "Who should reconcile the bank account?",
         "Would a lockbox have stopped this theft?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01451.mcq-explain-choices": 2,
-    "MCQ-AUD-01451.mcq-concept": 2
+    "MCQ-AUD-01451.mcq-explain-choices": 3,
+    "MCQ-AUD-01451.mcq-concept": 3
   }
 }

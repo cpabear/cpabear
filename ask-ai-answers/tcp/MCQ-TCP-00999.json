@@ -3,28 +3,28 @@
   "hash": "e28b214c6a71",
   "answers": [
     {
-      "id": "MCQ-TCP-00999.mcq-explain-choices.v4",
+      "id": "MCQ-TCP-00999.mcq-explain-choices.v5",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0. Without a §754 election, an adjustment is made only for a substantial built-in loss: inside basis exceeds FMV by more than $250,000, or the buyer would be allocated a loss over $250,000 on a sale at FMV.\n\n**($200,000).** This is Kodiak's entire built-in loss. An adjustment covers only the buyer's share, and none is required here.\n\n**($50,000).** This is the adjustment if one applied: $175,000 - $225,000 of inside basis. But neither trigger is met.\n\n**$0.** This is the answer. The $200,000 built-in loss and Pat's $50,000 share are both under $250,000.\n\n**$50,000.** The direction is wrong: Pat paid less than the share of inside basis.",
+      "text": "The answer is $0. Without a §754 election, a §743(b) adjustment is made only when the partnership has a substantial built-in loss: its inside basis exceeds the FMV of its property by more than $250,000, or the buyer would be allocated a loss of more than $250,000 if the property were sold at FMV. Kodiak's built-in loss is $200,000, and Pat's share of it is $50,000, so there is no adjustment.\n\n**($200,000).** This is Kodiak's entire built-in loss, $900,000 - $700,000. Even when an adjustment is required, it covers only the buyer's share: the buyer's outside basis less the buyer's share of inside basis. And here none is required.\n\n**($50,000).** This is the adjustment Pat would have if one applied: his $175,000 outside basis less his 25% share of inside basis, $225,000. The computation is right, but the trigger is missing. With no election, the adjustment is mandatory only for a substantial built-in loss.\n\n**$0.** This is the answer. No §754 election is in effect, and neither Kodiak's $200,000 built-in loss nor Pat's $50,000 share of it is more than $250,000, so the loss is not substantial. Pat's share of inside basis stays at $225,000, $50,000 more than he paid.\n\n**$50,000.** This takes the difference in the wrong direction. Pat paid less than his share of inside basis, so any adjustment would be a decrease, not an increase. In any case, no adjustment is made here.\n\nThe result is that Pat shares in $50,000 of loss that arose before he bought in. The mandatory rule exists to stop that, but only when the built-in loss is large. Kodiak could make a §754 election to adjust Pat's basis, but the election would then apply to every later transfer and distribution as well, until the IRS consents to revoke it.",
       "followups": [
         "What if Kodiak's built-in loss were $300,000?",
         "How long does a §754 election stay in effect?",
         "What is a substantial basis reduction on a distribution?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00999.mcq-concept.v4",
+      "id": "MCQ-TCP-00999.mcq-concept.v5",
       "preset": "mcq-concept",
-      "text": "A buyer's outside basis reflects the price, but inside basis does not change. A §743(b) adjustment fixes the buyer's share of inside basis: outside basis minus that share, for the buyer only.\n\nIt applies if a **§754 election** is in effect. The election then covers every later transfer and distribution until the IRS consents to revoke it.\n\nWithout one, it is **mandatory** only for a **substantial built-in loss**: inside basis exceeds FMV by more than $250,000, or the buyer would be allocated a loss over $250,000 on a sale at FMV.\n\nKodiak's $200,000 loss and Pat's share miss both, so Pat keeps the higher inside basis. See [Optional Basis Adjustment (§754)](/tcp/entity-tax-compliance/partnerships#optional-basis-adjustment-754).",
+      "text": "The question tests when a partnership adjusts inside basis for a buyer of an interest. The idea: a buyer's outside basis reflects the price paid, but the partnership's inside basis does not change when an interest changes hands. When the two differ, the buyer can be taxed on gain he paid for, or allowed a loss he did not suffer. A §743(b) adjustment fixes the buyer's share of inside basis.\n\nThe rule:\n\n- The adjustment applies if a **§754 election** is in effect. Once made, the election covers every later transfer and distribution until the IRS consents to revoke it.\n- Without an election, the adjustment is **mandatory** only when the partnership has a **substantial built-in loss** at the time of the transfer: inside basis exceeds the FMV of its property by more than $250,000, or the buyer would be allocated a loss of more than $250,000 if the property were sold at FMV.\n- The adjustment is the buyer's outside basis minus the buyer's share of inside basis, and it is for the buyer only.\n\nKodiak has no election. Its inside basis exceeds FMV by $900,000 - $700,000 = $200,000, and Pat's 25% share of that loss is $50,000. Neither is more than $250,000, so the mandatory rule does not apply, and Pat's adjustment is $0. He keeps a share of inside basis of 25% × $900,000 = $225,000 against a $175,000 outside basis.\n\nSee [Optional Basis Adjustment (§754)](/tcp/entity-tax-compliance/partnerships#optional-basis-adjustment-754).",
       "followups": [
         "How would an adjustment be allocated among Kodiak's assets?",
         "Can Kodiak revoke a §754 election once it is made?",
         "Does the election affect Sam's loss on the sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00999.mcq-steps.v3",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00999.mcq-explain-choices": 4,
-    "MCQ-TCP-00999.mcq-concept": 4,
+    "MCQ-TCP-00999.mcq-explain-choices": 5,
+    "MCQ-TCP-00999.mcq-concept": 5,
     "MCQ-TCP-00999.mcq-steps": 3
   }
 }

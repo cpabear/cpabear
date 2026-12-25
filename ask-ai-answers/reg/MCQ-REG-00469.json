@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00469.mcq-concept.v2",
+      "id": "MCQ-REG-00469.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The SALT cap ($40,400 for 2026, phasing down above $505,000 of MAGI) limits only the Schedule A deduction. Taxes of a business or rental activity are its expenses, with no cap.\n\nSo Paula's home and income taxes, $28,000 + $15,000 = $43,000, are capped at $40,400. Her $6,000 rental property tax goes on Schedule E in full. That makes $46,400. See [The SALT Cap](/reg/taxation-of-individuals/adjustments-and-deductions#the-salt-cap).",
+      "text": "This question tests the reach of the SALT cap: it limits personal itemized deductions only.\n\nThe cap ($40,400 for 2026, phasing down above $505,000 of MAGI) applies to the combined deduction for state and local income (or sales), real property, and personal property taxes claimed on Schedule A. Taxes paid in a trade or business or a rental activity are different. They are expenses of that activity, deducted on Schedule C, E, or F, with no cap.\n\nThe same kind of tax can land on either side, depending on the property it is paid on:\n\n| Tax | Amount | Where deducted | Cap |\n|---|---:|---|---|\n| State income tax | $28,000 | Schedule A | Shares the $40,400 cap |\n| Real property tax on her home | 15,000 | Schedule A | Shares the $40,400 cap |\n| Real property tax on the rental house | 6,000 | Schedule E | No cap |\n\nThe Schedule A taxes total $43,000, more than the cap, and Paula's $200,000 of MAGI is below the phase-down threshold, so $40,400 is allowed. The rental tax adds $6,000 on Schedule E, for $46,400 in all. A pass-through entity tax works on the same principle: the entity deducts the tax in computing its income, so it never reaches the owners' Schedule A cap. See [The SALT Cap](/reg/taxation-of-individuals/adjustments-and-deductions#the-salt-cap).",
       "followups": [
         "What is the SALT cap for 2027?",
         "Which entities can elect a pass-through entity tax?",
         "Are business property taxes on Schedule C capped?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00469.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00469.mcq-explain-choices": 1,
-    "MCQ-REG-00469.mcq-concept": 2,
+    "MCQ-REG-00469.mcq-concept": 3,
     "MCQ-REG-00469.mcq-steps": 1
   }
 }

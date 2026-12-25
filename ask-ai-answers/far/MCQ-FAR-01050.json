@@ -3,16 +3,16 @@
   "hash": "2c45e126478b",
   "answers": [
     {
-      "id": "MCQ-FAR-01050.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01050.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Paying cash to a supplier on account.\" Bear's current ratio is $450,000 ÷ $300,000 = 1.50. Above 1.0, an equal decrease in current assets and liabilities raises it, and an equal increase lowers it.\n\n**Buying inventory on credit.** Inventory and accounts payable both rise by $30,000, to $480,000 of current assets and $330,000 of liabilities. The ratio falls to about 1.45.\n\n**Collecting cash on account.** Cash rises and receivables fall by the same amount, so current assets do not change. The ratio stays 1.50.\n\n**Declaring a cash dividend.** This creates a $30,000 liability and leaves assets alone. The ratio falls to about 1.36 ($450,000 over $330,000).\n\n**Paying a supplier.** This is the answer. Cash and accounts payable both fall by $30,000. The new totals are $420,000 and $270,000, so the ratio rises to about 1.56.",
+      "text": "The answer is \"Paying cash to a supplier on account.\" When the current ratio is above 1.0, an equal decrease in current assets and current liabilities raises it, and an equal increase lowers it. Bear's ratio starts at $450,000 ÷ $300,000 = 1.50.\n\n**Buying inventory on credit.** Inventory and accounts payable both rise by $30,000, giving $480,000 ÷ $330,000, about 1.45. Adding the same amount to both terms pulls a ratio above 1.0 down toward 1.0. Working capital stays at $150,000.\n\n**Collecting cash on account.** Cash rises and receivables fall by $30,000, so total current assets do not change, and neither do current liabilities. The ratio stays at 1.50.\n\n**Declaring a cash dividend.** The declaration creates a $30,000 current liability, dividends payable, while current assets stay at $450,000: $450,000 ÷ $330,000, about 1.36. Both the ratio and working capital fall on the declaration date, before any cash is paid.\n\n**Paying a supplier.** This is the answer. Cash and accounts payable both fall by $30,000, giving $420,000 ÷ $270,000, about 1.56. Working capital is unchanged at $150,000, but the ratio rises because the same $30,000 is a larger share of the smaller number.\n\n| Transaction | Current ratio | Working capital |\n|---|---|---|\n| Buy inventory on credit | Decreases | No effect |\n| Collect a receivable | No effect | No effect |\n| Declare a cash dividend | Decreases | Decreases |\n| Pay a supplier | Increases | No effect |\n\nThe total assets of $1,600,000 play no part.",
       "followups": [
         "What if Bear's current ratio were below 1.0?",
         "How does reclassifying long-term debt as current affect working capital?",
         "Would borrowing on a 90-day note change the ratio?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01050.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01050.mcq-explain-choices": 2,
+    "MCQ-FAR-01050.mcq-explain-choices": 3,
     "MCQ-FAR-01050.mcq-concept": 1,
     "MCQ-FAR-01050.mcq-remember": 1
   }

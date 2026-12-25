@@ -3,33 +3,33 @@
   "hash": "f894e71e6a7e",
   "answers": [
     {
-      "id": "MCQ-ISC-00216.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00216.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an update anomaly; third normal form. The number was changed on only some rows, and it depends on CustomerID, a non-key field.\n\n**An update anomaly; third normal form.** This is the answer. Name and phone describe the customer, so they reach OrderID only through CustomerID. A Customers table would store each number once.\n\n**An update anomaly; second normal form.** The anomaly is right. But 2NF concerns part of a multi-field key, and OrderID is one field.\n\n**An update anomaly; first normal form.** The anomaly is right. But every field holds one value, so the table passes 1NF.\n\n**An insert anomaly; third normal form.** The form is right. But an insert anomaly means a fact cannot be recorded until an unrelated one exists. This number was recorded, then changed in only some places.",
+      "text": "The answer is an update anomaly; third normal form. The customer's telephone number is stored on many rows and was changed on only some, which is an update anomaly, and it depends on CustomerID, a non-key field, which is a transitive dependency that third normal form forbids.\n\n**An update anomaly; third normal form.** This is the answer. The number now has two values, the new one on 3 orders and the old one on 40. CustomerName and CustomerPhone describe the customer, not the order, so they depend on OrderID only through CustomerID. Moving them to a Customers table keyed by CustomerID stores each number once, so one change updates it everywhere.\n\n**An update anomaly; second normal form.** The first half is right. But second normal form concerns fields that depend on part of a composite key, and OrderID is a single field, so the table is in 2NF as soon as it is in 1NF.\n\n**An update anomaly; first normal form.** The first half is right again. But every field holds one value and there is no repeating group, so the table is in 1NF. Repetition down the rows is a question for the higher forms.\n\n**An insert anomaly; third normal form.** The second half is right. But an insert anomaly is a fact that cannot be recorded until an unrelated one exists, such as a new customer with no orders. Here the fact was recorded and then changed in only some places.\n\nThis is the problem of Polar Inc.'s two credit limits in Bear Co.'s old spreadsheet: one fact, many copies, and a change that reached only some of them.",
       "followups": [
         "What tables does the Orders design need after the fix?",
         "How would an insert anomaly show up in this table?",
         "Which query would find customers with two phone numbers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00216.mcq-concept.v2",
+      "id": "MCQ-ISC-00216.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Storing one fact on many rows invites anomalies. An **update anomaly** happens when the fact changes and not every copy is changed, so the table gives two answers.\n\nThe flaw behind it here is a **transitive dependency**. OrderID determines CustomerID, and CustomerID determines the phone number. Third normal form forbids a non-key field depending on another non-key field.\n\nSo the dependency puts the number on every order, and a partial change leaves copies that disagree. The fix is a Customers table, with CustomerID kept in Orders as a foreign key. See [Third Normal Form](/isc/data-management/normalization-and-database-review#third-normal-form).",
+      "text": "This question combines two ideas from the chapter: the anomaly that redundant data causes, and the normal form that names the design flaw behind it.\n\n**The anomaly.** Storing one fact on many rows invites update, insert, and delete anomalies. An update anomaly is the one that occurs when the fact changes: it must be changed on every row, and if it is not, the table gives two answers. Kodiak's clerk updated 3 orders and left 40, so the customer now has two numbers.\n\n**The normal form.** To find the flaw, work up the forms:\n\n1. **1NF:** every field holds one value, and there is no repeating group. Passes.\n2. **2NF:** a partial dependency needs a composite key, and OrderID is a single field. Passes.\n3. **3NF:** CustomerName and CustomerPhone depend on CustomerID, a non-key field, rather than on OrderID. OrderID determines CustomerID, and CustomerID determines the phone number: a transitive dependency. Fails.\n\nThe two halves are cause and effect. The transitive dependency is why the number sits on 43 rows, and the 43 copies are why a partial change leaves the table inconsistent. The fix removes the cause: move CustomerName and CustomerPhone to a Customers table keyed by CustomerID, and keep CustomerID in Orders as a foreign key. Each number is then stored once, and one change updates it everywhere.\n\nSo the answer is an update anomaly; third normal form. See [Third Normal Form](/isc/data-management/normalization-and-database-review#third-normal-form).",
       "followups": [
         "Why does CustomerID stay in Orders after the fix?",
         "What would a delete anomaly look like in Orders?",
         "Can a single-field key ever break second normal form?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00216.mcq-explain-choices": 2,
-    "MCQ-ISC-00216.mcq-concept": 2,
+    "MCQ-ISC-00216.mcq-explain-choices": 3,
+    "MCQ-ISC-00216.mcq-concept": 3,
     "MCQ-ISC-00216.mcq-remember": 1
   }
 }

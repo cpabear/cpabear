@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00502.mcq-concept.v2",
+      "id": "MCQ-AUD-00502.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **dual-purpose test** uses one sample for both a test of controls and a substantive test of details. The sample must be big enough for both, and the results are evaluated separately.\n\nA missing approval is a **control deviation**. A wrong price is a **monetary misstatement**. One can happen without the other.\n\nSo the deviation rate counts only the four invoices lacking approval. The two pricing errors go to the evaluation of misstatements.\n\nSee [Dual-Purpose Tests](/aud/audit-evidence-and-procedures/tests-of-controls#dual-purpose-tests).",
+      "text": "This question tests how the results of a dual-purpose test are evaluated.\n\nA **dual-purpose test** uses one sample of transactions for two tests at once: a test of controls and a substantive test of details. At Panda, each of the 50 invoices is inspected for credit approval before shipment (the control) and agreed to the shipping document and customer order (the details). It saves work, but two rules apply:\n\n1. The sample must be large enough for both objectives.\n2. The results are evaluated separately. A missing approval is a control deviation; a wrong price is a monetary misstatement. One can occur without the other, and they have different consequences.\n\nSorting Panda's exceptions shows the separation:\n\n| Invoices | Control test | Test of details |\n|---|---|---|\n| 3 without approval, priced correctly | Deviation | No misstatement |\n| 1 without approval, mispriced | Deviation | Misstatement |\n| 1 approved, mispriced | No deviation | Misstatement |\n| Totals | 4 deviations | 2 misstatements |\n\nThe deviation rate is 4 ÷ 50 = 8%, which the auditor compares with the tolerable rate. The two pricing errors go to the evaluation of misstatements. And if the control test shows too many deviations, the auditor also reconsiders whether the planned substantive testing is still enough. See [Dual-Purpose Tests](/aud/audit-evidence-and-procedures/tests-of-controls#dual-purpose-tests).",
       "followups": [
         "Can a control work while the amount is still wrong?",
         "Why not use two separate samples instead?",
         "What might explain the four missing approvals?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00502.mcq-steps.v2",
+      "id": "MCQ-AUD-00502.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Identify the control.** It is credit approval before shipment.\n2. **Count its deviations.** Four invoices lack evidence of approval.\n3. **Set aside pricing errors.** They are misstatements. One is among the four deviations and the other invoice was approved, so neither adds one.\n4. **Compute the rate.** 4 ÷ 50 = **8%**.\n\nThe auditor then compares 8% with the tolerable rate.",
+      "text": "1. **Name the two tests.** The control test asks whether a supervisor approved credit before shipment. The test of details asks whether the invoice amount agrees to the shipping document and customer order.\n2. **Find the control deviations.** Four invoices lack evidence of credit approval. Each is a deviation.\n3. **Set aside the pricing errors.** Two invoices were billed at the wrong price. Those are misstatements for the test of details. One of them is already among the four deviations, and the other was approved, so neither adds a deviation.\n4. **Compute the rate.** 4 ÷ 50 = 8%.\n5. **Know what comes next.** The auditor compares 8% with the tolerable rate for the control and evaluates the two pricing errors separately as misstatements.\n\nThe sample deviation rate is 8%.\n\nOn the exam, sort every exception in a dual-purpose question by asking one thing: was the control skipped, or was the amount wrong? Only the first counts toward the deviation rate.",
       "followups": [
         "What if two more invoices lacked approval but were priced correctly?",
         "Does the approved but mispriced invoice reflect on the control?",
         "What if the sample had been 40 invoices instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00502.mcq-explain-choices": 1,
-    "MCQ-AUD-00502.mcq-concept": 2,
-    "MCQ-AUD-00502.mcq-steps": 2
+    "MCQ-AUD-00502.mcq-concept": 3,
+    "MCQ-AUD-00502.mcq-steps": 3
   }
 }

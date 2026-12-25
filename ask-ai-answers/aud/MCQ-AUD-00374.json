@@ -3,33 +3,33 @@
   "hash": "0225e741ce03",
   "answers": [
     {
-      "id": "MCQ-AUD-00374.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00374.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that procedures beyond inquiry are needed and a walkthrough usually suffices. AU-C 315 requires evaluating design and implementation of identified controls.\n\n**A walkthrough of each significant process is required in every audit.** AU-C 315 does not require one. It is just the usual way to go beyond inquiry.\n\n**No work is required on them, because the auditor plans no reliance.** No reliance removes operating effectiveness testing, not design and implementation work.\n\n**Inquiry of the people who perform them is enough to show implementation.** Inquiry alone never establishes implementation. The auditor must corroborate it by observing, inspecting, or reperforming.\n\n**Procedures beyond inquiry are needed; a walkthrough usually suffices.** This is the answer. A walkthrough combines inquiry with observation, inspection, or reperformance.",
+      "text": "The answer is that procedures beyond inquiry are needed and a walkthrough usually suffices. Under AU-C 315, the auditor evaluates the design of each identified control and determines whether it has been implemented by performing procedures in addition to inquiry, and a walkthrough that goes beyond inquiry ordinarily is sufficient for both.\n\n**A walkthrough of each significant process is required in every audit.** AU-C 315 does not require a walkthrough. It is the usual way to go beyond inquiry, but other procedures, such as inspecting evidence that a control was performed, can serve.\n\n**No work is required on them, because the auditor plans no reliance.** Planning no reliance removes tests of operating effectiveness, not the evaluation of design and implementation. That evaluation is required in every audit, even a fully substantive one, because it informs the risk assessment.\n\n**Inquiry of the people who perform them is enough to show implementation.** Inquiry alone never establishes that a control is implemented, under AICPA or PCAOB standards. The auditor must corroborate what it hears with observation, inspection of relevant documentation, or reperformance.\n\n**Procedures beyond inquiry are needed; a walkthrough usually suffices.** This is the answer. Panda's auditor has already identified the controls in the revenue process that address risks at the assertion level. For each, it must evaluate the design and determine implementation with more than inquiry, whatever its plans for reliance, and a walkthrough that goes beyond inquiry will ordinarily do both.",
       "followups": [
         "What does \"implemented\" mean, compared with \"placed in operation\"?",
         "Which controls does AU-C 315 have the auditor identify?",
         "Can a walkthrough ever test operating effectiveness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00374.mcq-concept.v2",
+      "id": "MCQ-AUD-00374.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "There are two kinds of work on controls. **Design and implementation** asks whether a control could prevent or detect a misstatement and is actually in use. It is part of risk assessment. **Operating effectiveness** asks whether it worked all period, and is tested only when the auditor plans to rely or substantive procedures alone are not enough.\n\nAU-C 315 requires the first for identified controls in every audit, using more than inquiry. A walkthrough is not mandatory but ordinarily suffices. See [What the Standards Require](/aud/internal-control/business-processes-and-walkthroughs#what-the-standards-require).",
+      "text": "This question tests what AU-C 315 requires for identified controls in an audit that will not rely on them.\n\nTwo kinds of work on controls are easy to blur:\n\n- **Design and implementation:** is the control designed to prevent or detect the misstatement, and is the entity actually using it? This is part of risk assessment.\n- **Operating effectiveness:** did the control work throughout the period? This is tested only when the auditor plans to rely on the control or substantive procedures alone are not enough.\n\nAU-C 315 requires the first in every audit. For each control it identifies, the auditor evaluates whether the control is designed effectively and determines whether it has been implemented, by performing procedures in addition to inquiry. The reason is that what the auditor learns informs its risk assessment and the design of its further procedures, even when no control will be relied on.\n\nHow to get there is up to the auditor. A walkthrough is not required, but walkthrough procedures usually combine inquiry with observation, inspection of documentation, and reperformance, so a walkthrough that goes beyond inquiry ordinarily is sufficient for both design and implementation.\n\nPanda's fully substantive plan removes tests of operating effectiveness. It does not remove the design and implementation work on the identified controls. See [What the Standards Require](/aud/internal-control/business-processes-and-walkthroughs#what-the-standards-require).",
       "followups": [
         "What procedures besides a walkthrough could show implementation?",
         "Does AS 2110 have the same requirement for issuers?",
         "Are controls over journal entries always identified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00374.mcq-explain-choices": 2,
-    "MCQ-AUD-00374.mcq-concept": 2,
+    "MCQ-AUD-00374.mcq-explain-choices": 3,
+    "MCQ-AUD-00374.mcq-concept": 3,
     "MCQ-AUD-00374.mcq-remember": 1
   }
 }

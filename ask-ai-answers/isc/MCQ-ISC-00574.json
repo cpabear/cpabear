@@ -3,33 +3,33 @@
   "hash": "5da612e2e35b",
   "answers": [
     {
-      "id": "MCQ-ISC-00574.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00574.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is A nurse's misdirected email reaches a billing clerk, who reports and deletes it. The information stayed inside the clinic among authorized people and went no further.\n\n**A thief steals a laptop with 50 patients' unencrypted records.** No exception covers this. A breach is presumed unless a risk assessment shows a low probability of compromise.\n\n**A misdirected email reaches a billing clerk, who reports and deletes it.** This is the answer. It fits the exception for inadvertent disclosure between authorized persons with no further improper use.\n\n**A receptionist browses a famous patient's chart out of curiosity.** Looking with no work reason is deliberate and outside her authority, so no exception applies.\n\n**A letter mailed to an old address is opened and kept by the new resident.** The resident could retain the information, so no exception applies.",
+      "text": "The answer is the nurse's misdirected email that reaches a billing clerk, who reports and deletes it. It stays inside Polar Clinic, between people authorized to see protected health information, and goes no further, so it fits HIPAA's exceptions.\n\n**A thief steals a laptop with 50 patients' unencrypted records.** Theft is an acquisition the Privacy Rule does not permit, and none of the three exceptions covers an outsider taking unencrypted data. It is presumed to be a breach unless Polar's risk assessment shows a low probability that the information was compromised.\n\n**A misdirected email reaches a billing clerk, who reports and deletes it.** This is the answer. Two exceptions fit. The clerk, a workforce member, acquired the information unintentionally, in good faith and within the scope of her job, and used it no further. And the nurse's slip was an inadvertent disclosure from one person authorized to access protected health information to another at the same covered entity, with no further improper use or disclosure.\n\n**A receptionist browses a famous patient's chart out of curiosity.** Looking up a record with no work reason is deliberate, not unintentional, and it falls outside the scope of her authority. Being a workforce member does not help when the access itself is improper, so no exception applies.\n\n**A letter mailed to an old address is opened and kept by the new resident.** The third exception covers a disclosure to an unauthorized person who could not reasonably have retained the information, such as a patient handed the wrong papers and stopped before reading them. The new resident read the letter and kept it, so the exception does not apply.",
       "followups": [
         "How does Polar show a low probability of compromise?",
         "Who must Polar notify if the laptop theft is a breach?",
         "Would encryption have changed the laptop theft's outcome?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00574.mcq-concept.v2",
+      "id": "MCQ-ISC-00574.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "HIPAA defines a breach as acquisition, access, use, or disclosure of protected health information that the Privacy Rule does not permit and that compromises its security or privacy. Three exceptions apply:\n\n1. An unintentional acquisition, access, or use by a workforce member in good faith within their authority, with no further improper use or disclosure.\n2. An inadvertent disclosure between authorized persons at the same covered entity or business associate, with no further improper use or disclosure.\n3. A disclosure where the unauthorized recipient could not reasonably have retained it.\n\nOnly the misdirected email fits.\n\nSee [Incidents and Breaches](/isc/confidentiality-privacy-and-incident-response/incident-response#incidents-and-breaches).",
+      "text": "This question tests HIPAA's definition of a breach and its three narrow exceptions.\n\nHIPAA defines a breach as the acquisition, access, use, or disclosure of protected health information in a manner the Privacy Rule does not permit, which compromises the information's security or privacy. It then carves out three cases that are not breaches:\n\n1. An unintentional acquisition, access, or use by a workforce member acting in good faith and within the scope of authority, if the information is not further used or disclosed improperly.\n2. An inadvertent disclosure from one person authorized to access protected health information to another at the same covered entity or business associate, if the information is not further used or disclosed improperly.\n3. A disclosure to an unauthorized person who could not reasonably have retained the information.\n\nThe exceptions share an idea: the information either stayed among people already trusted with it, acting in good faith, or never really reached anyone outside.\n\nPolar's misdirected email fits the first two. The billing clerk received it by mistake, acted in good faith within her job, and reported and deleted it; and the disclosure went from one authorized person to another inside Polar. The other three fit none. The thief is an outsider who kept the laptop. The receptionist acted deliberately and outside her authority. The new resident read and kept the letter, so the \"could not retain\" exception fails. Each of those is presumed to be a breach unless a risk assessment shows a low probability of compromise. See [Incidents and Breaches](/isc/confidentiality-privacy-and-incident-response/incident-response#incidents-and-breaches).",
       "followups": [
         "What does the chapter's discharge papers example show?",
         "When does the HIPAA notification clock start running?",
         "Is the receptionist's lookup discovered when she does it?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00574.mcq-explain-choices": 2,
-    "MCQ-ISC-00574.mcq-concept": 2,
+    "MCQ-ISC-00574.mcq-explain-choices": 3,
+    "MCQ-ISC-00574.mcq-concept": 3,
     "MCQ-ISC-00574.mcq-remember": 1
   }
 }

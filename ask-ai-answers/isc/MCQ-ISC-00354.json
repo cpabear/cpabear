@@ -3,33 +3,33 @@
   "hash": "390811d053f9",
   "answers": [
     {
-      "id": "MCQ-ISC-00354.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00354.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is storage limitation. Personal data may be kept in identifiable form only as long as its purpose needs.\n\n**Accuracy.** This requires keeping data correct and current. Nothing suggests the records are wrong.\n\n**Data minimization.** This limits how much is collected. The data was suited to filling orders; the problem is keeping it.\n\n**Purpose limitation.** This bars incompatible new uses. Sun Bear is not using the records for anything new.\n\n**Storage limitation.** This is the answer. The accounts closed five years ago, and nothing requires keeping the records, so they should have been deleted or anonymized. Encryption does not cure keeping data too long.",
+      "text": "The answer is storage limitation. Sun Bear keeps identifiable records long after the purpose for collecting them ended, and storage limitation allows personal data to be kept in identifiable form only as long as the purpose needs.\n\n**Accuracy.** Accuracy requires keeping data correct and up to date, and correcting or erasing inaccurate data without delay. Nothing suggests the old records are wrong. The problem is that they still exist at all.\n\n**Data minimization.** Data minimization limits how much data is collected and processed: only what is adequate, relevant, and limited to what the purpose needs. Sun Bear collected names, email addresses, and purchase histories to fill orders, which fits that purpose. The issue is not how much it collected but how long it kept it.\n\n**Purpose limitation.** Purpose limitation forbids using data in ways incompatible with the purpose it was collected for. Sun Bear is not using the old records for marketing or anything new; it is simply keeping them.\n\n**Storage limitation.** This is the answer. The purpose, filling orders, ended when the customers closed their accounts five years ago. Sun Bear has no further use for the records and no law requires it to keep them, so it should have deleted or anonymized them.\n\nThe encryption is there to distract. Encryption serves the integrity and confidentiality principle, but protecting data well does not cure keeping it too long.",
       "followups": [
         "What if Irish tax law required keeping the invoices?",
         "Would removing the names solve the problem?",
         "Which principle does encrypting the records satisfy?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00354.mcq-concept.v2",
+      "id": "MCQ-ISC-00354.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each Article 5 principle answers a different question:\n\n| Principle | The question it asks |\n|---|---|\n| Lawfulness, fairness, and transparency | Is the processing lawful, fair, and open with the data subject? |\n| Purpose limitation | Is the data used only for specified, explicit, legitimate purposes, and not in incompatible ways? |\n| Data minimization | Is the data collected adequate, relevant, and limited to what the purpose needs? |\n| Accuracy | Is the data accurate and up to date? |\n| Storage limitation | Is the data kept in identifiable form no longer than the purpose needs? |\n| Integrity and confidentiality | Is the data protected with appropriate security? |\n\nAccountability (Article 5(2)) adds that the controller must be able to show compliance.\n\nSun Bear collected only what orders needed, puts it to no new use, and encrypts it. What fails is time: the purpose ended five years ago, yet named records remain. That is storage limitation.\n\nSee [Principles of Processing](/isc/regulations-standards-and-frameworks/#principles-of-processing).",
+      "text": "This question tests the six principles of processing in Article 5(1) of the GDPR, and how to tell apart the ones that sound alike.\n\nEach principle answers a different question about personal data:\n\n| Principle | The question it asks |\n|---|---|\n| Lawfulness, fairness, and transparency | Is the processing lawful, fair, and open with the data subject? |\n| Purpose limitation | Is the data used only for specified, explicit, legitimate purposes, and not in incompatible ways? |\n| Data minimization | Is the data collected adequate, relevant, and limited to what the purpose needs? |\n| Accuracy | Is the data accurate and up to date? |\n| Storage limitation | Is the data kept in identifiable form no longer than the purpose needs? |\n| Integrity and confidentiality | Is the data protected with appropriate security? |\n\nArticle 5(2) adds accountability: the controller must comply and be able to show it.\n\nSun Bear's practice passes most of these. It collected only what it needed to fill orders (minimization), it is not using the old records for anything new (purpose limitation), nothing says they are wrong (accuracy), and they are encrypted (integrity and confidentiality). What fails is time. The purpose ended five years ago when the accounts closed, yet the records are still kept with names attached, and no law requires keeping them.\n\nSo the principle most directly violated is storage limitation. See [Principles of Processing](/isc/regulations-standards-and-frameworks/#principles-of-processing).",
       "followups": [
         "Why does the blueprint count six principles, not seven?",
         "Is pseudonymized data still covered by storage limitation?",
         "What does accountability require of a controller?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00354.mcq-explain-choices": 2,
-    "MCQ-ISC-00354.mcq-concept": 2,
+    "MCQ-ISC-00354.mcq-explain-choices": 3,
+    "MCQ-ISC-00354.mcq-concept": 3,
     "MCQ-ISC-00354.mcq-remember": 1
   }
 }

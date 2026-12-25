@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01183.mcq-concept.v2",
+      "id": "MCQ-BAR-01183.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "GASB 33 calls a sales tax **derived tax revenue**, because it falls on a sale between others. On the accrual basis, the government records revenue when the sale occurs, net of estimated refunds, whenever the tax is remitted. Cash received before the sale is a liability.\n\nModified accrual adds an availability test. So the general fund would defer the April remittance and report $2,650,000.\n\nSee [Derived Tax Revenue: Sales Tax](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#derived-tax-revenue-sales-tax).",
+      "text": "This question tests when derived tax revenue is recognized on the accrual basis.\n\nA sales tax is levied on an exchange between other parties, a retailer and its customer, so GASB 33 calls it a **derived tax revenue**. The event that creates the revenue is the sale itself. On the accrual basis, the government recognizes revenue when the underlying exchange occurs, net of estimated refunds, regardless of when the tax is remitted. Cash received before the sale is a liability.\n\nModified accrual adds the availability test, which is why the two views differ:\n\n| Item | Government-wide | General fund |\n|---|---|---|\n| Remitted during Year 2, $2,400,000 | Revenue | Revenue |\n| December sales remitted January 20, $250,000 | Revenue | Revenue (within 60 days) |\n| Fourth-quarter sales remitted April 30, $80,000 | Revenue | Deferred inflow (unavailable revenue) |\n| Payment for January, Year 3, sales, $30,000 | Liability | Liability |\n\nGovernment-wide, Bear City accrues the tax on Year 2 sales that retailers have not yet remitted:\n\n```journal\nDec 31, Year 2\nDr. Sales Tax Receivable[a] 330,000\nCr. Sales Tax Revenue[r] 330,000\n```\n\nSo government-wide revenue is $2,400,000 + $250,000 + $80,000 = $2,730,000, while the general fund reports $2,650,000. See [Derived Tax Revenue: Sales Tax](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#derived-tax-revenue-sales-tax).",
       "followups": [
         "What is the general fund's year-end entry for the $80,000?",
         "Why is early sales tax a liability, not a deferred inflow?",
         "How would a state's shared sales tax differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01183.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01183.mcq-explain-choices": 1,
-    "MCQ-BAR-01183.mcq-concept": 2,
+    "MCQ-BAR-01183.mcq-concept": 3,
     "MCQ-BAR-01183.mcq-steps": 1
   }
 }

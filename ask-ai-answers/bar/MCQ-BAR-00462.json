@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00462.mcq-concept.v2",
+      "id": "MCQ-BAR-00462.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A private company amortizes goodwill straight-line over 10 years, or less if it shows a shorter life is more appropriate. When events warrant, it may revise the remaining life, shorter or longer.\n\nThe limit: the total amortization period for goodwill from one business combination cannot exceed 10 years. A revision is a change in estimate, so past amortization stays.\n\nPolar expects 10 more years, but 2 are already used, so only 8 are allowed. See [Revising the Amortization Period](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#revising-the-amortization-period).",
+      "text": "This question tests how a private company that amortizes goodwill revises its amortization period.\n\nUnder the private company alternative, goodwill is amortized straight-line over 10 years, or less if the company shows that a shorter life is more appropriate. That choice is not locked in. When events and changes in circumstances warrant, the company may revise the remaining life, shorter or longer, within one limit: the cumulative amortization period for the goodwill from any one business combination can never exceed 10 years.\n\nA revision is a change in estimate, so it is prospective. Past amortization stays as recorded, and the carrying amount on the revision date is amortized straight-line over the revised remaining life.\n\n| | Amount |\n|---|---:|\n| Goodwill recognized January 1, Year 1 | $1,000,000 |\n| Amortization for Years 1 and 2, at $125,000 a year | (250,000) |\n| Carrying amount, January 1, Year 3 | $750,000 |\n| Remaining life: 10 estimated, but at most 10 - 2 = 8 | 8 years |\n| Year 3 amortization | $93,750 |\n\nPolar estimates 10 more years, but 2 years used plus 10 more would make 12, so 8 is the most it can use: $750,000 ÷ 8 = $93,750. See [Revising the Amortization Period](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#revising-the-amortization-period).",
       "followups": [
         "What if Polar had wanted only 5 more years?",
         "What entry records Year 3 amortization?",
         "Could Polar have chosen a 12-year life at the start?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00462.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00462.mcq-explain-choices": 1,
-    "MCQ-BAR-00462.mcq-concept": 2,
+    "MCQ-BAR-00462.mcq-concept": 3,
     "MCQ-BAR-00462.mcq-steps": 1
   }
 }

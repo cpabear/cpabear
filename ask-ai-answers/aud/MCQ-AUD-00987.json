@@ -3,16 +3,16 @@
   "hash": "bcf454db0c3e",
   "answers": [
     {
-      "id": "MCQ-AUD-00987.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00987.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it need not refer to the information or to the limited procedures. Under AS 2705, an issuer's report mentions required supplementary information only when there is an exception, and there is none.\n\n**It need not refer to the information or to the limited procedures.** This is the answer. The procedures are still applied, but there is nothing to report.\n\n**It includes an other-matter paragraph saying limited procedures were applied.** That is required for a nonissuer under AU-C 730, not for an issuer.\n\n**It gives an opinion on whether the information is fairly stated in relation to the statements.** That opinion is for supplementary information the auditor is engaged to report on. Required information gets no assurance.\n\n**It covers the information within the opinion on the financial statements.** It is not part of the statements and is not audited.",
+      "text": "The answer is that it need not refer to the information or to the limited procedures. Under AS 2705, an issuer's report refers to required supplementary information only when there is an exception, and Grizzly has none.\n\n**It need not refer to the information or to the limited procedures.** This is the answer. The auditor still applies the limited procedures, but the information is complete, follows the FASB's guidelines, and leaves no unresolved doubts. With no exception to describe, the issuer's report says nothing about the RSI.\n\n**It includes an other-matter paragraph saying limited procedures were applied.** That paragraph is always required in a nonissuer's report under AU-C 730. For issuers, AS 2705 calls for a reference only when there is an exception.\n\n**It gives an opinion on whether the information is fairly stated in relation to the statements.** An \"in relation to\" opinion is for supplementary information the auditor is engaged to report on. Required supplementary information gets limited procedures and no assurance.\n\n**It covers the information within the opinion on the financial statements.** Required supplementary information is not part of the financial statements, and the auditor does not audit it, so the opinion does not extend to it.\n\nThe exceptions that would bring RSI into Grizzly's report are the same four that expand a nonissuer's paragraph: the information is omitted, departs materially from the guidelines, could not be subjected to the limited procedures, or leaves the auditor with unresolved doubts.",
       "followups": [
         "What would the report say if Grizzly omitted the information?",
         "Does the auditor still perform limited procedures for an issuer?",
         "What does a nonissuer's RSI paragraph say?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-00987.mcq-concept.v2",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00987.mcq-explain-choices": 3,
+    "MCQ-AUD-00987.mcq-explain-choices": 4,
     "MCQ-AUD-00987.mcq-concept": 2,
     "MCQ-AUD-00987.mcq-remember": 1
   }

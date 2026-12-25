@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00771.mcq-concept.v2",
+      "id": "MCQ-FAR-00771.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Net assets work like equity: assets minus liabilities. An NFP splits them into two classes by one question: has a donor restricted these resources?\n\n- **With donor restrictions** includes every donor restriction: purpose, time, and perpetual endowment. There is no third, permanent class.\n- **Without donor restrictions** includes board designations, since the board can reverse them.\n\nSo the endowment is already inside the $900,000, and the board's reserve stays in the other class. See [What the Statement Must Show](/far/specialized-reporting/nfp-statement-of-financial-position#what-the-statement-must-show).",
+      "text": "This question tests the structure of net assets on an NFP's statement of financial position.\n\nIn plain English, net assets work like a business's equity: assets minus liabilities. The difference is how they are divided. There are exactly two classes, sorted by one question: has a donor restricted these resources?\n\nThe rules:\n\n- The statement reports total assets, total liabilities, and total net assets, with amounts for net assets **without donor restrictions** and **with donor restrictions**.\n- Net assets with donor restrictions include every kind of donor restriction: purpose, time, and perpetual endowments. There is no separate class for permanent restrictions.\n- Board designations are part of net assets without donor restrictions, because the board can reverse them. They may be shown on the face or in the notes.\n\nFor Bruin:\n\n| | Amount |\n|---|---:|\n| Total assets | $3,200,000 |\n| Total liabilities | (700,000) |\n| Total net assets | $2,500,000 |\n| With donor restrictions, including the $600,000 endowment | (900,000) |\n| Without donor restrictions, including the $250,000 board reserve | $1,600,000 |\n\nThe two distractors that land below $1,600,000 each pull out something that belongs in the without donor restrictions class or is already counted elsewhere. See [What the Statement Must Show](/far/specialized-reporting/nfp-statement-of-financial-position#what-the-statement-must-show).",
       "followups": [
         "Why is there no separate class for permanent endowments?",
         "Can the board's reserve ever become donor-restricted?",
         "How is the restricted $900,000 broken down in the notes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00771.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00771.mcq-explain-choices": 1,
-    "MCQ-FAR-00771.mcq-concept": 2,
+    "MCQ-FAR-00771.mcq-concept": 3,
     "MCQ-FAR-00771.mcq-steps": 1
   }
 }

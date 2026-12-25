@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01180.mcq-concept.v2",
+      "id": "MCQ-REG-01180.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "SE tax belongs to the person, not to each business. It pays for one worker's Social Security and Medicare coverage, so it is measured on all of that worker's self-employment earnings.\n\nAdd up the profit or loss of every business, including a general partner's share of partnership income or loss. Then apply 92.35% and the rates to the total: 12.4% up to the wage base and 2.9% on all of it. A loss in one business lowers the tax on another. Dividends are left out.\n\nSo Cole nets the $72,000 partnership share against the $18,000 shop loss. Spouses cannot net this way: each files a separate Schedule SE. See [Several Businesses and Self-Employed Spouses](/reg/taxation-of-individuals/other-individual-taxes#several-businesses-and-self-employed-spouses).",
+      "text": "The question tests how SE tax works for someone with more than one business. The idea is that SE tax belongs to the person, not to each business. It pays for one worker's Social Security and Medicare coverage, so it is measured on everything that worker earns from self-employment.\n\nThe rule: a taxpayer who runs more than one business adds up the net profit or loss of each, including a general partner's distributive share of partnership income or loss, and applies the 92.35% factor and the rates (12.4% up to the wage base, 2.9% on all of it) to the combined total. A loss from one business therefore reduces the SE tax on another. Investment income, such as dividends, is left out.\n\nFor Cole:\n\n- The partnership income of $72,000 less the repair shop's $18,000 loss gives $54,000.\n- $54,000 × 92.35% = $49,869 of net earnings.\n- With no wages, all of it is under the wage base: $49,869 × 15.3% = $7,630.\n\nThe combining rule stops at the individual. Spouses each file their own Schedule SE, even on a joint return, so one spouse's loss never reduces the other's SE tax. The chapter covers both cases in [Several Businesses and Self-Employed Spouses](/reg/taxation-of-individuals/other-individual-taxes#several-businesses-and-self-employed-spouses).",
       "followups": [
         "Does the $400 minimum apply to each business separately?",
         "Why can't a spouse's business loss reduce my SE tax?",
         "How does a spouse's loss affect a joint return's AGI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01180.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-01180.mcq-explain-choices": 1,
-    "MCQ-REG-01180.mcq-concept": 2,
+    "MCQ-REG-01180.mcq-concept": 3,
     "MCQ-REG-01180.mcq-steps": 1
   }
 }

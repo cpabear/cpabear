@@ -3,33 +3,33 @@
   "hash": "a3f9c37e2c3b",
   "answers": [
     {
-      "id": "MCQ-REG-00216.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00216.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Kai discloses and does not vote, and the others approve 3 to 1. A conflicting interest deal stands if it is fair or properly approved after full disclosure. The above-market price is not fair, so approval is needed.\n\n**Kai discloses, and the board approves 3 to 2, with Kai voting yes.** Kai is not a qualified director, so his vote does not count. That leaves 2 to 2, not a majority.\n\n**Kai discloses and does not vote, and the others approve 3 to 1.** This is the answer. A majority of the qualified directors who voted approved after full disclosure.\n\n**Kai says nothing about his ownership of Cub, and the others approve 4 to 0.** Approval without disclosure of the conflict does not count.\n\n**Kai discloses, and the shareholders approve, with his shares deciding the vote.** Only qualified shares count. If Kai's shares decided the vote, the qualified shares did not approve.",
+      "text": "The answer is the situation where Kai discloses his interest and all the terms and does not vote, and the others approve 3 to 1. Under the RMBCA, a director's conflicting interest transaction cannot be set aside because of the director's interest if, after full disclosure, a majority of the qualified directors who voted approved it, or a majority of the votes cast by qualified shares approved it, or the transaction was fair to the corporation. Prices about 5% above what other suppliers charge are not fair to Panda, so only a proper approval can protect this contract.\n\n**Kai discloses, and the board approves 3 to 2, with Kai voting yes.** Only qualified directors, those with no interest in the deal, count, so Kai's own vote does not. Without it, the vote is 2 to 2, which is not a majority of the qualified directors who voted.\n\n**Kai discloses and does not vote, and the others approve 3 to 1.** This is the answer. Kai disclosed his interest and all the terms, and three of the four qualified directors who voted approved. That is a majority of the qualified directors, so the safe harbor applies even though the price is above market.\n\n**Kai says nothing about his ownership of Cub, and the others approve 4 to 0.** Director approval protects the deal only after the interested director discloses the conflict and all material facts. A unanimous vote by directors who were not told of the conflict does not count.\n\n**Kai discloses, and the shareholders approve, with his shares deciding the vote.** Shareholder approval counts only from qualified shares, those not held or controlled by the interested director or a related person. If Kai's 30% decided the vote, a majority of the votes cast by qualified shares did not approve.\n\nFairness cannot rescue the three failed approvals, because the above-market price is not fair to Panda.",
       "followups": [
         "What if the Cub contract were priced at market?",
         "What makes a director qualified for this vote?",
         "Can Kai be liable if the contract is not protected?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00216.mcq-concept.v2",
+      "id": "MCQ-REG-00216.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A director's conflict does not automatically sink a deal, since a corporation can benefit from it. Under the RMBCA, it cannot be set aside for the director's interest if any one of these is true:\n\n1. A majority of the **qualified directors** (no interest in the deal) who voted approved it, after full disclosure of the conflict and material facts.\n2. A majority of the votes cast by **qualified shares** (not held or controlled by the director or a related person) approved it, after the same disclosure.\n3. The deal is **fair** to the corporation when entered into.\n\nKai's own vote does not count. See [Conflict-of-Interest Transactions](/reg/business-law/business-structures#conflict-of-interest-transactions).",
+      "text": "This question tests the RMBCA's safe harbor for a director's conflicting interest transaction.\n\nA director with a personal stake in a decision loses the business judgment rule's protection, but the deal is not automatically improper. A corporation can benefit from buying from a company one of its directors owns. So the RMBCA lets such a deal stand if any one of three things is true:\n\n1. **Qualified directors approve.** A majority of the qualified directors (those with no interest in the deal) who voted approved it, after the interested director disclosed the conflict and all material facts.\n2. **Qualified shares approve.** A majority of the votes cast by qualified shares (shares not held or controlled by the interested director or a related person) approved it, after the same disclosure.\n3. **The deal is fair** to the corporation when it is entered into.\n\nThe interested director's own vote, and any approval given without full disclosure, do not count. A deal that meets none of the three can be set aside, or the director can be held liable to the corporation for the harm.\n\nKai owns 60% of Cub, so he has a conflicting interest in Panda's packaging contract. Prices about 5% above what other suppliers charge fail the fairness route, so the contract needs a proper approval. Only one situation provides one: Kai disclosed everything, stayed out of the vote, and three of the four qualified directors approved. See [Conflict-of-Interest Transactions](/reg/business-law/business-structures#conflict-of-interest-transactions).",
       "followups": [
         "Why doesn't the business judgment rule cover Kai's deal?",
         "Which shares count as qualified shares?",
         "Is disclosure alone enough to protect the contract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00216.mcq-explain-choices": 2,
-    "MCQ-REG-00216.mcq-concept": 2,
+    "MCQ-REG-00216.mcq-explain-choices": 3,
+    "MCQ-REG-00216.mcq-concept": 3,
     "MCQ-REG-00216.mcq-remember": 1
   }
 }

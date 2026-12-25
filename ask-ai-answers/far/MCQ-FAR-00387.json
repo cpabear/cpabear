@@ -3,33 +3,33 @@
   "hash": "0f3c732a5816",
   "answers": [
     {
-      "id": "MCQ-FAR-00387.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00387.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Recognize it in Year 2 income, as a reduction of litigation loss.\" The accrual was the best estimate at issuance, so the difference is a change in estimate.\n\n**Restate Year 1 to reduce its litigation loss and liability by $80,000.** Restatement is only for errors, and there was none.\n\n**Disclose it as a gain contingency, without recognizing it in income.** The settlement ends the uncertainty, so nothing is contingent.\n\n**Report a $420,000 litigation loss in Year 2, when the suit is settled.** This counts the loss twice. $500,000 was already expensed in Year 1.\n\n**Recognize it in Year 2 income, as a reduction of litigation loss.** This is the answer. Grizzly removes the $500,000 liability, pays $420,000, and credits $80,000 to income.",
+      "text": "The answer is \"Recognize it in Year 2 income, as a reduction of litigation loss.\" The $500,000 accrual was the best estimate available when the Year 1 statements were issued, so the $80,000 difference is a change in estimate, recognized in the year of settlement.\n\n**Restate Year 1 to reduce its litigation loss and liability by $80,000.** Restatement is reserved for errors, such as an accrual that ignored information available when the statements were prepared. Here nothing available before March 1 pointed to a different amount, so the accrual was not an error.\n\n**Disclose it as a gain contingency, without recognizing it in income.** The settlement ends the uncertainty, so nothing is contingent. The $80,000 of liability that Grizzly no longer owes is removed now, with a credit to income.\n\n**Report a $420,000 litigation loss in Year 2, when the suit is settled.** This counts the loss twice. The $500,000 was already expensed in Year 1, and the payment settles that liability, so Year 2 bears only the difference, which here is a reduction of loss.\n\n**Recognize it in Year 2 income, as a reduction of litigation loss.** This is the answer. Grizzly removes the $500,000 liability, pays $420,000, and credits the $80,000 difference to income in Year 2, usually by reducing litigation loss:\n\n```journal\nSep, Year 2\nDr. Litigation liability[l] 500,000\nCr. Cash[a] 420,000\nCr. Litigation loss[lo] 80,000\n```",
       "followups": [
         "What if Grizzly had ignored a lower estimate at year-end?",
         "What if the suit settled for $560,000 instead?",
         "Could the $80,000 be reported as a gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00387.mcq-concept.v2",
+      "id": "MCQ-FAR-00387.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Once the statements are issued (or available to be issued), they stand, even if the matter settles differently.\n\nAn accrual is an estimate. If it was the best one available, a later settlement is new information: a **change in accounting estimate**, recorded in the settlement year. A higher settlement adds loss. A lower one, like Grizzly's, reduces it. Restatement is only for **errors**.\n\nSo Grizzly credits $80,000 to Year 2 income. See [Settlements After the Statements Are Issued](/far/liabilities/contingencies-and-commitments#settlements-after-the-statements-are-issued).",
+      "text": "The window for using new evidence about a year-end contingency closes when the statements are issued (or available to be issued). After that, the earlier statements stand, even if the matter settles for a different amount.\n\nThe reasoning is that an accrual is an estimate. If it was the best estimate the information then allowed, a later settlement does not show it was wrong; it is new information. The difference is a **change in accounting estimate**, recognized in income in the period of the settlement. Restatement is reserved for an **error**, such as an accrual that ignored information available when the statements were prepared.\n\nThe rule works in both directions. A settlement above the accrual adds loss in the settlement year; a settlement below it, like Grizzly's, removes the excess liability with a credit to income, usually by reducing litigation loss.\n\n| Year | Grizzly's litigation loss |\n|---|---|\n| Year 1 | $500,000 (best estimate) |\n| Year 2 | $80,000 reduction ($500,000 - $420,000) |\n| Total | $420,000, the settlement amount |\n\nBecause nothing available before March 1, Year 2, pointed to a different amount, the Year 1 accrual was not an error. Grizzly recognizes the $80,000 in Year 2 income as a reduction of litigation loss. See [Settlements After the Statements Are Issued](/far/liabilities/contingencies-and-commitments#settlements-after-the-statements-are-issued).",
       "followups": [
         "What counts as an error in a litigation accrual?",
         "How would a settlement before March 1 change Year 1?",
         "Does a lower settlement ever create a gain contingency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00387.mcq-explain-choices": 2,
-    "MCQ-FAR-00387.mcq-concept": 2,
+    "MCQ-FAR-00387.mcq-explain-choices": 3,
+    "MCQ-FAR-00387.mcq-concept": 3,
     "MCQ-FAR-00387.mcq-remember": 1
   }
 }

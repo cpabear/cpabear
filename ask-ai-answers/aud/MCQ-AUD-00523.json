@@ -3,33 +3,33 @@
   "hash": "3ef60e81b8f0",
   "answers": [
     {
-      "id": "MCQ-AUD-00523.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00523.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is testing the aging and reviewing later cash receipts. A worry that customers will not pay is about valuation: is the allowance for credit losses large enough?\n\n**Confirming the year-end balances owed by the two customers.** Confirmations test existence. A struggling customer can confirm a balance it cannot pay.\n\n**Vouching a sample of recorded sales to shipping documents.** This tests that the sales happened. A real sale to a customer that later cannot pay still passes.\n\n**Testing the aging and reviewing later cash receipts.** This is the answer. The aging shows how old each balance is, and older balances are less likely to be collected. Cash received after year-end shows what was actually paid.\n\n**Tracing a sample of shipping documents to the sales journal.** This tests whether every shipment was recorded. The worry here is that recorded balances are worth less than their face amount.",
+      "text": "The answer is testing the aging and reviewing later cash receipts. A concern that customers will not pay is a valuation concern, about whether the allowance for credit losses is adequate, and these procedures address collectibility directly.\n\n**Confirming the year-end balances owed by the two customers.** Confirmations test existence. A customer in financial difficulty can confirm that it owes a balance it is unable to pay, so a clean reply says nothing about collectibility.\n\n**Vouching a sample of recorded sales to shipping documents.** Vouching recorded sales to shipping documents tests occurrence: that the sales happened. A real sale to a customer that later cannot pay passes this test, so it does not address whether the receivable will be collected.\n\n**Testing the aging and reviewing later cash receipts.** This is the answer. The aging shows how long balances have been outstanding, and older balances are less likely to be collected. Cash received after year-end, especially from the two customers in difficulty, shows which balances were actually paid. Together they tell the auditor whether Grizzly's unchanged allowance is adequate.\n\n**Tracing a sample of shipping documents to the sales journal.** Tracing from shipping documents forward to the records tests completeness, whether every shipment was recorded. That is the opposite of the auditor's concern, which is that recorded balances are worth less than their face amount.",
       "followups": [
         "What if one troubled customer paid in full after year-end?",
         "Why does an unchanged allowance raise the risk here?",
         "Why is collectibility a valuation question rather than existence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00523.mcq-concept.v2",
+      "id": "MCQ-AUD-00523.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Find the **assertion at risk** first. Then choose the procedure that addresses it most directly. Each procedure answers a different question about receivables:\n\n| Assertion | Question it answers | Procedure |\n|---|---|---|\n| Existence | Do the balances exist? | Confirm balances with customers |\n| Occurrence | Did the recorded sales happen? | Vouch recorded sales to shipping documents |\n| Completeness | Were all shipments recorded? | Trace shipping documents to the sales journal |\n| Accuracy, valuation, and allocation | Will the balances be collected? | Test the aging and examine later cash receipts; evaluate the allowance |\n\nGrizzly's two large customers are struggling, yet the allowance did not increase. The doubt is whether the balances will be collected, which is valuation. The aging and later cash receipts speak directly to that. Confirmations, vouching, and tracing each test a different assertion.\n\nSee [Tests of Details](/aud/audit-evidence-and-procedures/substantive-procedures#tests-of-details).",
+      "text": "This question tests matching the substantive procedure to the assertion at risk.\n\nThe chapter's exam strategy: when a question asks which substantive procedure is most appropriate, identify the **assertion at risk** first, then choose the procedure that addresses it most directly. Each procedure answers a different question about receivables:\n\n| Assertion | Question it answers | Procedure |\n|---|---|---|\n| Existence | Do the balances exist? | Confirm balances with customers |\n| Occurrence | Did the recorded sales happen? | Vouch recorded sales to shipping documents |\n| Completeness | Were all shipments recorded? | Trace shipping documents to the sales journal |\n| Accuracy, valuation, and allocation | Will the balances be collected? | Test the aging and examine later cash receipts; evaluate the allowance |\n\nGrizzly's auditor worries that receivables include balances customers will not pay, because two large customers are in financial difficulty and the allowance for credit losses did not increase. That is a valuation concern. Testing the aging shows how old the balances are, and cash received after year-end, especially from the two troubled customers, shows which balances are being collected. Those procedures speak directly to whether the allowance is adequate. Confirmations, vouching, and tracing each test a real assertion, just not this one. See [Tests of Details](/aud/audit-evidence-and-procedures/substantive-procedures#tests-of-details).",
       "followups": [
         "How does an aging help estimate the allowance?",
         "Which analytical procedure would support receivables valuation?",
         "Would this higher risk call for year-end testing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00523.mcq-explain-choices": 2,
-    "MCQ-AUD-00523.mcq-concept": 2,
+    "MCQ-AUD-00523.mcq-explain-choices": 3,
+    "MCQ-AUD-00523.mcq-concept": 3,
     "MCQ-AUD-00523.mcq-remember": 1
   }
 }

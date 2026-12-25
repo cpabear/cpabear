@@ -3,33 +3,33 @@
   "hash": "ce2f516b78d7",
   "answers": [
     {
-      "id": "MCQ-AUD-01190.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01190.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a paragraph on the omitted disclosures and one on the trucks. Each matter needs its own paragraph.\n\n**A paragraph on the omitted disclosures, but none on the trucks.** Replacement cost instead of depreciated cost is a material GAAP departure that management will not fix, so it needs its own paragraph.\n\n**A paragraph on the trucks, but none on the omitted disclosures.** Management's election to omit substantially all disclosures must be reported.\n\n**A paragraph on the omitted disclosures and a qualified conclusion.** A compilation has no conclusion to qualify. Qualified conclusions belong to reviews.\n\n**A paragraph on the omitted disclosures and one on the trucks.** This is the answer. The first warns uninformed users. The second describes the departure and its $90,000 effect, which management calculated.",
+      "text": "The answer is a paragraph on the omitted disclosures and one on the trucks. The two matters are different in kind, and a compilation report handles each with its own paragraph.\n\n**A paragraph on the omitted disclosures, but none on the trucks.** The omitted-disclosures paragraph covers only management's election to leave out the notes. Carrying the trucks at current replacement cost instead of depreciated cost is a measurement departure from GAAP, and a known material departure that management will not correct needs its own paragraph.\n\n**A paragraph on the trucks, but none on the omitted disclosures.** When management elects to omit substantially all disclosures, the report must say so and warn that the statements are not designed for those who are not informed about such matters. That requirement does not go away because the report also describes a departure.\n\n**A paragraph on the omitted disclosures and a qualified conclusion.** A compilation report gives no conclusion, so a departure cannot be handled by qualifying one. Qualified conclusions belong to reviews. In a compilation, the departure is described in a separate paragraph.\n\n**A paragraph on the omitted disclosures and one on the trucks.** This is the answer. The first states that management elected to omit substantially all the disclosures GAAP requires and warns uninformed users. The second describes the truck departure and gives its effect, the $90,000 by which the trucks exceed their depreciated cost, because management determined that amount.\n\nBirch & Burrow is independent, so the report needs no independence paragraph, and because it concluded that paragraphs can adequately communicate the problems, withdrawal is not in play.",
       "followups": [
         "What if management hadn't calculated the $90,000?",
         "Would a lack of independence add a third paragraph?",
         "When would Birch & Burrow have to withdraw instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01190.mcq-concept.v2",
+      "id": "MCQ-AUD-01190.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each problem gets its own treatment, and the treatments stack.\n\n| Matter | What it is | What the report adds |\n|---|---|---|\n| Notes omitted, not intended to mislead | An election management may make | A paragraph stating that management elected to omit substantially all disclosures, that they might influence users' conclusions, and that the statements are not designed for those who are not informed about such matters |\n| Trucks at replacement cost | A known material departure from GAAP that management will not correct | A separate paragraph describing the departure and its effect, when management has determined it or the accountant knows it |\n\nThe omission is allowed; the truck valuation is an error. A compilation gives no conclusion, so neither leads to a qualification, and paragraphs can communicate both. See [Known Departures in a Compilation Report](/aud/attestation-and-review-engagements/sample-accountant-reports#known-departures-in-a-compilation-report).",
+      "text": "This question tests how a compilation report handles two different matters at once. Each problem gets the treatment it would get on its own, and the treatments stack.\n\n| Matter | What it is | What the report adds |\n|---|---|---|\n| Notes omitted, not intended to mislead | An election management may make | A paragraph stating that management elected to omit substantially all disclosures, that they might influence users' conclusions, and that the statements are not designed for those who are not informed about such matters |\n| Trucks at replacement cost | A known material departure from GAAP that management will not correct | A separate paragraph describing the departure and its effect, when management has determined it or the accountant knows it |\n\nThe omission is not an error: AR-C 80 allows it as long as it is not meant to mislead. The truck valuation is an error: GAAP carries the trucks at depreciated cost, and management's figures exceed that by $90,000. The two paragraphs say different things, so neither can stand in for the other.\n\nWhat a compilation report never contains is a conclusion, so neither problem leads to a qualification. And because Birch & Burrow concluded that paragraphs can adequately communicate both problems, it reports rather than withdrawing.\n\nSo the report adds a paragraph on the omitted disclosures and a separate paragraph describing the truck departure and its $90,000 effect. See [Known Departures in a Compilation Report](/aud/attestation-and-review-engagements/sample-accountant-reports#known-departures-in-a-compilation-report).",
       "followups": [
         "What does the omitted-disclosures paragraph say exactly?",
         "Does the first paragraph still mention the related notes?",
         "Why isn't omitting the notes itself a departure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01190.mcq-explain-choices": 2,
-    "MCQ-AUD-01190.mcq-concept": 2,
+    "MCQ-AUD-01190.mcq-explain-choices": 3,
+    "MCQ-AUD-01190.mcq-concept": 3,
     "MCQ-AUD-01190.mcq-remember": 1
   }
 }

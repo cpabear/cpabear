@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01490.mcq-concept.v2",
+      "id": "MCQ-BAR-01490.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Capitalized software to be sold cannot be carried above what the product can still bring in, net of costs.\n\nAt each balance sheet date, compare unamortized cost with net realizable value: estimated future gross revenue minus future costs to complete and dispose of the product, including maintenance and customer support. Write off any excess. The lower amount is the new cost basis and is never written back up.\n\nUnlike internal-use software, there is no undiscounted cash flow screen, no fair value measure, and no need for a triggering event. For Kodiak, amortize Year 2 first, then test what is left.\n\nSee [Impairment: The Net Realizable Value Test](/bar/technical-accounting-assets-and-revenue/internally-developed-software#impairment-the-net-realizable-value-test).",
+      "text": "The question tests the impairment test for capitalized software to be sold. The idea: the asset should never be carried at more than the product can still bring in, net of what it will cost to finish, sell, and support.\n\nThe rule: at each balance sheet date, compare the unamortized capitalized cost with the product's net realizable value, which is the estimated future gross revenue minus the estimated future costs of completing and disposing of it, including maintenance and customer support. Any excess of cost over net realizable value is written off. The reduced amount becomes the new cost basis and is not written back up later. Unlike the ASC 360 test for internal-use software, there is no undiscounted cash flow screen and no fair value measure, and the test runs at every balance sheet date, not only when an event suggests trouble.\n\nApplying it to Kodiak: first record Year 2 amortization. The revenue-based amount is $480,000 × 50% = $240,000, above the straight-line $160,000, so $240,000 remains at December 31. Net realizable value is $300,000 - $30,000 - $60,000 = $210,000. Cost exceeds it by $30,000, so Kodiak writes off $30,000 and carries the software at $210,000.\n\nSee [Impairment: The Net Realizable Value Test](/bar/technical-accounting-assets-and-revenue/internally-developed-software#impairment-the-net-realizable-value-test).",
       "followups": [
         "Can the write-down be reversed if revenue estimates rise?",
         "Where is the write-down loss reported?",
         "Why are maintenance costs subtracted from future revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01490.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01490.mcq-explain-choices": 1,
-    "MCQ-BAR-01490.mcq-concept": 2,
+    "MCQ-BAR-01490.mcq-concept": 3,
     "MCQ-BAR-01490.mcq-steps": 1
   }
 }

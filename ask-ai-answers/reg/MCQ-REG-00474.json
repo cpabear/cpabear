@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00474.mcq-concept.v2",
+      "id": "MCQ-REG-00474.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A charitable deduction is for what the donor gives up.\n\n- **Benefits received:** only the amount paid above the value of the benefit counts.\n- **Services:** the value of your time is never deductible, though unreimbursed costs of volunteering are.\n\nIn 2026, itemized charitable deductions count only above 0.5% of AGI. So Lucia has $4,000 cash plus $600 - $200 = $400 from the gala, and nothing for her hours. The floor is 0.5% × $100,000 = $500, so $4,400 - $500 = $3,900. See [Benefits Received and Services Donated](/reg/taxation-of-individuals/adjustments-and-deductions#benefits-received-and-services-donated).",
+      "text": "This question tests two limits on what counts as a charitable contribution: benefits received and services donated. Both follow from one idea: a charitable deduction is for what the donor gives up.\n\n- **Benefits received.** When a donor gets something in return, such as a gala dinner, only the part of the payment above the value of the benefit is a contribution. A charity that receives a payment of more than $75 of this kind must tell the donor in writing how much of it is deductible.\n- **Services donated.** Time is not property, so the value of a volunteer's services is never deductible. The unreimbursed costs of volunteering, such as supplies, required uniforms not suitable for everyday wear, and travel, are deductible.\n\nThe 2026 floor then applies to the total: itemized charitable deductions count only above 0.5% of AGI.\n\n| Item | Contribution |\n|---|---:|\n| Cash to her church | $4,000 |\n| Gala tickets: $600 paid - $200 of dinner and entertainment | 400 |\n| 40 hours at the food bank | 0 |\n| Total | $4,400 |\n| Less: 0.5% × $100,000 | (500) |\n| Deduction | $3,900 |\n\nSee [Benefits Received and Services Donated](/reg/taxation-of-individuals/adjustments-and-deductions#benefits-received-and-services-donated).",
       "followups": [
         "Can Lucia deduct a uniform the food bank requires?",
         "How much cash could Lucia give before the 60% limit?",
         "What if she gave her church stock instead of cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00474.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00474.mcq-explain-choices": 1,
-    "MCQ-REG-00474.mcq-concept": 2,
+    "MCQ-REG-00474.mcq-concept": 3,
     "MCQ-REG-00474.mcq-steps": 1
   }
 }

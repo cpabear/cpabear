@@ -3,33 +3,33 @@
   "hash": "111b98024c01",
   "answers": [
     {
-      "id": "MCQ-ISC-00298.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00298.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to train a backup and document how to build and upload the file. One person on the only path is a **single point of failure**.\n\n**Add an approval of each invoice before it reaches the analyst.** Invoices are already approved. The problem is that only one person can do the work.\n\n**Train a backup and document how to build and upload the file.** This is the answer. Payments continue when the analyst is away, and the treasurer still approves.\n\n**Route the invoices to the analyst by amount, largest first.** That helps a bottleneck, a queue at a busy step. Here the work stopped entirely.\n\n**Eliminate the payment file and pay every vendor by check.** Paying vendors still needs someone, so the dependence remains.",
+      "text": "The answer is to train a backup and document how to build and upload the file. The flowchart shows one person on the only path, a single point of failure, and the week the analyst was out showed its cost: late payments and lost early-payment discounts.\n\n**Add an approval of each invoice before it reaches the analyst.** This answers a problem the model does not have. The invoices are already approved, and the treasurer approves the batch at the bank portal. Nothing was missing from the controls; the payments stopped because only one person could do the work.\n\n**Train a backup and document how to build and upload the file.** This is the answer. The chapter's checklist pairs a single point of failure, one person or system on the only path, with the improvement \"cross-train, document, add a backup.\" A trained backup and a documented procedure keep payments moving when the analyst is away. The treasurer's approval stays in place, so that whoever builds the file still cannot approve the batch.\n\n**Route the invoices to the analyst by amount, largest first.** Routing work by rules relieves a bottleneck, where too much work reaches one step and queues there. Grizzly's problem is not a slow step but a missing person: when the analyst is absent, the work stops entirely, and sorting the queue does not change that.\n\n**Eliminate the payment file and pay every vendor by check.** Eliminating a step makes sense only when it adds nothing. Paying vendors is the point of the process, and checks would still need someone to prepare them, so the dependence on one person would remain.",
       "followups": [
         "How does a bottleneck show differently on a flowchart?",
         "Why keep the treasurer's approval once a backup exists?",
         "What other checklist items might this flowchart raise?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00298.mcq-concept.v2",
+      "id": "MCQ-ISC-00298.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A step can be well controlled yet fragile. Two patterns are easy to confuse:\n\n| Look for | How it shows on the diagram | Typical improvement |\n|---|---|---|\n| Bottlenecks and waiting | Many flows converge on one step or person; a queue or batch step | Add capacity, automate, or route work by rules |\n| Single points of failure | One person or system on the only path | Cross-train, document, add a backup |\n\nAt Grizzly, work did not slow down; it **stopped** when the analyst was out. That is a single point of failure, so train a backup and document the procedure. Keep the treasurer's approval, so the person building the file cannot also approve it. See [Reading a Model for Improvements](/isc/data-management/business-process-models#reading-a-model-for-improvements).",
+      "text": "This question tests reading a model for a single point of failure, and telling it apart from a bottleneck.\n\nThe idea: reading a model means asking of each step whether it adds value, whether it is controlled, and whether it could be done with less risk. A step can be well controlled and still fragile. If only one person can perform it and there is no other path, the whole process depends on that person being there.\n\nThe chapter's checklist sets out the two patterns that are easy to confuse:\n\n| Look for | How it shows on the diagram | Typical improvement |\n|---|---|---|\n| Bottlenecks and waiting | Many flows converge on one step or person; a queue or batch step | Add capacity, automate, or route work by rules |\n| Single points of failure | One person or system on the only path | Cross-train, document, add a backup |\n\nApplied to Grizzly, every approved invoice flows to one treasury analyst, and no other person or path appears. The work did not slow down; it stopped when the analyst was out, and the late payments and lost discounts show the cost. That is a single point of failure, so the fix is a trained backup and a documented procedure. The controls already in place, invoice approval and the treasurer's approval of the batch, should stay, so that whoever builds the file still cannot approve it. See [Reading a Model for Improvements](/isc/data-management/business-process-models#reading-a-model-for-improvements).",
       "followups": [
         "Could one system be a single point of failure too?",
         "How would a flowchart show work waiting in a queue?",
         "What separation should remain between analyst and treasurer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00298.mcq-explain-choices": 2,
-    "MCQ-ISC-00298.mcq-concept": 2,
+    "MCQ-ISC-00298.mcq-explain-choices": 3,
+    "MCQ-ISC-00298.mcq-concept": 3,
     "MCQ-ISC-00298.mcq-remember": 1
   }
 }

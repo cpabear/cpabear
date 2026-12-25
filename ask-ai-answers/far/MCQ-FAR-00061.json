@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00061.mcq-concept.v2",
+      "id": "MCQ-FAR-00061.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Income from continuing operations is the after-tax result of ongoing activities, before discontinued operations.\n\n- **Unusual or infrequent items stay in.** GAAP has no extraordinary items, so the earthquake loss is included, before tax.\n- **Discontinued operations come after**, reported net of tax.\n- **Other comprehensive income is outside net income.** That includes unrealized gains and losses on available-for-sale debt securities.\n\nSo Kodiak counts the revenues, cost of goods sold, operating expenses, interest, and earthquake loss, then deducts tax. See [Income from Continuing Operations](/far/financial-statement-presentation/income-statement#income-from-continuing-operations).",
+      "text": "This question tests what sits inside income from continuing operations and what sits outside it.\n\nIncome from continuing operations is the result of the entity's ongoing activities after income tax but before any discontinued operations. Three boundaries decide this question:\n\n- **Unusual or infrequent items stay in.** GAAP has no extraordinary items, so the earthquake loss is part of income from continuing operations, reported before tax.\n- **Discontinued operations come after.** They are the one section of the income statement reported net of tax, below income from continuing operations.\n- **Other comprehensive income is outside net income altogether.** Unrealized gains and losses on available-for-sale debt securities go to other comprehensive income.\n\n| Kodiak Corp., Year 2 | Amount |\n|---|---:|\n| Revenues | $2,000,000 |\n| Cost of goods sold | (1,200,000) |\n| Operating expenses | (400,000) |\n| Interest expense | (50,000) |\n| Earthquake loss | (100,000) |\n| Income before income taxes | 250,000 |\n| Income tax expense (25%) | (62,500) |\n| **Income from continuing operations** | **187,500** |\n| Loss from discontinued operations, net of tax ($80,000 × 75%) | (60,000) |\n| **Net income** | **$127,500** |\n\nThe $40,000 gain, $30,000 net of tax, is reported in other comprehensive income. See [Income from Continuing Operations](/far/financial-statement-presentation/income-statement#income-from-continuing-operations).",
       "followups": [
         "Why are discontinued operations the only section net of tax?",
         "Could the earthquake loss be disclosed in the notes instead?",
         "How much income tax expense does Kodiak report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00061.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00061.mcq-explain-choices": 1,
-    "MCQ-FAR-00061.mcq-concept": 2,
+    "MCQ-FAR-00061.mcq-concept": 3,
     "MCQ-FAR-00061.mcq-steps": 1
   }
 }

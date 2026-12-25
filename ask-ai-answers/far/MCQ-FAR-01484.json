@@ -3,16 +3,16 @@
   "hash": "1ce036087c59",
   "answers": [
     {
-      "id": "MCQ-FAR-01484.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01484.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $480,000; $6,000. Interest is capitalized only until the building is ready, on October 1. The $8,000 capitalized after that comes out of cost. Depreciation starts that month.\n\n**$462,000; $5,775.** This removes all $26,000 of interest. The $18,000 from January through September was incurred during construction, so it stays in cost.\n\n**$480,000; $6,000.** This is the answer. $488,000 - $8,000 = $480,000, and $480,000 ÷ 20 × 3/12 = $6,000.\n\n**$480,000; $24,000.** This takes a full year of depreciation. The building was in service only from October through December.\n\n**$488,000; $6,100.** This keeps the $8,000 of later interest in cost. It is Year 2 interest expense.",
+      "text": "The answer is $480,000; $6,000. Interest is capitalized only until an asset is ready for its intended use, and depreciation starts in the month the asset is placed in service, which here is the same date, October 1.\n\n**$462,000; $5,775.** This strips out all $26,000 of capitalized interest, as if interest could never be part of an asset's cost. Interest incurred while the building was under construction, January through September, is capitalized and stays in cost. Only the $8,000 for October through December, after the building was ready, comes out. Depreciating $462,000 for three months gives $5,775.\n\n**$480,000; $6,000.** This is the answer. The cost is $488,000 - $8,000 = $480,000, keeping the $18,000 of interest from the construction period. Depreciation runs from October 1: $480,000 ÷ 20 × 3/12 = $6,000.\n\n**$480,000; $24,000.** The cost is right, but this takes a full year of depreciation. The building was placed in service on October 1, so Year 2 gets three months.\n\n**$488,000; $6,100.** This takes the construction in progress balance as it stands, including the $8,000 of interest Panda kept capitalizing after October 1. Once the building was ready for use, the capitalization period ended, and later interest is an expense. Depreciating $488,000 for three months gives $6,100.\n\nThe correcting entry moves the building out of construction in progress and expenses the late interest:\n\n```journal\nDec 31, Year 2\nDr. Buildings[a] 480,000\nDr. Interest expense[x] 8,000\n    Cr. Construction in progress[a] 488,000\n```\n\nThe November 15 payment of the final invoice plays no part. What matters is when the building was ready and in use.",
       "followups": [
         "What if the building had been placed in service in January?",
         "Why is construction in progress not depreciated?",
         "How would a reviewer spot a project left in CIP?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01484.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01484.mcq-explain-choices": 2,
+    "MCQ-FAR-01484.mcq-explain-choices": 3,
     "MCQ-FAR-01484.mcq-concept": 1,
     "MCQ-FAR-01484.mcq-steps": 1
   }

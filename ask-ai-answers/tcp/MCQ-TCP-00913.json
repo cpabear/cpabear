@@ -3,28 +3,28 @@
   "hash": "679e903bed15",
   "answers": [
     {
-      "id": "MCQ-TCP-00913.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00913.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $22,800; $22,800. When the tax rate is the same now and at withdrawal, traditional and Roth accounts leave the same after-tax amount.\n\n**$17,328; $22,800.** This invests only $7,600 in the traditional account and taxes it again later. A traditional deferral is pretax, so all $10,000 goes in.\n\n**$22,800; $17,328.** This taxes the Roth withdrawal. Roth tax was paid up front, and qualified distributions are tax-free.\n\n**$22,800; $22,800.** This is the answer. Traditional: $10,000 × 3 = $30,000, less 24% tax, is $22,800. Roth: $7,600 after tax grows to $22,800, tax-free.\n\n**$22,800; $30,000.** This puts the full $10,000 into the Roth. A Roth deferral is made after tax.",
+      "text": "The answer is $22,800; $22,800. When the tax rate at withdrawal equals the rate today, a traditional account and a Roth account leave the same after-tax amount.\n\n**$17,328; $22,800.** This taxes the traditional deferral twice: it invests only $7,600, as if the deferral came out of after-tax pay, and then taxes the $22,800 withdrawal at 24%. A traditional deferral comes out of pretax salary, so the full $10,000 goes in.\n\n**$22,800; $17,328.** This gets the traditional account right but taxes the Roth withdrawal at 24%. The Roth's tax was paid when the $10,000 of salary was earned, and qualified distributions come out tax-free.\n\n**$22,800; $22,800.** This is the answer. Traditional: $10,000 × 3 = $30,000, less 24% tax, leaves $22,800. Roth: $10,000 less 24% tax is $7,600, which grows to $22,800 and comes out tax-free.\n\n**$22,800; $30,000.** This invests the full $10,000 in the Roth, as if Roth deferrals were pretax. A Roth deferral is made with after-tax dollars, so the 24% tax comes off before the money is invested.\n\n| Item | Traditional 401(k) | Roth 401(k) |\n|---|---:|---:|\n| Tax paid now | $0 | $2,400 |\n| Amount invested | $10,000 | $7,600 |\n| Value at withdrawal (× 3) | $30,000 | $22,800 |\n| Tax at withdrawal (24%) | $7,200 | $0 |\n| After-tax amount | $22,800 | $22,800 |",
       "followups": [
         "What if Pat's rate in retirement were 32%?",
         "Which non-tax factors could tip Pat toward the Roth?",
         "Does the growth rate change which account wins?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00913.mcq-concept.v2",
+      "id": "MCQ-TCP-00913.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A traditional account takes tax at the end. A Roth account takes it at the start. With the same growth, the order does not matter. Only a change in tax rate does:\n\n- Lower rate at withdrawal: the traditional account wins.\n- Higher rate at withdrawal: the Roth wins.\n- Same rate: they tie, as here.\n\nOther features then decide. A Roth 401(k) has no lifetime RMDs, hedges against unknown future rates, and shelters more for someone who contributes the maximum. See [Preparing a Retirement Plan Comparison Schedule](/tcp/personal-financial-planning#preparing-a-retirement-plan-comparison-schedule).",
+      "text": "The question tests the core of a retirement plan comparison schedule: the after-tax result of a pretax deferral against a Roth deferral.\n\nThe idea: a traditional account takes its tax at the end, and a Roth account takes it at the start. With the same growth either way, the order does not matter: $10,000 × 3 × 76% and $10,000 × 76% × 3 are the same number. Only a change in the tax rate breaks the tie.\n\nThe rule: if the rate at withdrawal will be lower than the rate today, the pretax account wins; if it will be higher, the Roth wins; if the rates are the same, the two come out equal.\n\nApplied to Pat: the rate is 24% now and later. The traditional account grows to $30,000 and leaves $22,800 after tax. The Roth invests $7,600, which grows to $22,800, tax-free. They are equal.\n\nWith the tax rows tied, the decision turns on the schedule's other rows. A Roth account has no lifetime RMDs, gives tax diversification when future rates are uncertain, and shelters more money when the client already contributes the maximum, because the limit applies to after-tax dollars. The employer match, vesting, loans, and fees belong on the schedule too.\n\nThe chapter builds such a schedule in [Preparing a Retirement Plan Comparison Schedule](/tcp/personal-financial-planning#preparing-a-retirement-plan-comparison-schedule).",
       "followups": [
         "Why does a Roth shelter more at the contribution limit?",
         "What if Pat's rate fell to 12% in retirement?",
         "Do Roth 401(k) accounts have lifetime RMDs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00913.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00913.mcq-explain-choices": 2,
-    "MCQ-TCP-00913.mcq-concept": 2,
+    "MCQ-TCP-00913.mcq-explain-choices": 3,
+    "MCQ-TCP-00913.mcq-concept": 3,
     "MCQ-TCP-00913.mcq-steps": 1
   }
 }

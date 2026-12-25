@@ -3,28 +3,28 @@
   "hash": "bd0b0414260f",
   "answers": [
     {
-      "id": "MCQ-TCP-01012.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01012.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $36,000. Kodiak's year closes for Dana at death. Income through that date goes on Dana's final return, and later income to the estate.\n\n**$0.** This lets the year run on for Dana. It closes for a partner whose whole interest ends, by death as by sale.\n\n**$24,000.** This is 40% of the $60,000 earned after August 31, which belongs to the estate.\n\n**$36,000.** This is the answer: 40% × $90,000 under the interim closing.\n\n**$60,000.** This puts 40% of the whole year's $150,000 ($90,000 + $60,000) on the final return.",
+      "text": "The answer is $36,000. When a partner dies, the partnership's year closes for that partner on the date of death. The partner's share of income through that date goes on the partner's final return, and the share after it goes to the estate or other successor.\n\n**$0.** This lets Kodiak's year run on for Dana as it does for the surviving partners, so that her estate would report the whole year's share. The year closes for a partner whose entire interest ends, by death as by sale, so Dana's share through August 31 is hers.\n\n**$24,000.** This is 40% of the $60,000 earned from September 1 through December 31. That share belongs to the estate, which held the interest for those months, and goes on the estate's return, not Dana's.\n\n**$36,000.** This is the answer. With an interim closing, Dana's share through August 31 is 40% × $90,000 = $36,000, which goes on her final return.\n\n**$60,000.** This puts the whole year's share, 40% × $150,000, on Dana's final return. Only the income through the date of death is hers; the rest is the estate's.\n\n| Period | Income | 40% share | Reported by |\n|---|---|---|---|\n| January 1 to August 31 | $90,000 | $36,000 | Dana's final return |\n| September 1 to December 31 | $60,000 | $24,000 | Dana's estate |\n\nKodiak itself does not terminate: its year runs on for the other partners, and its §754 election gives the estate a §743(b) adjustment to its share of inside basis.",
       "followups": [
         "Does a sale of 60% of the interests end a partnership?",
         "How does the estate's §743(b) adjustment work?",
         "What if Dana had sold her interest on August 31?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01012.mcq-concept.v3",
+      "id": "MCQ-TCP-01012.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The partnership's year does not close for everyone when one interest ends. It closes only for that partner, so the right taxpayer reports the income.\n\n- A sale or death closes the year **only for that partner**; at death, on the date of death.\n- Income through that date goes on the **final return**; the rest to the **estate** or successor.\n- For others, the year runs on. The partnership terminates only if no part of its business continues in a partnership.\n\nKodiak's interim closing uses actual results, so Dana's share is figured from income earned through August 31. See [When a Partnership Terminates](/tcp/entity-tax-compliance/partnerships#when-a-partnership-terminates).",
+      "text": "The question tests what happens to a partnership's year when a partner dies. The idea: the partnership's year does not close for everyone just because one partner's interest ends. It closes only for the partner whose whole interest ends, so that partner's income can be reported by the right taxpayer. At death, the taxpayer changes from the partner to the estate.\n\nThe rule:\n\n- A sale of an interest, or a partner's death, closes the partnership's year **only for that partner**. At death, the year closes on the date of death.\n- The partner's share of income through that date goes on the partner's **final return**; the share after it goes to the **estate** or other successor.\n- For everyone else, the partnership's year runs on. The partnership itself terminates only when no part of its business continues to be carried on by any of its partners in a partnership.\n\nKodiak uses an interim closing, so Dana's share is figured from actual results: 40% of the $90,000 earned through August 31 is $36,000, which goes on her final return. Her estate reports 40% of the $60,000 earned afterward, $24,000. Kodiak continues with the estate as a partner, its year still ending December 31.\n\nSee [When a Partnership Terminates](/tcp/entity-tax-compliance/partnerships#when-a-partnership-terminates).",
       "followups": [
         "What if Kodiak allocated income by proration instead?",
         "Does Kodiak keep its elections after Dana's death?",
         "When would Kodiak itself terminate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01012.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01012.mcq-explain-choices": 3,
-    "MCQ-TCP-01012.mcq-concept": 3,
+    "MCQ-TCP-01012.mcq-explain-choices": 4,
+    "MCQ-TCP-01012.mcq-concept": 4,
     "MCQ-TCP-01012.mcq-steps": 2
   }
 }

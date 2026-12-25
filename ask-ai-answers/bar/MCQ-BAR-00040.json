@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00040.mcq-concept.v2",
+      "id": "MCQ-BAR-00040.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Net promoter score (NPS) turns one question, how likely a customer is to recommend the company (0 to 10), into a loyalty score.\n\n**NPS = % Promoters - % Detractors**\n\n| Group | Scores |\n|---|---|\n| Promoters | 9 or 10 |\n| Passives | 7 or 8 |\n| Detractors | 0 to 6 |\n\nPassives are not added or subtracted, but they stay in the total. NPS runs from -100 to 100 and is stated as a number, not a percentage. The retention rate is a separate measure.\n\nSee [Common Non-Financial Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#common-non-financial-measures).",
+      "text": "Net promoter score asks one survey question, how likely a customer is to recommend the company on a scale of 0 to 10, and turns the answers into a single number for customer loyalty.\n\nThe rule is a difference of two percentages:\n\n$$\n\\text{NPS} = \\% \\text{ Promoters} - \\% \\text{ Detractors}\n$$\n\nEvery respondent is in the base, but only two groups enter the score:\n\n| Group | Scores | Cub's count | Share of 800 | Effect on score |\n|---|---|---:|---:|---|\n| Promoters | 9 or 10 | 360 | 45% | Adds |\n| Passives | 7 or 8 | 240 | 30% | None, but counted in the base |\n| Detractors | 0 to 6 | 200 | 25% | Subtracts |\n\nCub's score is 45 - 25 = 20. It is reported as a number from -100 (every respondent a detractor) to 100 (every respondent a promoter), not as a percentage.\n\nPassives still matter even though they add nothing: they stay in the base and dilute both percentages. With all 800 respondents as the base, the answer is 20. In a balanced scorecard, NPS sits in the customer perspective, next to the retention rate, which measures loyalty from actual behavior rather than survey answers. See [Common Non-Financial Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#common-non-financial-measures).",
       "followups": [
         "Is NPS a leading or a lagging indicator?",
         "How is the retention rate calculated?",
         "Why is NPS not reported as a percentage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00040.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00040.mcq-explain-choices": 1,
-    "MCQ-BAR-00040.mcq-concept": 2,
+    "MCQ-BAR-00040.mcq-concept": 3,
     "MCQ-BAR-00040.mcq-steps": 1
   }
 }

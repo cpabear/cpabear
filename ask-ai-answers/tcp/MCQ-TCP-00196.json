@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00196.mcq-concept.v2",
+      "id": "MCQ-TCP-00196.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **qualified scholarship** is tax-free to a degree candidate only to the extent it pays tuition, required fees, books, supplies, and equipment. These are the direct costs of studying.\n\nAmounts for room, board, and travel are taxable. So is pay for teaching or research that the student must perform, even when every student in the program must do it. A requirement does not turn pay into a scholarship.\n\nSo Dana's room and board and stipend are income, and the tuition, fees, and books are not.\n\nSee [Grants and Scholarships](/tcp/personal-financial-planning/#grants-and-scholarships).",
+      "text": "This question tests which parts of a scholarship are tax-free under the qualified scholarship exclusion.\n\nIn plain English, a scholarship is tax-free only to the extent it pays the direct costs of studying: what a student must pay to enroll and take the courses. Living costs are not covered, because everyone has to eat and live somewhere. And money paid for work, even work the school requires, is pay, not a scholarship.\n\nThe rule from the chapter: a **qualified scholarship** or grant is tax-free to a degree candidate to the extent it pays tuition, required fees, books, supplies, and equipment. Amounts for room, board, and travel are taxable, and so are payments for teaching or research services the student must perform.\n\n| Dana's 2026 amounts | Received | Tax-free | Taxable |\n|---|---:|---:|---:|\n| Tuition and required fees | $12,000 | $12,000 | $0 |\n| Required books | 1,000 | 1,000 | 0 |\n| Room and board | 7,000 | 0 | 7,000 |\n| Teaching assistant stipend | 5,000 | 0 | 5,000 |\n| Total | $25,000 | $13,000 | $12,000 |\n\nThe stipend is taxable even though every student in the program must teach: a requirement does not turn pay for services into a scholarship. So Dana includes $12,000. See [Grants and Scholarships](/tcp/personal-financial-planning/#grants-and-scholarships).",
       "followups": [
         "Are grants taxed the same way as scholarships?",
         "Does a tax-free scholarship reduce AOTC expenses?",
         "Why isn't 529 money stranded by a scholarship?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00196.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00196.mcq-explain-choices": 1,
-    "MCQ-TCP-00196.mcq-concept": 2,
+    "MCQ-TCP-00196.mcq-concept": 3,
     "MCQ-TCP-00196.mcq-steps": 1
   }
 }

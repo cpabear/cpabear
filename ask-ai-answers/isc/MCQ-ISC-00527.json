@@ -3,33 +3,33 @@
   "hash": "afb1222e5d03",
   "answers": [
     {
-      "id": "MCQ-ISC-00527.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00527.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the log monitoring tool was switched off for three weeks during an upgrade. The control is well designed but did not run for part of the period.\n\n**Vulnerability scans cover Bear's servers but not its network devices.** Even performed perfectly, scans never reach the devices. That is a design deficiency.\n\n**No control reviews a user's access when the user changes jobs.** There is no control to deviate from. A missing control is a design deficiency.\n\n**Bear's password policy, configured as described, allows 4-character passwords.** The system does what is described, but the rule is too weak. That is a design deficiency.\n\n**The log monitoring tool was switched off for three weeks during an upgrade.** This is the answer. A suitable control not performed for part of the period is an operating deviation.",
+      "text": "The answer is that the log monitoring tool was switched off for three weeks during an upgrade. Log monitoring is a suitably designed control that simply did not operate for part of the period, which is an operating deviation. The other three findings would remain even if every control worked perfectly every time.\n\n**Vulnerability scans cover Bear's servers but not its network devices.** The scanning procedure leaves part of the population out. Performed perfectly, it would still never scan the network devices, so the design is deficient.\n\n**No control reviews a user's access when the user changes jobs.** A needed control is missing altogether, so there is nothing to deviate from. A missing control is a design deficiency.\n\n**Bear's password policy, configured as described, allows 4-character passwords.** The rule itself is too weak. The system does exactly what the description says, so nothing deviated; enforced perfectly, a 4-character minimum still would not protect accounts. This is a design deficiency.\n\n**The log monitoring tool was switched off for three weeks during an upgrade.** This is the answer. When it runs, log monitoring is designed to do its job. For three weeks it did not run at all. A control turned off for part of the period is an operating deviation, and the service auditor investigates its cause and evaluates whether the criterion was still met during those weeks.",
       "followups": [
         "Which criterion covers the log monitoring outage?",
         "What would the auditor ask about the three-week gap?",
         "Would a missed quarterly access review be an operating deviation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00527.mcq-concept.v2",
+      "id": "MCQ-ISC-00527.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **design deficiency** exists where a needed control is missing or would not meet the criterion even if performed perfectly. An **operating deviation** exists where a suitably designed control was not performed as designed during the period.\n\nThe test: would the control work if performed perfectly every time? A scan that skips devices, a missing access review, and a weak password rule would not. Log monitoring works when on, so switching it off is an operating deviation. See [Design Deficiencies and Operating Deviations](/isc/security/security-testing#design-deficiencies-and-operating-deviations).",
+      "text": "This question tests the difference between a design deficiency and an operating deviation in a SOC 2 examination.\n\nThe idea: a control can fail in two ways. It can be built wrong, so it would not work even if everyone did everything right. Or it can be built right and still not happen as it should for some part of the period. The two lead to different conclusions and different fixes.\n\nThe rule: a **design deficiency** exists where a needed control is missing or would not meet the criterion even if performed perfectly. An **operating deviation** exists where a suitably designed control was not performed as designed during the period. The test to apply: would the control meet the criterion if it worked perfectly every time?\n\n| Finding | Would it work if performed perfectly? | Classification |\n|---|---|---|\n| Scans cover servers but not network devices | No: the network devices are never scanned | Design deficiency |\n| No control reviews access when users change jobs | No: there is no control | Design deficiency |\n| Password policy, configured as described, allows 4 characters | No: the rule is too weak | Design deficiency |\n| Log monitoring switched off for three weeks | Yes: it works when it runs | Operating deviation |\n\nThe chapter's own example matches the last row: a monitoring tool left offline for three weeks under CC7.2 is an operating deviation. A procedure that covers only part of the population, a missing control, and a rule too weak to do its job are all design problems.\n\nSo the operating deviation is the log monitoring tool switched off for three weeks. See [Design Deficiencies and Operating Deviations](/isc/security/security-testing#design-deficiencies-and-operating-deviations).",
       "followups": [
         "Which CC6 criterion covers access when users change jobs?",
         "Can a walkthrough reveal a design deficiency?",
         "What fix would address the scanning coverage gap?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00527.mcq-explain-choices": 2,
-    "MCQ-ISC-00527.mcq-concept": 2,
+    "MCQ-ISC-00527.mcq-explain-choices": 3,
+    "MCQ-ISC-00527.mcq-concept": 3,
     "MCQ-ISC-00527.mcq-remember": 1
   }
 }

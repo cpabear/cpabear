@@ -3,33 +3,33 @@
   "hash": "2a15603cfaf9",
   "answers": [
     {
-      "id": "MCQ-AUD-00973.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00973.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is qualified, plus an emphasis-of-matter paragraph on the lawsuit. Each matter is judged separately: the unrecorded impairment is a misstatement, while the lawsuit is properly disclosed.\n\n**Qualified, with both the impairment and the lawsuit in the basis section.** The basis section explains the qualification. The lawsuit is properly disclosed and needs no accrual, so it does not belong there.\n\n**Unmodified, with emphasis-of-matter paragraphs on both of the matters.** The impairment is a material misstatement, so the opinion cannot be unmodified. An emphasis paragraph cannot stand in for a modification.\n\n**Qualified, plus an emphasis-of-matter paragraph on the lawsuit.** This is the answer. The impairment is material but not pervasive, so the opinion is qualified. The lawsuit gets its own section that refers to Note 8 and says the opinion is not modified for it.\n\n**Qualified, with no emphasis paragraph, since none may accompany a qualification.** No such rule exists. AU-C 706's conditions concern the matter emphasized, not the opinion.",
+      "text": "The answer is qualified, plus an emphasis-of-matter paragraph on the lawsuit. The two matters are judged separately: the unrecorded impairment is a misstatement that drives the opinion, and the properly disclosed lawsuit is a matter the auditor may emphasize without changing anything.\n\n**Qualified, with both the impairment and the lawsuit in the basis section.** The Basis for Qualified Opinion section describes the reason for the qualification. The lawsuit is described in Note 8 as GAAP requires and needs no loss accrual, so it is not a reason to qualify. Only the impairment belongs there.\n\n**Unmodified, with emphasis-of-matter paragraphs on both of the matters.** The unrecorded impairment is a material misstatement, so the opinion cannot be unmodified. An emphasis-of-matter paragraph is used only for a matter that does not require a modified opinion, and it cannot stand in for one. Pointing readers to the impairment as if it were appropriately presented would contradict the finding that the statements are misstated.\n\n**Qualified, plus an emphasis-of-matter paragraph on the lawsuit.** This is the answer. The impairment's effect is material but not pervasive, so the opinion is qualified and the Basis for Qualified Opinion section describes it. The lawsuit is appropriately disclosed, fundamental to users' understanding in the auditor's judgment, and does not itself require a modification, so it can go in its own Emphasis of Matter section that refers to Note 8 and states that the opinion is not modified with respect to it.\n\n**Qualified, with no emphasis paragraph, since none may accompany a qualification.** No such rule exists. The conditions in AU-C 706 concern the matter emphasized, not the opinion: it must be appropriately presented or disclosed, and it must not itself require a modified opinion. The lawsuit meets both.",
       "followups": [
         "What if the impairment's effect were material and pervasive?",
         "What if Note 8 left out required details of the lawsuit?",
         "Is the emphasis paragraph on the lawsuit required or optional?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00973.mcq-concept.v2",
+      "id": "MCQ-AUD-00973.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An emphasis-of-matter paragraph can appear in a report with a modified opinion, because each matter is judged on its own.\n\nUnder AU-C 706, the emphasized matter must be appropriately presented or disclosed, fundamental to users' understanding, and not itself require a modification.\n\n| Matter | Where it goes | Why |\n|---|---|---|\n| Polar's unrecorded store impairment | Basis for Qualified Opinion section | A material but not pervasive misstatement |\n| The uncertain lawsuit in Note 8 | Emphasis of Matter section | Properly disclosed, fundamental, and needs no modification |\n\nThe reason for a qualification can never be the subject of an emphasis-of-matter paragraph. See [Emphasis Alongside a Modified Opinion](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#emphasis-alongside-a-modified-opinion).",
+      "text": "This question tests whether an emphasis-of-matter paragraph can sit in a report whose opinion is modified. It can. The idea is that each matter in a report is judged on its own: one matter can cause a qualification while another, properly disclosed, is emphasized.\n\nThe conditions in AU-C 706 concern the matter emphasized, not the opinion. The matter must be appropriately presented or disclosed in the statements, must be fundamental to users' understanding in the auditor's judgment, and must not itself require a modified opinion. The two matters then stay in separate parts of the report:\n\n| Matter | Where it goes | Why |\n|---|---|---|\n| Polar's unrecorded store impairment | Basis for Qualified Opinion section | A material but not pervasive misstatement |\n| The uncertain lawsuit in Note 8 | Emphasis of Matter section | Properly disclosed, fundamental, and needs no modification |\n\nThe reason for a qualification can never be the subject of an emphasis-of-matter paragraph. The auditor cannot point readers to a disclosure as appropriate while also reporting that the statements are misstated with respect to it.\n\nSo Polar's report is qualified for the impairment, with a separate emphasis-of-matter paragraph on the lawsuit that refers to Note 8 and states that the opinion is not modified with respect to that matter. See [Emphasis Alongside a Modified Opinion](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#emphasis-alongside-a-modified-opinion).",
       "followups": [
         "What does the Basis for Qualified Opinion section describe?",
         "Why can't the impairment be the emphasized matter?",
         "Would key audit matters change where the lawsuit goes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00973.mcq-explain-choices": 2,
-    "MCQ-AUD-00973.mcq-concept": 2,
+    "MCQ-AUD-00973.mcq-explain-choices": 3,
+    "MCQ-AUD-00973.mcq-concept": 3,
     "MCQ-AUD-00973.mcq-remember": 1
   }
 }

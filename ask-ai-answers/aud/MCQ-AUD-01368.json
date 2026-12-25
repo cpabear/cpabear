@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01368.mcq-concept.v2",
+      "id": "MCQ-AUD-01368.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Materiality should reflect what matters to users in a normal year. When an unusual event makes current earnings exceptionally high or low, the auditor may use a **normalized** figure, such as income without the one-time item or an average of recent years.\n\nKodiak's Year 4 income is low only because of a settlement loss. So the auditor averages the steady earlier years instead. See [Normalized and Annualized Benchmarks](/aud/audit-planning-and-risk-assessment/materiality#normalized-and-annualized-benchmarks).",
+      "text": "The question tests normalized benchmarks: adjusting the figure a materiality percentage is applied to when the current year is unusual.\n\nIn plain English, materiality should reflect the size of error that would matter to users in a normal year. If a one-time event wipes out most of this year's earnings, 5% of what is left gives a tiny materiality, and an audit aimed at errors far smaller than anything users care about.\n\nThe rule: materiality is set from the relevant financial data available at planning, such as prior years' results, year-to-date results, and budgets, adjusted for significant changes in circumstances. When the current year's earnings are exceptionally high or low because of an unusual event, the auditor may conclude that a normalized figure, such as pretax income excluding a one-time item or an average of recent years, better reflects what users focus on.\n\nApplied to Kodiak: Year 4's estimate of $400,000 reflects a one-time $3,800,000 settlement loss. Kodiak's earnings before that were steady, between $3,600,000 and $4,400,000. The auditor averages Years 1 through 3: $12,000,000 ÷ 3 = $4,000,000. Overall materiality is 5% × $4,000,000 = $200,000, close to what a normal year would give.\n\nSee [Normalized and Annualized Benchmarks](/aud/audit-planning-and-risk-assessment/materiality#normalized-and-annualized-benchmarks) for the chapter's annualizing example.",
       "followups": [
         "How do you annualize nine months of pretax income?",
         "What if the one-time item were a large gain?",
         "Should materiality be revised once Year 4's actual results are known?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01368.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-01368.mcq-explain-choices": 1,
-    "MCQ-AUD-01368.mcq-concept": 2,
+    "MCQ-AUD-01368.mcq-concept": 3,
     "MCQ-AUD-01368.mcq-steps": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "03c2e6f7a7ed",
   "answers": [
     {
-      "id": "MCQ-FAR-01121.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01121.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $144,000. Goods available are $522,000. Net sales are $560,000 less $20,000 of returns, or $540,000, and cost of goods sold is 70% of that.\n\n**$106,615.** This treats 30% as a markup on cost, giving cost of goods sold of $415,385. Grizzly's 30% is gross profit on sales.\n\n**$130,000.** This applies 70% to gross sales of $560,000. Returned goods were not sold.\n\n**$132,000.** This leaves the $12,000 of freight-in out of goods available. Freight-in is part of the cost of purchases.\n\n**$144,000.** This is the answer. Cost of goods sold is 70% of $540,000, or $378,000, and $522,000 - $378,000 = $144,000.",
+      "text": "The answer is $144,000. The gross profit method estimates cost of goods sold from net sales and the gross profit rate, then subtracts it from goods available for sale.\n\n**$106,615.** This treats the 30% as a markup on cost, dividing net sales by 1.30 to get cost of goods sold of $415,385, and $522,000 - $415,385 = $106,615. A gross profit of 30% of sales means cost is 70% of sales. A 30% gross profit on sales equals a markup on cost of about 42.9%, not 30%.\n\n**$130,000.** This applies the 70% cost ratio to gross sales: $560,000 × 70% = $392,000, and $522,000 - $392,000 = $130,000. The $20,000 of goods customers returned were not sold in the end, and they are back in inventory, so the rate applies to net sales of $540,000.\n\n**$132,000.** This leaves freight-in out of goods available: $120,000 + $390,000 = $510,000, less $378,000. Freight-in is a cost of bringing the goods to a saleable location, so it is part of the cost of purchases.\n\n**$144,000.** This is the answer. Goods available are $120,000 + $390,000 + $12,000 = $522,000. Estimated cost of goods sold is $540,000 × 70% = $378,000. Estimated inventory is $522,000 - $378,000 = $144,000.\n\nThe selling expenses are a distractor: they affect operating income, not the cost of the goods. And an estimate is acceptable here because the gross profit method may be used for interim reports, though not for annual financial statements.",
       "followups": [
         "Can Grizzly use this estimate in its annual statements?",
         "How do I convert a markup on cost to gross profit?",
         "What if Grizzly had $5,000 of purchase returns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01121.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01121.mcq-explain-choices": 2,
+    "MCQ-FAR-01121.mcq-explain-choices": 3,
     "MCQ-FAR-01121.mcq-concept": 1,
     "MCQ-FAR-01121.mcq-steps": 1
   }

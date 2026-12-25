@@ -3,28 +3,28 @@
   "hash": "8907a72039b9",
   "answers": [
     {
-      "id": "MCQ-BAR-01074.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01074.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is ($600,000); $900,000. The building's carrying amount, $2,000,000 - $1,400,000 = $600,000, leaves net investment in capital assets. The $900,000 of cash joins unrestricted net position.\n\n**($2,000,000); $900,000.** This removes the building's cost. The component held it at carrying amount, after the $1,400,000 of depreciation.\n\n**($600,000); $300,000.** This adds only the gain to unrestricted. All $900,000 of cash is unrestricted. The $300,000 gain is the change in total net position.\n\n**($600,000); $900,000.** This is the answer. No debt or restriction applies, so the carrying amount leaves one component and the cash enters the other.\n\n**$0; $300,000.** This records only the gain. The building is gone, so its carrying amount must leave.",
+      "text": "The answer is ($600,000); $900,000. The building's carrying amount, $2,000,000 - $1,400,000 = $600,000, leaves net investment in capital assets, and the $900,000 of unrestricted cash joins unrestricted net position.\n\n**($2,000,000); $900,000.** This removes the building's cost from net investment in capital assets. The component held the building at its carrying amount, cost less accumulated depreciation, so only $600,000 leaves it. The $1,400,000 of accumulated depreciation already reduced the component in earlier years.\n\n**($600,000); $300,000.** This gets net investment in capital assets right but adds only the $300,000 gain to unrestricted net position. The whole $900,000 of cash received is an unrestricted asset. The gain, $900,000 - $600,000 = $300,000, is the net change in total net position, not the change in any one component.\n\n**($600,000); $900,000.** This is the answer. No debt related to the building was outstanding, so nothing besides the carrying amount leaves net investment in capital assets, and no restriction applies to the proceeds, so they are unrestricted.\n\n**$0; $300,000.** This records only the gain, as if the sale left net investment in capital assets unchanged. The building is gone, so its carrying amount leaves that component.\n\nThe $950,000 appraisal from a year earlier is there to distract. Capital assets are carried at cost less accumulated depreciation, and the sale is measured by the cash actually received.",
       "followups": [
         "What if the building had sold for $500,000?",
         "Where would restricted proceeds have gone?",
         "How did earlier depreciation affect this component?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01074.mcq-concept.v2",
+      "id": "MCQ-BAR-01074.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A sale swaps a building for cash. When no related debt is outstanding:\n\n- The building's **carrying amount** (cost less accumulated depreciation) leaves net investment in capital assets.\n- The **cash received** joins the component where the proceeds belong, usually unrestricted.\n\nTotal net position changes only by the gain or loss: $900,000 - $600,000 = $300,000 here. The old appraisal plays no part. The building leaves at its carrying amount because that is what the component held, not its original cost. See [Selling a Capital Asset](/bar/governmental-transactions-and-items/net-position-and-components#selling-a-capital-asset).",
+      "text": "This question tests how the sale of a capital asset moves two components of net position at once.\n\nThe idea: before the sale, Polar had a building in net investment in capital assets. After it, Polar has cash in unrestricted net position. Each side of the swap is measured at its own amount, the building at its carrying amount and the cash at what was received, and the difference is the gain or loss.\n\nThe rule: when a government sells a capital asset with no related debt, the asset's carrying amount (cost less accumulated depreciation, for a depreciable asset) leaves net investment in capital assets, and the cash received joins the component where the proceeds belong, usually unrestricted. Total net position changes only by the gain or loss.\n\n```journal\nDr. Cash[a] 900,000\nDr. Accumulated Depreciation[ca] 1,400,000\nCr. Buildings[a] 2,000,000\nCr. Gain on Sale of Building[g] 300,000\n```\n\n| Component | Change |\n|---|--:|\n| Net investment in capital assets | ($600,000) |\n| Restricted | 0 |\n| Unrestricted | 900,000 |\n| Total net position (the gain) | $300,000 |\n\nThe appraised value of $950,000 plays no part: neither the carrying amount nor the cash received depends on it. See [Selling a Capital Asset](/bar/governmental-transactions-and-items/net-position-and-components#selling-a-capital-asset).",
       "followups": [
         "How would a loss on the sale change the components?",
         "Why is accumulated depreciation removed in the entry?",
         "Does selling land work the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01074.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01074.mcq-explain-choices": 2,
-    "MCQ-BAR-01074.mcq-concept": 2,
+    "MCQ-BAR-01074.mcq-explain-choices": 3,
+    "MCQ-BAR-01074.mcq-concept": 3,
     "MCQ-BAR-01074.mcq-steps": 1
   }
 }

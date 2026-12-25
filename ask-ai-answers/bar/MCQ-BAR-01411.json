@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01411.mcq-concept.v2",
+      "id": "MCQ-BAR-01411.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A buyer who fears rising prices buys futures. If prices rise, the futures gain offsets the higher cost. If prices fall, the futures loss offsets the saving.\n\nSo the hedged quantity costs the futures price, $4.60, and the rest costs the spot price. Net cost = spot cost + futures loss (or - gain).\n\nThe hedge protects against rises but gives up savings when prices fall. See [Market (Price) Risk](/bar/business-analysis-prospective/risk-management#market-price-risk).",
+      "text": "The question tests how a futures hedge manages market (price) risk for a buyer of a commodity.\n\nThe idea: market risk is the risk of loss from changes in market prices. A company that must buy a commodity later fears rising prices, so it buys futures contracts now. If prices rise, the futures gain and offset the higher purchase price. If prices fall, the futures lose, offsetting the cheaper purchase. Either way, the hedged quantity costs the futures price.\n\nThe rule: net cost = quantity bought × spot price at purchase, plus the loss or minus the gain on the futures, where the gain or loss is (spot price at settlement - futures price) × hedged quantity. That always works out to the futures price on the hedged quantity and the spot price on the unhedged quantity.\n\nApplied to Bear: it hedges 150,000 of its 200,000 bushels at $4.60. The price falls to $4.20, so it buys all the corn for $840,000 and loses $0.40 × 150,000 = $60,000 on the futures. The net cost is $900,000, the same as 150,000 × $4.60 plus 50,000 × $4.20. The $4.40 spot price on the day Bear bought the futures plays no part; the hedge locks in the futures price, not the price at the time.\n\nThe chapter's Grizzly Industries oil example in [Market (Price) Risk](/bar/business-analysis-prospective/risk-management#market-price-risk) shows the same lock-in when prices rise and when they fall.",
       "followups": [
         "Is a futures hedge sharing risk under COSO?",
         "What does Bear give up by hedging with futures?",
         "How would a full hedge change the net cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01411.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01411.mcq-explain-choices": 1,
-    "MCQ-BAR-01411.mcq-concept": 2,
+    "MCQ-BAR-01411.mcq-concept": 3,
     "MCQ-BAR-01411.mcq-steps": 1
   }
 }

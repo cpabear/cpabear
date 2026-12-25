@@ -3,16 +3,16 @@
   "hash": "9ad24c04c089",
   "answers": [
     {
-      "id": "MCQ-REG-01240.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01240.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $24,000; long-term capital gain. A tax-free contribution carries over Sarah's basis and holding period to Grizzly.\n\n**$4,000; short-term capital gain.** This treats Grizzly as buying the land for $50,000 on March 1. Neither basis nor holding period restarts.\n\n**$4,000; long-term capital gain.** The character is right, but Grizzly's basis is $30,000, not $50,000.\n\n**$24,000; short-term capital gain.** This starts the holding period at contribution. Sarah's four years count.\n\n**$24,000; long-term capital gain.** This is the answer: $54,000 - $30,000 = $24,000, held more than a year, and separately stated on Schedule K.",
+      "text": "The answer is $24,000; long-term capital gain. Because a contribution is tax free, the partnership takes the partner's carryover basis in the property, and the partner's holding period carries over with it.\n\n**$4,000; short-term capital gain.** This treats the contribution as if Grizzly bought the land for its $50,000 fair market value on March 1, 2026: a new basis and a new holding period. A tax-free contribution gives Grizzly neither. It steps into Sarah's position.\n\n**$4,000; long-term capital gain.** The character is right, because the holding period does carry over, but the basis is wrong. Grizzly's basis is Sarah's $30,000 adjusted basis, not the $50,000 value, so the gain is not $54,000 - $50,000 = $4,000.\n\n**$24,000; short-term capital gain.** The amount is right, but this starts Grizzly's holding period on the contribution date, giving only five months. Sarah's four years of holding count toward Grizzly's, so Grizzly has held the land for more than a year.\n\n**$24,000; long-term capital gain.** This is the answer. The gain is $54,000 - $30,000 = $24,000, and with Sarah's holding period added to Grizzly's, it is long-term capital gain, separately stated on Schedule K.\n\nThe $20,000 of gain built into the land when Sarah contributed it ($50,000 - $30,000) was not taxed at the contribution. Carryover basis preserves it, so it is taxed when Grizzly sells.",
       "followups": [
         "What is Sarah's outside basis after the contribution?",
         "What if the land had been subject to a mortgage?",
         "Why doesn't Grizzly get a fair market value basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01240.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01240.mcq-explain-choices": 2,
+    "MCQ-REG-01240.mcq-explain-choices": 3,
     "MCQ-REG-01240.mcq-concept": 1,
     "MCQ-REG-01240.mcq-steps": 1
   }

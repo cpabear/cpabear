@@ -3,33 +3,33 @@
   "hash": "ad2c7a02b420",
   "answers": [
     {
-      "id": "MCQ-BAR-00960.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00960.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the August court award to a resident hurt at city hall in May. It gives evidence about a condition that existed at June 30, so GASB 105 recognizes it.\n\n**An August court award to a resident hurt at city hall in May.** This is the answer. The city adjusts its liability for the claim.\n\n**A September sale of $10,000,000 of general obligation bonds.** A new condition, so disclose it with an estimate of its effect.\n\n**An August flood that destroys a bridge the city owns.** The bridge was intact at June 30. Disclose if significant.\n\n**A September law that cuts the state aid the city will receive for Year 3.** It says nothing about June 30. Disclose if significant.",
+      "text": "The answer is the August court award to a resident hurt at city hall in May. Under GASB 105, a subsequent event that gives evidence about conditions that existed at the statement date is a recognized event, and it adjusts the estimates in the statements.\n\n**An August court award to a resident hurt at city hall in May.** This is the answer. The injury happened before June 30, so the condition, the city's exposure to the claim, existed at the statement date. The August award is evidence of the size of that liability, and the city adjusts its liability for the claim in its Year 2 statements.\n\n**A September sale of $10,000,000 of general obligation bonds.** A bond issue after year-end does not relate to conditions at the statement date. It is a nonrecognized event, described in the notes with an estimate of its effect.\n\n**An August flood that destroys a bridge the city owns.** The bridge was intact at June 30, so the flood reflects a condition that arose after the statement date. It is a nonrecognized event, disclosed if significant.\n\n**A September law that cuts the state aid the city will receive for Year 3.** The law changes future aid and gives no evidence about conditions at June 30. It is a nonrecognized event, disclosed if significant.\n\nAll four events fall between June 30 and October 20, Year 2, so all are subsequent events. The notes also disclose October 20, Year 2, as the date through which subsequent events were evaluated.",
       "followups": [
         "What does \"available to be issued\" mean under GASB 105?",
         "What must the notes say about the flood?",
         "What if the resident had been hurt in July?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00960.mcq-concept.v2",
+      "id": "MCQ-BAR-00960.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Subsequent events** occur after the statement date but before the statements are **available to be issued**: complete under GAAP, with all approvals.\n\n| Kind | Test | Treatment |\n|---|---|---|\n| Recognized | Evidence about conditions at the statement date | Adjust the statements |\n| Nonrecognized | Conditions arising afterward | If significant, disclose with an estimate of effect, or say none can be made |\n\nThe May injury existed at June 30, so the August award is recognized. The notes also give the date events were evaluated through.\n\nSee [Other Required Disclosures](/bar/governmental-financial-statements/notes-to-financial-statements#other-required-disclosures).",
+      "text": "This question tests the GASB 105 split between **recognized** and **nonrecognized** subsequent events.\n\nThe idea: the statements describe the government as of the statement date. News that arrives later can still sharpen that picture if it is about something that already existed on that date. News about something new belongs to the next period: readers are told about it, but the statements are not changed.\n\nThe rule: subsequent events are those that occur after the statement date but before the statements are **available to be issued**, meaning they are complete under GAAP and every approval needed for issuance has been obtained. The notes disclose the date through which subsequent events were evaluated.\n\n| Kind | Test | Treatment |\n|---|---|---|\n| Recognized event | Gives evidence about conditions that existed at the statement date | Adjusts the estimates in the statements |\n| Nonrecognized event | Arises from conditions after the statement date | Not recorded; if significant, described in the notes with an estimate of its effect or a statement that one cannot be made |\n\nApplied here: the resident was hurt in May, so the claim existed at June 30, and the August award shows its size: a recognized event. The bond sale, the flood, and the aid cut all arise from conditions after June 30, so they are nonrecognized events. See [Other Required Disclosures](/bar/governmental-financial-statements/notes-to-financial-statements#other-required-disclosures).",
       "followups": [
         "What are other examples of nonrecognized events?",
         "What if no estimate of the flood's effect can be made?",
         "Is a major customer's bankruptcy a recognized event?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00960.mcq-explain-choices": 2,
-    "MCQ-BAR-00960.mcq-concept": 2,
+    "MCQ-BAR-00960.mcq-explain-choices": 3,
+    "MCQ-BAR-00960.mcq-concept": 3,
     "MCQ-BAR-00960.mcq-remember": 1
   }
 }

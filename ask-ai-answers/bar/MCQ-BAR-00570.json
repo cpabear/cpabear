@@ -3,28 +3,28 @@
   "hash": "5d88221367da",
   "answers": [
     {
-      "id": "MCQ-BAR-00570.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00570.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $140,000. The original grant-date cost was 5,000 × $6 = $30,000, and the repricing added ($4 - $1) × 5,000 = $15,000. So APIC (stock options) holds $45,000. Employees pay the new $20 price, $100,000 in all. After $5,000 of par, APIC gets $100,000 + $45,000 - $5,000 = $140,000.\n\n**$125,000.** This leaves out the $15,000 incremental cost, so it closes only $30,000 of the option balance.\n\n**$140,000.** This is the answer:\n\n```journal\nDr. Cash[a] 100,000\nDr. Additional Paid-In Capital (Stock Options)[e] 45,000\nCr. Common Stock[e] 5,000\nCr. Additional Paid-In Capital[e] 140,000\n```\n\n**$145,000.** This leaves out the $5,000 credit to common stock for the 5,000 shares of $1 par stock.\n\n**$190,000.** This uses the old $30 price for the cash. After the repricing, employees pay $20 a share.",
+      "text": "The answer is $140,000. The repricing added incremental cost of ($4 - $1) × 5,000 = $15,000, so APIC (stock options) holds the original $30,000 (5,000 × $6) plus $15,000, or $45,000, by the time the options vest. On exercise, employees pay the new $20 price, $100,000 in all. The credits must equal the $145,000 coming in, so after $5,000 of par to common stock, APIC gets $140,000.\n\n**$125,000.** This leaves out the incremental cost of the repricing: $100,000 + $30,000 - $5,000 = $125,000. The $15,000 of incremental cost was recognized over Years 2 and 3 and credited to APIC (stock options), so the balance closed on exercise is $45,000.\n\n**$140,000.** This is the answer:\n\n```journal\nDr. Cash[a] 100,000\nDr. Additional Paid-In Capital (Stock Options)[e] 45,000\nCr. Common Stock[e] 5,000\nCr. Additional Paid-In Capital[e] 140,000\n```\n\n**$145,000.** This credits all of the cash and the option balance to APIC and leaves out common stock. Issuing 5,000 shares of $1 par stock requires a $5,000 credit to common stock.\n\n**$190,000.** This uses the original $30 exercise price: 5,000 × $30 = $150,000 of cash, + $45,000 - $5,000 = $190,000. After the repricing, employees pay $20 a share, or $100,000.\n\nThe $35 share price on the exercise date is there to distract. For an equity-classified award, the exercise entry uses the cash received and the option balance, not the market value of the shares.",
       "followups": [
         "How was the $15,000 recognized over Years 2 and 3?",
         "What if the options expired unexercised instead?",
         "What if Polar had repriced after the options vested?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00570.mcq-concept.v2",
+      "id": "MCQ-BAR-00570.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A repricing is treated as an exchange of old options for new. The incremental cost, ($4 - $1) × 5,000 = $15,000, is added to unrecognized cost. With the original $30,000 of cost, the balance in APIC (stock options) reaches $45,000.\n\nAt exercise, the entry brings in the cash paid and closes that balance into common stock (at par) and APIC. Nothing is remeasured, so the $35 share price plays no role. The credits must equal the $100,000 cash plus the $45,000 balance. See [Example: Bear Co. Reprices Its Options](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-bear-co-reprices-its-options).",
+      "text": "This question combines two parts of the chapter: modification accounting and the entry to record an exercise.\n\n**The modification.** Lowering the exercise price is a repricing, treated as an exchange of the old options for new ones. The employees gain the difference in value: ($4 - $1) × 5,000 = $15,000 of incremental cost. The options were unvested, so that amount joins the original cost not yet recognized ($30,000 - $10,000 = $20,000), and the $35,000 is recognized over Years 2 and 3. All of it is credited to APIC (stock options).\n\n| Source | Amount in APIC (stock options) |\n|---|--:|\n| Original grant-date cost (5,000 × $6) | $30,000 |\n| Incremental cost of the repricing | 15,000 |\n| Balance at vesting | $45,000 |\n\n**The exercise.** When employees exercise an equity-classified option, the entry brings in the cash they pay and closes the option balance into common stock (at par) and APIC. Nothing is remeasured, so the $35 share price on that date plays no role. The cash is the new $20 exercise price × 5,000 = $100,000.\n\nPutting it together: $100,000 + $45,000 = $145,000 of debits, $5,000 credited to common stock, and $145,000 - $5,000 = $140,000 credited to APIC. See [Example: Bear Co. Reprices Its Options](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-bear-co-reprices-its-options).",
       "followups": [
         "How much expense did Polar recognize in Year 2?",
         "Why isn't the $35 share price used at exercise?",
         "What if the repricing had lowered the options' value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00570.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00570.mcq-explain-choices": 2,
-    "MCQ-BAR-00570.mcq-concept": 2,
+    "MCQ-BAR-00570.mcq-explain-choices": 3,
+    "MCQ-BAR-00570.mcq-concept": 3,
     "MCQ-BAR-00570.mcq-steps": 1
   }
 }

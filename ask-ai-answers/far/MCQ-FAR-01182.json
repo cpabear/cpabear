@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01182.mcq-concept.v2",
+      "id": "MCQ-FAR-01182.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An asset retirement obligation (ARO) is a legal duty to remove or clean up an asset when it is retired. It is recorded at present value, and the same amount is added to the asset's cost.\n\nEach period:\n\n- The **liability** grows by accretion expense: rate × beginning balance. This is an operating expense, not interest.\n- The **asset retirement cost** is depreciated over the asset's life.\n\nBecause the balance grows, Polar's accretion rises every year. See [Asset Retirement Obligations (ASC 410-20)](/far/liabilities/current-liabilities-and-contingencies#asset-retirement-obligations-asc-410-20).",
+      "text": "This question tests how an asset retirement obligation (ARO) is measured after it is first recognized. An ARO is a legal obligation to dismantle, remove, or remediate a long-lived asset when it is retired. It is recorded at the present value of the future cost, so the liability starts well below the cash that will be spent and must grow to that amount by the retirement date.\n\nThe rule, under ASC 410-20: the obligation is recognized at fair value, the present value of the estimated cost at the credit-adjusted risk-free rate, and the same amount is added to the asset as the asset retirement cost. Each period, the liability grows by accretion expense, the rate times the obligation's beginning balance, and the asset retirement cost is depreciated over the asset's useful life. Accretion is an operating expense, not interest expense.\n\nApplied to Polar: the obligation is $2,000,000 × 0.362446 = $724,892. Year 1 accretion of $724,892 × 7% = $50,742 brings it to $775,634, and Year 2 accretion is $775,634 × 7% = $54,294. Because the base grows, accretion rises every year, and by the end of Year 15 it has carried the obligation to $2,000,000. Depreciation of the asset retirement cost stays at $48,326 a year.\n\nThe chapter's section on [Asset Retirement Obligations (ASC 410-20)](/far/liabilities/current-liabilities-and-contingencies#asset-retirement-obligations-asc-410-20) walks through an offshore platform the same way.",
       "followups": [
         "How is an increase in the removal estimate discounted?",
         "What entry records Year 2 accretion?",
         "Why is accretion not classified as interest expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01182.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-01182.mcq-explain-choices": 1,
-    "MCQ-FAR-01182.mcq-concept": 2,
+    "MCQ-FAR-01182.mcq-concept": 3,
     "MCQ-FAR-01182.mcq-steps": 1
   }
 }

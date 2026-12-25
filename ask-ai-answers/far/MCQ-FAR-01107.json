@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01107.mcq-concept.v2",
+      "id": "MCQ-FAR-01107.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A 3% note in an 8% market hides part of the financing charge in the price. So the note is recorded at the present value of all its cash receipts at the market rate. A note at a market rate would be recorded at face.\n\nThe gap between face and present value is a discount. Under the effective interest method, each year's interest income is the market rate times the beginning carrying amount. That covers both the cash interest and part of the discount. See [Notes Receivable](/far/assets/cash-and-receivables#notes-receivable).",
+      "text": "The question tests how to account for a note receivable whose stated rate is unreasonably low.\n\nThe idea: a 3% note when the market charges 8% means part of the price Bear charged is really hidden financing. To keep sales and interest honest, Bear splits the note: the present value of its cash flows is the sale, and the rest is interest earned over the note's life.\n\nThe rule: an interest-bearing note at a market rate is recorded at face. A non-interest-bearing note, or one with an unreasonably low stated rate, is recorded at the present value of its future cash receipts, discounted at the market rate. The difference from face is a discount, amortized to interest income under the effective interest method: each year's interest income is the market rate times the carrying amount at the start of the year.\n\nApplied to Bear: the cash flows are $200,000 at maturity and $6,000 of interest each year. Their present value at 8% is $200,000 × 0.793832 + $6,000 × 2.577097 = $174,229, so Bear records sales revenue of $174,229 and a $25,771 discount. Year 1 interest income is $174,229 × 8% = $13,938: $6,000 received in cash and $7,938 of discount amortization, which raises the carrying amount to $182,167.\n\nSee [Notes Receivable](/far/assets/cash-and-receivables#notes-receivable).",
       "followups": [
         "What would Year 2 interest income be?",
         "How would an established cash price change the measurement?",
         "Why not record the note at its $200,000 face amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01107.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-01107.mcq-explain-choices": 1,
-    "MCQ-FAR-01107.mcq-concept": 2,
+    "MCQ-FAR-01107.mcq-concept": 3,
     "MCQ-FAR-01107.mcq-steps": 1
   }
 }

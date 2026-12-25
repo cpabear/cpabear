@@ -3,33 +3,33 @@
   "hash": "1a72cea0dd55",
   "answers": [
     {
-      "id": "MCQ-AUD-00177.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00177.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the sample size for confirming receivables at year-end. That is the extent of one procedure, which goes in the audit plan. The others shape the whole audit, so they belong in the strategy.\n\n**The dates for communicating with the audit committee.** These are reporting objectives, which are set in the overall strategy rather than the plan.\n\n**The sample size for confirming receivables at year-end.** This is the answer. The plan turns the strategy into detailed procedures.\n\n**The decision to use a valuation specialist on goodwill.** This is a resources decision, made in the strategy.\n\n**The locations and subsidiaries to be covered by the audit.** This is scope, the first thing the strategy considers.",
+      "text": "The answer is the sample size for confirming receivables at year-end. How many receivables to confirm is the extent of a specific substantive procedure at the assertion level, and the audit plan is where the nature, timing, and extent of further audit procedures are set out. The other three choices are decisions about the scope, timing, and direction of the audit, which belong to the overall audit strategy.\n\n**The dates for communicating with the audit committee.** Reporting deadlines and the key dates for communications with management and those charged with governance are reporting objectives. Reporting objectives are part of the overall audit strategy.\n\n**The sample size for confirming receivables at year-end.** This is the answer. A sample size is the extent of one further audit procedure, and when the confirmations are sent is its timing. The plan turns the strategy into procedures like this one.\n\n**The decision to use a valuation specialist on goodwill.** Which team members and specialists to assign is a resources decision. Resources are considered in establishing the strategy, because they shape the staffing, timing, and budget of the whole engagement.\n\n**The locations and subsidiaries to be covered by the audit.** The locations or components to be covered define the scope of the audit, the first thing the strategy considers.\n\nAll four are planning decisions, which is what makes the question hard. The test is level of detail: a decision about the engagement as a whole (what is in scope, when, who) is strategy, and a decision about how one procedure is performed is the plan.",
       "followups": [
         "Is the timing of the confirmations also part of the plan?",
         "Where do higher-risk areas get documented, strategy or plan?",
         "Does the strategy have to be set before the plan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00177.mcq-concept.v2",
+      "id": "MCQ-AUD-00177.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The **overall audit strategy** sets the scope, timing, and direction of the audit. The **audit plan** turns it into specific procedures: the strategy is the \"what and why\", the plan the \"how\".\n\n- **Strategy:** components covered, reporting objectives and key dates, materiality and higher-risk areas, preliminary activity results, resources, and work of others.\n- **Plan:** nature, timing, and extent of risk assessment and further audit procedures.\n\nA sample size is the extent of one procedure, so it goes in the plan. See [Overall Audit Strategy and Audit Plan](/aud/audit-planning-and-risk-assessment/planning-the-audit#overall-audit-strategy-and-audit-plan).",
+      "text": "This question tests the difference between the overall audit strategy and the audit plan. The two terms are sometimes used loosely, but they describe different things. The strategy sets the scope, timing, and direction of the audit. The plan turns the strategy into specific procedures.\n\nIn establishing the strategy, the auditor considers the scope (the reporting framework and the locations or components covered), the reporting objectives (deadlines and key dates for communications), significant factors (materiality, higher-risk areas, significant changes), the results of the preliminary activities, the resources (team members, specialists, time), and the use of the work of others.\n\nThe plan is more detailed. It describes the nature, timing, and extent of planned risk assessment procedures and of planned further audit procedures, meaning tests of controls and substantive procedures at the assertion level, plus any other procedures the standards require.\n\n| Decision about Polar | Category | Document |\n|---|---|---|\n| Dates for communicating with the audit committee | Reporting objectives | Strategy |\n| Using a valuation specialist on goodwill | Resources | Strategy |\n| Locations and subsidiaries covered | Scope | Strategy |\n| Sample size for confirming receivables | Extent of a further audit procedure | Plan |\n\nThe book's exam tip puts it in a phrase: the strategy is the \"what and why,\" and the plan is the \"how.\" A sample size says how one procedure will be done, so it is documented in the audit plan. See [Overall Audit Strategy and Audit Plan](/aud/audit-planning-and-risk-assessment/planning-the-audit#overall-audit-strategy-and-audit-plan).",
       "followups": [
         "Are both the strategy and the plan updated during the audit?",
         "Where does materiality fit, strategy or plan?",
         "Do risk assessment procedures belong in the plan too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00177.mcq-explain-choices": 2,
-    "MCQ-AUD-00177.mcq-concept": 2,
+    "MCQ-AUD-00177.mcq-explain-choices": 3,
+    "MCQ-AUD-00177.mcq-concept": 3,
     "MCQ-AUD-00177.mcq-remember": 1
   }
 }

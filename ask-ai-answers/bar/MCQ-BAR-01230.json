@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01230.mcq-concept.v2",
+      "id": "MCQ-BAR-01230.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An encumbrance holds part of an appropriation for an order. When goods arrive, reverse it at the estimate and record the expenditure at the actual invoice.\n\nWhen the rest of an order is canceled, reverse the remaining encumbrance. No expenditure is recorded for goods that never arrive.\n\nSo the parks order used only the $52,000 invoice. See [Partial Deliveries and Canceled Orders](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#partial-deliveries-and-canceled-orders).",
+      "text": "This question tests what a canceled order does to the encumbrance and the appropriation.\n\nThe idea: an encumbrance is a hold on part of the appropriation for an order. When goods arrive, the hold for that part comes off and the actual cost goes on as an expenditure. When the rest of the order is canceled, nothing will arrive, so the remaining hold simply comes off, and that authority is free to spend again. No expenditure is recorded for goods that never arrive.\n\nThe rule: on a partial delivery, reverse the encumbrance for the estimated cost of the part received and record the expenditure at the actual invoice. On cancellation, reverse the remaining encumbrance. Then:\n\n$$\\text{Available Appropriation} = \\text{Appropriations} - \\text{Expenditures} - \\text{Outstanding Encumbrances}$$\n\nThe parks department's order runs like this:\n\n```journal\nDr. Encumbrances[bud] 90,000\nCr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 90,000\n```\n\n```journal\nDr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 50,000\nCr. Encumbrances[bud] 50,000\n```\n\n```journal\nDr. Expenditures[xp] 52,000\nCr. Vouchers Payable[l] 52,000\n```\n\n```journal\nDr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 40,000\nCr. Encumbrances[bud] 40,000\n```\n\nNothing remains encumbered, and expenditures total $380,000 + $52,000 = $432,000, so $600,000 - $432,000 - $0 = $168,000 remains available. In the end, the order used only the $52,000 actual cost of what arrived. See [Partial Deliveries and Canceled Orders](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#partial-deliveries-and-canceled-orders).",
       "followups": [
         "Why is the encumbrance reversed at $50,000, not $52,000?",
         "How much of the $90,000 is freed in total?",
         "Can the freed authority be spent on something else?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01230.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01230.mcq-explain-choices": 1,
-    "MCQ-BAR-01230.mcq-concept": 2,
+    "MCQ-BAR-01230.mcq-concept": 3,
     "MCQ-BAR-01230.mcq-steps": 1
   }
 }

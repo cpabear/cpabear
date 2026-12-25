@@ -3,33 +3,33 @@
   "hash": "7d08fada572e",
   "answers": [
     {
-      "id": "MCQ-REG-00845.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00845.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the partnership agreement and any amendments to it. The agreement sets each partner's share. Validation checks only show the numbers agree with each other.\n\n**The percentages used on the prior year's return.** The agreement may have changed, or last year may have been wrong.\n\n**The partners' capital account balances at year end.** Capital balances do not set profit shares. Partners with unequal capital may share equally.\n\n**The partnership agreement and any amendments to it.** This is the answer. It is the source document for item J, as the stock ledger is for an S corporation.\n\n**The partners' ending shares of partnership liabilities.** Debt shares follow allocation rules and are not profit percentages.",
+      "text": "The answer is the partnership agreement and any amendments to it. The agreement sets each partner's share. Validation checks prove only that the percentages add up and that the K-1s tie to Schedule K, not that the percentages are the right ones.\n\n**The percentages used on the prior year's return.** Last year's percentages show what the partners had then. If the agreement has changed since, or last year's return was wrong, comparing with it repeats the error.\n\n**The partners' capital account balances at year end.** Profit shares are set by the agreement, not by capital balances. Partners with different capital accounts can share profits equally, and partners with equal capital can share them unequally.\n\n**The partnership agreement and any amendments to it.** This is the answer. The agreement, as amended, is the source document for item J, just as the stock ledger and the dates of transfers are for an S corporation's allocations.\n\n**The partners' ending shares of partnership liabilities.** Liability shares follow from the agreement and the debt allocation rules. They are not the profit shares, so matching them would not prove the allocation.\n\nThe chapter's Grizzly Partners exercise shows why this step matters: a return that gave each partner a one-third share would total 100%, tie to Schedule K, and pass every check, yet every K-1 would be wrong if the agreement said 50%, 30%, and 20%.",
       "followups": [
         "What do the validation checks on the K-1s actually prove?",
         "How does a reviewer check an S corporation's allocations?",
         "What if the agreement changed partway through the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00845.mcq-concept.v2",
+      "id": "MCQ-REG-00845.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A validation check tests whether the return agrees with itself. Percentages totaling 100% and K-1s adding up to Schedule K show only that. They cannot show the percentages are the right ones.\n\nA return giving three partners one-third each would pass every check, yet be wrong if the agreement said 50%, 30%, and 20%.\n\nSo compare item J with the partnership agreement, and S corporation shares with the stock ledger by days held. See [Review checklist](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#review-checklist).",
+      "text": "This question tests the limit of validation checks and the review step they cannot replace.\n\nIn plain English, a validation check tests whether the return agrees with itself. Percentages that total 100% and K-1s that add up to Schedule K are both signs of internal agreement. Neither says whether the percentages match what the partners actually agreed to. Only the document that sets the shares can do that.\n\n| Question | What answers it |\n|---|---|\n| Do the item J percentages total 100%? | A validation check |\n| Do the K-1s add up to Schedule K? | A validation check |\n| Are these the right percentages for these partners? | The partnership agreement, as amended |\n\nThe other choices are documents a reviewer might glance at, but none sets profit shares. Last year's return may be outdated or wrong, capital balances and profit shares often differ, and liability shares follow their own allocation rules.\n\nThe chapter's checklist puts it as a rule: item J percentages should match the partnership agreement, and S corporation shares should match the stock ledger, by days held. As the Grizzly Partners exercise concludes, the validation checks prove the arithmetic; only the partnership agreement proves the allocation. See [Review checklist](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#review-checklist).",
       "followups": [
         "What caused Grizzly's K-1s to total 110%?",
         "Do guaranteed payments follow the item J percentages?",
         "Is a negative capital account a sign of misallocation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00845.mcq-explain-choices": 2,
-    "MCQ-REG-00845.mcq-concept": 2,
+    "MCQ-REG-00845.mcq-explain-choices": 3,
+    "MCQ-REG-00845.mcq-concept": 3,
     "MCQ-REG-00845.mcq-remember": 1
   }
 }

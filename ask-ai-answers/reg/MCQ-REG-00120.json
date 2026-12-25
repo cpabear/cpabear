@@ -3,16 +3,16 @@
   "hash": "b55540da930d",
   "answers": [
     {
-      "id": "MCQ-REG-00120.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00120.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that no contract was formed, because Polar revoked the offer before Kodiak accepted. Even a promise to keep an offer open can be revoked unless the offeree paid for it or the UCC firm offer rule applies.\n\n**A contract was formed, because Polar promised to keep the offer open until March 31.** Only an option contract, which Kodiak would have to pay for, would bind Polar.\n\n**A contract was formed, because Polar's signed letter was a firm offer.** The UCC firm offer rule covers a merchant's signed offer to buy or sell goods. Land is not goods.\n\n**No contract was formed, because Polar revoked the offer before Kodiak accepted.** This is the answer. The revocation took effect by phone on March 10. The March 15 acceptance came too late.\n\n**A contract was formed, because the revocation of a written offer for land was oral.** A revocation may be oral, even when the written offer concerns land.",
+      "text": "The answer is that no contract was formed, because Polar revoked the offer before Kodiak accepted. An offeror may revoke at any time before acceptance, even after promising to keep the offer open, unless the offeree paid for that promise or the UCC's merchant firm offer rule applies. Neither exception fits.\n\n**A contract was formed, because Polar promised to keep the offer open until March 31.** A promise to hold an offer open binds the offeror only if the offeree gives something for it, which creates an option contract. Kodiak gave nothing, so Polar's promise did not bind it, and Polar was free to revoke.\n\n**A contract was formed, because Polar's signed letter was a firm offer.** The firm offer rule belongs to the UCC and covers a merchant's signed offer to buy or sell goods. Land is not goods, so the common law governs, and the common law has no such rule.\n\n**No contract was formed, because Polar revoked the offer before Kodiak accepted.** This is the answer. The revocation took effect when Kodiak received it by phone on March 10. Kodiak mailed its acceptance on March 15, five days after the offer had ended, so there was nothing left to accept. The mailbox rule does not help Kodiak: an acceptance takes effect on dispatch only if the offer is still open when it is sent.\n\n**A contract was formed, because the revocation of a written offer for land was oral.** The Statute of Frauds requires a signed writing for the contract to sell land, not for every communication about it. A revocation may be oral, and it is effective once the offeree receives it.",
       "followups": [
         "How could Kodiak have kept the offer open?",
         "What if Polar had been a merchant selling goods?",
         "When does a revocation take effect?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00120.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00120.mcq-explain-choices": 2,
+    "MCQ-REG-00120.mcq-explain-choices": 3,
     "MCQ-REG-00120.mcq-concept": 1,
     "MCQ-REG-00120.mcq-remember": 1
   }

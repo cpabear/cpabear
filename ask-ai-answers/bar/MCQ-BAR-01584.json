@@ -3,28 +3,28 @@
   "hash": "8ac4a3029009",
   "answers": [
     {
-      "id": "MCQ-BAR-01584.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01584.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $150,000. The lower of cost and net realizable value (NRV) test is done in dollars, and there cost is below NRV.\n\n**$140,000.** This remeasures the written-down MXN 2,800,000 at $0.050, carrying the peso write-down into dollars. In dollars, no write-down is needed.\n\n**$150,000.** This is the answer. Cost, MXN 3,000,000 × $0.050, is below NRV, MXN 2,800,000 × $0.060 = $168,000.\n\n**$168,000.** This is dollar NRV. Inventory is never written up above its cost.\n\n**$180,000.** This puts cost at the $0.060 current rate. Cost keeps its historical rate from the purchase.",
+      "text": "The answer is $150,000. The lower of cost and net realizable value test is applied in the functional currency, the dollar, with cost at its historical rate and NRV, a current price, at the current rate. So a write-down in the peso books does not automatically carry into dollars.\n\n**$140,000.** This takes the peso write-down at face value and remeasures the written-down MXN 2,800,000 at the $0.050 historical rate. That skips the dollar test. In dollars, NRV is $168,000 and cost is $150,000, so no write-down is needed, and the one in the peso books is reversed.\n\n**$150,000.** This is the answer. Cost is MXN 3,000,000 × $0.050 = $150,000. NRV is MXN 2,800,000 × $0.060 = $168,000. The lower amount is cost, so the inventory is reported at $150,000.\n\n**$168,000.** This is dollar NRV. It would be the carrying amount only if it were below cost. Inventory is not written up above its cost, and here cost is the lower figure.\n\n**$180,000.** This remeasures cost at the current rate, MXN 3,000,000 × $0.060, as if inventory were monetary. Inventory at cost is nonmonetary, so cost keeps the rate from when the goods were bought. Only NRV, a current price, takes the current rate.\n\nThe reversal makes sense: the peso strengthened from $0.050 to $0.060 after Panda bought the goods, so the pesos they will bring in are worth more dollars than the pesos Panda paid for them. The $0.055 average rate plays no part.",
       "followups": [
         "When is a write-down needed in dollars but not pesos?",
         "Where does a dollar write-down appear in the statements?",
         "How are equity securities at fair value remeasured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01584.mcq-concept.v2",
+      "id": "MCQ-BAR-01584.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Cost is a past price, so it takes the historical rate. Net realizable value is today's price, so it takes the current rate.\n\nApply the lower of cost and NRV test in the functional currency. So a write-down in the peso books may be reversed in dollars, and one may be needed in dollars when none is needed in pesos.\n\nHere the peso strengthened after the purchase, lifting dollar NRV above dollar cost. See [Assets Carried at Current Value](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#assets-carried-at-current-value).",
+      "text": "The question tests how the temporal method treats an asset measured at a current price, here through the lower of cost and net realizable value test.\n\nThe idea: the temporal method remeasures each nonmonetary item at the rate on the date of the price it is carried at. Cost is a past price, so it keeps the historical rate. NRV is a price at the balance sheet date, so it takes the current rate. Comparing the two in dollars can give a different answer than comparing them in pesos.\n\nThe rule: apply the lower of cost and NRV test in the functional currency. A write-down may be needed in dollars when none is needed in pesos, and a write-down in the peso books may have to be reversed in dollars if dollar NRV still exceeds dollar cost.\n\nApplied here: in pesos, NRV of MXN 2,800,000 is below cost of MXN 3,000,000, so Panda wrote the inventory down. In dollars, cost is MXN 3,000,000 × $0.050 = $150,000 and NRV is MXN 2,800,000 × $0.060 = $168,000. NRV is above cost, so no write-down belongs in the remeasured statements, and the inventory is reported at $150,000. The peso's rise since the purchase is what makes the difference.\n\nSee [Assets Carried at Current Value](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#assets-carried-at-current-value).",
       "followups": [
         "What if the peso had weakened to $0.045 instead?",
         "How did the chapter's Panda example produce a write-down?",
         "Which other assets take the current rate under remeasurement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01584.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01584.mcq-explain-choices": 2,
-    "MCQ-BAR-01584.mcq-concept": 2,
+    "MCQ-BAR-01584.mcq-explain-choices": 3,
+    "MCQ-BAR-01584.mcq-concept": 3,
     "MCQ-BAR-01584.mcq-steps": 1
   }
 }

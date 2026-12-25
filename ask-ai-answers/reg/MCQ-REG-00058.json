@@ -3,33 +3,33 @@
   "hash": "300c90d7ed3a",
   "answers": [
     {
-      "id": "MCQ-REG-00058.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00058.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the $60 taxi fare, logged at the time with its date, place, and purpose. Section 274(d) requires adequate records of amount, time and place, and business purpose for travel. A receipt is needed only for lodging and for other expenses of $75 or more.\n\n**A $150 hotel bill, recorded in a log but with no receipt.** Lodging always needs a receipt or other documentary evidence, whatever the amount.\n\n**A $400 cash gift to her church, supported only by her bank statement.** A gift of $250 or more needs a contemporaneous written acknowledgment from the charity. A bank record is not enough.\n\n**A $60 taxi fare, logged at the time with its date, place, and purpose.** This is the answer. The log was made at the time, and a $60 fare needs no receipt.\n\n**Business mileage on her car, estimated at year-end from memory.** A car is listed property under Section 274(d), which does not allow estimates.",
+      "text": "The answer is the $60 taxi fare, logged at the time with its date, place, and purpose. Travel falls under §274(d), which requires adequate records of the amount, the time and place, and the business purpose, and Taylor's log supplies all of them. A receipt is needed only for lodging and for other expenses of $75 or more.\n\n**A $150 hotel bill, recorded in a log but with no receipt.** Lodging always needs documentary evidence, such as the hotel's itemized bill, whatever the amount. The log covers the §274(d) details, but without the receipt the item is not adequately substantiated.\n\n**A $400 cash gift to her church, supported only by her bank statement.** A contribution of $250 or more needs a contemporaneous written acknowledgment from the charity. A bank record shows money left her account, but it does not satisfy that rule.\n\n**A $60 taxi fare, logged at the time with its date, place, and purpose.** This is the answer. The log is an adequate record of everything §274(d) asks for, made at or near the time. The fare is under $75 and is not lodging, so no receipt is required.\n\n**Business mileage on her car, estimated at year-end from memory.** A car is listed property, which falls under §274(d), and that section does not allow estimates. Taylor needs records made at or near the time of each trip, and a reconstruction from memory at year-end is exactly what the rule shuts out.",
       "followups": [
         "What records does §274(d) require for business gifts?",
         "What if the taxi fare had been $90?",
         "When does a noncash contribution need an appraisal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00058.mcq-concept.v2",
+      "id": "MCQ-REG-00058.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The taxpayer must prove deductions, and some items need specific proof, even when the expense was real.\n\n| Item | What is required |\n|---|---|\n| Travel, gifts, and listed property (§274(d)) | Adequate records or sufficient evidence of the amount, time and place, and business purpose; no estimates |\n| Receipts for business expenses | Documentary evidence for any lodging, and for any other expense of $75 or more |\n| Cash or property contributions of $250 or more | A contemporaneous written acknowledgment from the charity |\n| Noncash contributions over $5,000 | A qualified appraisal, in most cases |\n\nTaylor's hotel bill lacks a receipt, her $400 gift lacks the church's acknowledgment, and her mileage is an estimate. Her taxi log meets the rules, and no receipt is needed under $75. See [Substantiation](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#substantiation).",
+      "text": "This question tests the substantiation rules: what evidence a taxpayer needs before a deduction holds up.\n\nIn plain English, the taxpayer bears the burden of proving the deductions on a return, and for some items the Code spells out exactly what proof is enough. Missing the specific requirement can sink a deduction for an expense that was real.\n\n| Item | What is required |\n|---|---|\n| Travel, gifts, and listed property (§274(d)) | Adequate records or sufficient evidence of the amount, time and place, and business purpose; no estimates |\n| Receipts for business expenses | Documentary evidence for any lodging, and for any other expense of $75 or more |\n| Cash or property contributions of $250 or more | A contemporaneous written acknowledgment from the charity |\n| Noncash contributions over $5,000 | A qualified appraisal, in most cases |\n\nRun each of Taylor's items through its row. The hotel bill is lodging, so it needs a receipt, which she lacks. The $400 church gift is over $250, so it needs the church's acknowledgment, not a bank statement. Her car is listed property, so year-end estimates fail. The taxi fare is travel under $75: a contemporaneous log with the amount, date, place, and purpose meets §274(d), and no receipt is required. See [Substantiation](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#substantiation).",
       "followups": [
         "What if Taylor had the hotel's itemized bill?",
         "Does the IRS ever bear the burden of proof?",
         "Why can travel be disallowed even if the trip happened?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00058.mcq-explain-choices": 2,
-    "MCQ-REG-00058.mcq-concept": 2,
+    "MCQ-REG-00058.mcq-explain-choices": 3,
+    "MCQ-REG-00058.mcq-concept": 3,
     "MCQ-REG-00058.mcq-remember": 1
   }
 }

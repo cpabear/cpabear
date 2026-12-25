@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00053.mcq-concept.v2",
+      "id": "MCQ-FAR-00053.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A component held for sale is measured at the **lower of carrying amount or fair value less costs to sell**. A write-down is an impairment loss reported in discontinued operations.\n\nThe loss from discontinued operations has two parts, both net of tax:\n\n1. the component's operating income or loss for the period\n2. any gain or loss on disposal, including the impairment\n\nIt is shown below income from continuing operations.\n\nSee [Measuring and Presenting the Results](/far/financial-statement-presentation/income-statement#measuring-and-presenting-the-results).",
+      "text": "This question tests how to measure the results of a discontinued operation that is held for sale at year-end.\n\nOnce a component is classified as held for sale, Bear expects to recover its cost by selling it, not by using it. So it is measured at the **lower of its carrying amount or fair value less costs to sell**, and any write-down is an impairment loss. That loss belongs in discontinued operations, alongside the component's own results.\n\nLoss from discontinued operations therefore has two parts, each reported net of tax:\n\n1. Income or loss from operations of the component for the period\n2. Gain or loss on disposal, including any impairment loss recognized when the component is classified as held for sale\n\n| Bear's restaurant division | Pretax | Net of 25% tax |\n|---|---:|---:|\n| Loss from operations | $160,000 | $120,000 |\n| Impairment loss ($1,500,000 - $1,300,000) | 200,000 | 150,000 |\n| **Loss from discontinued operations** | **$360,000** | **$270,000** |\n\nThe write-down:\n\n```journal\nDec 31, Year 2\nDr. Loss on impairment (discontinued operations)[lo] 200,000\nCr. Net assets of discontinued component[a] 200,000\n```\n\nThe total, $270,000, is reported below income from continuing operations. The impairment may be shown on the face of the income statement or disclosed in the notes. See [Measuring and Presenting the Results](/far/financial-statement-presentation/income-statement#measuring-and-presenting-the-results).",
       "followups": [
         "Why are costs to sell deducted from fair value?",
         "What if fair value less costs to sell exceeded $1,500,000?",
         "How would Bear present the two parts on the statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00053.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00053.mcq-explain-choices": 1,
-    "MCQ-FAR-00053.mcq-concept": 2,
+    "MCQ-FAR-00053.mcq-concept": 3,
     "MCQ-FAR-00053.mcq-steps": 1
   }
 }

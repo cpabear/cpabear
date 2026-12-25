@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00633.mcq-concept.v2",
+      "id": "MCQ-REG-00633.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Both fixes turn on the same $15,000, the bargain element (value at exercise minus price paid).\n\n**Wages:** line 1a is box 1 of Form W-2. Box 12 code V only marks the bargain element already inside box 1, so adding it counts it twice.\n\n**Basis:** that taxed bargain element adds to the basis of the shares, so basis is their value at exercise. Tom's Form 1099-B shows only the price paid, so copying it taxes the amount again.\n\nThe holding period starts the day after exercise. See [Shares From Employee Stock Options](/reg/taxation-of-individuals/how-to-review-form-1040#shares-from-employee-stock-options).",
+      "text": "This review question combines two rules from the chapter, one about Form W-2 and one about Form 1099-B, and both turn on the same $15,000.\n\n**Wages.** Line 1a is box 1 of Form W-2. Box 12 explains parts of box 1; it does not add to it. Code V marks the bargain element of a nonqualified stock option, which the employer has already included in box 1. Adding it again, as the draft did, counts it twice.\n\n**Basis.** When an employee exercises a nonqualified stock option, the bargain element (value at exercise minus the price paid) is compensation, so it becomes part of the basis of the shares. Basis equals the price paid plus that income, which is the shares' value at exercise. The broker's Form 1099-B shows only the $12,000 Tom paid, so a draft that copies it taxes the bargain element again.\n\n| Item | Draft | Corrected |\n|---|---:|---:|\n| Wages, line 1a | $115,000 | $100,000 |\n| Basis of the shares | 12,000 | 27,000 |\n| Short-term gain on the $30,000 sale | 18,000 | 3,000 |\n| Gross income from these items | $133,000 | $103,000 |\n\nThe holding period starts the day after the exercise, so a sale in October after a February exercise is short-term. The draft counted the $15,000 three times; the correction counts it once and reduces gross income by $30,000. See [Shares From Employee Stock Options](/reg/taxation-of-individuals/how-to-review-form-1040#shares-from-employee-stock-options).",
       "followups": [
         "When does the holding period for option shares start?",
         "Which other box 12 codes are already in box 1?",
         "What if Tom had sold the shares for $25,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00633.mcq-steps.v2",
+      "id": "MCQ-REG-00633.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Wages.** Box 1, $100,000, already includes the code V $15,000.\n2. **Bargain element.** $27,000 - $12,000 = $15,000.\n3. **Basis.** $12,000 + $15,000 = $27,000.\n4. **Gain.** $30,000 - $27,000 = $3,000.\n5. **Holding period.** February to October is under a year: short-term.\n\nThe answer is **$100,000; $3,000**.",
+      "text": "1. **Wages.** Box 1 is $100,000, and it already includes the $15,000 marked with code V. Line 1a: $100,000.\n2. **Bargain element.** $27,000 value at exercise - $12,000 paid = $15,000, the code V amount, already taxed as wages.\n3. **Basis.** $12,000 + $15,000 = $27,000.\n4. **Gain.** $30,000 - $27,000 = $3,000.\n5. **Holding period.** Exercised in February 2026 and sold in October 2026: short-term.\n6. **Answer in the order asked.** $100,000; $3,000.\n7. **Measure the correction.** Draft: $115,000 + $18,000 = $133,000. Corrected: $100,000 + $3,000 = $103,000. Gross income falls by $30,000.\n\nOn the exam, when one amount shows up on two forms, as the bargain element does here in box 12 of the Form W-2 and in the gap in the Form 1099-B basis, make sure it is counted exactly once.",
       "followups": [
         "How does Tom show the $15,000 on Form 8949?",
         "What if the broker had reported a $27,000 basis?",
         "What if Tom had sold the shares for $27,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00633.mcq-explain-choices": 1,
-    "MCQ-REG-00633.mcq-concept": 2,
-    "MCQ-REG-00633.mcq-steps": 2
+    "MCQ-REG-00633.mcq-concept": 3,
+    "MCQ-REG-00633.mcq-steps": 3
   }
 }

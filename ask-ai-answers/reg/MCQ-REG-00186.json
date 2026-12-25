@@ -3,16 +3,16 @@
   "hash": "bfa7ead34e82",
   "answers": [
     {
-      "id": "MCQ-REG-00186.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00186.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $18,000. The credit before phase-out is 50% × $60,000 = $30,000, reduced by 6/15 for size, or $12,000.\n\n**$10,800.** This removes 16/25 of the credit. The reduction counts only the full-time equivalents above 10, divided by 15, not all of them divided by 25.\n\n**$12,000.** This is 6/15 × $30,000, the reduction itself, not what is left.\n\n**$18,000.** This is the answer. Grizzly has 16 - 10 = 6 above 10, so it loses $12,000. Wages are below the reduction point, so $30,000 - $12,000 = $18,000.\n\n**$30,000.** This skips the phase-out, which 16 full-time equivalents trigger.",
+      "text": "The answer is $18,000. The credit before the phase-out is 50% × $60,000 = $30,000, and Grizzly's 6 full-time equivalents above 10 reduce it by 6/15, or $12,000.\n\n**$10,800.** This reduces the credit by 16/25, dividing all of Grizzly's FTEs by 25: $30,000 × 16/25 = $19,200 off, leaving $10,800. The reduction counts only the FTEs above 10 and divides them by 15. Zero credit at 25 FTEs is where the formula ends, not how it is computed.\n\n**$12,000.** This keeps 6/15 of the credit instead of taking it away: 6/15 × $30,000 = $12,000. The 6/15 is the reduction, so Grizzly keeps the other 9/15.\n\n**$18,000.** This is the answer. Grizzly is a taxable employer, so the credit starts at 50% of the $60,000 of premiums it pays (not the $80,000 total), or $30,000. It has 16 - 10 = 6 FTEs above 10, so the size reduction is 6/15 × $30,000 = $12,000. Its average wages are below the indexed amount, so there is no wage reduction. The credit is $30,000 - $12,000 = $18,000.\n\n**$30,000.** This is the full credit with no phase-out. With 16 FTEs, Grizzly has 6 more than 10, so its credit is reduced by 6/15.\n\nThe $20,000 of premiums the employees pay plays no part in the credit; it only confirms that Grizzly pays more than half of the premiums.",
       "followups": [
         "What if Grizzly's wages were one-fifth above the indexed amount?",
         "At how many FTEs does the credit disappear?",
         "Can Grizzly claim the credit again in 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00186.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00186.mcq-steps.v2",
+      "id": "MCQ-REG-00186.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the base.** Grizzly's own $60,000 of premiums.\n2. **Apply the taxable rate.** 50% × $60,000 = $30,000.\n3. **Compute the size reduction.** 16 - 10 = 6, and 6 ÷ 15 = 40%. Then 40% × $30,000 = $12,000.\n4. **Check wages.** They are below the reduction point, so nothing is lost.\n5. **Subtract.** $30,000 - $12,000 = **$18,000**.",
+      "text": "1. **Find the base.** Use only the premiums Grizzly pays: $60,000. The employees' $20,000 does not count.\n2. **Apply the rate.** Grizzly is a taxable employer, so the rate is 50%: 50% × $60,000 = $30,000.\n3. **Compute the size reduction.** FTEs above 10: 16 - 10 = 6. Fraction: 6 ÷ 15 = 40%. Reduction: 40% × $30,000 = $12,000.\n4. **Compute the wage reduction.** Average wages are below the indexed amount, so it is $0.\n5. **Subtract.** $30,000 - $12,000 - $0 = $18,000.\n\nThe answer is $18,000.\n\nOn the exam, test the size fraction at both ends: it must take nothing at 10 FTEs and everything at 25. (FTEs - 10) ÷ 15 passes both tests; FTEs ÷ 25 fails the first. Then check by the fraction kept: 9/15 × $30,000 = $18,000.",
       "followups": [
         "What if Grizzly had 22 FTEs instead?",
         "What if Grizzly were tax-exempt?",
         "What if Grizzly had only 10 FTEs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00186.mcq-explain-choices": 2,
+    "MCQ-REG-00186.mcq-explain-choices": 3,
     "MCQ-REG-00186.mcq-concept": 1,
-    "MCQ-REG-00186.mcq-steps": 2
+    "MCQ-REG-00186.mcq-steps": 3
   }
 }

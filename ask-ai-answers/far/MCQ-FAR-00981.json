@@ -3,33 +3,33 @@
   "hash": "31c03493c9ed",
   "answers": [
     {
-      "id": "MCQ-FAR-00981.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00981.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As a $225,000 deduction from equity.\" Under the cost method, treasury stock is carried at what it cost, 5,000 × $45 = $225,000, and is subtracted in stockholders' equity.\n\n**As a $225,000 noncurrent investment.** This treats the shares like another company's stock. A company cannot own itself, so its own shares are not an asset.\n\n**As a $225,000 reduction of retained earnings.** This charges the purchase against accumulated earnings. Under the cost method, the cost goes to a separate treasury stock account, and retained earnings does not change.\n\n**As a $5,000 reduction of common stock.** This removes the 5,000 shares at their $1 par, as a retirement or the par value method would. Under the cost method, common stock does not change.\n\n**As a $225,000 deduction from equity.** This is the answer.",
+      "text": "The answer is \"As a $225,000 deduction from equity.\" Under the cost method, the treasury shares are carried at what Bear paid for them, 5,000 × $45 = $225,000, in a treasury stock account that is subtracted in arriving at total stockholders' equity.\n\n**As a $225,000 noncurrent investment.** Treasury stock is not an asset. A company cannot own a claim on itself: buying back its own shares returns capital to the owners who sold, so equity shrinks rather than an investment appearing.\n\n**As a $225,000 reduction of retained earnings.** Under the cost method, the purchase does not touch retained earnings. The whole cost is debited to treasury stock, which sits in equity as its own line.\n\n**As a $5,000 reduction of common stock.** This removes the shares at par, 5,000 × $1, as a retirement or the par value method would. Under the cost method, common stock still shows all the shares issued at par, and the shares bought back are carried at their full cost in their own account.\n\n**As a $225,000 deduction from equity.** This is the answer. The purchase is recorded at cost:\n\n```journal\nOct 1, Year 2\nDr. Treasury stock[ce] 225,000\nCr. Cash[a] 225,000\n```\n\nThe balance sheet then shows \"Treasury stock, at cost (5,000 shares)\" as a deduction, usually after the other components of equity. Bear's balance sheet lists it last, as ($225,000), in arriving at total stockholders' equity of $3,157,500.",
       "followups": [
         "Where does the buyback appear in the statement of cash flows?",
         "Why does common stock still show 210,000 shares?",
         "Do treasury shares count when computing dividends?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00981.mcq-concept.v2",
+      "id": "MCQ-FAR-00981.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Treasury stock is the company's own stock that it bought back and has not retired. The buyback hands cash to owners, so equity shrinks. It is never an asset.\n\nUnder the cost method:\n\n- Debit treasury stock for the cost, 5,000 × $45 = $225,000.\n- Leave common stock, additional paid-in capital, and retained earnings alone.\n- Show treasury stock as a deduction in stockholders' equity, usually last.\n\nSee [Statements of Changes in Stockholders' Equity](/far/financial-statement-presentation/sample-financial-statements#statements-of-changes-in-stockholders-equity).",
+      "text": "This question tests how treasury stock is reported under the cost method.\n\nTreasury stock is a company's own stock that it has bought back and not retired. In plain terms, buying back shares hands cash back to some of the owners, so it shrinks the owners' stake in the company. That is why it can never be an asset: a company cannot hold a claim against itself.\n\nUnder the cost method:\n\n- The purchase is debited to a treasury stock account at its cost, 5,000 × $45 = $225,000.\n- Common stock and additional paid-in capital are left alone, so common stock still shows all 210,000 shares issued at par, with the caption or a note giving the number held in the treasury.\n- Retained earnings is left alone too.\n- On the balance sheet, treasury stock is a deduction in stockholders' equity, usually the last component.\n\nBear's Year 2 equity section shows the result:\n\n| Component | Amount |\n|---|---:|\n| Common stock, 210,000 shares issued | $210,000 |\n| Additional paid-in capital | 1,190,000 |\n| Retained earnings | 1,966,000 |\n| Accumulated other comprehensive income | 16,500 |\n| Treasury stock, at cost (5,000 shares) | (225,000) |\n| Total stockholders' equity | $3,157,500 |\n\nSo the shares are reported as a $225,000 deduction from equity. Apple, by contrast, retires the shares it buys back and charges their cost against retained earnings, so its balance sheet shows no treasury stock. See [Statements of Changes in Stockholders' Equity](/far/financial-statement-presentation/sample-financial-statements#statements-of-changes-in-stockholders-equity).",
       "followups": [
         "How does the buyback affect weighted-average shares outstanding?",
         "Where does the buyback show in the equity statement?",
         "Why does Apple's balance sheet show no treasury stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00981.mcq-explain-choices": 2,
-    "MCQ-FAR-00981.mcq-concept": 2,
+    "MCQ-FAR-00981.mcq-explain-choices": 3,
+    "MCQ-FAR-00981.mcq-concept": 3,
     "MCQ-FAR-00981.mcq-remember": 1
   }
 }

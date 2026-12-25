@@ -3,33 +3,33 @@
   "hash": "83dfaa6cbfe2",
   "answers": [
     {
-      "id": "MCQ-ISC-00543.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00543.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is One administrator controls both the data and its keys. This breaks separation of duties. The other practices are sound key management.\n\n**The keys are rotated on a schedule of only once a year.** Scheduled rotation is what key management calls for, and a yearly schedule is not unsound. Immediate rotation is needed only if compromise is suspected.\n\n**The keys are backed up at a second site for recovery.** Secure, separate backups are required, because data under a lost key cannot be recovered.\n\n**The keys are kept in a system apart from the database.** This is also required, so a stolen database copy cannot be read.\n\n**One administrator controls both the data and its keys.** This is the answer. Dana can reach the encrypted data and alone controls the keys that decrypt it. She could read every record and hide it. Move key administration to the security team, ideally with dual control.",
+      "text": "The answer is one administrator controls both the data and its keys. Every other practice in the stem is sound key management; the weakness is a failure of separation of duties.\n\n**The keys are rotated on a schedule of only once a year.** Rotating keys on a set schedule is what key management calls for, so that any one key protects a limited amount of data. The word \"only\" invites a candidate to see a weakness, but nothing in key management makes a yearly schedule unsound. Rotation at once is needed when a compromise is suspected, and nothing suggests one here.\n\n**The keys are backed up at a second site for recovery.** Backing up keys securely and separately is required, because data encrypted under a lost key cannot be recovered. This is a strength, not a weakness.\n\n**The keys are kept in a system apart from the database.** Storing keys apart from the data they protect is also required, so that a stolen copy of the database cannot be read. Again a strength.\n\n**One administrator controls both the data and its keys.** This is the answer. Dana manages the database servers and is the only person who can administer the key management system. She can reach the encrypted data and holds the keys that decrypt it, so the encryption does not protect the payroll records from her, and no one else can see what she does with the keys. She could read every record and hide having done so.\n\nThe fix is to move key administration to the security team, ideally with dual control, so that no one person controls both the data and its keys.",
       "followups": [
         "What is the difference between split knowledge and dual control?",
         "When must keys be rotated outside the schedule?",
         "What is a hardware security module?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00543.mcq-concept.v2",
+      "id": "MCQ-ISC-00543.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Whoever holds a key can read the data, so **key management** covers a key's whole life: generate it randomly, distribute it through protected channels, store it apart from the data, rotate it, back it up securely, and destroy it when no longer needed.\n\nIt also needs **separation of duties**: the people who run a database should not control its keys. Sensitive operations often add **split knowledge** (no one knows a whole key) and **dual control** (two people must act together).\n\nKingfisher's storage, rotation, and backup are sound. But Dana runs the database and alone runs the key system, so encryption is no barrier to her.\n\nSee [Key Management](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#key-management).",
+      "text": "This question tests key management, and in particular the separation of duties it depends on.\n\nEncryption turns the problem of protecting data into the problem of protecting keys: whoever holds a key can read the data. So **key management** covers a key's whole life:\n\n- **Generate** keys randomly, at the length the algorithm calls for.\n- **Distribute** them only through protected channels.\n- **Store** them apart from the data, in a key management system or a hardware security module.\n- **Rotate** them on a schedule, and at once when a compromise is suspected.\n- **Back them up** securely and separately.\n- **Destroy** them, with every backup copy, when they are no longer needed.\n\nIt also depends on **separation of duties**. The people who run a database should not also control its keys, or one person could read everything and hide having done so. Sensitive key operations often add **split knowledge**, so no one person knows a whole key, and **dual control**, so two people must act together.\n\nKingfisher passes the life-cycle checks in the stem: separate storage, yearly rotation, and a backup at the recovery site. It fails on separation of duties. Dana administers the database and is the only administrator of the key system, so for her the encryption is no barrier, and no one checks her use of the keys. That is why the weakness is that one administrator controls both the data and its keys. See [Key Management](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#key-management).",
       "followups": [
         "Who should administer Kingfisher's keys instead of Dana?",
         "Why must destroyed keys include every backup copy?",
         "How does an HSM keep keys from leaving it?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00543.mcq-explain-choices": 2,
-    "MCQ-ISC-00543.mcq-concept": 2,
+    "MCQ-ISC-00543.mcq-explain-choices": 3,
+    "MCQ-ISC-00543.mcq-concept": 3,
     "MCQ-ISC-00543.mcq-remember": 1
   }
 }

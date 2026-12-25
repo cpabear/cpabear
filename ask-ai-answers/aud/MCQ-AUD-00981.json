@@ -3,16 +3,16 @@
   "hash": "f4a781a5929f",
   "answers": [
     {
-      "id": "MCQ-AUD-00981.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00981.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an emphasis-of-matter paragraph on the basis, and no alert restricting use. AU-C 800 requires the paragraph for a special-purpose framework, and tax-basis statements meant for general use need no restriction.\n\n**An emphasis-of-matter paragraph on the basis, and no alert restricting use.** This is the answer. The paragraph refers to Note 1, so readers know the statements are not GAAP. The report is not restricted, which fits Polar giving its statements to its bank, shareholders, and suppliers.\n\n**An emphasis-of-matter paragraph on the basis, plus an alert restricting use.** An alert is required for a contractual basis, or a regulatory basis not intended for general use. The income tax basis is neither.\n\n**An other-matter paragraph on the basis, and no alert restricting use.** The basis is described in Note 1, inside the statements, so the paragraph is an emphasis-of-matter paragraph.\n\n**No paragraph on the basis, since Note 1 already describes it.** The paragraph points to the note; the note does not replace it.",
+      "text": "The answer is an emphasis-of-matter paragraph on the basis, and no alert restricting use. AU-C 800 requires the emphasis paragraph for a special-purpose framework such as the tax basis, and tax-basis statements meant for general use need no restriction.\n\n**An emphasis-of-matter paragraph on the basis, and no alert restricting use.** This is the answer. The paragraph refers to Note 1, which describes the income tax basis and how it differs from GAAP, because readers need to know the statements are not prepared under GAAP. A report on tax-basis statements is not restricted as to use, which fits Polar giving its statements to its bank, its shareholders, and several suppliers.\n\n**An emphasis-of-matter paragraph on the basis, plus an alert restricting use.** The emphasis paragraph is right, but the alert is not. An alert restricting use is required for statements prepared on a contractual basis, or on a regulatory basis not intended for general use. The income tax basis is neither.\n\n**An other-matter paragraph on the basis, and no alert restricting use.** The basis is described in Note 1, within the financial statements, so the paragraph that points to it is an emphasis-of-matter paragraph, not an other-matter paragraph.\n\n**No paragraph on the basis, since Note 1 already describes it.** The note is what the paragraph points to; it does not replace the paragraph. AU-C 800 requires the emphasis-of-matter paragraph even though the note describes the basis.\n\nNeither paragraph would modify the opinion, which stays unmodified.",
       "followups": [
         "What would change if Polar used a contractual basis?",
         "Where would the alert go if one were required?",
         "Does a cash-basis report work the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-00981.mcq-concept.v2",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00981.mcq-explain-choices": 2,
+    "MCQ-AUD-00981.mcq-explain-choices": 3,
     "MCQ-AUD-00981.mcq-concept": 2,
     "MCQ-AUD-00981.mcq-remember": 1
   }

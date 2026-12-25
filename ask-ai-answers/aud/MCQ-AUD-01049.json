@@ -3,33 +3,33 @@
   "hash": "32e75d54b572",
   "answers": [
     {
-      "id": "MCQ-AUD-01049.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01049.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The two may together be a significant deficiency or a material weakness.\" Both terms are defined as \"a deficiency, or combination of deficiencies,\" so deficiencies are also judged together.\n\n**The two may together be a significant deficiency or a material weakness.** This is the answer. Both affect the valuation of inventory, which is material. Together they leave no reliable check on the cost or the reserve.\n\n**The two cannot be a material weakness, because neither alone is significant.** Deficiencies affecting the same balance or assertion raise the likelihood of misstatement, so together they can be worse than either.\n\n**The two cannot be a material weakness, because no misstatement was found.** Severity depends on what could happen, not on what did.\n\n**The two are combined only if each is at least a significant deficiency.** There is no such limit. Combining matters most for less severe ones.",
+      "text": "The answer is \"The two may together be a significant deficiency or a material weakness.\" The definitions of both terms speak of \"a deficiency, or combination of deficiencies,\" so the auditor evaluates deficiencies together as well as one at a time.\n\n**The two may together be a significant deficiency or a material weakness.** This is the answer. Both deficiencies affect the same account and assertion, the valuation of inventory, which is material. Unreviewed changes to the standard cost file and an unchecked slow-moving items report could each let a valuation error through, and together they leave no reliable check on either part of the measurement. If the combination makes a material misstatement reasonably possible, it is a material weakness.\n\n**The two cannot be a material weakness, because neither alone is significant.** This evaluates each deficiency only by itself. Deficiencies that affect the same account balance or assertion increase the likelihood of misstatement in that area, so together they can reach a severity that neither has alone.\n\n**The two cannot be a material weakness, because no misstatement was found.** Severity depends on what could happen, not on whether a misstatement occurred. The clean substantive results support the opinion on the financial statements, but they do not cap the severity of the combination.\n\n**The two are combined only if each is at least a significant deficiency.** Nothing limits combining to deficiencies that are already significant. Evaluating in combination matters most for deficiencies that are each less severe, since that is where the auditor could otherwise miss a serious gap.",
       "followups": [
         "How does the auditor decide whether the combination is a material weakness?",
         "Would deficiencies in different accounts be combined?",
         "What if one control compensated for the other?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01049.mcq-concept.v2",
+      "id": "MCQ-AUD-01049.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Controls work in layers. One gap may be harmless if something else checks the area, but two gaps over the same thing can leave no check at all.\n\nBoth severity terms are defined as \"a deficiency, or combination of deficiencies.\" Deficiencies affecting the same account or disclosure, assertion, or internal control component raise the likelihood of misstatement. So together they may be a significant deficiency or a material weakness though none alone is.\n\nKodiak's unreviewed cost file (the cost of items) and unchecked obsolescence report (the reserve) both hit inventory valuation. If together they make a material misstatement reasonably possible, that is a material weakness. See [Evaluating Deficiencies in Combination](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-deficiencies-in-combination).",
+      "text": "This question tests evaluating control deficiencies in combination.\n\nThe idea is that controls work in layers. One gap may be harmless because something else still checks the area, but two gaps over the same thing can leave it with no check at all. So the auditor does not stop after judging each deficiency on its own.\n\nThe rule comes from the definitions themselves. A significant deficiency and a material weakness are each \"a deficiency, or combination of deficiencies.\" After judging each deficiency alone, the auditor considers whether deficiencies together are more severe. Deficiencies that affect the same account balance or disclosure, the same relevant assertion, or the same component of internal control increase the likelihood of misstatement in that area, so together they may be a significant deficiency or a material weakness even though none of them alone is. The combination is judged by the same two questions as a single deficiency: how likely is it that the deficiencies, working together, let a misstatement through, and how large could it be?\n\nAt Kodiak:\n\n| Deficiency | Part of inventory valuation left unchecked |\n|---|---|\n| Changes to the standard cost file are not reviewed | The cost of items |\n| Obsolescence reserve built from an unchecked slow-moving report | The reserve for obsolete items |\n\nBoth hit the valuation of inventory, a material balance, so the auditor evaluates them together. If the combination makes a material misstatement reasonably possible, it is a material weakness; if not, it may still be a significant deficiency. The clean substantive tests do not change that evaluation, because severity depends on what could happen. See [Evaluating Deficiencies in Combination](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-deficiencies-in-combination).",
       "followups": [
         "Can deficiencies in the same COSO component be combined?",
         "What if one deficiency affected receivables instead?",
         "How must a combined material weakness be communicated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01049.mcq-explain-choices": 2,
-    "MCQ-AUD-01049.mcq-concept": 2,
+    "MCQ-AUD-01049.mcq-explain-choices": 3,
+    "MCQ-AUD-01049.mcq-concept": 3,
     "MCQ-AUD-01049.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "7c63ff2d2027",
   "answers": [
     {
-      "id": "MCQ-ISC-00113.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00113.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is when the code is merged, by a reviewer other than its author. With no manual release step, authorization must move earlier, to the last point where a person can act.\n\n**In a weekly meeting that approves the changes already deployed.** Approval after deployment does not authorize a change before it reaches production. The change may have been live for days.\n\n**When the code is merged, by a reviewer other than its author.** This is the answer. The repository (the code store) is set to block a merge into the main branch until someone else approves. Everything after the merge is automatic.\n\n**At release, when operations staff press the deployment button.** Continuous deployment has no button. Code that passes the tests is released automatically.\n\n**In the automated tests, which approve every change that passes.** Tests show that code works, not that an independent person agreed it should be made.",
+      "text": "The answer is when the code is merged, by a reviewer other than its author. With no manual release step, authorization moves earlier: the repository is set so that a change cannot be merged into the main branch until someone other than its author has reviewed and approved it.\n\n**In a weekly meeting that approves the changes already deployed.** Approval after deployment does not authorize a change before it reaches production. In continuous deployment a change can be live within minutes of passing the tests, so a weekly meeting can only acknowledge what is already running.\n\n**When the code is merged, by a reviewer other than its author.** This is the answer. Merging into the main branch is the last point at which a person stands between the change and production, since everything after it is automatic. Making independent review a condition of the merge puts authorization before deployment, where it belongs. The auditor would inspect the repository settings that require the review, confirm that no one can bypass them, and check that the automated tests act as gates that cannot be skipped.\n\n**At release, when operations staff press the deployment button.** Continuous deployment has no such button. Code that passes the automated tests is released without anyone pressing one, so the auditor would find no authorization there at all.\n\n**In the automated tests, which approve every change that passes.** Automated tests are gates that stop failing changes. They check that the code works, not that an independent person agreed it should be made. A change that passes every test can still be one no one authorized.\n\nIn a pipeline, the control objectives stay the same; the controls move to the points where people can still act.",
       "followups": [
         "How would the auditor confirm the merge rule can't be bypassed?",
         "Who should be able to change the pipeline's configuration?",
         "What should the pipeline log for each change?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00113.mcq-concept.v2",
+      "id": "MCQ-ISC-00113.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In continuous deployment, code that passes the automated tests goes to production on its own. So the control objectives stay the same, but the controls move into the pipeline:\n\n- **Authorization moves earlier.** A change cannot be merged until someone other than its author reviews and approves it.\n- **Automated tests become gates.** A change that fails a required test is stopped, and no one can skip the gate.\n- **The pipeline is protected.** Changing its setup needs the same control as changing code.\n- **The trail is complete.** Every build, test result, approval, and deployment is logged.\n\nPolar's auditor should therefore look for independent approval at the merge. See [Continuous Integration and Continuous Deployment (CI/CD)](/isc/information-systems/change-management#continuous-integration-and-continuous-deployment-cicd).",
+      "text": "This question tests where authorization happens when deployment is automatic.\n\nThe idea in plain English: in a traditional process, someone approves a change before it is released, and an operations person presses the button. In continuous deployment, code that passes the automated tests goes to production on its own. If authorization is going to happen before production, it has to happen at the last step a person still controls: the merge into the shared code.\n\nThe rule: in CI/CD the control objectives do not change, but the controls move into the pipeline.\n\n- **Authorization moves earlier.** The repository is set so that a change cannot be merged until someone other than the author has reviewed and approved it.\n- **Automated tests become gates.** The pipeline stops any change that fails a required test, and no one can skip a gate.\n- **The pipeline itself is protected.** Changes to its configuration need the same control as changes to code.\n- **The trail is complete.** Every build, test result, approval, and deployment is logged.\n\nApplied to Polar, the order management system now releases any change that passes the automated tests, with no manual release step. The auditor wants independent authorization before production, so it should be found at the merge, enforced by the repository's settings. A weekly meeting comes after deployment, there is no release button, and tests check that code works rather than that someone independent approved it. See [Continuous Integration and Continuous Deployment (CI/CD)](/isc/information-systems/change-management#continuous-integration-and-continuous-deployment-cicd).",
       "followups": [
         "What if developers can merge their own code?",
         "Why must test gates be impossible to skip?",
         "Is automatic deployment acceptable without a release manager?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00113.mcq-explain-choices": 2,
-    "MCQ-ISC-00113.mcq-concept": 2,
+    "MCQ-ISC-00113.mcq-explain-choices": 3,
+    "MCQ-ISC-00113.mcq-concept": 3,
     "MCQ-ISC-00113.mcq-remember": 1
   }
 }

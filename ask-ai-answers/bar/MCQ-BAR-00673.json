@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00673.mcq-concept.v2",
+      "id": "MCQ-BAR-00673.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The translation adjustment in AOCI belongs to the investment. What is released depends on the type of sale.\n\n| Sale | Translation adjustment released |\n|---|---|\n| Partial sale of an equity method investment | A pro rata share |\n| Partial sale of a subsidiary, control kept | None; a pro rata share moves to the NCI |\n| Loss of control, even with an interest kept | All of it |\n| Sale of the entire investment | All of it |\n\nThe pro rata fraction is the share of Grizzly's own holding sold, one half, not the 20% of Kodiak's shares.",
+      "text": "This question tests how much of the translation adjustment a partial sale releases, which depends on what kind of investment is sold.\n\nThe idea: the translation adjustment in AOCI belongs to the investment. When part of the investment leaves, the matching part of the adjustment is realized with it. An equity method investment is simply an asset Grizzly holds, so selling half of it realizes half of the adjustment. A subsidiary is different, because the consolidation rules turn on control.\n\n| Sale | Translation adjustment released |\n|---|---|\n| Partial sale of an equity method investment | A pro rata share |\n| Partial sale of a subsidiary, control kept | None; a pro rata share moves to the NCI |\n| Loss of control, even with an interest kept | All of it |\n| Sale of the entire investment | All of it |\n\nGrizzly holds an equity method investment and sells half of it: 20% of Kodiak out of its 40%. It removes half the $800,000 carrying amount, $400,000, and releases half the $60,000 credit, $30,000: $450,000 - $400,000 + $30,000 = $80,000. The remaining $400,000 investment and $30,000 of translation adjustment stay on the books under the equity method.\n\nThe fraction that matters is the fraction of Grizzly's investment sold, one half, not the 20% of Kodiak's shares.",
       "followups": [
         "Why does a subsidiary's partial sale release nothing?",
         "What if Grizzly sold only a quarter of its shares?",
         "Is the $30,000 shown as a reclassification adjustment in OCI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00673.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00673.mcq-explain-choices": 1,
-    "MCQ-BAR-00673.mcq-concept": 2,
+    "MCQ-BAR-00673.mcq-concept": 3,
     "MCQ-BAR-00673.mcq-steps": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00784.mcq-concept.v2",
+      "id": "MCQ-BAR-00784.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The 10% tests pick out large segments one at a time. With many mid-sized segments, the reportable ones could still cover only a small part of the business.\n\nSo their **external** revenue must total at least 75% of consolidated revenue. If it does not, the company adds more operating segments as reportable, even ones that fail every 10% test. The rest go into \"all other.\"\n\n| | 10% revenue test | 75% test |\n|---|---|---|\n| Compares | One segment's revenue | All reportable segments' revenue |\n| Intersegment sales | Included | Excluded |\n| Base | Combined revenue of all operating segments | Consolidated revenue |\n\nSee [The Quantitative Tests](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-quantitative-tests).",
+      "text": "This question tests the 75% test, the check that follows the 10% tests.\n\nThe idea: the 10% tests pick out the large segments one at a time. But a company with many mid-sized segments could end up with reportable segments that cover only a small part of its business. The 75% test makes sure the segments reported separately represent most of what the company sells to the outside world.\n\nThe rule: the external revenue of the reportable segments must total at least 75% of consolidated revenue. If it does not, the company adds more operating segments as reportable, even ones that fail every 10% test, until it reaches 75%. Segments still not reportable go into \"all other.\"\n\nThe two revenue tests treat intersegment sales differently:\n\n| | 10% revenue test | 75% test |\n|---|---|---|\n| Compares | One segment's revenue | All reportable segments' revenue |\n| Intersegment sales | Included | Excluded |\n| Base | Combined revenue of all operating segments | Consolidated revenue |\n\nConsolidated revenue excludes intersegment sales because they are eliminated in consolidation, so the 75% test uses external revenue on both sides. Bear's reportable segments have $5,000,000 of external revenue against a required 75% × $7,000,000 = $5,250,000. That is why Bear must bring in $250,000 more. See [The Quantitative Tests](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-quantitative-tests).",
       "followups": [
         "How many reportable segments is too many?",
         "What base does the profit or loss test use?",
         "How is all other shown in the reconciliations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00784.mcq-steps.v2",
+      "id": "MCQ-BAR-00784.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Add the external revenue of the three reportable segments.** $2,600,000 + $1,500,000 + $900,000 = $5,000,000. Leave out intersegment revenue.\n2. **Compute what the 75% test needs.** 75% of consolidated revenue: 75% × $7,000,000 = $5,250,000.\n3. **Find the shortfall.** $5,250,000 - $5,000,000 = **$250,000**.\n\nBear must treat enough of the other four segments as reportable to add at least that much external revenue.",
+      "text": "1. **Identify the reportable segments.** The three that meet a 10% test: Retail, Wholesale, and Online.\n2. **Add their external revenue only.** $2,600,000 + $1,500,000 + $900,000 = $5,000,000. Leave out the $400,000 and $300,000 of intersegment revenue.\n3. **Compute the 75% requirement.** 75% × $7,000,000 consolidated revenue = $5,250,000.\n4. **Check the base.** Consolidated revenue equals all external revenue: $2,600,000 + $1,500,000 + $900,000 + $2,000,000 = $7,000,000. Intersegment sales are already out of it, so nothing is added back.\n5. **Find the shortfall.** $5,250,000 - $5,000,000 = $250,000.\n\nThe answer is $250,000. Bear must treat enough of its four other segments as reportable to add at least that much external revenue.\n\nOn the exam, cross out the intersegment column before running the 75% test. It belongs to the 10% revenue test only.",
       "followups": [
         "What if Online's external revenue had been $1,200,000?",
         "Does the profit or loss test have a 75% check?",
         "How would intersegment revenue change Retail's 10% test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00784.mcq-explain-choices": 1,
-    "MCQ-BAR-00784.mcq-concept": 2,
-    "MCQ-BAR-00784.mcq-steps": 2
+    "MCQ-BAR-00784.mcq-concept": 3,
+    "MCQ-BAR-00784.mcq-steps": 3
   }
 }

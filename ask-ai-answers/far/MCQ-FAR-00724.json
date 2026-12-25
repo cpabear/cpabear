@@ -3,33 +3,33 @@
   "hash": "199003c36696",
   "answers": [
     {
-      "id": "MCQ-FAR-00724.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00724.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A licensed electrician who rewires the kennel building at no charge.\" Donated services count only if they create or enhance a nonfinancial asset, or use specialized skills the provider has and the NFP would otherwise buy.\n\n**Local high school students who walk and feed the animals on weekends.** This needs no specialized skills and creates no asset.\n\n**A practicing attorney who spends Saturdays answering the shelter's phones.** Answering phones does not use legal skills. The test looks at the service, not the person.\n\n**Board members who attend monthly meetings and approve the annual budget.** Governance is not a specialized service the shelter would buy, and it creates no asset.\n\n**A licensed electrician who rewires the kennel building at no charge.** This is the answer. The work enhances a building and uses specialized skills the shelter would otherwise pay for. It is recorded at fair value.",
+      "text": "The answer is \"A licensed electrician who rewires the kennel building at no charge.\" Contributed services are recognized only if they create or enhance a nonfinancial asset, or if they require specialized skills, are provided by someone with those skills, and would typically be purchased if not donated. The electrician's work meets both tests; the others meet neither.\n\n**Local high school students who walk and feed the animals on weekends.** The work is valuable, but it needs no specialized skills and creates or enhances no nonfinancial asset. Value to the shelter is not the test, so Bear Haven records nothing.\n\n**A practicing attorney who spends Saturdays answering the shelter's phones.** The attorney has specialized skills, but answering phones does not use them. The test looks at the service provided, not at who provides it, so her legal training does not matter.\n\n**Board members who attend monthly meetings and approve the annual budget.** Governance by volunteer board members is not a specialized service the shelter would otherwise buy, and it creates no nonfinancial asset.\n\n**A licensed electrician who rewires the kennel building at no charge.** This is the answer. The rewiring enhances a nonfinancial asset, the kennel building, which meets the first test on its own. It also meets the second: rewiring requires specialized skills, a licensed electrician has them, and the shelter would otherwise pay for the work. Bear Haven recognizes the service at fair value, as contribution revenue and an addition to the building.",
       "followups": [
         "How is the electrician's work measured?",
         "What if the attorney drafted the shelter's contracts instead?",
         "Must Bear Haven say anything about its unrecorded volunteers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00724.mcq-concept.v2",
+      "id": "MCQ-FAR-00724.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An NFP records donated services only if **either** test is met:\n\n1. The services **create or enhance a nonfinancial asset**, such as a building, **or**\n2. **All three** are true: they require **specialized skills**, the provider **has** them, and the NFP would typically **buy** the services if not donated.\n\nA qualifying service is recorded at fair value as contribution revenue. The test is the service, not the person. So an attorney answering phones does not count, while the electrician rewiring the kennel does.\n\nSee [Contributed Services](/far/specialized-reporting/not-for-profit-accounting#contributed-services).",
+      "text": "This question tests when an NFP records donated services. Volunteers give NFPs enormous amounts of time, but most of it is never recorded. The rule records only services that leave behind an asset or that the NFP would otherwise have to buy.\n\nContributed services are recognized as contribution revenue if **either** test is met:\n\n1. The services **create or enhance a nonfinancial asset**, such as a building or equipment, **or**\n2. **All three** of these are true: the services require **specialized skills**, the provider **has** those skills, and the NFP would typically **purchase** the services if they were not donated.\n\nA qualifying service is recorded at fair value, as contribution revenue with an equal expense, or with an asset when it creates or enhances one.\n\n| Volunteer | Enhances an asset? | Specialized skill used? | Recognized? |\n|---|---|---|---|\n| Students walking and feeding animals | No | No | No |\n| Attorney answering phones | No | No, her skill is not used | No |\n| Board members governing | No | No | No |\n| Electrician rewiring the kennel | Yes | Yes | Yes |\n\nThe attorney row carries the lesson: the test is the service, not the person. The electrician meets both tests, so only that service is recognized. See [Contributed Services](/far/specialized-reporting/not-for-profit-accounting#contributed-services).",
       "followups": [
         "What journal entry records the electrician's work?",
         "Would a nurse volunteering in a gift shop count?",
         "How do contributed services differ from contributed materials?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00724.mcq-explain-choices": 2,
-    "MCQ-FAR-00724.mcq-concept": 2,
+    "MCQ-FAR-00724.mcq-explain-choices": 3,
+    "MCQ-FAR-00724.mcq-concept": 3,
     "MCQ-FAR-00724.mcq-remember": 1
   }
 }

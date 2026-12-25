@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00117.mcq-concept.v2",
+      "id": "MCQ-BAR-00117.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Absorption costing puts fixed manufacturing overhead into inventory. Variable costing expenses it as incurred.\n\n| Production compared with sales | Inventory | Higher income |\n|---|---|---|\n| Production greater than sales | Increases | Absorption costing |\n| Production less than sales | Decreases | Variable costing |\n| Production equals sales | No change | Same under both |\n\nSo a manager judged on absorption income can raise profit just by building inventory. Variable costing income cannot be raised that way, which is why many companies use it to evaluate managers. Real cost savings raise income under both methods.\n\nSee [Why the Choice Matters to Managers](/bar/business-analysis-historical/activity-based-and-variable-costing#why-the-choice-matters-to-managers).",
+      "text": "This question tests why the choice between absorption and variable costing matters to managers. The two methods differ in one respect: absorption costing inventories fixed manufacturing overhead, while variable costing expenses it as incurred.\n\nThat difference creates an incentive. Under absorption costing, each unit produced but not sold carries part of the year's fixed overhead into ending inventory, so cost of goods sold falls and income rises, even though sales did not change. A manager rewarded on absorption income can raise reported profit by building inventory, leaving the fixed costs in a warehouse. Variable costing income moves only with sales.\n\n| Production compared with sales | Inventory | Higher income |\n|---|---|---|\n| Production greater than sales | Increases | Absorption costing |\n| Production less than sales | Decreases | Variable costing |\n| Production equals sales | No change | Same under both |\n\nNow test each action against both incomes. Real cost savings, in fixed factory maintenance or in commissions, raise both incomes, because both methods expense those costs. Drawing down inventory lowers absorption income and leaves variable income alone. Only overproduction raises absorption income while leaving variable income unchanged.\n\nThat is why many companies evaluate managers on variable costing income: it cannot be raised by producing for the warehouse. See [Why the Choice Matters to Managers](/bar/business-analysis-historical/activity-based-and-variable-costing#why-the-choice-matters-to-managers).",
       "followups": [
         "Why do companies use variable costing internally?",
         "Does overproducing raise total income over several years?",
         "Which method must Grizzly use in its external statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00117.mcq-explain-choices": 1,
-    "MCQ-BAR-00117.mcq-concept": 2,
+    "MCQ-BAR-00117.mcq-concept": 3,
     "MCQ-BAR-00117.mcq-remember": 1
   }
 }

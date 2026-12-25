@@ -3,28 +3,28 @@
   "hash": "42c49f8fab40",
   "answers": [
     {
-      "id": "MCQ-BAR-01622.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01622.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $60,000. Bear records the warehouse at its $800,000 fair value and treats the $100,000 shortfall in price as rent paid in advance.\n\n**$42,500.** This records the warehouse at the price and ignores the prepayment: $60,000 of rent less $700,000 ÷ 40 of depreciation.\n\n**$60,000.** This is the answer. Lease income is $60,000 plus $20,000 of the prepaid rent, or $80,000. Less $800,000 ÷ 40 = $20,000 of depreciation, that is $60,000.\n\n**$80,000.** This is the lease income alone. Bear keeps the warehouse on its books, so it must depreciate it.\n\n**$140,000.** This takes the whole $100,000 into income at once. It is rent, earned over five years.",
+      "text": "The answer is $60,000. When the buyer-lessor pays less than fair value, it records the asset at fair value and treats the shortfall as rent the seller-lessee paid in advance, recognized over the lease term.\n\n**$42,500.** This makes no off-market adjustment: the warehouse is recorded at the $700,000 price, so depreciation is $700,000 ÷ 40 = $17,500, and lease income is only the $60,000 of cash rent. The buyer-lessor adjusts on the same basis as the seller-lessee, so the warehouse goes on the books at $800,000.\n\n**$60,000.** This is the answer. Lease income is ($300,000 + $100,000) ÷ 5 = $80,000, and depreciation is $800,000 ÷ 40 = $20,000.\n\n**$80,000.** This is lease income alone. In an operating lease, the buyer-lessor keeps the warehouse on its balance sheet and depreciates it, so the $20,000 of depreciation reduces income too.\n\n**$140,000.** This recognizes the whole $100,000 shortfall at once, as if Bear had a gain on a bargain purchase, and adds the $60,000 of rent less $20,000 of depreciation. The shortfall is rent for the five-year lease, so Bear records it as a liability and recognizes it over the term, $20,000 a year.\n\nIt is a coincidence that the answer equals the cash rent: the extra $20,000 of lease income from the prepayment offsets the $20,000 of depreciation. Grizzly's $450,000 carrying amount matters only to Grizzly.",
       "followups": [
         "How would Grizzly record its side of this transfer?",
         "What if Bear had paid more than fair value?",
         "What does Bear record at commencement for the shortfall?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01622.mcq-concept.v2",
+      "id": "MCQ-BAR-01622.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "If the transfer is a sale, the buyer-lessor records the purchase and accounts for the leaseback as a lessor. It adjusts off-market terms as the seller-lessee does.\n\n- **Paid above fair value:** asset at fair value, excess as a loan receivable.\n- **Paid below fair value:** asset at fair value, shortfall as rent paid in advance.\n\nIn an operating lease, all lease payments, including the prepayment, are recognized straight-line. Bear also depreciates the warehouse.\n\nSee [The Buyer-Lessor's Side](/bar/technical-accounting-combinations-and-reporting/leases#the-buyer-lessors-side).",
+      "text": "The question tests the buyer-lessor's side of a sale and leaseback with off-market terms.\n\n**The idea.** The buyer-lessor's accounting mirrors the seller-lessee's. If the transfer is a sale, the buyer has bought an asset and become a lessor. If the price was off-market, the price does not measure the asset, so both parties adjust to fair value and treat the difference as part of the lease or as financing.\n\n**The rule.** If the transfer is a sale, the buyer-lessor records the purchase under the rules that normally apply to the asset and accounts for the leaseback as a lessor, usually under an operating lease. If it paid more than fair value, it records the asset at fair value and the excess as a loan receivable. If it paid less, the shortfall is rent the seller-lessee has paid in advance. In an operating lease, the lessor recognizes the lease payments, including that prepayment, straight-line over the lease term.\n\n**Applied to Bear.** The transfer is a sale (title passes, no repurchase option, operating leaseback). Bear records the warehouse at $800,000, with a $100,000 liability for the prepaid rent. Lease income is ($300,000 + $100,000) ÷ 5 = $80,000 a year, and depreciation is $800,000 ÷ 40 = $20,000, so Year 1 pretax income rises by $60,000.\n\nSee [The Buyer-Lessor's Side](/bar/technical-accounting-combinations-and-reporting/leases#the-buyer-lessors-side) for both off-market cases.",
       "followups": [
         "What does Bear record if the transfer is not a sale?",
         "Why is the leaseback usually an operating lease for Bear?",
         "How does Grizzly measure its gain here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01622.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01622.mcq-explain-choices": 2,
-    "MCQ-BAR-01622.mcq-concept": 2,
+    "MCQ-BAR-01622.mcq-explain-choices": 3,
+    "MCQ-BAR-01622.mcq-concept": 3,
     "MCQ-BAR-01622.mcq-steps": 1
   }
 }

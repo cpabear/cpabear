@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00324.mcq-concept.v2",
+      "id": "MCQ-FAR-00324.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Interest is the price of using money over time, so it builds up month by month, whether or not cash is paid. At each balance sheet date, record the interest for the time passed as expense and a liability.\n\nAccrued interest = Principal × Annual rate × Months outstanding / 12\n\nAt maturity, pay off the accrued interest. Only the Year 2 months are new expense.\n\nSee [Notes Payable and Accrued Interest](/far/liabilities/current-liabilities-and-contingencies#notes-payable-and-accrued-interest).",
+      "text": "This question tests accrued interest on a note that pays all its interest at maturity.\n\nIn plain English: interest is the price of using money over time. Kodiak uses the bank's money from September 1, so the cost builds up month by month, whether or not any cash has been paid. At each balance sheet date, Kodiak records the interest for the time that has passed as an expense and a liability.\n\nThe rule:\n\nAccrued interest = Principal × Annual rate × Months outstanding / 12\n\nApplied to Kodiak's nine-month note, signed September 1, Year 1:\n\n| Period | Months | Interest |\n|---|---:|---:|\n| Year 1: September through December | 4 | $4,000 |\n| Year 2: January through May | 5 | 5,000 |\n| Total | 9 | $9,000 |\n\n```journal\nDec 31, Year 1\nDr. Interest expense[x] 4,000\nCr. Interest payable[l] 4,000\n```\n\nAt maturity, the accrued interest is paid off, and only the Year 2 months are new expense:\n\n```journal\nJun 1, Year 2\nDr. Notes payable[l] 120,000\nDr. Interest payable[l] 4,000\nDr. Interest expense[x] 5,000\nCr. Cash[a] 129,000\n```\n\nSo interest payable at December 31, Year 1, is $4,000, and Year 2 interest expense is $5,000. See [Notes Payable and Accrued Interest](/far/liabilities/current-liabilities-and-contingencies#notes-payable-and-accrued-interest).",
       "followups": [
         "What if Kodiak's fiscal year ended October 31?",
         "How would a note that states no interest differ?",
         "Is the accrued interest part of the note's principal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00324.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00324.mcq-explain-choices": 1,
-    "MCQ-FAR-00324.mcq-concept": 2,
+    "MCQ-FAR-00324.mcq-concept": 3,
     "MCQ-FAR-00324.mcq-steps": 1
   }
 }

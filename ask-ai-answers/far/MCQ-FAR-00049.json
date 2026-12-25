@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00049.mcq-concept.v2",
+      "id": "MCQ-FAR-00049.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A periodic system does not record the cost of each sale. Instead, it works out cost of goods sold at year-end from what was on hand, bought, and left:\n\nBeginning inventory + net purchases - ending inventory\n\n**Net purchases** are what it cost to get the goods: purchases plus freight-in, less purchase returns, allowances, and discounts.\n\nTwo similar items belong elsewhere. Freight-out is a selling expense. Sales discounts reduce sales revenue.\n\nSee [Net Sales and Cost of Goods Sold](/far/financial-statement-presentation/income-statement#net-sales-and-cost-of-goods-sold).",
+      "text": "This question tests the periodic cost of goods sold calculation and which costs belong in it.\n\nUnder a periodic system, Kodiak does not record the cost of each sale as it happens. It works out cost of goods sold at year-end from what it started with, what it bought, and what is left:\n\nBeginning inventory + net purchases = cost of goods available for sale, and cost of goods available for sale - ending inventory = cost of goods sold.\n\n**Net purchases** is the full cost of acquiring the goods: purchases, plus freight-in, less purchase returns and allowances and purchase discounts. Two items in the list look related but belong elsewhere:\n\n- **Freight-out** is the cost of delivering goods to customers. It is a selling expense, below gross profit.\n- **Sales discounts** reduce sales revenue to arrive at net sales. They have nothing to do with what the goods cost.\n\n| Kodiak Corp., Year 2 | Amount |\n|---|---:|\n| Inventory, January 1 | $120,000 |\n| Net purchases ($700,000 + $30,000 - $18,000 - $12,000) | 700,000 |\n| Cost of goods available for sale | 820,000 |\n| Less: Inventory, December 31 | (140,000) |\n| **Cost of goods sold** | **$680,000** |\n\nSee [Net Sales and Cost of Goods Sold](/far/financial-statement-presentation/income-statement#net-sales-and-cost-of-goods-sold).",
       "followups": [
         "Where does freight-out appear on the income statement?",
         "How are sales discounts reported in net sales?",
         "What is cost of goods available for sale used for?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00049.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00049.mcq-explain-choices": 1,
-    "MCQ-FAR-00049.mcq-concept": 2,
+    "MCQ-FAR-00049.mcq-concept": 3,
     "MCQ-FAR-00049.mcq-steps": 1
   }
 }

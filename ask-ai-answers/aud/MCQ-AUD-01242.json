@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01242.mcq-concept.v2",
+      "id": "MCQ-AUD-01242.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In an examination of compliance under AT-C 315, the practitioner gets reasonable assurance and gives an opinion. Management's own statement is a required part.\n\n- Before accepting, the responsible party must accept responsibility for compliance and internal control over it, and evaluate whether the entity complied.\n- During the examination, the practitioner requests a **written assertion** that acknowledges that responsibility and states whether the entity complied.\n- If the party refuses, the practitioner ordinarily **withdraws**.\n\nClean tests do not fill the gap, a qualified opinion is not enough for something so basic, and a review of compliance is not permitted. See [Examination of Compliance](/aud/attestation-and-review-engagements/reporting-on-compliance#examination-of-compliance).",
+      "text": "This question tests the role of the written assertion in an examination of compliance under AT-C 315. In an examination, the practitioner obtains reasonable assurance about whether the entity complied, in all material respects, with the specified requirements and expresses an opinion. Management's own statement of where it stands is a required part of that engagement.\n\nThe rules:\n\n- **Before accepting** the engagement, the practitioner needs the responsible party to accept responsibility for the entity's compliance and for its internal control over compliance, and to evaluate whether the entity complied.\n- **In the examination**, the practitioner requests a **written assertion** from the responsible party. It acknowledges management's responsibility for compliance and states whether the entity complied, as of a point in time or for a period.\n- **If the responsible party refuses** to provide it, the practitioner ordinarily **withdraws** from the engagement.\n\nThe chapter's Sloth Security example shows such an assertion: management states in writing that it complied, in all material respects, with the data security requirements of its contract during the year.\n\nKodiak's management accepted responsibility at the start but now refuses the assertion. The CPA's clean testing does not fill the gap, a qualified opinion is not enough for something this fundamental, and the SSAEs do not permit a review of compliance. So the CPA ordinarily withdraws. See [Examination of Compliance](/aud/attestation-and-review-engagements/reporting-on-compliance#examination-of-compliance).",
       "followups": [
         "What opinion follows if management's assertion is wrong?",
         "What if testing had found material noncompliance?",
         "What level of assurance does an examination give?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01242.mcq-explain-choices": 1,
-    "MCQ-AUD-01242.mcq-concept": 2,
+    "MCQ-AUD-01242.mcq-concept": 3,
     "MCQ-AUD-01242.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "c348170a89ba",
   "answers": [
     {
-      "id": "MCQ-AUD-00413.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00413.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the ERP's pricing setup and the roles allowed to change prices. The control is automated, so its evidence is in the system.\n\n**The pricing manager's signature on each month's sales invoice register.** An automated control leaves no signature. That would be evidence of a manual control.\n\n**The ERP's pricing setup and the roles allowed to change prices.** This is the answer. They show that orders are priced from the master file and that only the pricing manager can change it.\n\n**Written statements from the clerks that they do not change prices.** These are inquiry. They do not show that the system prevents changes.\n\n**The controller's monthly review of gross margin by product line.** This is a different, less precise control. It shows nothing about how the ERP sets prices.",
+      "text": "The answer is the ERP's pricing setup and the roles allowed to change prices. The control is automated, so its evidence is in the system: the configuration that prices every order from the master file, and the user roles that limit who can change prices.\n\n**The pricing manager's signature on each month's sales invoice register.** The control is automated and leaves no signature. A signed register would be evidence of a different, manual control.\n\n**The ERP's pricing setup and the roles allowed to change prices.** This is the answer. Inspecting the configuration shows that orders are priced from the master file; inspecting the roles shows that only the pricing manager can change the master and that clerks cannot change the price on an order. A walkthrough confirms it by trying a transaction the control should stop, as in the Bear Co. case, where a clerk was asked to change the price on a new order and the field was locked.\n\n**Written statements from the clerks that they do not change prices.** Written statements are a form of inquiry. They show what the clerks say, not that the system prevents price changes.\n\n**The controller's monthly review of gross margin by product line.** A margin review is a separate, less precise detective control. It tells the auditor nothing about how the ERP sets prices.\n\nBecause an automated control is only as reliable as the general IT controls that protect its settings, the auditor also considers who can change the price master and the configuration.",
       "followups": [
         "How do general IT controls support the pricing control?",
         "Can the walkthrough also count as a test of operation?",
         "What evidence would a manual pricing control leave?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00413.mcq-concept.v2",
+      "id": "MCQ-AUD-00413.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Where to look depends on the kind of control:\n\n| Control | Evidence |\n|---|---|\n| Manual | Signatures, initials, logs, approvals |\n| Automated | Configuration, user roles, and a test transaction it should block |\n\nAn automated control behaves the same way every time, as long as no one can change or bypass it. So the auditor also considers who can change its settings, which is the job of general IT controls.\n\nFor Honey, that means the pricing setup and user roles. A walkthrough could confirm it by trying to change a price on an order.\n\nSee [Risk and Control Matrix](/aud/internal-control/controls-in-business-processes#risk-and-control-matrix).",
+      "text": "This question tests how the kind of control decides where its evidence is.\n\nA manual control is performed by a person, so it usually leaves a person's mark: a signature, initials, a review log, or an approval record. An automated control is performed by the system, so its evidence is in the system:\n\n| Kind of control | Evidence the auditor examines |\n|---|---|\n| Manual | Signatures, initials, logs, approval records |\n| Automated | The configuration, the user roles, and a test transaction the control should stop |\n\nAn automated control works the same way every time, so seeing it work once shows how it works, provided nobody can change its program or settings or get around it. That proviso is the job of the general IT controls over access and program changes. So the auditor looks at both the control's setup and who can change it.\n\nHoney's control is automated: the ERP prices every order from the price master, clerks cannot change prices on orders, and only the pricing manager can update the master. The evidence is therefore the ERP's pricing setup and the roles allowed to change prices, confirmed in a walkthrough by trying to change a price on a new order. That is how C1 in the Bear Co. case was evaluated: the senior inspected the ERP roles and found the price field locked. See [Risk and Control Matrix](/aud/internal-control/controls-in-business-processes#risk-and-control-matrix).",
       "followups": [
         "Why does the walkthrough try to change a price?",
         "When can one test support operating effectiveness?",
         "What makes the price master a sensitive file?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00413.mcq-explain-choices": 2,
-    "MCQ-AUD-00413.mcq-concept": 2,
+    "MCQ-AUD-00413.mcq-explain-choices": 3,
+    "MCQ-AUD-00413.mcq-concept": 3,
     "MCQ-AUD-00413.mcq-remember": 1
   }
 }

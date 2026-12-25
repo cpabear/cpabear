@@ -3,33 +3,33 @@
   "hash": "f8b79d80de13",
   "answers": [
     {
-      "id": "MCQ-REG-00002.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00002.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is his daughter, who works as a bookkeeper for an unrelated company. Circular 230 lets an individual's immediate family represent the individual, and that right reaches Appeals.\n\n**His daughter.** This is the answer. A child is immediate family. The right comes from that relationship, so her job does not matter. She must present satisfactory identification and proof of authority.\n\n**His neighbor, a retired IRS revenue agent.** Years at the IRS are not a credential. The neighbor never became enrolled and is neither family nor Marcus's employee.\n\n**The AFSP participant who prepared and signed the return.** This person's rights end with the examination, so they do not reach Appeals.\n\n**A full-time employee of Bear Co.** A corporation's employee may represent the corporation, not its shareholders. This Form 1040 is Marcus's own.",
+      "text": "The answer is his daughter, who works as a bookkeeper for an unrelated company. Circular 230 §10.7 lets a member of an individual's immediate family represent the individual, and unlike AFSP rights, that right is not confined to the examination, so it reaches Appeals.\n\n**His daughter.** This is the answer. A child is a member of the immediate family, and the right comes from that relationship, not from her work or training. Her job as a bookkeeper for an unrelated company is there to distract: it neither helps nor hurts. She must present satisfactory identification and proof of authority.\n\n**His neighbor, a retired IRS revenue agent.** Years at the IRS are not a credential. The neighbor never became enrolled, and he is neither a family member nor an employee of Marcus, so no rule lets him represent Marcus.\n\n**The AFSP participant who prepared and signed the return.** This person could have represented Marcus before the revenue agent during the examination. But AFSP representation ends with the examination, and an AFSP participant may not appear before Appeals.\n\n**A full-time employee of Bear Co.** The employment relationship is with Bear, not with Marcus. A full-time employee of a corporation may represent the corporation but not its shareholders, and Marcus's own Form 1040 is not Bear's matter, even though Marcus owns all of Bear's stock.",
       "followups": [
         "Does a stepchild count as immediate family here?",
         "Could Bear's employee represent Bear before Appeals?",
         "How is an executor treated under these rules?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00002.mcq-concept.v2",
+      "id": "MCQ-REG-00002.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Some people may represent a taxpayer because of their relationship, without a professional credential. They must present satisfactory identification and proof of authority, and may not be suspended or disbarred.\n\n| Taxpayer | Who may represent it |\n|---|---|\n| An individual | A member of the immediate family (spouse, parent, child, sibling, grandparent, or grandchild, including step-relatives), or a regular full-time employee of the individual as an employer |\n| A partnership | A general partner or a regular full-time employee |\n| A corporation | A bona fide officer or a regular full-time employee |\n| A trust or estate | A regular full-time employee of the trust or estate |\n\nThese rights reach Appeals, not only the examination. But the relationship must be with the taxpayer being represented. Marcus's daughter has it. Bear's employee does not, because the taxpayer is Marcus, not Bear. See [Limited Practice Without Enrollment](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#limited-practice-without-enrollment).",
+      "text": "This question tests limited practice without enrollment: who may represent a taxpayer because of a relationship to that taxpayer, rather than a professional credential.\n\nAnyone may represent themselves. Beyond that, Circular 230 §10.7 lets a person who presents satisfactory identification and proof of authority represent these taxpayers:\n\n| Taxpayer | Who may represent it |\n|---|---|\n| An individual | A member of the immediate family (spouse, parent, child, sibling, grandparent, or grandchild, including step-relatives), or a regular full-time employee of the individual as an employer |\n| A partnership | A general partner or a regular full-time employee |\n| A corporation | A bona fide officer or a regular full-time employee |\n| A trust or estate | A regular full-time employee of the trust or estate |\n\nTwo features matter here. First, these representatives are not limited to the examination, so they may appear before Appeals, which an AFSP participant may not. Second, the relationship must run directly to the taxpayer being represented: a corporation's employee may represent the corporation, not its shareholders. A person who is suspended or disbarred may not use these rights.\n\nMarcus is an individual, so his daughter qualifies as immediate family and may represent him before Appeals. The neighbor has no listed relationship, the AFSP participant's rights stop at the examination, and Bear's employee works for Bear, not Marcus. See [Limited Practice Without Enrollment](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#limited-practice-without-enrollment).",
       "followups": [
         "Is an outside bookkeeper a full-time employee for this rule?",
         "Could Bear's controller represent Bear at an Appeals conference?",
         "Does a suspended CPA keep these family representation rights?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00002.mcq-explain-choices": 2,
-    "MCQ-REG-00002.mcq-concept": 2,
+    "MCQ-REG-00002.mcq-explain-choices": 3,
+    "MCQ-REG-00002.mcq-concept": 3,
     "MCQ-REG-00002.mcq-remember": 1
   }
 }

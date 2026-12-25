@@ -3,33 +3,33 @@
   "hash": "7b153c6e9fad",
   "answers": [
     {
-      "id": "MCQ-FAR-00371.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00371.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The accrual ignored counsel's year-end estimate of a $500,000 loss.\" That is an error, and errors are restated.\n\n**The accrual ignored counsel's year-end estimate of a $500,000 loss.** This is the answer. The information existed when the statements were prepared, and Polar did not use it.\n\n**The settlement amount was above the top of counsel's year-end range.** This is new information, so it is a change in estimate in Year 2.\n\n**The accrual was the minimum of a range with no better estimate in it.** That is what ASC 450 requires. A higher settlement does not make it wrong.\n\n**The suit settled after a witness changed testimony in July, Year 2.** This is new information, so it belongs to Year 2.",
+      "text": "The answer is \"The accrual ignored counsel's year-end estimate of a $500,000 loss.\" Restatement is reserved for errors, and an accrual that ignored information available when the statements were prepared is an error.\n\n**The accrual ignored counsel's year-end estimate of a $500,000 loss.** This is the answer. If counsel had already estimated the loss at $500,000, the $300,000 accrual was not the best estimate the information allowed. It was a mistake in using facts that existed when the Year 1 statements were prepared, and an error is corrected by restating them.\n\n**The settlement amount was above the top of counsel's year-end range.** A settlement outside the range is still new information that arose after the statements were issued. The accrual was the best estimate available then, so the $200,000 difference is a change in estimate, reported in Year 2.\n\n**The accrual was the minimum of a range with no better estimate in it.** Accruing the minimum when no amount in the range is a better estimate is exactly what ASC 450 requires. A higher settlement later does not make that an error.\n\n**The suit settled after a witness changed testimony in July, Year 2.** New testimony in Year 2 is new information. It did not exist when the Year 1 statements were prepared, so the difference belongs to Year 2.\n\nHow far off the accrual turned out to be does not matter. What matters is whether the information was available when the statements were prepared.",
       "followups": [
         "What if counsel's $500,000 estimate arrived after March 1?",
         "What if the settlement came before March 1, Year 2?",
         "Can accruing the minimum of a range ever be an error?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00371.mcq-concept.v2",
+      "id": "MCQ-FAR-00371.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When a settlement differs from the accrual, the test is what information existed, not how big the miss is:\n\n| Situation | Treatment |\n|---|---|\n| The accrual was the best estimate the information then allowed | Change in accounting estimate: the difference goes to income in the period of the settlement |\n| The accrual ignored information available when the statements were prepared | Error: restate the earlier statements |\n\nAn accrual is an estimate, so a later settlement at another amount is normally a change in estimate. Ignoring counsel's year-end figure is different: the right number was already in hand. See [Settlements After the Statements Are Issued](/far/liabilities/contingencies-and-commitments#settlements-after-the-statements-are-issued).",
+      "text": "When a matter settles after the statements are issued for an amount different from the accrual, there are two possible treatments, and the test between them is about information, not about the size of the miss.\n\n| Situation | Treatment |\n|---|---|\n| The accrual was the best estimate the information then allowed | Change in accounting estimate: the difference goes to income in the period of the settlement |\n| The accrual ignored information available when the statements were prepared | Error: restate the earlier statements |\n\nA change in estimate reflects new facts. An error reflects a misuse of facts that already existed. A loss contingency accrual is an estimate by nature, so a later settlement at a different amount is normally a change in estimate.\n\nApply that to Polar's facts:\n\n- A settlement above the top of counsel's range is new information.\n- Accruing the minimum of a range with no better estimate is what ASC 450 requires.\n- A witness changing testimony in July, Year 2, is new information.\n- An accrual that ignored counsel's year-end $500,000 estimate used the wrong number when the right one was in hand.\n\nOnly the last is an error, so only it requires restating Year 1. See [Settlements After the Statements Are Issued](/far/liabilities/contingencies-and-commitments#settlements-after-the-statements-are-issued).",
       "followups": [
         "How would Polar record the $200,000 in Year 2 otherwise?",
         "What if the witness's new testimony was known by March 1?",
         "What makes an accrual the best available estimate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00371.mcq-explain-choices": 2,
-    "MCQ-FAR-00371.mcq-concept": 2,
+    "MCQ-FAR-00371.mcq-explain-choices": 3,
+    "MCQ-FAR-00371.mcq-concept": 3,
     "MCQ-FAR-00371.mcq-remember": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "a900ddf4b34e",
   "answers": [
     {
-      "id": "MCQ-AUD-00979.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00979.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the paragraph must state that the opinion is not modified with respect to the matter. AU-C 706 requires this, along with a heading that includes \"Emphasis of Matter\" and a reference to the note.\n\n**State that the opinion is not modified with respect to the matter.** This is the answer. It keeps readers from mistaking the paragraph for a qualification.\n\n**Appear in the Opinion section, directly after the opinion paragraph.** The paragraph goes in its own section with its own heading, not inside the Opinion section.\n\n**Add details about the transactions that Note 7 does not include.** The paragraph refers to the note; it does not add to it. Disclosure is management's job, and a missing required disclosure would call for a modified opinion.\n\n**Explain why the auditor does not consider it a key audit matter.** The auditor was not engaged to report key audit matters, so there is nothing to explain.",
+      "text": "The answer is that the paragraph must state that the opinion is not modified with respect to the matter. Under AU-C 706, an emphasis-of-matter paragraph appears in its own section with a heading that includes \"Emphasis of Matter,\" refers to the matter and the note that discloses it, and states that the opinion is not modified.\n\n**State that the opinion is not modified with respect to the matter.** This is the answer. The statement keeps readers from mistaking a paragraph that draws attention to Bear's related party transactions for a qualification.\n\n**Appear in the Opinion section, directly after the opinion paragraph.** The paragraph goes in a separate section of the report, with a heading that includes the term \"Emphasis of Matter,\" not inside the Opinion section.\n\n**Add details about the transactions that Note 7 does not include.** The paragraph refers to the matter and to the note where it is disclosed; it does not add to the disclosure. Providing information about the entity that the notes do not contain is management's job. If Note 7 lacked required information, the answer would be a modified opinion, not a fuller emphasis paragraph.\n\n**Explain why the auditor does not consider it a key audit matter.** Honeycomb & Hollow has not been engaged to report key audit matters, so there is nothing to explain. Where key audit matters are reported, a matter that is one of them is described in that section instead of in an emphasis-of-matter paragraph.\n\nProperly disclosed significant related party transactions are one of the matters the auditor may choose to emphasize. Including the paragraph is optional here; what it must contain, once included, is not.",
       "followups": [
         "What if Note 7 left out required related party details?",
         "Where would the matter go if key audit matters were reported?",
         "Must the auditor discuss the paragraph with governance first?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-00979.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00979.mcq-explain-choices": 2,
+    "MCQ-AUD-00979.mcq-explain-choices": 3,
     "MCQ-AUD-00979.mcq-concept": 1,
     "MCQ-AUD-00979.mcq-remember": 1
   }

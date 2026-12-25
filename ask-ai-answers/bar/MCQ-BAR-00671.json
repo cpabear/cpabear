@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00671.mcq-concept.v2",
+      "id": "MCQ-BAR-00671.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each cash flow is worth what the euros were worth when it happened. So it is translated at that rate, and a weighted average is allowed if the result is substantially the same.\n\nThe effect of exchange rate changes on cash held goes on a separate line in the cash reconciliation. It is not operating, investing, or financing cash. So never derive operating cash flow from the change in translated cash. See [Translating the Statement of Cash Flows](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#translating-the-statement-of-cash-flows).",
+      "text": "This question tests the rate for cash flows in a translated statement of cash flows.\n\nThe idea: a cash flow happened at a moment, so it is worth what the euros were worth then. A balance sheet change in dollars mixes those cash flows with the effect of the rate change on cash already held, so the translated statement keeps the two apart.\n\nThe rule: each cash flow is translated at the exchange rate in effect when it occurred, and an appropriately weighted average rate may be used if the result is substantially the same. The effect of exchange rate changes on cash held is a separate line in the reconciliation of the change in cash, not an operating, investing, or financing activity.\n\nFor Kodiak:\n\n| Line | Dollars |\n|---|--:|\n| Net cash provided by operating activities, €400,000 × $1.15 | $460,000 |\n| Effect of exchange rate changes on cash | (30,000) |\n| Net increase in cash | $430,000 |\n| Cash, January 1, €100,000 × $1.20 | 120,000 |\n| Cash, December 31, €500,000 × $1.10 | $550,000 |\n\nThe effect is a loss because the euro fell while Kodiak held euros: €100,000 × $0.10 = $10,000 on the opening cash, plus €400,000 × $0.05 = $20,000 on the inflow, which came in at $1.15 on average and was worth $1.10 by year-end. Operating activities report only the cash that actually came in, at the rates when it came in: $460,000. See [Translating the Statement of Cash Flows](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#translating-the-statement-of-cash-flows).",
       "followups": [
         "What if the euro had strengthened instead?",
         "Is the exchange rate effect ever part of operating cash?",
         "How does this differ from the translation adjustment in OCI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00671.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00671.mcq-explain-choices": 1,
-    "MCQ-BAR-00671.mcq-concept": 2,
+    "MCQ-BAR-00671.mcq-concept": 3,
     "MCQ-BAR-00671.mcq-steps": 1
   }
 }

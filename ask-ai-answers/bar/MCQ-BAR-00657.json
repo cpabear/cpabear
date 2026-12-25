@@ -3,33 +3,33 @@
   "hash": "9cb540e0a383",
   "answers": [
     {
-      "id": "MCQ-BAR-00657.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00657.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A $200,000 loss in OCI.\" Moving from the dollar to a foreign functional currency translates nonmonetary assets at the current rate, with the adjustment in OCI.\n\n**A $200,000 loss in net income.** Net income takes remeasurement gains and losses. Polar Brasil is now translated.\n\n**A $200,000 decrease in opening retained earnings.** The change is prospective, so nothing goes to opening retained earnings.\n\n**No adjustment; the building stays at $600,000.** That is the rule for the opposite change, to the dollar.\n\n**A $200,000 loss in OCI.** This is the answer: the building falls from BRL 2,000,000 × $0.30 = $600,000 to BRL 2,000,000 × $0.20 = $400,000.",
+      "text": "The answer is \"A $200,000 loss in OCI.\" When the functional currency changes from the reporting currency to a foreign currency, nonmonetary assets are translated at the current rate on the date of the change, and the adjustment goes to OCI.\n\n**A $200,000 loss in net income.** The amount is right, but the home is wrong. Net income is where remeasurement gains and losses go. From January 1, Year 4, Polar Brasil is translated, and the adjustment from moving its building to the current rate is a translation adjustment, reported in OCI.\n\n**A $200,000 decrease in opening retained earnings.** This treats the change as a retrospective change in accounting principle. A change in functional currency comes from a significant change in economic facts and is reported prospectively from the date it occurs. Earlier statements are not restated, so nothing goes to opening retained earnings.\n\n**No adjustment; the building stays at $600,000.** Keeping the prior dollar amount is the rule for the opposite change, from the local currency to the reporting currency, when the last translated amounts become the historical basis for remeasurement. Here the real becomes the functional currency, so the building must be translated at the current rate.\n\n**A $200,000 loss in OCI.** This is the answer. Under remeasurement the building was carried at its historical rate: BRL 2,000,000 × $0.30 = $600,000. Translated at the January 1, Year 4, rate, it is BRL 2,000,000 × $0.20 = $400,000. The $200,000 decrease is a translation adjustment, the first amount in Polar Brasil's cumulative translation adjustment.\n\nThe $0.18 rate on December 31, Year 4, is there to distract. It affects the building's year-end amount and the Year 4 translation adjustment, not the effect of the change on January 1.",
       "followups": [
         "What happens to monetary items on the date of the change?",
         "How is a change toward the dollar handled?",
         "Why isn't a functional currency change restated retrospectively?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00657.mcq-concept.v2",
+      "id": "MCQ-BAR-00657.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A functional currency changes only when major economic facts change. So it is applied from that date forward, with no restatement.\n\n| Change | Nonmonetary assets | Cumulative translation adjustment |\n|---|---|---|\n| From the local currency to the reporting currency | Last translated amounts become their historical basis | Stays in AOCI |\n| From the reporting currency to the local currency | Translated at the current rate on the date of the change, with the adjustment in OCI | Receives that adjustment |\n\nPolar Brasil moves in the second direction, so the building moves from the $0.30 rate to $0.20, a loss in OCI. See [Changing the Functional Currency](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#changing-the-functional-currency).",
+      "text": "This question tests how a change in functional currency is reported.\n\nThe idea: a subsidiary's functional currency changes only when significant changes in economic facts clearly show it has, such as a business that grows into a self-funded local operation. Because the facts changed, not the accounting principle, the change is reported prospectively from the date it occurs, and earlier statements are not restated.\n\nWhat happens on that date depends on the direction:\n\n| Change | Nonmonetary assets | Cumulative translation adjustment |\n|---|---|---|\n| From the local currency to the reporting currency | Last translated amounts become their historical basis | Stays in AOCI |\n| From the reporting currency to the local currency | Translated at the current rate on the date of the change, with the adjustment in OCI | Receives that adjustment |\n\nPolar Brasil moves in the second direction, from the dollar to the real. While it was remeasured, its monetary items were already at the current rate, but nonmonetary assets such as the building sat at historical rates. Now that it is translated, every asset takes the current rate. The building falls from BRL 2,000,000 × $0.30 = $600,000 to BRL 2,000,000 × $0.20 = $400,000.\n\nFrom this date on, exchange effects on Polar Brasil are translation adjustments, which bypass net income. So the $200,000 decrease is a loss in OCI, and it starts Polar Brasil's CTA. See [Changing the Functional Currency](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#changing-the-functional-currency).",
       "followups": [
         "Why don't monetary items need an adjustment on that date?",
         "When is the CTA from this adjustment released?",
         "What counts as a significant change in economic facts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00657.mcq-explain-choices": 2,
-    "MCQ-BAR-00657.mcq-concept": 2,
+    "MCQ-BAR-00657.mcq-explain-choices": 3,
+    "MCQ-BAR-00657.mcq-concept": 3,
     "MCQ-BAR-00657.mcq-remember": 1
   }
 }

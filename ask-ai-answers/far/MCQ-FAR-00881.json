@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00881.mcq-concept.v2",
+      "id": "MCQ-FAR-00881.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Equity is the owners' claim on a company's assets. Buying back shares hands cash to owners, so their claim shrinks. Bear gets no asset, since a company cannot hold a claim on itself.\n\n**Treasury stock** is a contra-equity account. Equity normally has a credit balance, so treasury stock has a debit balance. That can make it look like an asset or expense, but it is neither. It is deducted in the equity section and never touches the income statement.\n\nSee [Contra-Equity](/far/accounting-basics/types-of-accounts#contra-equity).",
+      "text": "This question tests contra-equity accounts, using treasury stock.\n\nEquity is the owners' residual claim on the company's assets. When Bear pays $30,000 to buy back 1,000 of its own shares, it hands cash back to the owners who sold, and the owners' claim on Bear shrinks. Nothing new comes into Bear: shares of Bear are not a resource Bear can use, because a company cannot hold a claim on itself. So the $30,000 is not an asset, even though Bear plans to reissue the shares.\n\nThe account that records this is **Treasury Stock**, a contra-equity account. Like every contra account, it carries the opposite balance of the accounts it reduces: equity accounts have credit balances, so treasury stock has a debit balance. In a sole proprietorship or partnership, **Owner's Withdrawals** play a similar role.\n\n| Account | Type | Normal balance | Where it appears |\n|---|---|---|---|\n| Common stock, APIC, retained earnings | Equity | Credit | Equity section |\n| Treasury stock | Contra-equity | Debit | Equity section, as a deduction |\n\nThe debit balance is the source of the traps. It makes treasury stock look like an asset or an expense, but buying back shares is a transaction with owners, which changes equity directly and never touches the income statement. So Bear reports the $30,000 as a deduction from total stockholders' equity. See [Contra-Equity](/far/accounting-basics/types-of-accounts#contra-equity).",
       "followups": [
         "How does treasury stock change total equity?",
         "How do contra-assets differ from contra-equity accounts?",
         "How does buying treasury stock fit the accounting equation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00881.mcq-explain-choices": 1,
-    "MCQ-FAR-00881.mcq-concept": 2,
+    "MCQ-FAR-00881.mcq-concept": 3,
     "MCQ-FAR-00881.mcq-remember": 1
   }
 }

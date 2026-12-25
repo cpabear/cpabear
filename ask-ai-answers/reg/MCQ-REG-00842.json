@@ -3,28 +3,28 @@
   "hash": "eba56d89656d",
   "answers": [
     {
-      "id": "MCQ-REG-00842.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00842.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $1,500. The timely Form 7004 moved the due date to September 15, 2027. Filing on October 20 is one full month and part of a second, which counts: 3 × 2 × $250.\n\n**$0.** This treats the extension as excusing lateness. It only moves the due date.\n\n**$750.** This counts one month. The days after October 15 start a second month.\n\n**$1,500.** This is the answer: 3 partners × 2 months × $250.\n\n**$6,000.** This counts 8 months from March 15: 3 × 8 × $250. That would apply without the extension.",
+      "text": "The answer is $1,500. Kodiak's Form 7004, filed March 10, 2027, before the March 15 due date, extended the due date six months, to September 15, 2027. The return, filed October 20, was late from September 16: one full month and part of a second, which counts as a month. 3 partners × 2 months × $250 = $1,500.\n\n**$0.** This treats the extension as excusing the late filing. The extension moved the due date but did not excuse filing after it. The return was still late, and only reasonable cause excuses the penalty.\n\n**$750.** This counts only the one full month after the extended due date: 3 × 1 × $250 = $750. The penalty applies to each month or part of a month, so the five days after October 15 count as a second month.\n\n**$1,500.** This is the answer. The penalty runs from the extended due date, September 15, and counts two months.\n\n**$6,000.** This counts 8 months from the original March 15 due date: 3 × 8 × $250 = $6,000. A timely Form 7004 makes September 15 the due date from which lateness is measured. That is what the penalty would have been without the extension.\n\nThe stem gives the March 10 filing date of Form 7004 to show that the extension was timely. An extension requested after March 15 would not have moved the due date.",
       "followups": [
         "What if Kodiak had filed Form 7004 on March 20?",
         "Is there a maximum number of months for the penalty?",
         "Does the penalty depend on how much tax the partners owe?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00842.mcq-concept.v2",
+      "id": "MCQ-REG-00842.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An extension gives more time but not forgiveness. Lateness is measured from the extended date.\n\n- Form 1065 is due March 15 for a calendar year. **Form 7004** extends it six months, to September 15.\n- The penalty is charged for each person who was a partner at any time in the year, for each **month or part of a month** late, up to 12.\n- Owing no tax does not matter. Only **reasonable cause** excuses it.\n\nSo Kodiak owes for two months, not eight. See [Small returns, due dates, and late filing](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#small-returns-due-dates-and-late-filing).",
+      "text": "This question tests how an extension changes the late filing penalty for a partnership return.\n\nIn plain English, an extension gives the partnership more time to file, and the penalty measures lateness from the new deadline. But it is only more time, not forgiveness: a return filed after the extended due date is late, and the penalty counts from there.\n\nThe rules, as the chapter gives them:\n\n- Form 1065 is due on the 15th day of the 3rd month after the year ends, March 15 for a calendar year.\n- **Form 7004** extends the due date by six months, to September 15.\n- The penalty is a fixed amount for each person who was a partner at any time during the year, for each **month or part of a month** the failure continues, up to 12 months.\n- It applies even though the partnership owes no tax, and only **reasonable cause** excuses it.\n\n| | Without the extension | With Kodiak's timely extension |\n|---|---|---|\n| Due date | March 15, 2027 | September 15, 2027 |\n| Months late at October 20 | 8 (7 full and part of an 8th) | 2 (1 full and part of a 2nd) |\n| Penalty at $250 × 3 partners | $6,000 | $1,500 |\n\nSo the extension saved Kodiak six months of penalty but not all of it. See [Small returns, due dates, and late filing](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#small-returns-due-dates-and-late-filing).",
       "followups": [
         "Does the same penalty apply to a late Form 1120-S?",
         "What if a fourth partner had left in June?",
         "Does a return missing required information also trigger the penalty?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00842.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00842.mcq-explain-choices": 2,
-    "MCQ-REG-00842.mcq-concept": 2,
+    "MCQ-REG-00842.mcq-explain-choices": 3,
+    "MCQ-REG-00842.mcq-concept": 3,
     "MCQ-REG-00842.mcq-steps": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00276.mcq-concept.v2",
+      "id": "MCQ-BAR-00276.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The marginal cost of capital is the cost of the next dollar raised. It steps up when a cheaper source runs out.\n\nBreak point = retained earnings ÷ equity weight = $3,000,000 ÷ 0.60 = $5,000,000\n\nBelow it, equity costs 12% and WACC is 9.60%. Above it, new shares cost 13% and WACC is 10.20%. After-tax debt is 6% either way.\n\nJudge the last projects against the 10.20% cost of the money that funds them, not a blended average. See [The Marginal Cost of Capital](/bar/business-analysis-prospective/capital-structure#the-marginal-cost-of-capital).",
+      "text": "This question tests the marginal cost of capital: the cost of the next dollar raised, which steps up as cheaper sources run out.\n\nGrizzly raises every dollar 40% debt and 60% equity. The equity part comes first from retained earnings, at 12%. Once the $3,000,000 of retained earnings is used up, the equity part must come from new shares, at 13% after flotation costs, and WACC steps up. A project should be judged against the cost of the capital that will actually fund it, which for the last projects in a large capital budget is the higher rate beyond the break point.\n\nBreak point = Retained earnings available ÷ Equity weight = $3,000,000 ÷ 0.60 = $5,000,000\n\n| New capital | Equity from | WACC |\n|---|---|---|\n| $0 to $5,000,000 | Retained earnings, 12% | 40% × 6% + 60% × 12% = 9.60% |\n| $5,000,000 to $8,000,000 | New common stock, 13% | 40% × 6% + 60% × 13% = 10.20% |\n\nThe after-tax cost of debt, 8% × 0.75 = 6%, is the same on both sides of the break. The last $3,000,000 lies entirely beyond $5,000,000, so the projects it funds must earn at least 10.20%. Judging them at the 9.83% average of all $8,000,000 would let a project earning, say, 10% look acceptable even though the capital that funds it costs 10.20%. See [The Marginal Cost of Capital](/bar/business-analysis-prospective/capital-structure#the-marginal-cost-of-capital).",
       "followups": [
         "What would the rate be for the first $5,000,000?",
         "Could a cheaper layer of debt running out add a break point?",
         "How is the cost of new common stock computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00276.mcq-steps.v2",
+      "id": "MCQ-BAR-00276.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **After-tax debt.** 8% × (1 - 25%) = 6%.\n2. **Break point.** $3,000,000 ÷ 0.60 = $5,000,000.\n3. **Locate the last $3,000,000.** It runs from $5,000,000 to $8,000,000, so equity is new stock at 13%.\n4. **Compute WACC.** 40% × 6% + 60% × 13% = **10.20%**.",
+      "text": "1. **Compute the after-tax cost of debt.** 8% × (1 - 25%) = 6%.\n2. **Find the break point.** $3,000,000 ÷ 0.60 = $5,000,000. Up to that amount, retained earnings supply the equity.\n3. **Place the last $3,000,000.** Raising $8,000,000 means the last $3,000,000 runs from $5,000,000 to $8,000,000, all beyond the break point, so its equity comes from new shares at 13%.\n4. **Compute WACC beyond the break.** 40% × 6% + 60% × 13% = 2.40% + 7.80% = 10.20%.\n5. **For comparison, below the break.** 40% × 6% + 60% × 12% = 2.40% + 7.20% = 9.60%, the rate for the first $5,000,000.\n\nThe answer is 10.20%.\n\nOn the exam, when a question asks about the last dollars of a capital budget, find the break point first and see which side of it those dollars fall on.",
       "followups": [
         "What if Grizzly planned to raise only $4,000,000?",
         "How does the 9.83% average figure arise?",
         "Would a project returning 10% be accepted here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00276.mcq-explain-choices": 1,
-    "MCQ-BAR-00276.mcq-concept": 2,
-    "MCQ-BAR-00276.mcq-steps": 2
+    "MCQ-BAR-00276.mcq-concept": 3,
+    "MCQ-BAR-00276.mcq-steps": 3
   }
 }

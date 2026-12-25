@@ -3,33 +3,33 @@
   "hash": "40d3236726cc",
   "answers": [
     {
-      "id": "MCQ-ISC-00813.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00813.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is qualified, expressed directly on the controls, not on the assertion. The problem is material but confined, and a modification for a misstatement speaks about the subject matter itself.\n\n**Unmodified, on management's revised assertion, since it is now accurate.** Admitting the problem does not remove it. The controls still failed CC8.1.\n\n**Qualified, expressed directly on the controls, not on the assertion.** This is the answer. AT-C section 205 requires this form for a modification caused by a misstatement, even if management revises its assertion. The opinion reads \"except for\" the matter.\n\n**Qualified, expressed on management's revised assertion.** The type is right, but the form is not.\n\n**Adverse, since management has acknowledged the problem.** Acknowledging it does not widen it. It is confined to CC8.1. Adverse needs pervasive effects.",
+      "text": "The answer is qualified, expressed directly on the controls, not on the assertion. The CC8.1 problem is material but confined, so the opinion is qualified, and AT-C section 205 requires a qualified or adverse opinion caused by a misstatement to be expressed directly on the subject matter, even when management revises its assertion.\n\n**Unmodified, on management's revised assertion, since it is now accurate.** A revised assertion does not make the problem go away. Polar's controls still did not meet CC8.1 during the period; management has only admitted it. An unmodified opinion on an assertion that confesses a material problem would read as a clean report on controls that were not clean. The opinion is still modified, and it is expressed on the subject matter.\n\n**Qualified, expressed directly on the controls, not on the assertion.** This is the answer. The type is right because the problem is material but confined to one criterion, and the form is right because a modification caused by a misstatement is expressed directly on the subject matter. A paragraph before the opinion describes the CC8.1 matter, and the opinion reads \"except for\" that matter.\n\n**Qualified, expressed on management's revised assertion.** The modification is right, but its form is not. Once the opinion is qualified for a misstatement, it speaks directly about the controls, not about whether management's statement about the controls is fair.\n\n**Adverse, since management has acknowledged the problem.** Management's acknowledgment does not change how far the problem reaches. It is still confined to CC8.1, so the opinion is qualified, not adverse. An adverse opinion requires effects that are material and pervasive.",
       "followups": [
         "What does the paragraph before the qualified opinion describe?",
         "Would a pervasive problem be expressed the same way?",
         "Does the same rule apply to the description opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00813.mcq-concept.v2",
+      "id": "MCQ-ISC-00813.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When everything is in order, it matters little whether an opinion speaks about controls or about management's assertion. When something is wrong, saying a revised assertion is fairly stated could read as a clean opinion.\n\nSo AT-C section 205 requires a qualified or adverse opinion caused by a misstatement to be expressed directly on the subject matter, even if management revises its assertion. The type is decided as usual:\n\n- material but confined: **qualified**\n- material and pervasive: **adverse**\n\nA paragraph before the opinion gives the reasons.\n\nSee [Types of Opinions and Report Modifications](/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications).",
+      "text": "This review question tests the form of a modified opinion: what the opinion is expressed on.\n\nThe idea: management's assertion and the service auditor's opinion address the same matters, the description, the suitability of design, and, in a Type 2 report, operating effectiveness. When everything is in order, it makes little difference whether the opinion speaks about the controls or about management's assertion about them. When something is wrong, it does. A sentence saying management's revised assertion is fairly stated could be read as a clean opinion, even though the controls failed a criterion.\n\nThe rule: AT-C section 205 requires a qualified or adverse opinion caused by a misstatement to be expressed directly on the subject matter, here the controls, even if management revises its assertion to acknowledge the problem. The type of modification is decided as usual:\n\n- Material but confined to one criterion: **qualified**.\n- Material and pervasive: **adverse**.\n\nA paragraph before the opinion describes the reasons, and the opinion reads \"except for\" the matter. A SOC 2® qualified opinion might read: \"In our opinion, except for the effects of the matter giving rise to the modification described in the preceding paragraph, in all material respects... the controls stated in the description operated effectively throughout the period...\"\n\nPolar's controls did not meet CC8.1 during the period, a material problem confined to that criterion, and management then revised its assertion to say so. The revision changes neither the type nor the form: the opinion is qualified, expressed directly on the controls, not on the assertion. See [Types of Opinions and Report Modifications](/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications).",
       "followups": [
         "How does a disclaimer differ in what it describes?",
         "Would a design deficiency in CC8.1 be treated the same?",
         "What would make this problem pervasive enough for adverse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00813.mcq-explain-choices": 2,
-    "MCQ-ISC-00813.mcq-concept": 2,
+    "MCQ-ISC-00813.mcq-explain-choices": 3,
+    "MCQ-ISC-00813.mcq-concept": 3,
     "MCQ-ISC-00813.mcq-remember": 1
   }
 }

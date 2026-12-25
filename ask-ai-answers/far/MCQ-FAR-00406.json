@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00406.mcq-concept.v2",
+      "id": "MCQ-FAR-00406.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A cash rebate gives the customer money back. Under ASC 606 it is **variable consideration**: the seller does not expect to keep the whole price.\n\nAt the sale, it estimates the rebates it will pay, records revenue net of them, and sets up a **refund liability**. Payments reduce the liability. Later changes in the estimate adjust revenue.\n\nA premium of goods differs: under the cost-accrual approach it is an expense.\n\nSo Bear deducts all 15,000 expected rebates, $180,000.\n\nSee [Cash Rebates](/far/liabilities/commitments-and-warranties#cash-rebates).",
+      "text": "This question tests why a mail-in cash rebate reduces revenue instead of creating an expense.\n\nA rebate looks like a premium offer, but what the customer gets back is cash, and that changes the accounting. A cash rebate refunds part of the price, so under ASC 606 it is **variable consideration**: Bear does not expect to keep the whole $60 on every unit. At the sale, the company estimates the rebates it expects to pay, using an expected value or the most likely amount, recognizes revenue net of them, and records a **refund liability**. Rebates paid reduce the liability, and a later change in the estimate adjusts revenue, not expense.\n\nFor Bear, 50,000 × 30% = 15,000 rebates are expected, at $12 each, or $180,000:\n\n```journal\nYear 1\nDr. Cash[a] 3,000,000\nCr. Sales revenue[r] 2,820,000\nCr. Refund liability[l] 180,000\n```\n\n```journal\nYear 1\nDr. Refund liability[l] 108,000\nCr. Cash[a] 108,000\n```\n\nNet sales revenue is $2,820,000, the answer, and the refund liability at year-end is $180,000 - $108,000 = $72,000 for the 6,000 rebates still expected.\n\n| Offer | What the customer gets | Accounting |\n|---|---|---|\n| Cash rebate | Money back | Reduces revenue; refund liability |\n| Premium (cost-accrual approach) | Goods | Premium expense; estimated liability |\n\nSee [Cash Rebates](/far/liabilities/commitments-and-warranties#cash-rebates).",
       "followups": [
         "What if claims data showed only 25% will claim?",
         "Why does variable consideration reduce revenue?",
         "How does an expected value estimate the rebates?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00406.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00406.mcq-explain-choices": 1,
-    "MCQ-FAR-00406.mcq-concept": 2,
+    "MCQ-FAR-00406.mcq-concept": 3,
     "MCQ-FAR-00406.mcq-steps": 1
   }
 }

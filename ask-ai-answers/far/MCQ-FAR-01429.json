@@ -3,16 +3,16 @@
   "hash": "f45c412b89ec",
   "answers": [
     {
-      "id": "MCQ-FAR-01429.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01429.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 1.60. Current assets are $70,000 + $130,000 + $210,000 + $30,000 = $440,000. Current liabilities are $150,000 + $50,000 + $75,000 = $275,000.\n\n**0.77.** This divides current assets by all liabilities, $575,000. The $300,000 of notes due after a year is not a current liability.\n\n**1.49.** This leaves the prepaid expenses out, so current assets are $410,000. Prepaids are current assets; only the quick ratio excludes them.\n\n**1.60.** This is the answer: $440,000 ÷ $275,000.\n\n**2.20.** This leaves out the $75,000 current portion of the notes, so current liabilities are $200,000. Debt due within a year is current.",
+      "text": "The answer is 1.60. The current ratio divides current assets by current liabilities, and the key is classifying each item correctly, especially the notes payable.\n\n**0.77.** This divides $440,000 by total liabilities of $575,000, treating all of the notes as current. Only the $75,000 due within the next year is a current liability. The other $300,000 is long-term and stays out of the ratio.\n\n**1.49.** This leaves the $30,000 of prepaid expenses out of current assets: $410,000 ÷ $275,000. Prepaids are current assets, so they count in the current ratio. The quick ratio is the one that excludes them.\n\n**1.60.** Current assets are cash, net receivables, inventory, and prepaids: $70,000 + $130,000 + $210,000 + $30,000 = $440,000. Current liabilities are accounts payable, accrued liabilities, and the current portion of the notes: $150,000 + $50,000 + $75,000 = $275,000. $440,000 ÷ $275,000 = 1.60.\n\n**2.20.** This leaves out the $75,000 current portion of the long-term notes: $440,000 ÷ $200,000. The part of long-term debt due within a year is a current liability, so it belongs in the denominator.\n\n| Item | Current? |\n|---|---|\n| Cash, net receivables, inventory, prepaids | Yes, current assets |\n| Equipment, net | No |\n| Accounts payable, accrued liabilities | Yes, current liabilities |\n| Current portion of notes ($75,000) | Yes, current liability |\n| Notes less current portion ($300,000) | No |",
       "followups": [
         "What would Bear's quick ratio be?",
         "How would paying the current portion change the ratio?",
         "What is Bear's working capital?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01429.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01429.mcq-explain-choices": 2,
+    "MCQ-FAR-01429.mcq-explain-choices": 3,
     "MCQ-FAR-01429.mcq-concept": 1,
     "MCQ-FAR-01429.mcq-steps": 1
   }

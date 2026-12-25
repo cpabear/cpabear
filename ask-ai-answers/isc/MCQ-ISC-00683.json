@@ -3,33 +3,33 @@
   "hash": "8810cfce65f5",
   "answers": [
     {
-      "id": "MCQ-ISC-00683.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00683.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is quarterly site visits at which Panda inspects the badge access logs. Monitoring is what Panda itself does to learn whether the operator's controls work.\n\n**A contract clause requiring the operator to restrict physical access.** A clause is the operator's promise. It does not tell Panda whether the promise is kept.\n\n**Quarterly site visits at which Panda inspects the badge access logs.** This is the answer. With no SOC report to review, site visits are a way to monitor, and the service auditor can test them.\n\n**The CSOC that Panda assumes the operator performs over physical access.** A CSOC is an assumption about the operator's controls. Monitoring checks that it holds.\n\n**The service auditor's tests of the operator's badge access system.** Under carve-out, the operator's controls are not tested, and auditor tests are not management's monitoring anyway.",
+      "text": "The answer is quarterly site visits at which Panda inspects the badge access logs. Monitoring is what Panda itself does to learn whether the operator's controls work, and the visits are something Panda performs, on a schedule, that the service auditor can test.\n\n**A contract clause requiring the operator to restrict physical access.** A clause is a promise by the operator. Monitoring is how Panda finds out whether the promise is kept, and the clause does nothing to find that out. It is not a monitoring control.\n\n**Quarterly site visits at which Panda inspects the badge access logs.** This is the answer. The operator has no SOC report for Panda to review, so Panda has to monitor in other ways, and periodic site visits are one of them. Inspecting the badge logs each quarter tells Panda whether the physical access controls it relies on are working. Described as DC5 asks (who visits, what is inspected, how, and when), it is a control the service auditor can test, and under the carve-out method it may be the only control over the operator's work that the service auditor tests.\n\n**The CSOC that Panda assumes the operator performs over physical access.** A CSOC is an assumption about the operator's controls, presented under DC7 in its own right. Monitoring is what Panda does to check that the assumption holds, so the CSOC cannot also be the monitoring.\n\n**The service auditor's tests of the operator's badge access system.** Under the carve-out method, the service auditor does not test the operator's controls, and tests by the service auditor are never part of management's description in any case.\n\nThe $180,000 annual fee is there to distract. The size of the contract does not decide whether something is monitoring.",
       "followups": [
         "What other monitoring could Panda use without a SOC report?",
         "How should Panda describe the site visits under DC5?",
         "Why does monitoring matter more under the carve-out method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00683.mcq-concept.v2",
+      "id": "MCQ-ISC-00683.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under carve-out the operator's controls are not tested, yet Panda relies on them. Monitoring is how Panda checks that reliance.\n\nIt is a set of controls described like any other: who, what, how, and when. The usual form is reviewing the vendor's SOC report. Without one, it can be:\n\n- site visits,\n- questionnaires with supporting evidence,\n- performance meetings against the service level agreement,\n- internal audit testing at the vendor, or\n- watching complaints and incident news.\n\nA contract clause, a CSOC, and the service auditor's tests are not monitoring.\n\nSee [Monitoring a Subservice Organization](/isc/soc-engagements/the-system-description#monitoring-a-subservice-organization).",
+      "text": "This question tests what counts as a service organization's monitoring of a subservice organization, which DC7 asks the description to cover under either method.\n\nThe idea: when Panda carves out its data center operator, the service auditor does not test the operator's physical access controls. Panda is still relying on them. Monitoring is how Panda finds out whether that reliance is justified, and under the carve-out method the monitoring controls are often the only controls over the vendor's work that the service auditor tests.\n\nThe rule: monitoring is a set of controls like any other, described the way DC5 asks: who performs it, what it covers, how it works, and when. The most common form is a review of the vendor's own SOC report. When a vendor has none, monitoring takes other forms:\n\n- periodic site visits,\n- questionnaires answered with supporting evidence,\n- regular meetings to review performance against the service level agreement,\n- testing by internal audit at the vendor, and\n- watching outside sources such as complaints and news of incidents.\n\nThree things look like monitoring but are not:\n\n| Item | What it really is |\n|---|---|\n| A contract clause requiring controls | A promise by the vendor |\n| A CSOC | An assumption about the vendor's controls |\n| The service auditor's tests | The service auditor's work, not management's |\n\nPanda's quarterly site visits, with an inspection of the badge logs, are something Panda does to learn whether the operator's physical access controls work. That makes them monitoring Panda can present. See [Monitoring a Subservice Organization](/isc/soc-engagements/the-system-description#monitoring-a-subservice-organization).",
       "followups": [
         "Is simply obtaining a vendor's SOC report enough?",
         "Does monitoring apply under the inclusive method too?",
         "What should a review of a vendor's SOC report check?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00683.mcq-explain-choices": 2,
-    "MCQ-ISC-00683.mcq-concept": 2,
+    "MCQ-ISC-00683.mcq-explain-choices": 3,
+    "MCQ-ISC-00683.mcq-concept": 3,
     "MCQ-ISC-00683.mcq-remember": 1
   }
 }

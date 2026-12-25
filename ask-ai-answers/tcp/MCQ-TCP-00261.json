@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00261.mcq-concept.v2",
+      "id": "MCQ-TCP-00261.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **branch** is part of the U.S. corporation, so its income is taxed at 21% as earned. A **foreign subsidiary** is separate. Its earnings are not taxed to the U.S. owner as earned, except for two inclusions when it is a CFC:\n\n| Inclusion | What it covers | Deduction for a domestic C corporation |\n|---|---|---|\n| Subpart F income | Mainly passive, easily moved income | None |\n| Net CFC tested income (NCTI) | Most remaining income | 40% under §250 |\n\nNCTI picks up most active income, so a CFC no longer escapes current U.S. tax. But only 60% of it is taxed, an effective rate of 12.6%. That is why the CFC's tax is lower here. Later distributions of these earnings are not taxed again. See [Controlled Foreign Corporations](/tcp/entity-tax-compliance/c-corporations#controlled-foreign-corporations).",
+      "text": "This question compares how a foreign branch and a CFC's earnings are taxed to a U.S. corporation each year.\n\nA **branch** is an unincorporated part of the U.S. corporation, so its income is on the U.S. return as earned, taxed at 21%. A **foreign subsidiary** is a separate corporation, and its earnings are not taxed to its U.S. owner as earned, except for two inclusions when it is a CFC:\n\n| Inclusion | What it covers | Deduction for a domestic C corporation |\n|---|---|---|\n| Subpart F income | Mainly passive, easily moved income | None |\n| Net CFC tested income (NCTI) | Most remaining income | 40% under §250 |\n\nBecause NCTI picks up most of what Subpart F misses, a CFC's active income no longer escapes current U.S. tax. But the 40% deduction leaves only 60% of it taxed, for an effective rate of 12.6%.\n\n| Structure | Taxable to Bear Co. | U.S. tax |\n|---|---:|---:|\n| Branch | $500,000 | $105,000 |\n| CFC | $500,000 - 40% = $300,000 | $63,000 |\n\nDistributions of the CFC's earnings later are previously taxed, so the $63,000 is the whole U.S. tax on these earnings. See [Controlled Foreign Corporations](/tcp/entity-tax-compliance/c-corporations#controlled-foreign-corporations).",
       "followups": [
         "Why might a loss-making operation still favor a branch?",
         "How is a CFC's Subpart F income taxed?",
         "Who counts as a U.S. shareholder of a CFC?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00261.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00261.mcq-explain-choices": 1,
-    "MCQ-TCP-00261.mcq-concept": 2,
+    "MCQ-TCP-00261.mcq-concept": 3,
     "MCQ-TCP-00261.mcq-steps": 1
   }
 }

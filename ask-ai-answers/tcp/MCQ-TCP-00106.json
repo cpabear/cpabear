@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00106.mcq-concept.v2",
+      "id": "MCQ-TCP-00106.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The required annual payment is the lesser of 90% of this year's tax or 100% of last year's tax. The second figure becomes 110% if last year's AGI exceeded $150,000.\n\nEach installment is a quarter of that amount, and the penalty is figured installment by installment. Paying extra on one installment carries the excess to the next.\n\nJesse's tax fell, so the 90% test sets the requirement at $27,000. The earlier overpayments leave only $3,000 due in January. The 90% test relies on a projection, which here proved accurate. See [The Fourth-Quarter Estimate](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-fourth-quarter-estimate).",
+      "text": "This question tests how a lower current-year tax changes the estimated tax requirement, and how overpaid installments carry forward.\n\nThe idea: the required annual payment is the lesser of 90% of this year's tax or 100% of last year's (110% if last year's AGI exceeded $150,000). When this year's tax drops well below last year's, the 90% figure becomes the requirement, and a client who kept paying at last year's pace may already have paid most of what is needed.\n\nThe rules:\n\n- Each installment is a quarter of the required annual payment, and the penalty is figured installment by installment.\n- A payment above an installment's required amount carries forward to the next installment.\n\n| Installment | Required | Paid | Excess carried forward |\n|---|---:|---:|---:|\n| April 15 | $6,750 | $8,000 | $1,250 |\n| June 15 | 6,750 | 8,000 | 2,500 |\n| September 15 | 6,750 | 8,000 | 3,750 |\n| January 15 | 6,750 | 3,000 | 0 |\n\nWith the $3,750 carried in, a $3,000 January payment completes the fourth installment, and total payments reach $27,000. The 90% figure rests on the projection, so it is safe only once the year's figures are firm; here the projection proved accurate. The Bruins' recommended plan works the same way: the excess from their first three installments counts toward the fourth. See [The Fourth-Quarter Estimate](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-fourth-quarter-estimate).",
       "followups": [
         "Why lean on the prior-year test when a projection is shaky?",
         "How much does Jesse owe with the return?",
         "What if Jesse's 2025 AGI had been $140,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00106.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00106.mcq-explain-choices": 1,
-    "MCQ-TCP-00106.mcq-concept": 2,
+    "MCQ-TCP-00106.mcq-concept": 3,
     "MCQ-TCP-00106.mcq-steps": 1
   }
 }

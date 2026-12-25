@@ -3,33 +3,33 @@
   "hash": "504942a4509b",
   "answers": [
     {
-      "id": "MCQ-REG-00070.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00070.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that he must file FinCEN Form 114 electronically with FinCEN. Add each account's highest balance: $7,000 + $6,000 = $13,000, which exceeds $10,000.\n\n**He need not file, because neither account exceeded $10,000.** The $10,000 test applies to all foreign accounts combined, not to each one.\n\n**He need not file, because his year-end total was under $10,000.** The year-end total was $3,000 + $4,000 = $7,000. But the test is whether the total exceeded $10,000 at any time in the year.\n\n**He must file FinCEN Form 114 electronically with FinCEN.** This is the answer. It is due April 15, with an automatic extension to October 15.\n\n**He must file FinCEN Form 114 with his Form 1040.** The form goes to FinCEN, separately from the tax return. Form 8938 is the one attached to the return.",
+      "text": "The answer is that he must file FinCEN Form 114 electronically with FinCEN. The FBAR threshold looks at the aggregate value of all of Derek's foreign accounts at any time during the year. Adding the highest balance of each account, $7,000 + $6,000 = $13,000, which is more than $10,000.\n\n**He need not file, because neither account exceeded $10,000.** This tests each account on its own. The $10,000 threshold applies to the total of all foreign accounts, not to each account, and together Derek's accounts reached $13,000.\n\n**He need not file, because his year-end total was under $10,000.** The year-end balances do total only $3,000 + $4,000 = $7,000. But the test is whether the aggregate value exceeded $10,000 at any time during the calendar year, not where it ended up. Measured as the FBAR measures it, by adding each account's maximum value, Derek's accounts reached $13,000.\n\n**He must file FinCEN Form 114 electronically with FinCEN.** This is the answer. Derek is a U.S. citizen with a financial interest in foreign financial accounts whose aggregate value exceeded $10,000, so he files the FBAR. It goes electronically to the Financial Crimes Enforcement Network, due April 15 with an automatic extension to October 15.\n\n**He must file FinCEN Form 114 with his Form 1040.** This gets the obligation right and the place wrong. The FBAR is filed separately with FinCEN, not with the income tax return, although the IRS enforces it. Form 8938 is the form that gets attached to the return.",
       "followups": [
         "What if one account held only virtual currency?",
         "What records must Derek keep for each account?",
         "What is the penalty for a non-willful failure to file?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00070.mcq-concept.v2",
+      "id": "MCQ-REG-00070.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A U.S. person (citizen, resident, or domestic entity) with a financial interest in, or signature authority over, foreign financial accounts files the **FBAR** (FinCEN Form 114) if their **combined** value exceeds **$10,000 at any time** during the year.\n\nEach account is measured at its maximum value, and the values are added. So year-end balances do not decide it. The form is filed with FinCEN, not with the income tax return.\n\nDerek's accounts total $13,000, so he must file. See [Reporting Foreign Accounts (FBAR)](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#reporting-foreign-accounts-fbar).",
+      "text": "This question tests the FBAR filing rule for U.S. persons with foreign accounts.\n\nIn plain English, a U.S. person whose foreign bank and financial accounts, added together, ever topped $10,000 during the year must report them to the Financial Crimes Enforcement Network (FinCEN). The report is separate from the tax return.\n\nThe rule: a U.S. person (a citizen, resident, or domestic entity) with a financial interest in, or signature authority over, foreign financial accounts must file a Report of Foreign Bank and Financial Accounts (FBAR), **FinCEN Form 114**, if the **aggregate** value of those accounts exceeds **$10,000 at any time** during the calendar year.\n\n| Rule | What it means for Derek |\n|---|---|\n| Aggregate, not per account | Add the maximum value of each account: $7,000 + $6,000 = $13,000 |\n| At any time during the year | Year-end balances of $3,000 + $4,000 = $7,000 do not matter |\n| Filed with FinCEN, not with the return | Filed electronically, due April 15, automatic extension to October 15 |\n\nDerek's total exceeds $10,000, so he must file, even though no single account and neither year-end balance did. A taxpayer may also have to file Form 8938 with the return, for specified foreign financial assets above higher thresholds, but that is a separate obligation. See [Reporting Foreign Accounts (FBAR)](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#reporting-foreign-accounts-fbar).",
       "followups": [
         "How does Form 8938 differ from the FBAR?",
         "Does signature authority alone require an FBAR?",
         "What is the willful FBAR penalty?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00070.mcq-explain-choices": 2,
-    "MCQ-REG-00070.mcq-concept": 2,
+    "MCQ-REG-00070.mcq-explain-choices": 3,
+    "MCQ-REG-00070.mcq-concept": 3,
     "MCQ-REG-00070.mcq-remember": 1
   }
 }

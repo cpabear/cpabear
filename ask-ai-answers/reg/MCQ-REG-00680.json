@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00680.mcq-concept.v2",
+      "id": "MCQ-REG-00680.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Business interest expense is limited to business interest income plus 30% of adjusted taxable income (ATI). The excess carries forward indefinitely.\n\nATI is taxable income before interest expense, minus business interest income, plus depreciation, amortization, and depletion (for tax years beginning after 2024). A business with average gross receipts of $32 million or less is exempt for 2026, but Grizzly Freight has $40 million.\n\nATI is $300,000 - $20,000 + $200,000 = $480,000. The limit is $20,000 + 30% × $480,000 = $164,000.\n\nSee [Business Interest Expense Limitation](/reg/taxation-of-entities/sole-proprietorship#business-interest-expense-limitation).",
+      "text": "This question tests the business interest expense limitation of §163(j).\n\nThe idea: a business may deduct interest expense up to the interest income it earns, plus 30% of a measure of its operating earnings. Interest beyond that is not lost but waits for a later year.\n\n$$\n\\text{Limit} = \\text{Business interest income} + 30\\% \\times \\text{ATI}\n$$\n\nATI starts with taxable income figured before business interest expense, removes business interest income (which the formula counts separately), and, for tax years beginning after 2024, adds back depreciation, amortization, and depletion, a measure much like EBITDA. Disallowed interest carries forward indefinitely, and for a sole proprietorship the limit applies at the owner level.\n\nMost sole proprietorships never reach this computation. A business whose average annual gross receipts for the prior three years do not exceed $32 million for 2026 is exempt. Grizzly Freight's $40 million puts it over.\n\n| Step | Amount |\n|---|---:|\n| Taxable income before business interest expense | $300,000 |\n| Less: business interest income | (20,000) |\n| Add: depreciation | 200,000 |\n| ATI | $480,000 |\n| 30% of ATI | 144,000 |\n| Add: business interest income | 20,000 |\n| Deductible business interest | $164,000 |\n\nSee [Business Interest Expense Limitation](/reg/taxation-of-entities/sole-proprietorship#business-interest-expense-limitation).",
       "followups": [
         "What was ATI before 2025?",
         "What threshold applies for 2027?",
         "Is the limit figured for the business or the owner?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00680.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00680.mcq-explain-choices": 1,
-    "MCQ-REG-00680.mcq-concept": 2,
+    "MCQ-REG-00680.mcq-concept": 3,
     "MCQ-REG-00680.mcq-steps": 1
   }
 }

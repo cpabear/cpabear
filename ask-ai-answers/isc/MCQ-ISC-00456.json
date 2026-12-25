@@ -3,33 +3,33 @@
   "hash": "7e2477fc3236",
   "answers": [
     {
-      "id": "MCQ-ISC-00456.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00456.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is external; internal. The gang has no authorized access to Bear, while the technician uses an administrator account Bear gave him.\n\n**External; external.** The technician is not external. Being paid by outsiders does not change where his access came from.\n\n**External; internal.** This is the answer. The gang and the technician are each classified by their own relationship with Bear. The gang has none; the technician is an authorized employee.\n\n**Internal; internal.** Working through an insider does not give the gang an authorized relationship with Bear.\n\n**Internal; external.** This reverses the two. The person with authorized access is the technician, not the gang.",
+      "text": "The answer is external; internal. The gang has no authorized access to Bear, so it is external; the technician runs the malware with an administrator account Bear gave him, so he is internal.\n\n**External; external.** The gang half is right, but the technician is not external. He acts through access Bear authorized. Working for outsiders, and being paid by them, does not change where his access came from.\n\n**External; internal.** This is the answer. A recruited insider puts two threat agents to work, and each is classified by his own relationship to Bear. The gang has none, so it is external, and since no government backs it, it is not state-sponsored either. The technician has six years of authorized access and an administrator account, so he is internal.\n\n**Internal; internal.** The technician is internal, but the gang is not. Reaching Bear through an insider gives the gang a way in, not an authorized relationship with Bear.\n\n**Internal; external.** This reverses the two. The person with authorized access is the technician, not the gang.\n\nThe six years of service and the background check at hiring make the technician sound trustworthy, but they do not affect the classification. They do show the limit of that control: a check at hiring cannot catch a recruitment six years later. That is why least privilege, segregation of duties, and monitoring of administrator activity matter for trusted staff.",
       "followups": [
         "What if the gang had stolen his password instead?",
         "Which controls address a recruited insider?",
         "Who else recruits insiders besides criminal gangs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00456.mcq-concept.v2",
+      "id": "MCQ-ISC-00456.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Internal threats come from people who have, or had, authorized access; external threats come from people with none. When outsiders pay an employee to act, the employee is a **recruited insider**, and there are two threat agents:\n\n| Agent | Authorized access to Bear? | Classification |\n|---|---|---|\n| The help desk technician | Yes, six years of employment and an administrator account | Internal |\n| The ransomware gang | No | External, not nation-state sponsored |\n\nThe labels do not transfer between them. A background check at hiring cannot catch a recruitment six years later, so trusted staff need least privilege, segregation of duties, and monitoring of administrator activity.\n\nSee [Stolen Credentials and Recruited Insiders](/isc/security/threats-and-attacks#stolen-credentials-and-recruited-insiders).",
+      "text": "This question tests the recruited insider, the case where two threat agents work together and each needs its own label.\n\nThe internal or external label follows each person's relationship to the organization. Internal threats come from people who have, or had, authorized access: employees, contractors, temporary workers, and partners with system access. External threats come from people with none. When an outside group pays or pressures an employee to plant malware, copy data, or approve a payment, the chapter calls the employee a **recruited insider**, and two threat agents are at work:\n\n| Agent | Authorized access to Bear? | Classification |\n|---|---|---|\n| The help desk technician | Yes, six years of employment and an administrator account | Internal |\n| The ransomware gang | No | External, not nation-state sponsored |\n\nThe relationship does not transfer either way. The gang does not become internal by working through an insider, and the technician does not become external by working for outsiders. This is the reverse of the stolen-credentials case, where an outsider signs in with an employee's account: there the attacker is external, because the person behind the activity never had authorized access.\n\nSo the answer is external; internal. The classification points to the controls. A background check at hiring could not catch a recruitment six years later, so trusted staff need ongoing controls: least privilege, segregation of duties, and monitoring of administrator activity. See [Stolen Credentials and Recruited Insiders](/isc/security/threats-and-attacks#stolen-credentials-and-recruited-insiders).",
       "followups": [
         "How is a recruited insider different from stolen credentials?",
         "Why does least privilege matter for trusted staff?",
         "Is a careless employee also an internal threat?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00456.mcq-explain-choices": 2,
-    "MCQ-ISC-00456.mcq-concept": 2,
+    "MCQ-ISC-00456.mcq-explain-choices": 3,
+    "MCQ-ISC-00456.mcq-concept": 3,
     "MCQ-ISC-00456.mcq-remember": 1
   }
 }

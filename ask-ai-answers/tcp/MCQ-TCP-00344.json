@@ -3,28 +3,28 @@
   "hash": "58b209f65757",
   "answers": [
     {
-      "id": "MCQ-TCP-00344.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00344.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $74,000. Marcus's basis just before the sale includes his share of Cub's income through March 1, less the February distribution.\n\n**$74,000.** This is the answer. Cub earns $365,000 / 365 = $1,000 a day, and Marcus's 400 of 1,000 shares carry $400 of it. For days 1 through 60 he is allocated $400 × 60 = $24,000. His basis is $90,000 + $24,000 - $8,000 = $106,000, so his capital gain is $180,000 - $106,000 = $74,000.\n\n**$74,400.** This allocates only 59 days, $23,600 of income. The seller is treated as owning the stock on the day of the sale, so Marcus's period runs through March 1.\n\n**$90,000.** This is $180,000 less the $90,000 basis from the start of the year. The year's income and the distribution both adjust basis before the sale.\n\n**$98,000.** This subtracts the $8,000 distribution but leaves out the $24,000 of income, which raises Marcus's basis before the sale.",
+      "text": "The answer is $74,000. Marcus's share of Cub's income through the sale date, and the February distribution, adjust his basis immediately before the sale.\n\n**$74,000.** This is the answer. Cub earns $365,000 / 365 = $1,000 a day, and Marcus's 400 of 1,000 shares carry 40%, $400 a day. He owned them for days 1 through 60, so he is allocated $400 × 60 = $24,000. His basis is $90,000 + $24,000 - $8,000 = $106,000, and $180,000 - $106,000 = $74,000 of capital gain.\n\n**$74,400.** This allocates income for only 59 days: $400 × 59 = $23,600, for a basis of $105,600 and a gain of $74,400. The seller is treated as owning the stock on the day of the sale, so Marcus's period runs through March 1.\n\n**$90,000.** This uses Marcus's basis at the start of the year: $180,000 - $90,000. His share of the year's income through the sale and the February distribution both adjust basis before the sale.\n\n**$98,000.** This subtracts the distribution, $90,000 - $8,000 = $82,000, but leaves out the $24,000 of income allocated to Marcus, which raises his basis before the sale.\n\nEvery dollar of income allocated to Marcus raises his basis and lowers his gain by the same dollar. He is taxed once on the value built up during the year: $24,000 as ordinary income on his final K-1 and the rest as gain on the sale. Taylor is allocated the income for the other 305 days.",
       "followups": [
         "What if Marcus and Taylor had elected to close the books?",
         "Why isn't the $8,000 distribution taxable to Marcus?",
         "How does Taylor's basis change during 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00344.mcq-concept.v2",
+      "id": "MCQ-TCP-00344.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Before shares change hands, the seller's basis is brought up to date for the year so far. The gain is the price less that updated basis.\n\n- Income and other items are allocated per share, per day through the sale date (or from closed books). They adjust basis **immediately before the sale**.\n- Distributions the seller received earlier in the year also reduce basis, in the usual order.\n- The seller is treated as owning the stock on the day of the sale.\n\nFor Marcus, income raises basis and the February distribution lowers it. Because the income raises basis dollar for dollar, it is not taxed again as gain. Cub has no accumulated E&P, and basis covers the distribution, so it is tax-free. See [The Seller's and the Buyer's Basis](/tcp/entity-tax-compliance/s-corporations#the-sellers-and-the-buyers-basis).",
+      "text": "This question tests how the per-share, per-day allocation sets a selling shareholder's basis, and through it, the gain on the sale.\n\nIn plain English, before the shares change hands, the seller's basis catches up on the year so far: up for the income allocated to the shares, down for distributions received on them. The gain is the price less that updated basis.\n\nThe rules:\n\n- Items allocated to the shares sold, figured per share, per day through the sale date (or from closed books), adjust their basis **immediately before the sale**.\n- Distributions the seller received on those shares earlier in the year reduce basis too, in the usual order.\n- The seller is treated as owning the stock on the day of the sale.\n\n| Marcus | Amount |\n|---|---:|\n| Beginning basis | $90,000 |\n| Plus income: $400 a day × 60 days | 24,000 |\n| Less February distribution | (8,000) |\n| Basis immediately before the sale | $106,000 |\n| Sale price | 180,000 |\n| Capital gain | $74,000 |\n\nBecause the income raises his basis dollar for dollar, Marcus is not taxed twice on the same $24,000, once on the K-1 and again as gain. Cub has no AE&P, so the $8,000 distribution is a tax-free reduction of basis. The answer is $74,000. See [The Seller's and the Buyer's Basis](/tcp/entity-tax-compliance/s-corporations#the-sellers-and-the-buyers-basis).",
       "followups": [
         "What does Taylor's basis start at?",
         "Does Marcus report the $24,000 on a final K-1?",
         "What if Cub had a loss for 2026 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00344.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00344.mcq-explain-choices": 2,
-    "MCQ-TCP-00344.mcq-concept": 2,
+    "MCQ-TCP-00344.mcq-explain-choices": 3,
+    "MCQ-TCP-00344.mcq-concept": 3,
     "MCQ-TCP-00344.mcq-steps": 1
   }
 }

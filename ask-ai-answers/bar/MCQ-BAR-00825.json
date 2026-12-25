@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00825.mcq-concept.v2",
+      "id": "MCQ-BAR-00825.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The statement of changes in net assets explains how net assets moved during the year. Its ending balance must equal assets less liabilities on the statement of net assets.\n\nSo if every other line on that statement is known, the missing one can be solved for. Here, first roll net assets forward, then work back to investments.\n\nThe accumulated plan benefits are reported separately and are not a liability, so the $17,500,000 plays no part.\n\nSee [Statement of Net Assets Available for Benefits](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#statement-of-net-assets-available-for-benefits).",
+      "text": "This question tests how the plan's two net asset statements tie together.\n\nThe idea: the statement of changes in net assets available for benefits explains how net assets moved from the start of the year to the end. Its ending balance must equal net assets on the statement of net assets at year-end. So when every other line of the statement of net assets is known, the missing one can be solved for.\n\nThe rule:\n\n- Ending net assets = beginning net assets + additions - deductions.\n- Net assets = total assets - liabilities, and accumulated plan benefits are not a liability.\n\n| Statement of changes | Amount |\n|---|---:|\n| Net assets, January 1 | $18,000,000 |\n| Additions ($700,000 + $1,300,000 + $1,500,000) | 3,500,000 |\n| Deductions ($2,200,000 + $100,000) | (2,300,000) |\n| Net assets, December 31 | $19,200,000 |\n\n| Statement of net assets | Amount |\n|---|---:|\n| Investments at fair value | To be found |\n| Other assets ($300,000 + $60,000 + $40,000) | 400,000 |\n| Liabilities ($50,000 + $150,000) | (200,000) |\n| Net assets available for benefits | $19,200,000 |\n\nInvestments = $19,200,000 + $200,000 - $400,000 = $19,000,000. The $17,500,000 of accumulated plan benefits is compared with net assets to show the funded status, but it is not on this statement. See [Statement of Net Assets Available for Benefits](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#statement-of-net-assets-available-for-benefits).",
       "followups": [
         "How do the two net asset statements connect each year?",
         "Why is the amount due to the broker a liability?",
         "What if the plan had a receivable for securities sold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00825.mcq-steps.v2",
+      "id": "MCQ-BAR-00825.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Roll forward net assets.** Opening balance plus additions of $3,500,000 less deductions of $2,300,000: $18,000,000 + $3,500,000 - $2,300,000 = $19,200,000.\n2. **Add back the liabilities,** $200,000, to get total assets of $19,400,000.\n3. **Subtract the non-investment assets,** $400,000 of receivables and cash: $19,400,000 - $400,000 = **$19,000,000**.",
+      "text": "1. **Roll forward net assets.** Additions: $700,000 + $1,300,000 + $1,500,000 = $3,500,000. Deductions: $2,200,000 + $100,000 = $2,300,000. Ending net assets: $18,000,000 + $3,500,000 - $2,300,000 = $19,200,000.\n2. **Add back the liabilities to get total assets.** Liabilities: $50,000 + $150,000 = $200,000. Total assets: $19,200,000 + $200,000 = $19,400,000.\n3. **Subtract the other assets.** Contributions receivable, accrued interest and dividends, and cash: $300,000 + $60,000 + $40,000 = $400,000. Investments: $19,400,000 - $400,000 = $19,000,000.\n4. **Leave out the obligation.** The $17,500,000 of accumulated plan benefits is not a liability on this statement.\n\nThe answer is $19,000,000.\n\nOn the exam, when a question asks for one line of the statement of net assets, find net assets first from the statement of changes, then work backward: add the liabilities and subtract the other assets.",
       "followups": [
         "What if the broker had been paid before year-end?",
         "Are employer contributions recorded on the accrual basis?",
         "How are investments shown by type on this statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00825.mcq-explain-choices": 1,
-    "MCQ-BAR-00825.mcq-concept": 2,
-    "MCQ-BAR-00825.mcq-steps": 2
+    "MCQ-BAR-00825.mcq-concept": 3,
+    "MCQ-BAR-00825.mcq-steps": 3
   }
 }

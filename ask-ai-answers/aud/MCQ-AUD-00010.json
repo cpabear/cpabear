@@ -3,33 +3,33 @@
   "hash": "b2a693897a74",
   "answers": [
     {
-      "id": "MCQ-AUD-00010.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00010.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is self-review. The audit team would be auditing a value that the firm's own valuation group produced.\n\n**Advocacy.** This is promoting the client's position to others. Valuing an asset for Panda's own records does not do that.\n\n**Self-review.** This is the answer. Because the result is material and the valuation significantly subjective, as business combination valuations generally are, independence is impaired and no safeguard can cure it.\n\n**Familiarity.** This comes from a long or close relationship that makes the member too sympathetic to the client. The facts show none.\n\n**Self-interest.** This needs the firm to gain from the result, for example a fee based on the value. The fee was fixed and is paid.",
+      "text": "The answer is self-review. This year's audit team must evaluate an intangible asset recorded at the value the firm's own valuation group produced, so the firm would be auditing the results of its own earlier work.\n\n**Advocacy.** Advocacy arises when the firm promotes the client's position to others, such as promoting its shares or testifying for it in a lawsuit. Valuing an asset for Panda's own records puts the firm in front of no one on Panda's behalf.\n\n**Self-review.** This is the answer. The customer relationships are material, and the audit team will audit them, so the firm would be judging a number its own people produced. A specific interpretation also settles the result. Under the interpretation on appraisal, valuation, and actuarial services, a valuation whose results are material and that involves a significant degree of subjectivity, as a business combination valuation does, impairs independence, and no safeguard can cure it.\n\n**Familiarity.** Familiarity arises from a long or close relationship that makes the member too sympathetic to the client, such as an engagement partner who has audited a client for 15 years and vacations with its CFO. Nothing in the facts describes such a relationship.\n\n**Self-interest.** A self-interest threat would arise if the firm stood to gain from the result, for example through a fee based on the value. The fee was a fixed amount and has been paid in full, which is why the stem mentions it: it rules this threat out.",
       "followups": [
         "Would an immaterial valuation of the customer relationships be allowed?",
         "Can the firm audit an outside appraiser's value instead?",
         "What if the valuation were of Panda's pension liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00010.mcq-concept.v3",
+      "id": "MCQ-AUD-00010.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "**Self-review** arises when a firm will audit something its own people produced, such as a depreciation schedule, a valuation, or a system.\n\nValuations have their own interpretation. An appraisal, valuation, or actuarial service for an attest client impairs independence only if both are true:\n\n- The results, individually or together, would be **material** to the financial statements.\n- The service involves a **significant degree of subjectivity**.\n\nSafeguards cannot override this rule. An actuarial valuation of a pension liability ordinarily is not significantly subjective, but valuing intangibles from a business combination generally is. Panda's asset meets both tests. See [The Seven Threats](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-seven-threats).",
+      "text": "This question tests the self-review threat and the interpretation that governs valuation services. An auditor checking its own firm's work is less likely to find fault with it, so the Code treats that situation as a threat: **self-review** arises whenever the firm will later audit something its own people produced, whether a depreciation schedule, a valuation, or a system.\n\nIdentifying the threat comes first. The firm then checks whether a specific interpretation addresses the service, because a rule, where one exists, decides the matter and safeguards cannot override it. Valuations have their own interpretation, which draws the line with two tests. Independence is impaired if the firm performs an appraisal, valuation, or actuarial service for an attest client when the results, individually or in the aggregate, would be **material** to the financial statements **and** the service involves a **significant degree of subjectivity**. Both conditions must be met:\n\n| Service | Material? | Significantly subjective? | Independence |\n|---|---|---|---|\n| Valuing intangible assets acquired in a business combination | Yes | Yes | Impaired |\n| Actuarial valuation of a pension liability | Yes | Ordinarily no | Not impaired, if the general requirements for nonattest services are met |\n| Subjective valuation with immaterial results | No | Yes | Not impaired |\n\nPanda's customer relationships came from a business combination, a valuation that generally involves a significant degree of subjectivity, and the asset is material. Both tests are met, so the valuation impairs the firm's independence for this year's audit, whatever safeguards the firm might apply. The threat behind the rule is self-review: the audit team would be evaluating the firm's own valuation. See [The Seven Threats](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-seven-threats).",
       "followups": [
         "What are the general requirements for nonattest services?",
         "Why is an actuarial valuation treated differently?",
         "Who must accept responsibility for a nonattest service's results?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00010.mcq-explain-choices": 3,
-    "MCQ-AUD-00010.mcq-concept": 3,
+    "MCQ-AUD-00010.mcq-explain-choices": 4,
+    "MCQ-AUD-00010.mcq-concept": 4,
     "MCQ-AUD-00010.mcq-remember": 2
   }
 }

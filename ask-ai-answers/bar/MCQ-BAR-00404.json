@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00404.mcq-concept.v2",
+      "id": "MCQ-BAR-00404.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under 3/10, net 60, paying by day 10 costs nothing. Waiting to day 60 means paying 3% more for 50 extra days, a costly loan.\n\n$$\\text{Simple annual cost} = \\frac{d}{1 - d} \\times \\frac{365}{N - D}$$\n\nHere d is the discount, N the net period, and D the discount period. Panda's bank line costs 6.67%, far below 22.58%, so borrow to take the discount. See [The Cost of Skipping a Trade Discount](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#the-cost-of-skipping-a-trade-discount).",
+      "text": "This question tests the cost of skipping a trade discount, the price of using a supplier's credit after the discount period.\n\nUnder 3/10, net 60, paying within 10 days costs nothing extra. Paying on day 60 instead means paying 3% more for 50 more days of credit. That is a loan: Panda gives up $3 to keep $97 for 50 days, and as an annual rate it is expensive.\n\n$$\\text{Simple annual cost} = \\frac{d}{1 - d} \\times \\frac{365}{N - D}$$\n\nHere d is the discount rate, N the net period, and D the discount period. The first fraction is the cost per period, 3 ÷ 97 rather than 3%, because the money Panda keeps is the net amount. The second converts the period, N - D days, to a year.\n\n| Part | Panda |\n|---|---:|\n| Cost per period (0.03 ÷ 0.97) | 3.093% |\n| Periods a year (365 ÷ 50) | 7.3 |\n| Simple annual cost | 22.58% |\n| Compounded annual cost | 24.90% |\n\nBecause 22.58% is far above the 6.67% cost of its bank line, Panda should borrow to take the discount. The chapter's rule: borrow to take the discount whenever the borrowing rate is below the cost of skipping it. See [The Cost of Skipping a Trade Discount](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#the-cost-of-skipping-a-trade-discount).",
       "followups": [
         "What if Panda paid on day 80 instead?",
         "When should a company skip the discount?",
         "Should I use a 360-day or 365-day year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00404.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00404.mcq-explain-choices": 1,
-    "MCQ-BAR-00404.mcq-concept": 2,
+    "MCQ-BAR-00404.mcq-concept": 3,
     "MCQ-BAR-00404.mcq-steps": 1
   }
 }

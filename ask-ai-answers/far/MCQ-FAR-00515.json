@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00515.mcq-concept.v2",
+      "id": "MCQ-FAR-00515.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Why the seller gets less decides where the shortfall goes.\n\n| Cause | What it is | Where it goes |\n|---|---|---|\n| Seller accepts less | Price concession | Reduces revenue |\n| Customer cannot pay | Credit loss | Credit loss expense |\n\nKodiak had a fixed price, no habit of concessions, and probable collection. The customer then lost its largest account, so this is credit risk. Even the allowance recorded when a receivable is first recognized is expense, not a revenue reduction.\n\nSee [Implicit Price Concessions](/far/special-topics-and-transactions/revenue-recognition#implicit-price-concessions).",
+      "text": "The question is where a shortfall goes: revenue or expense. The answer depends on why the seller will get less.\n\n| Cause of the shortfall | What it is | Where it goes |\n|---|---|---|\n| The seller decides to accept less | Price concession (stated or implicit) | Reduces revenue |\n| The customer is unable to pay | Credit loss | Credit loss expense |\n\nA **price concession** is part of the price itself: the seller's choice to take less, so the transaction price is lower. A **credit loss** is a credit risk: the seller is owed the full amount but will not collect it. It is measured under the credit loss guidance and reported as credit loss expense, never as a reduction of revenue. That holds from the start, too: the allowance recorded when a receivable is first recognized is also credit loss expense.\n\nKodiak sold the goods for a fixed $80,000, had no practice of granting concessions, and expected to collect, so revenue on March 1 was $80,000. In May, the customer lost its largest account, which hurt its ability to pay. That is credit risk, so Kodiak records $30,000 of credit loss expense and an allowance in Year 1, and leaves revenue at $80,000.\n\nHad Kodiak instead agreed to cut its price to keep the customer's business, the cut would have been a price concession, reducing revenue. See [Implicit Price Concessions](/far/special-topics-and-transactions/revenue-recognition#implicit-price-concessions).",
       "followups": [
         "What makes a price concession implicit rather than stated?",
         "Can a sale have both a price concession and a credit loss?",
         "Why is the credit loss recorded before any default?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00515.mcq-explain-choices": 1,
-    "MCQ-FAR-00515.mcq-concept": 2,
+    "MCQ-FAR-00515.mcq-concept": 3,
     "MCQ-FAR-00515.mcq-remember": 1
   }
 }

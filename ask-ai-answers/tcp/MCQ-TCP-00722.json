@@ -3,28 +3,28 @@
   "hash": "560e1d361413",
   "answers": [
     {
-      "id": "MCQ-TCP-00722.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00722.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $10,000. Each year's installment gain gets its own §1231 lookback, and the 2026 gain already used up part of the 2025 loss.\n\n**$0.** This applies the whole $50,000 loss to 2027. But 2026's gain already recaptured $30,000 of it, leaving only $50,000 - $30,000 = $20,000.\n\n**$10,000.** This is the answer. The gross profit percentage is ($400,000 - $100,000) ÷ $400,000 = 75%, so each $40,000 payment brings $30,000 of gain. In 2027, $20,000 is ordinary under the lookback, and $30,000 - $20,000 = $10,000 is long-term capital gain.\n\n**$20,000.** This is the ordinary part of the 2027 gain, not the long-term capital gain.\n\n**$30,000.** This skips the lookback. It applies to installment gain on §1231 property in each year the gain is recognized.",
+      "text": "The answer is $10,000. Installment gain on §1231 property joins the netting in the year it is recognized, so the lookback applies to each year's slice, and the 2026 slice already used up part of the 2025 loss.\n\n**$0.** This applies the whole $50,000 loss from 2025 to the 2027 gain, making all $30,000 ordinary. But the $30,000 recognized in 2026 was Pat's net §1231 gain for 2026, and the lookback made all of it ordinary, recapturing $30,000 of the loss. Only $50,000 - $30,000 = $20,000 remains for 2027.\n\n**$10,000.** This is the answer. The gross profit percentage is ($400,000 - $100,000) ÷ $400,000 = 75%, so each $40,000 payment brings 75% × $40,000 = $30,000 of §1231 gain. In 2027, the remaining $20,000 of the 2025 loss makes $20,000 of the $30,000 ordinary, and $30,000 - $20,000 = $10,000 is long-term capital gain.\n\n**$20,000.** This is the part of the 2027 gain that is ordinary income under the lookback rule, not the part that is long-term capital gain.\n\n**$30,000.** This skips the lookback for gain reported under the installment method. Installment gain on §1231 property joins the netting for the year it is recognized, and the lookback applies to it like any other net §1231 gain.\n\nAfter 2027, none of the 2025 loss remains to recapture, so the $30,000 that each later payment brings is long-term capital gain, as long as Pat has no new §1231 losses. The land is business land with no depreciation, so there is no recapture to accelerate.",
       "followups": [
         "What if Pat had elected out of the installment method?",
         "How much of the 2028 gain will be capital gain?",
         "What if the 2025 loss had been $100,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00722.mcq-concept.v3",
+      "id": "MCQ-TCP-00722.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "An installment sale of business land produces a slice of §1231 gain in each year a payment arrives. The slice is the payment times the gross profit percentage. It joins that year's §1231 netting.\n\nA net §1231 gain is ordinary to the extent of **nonrecaptured** net §1231 losses from the prior 5 years. Once an earlier year recaptures a loss, it cannot be used again.\n\nPat's $30,000 gain in 2026 used $30,000 of the $50,000 loss. That leaves $20,000 to turn part of the 2027 gain ordinary, and the other $10,000 is long-term capital gain. See [The §1231 Lookback Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-1231-lookback-rule).",
+      "text": "This question combines the installment method with the §1231 lookback rule.\n\nIn plain English, an installment sale of business land does not produce one big §1231 gain in the year of sale. It produces a slice of §1231 gain each year a payment arrives. Each slice joins that year's §1231 netting, and the lookback rule tests each year's net gain against the nonrecaptured losses still outstanding. Earlier slices use up the losses first.\n\nThe rules:\n\n1. Gain recognized in a year = payments received × gross profit percentage.\n2. Installment gain on §1231 property is §1231 gain in the year it is recognized.\n3. A net §1231 gain is ordinary to the extent of **nonrecaptured** net §1231 losses from the prior 5 years; a loss recaptured in an earlier year cannot be used again.\n\nPat's 2025 loss, tracked year by year:\n\n| Year | §1231 gain recognized | Lookback (ordinary) | Long-term capital gain | Loss left to recapture |\n|---|---:|---:|---:|---:|\n| 2025 | | | | $50,000 |\n| 2026 | $30,000 | $30,000 | $0 | 20,000 |\n| 2027 | 30,000 | 20,000 | 10,000 | 0 |\n\nThat is why the answer is $10,000. See [The §1231 Lookback Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-1231-lookback-rule).",
       "followups": [
         "Does the lookback look at the year of sale or of payment?",
         "Would recapture on equipment be spread like this?",
         "What happens to the gain in 2030 and later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00722.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00722.mcq-explain-choices": 3,
-    "MCQ-TCP-00722.mcq-concept": 3,
+    "MCQ-TCP-00722.mcq-explain-choices": 4,
+    "MCQ-TCP-00722.mcq-concept": 4,
     "MCQ-TCP-00722.mcq-steps": 2
   }
 }

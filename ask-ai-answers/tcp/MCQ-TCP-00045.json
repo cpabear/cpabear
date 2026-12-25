@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00045.mcq-concept.v2",
+      "id": "MCQ-TCP-00045.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Salary reductions for a health FSA (flexible spending account) through a cafeteria plan are never taxed as wages. So they escape income tax at the marginal rate and the employee's share of FICA. Paying the same bills from take-home pay uses money already taxed.\n\nOnly the employee's own taxes count. The employer saves its own FICA. Logan takes the standard deduction, so paying directly would give no deduction.\n\nUnspent amounts are generally forfeited, but Logan used all $2,000.\n\nSee [Flexible Spending Accounts](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#flexible-spending-accounts).",
+      "text": "This question tests the tax savings from paying medical costs through a health FSA in a cafeteria plan.\n\nThe idea: money that goes into the FSA by salary reduction is never taxed as wages. It escapes both taxes on wages, income tax at the employee's marginal rate and the employee's share of FICA. Paying the same bills out of take-home pay uses dollars that have already borne both.\n\n| Logan's $2,000 | Rate | Savings |\n|---|---:|---:|\n| Income tax | 24% | $480 |\n| Employee's FICA | 7.65% | 153 |\n| Total | 31.65% | $633 |\n\nTwo points keep the comparison honest. First, only the employee's own taxes count toward the employee's savings; the employer's matching 7.65% saving belongs to the employer. Second, the alternative is no deduction at all. Logan takes the standard deduction, so medical costs paid directly save nothing, and even an itemizer deducts medical expenses only to the extent they exceed 7.5% of AGI.\n\nThe catch is the use-it-or-lose-it rule: unspent amounts are generally forfeited at year end, unless the plan allows a limited carryover or a grace period. Logan spent the whole $2,000, so the full saving holds. See [Flexible Spending Accounts](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#flexible-spending-accounts).",
       "followups": [
         "What happens to money left in the FSA at year end?",
         "How much would electing $3,400 save if fully spent?",
         "How does a dependent care FSA save taxes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00045.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00045.mcq-explain-choices": 1,
-    "MCQ-TCP-00045.mcq-concept": 2,
+    "MCQ-TCP-00045.mcq-concept": 3,
     "MCQ-TCP-00045.mcq-steps": 1
   }
 }

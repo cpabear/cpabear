@@ -3,33 +3,33 @@
   "hash": "d9d41c4b10bc",
   "answers": [
     {
-      "id": "MCQ-BAR-00096.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00096.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Input costs are rising and beginning work in process is large.\" The methods differ only in how they treat beginning inventory. A material gap needs much of it, at different costs.\n\n**Input costs change little and beginning work in process is large.** Last month's unit cost is close to this month's, so blending them changes little.\n\n**Input costs are stable and beginning work in process is small.** This has neither condition. There is little old cost, and it matches current cost.\n\n**Input costs are rising and beginning work in process is small.** Costs differ, but too little old cost is blended in to matter much.\n\n**Input costs are rising and beginning work in process is large.** This is the answer. Weighted average blends much cheaper old cost into its unit cost, while FIFO does not.",
+      "text": "The answer is \"Input costs are rising and beginning work in process is large.\" The two methods differ only in how they treat beginning inventory, so they diverge only when there is a lot of it and its costs differ from the current month's.\n\n**Input costs change little and beginning work in process is large.** When costs change little from month to month, last month's cost per unit is close to this month's. Blending them, as weighted average does, barely moves the cost per equivalent unit, however large beginning inventory is.\n\n**Input costs are stable and beginning work in process is small.** This is the case in which the two methods give nearly the same answer. Neither condition for a difference is present.\n\n**Input costs are rising and beginning work in process is small.** Rising costs are one condition, but a small beginning inventory carries little of last month's cost. Blending it in changes the weighted average cost per unit only slightly.\n\n**Input costs are rising and beginning work in process is large.** This is the answer. Weighted average blends a large amount of last month's cheaper cost into this month's, pulling its cost per equivalent unit down, while FIFO keeps beginning inventory separate and costs the current month's work at the current, higher rate. The gap shows in how the two methods split total cost between the units transferred out and ending work in process.",
       "followups": [
         "With rising costs, which method gives higher ending inventory?",
         "Do the two methods ever change total cost to account for?",
         "Why does a small beginning inventory barely matter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00096.mcq-concept.v2",
+      "id": "MCQ-BAR-00096.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Weighted average and FIFO cover the same units and the same total cost. They differ only in treating **beginning work in process**: weighted average blends it with current costs, and FIFO keeps it separate.\n\nSo a material difference needs both:\n\n1. **A large beginning inventory**, so there is much old cost to blend.\n2. **Changing costs**, so the old cost per unit differs from the current one.\n\nThen the methods split total cost differently between units transferred out and ending work in process.\n\nSee [Why the Two Methods Differ](/bar/business-analysis-historical/costing-methods#why-the-two-methods-differ).",
+      "text": "This question tests when the choice between weighted average and FIFO actually matters.\n\nBoth methods account for the same physical units and the same total cost. They differ in one thing only: what they do with beginning work in process. Weighted average blends its costs and work with the current month's; FIFO keeps them separate. So a difference between the methods needs two things at once:\n\n1. **A large beginning inventory**, so there is a lot of last month's cost to blend in.\n2. **Costs that change** from period to period, so last month's cost per unit differs from this month's.\n\n| | Beginning work in process small | Beginning work in process large |\n|---|---|---|\n| **Costs stable** | Nearly the same | Nearly the same |\n| **Costs rising** | Slightly different | Materially different |\n\nThe chapter's Polar Inc. example shows the mechanics. Beginning inventory carried May costs of $4.30 a gallon for materials and $8.50 per equivalent unit of conversion, below June's $5.00 and $10.00. Weighted average blended them into $14.80, while FIFO used June's $15.00. Transferred-out cost differed by only $500, with beginning work in process just 3,000 of the 21,000 gallons. Make beginning inventory large and the change in costs steep, and the gap grows.\n\nSo the methods are most likely to diverge when input costs are rising and beginning work in process is large. See [Why the Two Methods Differ](/bar/business-analysis-historical/costing-methods#why-the-two-methods-differ).",
       "followups": [
         "Which method better measures the current month's performance?",
         "How much did ending work in process differ for Polar?",
         "What if input costs were falling instead of rising?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00096.mcq-explain-choices": 2,
-    "MCQ-BAR-00096.mcq-concept": 2,
+    "MCQ-BAR-00096.mcq-explain-choices": 3,
+    "MCQ-BAR-00096.mcq-concept": 3,
     "MCQ-BAR-00096.mcq-remember": 1
   }
 }

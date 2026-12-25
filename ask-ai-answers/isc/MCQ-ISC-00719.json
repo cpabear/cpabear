@@ -3,33 +3,33 @@
   "hash": "53aff3fb761b",
   "answers": [
     {
-      "id": "MCQ-ISC-00719.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00719.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it does not; DC2 asks only that the commitments be presented. Polar's match its subscription agreement and published service level agreement.\n\n**It does not; DC2 asks only that the commitments be presented.** This is the answer. Whether the 99.95% commitment was achieved is for DC4, which requires disclosing the outage, and for the evaluation of the controls.\n\n**DC2 is not met, since the commitment was not achieved in March.** This confuses presenting a commitment with achieving it. A missed commitment is still the one Polar made.\n\n**DC2 is not met, since the stated 99.95% could mislead users.** Users need the promised figure to see how far March fell short. The DC4 disclosure keeps them from being misled.\n\n**DC2 is not met unless March's availability is disclosed under it.** March's 98.79% belongs in the DC4 incident disclosure, with the outage's nature, timing, extent, and disposition.",
+      "text": "The answer is that it does not; DC2 asks only that the commitments be presented. Polar's commitments match its subscription agreement and published service level agreement, so DC2 is met. The missed commitment is dealt with elsewhere.\n\n**It does not; DC2 asks only that the commitments be presented.** This is the answer. DC2 asks for the principal service commitments and system requirements the service organization made. Polar presents the 99.95% commitment exactly as its contracts state it, so the presentation is right. Whether the commitment was achieved is a matter for DC4, which requires the description to disclose the outage as a system incident, and for the evaluation of the controls.\n\n**DC2 is not met, since the commitment was not achieved in March.** This confuses presenting a commitment with achieving it. A commitment that was missed is still the commitment Polar made, and presenting it accurately is all DC2 asks.\n\n**DC2 is not met, since the stated 99.95% could mislead users.** The 99.95% is what Polar promised, and users need it to judge the service and to see how far March fell short. What keeps them from being misled about March is the disclosure of the outage under DC4, not a change to the stated commitment.\n\n**DC2 is not met unless March's availability is disclosed under it.** March's 98.79% belongs in the incident disclosure under DC4, with the outage's nature, timing, extent, and disposition. DC2 needs no addition.\n\nKeeping these questions apart matters on the exam: a missed commitment is a control or incident problem, not a reason to fault the description of the commitment.",
       "followups": [
         "How did the case compute March availability of 98.79%?",
         "What should the DC4 disclosure of the outage say?",
         "Which criteria might the failed failover leave unmet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00719.mcq-concept.v2",
+      "id": "MCQ-ISC-00719.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "DC2 asks the description to state the principal service commitments and system requirements the organization made. It does not ask whether they were kept.\n\nA missed commitment shows up elsewhere. DC4 requires disclosing a significant failure to achieve it, and the opinions on design and operating effectiveness judge the controls.\n\nPolar's 99.95% allows about 22 minutes of downtime in a 31-day month (44,640 minutes × 0.05%). The 9-hour outage was 540 minutes. So Polar discloses it under DC4, while DC2 is still met.\n\nSee [Solution](/isc/soc-engagements/evaluating-the-system-description#solution).",
+      "text": "This question tests what DC2 measures, and where a missed commitment shows up instead.\n\nThe idea: the description criteria ask whether the description tells users the right things. A commitment is one of those things. DC2 is satisfied when the description states the commitment Polar actually made; it does not ask whether Polar kept it. Keeping it is tested elsewhere, through the incident disclosures and the controls.\n\nThe rule: DC2 asks for the principal service commitments and system requirements. A failure to achieve one shows up in two other places:\n\n| Question | Where it is answered | Polar |\n|---|---|---|\n| Is the commitment presented as made? | DC2 | Yes: 99.95%, as in the contracts and SLA |\n| Was a significant failure to achieve it disclosed? | DC4 | Must disclose the March outage |\n| Did the controls meet the related criteria? | The opinions on design and operating effectiveness | Evaluated separately |\n\nIn the case, a 99.95% commitment allows about 22 minutes of downtime in a 31-day month (44,640 minutes × 0.05%). The 9-hour outage was 540 minutes, more than 24 times that, and March availability was 98.79%. That is a significant failure, so it belongs in the DC4 disclosure. The worksheet still marks DC2 as met, because the commitments agree with what customers actually receive. See [Solution](/isc/soc-engagements/evaluating-the-system-description#solution).",
       "followups": [
         "Would rewriting the commitment to 98% fix anything?",
         "Why does DC4 cover outages and not only breaches?",
         "What corroborated the commitments in Polar's case?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00719.mcq-explain-choices": 2,
-    "MCQ-ISC-00719.mcq-concept": 2,
+    "MCQ-ISC-00719.mcq-explain-choices": 3,
+    "MCQ-ISC-00719.mcq-concept": 3,
     "MCQ-ISC-00719.mcq-remember": 1
   }
 }

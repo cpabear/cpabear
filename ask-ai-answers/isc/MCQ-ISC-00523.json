@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00523.mcq-concept.v2",
+      "id": "MCQ-ISC-00523.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Penetration tests are classified by what the testers know at the start. That depends on the attacker the entity wants to simulate:\n\n| Type | What the testers know | What it simulates |\n|---|---|---|\n| Black-box | Nothing beyond what is public | An outside attacker starting from scratch |\n| Gray-box | Some information, such as a user account or a network diagram | An attacker with a foothold, or an insider with limited access |\n| White-box | Full information, including system designs and source code | A thorough review of the design and code |\n\nA vulnerability scan is different: an automated check for known weaknesses that does not try to exploit them.\n\nPanda's testers get a user account and a network diagram, so they have some information but not all, like an insider. That makes it a gray-box test.",
+      "text": "This question tests how penetration tests are classified by what the testers know at the start.\n\nThe idea: a penetration test is a periodic attempt by skilled testers to exploit weaknesses the way a real attacker would. Different attackers start with different knowledge, so the entity chooses how much to tell the testers based on which attacker it wants to simulate.\n\nThe chapter's three types:\n\n| Type | What the testers know | What it simulates |\n|---|---|---|\n| Black-box | Nothing beyond what is public | An outside attacker starting from scratch |\n| Gray-box | Some information, such as a user account or a network diagram | An attacker with a foothold, or an insider with limited access |\n| White-box | Full information, including system designs and source code | A thorough review of the design and code |\n\nA vulnerability scan is a different thing: an automated, frequent check for known weaknesses that does not try to exploit them.\n\nApplied to Panda: the question Panda wants answered is what an employee with ordinary access could reach. The testers get a standard user account and a network diagram, which is some information but not full information, and they try to exploit what they find. Giving them an account is the point, since it puts them in the position of the insider Panda is worried about.\n\nSo this is a gray-box penetration test.",
       "followups": [
         "What does a CPA check before relying on a penetration test?",
         "When is a white-box test the better choice?",
         "Does giving testers a diagram weaken the test as evidence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00523.mcq-explain-choices": 1,
-    "MCQ-ISC-00523.mcq-concept": 2,
+    "MCQ-ISC-00523.mcq-concept": 3,
     "MCQ-ISC-00523.mcq-remember": 1
   }
 }

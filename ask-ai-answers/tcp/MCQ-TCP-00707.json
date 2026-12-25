@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00707.mcq-concept.v2",
+      "id": "MCQ-TCP-00707.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Mortgage relief up to your basis just gives your basis back. Past that, you have been relieved of more than your whole investment, which is like receiving cash.\n\n- A mortgage the buyer assumes is not a payment, except for the part above your basis (plus selling expenses).\n- That excess counts as a payment in the year of sale.\n- Contract price = selling price - mortgage assumed + excess of mortgage over basis.\n- When the mortgage exceeds basis, the gross profit percentage is 100%.\n\nJordan's mortgage exceeds basis by $100,000, so that and the $50,000 cash are payments in 2027, all gain. See [Mortgage Exceeding Basis](/tcp/property-transactions/gains-and-losses-on-asset-disposition#mortgage-exceeding-basis).",
+      "text": "This question tests what happens in an installment sale when the buyer assumes a mortgage larger than the seller's basis.\n\nIn plain English, mortgage relief up to basis is treated as getting basis back. But once the mortgage passes basis, the seller has been relieved of debt beyond the seller's whole investment, which is economically like receiving cash. So the excess is treated as a payment in the year of sale, and with all basis used up, every later dollar is pure gain.\n\nThe rules:\n\n1. A mortgage the buyer assumes is **not a payment**, except for any part that **exceeds the seller's basis** (plus selling expenses).\n2. That excess is a **payment received in the year of sale**.\n3. Contract price = selling price - mortgage assumed + excess of mortgage over basis.\n4. When the mortgage exceeds basis, the gross profit percentage is **100%**.\n\nJordan's sale:\n\n| Item | Amount |\n|---|---:|\n| Gross profit ($500,000 - $150,000) | $350,000 |\n| Excess of mortgage over basis ($250,000 - $150,000) | 100,000 |\n| Contract price ($500,000 - $250,000 + $100,000) | 350,000 |\n| Gross profit percentage | 100% |\n| 2027 payments ($50,000 cash + $100,000 deemed) | 150,000 |\n| 2027 gain | $150,000 |\n\nThat is why the answer is $150,000. See [Mortgage Exceeding Basis](/tcp/property-transactions/gains-and-losses-on-asset-disposition#mortgage-exceeding-basis).",
       "followups": [
         "Is the gross profit percentage always 100% in this case?",
         "Do later installments include any basis recovery?",
         "How does this differ when the mortgage is below basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00707.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00707.mcq-explain-choices": 1,
-    "MCQ-TCP-00707.mcq-concept": 2,
+    "MCQ-TCP-00707.mcq-concept": 3,
     "MCQ-TCP-00707.mcq-steps": 1
   }
 }

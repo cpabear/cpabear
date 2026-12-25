@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00101.mcq-concept.v2",
+      "id": "MCQ-TCP-00101.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Self-employment tax has two parts. The 12.4% Social Security part applies only up to the wage base ($184,500 for 2026, $192,300 for 2027). The 2.9% Medicare part applies to all earnings. So a dollar bears 15.3% below the base and 2.9% above it.\n\nShifting income between years usually just moves the tax. But if it leaves an above-base year and lands in a below-base year, the Social Security part is newly added.\n\nSee [Where the Next Dollar Lands](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#where-the-next-dollar-lands).",
+      "text": "This question tests a timing trap for the self-employed: moving income between years usually just moves the self-employment tax, but not when the years sit on opposite sides of the Social Security wage base.\n\nThe idea: self-employment tax has two parts. The 12.4% Social Security part applies only to net earnings up to the wage base ($184,500 for 2026, $192,300 for 2027). The 2.9% Medicare part applies to all net earnings. So a dollar of earnings bears 15.3% below the base and only 2.9% above it.\n\n| Year | Rowan's earnings | Where the $20,000 falls | Rate on it | Tax on the $20,000 |\n|---|---:|---|---:|---:|\n| 2026 | $240,000 | Above the $184,500 base | 2.9% | $580 |\n| 2027 | $80,000 | Below the $192,300 base | 15.3% | $3,060 |\n\nMoving the $20,000 takes it out of a year where it bears only Medicare tax and puts it into a year where it bears both parts. The two-year total rises by $3,060 - $580 = $2,480, exactly the 12.4% Social Security tax on it.\n\nIn the Bruins' case, Kelly stays below the wage base in both years, so a deferral changes only when the self-employment tax is paid, not how much. That is why the chapter warns that the rule does not hold for a client whose earnings cross the wage base in only one of the years. See [Where the Next Dollar Lands](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#where-the-next-dollar-lands).",
       "followups": [
         "What if Rowan's 2027 earnings were also above the base?",
         "Does the deductible half of SE tax change too?",
         "When would deferring still make sense for Rowan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00101.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00101.mcq-explain-choices": 1,
-    "MCQ-TCP-00101.mcq-concept": 2,
+    "MCQ-TCP-00101.mcq-concept": 3,
     "MCQ-TCP-00101.mcq-steps": 1
   }
 }

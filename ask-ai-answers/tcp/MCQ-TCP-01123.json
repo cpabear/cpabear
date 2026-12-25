@@ -3,16 +3,16 @@
   "hash": "f3e87f482bd4",
   "answers": [
     {
-      "id": "MCQ-TCP-01123.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01123.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $17,400. Section 724 keeps contributed inventory ordinary for 5 years, and §704(c) decides Jordan's share of the gain.\n\n**$0.** This uses Bruin's investment character. The lot was inventory to Jordan, and Bruin sold within 5 years, so the gain is ordinary.\n\n**$15,000.** This takes only the built-in gain, $50,000 - $35,000. Jordan also gets 20% of the later $12,000.\n\n**$17,400.** This is the answer. $15,000 plus 20% × $12,000 = $2,400 gives $17,400.\n\n**$27,000.** This gives Jordan the whole $62,000 - $35,000 gain. Later appreciation is shared, with $9,600 to the other partners.",
+      "text": "The answer is $17,400. Section 724 keeps contributed inventory ordinary for 5 years, and §704(c) decides how much of that ordinary gain goes to the contributing partner.\n\n**$0.** This gives the gain the partnership's character. Bruin holds the lot as an investment, but the lot was inventory in Jordan's hands, and §724 makes gain on contributed inventory ordinary if the partnership disposes of it within 5 years. Bruin sold after three years.\n\n**$15,000.** This allocates only the built-in gain ($50,000 - $35,000) to Jordan. Jordan also takes 20% of the $12,000 of appreciation after the contribution, and that part is ordinary too, because §724 covers the whole gain on the disposition, not just the built-in part.\n\n**$17,400.** This is the answer: $15,000 of built-in gain plus 20% × $12,000 = $2,400, all of it ordinary.\n\n**$27,000.** This gives Jordan the whole $62,000 - $35,000 = $27,000 gain. The character rule applies to the whole gain, but the allocation rule reserves only the built-in gain for Jordan. The $12,000 that arose while Bruin held the lot is shared, and the other partners take $9,600 of it.\n\nNote the contrast with depreciated capital assets: for a capital asset with a built-in loss, §724 keeps only the loss up to the built-in loss capital. For contributed inventory, the whole gain or loss within 5 years is ordinary.",
       "followups": [
         "What if Bruin sold the lot six years later?",
         "How are contributed unrealized receivables treated?",
         "Who reports the other $9,600 of ordinary income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01123.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01123.mcq-explain-choices": 2,
+    "MCQ-TCP-01123.mcq-explain-choices": 3,
     "MCQ-TCP-01123.mcq-concept": 1,
     "MCQ-TCP-01123.mcq-steps": 1
   }

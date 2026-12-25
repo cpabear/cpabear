@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01133.mcq-concept.v2",
+      "id": "MCQ-REG-01133.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Points are prepaid interest, normally spread over the loan's term. The exception is a loan to buy, build, or improve the main home, secured by it, where charging points is usual and the amount normal: those points are deducted in full when paid.\n\nPoints on a refinancing or second home loan are spread over the term. If the loan is paid off early, the rest is deducted that year.\n\nMax refinanced, so he deducted $240 a year for 2024 and 2025. When he paid off the loan in 2026, he deducts $3,600 - $480 = $3,120. See [Points on a Home Mortgage](/reg/taxation-of-individuals/adjustments-and-deductions#points-on-a-home-mortgage).",
+      "text": "The question tests when mortgage points are deducted. The idea: points are prepaid interest, and prepaid interest is normally spread over the period it pays for, the life of the loan.\n\nThe rules:\n\n- Points paid for the use of money are prepaid interest, deducted ratably over the term of the loan.\n- The exception: points on a loan to buy, build, or improve the taxpayer's main home, secured by that home, are deductible in full in the year paid, if charging points is an established practice in the area and the amount is normal there.\n- Points paid to **refinance** a mortgage, or on a loan for a second home, are spread over the loan's term.\n- If the home is sold and the loan paid off early, any points not yet deducted are deducted in that year.\n\nApplied to Max: he paid $3,600 of points to refinance, so they were spread over 15 years at $240 a year. He deducted $240 for 2024 and $240 for 2025. When he sold the home and paid off the loan on June 30, 2026, the schedule ended, and the remaining $3,600 - $480 = $3,120 became deductible for 2026.\n\nSee [Points on a Home Mortgage](/reg/taxation-of-individuals/adjustments-and-deductions#points-on-a-home-mortgage).",
       "followups": [
         "Why are purchase points deductible all at once?",
         "What if Max had kept the home through 2026?",
         "Are refinancing points on a vacation home treated the same?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01133.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-01133.mcq-explain-choices": 1,
-    "MCQ-REG-01133.mcq-concept": 2,
+    "MCQ-REG-01133.mcq-concept": 3,
     "MCQ-REG-01133.mcq-steps": 1
   }
 }

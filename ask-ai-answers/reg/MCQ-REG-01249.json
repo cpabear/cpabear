@@ -3,32 +3,32 @@
   "hash": "d066723eb239",
   "answers": [
     {
-      "id": "MCQ-REG-01249.mcq-explain-choices.v3",
+      "id": "MCQ-REG-01249.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is her share of the store's ordinary business loss. Self-employment income comes from the trade or business, not from rents, investments, or sales of noninventory property.\n\n**Net loss from the apartment building.** Real estate rents and their deductions are excluded, since Polar is not a dealer and provides no hotel-type services.\n\n**§1231 loss on the store fixtures.** Gains and losses on noninventory property are excluded, even for business assets.\n\n**Long-term capital loss on stock.** It is a sale of noninventory property, so it is excluded.\n\n**Store's ordinary business loss.** This is the answer. It reduces self-employment income and can offset a guaranteed payment or other self-employment profit.",
+      "text": "The answer is her share of the store's ordinary business loss. Self-employment income comes from the partnership's trade or business, so a general partner's share of an ordinary business loss reduces it, while §1402(a) leaves out rents from real estate, investment income, and gains and losses on property other than inventory.\n\n**Net loss from the apartment building.** Rents from real estate are excluded from self-employment income unless the partnership is a real estate dealer or provides hotel-type services, and Polar is neither. The deductions that go with those rents are excluded along with them, so a net rental loss neither adds to nor reduces self-employment income.\n\n**§1231 loss on the store fixtures.** The fixtures are business property, but they are not inventory. Gains and losses on sales of property other than inventory, including §1231 gains and losses, are left out of self-employment income.\n\n**Long-term capital loss on stock.** A capital loss comes from selling property other than inventory, so it is excluded, just as a capital gain would be.\n\n**Store's ordinary business loss.** This is the answer. The loss comes from the business Sarah carries on as a general partner. Her share reduces her self-employment income, and it can offset a guaranteed payment for services or the profit from another business she runs, such as a sole proprietorship.\n\n| Item | Counts in self-employment income? |\n|---|---|\n| Share of ordinary business income or loss | Yes |\n| Guaranteed payment for services | Yes |\n| Rental real estate income or loss | No |\n| Interest and dividends | No |\n| Capital and §1231 gains and losses | No |",
       "followups": [
         "Is a guaranteed payment for services self-employment income?",
         "What if Polar were a real estate dealer?",
         "How are net earnings from self-employment computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01249.mcq-concept.v3",
+      "id": "MCQ-REG-01249.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Self-employment tax falls on earnings from working in a business. A general partner's share of ordinary business income or loss counts, as do guaranteed payments for services.\n\nSection 1402(a) excludes real estate rents (unless the partnership is a dealer or provides hotel-type services), interest and dividends, and gains and losses on property other than inventory, including §1231 items and §1245 recapture. The net is multiplied by 92.35% to find net earnings from self-employment.\n\nSo only the store's loss reduces Sarah's self-employment income.\n\nSee [Items that are not self-employment income](/reg/taxation-of-entities/general-partnership#items-that-are-not-self-employment-income).",
+      "text": "The question tests which partnership items enter a general partner's **self-employment income**.\n\n**The idea.** Self-employment tax is a tax on earnings from working in a business. A general partner's share of the partnership's business results counts, whether a profit or a loss. Income that comes from owning property rather than from running the business, such as rents, investment income, and gains on selling assets, does not, even for a partner who works in the business full time.\n\n**The rule.** A general partner's distributive share of ordinary business income and any guaranteed payment for services are self-employment income. Section 1402(a) leaves out rents from real estate (unless the partnership is a dealer or provides hotel-type services), interest and dividends on the partnership's investments, and gains and losses on sales of property other than inventory, including capital gains, §1231 gains, and the §1245 recapture included in ordinary business income. A share of an ordinary business loss reduces self-employment income and offsets other self-employment income. The net is multiplied by 92.35% to find net earnings from self-employment.\n\n**Applied here.** The rental loss is a real estate item from a partnership that is not a dealer, and the §1231 and capital losses are losses on property other than inventory, so all three are excluded. Only the store's ordinary business loss reduces Sarah's self-employment income.\n\nSee [Items that are not self-employment income](/reg/taxation-of-entities/general-partnership#items-that-are-not-self-employment-income).",
       "followups": [
         "Does a limited partner's share of ordinary income count?",
         "Is §1245 recapture self-employment income to a general partner?",
         "Can the store's loss offset Sarah's sole proprietorship profit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-01249.mcq-explain-choices": 3,
-    "MCQ-REG-01249.mcq-concept": 3
+    "MCQ-REG-01249.mcq-explain-choices": 4,
+    "MCQ-REG-01249.mcq-concept": 4
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00046.mcq-concept.v3",
+      "id": "MCQ-TCP-00046.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A health savings account (HSA) assumes the holder pays early medical bills, under a high-deductible health plan (HDHP). Other coverage that pays before the deductible usually ends eligibility. Medicare and a general-purpose health FSA both do.\n\nSome coverage is allowed: limited-purpose dental and vision FSAs, telehealth before the deductible, and, from 2026, direct primary care with fees of no more than $150 a month ($300 for more than one person). A dependent of someone else also cannot contribute.\n\nSo only the general-purpose FSA disqualifies Avery.\n\nSee [Health Savings Accounts](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#health-savings-accounts).",
+      "text": "This question tests the \"no other coverage\" requirement for contributing to an HSA.\n\nThe idea behind an HSA is that the account holder carries a high deductible and pays the first medical bills from the account. Coverage that pays those bills before the deductible is met defeats that design, so in general it ends eligibility. The law then carves out a short list of coverage that is allowed anyway.\n\n| Requirement | Rule |\n|---|---|\n| HDHP coverage | Required |\n| No other coverage | No Medicare and no general-purpose health FSA |\n| Allowed anyway | A limited-purpose dental and vision FSA; telehealth before the deductible; starting in 2026, direct primary care with fees of no more than $150 a month ($300 for more than one person) |\n| Not a dependent | The account holder cannot be claimed as someone else's dependent |\n\nApplied to Avery, the limited-purpose FSA, the telehealth coverage, and the $100-a-month direct primary care plan for one person all fall within the exceptions. A general-purpose health FSA pays ordinary medical costs before the HDHP deductible, which makes it disqualifying other coverage. That is why it is the choice that would stop Avery from contributing. See [Health Savings Accounts](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#health-savings-accounts).",
       "followups": [
         "How much could Avery contribute for 2026 with self-only coverage?",
         "Do employer HSA contributions count toward Avery's limit?",
         "What if Avery had the general-purpose FSA for only half the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00046.mcq-explain-choices": 2,
-    "MCQ-TCP-00046.mcq-concept": 3,
+    "MCQ-TCP-00046.mcq-concept": 4,
     "MCQ-TCP-00046.mcq-remember": 2
   }
 }

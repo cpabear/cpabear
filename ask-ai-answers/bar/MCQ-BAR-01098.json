@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01098.mcq-concept.v2",
+      "id": "MCQ-BAR-01098.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Assigned fund balance shows what the government intends to use money for. An assignment **can never push unassigned fund balance below zero**, because a label cannot create resources.\n\nWork from the top. Start with total fund balance and remove nonspendable, then restricted, then committed. Assigned is limited to what remains, and unassigned is the residual.\n\nBear City's earmarks exceed what is left, so assigned is capped and unassigned is zero. See [Assigned](/bar/governmental-transactions-and-items/fund-balances-and-components#assigned).",
+      "text": "This review question tests the limit on assigned fund balance: an assignment can never push unassigned fund balance below zero.\n\nThe idea: assigned fund balance labels resources the government intends to use for a purpose. A label cannot create resources. If officials earmark more than what is left after the tighter constraints, the earmarks describe plans the fund cannot cover, so only what is actually there can be assigned.\n\nThe rule: classify in order of constraint, starting from total fund balance. Take out nonspendable, then restricted, then committed. Assigned is limited to what remains, and unassigned is the residual, never negative because of an assignment.\n\n| Step | Amount | Left |\n|---|--:|--:|\n| Total fund balance | | $900,000 |\n| Nonspendable: supplies inventory | $100,000 | 800,000 |\n| Restricted: federal housing grant | 300,000 | 500,000 |\n| Committed: storm drain ordinance | 350,000 | 150,000 |\n| Assigned: earmarks of $250,000, limited | 150,000 | 0 |\n| Unassigned | | $0 |\n\nAssigned fund balance is $150,000 and unassigned is $0. This is why the chapter's method for any fund balance question starts with the total and lets unassigned be the residual: working from the top catches a cap like this one. See [Assigned](/bar/governmental-transactions-and-items/fund-balances-and-components#assigned).",
       "followups": [
         "How would the answer change with $1,100,000 of fund balance?",
         "Why are nonspendable amounts taken out first?",
         "What if the housing grant had been fully spent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01098.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01098.mcq-explain-choices": 1,
-    "MCQ-BAR-01098.mcq-concept": 2,
+    "MCQ-BAR-01098.mcq-concept": 3,
     "MCQ-BAR-01098.mcq-steps": 1
   }
 }

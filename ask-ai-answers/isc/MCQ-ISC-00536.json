@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00536.mcq-concept.v2",
+      "id": "MCQ-ISC-00536.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A service organization's security does not end at its own walls. When it hands data to a vendor, the data depends on the vendor's controls. The security-specific common criteria include:\n\n| Series | Topic | What it covers |\n|---|---|---|\n| CC6 | Logical and physical access | Access to the entity's own system and assets |\n| CC7 | System operations | Detecting vulnerabilities and anomalies, responding to incidents |\n| CC8 | Change management | Authorizing, testing, approving, and implementing changes |\n| CC9 | Risk mitigation | Business disruption risk, vendors and business partners |\n\nBear has never assessed the tax filing provider that holds its customers' payroll data. The weakness is in how Bear manages a vendor, not in its own access, operations, or changes. So it falls under CC9. See [Evaluating Security Controls in a SOC 2® Engagement](/isc/security/security-testing#evaluating-security-controls-in-a-soc-2-engagement).",
+      "text": "This question tests the scope of the supplemental common criteria, and in particular where vendor risk belongs.\n\nThe idea: a service organization's security does not end at its own walls. When it hands data to a vendor, the data's safety depends on the vendor's controls too. So the security criteria include managing the risks that come from vendors and business partners, alongside the risk of business disruption.\n\nThe rule: the common criteria, CC1 through CC9, apply in every SOC 2 engagement. CC1 through CC5 restate COSO's principles, and CC6 through CC9 add security-specific detail:\n\n| Series | Topic | What it covers |\n|---|---|---|\n| CC6 | Logical and physical access | Access to the entity's own system and assets |\n| CC7 | System operations | Detecting vulnerabilities and anomalies, responding to incidents |\n| CC8 | Change management | Authorizing, testing, approving, and implementing changes |\n| CC9 | Risk mitigation | Business disruption risk, vendors and business partners |\n\nBear sends its customers' payroll data to a cloud-based tax filing provider and has never assessed the provider's security controls or obtained its SOC 2 report. The weakness is not in Bear's own access controls, its operations, or its changes. It is in how Bear manages a vendor that holds its customers' data, which is CC9's territory.\n\nSo the service auditor evaluates the finding under CC9, risk mitigation. See [Evaluating Security Controls in a SOC 2® Engagement](/isc/security/security-testing#evaluating-security-controls-in-a-soc-2-engagement).",
       "followups": [
         "Which series covers detecting security incidents?",
         "Do CC6 through CC9 apply in every SOC 2 engagement?",
         "Would obtaining the vendor's SOC 2 report fix the finding?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00536.mcq-explain-choices": 1,
-    "MCQ-ISC-00536.mcq-concept": 2,
+    "MCQ-ISC-00536.mcq-concept": 3,
     "MCQ-ISC-00536.mcq-remember": 1
   }
 }

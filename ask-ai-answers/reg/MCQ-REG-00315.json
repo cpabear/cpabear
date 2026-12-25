@@ -3,33 +3,33 @@
   "hash": "d5f05866d607",
   "answers": [
     {
-      "id": "MCQ-REG-00315.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00315.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the building whose apartments earn 85% of the rent. A building is residential rental property only if at least 80% of its gross rent comes from dwelling units.\n\n**A motel rented mostly to travelers.** Motel units are not dwelling units when more than half are rented transiently. It is 39-year property.\n\n**Stores earn 25% of the rent, apartments the rest.** Apartments earn 75%, below 80%. The whole building is 39-year property.\n\n**Apartments fill 90% of the space but earn 70% of the rent.** The test uses rent, not floor space, and 70% is below 80%.\n\n**Apartments earn 85% of the rent, a shop the rest.** This is the answer. 85% passes, so the whole building, shop included, uses 27.5 years.",
+      "text": "The answer is the building whose apartments earn 85% of the rent and a shop the rest. A building is 27.5-year residential rental property only if 80% or more of its gross rental income comes from dwelling units, and only this building passes.\n\n**A motel rented mostly to travelers.** People sleep there, but a unit in a motel is not a dwelling unit when more than half of the motel's units are rented on a transient basis. None of its rent counts as rent from dwelling units, so the motel is 39-year nonresidential real property.\n\n**Stores earn 25% of the rent, apartments the rest.** The apartments earn 100% - 25% = 75% of the rent, which falls short of 80%. MACRS does not split the building into a residential part and a commercial part, so the whole building, apartments included, is 39-year property.\n\n**Apartments fill 90% of the space but earn 70% of the rent.** This applies the test to floor space. The test looks only at gross rental income, and 70% is below 80%, so the building is 39-year property however much of it the apartments occupy.\n\n**Apartments earn 85% of the rent, a shop the rest.** This is the answer. Rent from dwelling units is 85%, at least 80% of gross rental income, so the entire building is residential rental property, including the shop's space, and is depreciated over 27.5 years.",
       "followups": [
         "Does the fair rental value of an owner's unit count?",
         "What if the apartments earned exactly 80% of the rent?",
         "Why isn't the building split into two classes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00315.mcq-concept.v2",
+      "id": "MCQ-REG-00315.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "MACRS does not split a mixed building. The whole building goes in one class based on its rent.\n\nIt is **residential rental property** (27.5 years) only if **80% or more** of gross rental income is from **dwelling units**, meaning places people live. Otherwise it is nonresidential real property (39 years).\n\n- The test uses rent, not floor space.\n- If the owner lives there, the fair rental value of that space counts as dwelling rent.\n- Units in a hotel or motel are not dwelling units if more than half are rented transiently.\n\nOnly Kodiak's 85% building passes.\n\nSee [Residential or Nonresidential: The 80% Test](/reg/property-transactions/cost-recovery-depreciation-and-amortization#residential-or-nonresidential-the-80-test).",
+      "text": "This question tests how MACRS classifies a building that mixes homes and businesses. MACRS does not split such a building between two classes. It puts the whole building in one class, based on where its rent comes from.\n\nThe rule: a building is **residential rental property**, with a 27.5-year recovery period, only if **80% or more** of its gross rental income for the year is rent from **dwelling units**, meaning houses or apartments that provide living accommodations. Otherwise the entire building is nonresidential real property, depreciated over 39 years. Three details follow:\n\n- The test uses rent, not floor space.\n- If the owner lives in part of the building, the fair rental value of that part counts as rent from a dwelling unit.\n- Units in a hotel, motel, or similar establishment are not dwelling units if more than half of its units are rented on a transient basis.\n\nKodiak's four buildings come out this way:\n\n| Building | Rent from dwelling units | Class |\n|---|---:|---|\n| Motel for travelers | 0% | 39-year |\n| Stores 25%, apartments the rest | 75% | 39-year |\n| Apartments with 90% of the space | 70% | 39-year |\n| Apartments 85%, shop the rest | 85% | 27.5-year |\n\nOnly the last building reaches 80%, so it is the one 27.5-year residential rental property. See [Residential or Nonresidential: The 80% Test](/reg/property-transactions/cost-recovery-depreciation-and-amortization#residential-or-nonresidential-the-80-test).",
       "followups": [
         "Why is a motel not residential rental property?",
         "What convention applies when the building goes into service?",
         "What is the ADS recovery period for residential rental property?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00315.mcq-explain-choices": 2,
-    "MCQ-REG-00315.mcq-concept": 2,
+    "MCQ-REG-00315.mcq-explain-choices": 3,
+    "MCQ-REG-00315.mcq-concept": 3,
     "MCQ-REG-00315.mcq-remember": 1
   }
 }

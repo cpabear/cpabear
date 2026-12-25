@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00136.mcq-concept.v2",
+      "id": "MCQ-FAR-00136.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The Total column shows each row's effect on equity as a whole. A row that only moves amounts between columns totals zero.\n\n- Net income and stock issued increase equity.\n- Other comprehensive loss, treasury stock purchases, and **declared** cash dividends decrease it. The unpaid part is a liability.\n- A stock dividend moves retained earnings into contributed capital, so its total is zero.\n\nSee [A Complete Statement](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#a-complete-statement).",
+      "text": "This question tests the Total column of the statement of changes in stockholders' equity. Each row is a transaction, and the Total column shows its effect on equity as a whole. A row that only moves amounts between columns adds nothing to the total.\n\n| Kodiak's row | Columns affected | Effect on total |\n|---|---|---:|\n| Net income | Retained earnings | $250,000 |\n| Other comprehensive loss | AOCI | (15,000) |\n| Common stock issued | Common stock and APIC | 90,000 |\n| Cash dividends declared | Retained earnings | (70,000) |\n| 10% stock dividend | Retained earnings down; common stock and APIC up | 0 |\n| Treasury stock purchased | Treasury stock | (35,000) |\n\nTwo points decide this one. A dividend reduces retained earnings when it is declared; the unpaid part is a liability, dividends payable, and paying it later does not touch equity. And a stock dividend relabels retained earnings as contributed capital, so its row nets to zero.\n\nEnding equity is $1,200,000 + $250,000 - $15,000 + $90,000 - $70,000 - $35,000 = $1,420,000. In practice, foot each column to the balance sheet and check that the bottom row adds across to the Total column; doing both catches posting errors. See [A Complete Statement](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#a-complete-statement).",
       "followups": [
         "What does it mean to cross-foot the statement?",
         "How would a stock split appear in the statement?",
         "Does paying the dividend in Year 3 change equity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00136.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00136.mcq-explain-choices": 1,
-    "MCQ-FAR-00136.mcq-concept": 2,
+    "MCQ-FAR-00136.mcq-concept": 3,
     "MCQ-FAR-00136.mcq-steps": 1
   }
 }

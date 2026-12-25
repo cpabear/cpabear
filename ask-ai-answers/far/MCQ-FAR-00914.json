@@ -3,33 +3,33 @@
   "hash": "cf6bbb75be0a",
   "answers": [
     {
-      "id": "MCQ-FAR-00914.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00914.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Debit accounts payable $90; credit cash $90.\" The bank paid the correct $1,870, but Bear recorded $1,780, which is $90 too little.\n\n**Debit cash $90; credit accounts payable $90.** This runs the correction backwards. Cash is already too high by $90, so adding to cash makes both errors twice as large.\n\n**Debit accounts payable $90; credit cash $90.** This is the answer. Cash is $90 too high, and payables still shows $90 owed on an invoice that was paid in full. The entry completes the payment.\n\n**Debit miscellaneous expense $90; credit cash $90.** The $90 is part of an invoice already recorded in accounts payable. Charging it to expense would record the cost twice and leave $90 owed.\n\n**Debit accounts payable $1,870; credit cash $1,870.** This records the whole check again. Bear already recorded $1,780, so only the $90 difference is missing.",
+      "text": "The answer is \"Debit accounts payable $90; credit cash $90.\" The check cleared at its correct amount, $1,870, so the bank is right and the error is in Bear's books, which recorded $1,870 - $1,780 = $90 too little paid.\n\n**Debit cash $90; credit accounts payable $90.** This runs the correction the wrong way. Bear recorded $90 too little paid, so its cash is $90 too high and the invoice it paid still shows $90 owed. This entry would make both errors twice as large.\n\n**Debit accounts payable $90; credit cash $90.** This is the answer. Cash is $90 too high, and the invoice still carries a $90 balance in payables even though it was paid in full. The entry completes the payment on the books.\n\n**Debit miscellaneous expense $90; credit cash $90.** The $90 is part of an invoice already recorded in accounts payable, not a new expense. Charging it to expense would overstate expense and leave $90 in accounts payable for an invoice that has been paid.\n\n**Debit accounts payable $1,870; credit cash $1,870.** This records the whole check again. Bear already recorded $1,780 of it, so only the $90 difference is missing.\n\nThe $9,600 of outstanding checks is there to distract. Outstanding checks are bank-side timing items and have nothing to do with this correction. The $90 is divisible by 9, the mark of a transposition.\n\n```journal\nNov 30, Year 2\nDr. Accounts payable[l] 90\nCr. Cash[a] 90\n```",
       "followups": [
         "Where does the $90 go on the bank reconciliation?",
         "What if the bank had paid the check at $1,780?",
         "What entry would fix a check recorded too high?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00914.mcq-concept.v2",
+      "id": "MCQ-FAR-00914.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Bank-side items, such as deposits in transit, outstanding checks, and bank errors, need no entry. Book-side items, including the company's own errors, do.\n\nHere the invoice and check are for $1,870, and the bank paid $1,870. Bear's journal shows $1,780, so the books are wrong by $90. The check paid an account payable, so the fix reduces payables:\n\n```journal\nNov 30, Year 2\nDr. Accounts payable[l] 90\nCr. Cash[a] 90\n```\n\nCash then reflects the full payment, and the invoice shows zero. The $9,600 of outstanding checks has nothing to do with the correction.\n\nSee [Review Findings](/far/accounting-basics/reconciliations-and-rollforwards#review-findings).",
+      "text": "A bank reconciliation sorts each difference into one of two sides. Bank-side items, such as deposits in transit, outstanding checks, and bank errors, are fixed on the bank side or clear on their own, with no entry. Book-side items, such as bank charges, NSF checks, interest, collections, and the company's own errors, are things the books have wrong or have not yet recorded, and each needs an entry.\n\nTo tell which side an error is on, compare each record with the source. Here the invoice and the check are for $1,870, and the bank paid $1,870, so the bank is right. Bear's cash disbursements journal recorded $1,780, so the books are wrong by $90. On the reconciliation, the $90 is subtracted from the balance per books, because the books took out too little cash.\n\nThe entry then fixes the books against the account the check paid. The check settled an invoice in accounts payable, so the missing $90 of payment reduces payables:\n\n```journal\nNov 30, Year 2\nDr. Accounts payable[l] 90\nCr. Cash[a] 90\n```\n\nAfter it, cash reflects the full $1,870 paid and the Sloth Security invoice shows a zero balance. An expense debit would be wrong, because the cost was recorded when the invoice was, and it would leave $90 owed on a paid invoice. The chapter's Bear Co. exercise corrects check 2209 the same way. See [Review Findings](/far/accounting-basics/reconciliations-and-rollforwards#review-findings).",
       "followups": [
         "What other items are book-side on a bank reconciliation?",
         "Why does a transposition give a multiple of 9?",
         "What if the bank, not Bear, had made the error?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00914.mcq-explain-choices": 2,
-    "MCQ-FAR-00914.mcq-concept": 2,
+    "MCQ-FAR-00914.mcq-explain-choices": 3,
+    "MCQ-FAR-00914.mcq-concept": 3,
     "MCQ-FAR-00914.mcq-remember": 1
   }
 }

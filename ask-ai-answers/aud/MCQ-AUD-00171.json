@@ -3,33 +3,33 @@
   "hash": "68f7b455dcc7",
   "answers": [
     {
-      "id": "MCQ-AUD-00171.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00171.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is it must have a system of quality management scaled to its practice. SQMS 1 covers every firm that performs engagements under the SASs, SSARSs, or SSAEs, and compilations are SSARS engagements.\n\n**It must have a system of quality management scaled to its practice.** This is the answer. The firm responds to the quality risks it actually faces, so its system can be simple.\n\n**It is exempt, because a compilation provides no assurance.** Coverage turns on which standards the engagement follows, not on assurance.\n\n**It must adopt the same policies and procedures as a large audit firm.** SQMS 1 is risk-based. Only a few specified responses, such as independence confirmations, apply to every firm.\n\n**It needs a system only after it registers with the PCAOB.** Registration brings in QC 1000 for issuer audits. SQMS 1 applies either way.",
+      "text": "The answer is it must have a system of quality management scaled to its practice. SQMS 1 applies to every firm that performs engagements under the SASs, SSARSs, or SSAEs; compilations are SSARS engagements; and because SQMS 1 is risk-based, the firm's system fits the risks its own practice faces.\n\n**It must have a system of quality management scaled to its practice.** This is the answer. The firm establishes quality objectives, identifies the quality risks its practice actually faces, and designs responses to them. For a two-partner firm whose accounting and auditing work is compilations, that produces a much simpler system than a large audit firm's.\n\n**It is exempt, because a compilation provides no assurance.** SQMS 1's scope turns on the standards an engagement is performed under, not on the level of assurance. It covers engagements under the SSARSs, including compilations, whether or not they provide assurance.\n\n**It must adopt the same policies and procedures as a large audit firm.** SQMS 1 does not prescribe one set of policies for every firm. It is risk-based: the firm responds to the quality risks it actually faces, so its system can be far simpler. Only a few specified responses, such as policies for obtaining confirmations of independence, are required of every firm.\n\n**It needs a system only after it registers with the PCAOB.** PCAOB registration would bring QC 1000 into play for issuer audits, but SQMS 1 applies to any firm that performs SSARS engagements, registered or not.\n\nThe tax returns are there to distract. Tax returns are not engagements under the SASs, SSARSs, or SSAEs, so it is the compilations that bring the firm within SQMS 1.",
       "followups": [
         "Which specified responses does even a small firm need?",
         "Does a compilation firm need an engagement quality review?",
         "What kind of peer review would this firm have?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00171.mcq-concept.v2",
+      "id": "MCQ-AUD-00171.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Every firm performing AICPA engagements needs a quality management system, but not the same one. A small compilation practice faces fewer risks than a large bank auditor.\n\n- **Scope:** SQMS 1 covers engagements under the SASs (audits), SSARSs (compilations and reviews), and SSAEs (attestation). Assurance is not the test.\n- **Design:** the firm sets quality objectives, identifies and assesses risks, and designs responses. A few specified responses apply to all.\n\nThe compilations bring this firm in. Tax returns do not. See [A Risk-Based Approach](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#a-risk-based-approach).",
+      "text": "This question tests SQMS 1's scope, and how its risk-based design scales a system to the firm.\n\nThe idea: every firm that performs engagements under the AICPA's engagement standards needs a system of quality management, but not the same system. A two-partner compilation practice and a large firm that audits banks face very different risks, so they end up with very different systems.\n\nThe rules:\n\n- **Scope.** SQMS 1 applies to every firm that performs engagements under the SASs (audits), the SSARSs (such as compilations and reviews), or the SSAEs (attestation). Assurance is not the test: a compilation provides none, but it is an SSARS engagement.\n- **Design.** Through its risk assessment process, the firm establishes quality objectives, identifies and assesses quality risks, and designs and implements responses. A few specified responses apply to every firm, such as policies for obtaining confirmations of independence.\n- **Registration.** PCAOB registration brings in QC 1000 for issuer audits. It is not what triggers SQMS 1.\n\nApplied here: the firm performs compilations under the SSARSs, so SQMS 1 applies; the tax returns are not what bring it in. The firm sets objectives and designs responses for the risks its compilation practice actually faces, which gives it a much simpler system than a large audit firm's. So it must have a system scaled to its practice. See [A Risk-Based Approach](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#a-risk-based-approach).",
       "followups": [
         "By what date did firms need their systems in place?",
         "Who is ultimately responsible for this firm's system?",
         "What are the eight components every system must cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00171.mcq-explain-choices": 2,
-    "MCQ-AUD-00171.mcq-concept": 2,
+    "MCQ-AUD-00171.mcq-explain-choices": 3,
+    "MCQ-AUD-00171.mcq-concept": 3,
     "MCQ-AUD-00171.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "328176697e4f",
   "answers": [
     {
-      "id": "MCQ-FAR-00765.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00765.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Crediting a conditional grant advance to revenue.\" Only a correction that changes an asset or a liability changes total net assets.\n\n**Recording a board-designated reserve as donor-restricted.** The correction only moves the reserve back to net assets without donor restrictions.\n\n**Recording a perpetual endowment gift as unrestricted.** The fix moves the gift to the restricted class and may move its cash to a separate asset line. Neither changes the total.\n\n**Omitting the release of a purpose restriction that was met.** The release only moves net assets from with donor restrictions to without donor restrictions.\n\n**Crediting a conditional grant advance to revenue.** This is the answer. Until Bruin overcomes the barrier (the grant's condition), the advance is a liability called a refundable advance. The correction debits contribution revenue and credits that liability. Liabilities rise and assets do not change, so total net assets fall by the advance.",
+      "text": "The answer is \"Crediting a conditional grant advance to revenue.\" Total net assets equal total assets minus total liabilities, so only a correction that changes an asset or a liability can change them.\n\n**Recording a board-designated reserve as donor-restricted.** The correction moves the reserve from net assets with donor restrictions back to net assets without donor restrictions. One class goes down and the other up by the same amount. No asset or liability changes, so the total stays the same.\n\n**Recording a perpetual endowment gift as unrestricted.** The correction moves the gift from contributions without donor restrictions to contributions with donor restrictions. Like Grizzly's entry 6, it may also move the cash to a separate line, such as cash restricted for endowment, but that only shifts one asset to another. Total net assets do not change.\n\n**Omitting the release of a purpose restriction that was met.** Recording the release shifts net assets from with donor restrictions to without donor restrictions. The total does not change.\n\n**Crediting a conditional grant advance to revenue.** This is the answer. Until Bruin overcomes the barrier, the advance is a refundable advance, a liability. The correction debits contribution revenue and credits the liability, so liabilities rise and net assets without donor restrictions fall, with no change in assets. Total net assets go down by the amount of the advance.\n\nIn Grizzly's table of adjustments, the conditional grant correction is the one of these four that changes the total column, by $60,000.",
       "followups": [
         "What entry corrects the conditional grant advance?",
         "Which of Grizzly's adjustments changed total net assets?",
         "Why does moving the endowment cash leave total assets unchanged?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00765.mcq-concept.v2",
+      "id": "MCQ-FAR-00765.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Net assets are what is left of the assets after the liabilities:\n\ntotal net assets = total assets - total liabilities\n\nMoving an amount between net assets with donor restrictions and net assets without donor restrictions only relabels it. The total changes only when a correction changes an asset or a liability.\n\nHere, three corrections move amounts between classes or between assets. The conditional grant correction adds a liability. For the chapter's $60,000 grant, the entry is:\n\n```journal\nDr. Contributions without donor restrictions[r] 60,000\nCr. Refundable advance[l] 60,000\n```\n\nSee [Effect on Net Assets](/far/specialized-reporting/nfp-statement-of-financial-position#effect-on-net-assets).",
+      "text": "This question tests a check the chapter uses on its adjustments: which corrections can change total net assets.\n\nIn plain English, net assets are what is left of the assets after the liabilities. If a correction moves an amount from one class of net assets to the other, the leftover amount is the same; it is only labeled differently. Total net assets change only when an asset or a liability changes.\n\nThe rule: total net assets = total assets - total liabilities. A correction that reclassifies between net assets with donor restrictions and net assets without donor restrictions has a total effect of zero.\n\nGrizzly's table shows both kinds:\n\n| Correction | Changes an asset or liability? | Effect on total net assets |\n|---|---|---:|\n| 4. Conditional grant | Yes: adds a refundable advance | (60,000) |\n| 6. Perpetual endowment | No: moves revenue between classes | 0 |\n| 7. X-ray release | No: moves net assets between classes | 0 |\n| 8. Board designation | No: moves net assets between classes | 0 |\n\nThe conditional grant correction is the one that adds a liability:\n\n```journal\nDr. Contributions without donor restrictions[r] 60,000\nCr. Refundable advance[l] 60,000\n```\n\nBruin's four errors match these four, so only the conditional grant correction changes total net assets. See [Effect on Net Assets](/far/specialized-reporting/nfp-statement-of-financial-position#effect-on-net-assets).",
       "followups": [
         "Does adjusting investments to fair value change total net assets?",
         "How do the totals tie to the finished statement?",
         "Would correcting the dues received in advance change the total?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00765.mcq-explain-choices": 2,
-    "MCQ-FAR-00765.mcq-concept": 2,
+    "MCQ-FAR-00765.mcq-explain-choices": 3,
+    "MCQ-FAR-00765.mcq-concept": 3,
     "MCQ-FAR-00765.mcq-remember": 1
   }
 }

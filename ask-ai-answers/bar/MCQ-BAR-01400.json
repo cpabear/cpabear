@@ -3,28 +3,28 @@
   "hash": "21288142256d",
   "answers": [
     {
-      "id": "MCQ-BAR-01400.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01400.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is ($10,000). Buying avoids $23 a unit: $20 of variable cost and the $3 salary. It costs $24, so income falls by $1 on each of 10,000 units.\n\n**($40,000).** This compares $24 with the $20 of variable cost only. The supervisor's $3 salary is avoidable too.\n\n**($10,000).** This is the answer: the price exceeds the avoidable cost.\n\n**$20,000.** This counts the $30,000 of tooling as a saving. It was spent last year, so it is sunk.\n\n**$50,000.** This compares $24 with the full $29 cost. The $6 of allocated plant cost continues either way.",
+      "text": "The answer is ($10,000). In a make-or-buy decision, compare the supplier's price with the costs Grizzly would avoid by not making the part; fixed costs that continue and sunk costs are irrelevant.\n\n**($40,000).** This compares the $24 price with only the $20 of variable cost ($10 + $6 + $4): $4 × 10,000 = $40,000. But the supervisor's $3 salary would also go away if Grizzly bought the valve. Fixed costs that are avoidable are relevant.\n\n**($10,000).** This is the answer. Buying avoids $23 per unit, the $20 of variable cost plus the $3 salary, and costs $24 per unit. Operating income falls by $1 × 10,000 = $10,000 a year.\n\n**$20,000.** This treats the $30,000 spent on tooling as a saving from buying: -$10,000 + $30,000 = $20,000. The tooling was paid for last year. It is a sunk cost, the same whatever Grizzly decides, so it cannot favor either choice.\n\n**$50,000.** This compares the $24 price with the full $29 cost to make: $5 × 10,000 = $50,000. The $6 of allocated plant cost continues whether Grizzly makes or buys the valve, so buying does not save it.\n\n| Cost | Relevant? | Why |\n|---|---|---|\n| Materials, labor, variable overhead ($20 a unit) | Yes | Avoided by buying |\n| Supervisor's salary ($3 a unit) | Yes | Avoided by buying |\n| Allocated plant cost ($6 a unit) | No | Continues either way |\n| Tooling ($30,000) | No | Already spent |",
       "followups": [
         "What is the highest price Grizzly could pay the supplier?",
         "How would renting out the freed space change the answer?",
         "What qualitative factors should Grizzly weigh before buying?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01400.mcq-concept.v2",
+      "id": "MCQ-BAR-01400.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a make-or-buy decision, only amounts that differ between the choices are relevant.\n\n- Variable production costs are relevant, because buying avoids them.\n- Fixed costs are relevant only if buying would avoid them.\n- Continuing allocated costs and sunk costs are irrelevant.\n- An opportunity cost, such as rent from freed space, is relevant when it exists. Here there is none.\n\nThe supplier's quality and reliability matter too, before a final decision. See [Relevant Costs: Make, Buy, or Replace](/bar/business-analysis-prospective/investment-alternatives#relevant-costs-make-buy-or-replace).",
+      "text": "The question tests relevant costs in a make-or-buy decision. The idea is simple: only costs and revenues that differ between the alternatives matter. If a cost will be the same whether Grizzly makes the valve or buys it, it cannot help choose between them.\n\nThe rules:\n\n- Variable production costs are relevant, because buying avoids them.\n- Fixed costs are relevant only if buying would avoid them, such as a supervisor who would be let go.\n- Allocated fixed costs that continue either way, and sunk costs already paid, are irrelevant.\n- An opportunity cost, such as rent from freed space, is relevant when it exists.\n\nApplied to Grizzly: making the valve costs $23 per unit that Grizzly could avoid, $20 of variable cost and the $3 salary. The $6 of allocated plant cost continues, and the $30,000 of tooling is sunk. The freed space has no other use, so there is no opportunity cost. Buying at $24 costs $1 more than the $23 it saves, so operating income would fall by $1 × 10,000 = $10,000 a year. On the numbers, Grizzly should keep making the valve.\n\nQualitative factors still matter before a final decision: the supplier's quality and reliability, and whether outsourcing would expose proprietary processes.\n\nThe chapter's section on [Relevant Costs: Make, Buy, or Replace](/bar/business-analysis-prospective/investment-alternatives#relevant-costs-make-buy-or-replace) works a similar example.",
       "followups": [
         "How is a system replacement decision analyzed?",
         "Is old equipment's book value relevant to replacement?",
         "When does an opportunity cost favor buying?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01400.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01400.mcq-explain-choices": 2,
-    "MCQ-BAR-01400.mcq-concept": 2,
+    "MCQ-BAR-01400.mcq-explain-choices": 3,
+    "MCQ-BAR-01400.mcq-concept": 3,
     "MCQ-BAR-01400.mcq-steps": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00723.mcq-concept.v2",
+      "id": "MCQ-AUD-00723.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A cost is capitalized when it extends an asset's life, increases its capacity, or improves its efficiency. Costs that maintain or restore it are expensed.\n\nThe auditor scans repairs and maintenance expense for large or unusual charges and examines the invoices. A capital item left in expense understates assets and net income.\n\n| Charge | Effect on the asset | Treatment |\n|---|---|---|\n| Annual truck servicing | Keeps it running as before | Expense |\n| Repainting office walls | Preserves its condition | Expense |\n| Fixing a broken conveyor belt | Restores its previous working order | Expense |\n| New motor, output up 30% | Increases its capacity | Capitalize |\n\nOnly the motor makes the machine better than before. The auditor proposes moving it to equipment and considers depreciation from when it went into service. See [Searching Repairs Expense for Capital Items](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#searching-repairs-expense-for-capital-items).",
+      "text": "This question tests the line between capital expenditures and repairs, and the audit procedure that finds costs on the wrong side of it.\n\n**The rule.** A cost is capitalized when it extends an asset's useful life, increases its capacity, or improves its efficiency. Costs that maintain an asset or restore it to its previous condition are expensed.\n\n**The procedure.** One of the most productive PP&E procedures looks outside PP&E entirely. The auditor scans repairs and maintenance expense for large or unusual charges and examines the invoices for any that should have been capitalized. Data analytics makes it easy to list every repair invoice over a threshold, as Bear's auditor did with charges over $20,000. A capital item left in expense understates assets and net income.\n\nApplied to Bear's four charges:\n\n| Charge | Effect on the asset | Treatment |\n|---|---|---|\n| Annual truck servicing | Keeps it running as before | Expense |\n| Repainting office walls | Preserves its condition | Expense |\n| Fixing a broken conveyor belt | Restores its previous working order | Expense |\n| New motor, output up 30% | Increases its capacity | Capitalize |\n\nOnly the motor makes the machine better than it was. The auditor proposes moving it to equipment and considers depreciation from the date it went into service. See [Searching Repairs Expense for Capital Items](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#searching-repairs-expense-for-capital-items).",
       "followups": [
         "How would the reclassification affect Year 1 net income?",
         "Would a new roof that extends a building's life qualify?",
         "Why is this search so productive for PP&E?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00723.mcq-explain-choices": 1,
-    "MCQ-AUD-00723.mcq-concept": 2,
+    "MCQ-AUD-00723.mcq-concept": 3,
     "MCQ-AUD-00723.mcq-remember": 1
   }
 }

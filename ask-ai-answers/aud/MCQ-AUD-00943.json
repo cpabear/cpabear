@@ -3,33 +3,33 @@
   "hash": "c7119ff4ab05",
   "answers": [
     {
-      "id": "MCQ-AUD-00943.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00943.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is lapping of customer payments by the clerk who handles receipts. A payment that reached Bear in November but was credited in January, with one clerk handling cash and posting, fits that pattern.\n\n**A check in transit at year-end, which would be a timing difference.** The check cleared Polar's bank on November 24, weeks before year-end.\n\n**A sales return that Polar recorded but Bear did not.** Polar's reply describes a payment, not returned goods, so a return does not explain it.\n\n**A December shipment that Polar recorded in January.** Polar attributes the difference to a payment, not goods in transit.\n\n**Lapping of customer payments by the clerk who handles receipts.** This is the answer. The clerk may have taken Polar's payment and later covered it with other customers' collections.",
+      "text": "The answer is lapping of customer payments by the clerk who handles receipts. A payment that reached Bear in November but was credited only in January, at a company where one clerk opens the mail, deposits checks, and posts payments, is the pattern lapping leaves.\n\n**A check in transit at year-end, which would be a timing difference.** A check that cleared Polar's bank on November 24, Year 1, must have reached Bear and been deposited by then, weeks before year-end. A timing difference involves a check still on its way at December 31, such as one mailed December 30 and received January 3. Nothing about this payment was in transit at year-end.\n\n**A sales return that Polar recorded but Bear did not.** Polar's reply describes a payment, not returned goods, and the $12,000 matches the payment exactly. An uncredited return is a real error the chapter discusses, but it does not fit these facts.\n\n**A December shipment that Polar recorded in January.** A shipment in transit would make Polar's balance lower than Bear's only for goods Bear billed before year-end and Polar received after it. Polar attributes the difference to a payment that cleared its bank in November, not to goods in transit.\n\n**Lapping of customer payments by the clerk who handles receipts.** This is the answer. Polar's cash reached Bear in November, but Bear's records showed the $12,000 still owed at December 31 and credited Polar only on January 15, Year 2. That fits a clerk who took Polar's payment and later covered Polar's account with collections from other customers. The clerk's combined duties, handling cash and posting customer accounts, give the opportunity. The auditor investigates, for example by comparing remittance advices and deposits with the postings, considers the fraud risk, and evaluates the lack of segregation of duties as a control deficiency.",
       "followups": [
         "How would the auditor test for lapping?",
         "Which duties should be separated to prevent lapping?",
         "Does this exception change the auditor's fraud risk assessment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00943.mcq-concept.v2",
+      "id": "MCQ-AUD-00943.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Exceptions on confirmations may be timing differences, errors, or signs of fraud. A payment made weeks before year-end that the client shows as unpaid and credits later is a fraud sign.\n\nIt suggests **lapping**: someone takes one customer's payment and covers the gap with later collections from others. It thrives where one employee handles receipts and posts payments, which is also a control deficiency.\n\nPolar's facts fit exactly: its check cleared in November, but Bear showed $12,000 owed at year-end. See [Reading Sun Bear's Reply](/aud/completing-the-audit-and-reporting/sample-audit-letters#reading-sun-bears-reply).",
+      "text": "This question tests how a confirmation exception can point to fraud, not just to timing or error.\n\nWhen a customer's reply disagrees with the client's records, the auditor investigates to find out why. The chapter sorts the causes into three groups:\n\n- **Timing differences:** the same event recorded on different dates, such as a check mailed just before year-end and received just after it. The client's balance is right.\n- **Errors:** something that happened before year-end that the client failed to record, such as returned goods received but never credited. The balance is wrong.\n- **Signs of fraud:** a customer reports a payment made weeks before year-end, but the client's records show the amount still owed at year-end and credit the payment only weeks later.\n\nThe third pattern suggests **lapping**: someone takes one customer's payment and covers the gap with later collections from other customers, so every account eventually looks paid, just late. It thrives where one employee both handles receipts and posts customer payments, so the exception can also reveal a control deficiency.\n\nPolar's facts fit the third pattern exactly. Its check cleared Polar's bank on November 24, Year 1, so Bear had the money weeks before year-end. Yet Bear showed $12,000 owed at December 31 and credited Polar on January 15, Year 2. One clerk opens the mail, deposits checks, and posts payments. A check in transit cannot explain a November payment, and nothing in the reply involves goods. So the auditor should most likely suspect lapping. See [Reading Sun Bear's Reply](/aud/completing-the-audit-and-reporting/sample-audit-letters#reading-sun-bears-reply).",
       "followups": [
         "Why does lapping make every account look paid eventually?",
         "Is lapping also a control deficiency the auditor reports?",
         "What documents would show when Polar's check was deposited?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00943.mcq-explain-choices": 2,
-    "MCQ-AUD-00943.mcq-concept": 2,
+    "MCQ-AUD-00943.mcq-explain-choices": 3,
+    "MCQ-AUD-00943.mcq-concept": 3,
     "MCQ-AUD-00943.mcq-remember": 1
   }
 }

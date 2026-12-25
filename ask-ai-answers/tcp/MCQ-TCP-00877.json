@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00877.mcq-concept.v2",
+      "id": "MCQ-TCP-00877.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Estimated payments count only when made. Withholding is treated as paid evenly through the year, so December withholding can reach back and fill earlier installments.\n\nThe required annual payment is the lesser of 90% of this year's tax or 100% of last year's (110% if last year's AGI exceeded $150,000), in four equal installments. A penalty is figured on each.\n\nSo Sydney, $1,000 short on each of the first three installments, needs $4,000 to add $1,000 to each. See [The Fourth-Quarter Estimate](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-fourth-quarter-estimate).",
+      "text": "The question tests sizing a year-end fix for underpaid estimated tax installments, as the Bruins' fourth-quarter estimate does.\n\n**The idea.** The underpayment penalty is figured separately on each quarterly installment, so a shortfall early in the year keeps costing until it is covered. Estimated payments count only when made, but withholding is treated as paid evenly through the year. That makes December withholding the tool that can reach back and fill earlier installments.\n\n**The rule.** The required annual payment is the lesser of 90% of this year's tax or 100% of last year's tax, or 110% if last year's AGI exceeded $150,000, paid in four equal installments. Withholding counts one quarter toward each installment, whenever it is withheld. A payment above an installment's required amount carries forward to the next.\n\n**Applied here.** Sydney's required annual payment is $44,000, or $11,000 per installment, because 110% of the 2025 tax is less than 90% of the 2026 tax. Withholding of $24,000 counts as $6,000 a quarter, and with the $4,000 estimates each of the first three installments is $1,000 short. Extra withholding is spread over all four, so it takes $4,000 to add $1,000 to each. The Bruins needed $1,800 of extra withholding for a $450 shortfall the same way.\n\nSee [The Fourth-Quarter Estimate](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-fourth-quarter-estimate).",
       "followups": [
         "How does an overpaid installment carry forward?",
         "What changes if the plan lowers this year's tax?",
         "How much will Sydney owe with the return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00877.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00877.mcq-explain-choices": 1,
-    "MCQ-TCP-00877.mcq-concept": 2,
+    "MCQ-TCP-00877.mcq-concept": 3,
     "MCQ-TCP-00877.mcq-steps": 1
   }
 }

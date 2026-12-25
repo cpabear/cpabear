@@ -3,33 +3,33 @@
   "hash": "78655c5f2dfc",
   "answers": [
     {
-      "id": "MCQ-BAR-00422.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00422.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a surplus of 30,000 lanterns. At $60, sellers offer 70,000 but buyers want only 40,000.\n\n**A shortage of 15,000 lanterns.** This compares demand at $60 with the equilibrium quantity of 55,000. Compare demand with supply at the same price.\n\n**A shortage of 30,000 lanterns.** The label is reversed. A shortage means buyers want more than sellers offer, as at $40.\n\n**A surplus of 15,000 lanterns.** This compares supply at $60 with the equilibrium quantity. Use both figures from the $60 row.\n\n**A surplus of 30,000 lanterns.** This is the answer: 70,000 - 40,000 = 30,000.",
+      "text": "The answer is a surplus of 30,000 lanterns. At $60, sellers offer 70,000 lanterns but buyers want only 40,000, so 70,000 - 40,000 = 30,000 go unsold.\n\n**A shortage of 15,000 lanterns.** This compares the 40,000 lanterns demanded at $60 with the 55,000 sold at equilibrium and calls the 15,000 drop a shortage. A shortage or surplus is never measured against the equilibrium quantity. It compares quantity demanded with quantity supplied at the same price.\n\n**A shortage of 30,000 lanterns.** The size is right, but the label is reversed. A shortage means buyers want more than sellers offer, which happens when the price is below equilibrium. That is the market at $40, where buyers want 70,000 and sellers offer 40,000. At $60, sellers offer more than buyers want.\n\n**A surplus of 15,000 lanterns.** The label is right, but the gap is wrong: this compares the 70,000 supplied at $60 with the 55,000 at equilibrium. The surplus is the gap between what sellers offer and what buyers want, both read from the $60 row.\n\n**A surplus of 30,000 lanterns.** This is the answer. The equilibrium price is $50, where quantity demanded and quantity supplied are both 55,000. At $60 the price is above equilibrium, so quantity supplied (70,000) exceeds quantity demanded (40,000) by 30,000. The unsold lanterns put downward pressure on the price, back toward $50.",
       "followups": [
         "What happens to the price after a surplus appears?",
         "How big is the shortage at $40?",
         "Why does a higher price raise quantity supplied?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00422.mcq-concept.v2",
+      "id": "MCQ-BAR-00422.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Equilibrium** is the price where quantity supplied equals quantity demanded, here $50.\n\n- Above it, there is a **surplus**: sellers offer more than buyers want.\n- Below it, there is a **shortage**: buyers want more than sellers offer.\n\nMeasure either one by comparing the two quantities at the same price. At $60, the unsold lanterns push the price back toward $50. See [Supply and Demand](/bar/business-analysis-prospective/economic-and-market-influences#supply-and-demand).",
+      "text": "This question tests how to read a market that is not in equilibrium.\n\nThe idea: at any price, buyers decide how many units they want and sellers decide how many they will offer. When the two numbers match, the market clears. When they do not, one side is left out: sellers holding goods nobody buys, or buyers who cannot find any.\n\nThe rule, from the chapter:\n\n- **Equilibrium** is the price at which quantity supplied equals quantity demanded.\n- A **surplus** is quantity supplied in excess of quantity demanded. It occurs when the price is above equilibrium.\n- A **shortage** is quantity demanded in excess of quantity supplied. It occurs when the price is below equilibrium.\n\nEither one is sized by comparing the two quantities at the same price. Bear Co.'s table, read row by row:\n\n| Price | Demanded | Supplied | The market has |\n|---:|---:|---:|---|\n| $40 | 70,000 | 40,000 | A shortage of 30,000 |\n| $50 | 55,000 | 55,000 | Equilibrium |\n| $60 | 40,000 | 70,000 | A surplus of 30,000 |\n\nAt $60, the price is $10 above equilibrium. The high price draws out more lanterns from sellers and turns buyers away, so 70,000 - 40,000 = 30,000 lanterns go unsold. That is why the answer is a surplus of 30,000 lanterns. The unsold stock pushes sellers to cut prices until the market returns to $50. See [Supply and Demand](/bar/business-analysis-prospective/economic-and-market-influences#supply-and-demand).",
       "followups": [
         "What is the difference between demand and quantity demanded?",
         "Can a surplus persist if the price cannot fall?",
         "What would shift this market's equilibrium price?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00422.mcq-explain-choices": 2,
-    "MCQ-BAR-00422.mcq-concept": 2,
+    "MCQ-BAR-00422.mcq-explain-choices": 3,
+    "MCQ-BAR-00422.mcq-concept": 3,
     "MCQ-BAR-00422.mcq-remember": 1
   }
 }

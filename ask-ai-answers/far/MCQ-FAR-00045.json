@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00045.mcq-concept.v2",
+      "id": "MCQ-FAR-00045.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "- **Revenues** come from a company's ongoing central operations, for Polar selling its products. They are reported gross.\n- **Gains** come from side transactions, such as selling a delivery truck. They are reported net: proceeds minus carrying amount.\n\nNot every inflow is one of these. Money from owners goes straight to equity. Cash received before delivery is a liability, because Polar still owes the goods. It becomes revenue once they ship.\n\nSee [Elements of the Income Statement](/far/financial-statement-presentation/income-statement#elements-of-the-income-statement).",
+      "text": "This question tests what counts as a revenue or a gain, and how each is reported.\n\n**Revenues** come from an entity's ongoing major or central operations: for Polar, a manufacturer, that is selling its products. **Gains** are increases in equity from peripheral or incidental transactions, such as selling a delivery truck. Both reach equity through earnings. Not every inflow of cash or increase in equity is one of them: an investment by owners raises equity without passing through the income statement, and cash collected before goods are delivered is a liability.\n\nThe reporting rule follows from the distinction: **revenues are reported gross, gains and losses net.** Polar reports its $800,000 of sales in full, because selling goods is what it does. For the truck, it reports only the excess of the proceeds over the carrying amount, $22,000 - $15,000 = $7,000.\n\n| Item | Revenue or gain? | Amount reported |\n|---|---|---:|\n| Sales revenue | Revenue | $800,000 |\n| Interest revenue | Revenue | 10,000 |\n| Truck sale | Gain, reported net | 7,000 |\n| Customer advances | Neither: unearned revenue, a liability | 0 |\n| Stock issuance | Neither: investment by owners | 0 |\n| **Total revenues and gains** | | **$817,000** |\n\nThe advances become revenue in Year 3, when Polar ships the goods. See [Elements of the Income Statement](/far/financial-statement-presentation/income-statement#elements-of-the-income-statement).",
       "followups": [
         "Why are gains reported net but revenues gross?",
         "Would a car dealer report truck sales as revenue?",
         "What makes an expense an expired cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00045.mcq-steps.v2",
+      "id": "MCQ-FAR-00045.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the truck gain.** A gain is shown net, so take the proceeds less the carrying amount: $22,000 - $15,000 = $7,000.\n2. **Drop what is not income.** The customer advances are a liability, and the stock issue is owners' money.\n3. **Add revenues and the gain.** Sales, interest, and the gain give $800,000 + $10,000 + $7,000 = **$817,000**.",
+      "text": "1. **Sort the items.** Sales revenue and interest revenue are revenues. The truck sale is peripheral, so it produces a gain or loss. The customer advances and the stock issuance are not income at all.\n2. **Compute the gain on the truck.** Proceeds less carrying amount: $22,000 - $15,000 = $7,000.\n3. **Drop the items that are neither revenues nor gains.** The $20,000 of advances is unearned revenue, a liability, until the goods ship in Year 3. The $100,000 from issuing stock is an investment by owners, recorded in equity.\n4. **Add up.** $800,000 + $10,000 + $7,000 = $817,000.\n\nTotal revenues and gains: $817,000.\n\nOn the exam, when a stem gives the proceeds from selling equipment or another asset that is not inventory, look for its carrying amount: only the difference reaches the income statement.",
       "followups": [
         "What is the journal entry for the truck sale?",
         "How would a loss on the truck be reported?",
         "Is interest revenue an operating item for a manufacturer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00045.mcq-explain-choices": 1,
-    "MCQ-FAR-00045.mcq-concept": 2,
-    "MCQ-FAR-00045.mcq-steps": 2
+    "MCQ-FAR-00045.mcq-concept": 3,
+    "MCQ-FAR-00045.mcq-steps": 3
   }
 }

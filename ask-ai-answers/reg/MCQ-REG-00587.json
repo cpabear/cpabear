@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00587.mcq-concept.v2",
+      "id": "MCQ-REG-00587.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Farmers and commercial fishermen often earn their income all at once, at harvest or season's end, so their estimated tax rules are simpler. A taxpayer qualifies if at least two-thirds of gross income for the current year or the prior year comes from farming or fishing.\n\nA qualifying taxpayer makes one installment, due January 15 of the next year. It is the lesser of two-thirds of the current year's tax or 100% of the prior year's, with no 110% rule for high incomes. No penalty applies at all if the return is filed and all tax paid by March 1.\n\nAda qualifies at 90% and will not file by March 1. She pays the lesser of two-thirds × $27,000 = $18,000 or $20,000. See [Farmers and Fishermen](/reg/taxation-of-individuals/other-individual-taxes#farmers-and-fishermen).",
+      "text": "This question tests the estimated tax rules for farmers and fishermen.\n\nFarmers and commercial fishermen often receive their income all at once, at harvest or at the end of a season, so the law gives them simpler rules. A taxpayer qualifies if at least two-thirds of his or her gross income for the current year or the prior year comes from farming or fishing.\n\n| Rule | Most taxpayers | Farmers and fishermen |\n|---|---|---|\n| Installments | Four | One, due January 15 of the next year |\n| Current-year safe harbor | 90% | Two-thirds |\n| Prior-year safe harbor | 100% | 100% |\n| 110% rule for high income | Applies | Does not apply |\n\nA qualifying farmer or fisherman also owes no penalty at all if he or she files the return and pays all of the tax by March 1 of the next year.\n\nAda's fishing income is 90% of her gross income, so she qualifies. Her required payment is the lesser of two-thirds × $27,000 = $18,000 or 100% × $20,000 = $20,000. She will not file by March 1, so she pays $18,000 by January 15, 2027, and owes the other $9,000 with her return, with no penalty. See [Farmers and Fishermen](/reg/taxation-of-individuals/other-individual-taxes#farmers-and-fishermen).",
       "followups": [
         "Can the two-thirds test use the prior year's income?",
         "Does Ada's 2025 AGI matter at all here?",
         "Is Ada's penalty figured like interest too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00587.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00587.mcq-explain-choices": 1,
-    "MCQ-REG-00587.mcq-concept": 2,
+    "MCQ-REG-00587.mcq-concept": 3,
     "MCQ-REG-00587.mcq-steps": 1
   }
 }

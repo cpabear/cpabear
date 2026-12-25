@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00401.mcq-concept.v2",
+      "id": "MCQ-BAR-00401.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Lenders against inventory choose how much control to keep, based on the goods.\n\n| Arrangement | How it works | Typical use |\n|---|---|---|\n| Blanket (floating) lien | Claim on all inventory; borrower sells freely | Many low-cost items |\n| Trust receipt (floor planning) | Serial-numbered items held in trust; repaid as sold | Cars, boats, appliances |\n| Warehouse receipt | Third party holds goods, releases with lender approval | Grain, lumber, metals |\n\nKodiak's boats are costly, serial-numbered, and must stay on the floor, so it is floor planning. See [Financing with Inventory](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-inventory).",
+      "text": "This question tests the three ways to borrow against inventory and the goods each suits.\n\nInventory can secure a loan, as receivables can. The arrangements differ in how much control the lender has over the goods, and that control should fit the goods: the more valuable and identifiable each item is, the more closely the lender can track it.\n\n| Arrangement | How it works | Typical use |\n|---|---|---|\n| Blanket (floating) lien | A claim on all inventory; the borrower sells freely | Many low-cost items; the least protection for the lender |\n| Trust receipt (floor planning) | Specific serial-numbered items held in trust; the loan on each is repaid when it sells | Costly, identifiable goods: cars, boats, appliances |\n| Warehouse receipt | A third party holds the goods and releases them only with the lender's approval | Staple goods such as grain, lumber, and metals; the most protection for the lender |\n\nKodiak's boats are costly, each identified by a hull serial number, must sit on the showroom floor to be sold, and are repaid one by one as they sell. That is floor planning, a trust receipt loan. A warehouse arrangement would keep the boats off the floor, and a blanket lien would give the lender too little control over goods this valuable. See [Financing with Inventory](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-inventory).",
       "followups": [
         "What is a field warehouse?",
         "Why might a lender insist on a warehouse arrangement?",
         "How do warehouse fees affect the effective rate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00401.mcq-explain-choices": 1,
-    "MCQ-BAR-00401.mcq-concept": 2,
+    "MCQ-BAR-00401.mcq-concept": 3,
     "MCQ-BAR-00401.mcq-remember": 1
   }
 }

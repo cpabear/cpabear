@@ -3,33 +3,33 @@
   "hash": "f40136736d8e",
   "answers": [
     {
-      "id": "MCQ-ISC-00464.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00464.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is mobile device management with encryption and remote wipe. The price lists are on the phone itself, and the phone is lost.\n\n**Network segmentation that isolates the sales team's systems.** Segmentation limits access on the network. It does nothing for data stored on a lost phone.\n\n**An always-on VPN required on the phone.** A VPN protects traffic in transit, not data already stored or an email session already open.\n\n**Detection of jailbroken or rooted phones.** This finds phones whose protections were removed. The risk here is loss.\n\n**Mobile device management with encryption and remote wipe.** This is the answer. Encryption keeps the data unreadable without the passcode, and remote wipe erases the phone and its email access.",
+      "text": "The answer is mobile device management with encryption and remote wipe. Encryption keeps the stored price lists unreadable without the passcode, and remote wipe lets Kodiak erase the phone, and its signed-in email, once the loss is reported.\n\n**Network segmentation that isolates the sales team's systems.** Segmentation limits what devices on the network can reach. It does nothing for data stored on a phone sitting in a taxi, outside Kodiak's network and control.\n\n**An always-on VPN required on the phone.** A VPN encrypts traffic between the phone and Kodiak. It does not protect data already stored on the phone, and it does not close the email session that is already open on it.\n\n**Detection of jailbroken or rooted phones.** Jailbreak detection finds phones whose built-in protections have been removed. The risk here is loss, not a tampered phone.\n\n**Mobile device management with encryption and remote wipe.** This is the answer. These are the chapter's controls for mobile devices, and they fit the loss or theft risk: a lost device may expose stored data and apps that are still signed in. Encryption protects the price lists while the phone is out of Kodiak's hands, and remote wipe removes them and the email access.\n\nThe office network's segments and the laptops' always-on VPN are there to tempt: they are real Kodiak controls, but they protect the network and traffic, not the data sitting on a lost phone.",
       "followups": [
         "What other risks does mobile device management address?",
         "Why doesn't a VPN protect data stored on a phone?",
         "What makes data leakage a separate mobile risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00464.mcq-concept.v2",
+      "id": "MCQ-ISC-00464.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A lost or stolen device may expose stored data and apps that are still signed in. The chapter's mobile controls are mobile device management, encryption, remote wipe, and app allowlisting.\n\nPick the control by where the data is:\n\n| Where the data is | Control that protects it |\n|---|---|\n| Stored on the device | Encryption, and remote wipe through mobile device management |\n| Moving between the device and the company | VPN |\n| On the company's network | Segmentation |\n\nA lost phone is the first row. Kodiak's segmented network and laptop VPN are real controls, but they do not protect data on a phone out of Kodiak's hands.\n\nSee [Mobile Technologies](/isc/security/threats-and-attacks#mobile-technologies).",
+      "text": "This review question tests the loss or theft risk for mobile devices, and matching a control to where the data is.\n\nMobile devices carry corporate data outside the organization's physical perimeter. One of the main risks the chapter lists is simple: a phone gets lost or stolen, and a lost device may expose stored data and apps that are still signed in. The chapter's controls for mobile devices are mobile device management, encryption, remote wipe, and app allowlisting.\n\nThe way to pick among controls is to ask where the data is:\n\n| Where the data is | Control that protects it |\n|---|---|\n| Stored on the device | Encryption, and remote wipe through mobile device management |\n| Moving between the device and the company | VPN |\n| On the company's network | Segmentation |\n\nA lost phone is the first row. The price lists are stored on it, and the email app is signed in. Encryption makes the stored data unreadable without the passcode, and remote wipe lets the company erase the phone, ending its access to email, once the loss is reported.\n\nThe Kodiak sales representative left her company phone in a taxi. Kodiak's segmented office network and its laptops' always-on VPN are real controls, but they protect the network and traffic, not data on a phone no longer in Kodiak's hands. Jailbreak detection addresses a different risk, a phone whose protections were removed. Mobile device management with encryption and remote wipe is the control that best protects the data on the phone. See [Mobile Technologies](/isc/security/threats-and-attacks#mobile-technologies).",
       "followups": [
         "How does app allowlisting protect mobile devices?",
         "What mobile risks come from BYOD?",
         "Why does a signed-in app make a lost phone riskier?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00464.mcq-explain-choices": 2,
-    "MCQ-ISC-00464.mcq-concept": 2,
+    "MCQ-ISC-00464.mcq-explain-choices": 3,
+    "MCQ-ISC-00464.mcq-concept": 3,
     "MCQ-ISC-00464.mcq-remember": 1
   }
 }

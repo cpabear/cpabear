@@ -3,16 +3,16 @@
   "hash": "d232a2524673",
   "answers": [
     {
-      "id": "MCQ-AUD-01137.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01137.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the bank's acknowledgment that the procedures suit its purpose. Under AT-C 215, the engaging party agrees to the procedures and acknowledges they are appropriate. A midway addition is fine if acknowledged before the report.\n\n**A written assertion from Panda's management about its receivables.** Since SSAE 19, the responsible party need not provide one.\n\n**The bank's acknowledgment that the procedures suit its purpose.** This is the answer. The bank is the engaging party, so it takes responsibility for them.\n\n**Evidence sufficient to give negative assurance on the receivables.** Negative assurance is a review's conclusion. These reports state procedures and findings only.\n\n**A statement from the bank that the CPA did not develop the new procedure.** The CPA may help develop procedures, so wording help is allowed.",
+      "text": "The answer is the bank's acknowledgment that the procedures suit its purpose. Under AT-C 215, as revised by SSAE 19, the engaging party agrees to the procedures and acknowledges that they are appropriate for its intended purpose. A procedure added midway is fine, as long as that acknowledgment covers it before the report is issued.\n\n**A written assertion from Panda's management about its receivables.** Since SSAE 19, the responsible party does not have to provide a written assertion in an agreed-upon procedures engagement. Panda is the responsible party, and its assertion is not a condition of the report.\n\n**The bank's acknowledgment that the procedures suit its purpose.** This is the answer. The bank engaged the CPA, so it is the engaging party, and it takes responsibility for whether the procedures, including the new comparison of invoice dates with aging categories, are appropriate for its purpose.\n\n**Evidence sufficient to give negative assurance on the receivables.** Negative assurance is the conclusion of a review. An agreed-upon procedures report presents procedures and findings only, with no opinion or conclusion, so the CPA gathers no evidence to support one.\n\n**A statement from the bank that the CPA did not develop the new procedure.** Under SSAE 19 the practitioner may help develop the procedures, so the CPA's help wording the new one is allowed. What matters is that the bank takes responsibility for its appropriateness.\n\nThe midway timing and the CPA's help with the wording are both there to suggest a problem, but SSAE 19 allows each of them.",
       "followups": [
         "Does the CPA still need to be independent of Panda?",
         "Why must AUP procedures be specific rather than vague?",
         "What does the AUP report say about the procedures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01137.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01137.mcq-explain-choices": 2,
+    "MCQ-AUD-01137.mcq-explain-choices": 3,
     "MCQ-AUD-01137.mcq-concept": 1,
     "MCQ-AUD-01137.mcq-remember": 1
   }

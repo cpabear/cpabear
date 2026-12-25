@@ -3,16 +3,16 @@
   "hash": "b11e6b763bb0",
   "answers": [
     {
-      "id": "MCQ-FAR-01122.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01122.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $52,000. To approximate average cost, the ratio includes both markups and markdowns. Cost of $234,000 over retail of $360,000 is 65%, applied to $80,000 of ending retail.\n\n**$44,087.** This ignores markups, so retail available is $345,000 and ending retail $65,000. Markups raise the retail value of goods, so they belong in both.\n\n**$49,263.** This is the conventional method, which keeps markdowns out of the ratio. It uses $380,000 and gets 61.58%.\n\n**$52,000.** This is the answer: $80,000 × 65%.\n\n**$65,000.** This forgets to subtract markdowns from ending retail, using $100,000. Goods marked down are worth less at retail.",
+      "text": "The answer is $52,000. To approximate average cost, the retail method includes both net markups and net markdowns in the cost-to-retail ratio.\n\n**$44,087.** This leaves the net markups out entirely: out of the ratio ($234,000 ÷ $345,000 = 67.83%) and out of ending inventory at retail ($65,000). Markups raise the selling prices of the goods available, so they belong in the retail column under either version of the method.\n\n**$49,263.** This is the conventional method, which leaves markdowns out of the ratio: $234,000 ÷ $380,000 = 61.58%, times $80,000. The larger denominator gives a lower ratio and approximates lower of cost or market. Polar approximates average cost, so the markdowns go into the denominator too.\n\n**$52,000.** This is the answer. Goods available at retail, after markups and markdowns, are $75,000 + $290,000 + $15,000 - $20,000 = $360,000. The ratio is $234,000 ÷ $360,000 = 65%. Ending inventory at retail is $360,000 - $280,000 = $80,000, and at cost it is $80,000 × 65% = $52,000.\n\n**$65,000.** This does not subtract the markdowns from retail when computing ending inventory: $380,000 - $280,000 = $100,000, times 65%. Markdowns reduce the selling prices of the goods on hand, so they lower ending inventory at retail under either version.\n\n| Version | Ratio denominator | Ratio | Ending inventory at cost |\n|---|---:|---:|---:|\n| Average cost | $360,000 | 65.00% | $52,000 |\n| Conventional | $380,000 | 61.58% | $49,263 |",
       "followups": [
         "Why does the conventional method approximate lower of cost or market?",
         "Where does freight-in go in the retail method?",
         "How are employee discounts handled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01122.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01122.mcq-explain-choices": 2,
+    "MCQ-FAR-01122.mcq-explain-choices": 3,
     "MCQ-FAR-01122.mcq-concept": 1,
     "MCQ-FAR-01122.mcq-steps": 1
   }

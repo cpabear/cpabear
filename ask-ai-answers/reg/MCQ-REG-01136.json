@@ -3,16 +3,16 @@
   "hash": "50821fafca9d",
   "answers": [
     {
-      "id": "MCQ-REG-01136.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01136.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $7,650. Starting in 2026, a gambler deducts the lesser of 90% of wagering losses or the year's winnings, and only as an itemized deduction.\n\n**$7,200.** This takes 90% of the $8,000 of winnings. The 90% applies to the losses. Winnings are only the cap.\n\n**$7,650.** This is the answer: 90% × $8,500 of losses. That is below the $8,000 of winnings, so the cap does not matter.\n\n**$8,000.** This deducts losses up to winnings, the whole rule through 2025. Now losses are cut to 90% first.\n\n**$8,500.** This deducts every dollar lost. The deduction cannot exceed winnings, and only 90% of losses count.",
+      "text": "The answer is $7,650. Starting in 2026, a gambler deducts the lesser of 90% of wagering losses or the year's gambling winnings, and only as an itemized deduction.\n\n**$7,200.** This takes 90% of the $8,000 of winnings. The 90% applies to the losses: 90% × $8,500. Winnings are the cap, not the base.\n\n**$7,650.** This is the answer. Ninety percent of $8,500 of losses is $7,650, and that is less than the $8,000 of winnings, so the cap does not bind.\n\n**$8,000.** This deducts losses up to winnings, which was the whole rule through 2025. Since 2026 the losses are first cut to 90% and only then compared with winnings. Here 90% of the losses falls below the cap, so the cut matters.\n\n**$8,500.** This deducts every dollar lost. Even before 2026, gambling losses were deductible only up to the year's winnings, and now only 90% of them count.\n\n| Step | Amount |\n|---|--:|\n| Wagering losses | $8,500 |\n| 90% of losses | $7,650 |\n| Cap: gambling winnings | $8,000 |\n| Deduction (the lesser) | $7,650 |\n\nThe result: Hoyt reports $8,000 of winnings and deducts $7,650, so $350 of gambling income is taxed even though he lost $500 for the year. The $850 of losses he cannot deduct is gone; it does not carry to another year. His $60,000 of wages does not affect the computation.",
       "followups": [
         "What if Hoyt had taken the standard deduction?",
         "What if his losses had been $12,000?",
         "Does the 90% rule apply to professional gamblers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01136.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01136.mcq-explain-choices": 2,
+    "MCQ-REG-01136.mcq-explain-choices": 3,
     "MCQ-REG-01136.mcq-concept": 1,
     "MCQ-REG-01136.mcq-steps": 1
   }

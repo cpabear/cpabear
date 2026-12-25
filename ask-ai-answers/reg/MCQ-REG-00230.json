@@ -3,33 +3,33 @@
   "hash": "ededb46c7fe2",
   "answers": [
     {
-      "id": "MCQ-REG-00230.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00230.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Bear can buy the forklift for $5,000, because there was no reserve. In an auction without reserve, once the call for bids goes out and a bid is made, the goods cannot be withdrawn.\n\n**Bear can buy the forklift for $5,000, because there was no reserve.** This is the answer. The auction was announced without reserve, and Bear bid, so the forklift could not be pulled.\n\n**No sale occurred, because the hammer never fell to accept Bear's bid.** Usually the hammer is the acceptance, but without reserve the auctioneer cannot escape a sale by withdrawing.\n\n**No sale occurred, because goods may be withdrawn until the hammer falls.** That is the rule with reserve, the default when nothing else is announced.\n\n**Bear can buy the forklift for $5,000 only if Polar is a merchant.** The auction rules apply to every seller, so whether Polar deals in forklifts does not matter.",
+      "text": "The answer is that Bear can buy the forklift for $5,000, because there was no reserve. In an auction without reserve, once the auctioneer calls for bids and a bid is made, the goods cannot be withdrawn.\n\n**Bear can buy the forklift for $5,000, because there was no reserve.** This is the answer. The auction was announced as without reserve, the auctioneer called for bids on the forklift, and Bear bid $5,000. From that moment the auctioneer could not pull the forklift, so Bear, the highest bidder, can enforce the sale at its bid.\n\n**No sale occurred, because the hammer never fell to accept Bear's bid.** In most auctions, each bid is an offer and the fall of the hammer is the acceptance. But in an auction without reserve, the auctioneer cannot avoid a sale by withdrawing the goods after a bid is made, so the missing hammer fall does not let Polar out.\n\n**No sale occurred, because goods may be withdrawn until the hammer falls.** This is the rule for an auction with reserve. With reserve is the default, but only when the auction is not announced otherwise. This one was announced as without reserve.\n\n**Bear can buy the forklift for $5,000 only if Polar is a merchant.** The auction rules apply to every seller. Whether Polar deals in forklifts does not matter.\n\nThe auctioneer's unhappiness with the price is there to distract. A low winning bid is the risk a seller takes by announcing no reserve. Bear itself could have retracted its bid before the hammer fell; only the auctioneer was locked in.",
       "followups": [
         "What if no one had bid on the forklift?",
         "Could Bear have withdrawn its $5,000 bid?",
         "When does a sale at an auction with reserve occur?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00230.mcq-concept.v2",
+      "id": "MCQ-REG-00230.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In an auction, the call for bids is an invitation, each bid is an offer, and the hammer's fall is the acceptance. The two kinds differ in whether the seller can walk away:\n\n| | With reserve (the default) | Without reserve |\n|---|---|---|\n| May the auctioneer withdraw the goods? | Yes, at any time before the hammer falls | No, once the call for bids has gone out and a bid is made |\n| May a bidder retract a bid? | Yes, before the hammer falls | Yes, before the hammer falls |\n\nAn auction is with reserve unless announced otherwise. This one was without reserve, so a low price gave no right to withdraw. See [Auctions](/reg/business-law/sales-article-of-the-ucc#auctions).",
+      "text": "This question tests the two kinds of auctions and who may back out of each.\n\nAn auction follows ordinary offer and acceptance. The auctioneer's call for bids is an invitation, each bid is an offer, and the fall of the hammer is the acceptance. The difference between the two kinds of auction is whether the seller keeps the right to walk away:\n\n| | With reserve (the default) | Without reserve |\n|---|---|---|\n| May the auctioneer withdraw the goods? | Yes, at any time before the hammer falls | No, once the call for bids has gone out and a bid is made |\n| May a bidder retract a bid? | Yes, before the hammer falls | Yes, before the hammer falls |\n\nAn auction is with reserve unless it is announced otherwise. \"Without reserve\" is a commitment by the seller: the goods will go to the highest bidder, however low the bidding goes.\n\nPolar's auction was announced as without reserve. The auctioneer called for bids on the forklift, and Bear bid $5,000. After that, the auctioneer could not withdraw the forklift, even before the hammer fell and even though the price was disappointing. So Bear can buy the forklift for $5,000. See [Auctions](/reg/business-law/sales-article-of-the-ucc#auctions).",
       "followups": [
         "Is the auctioneer's call for bids an offer?",
         "What if the auction notice said nothing about reserve?",
         "Does the hammer's fall complete every auction sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00230.mcq-explain-choices": 2,
-    "MCQ-REG-00230.mcq-concept": 2,
+    "MCQ-REG-00230.mcq-explain-choices": 3,
+    "MCQ-REG-00230.mcq-concept": 3,
     "MCQ-REG-00230.mcq-remember": 1
   }
 }

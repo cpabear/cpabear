@@ -3,33 +3,33 @@
   "hash": "f2ea2c370f68",
   "answers": [
     {
-      "id": "MCQ-AUD-00173.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00173.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is determine its relevance to the Panda audit and take appropriate action. AU-C 220 requires this of the engagement partner for information the firm sends from monitoring.\n\n**Act on it only if the Panda audit was one of the files inspected.** Inspections cover only selected files. An uninspected file may have the same gap, so the partner must still act.\n\n**Determine its relevance to the Panda audit and take appropriate action.** This is the answer. For example, the team might make sure it considers journal entries made outside the general ledger.\n\n**Report the deficiency to those charged with governance at Panda Industries.** The deficiency is in the firm's system. AU-C 220 does not require reporting it to the client.\n\n**Reissue the firm's prior-year report on Panda's financial statements.** Nothing suggests last year's opinion was unsupported. The partner fixes the current audit.",
+      "text": "The answer is determine its relevance to the Panda audit and take appropriate action. AU-C 220 makes the engagement partner responsible for understanding the information the firm communicates from its monitoring and remediation process, determining its relevance and effect on the engagement, and taking appropriate action.\n\n**Act on it only if the Panda audit was one of the files inspected.** The firm communicates monitoring information to all engagement teams precisely because a deficiency found on some files may exist on others. Inspections look at selected completed engagements, so an uninspected file may have the same gap. AU-C 220 does not limit the partner's duty to inspected files.\n\n**Determine its relevance to the Panda audit and take appropriate action.** This is the answer. For Panda, appropriate action could mean making sure the team considers journal entries made outside the general ledger system when it tests journal entries.\n\n**Report the deficiency to those charged with governance at Panda Industries.** The deficiency is in the firm's system, and the engagement partner's duty is to consider its effect on the Panda audit. AU-C 220 does not require reporting it to the client.\n\n**Reissue the firm's prior-year report on Panda's financial statements.** Nothing suggests the prior-year opinion was unsupported; Panda's file was not even inspected. The partner's response is to make sure the current audit addresses the problem.",
       "followups": [
         "What else is the engagement partner responsible for under AU-C 220?",
         "Why did the firm treat the finding as a deficiency?",
         "What must the firm do about the root cause?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00173.mcq-concept.v2",
+      "id": "MCQ-AUD-00173.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Problems found on inspected files often exist on others, so the firm tells all teams, and each engagement partner checks their own engagement.\n\n- **Firm (SQMS 1):** monitoring finds and remediates deficiencies, and the firm communicates this information to engagement teams.\n- **Engagement partner (AU-C 220):** understands that information, judges its relevance and effect on the engagement, and takes appropriate action.\n\nSo whether Panda's file was inspected does not matter. See [Quality Management on the Engagement](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#quality-management-on-the-engagement).",
+      "text": "This question combines the firm's monitoring and remediation process under SQMS 1 with the engagement partner's responsibilities under AU-C 220.\n\nThe idea: the firm's inspections look at selected completed engagements, but the problems they find rarely stay on those files. A gap that shows up on several audits probably reflects how teams generally work, so the firm spreads the word, and each engagement partner checks whether the gap is on his or her own engagement.\n\nTwo rules connect:\n\n1. **The firm (SQMS 1).** Monitoring evaluates findings, identifies deficiencies, investigates their root causes, and remediates them. The firm communicates information from monitoring to its engagement teams.\n2. **The engagement partner (AU-C 220).** Monitoring and remediation is one of the areas the partner is responsible for. The partner understands the information the firm communicates, determines its relevance and effect on the engagement, and takes appropriate action.\n\nApplied to Panda: the finding, journal entry testing that ignored entries made outside the general ledger system, could apply to any audit. The partner on Panda determines whether it is relevant there and, if so, makes sure the Panda team considers those entries. Whether Panda's file was inspected does not matter, and nothing calls for telling Panda's governance or reissuing last year's report. See [Quality Management on the Engagement](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#quality-management-on-the-engagement).",
       "followups": [
         "How are engagements chosen for the firm's inspections?",
         "Does the firm assess this deficiency's severity and pervasiveness?",
         "What are the partner's other areas of responsibility?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00173.mcq-explain-choices": 2,
-    "MCQ-AUD-00173.mcq-concept": 2,
+    "MCQ-AUD-00173.mcq-explain-choices": 3,
+    "MCQ-AUD-00173.mcq-concept": 3,
     "MCQ-AUD-00173.mcq-remember": 1
   }
 }

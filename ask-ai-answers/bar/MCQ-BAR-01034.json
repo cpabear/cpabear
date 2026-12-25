@@ -3,33 +3,33 @@
   "hash": "518ce2aea3a5",
   "answers": [
     {
-      "id": "MCQ-BAR-01034.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01034.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as a joint venture, reporting its equity interest as an investment. The two governments control the authority jointly, and each has a financial responsibility and an equity interest.\n\n**As a joint venture, reporting its equity interest as an investment.** This is the answer. The city also describes the joint venture in the notes.\n\n**As a discretely presented component unit, because the city funds deficits.** A financial burden counts only with majority appointment or fiscal dependency. Three of six is not a majority.\n\n**As a jointly governed organization, with note disclosure only.** Those participants keep no ongoing financial interest or responsibility. The city does.\n\n**As a related organization, with note disclosure only.** That requires appointing a board majority. The city appoints only half.",
+      "text": "The answer is as a joint venture, reporting its equity interest as an investment. The authority is jointly controlled, and each government keeps both an ongoing financial responsibility (funding half of any deficit) and an equity interest (half of the net resources if it is dissolved).\n\n**As a joint venture, reporting its equity interest as an investment.** This is the answer. A joint venture is a legally separate organization that two or more participants jointly control, in which each participant keeps an ongoing financial interest or an ongoing financial responsibility. Bear City reports its equity interest as an investment in its government-wide statements and describes the joint venture in the notes.\n\n**As a discretely presented component unit, because the city funds deficits.** Funding deficits is a financial burden, but a burden makes an organization a component unit only together with majority appointment or fiscal dependency. Bear City appoints three of six members, half and not a majority, and shares control with the county.\n\n**As a jointly governed organization, with note disclosure only.** A jointly governed organization is jointly controlled too, but its participants keep no ongoing financial interest or responsibility. Here each government must fund deficits and shares in the net resources, which is what makes the authority a joint venture instead.\n\n**As a related organization, with note disclosure only.** A related organization is one whose board majority the primary government appoints without being financially accountable for it. Bear City appoints only half of the board.",
       "followups": [
         "How is the equity interest measured each year?",
         "What if Bear City appointed four of the six members?",
         "What would the notes say about the joint venture?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01034.mcq-concept.v2",
+      "id": "MCQ-BAR-01034.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When no single government controls an organization, it is no one's component unit. What matters is whether participants keep money at stake.\n\n| Category | Control | Ongoing financial interest or responsibility? | Reporting |\n|---|---|---|---|\n| Related organization | Primary government appoints a majority but is not financially accountable | Not the test | Note disclosure only |\n| Joint venture | Joint | Yes, each participant | Equity interest as an investment, plus notes |\n| Jointly governed organization | Joint | No | Note disclosure only |\n\nEach government funds half of deficits and shares the net resources, so this is a joint venture.\n\nSee [Related Organizations, Joint Ventures, and Jointly Governed Organizations](/bar/governmental-financial-statements/financial-reporting-entity#related-organizations-joint-ventures-and-jointly-governed-organizations).",
+      "text": "This question tests how to classify an organization that a government shares with others.\n\nThe idea: when no single government controls an organization, it cannot be any participant's component unit. What decides its reporting is whether the participants keep money at stake. If they do, each reports its stake; if not, each only discloses the relationship.\n\n| Category | Control | Ongoing financial interest or responsibility? | Reporting |\n|---|---|---|---|\n| Related organization | Primary government appoints a voting majority but is not financially accountable | Not the test | Note disclosure only |\n| Joint venture | Jointly controlled by two or more participants | Yes, each participant | Equity interest reported as an investment, plus note disclosure |\n| Jointly governed organization | Jointly controlled | No | Note disclosure only |\n\nApplied here: Bear City and Grizzly County each appoint three of six members, so neither has a voting majority or can control the authority alone. That rules out a component unit and a related organization. Each government keeps an ongoing financial responsibility, funding half of any operating deficit, and an equity interest, half of the net resources on dissolution. So the authority is a joint venture: Bear City reports its equity interest as an investment in its government-wide statements and discloses the joint venture in the notes. See [Related Organizations, Joint Ventures, and Jointly Governed Organizations](/bar/governmental-financial-statements/financial-reporting-entity#related-organizations-joint-ventures-and-jointly-governed-organizations).",
       "followups": [
         "What counts as an equity interest in a joint venture?",
         "Would a duty to fund deficits alone make a joint venture?",
         "Does Bear City report any of the authority's debt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01034.mcq-explain-choices": 2,
-    "MCQ-BAR-01034.mcq-concept": 2,
+    "MCQ-BAR-01034.mcq-explain-choices": 3,
+    "MCQ-BAR-01034.mcq-concept": 3,
     "MCQ-BAR-01034.mcq-remember": 1
   }
 }

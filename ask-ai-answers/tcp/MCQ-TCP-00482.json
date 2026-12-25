@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00482.mcq-concept.v3",
+      "id": "MCQ-TCP-00482.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Dividends, interest, royalties, and real property rent are usually excluded from UBTI. Two exceptions apply here:\n\n- **Controlled entity.** Interest from a subsidiary more than 50% owned is taxed to the extent it reduces the subsidiary's taxable income. Panda Holdings deducts all $30,000.\n- **S corporation stock.** All income from it is taxed, including the $20,000 share and any gain on sale.\n\nSo $30,000 + $20,000 = $50,000. The publicly traded dividends, with no debt, and the royalties stay excluded. See [Types of Unrelated Business Income](/tcp/entity-tax-compliance/tax-exempt-organizations#types-of-unrelated-business-income).",
+      "text": "This question tests the passive income exclusions from UBTI and the exceptions that pull some investment income back in.\n\nDividends, interest, royalties, and rent from real property are generally excluded from UBTI, because earning them does not mean competing with taxable businesses. But some income that looks passive is taxed anyway, including payments from a controlled entity and all income from S corporation stock.\n\n| Panda's income | Rule | Gross unrelated business income |\n|---|---|---:|\n| Dividends on publicly traded stock | Excluded passive income (no debt) | $0 |\n| Interest from 80%-owned Panda Holdings | From a controlled entity (more than 50% owned), taxed to the extent it reduces that entity's taxable income | 30,000 |\n| Share of Kodiak Corp.'s S corporation income | All income from S corporation stock is taxed | 20,000 |\n| Royalties from an unrelated publisher | Excluded passive income | 0 |\n| Total | | $50,000 |\n\nThe controlled-entity rule looks at the payer. Panda Holdings deducts all $30,000 of the interest, so if Panda excluded it, the income would escape tax on both sides. The S corporation rule is categorical: an exempt shareholder's income from the stock, including gain on selling it, is unrelated business income whatever the S corporation does. See [Types of Unrelated Business Income](/tcp/entity-tax-compliance/tax-exempt-organizations#types-of-unrelated-business-income).",
       "followups": [
         "What if Panda Holdings deducted only half the interest?",
         "How is a partnership's unrelated income treated for Panda?",
         "Would rent from Panda Holdings be taxed the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00482.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00482.mcq-explain-choices": 2,
-    "MCQ-TCP-00482.mcq-concept": 3,
+    "MCQ-TCP-00482.mcq-concept": 4,
     "MCQ-TCP-00482.mcq-steps": 2
   }
 }

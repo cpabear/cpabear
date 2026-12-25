@@ -3,33 +3,33 @@
   "hash": "35aa5c0387ab",
   "answers": [
     {
-      "id": "MCQ-ISC-00043.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00043.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a run-to-run total of hours between the two runs. The card was keyed correctly and lost afterward, so the control must work between the runs.\n\n**A batch total of hours checked against the control slip.** It compares the slip with what was keyed, and those agreed. It stops at entry.\n\n**A run-to-run total of hours between the two runs.** This is the answer. The pay run's opening hours must equal the time entry run's closing hours, so a lost card shows up.\n\n**A hash total of employee numbers checked at entry.** This also stops at entry, where everything agreed, so it cannot see a later loss.\n\n**A range check on the hours keyed for each employee.** It tests a value as entered. A card lost later leaves nothing to test.",
+      "text": "The answer is a run-to-run total of hours between the two runs. The card was keyed correctly and lost afterward, so the control has to work between the time entry run and the pay calculation run, not at entry.\n\n**A batch total of hours checked against the control slip.** The batch total compares the slip with what was keyed, and those agreed, since the card was keyed correctly. It checks entry and stops there, so it cannot see a record lost afterward.\n\n**A run-to-run total of hours between the two runs.** This is the answer. A run-to-run total carries a control total from one processing step to the next. The time entry run closes with total hours, and the pay calculation run must open with the same total. A card lost between them makes the opening total fall short of the closing total, even though each run worked correctly on whatever it received.\n\n**A hash total of employee numbers checked at entry.** A hash total checked at entry also stops at entry. Like the batch total of hours, it agreed when the cards were keyed, so it has no view of what happened next.\n\n**A range check on the hours keyed for each employee.** A range check tests one value as it is entered. A card lost after entry leaves no value to test.\n\nThe phrase \"keyed correctly\" is the clue. It rules out every control that works at entry, which leaves the only one that works between runs.",
       "followups": [
         "Would a run-to-run total catch a duplicated card too?",
         "What should Panda do when the two totals disagree?",
         "What would the posting run's total be compared with?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00043.mcq-concept.v2",
+      "id": "MCQ-ISC-00043.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Input controls stop errors at entry, but data keeps moving. A record can be lost at any hand-off between runs even when each run works correctly on what it receives.\n\nA **run-to-run total** compares one run's closing total with the next run's opening total. In the chapter's example, Bear Co.'s time entry run closed with 310 cards and 12,480 hours, and the pay run opened with 309 cards and 12,440 hours. One card was lost.\n\nPanda's card was keyed correctly and lost between runs, so only this comparison sees it. See [Run-to-Run Totals and Sequence Checks](/isc/information-systems/enterprise-and-accounting-information-systems#run-to-run-totals-and-sequence-checks).",
+      "text": "This question tests where each control total works, and why a record lost between processing runs needs a control of its own.\n\nInput controls stop errors at entry. But data keeps moving after it is keyed: in payroll, the time entry run passes records to a pay calculation run, which passes gross pay to a posting run. A record can be lost, duplicated, or altered at any hand-off, even when each run works correctly on whatever it receives.\n\n| Control | Compares | Where it works |\n|---|---|---|\n| Batch total of hours | Control slip with hours keyed | At entry |\n| Hash total of employee numbers | Control slip with numbers keyed | At entry |\n| Range check | One value with set bounds | At entry, one field at a time |\n| Run-to-run total | One run's closing total with the next run's opening total | Between runs |\n\nThe chapter's example shows it: Bear Co.'s time entry run closed with 310 cards and 12,480 hours, and the pay calculation run opened with 309 cards and 12,440 hours. The 40-hour difference revealed one lost card, and payroll stopped until the card was found and processed.\n\nAt Panda, the batch total of hours agreed at entry, because the card was keyed correctly. The loss happened later, at the hand-off between runs. Only a comparison of the time entry run's closing hours with the pay calculation run's opening hours sees that hand-off, which is why the run-to-run total is the answer. See [Run-to-Run Totals and Sequence Checks](/isc/information-systems/enterprise-and-accounting-information-systems#run-to-run-totals-and-sequence-checks).",
       "followups": [
         "How does a sequence check differ from a run-to-run total?",
         "Why can each run work correctly yet records still go missing?",
         "Is a run-to-run total an input or processing control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00043.mcq-explain-choices": 2,
-    "MCQ-ISC-00043.mcq-concept": 2,
+    "MCQ-ISC-00043.mcq-explain-choices": 3,
+    "MCQ-ISC-00043.mcq-concept": 3,
     "MCQ-ISC-00043.mcq-remember": 1
   }
 }

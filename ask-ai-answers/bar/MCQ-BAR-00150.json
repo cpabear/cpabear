@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00150.mcq-concept.v2",
+      "id": "MCQ-BAR-00150.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under standard costing, variance accounts collect the differences from actual cost. When they are immaterial, they are closed to cost of goods sold at year-end.\n\n- An **unfavorable** variance is a debit balance. Closing it increases cost of goods sold.\n- A **favorable** variance is a credit balance. Closing it decreases cost of goods sold.\n\nMaterial variances would instead be prorated among work in process, finished goods, and cost of goods sold.\n\nSee [Disposing of Variances at Period-End](/bar/business-analysis-historical/variance-analysis#disposing-of-variances-at-period-end).",
+      "text": "This question tests how variance accounts are closed at year-end when they are immaterial.\n\nUnder standard costing, cost of goods sold carries standard cost during the year, and the variance accounts collect the differences from actual. At year-end those accounts are closed. When the net variances are immaterial, the usual practice is to close them all to cost of goods sold, which brings it close to actual cost.\n\nThe direction follows from the entries that created the variances:\n\n- An **unfavorable** variance (actual cost above standard) is a **debit** balance. Closing it debits cost of goods sold, increasing it.\n- A **favorable** variance is a **credit** balance. Closing it credits cost of goods sold, decreasing it.\n\nFor Polar:\n\n| Variance | Balance | Effect on cost of goods sold |\n|---|---|---:|\n| Materials price | $6,000 U (debit) | +$6,000 |\n| Labor efficiency | $4,000 F (credit) | -$4,000 |\n| Variable overhead spending | $3,000 U (debit) | +$3,000 |\n| Net | $5,000 U (debit) | +$5,000 |\n\nCost of goods sold rises by $5,000, and Year 2 operating income falls by the same amount. If the net variances were material, they would be prorated among work in process, finished goods, and cost of goods sold instead. See [Disposing of Variances at Period-End](/bar/business-analysis-historical/variance-analysis#disposing-of-variances-at-period-end).",
       "followups": [
         "What is the closing entry for these variances?",
         "When would Polar prorate instead of closing to COGS?",
         "Does closing the variances change inventory balances?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00150.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00150.mcq-explain-choices": 1,
-    "MCQ-BAR-00150.mcq-concept": 2,
+    "MCQ-BAR-00150.mcq-concept": 3,
     "MCQ-BAR-00150.mcq-steps": 1
   }
 }

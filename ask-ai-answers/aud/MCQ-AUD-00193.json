@@ -3,33 +3,33 @@
   "hash": "138b7e5d038c",
   "answers": [
     {
-      "id": "MCQ-AUD-00193.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00193.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is making sure the team collectively has the competence and time it needs. That is the engagement partner's responsibility, and this team is short of both.\n\n**Establishing the terms of the engagement in an engagement letter.** The terms say what the audit is, not who can do it.\n\n**Making sure the team collectively has the competence and time it needs.** This is the answer. An inexperienced senior on the highest-risk area, with too few hours, is a gap in both. The partner might add experienced staff, add hours, or supervise more closely. Not every member must be an expert, but the whole team must be able to do the audit.\n\n**Communicating the planned scope and timing to those charged with governance.** The auditor does this, but telling them the plan does not fix a staffing gap.\n\n**Reviewing the engagement quality reviewer's evaluation of the team's judgments.** This is backward. The reviewer evaluates the team's significant judgments.",
+      "text": "The answer is making sure the team collectively has the competence and time it needs. Under AU-C 220, as revised by SAS 146, that is one of the engagement partner's responsibilities, and an inexperienced senior on Panda's highest-risk area with too few hours is a gap in both.\n\n**Establishing the terms of the engagement in an engagement letter.** Agreeing on the terms of the engagement is a preliminary engagement activity, done before planning in earnest. It sets out what the audit is, not who on the team can do it, so it does not address this problem.\n\n**Making sure the team collectively has the competence and time it needs.** This is the answer. Higher-risk areas call for more experienced staff and more persuasive evidence, and inventory is Panda's highest-risk area. The partner closes the gap before fieldwork, for example by assigning someone with manufacturing experience, adding hours to the budget, or planning closer supervision of the senior. The word \"collectively\" matters: the partner does not need every person to be an expert, but the team as a whole must have what the audit requires.\n\n**Communicating the planned scope and timing to those charged with governance.** The auditor does give those charged with governance an overview of the planned scope and timing, including significant risks. But telling the audit committee about the plan does not close a staffing gap within the team.\n\n**Reviewing the engagement quality reviewer's evaluation of the team's judgments.** This reverses the roles. The engagement quality reviewer evaluates the team's significant judgments, not the other way around, and staffing the team is the partner's own responsibility.\n\nBoth problems in the stem, the senior's lack of manufacturing experience and the short budget, point to the same responsibility, which names both competence and time.",
       "followups": [
         "Would closer supervision alone fix the senior's inexperience?",
         "How should the inventory hours in the budget be set?",
         "What other responsibilities does the engagement partner have?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00193.mcq-concept.v2",
+      "id": "MCQ-AUD-00193.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The engagement partner takes overall responsibility for managing and achieving quality on the audit (AU-C 220, as revised by SAS 146). That includes:\n\n- Making sure the team collectively has the **competence, capabilities, and time** to do the audit\n- Directing, supervising, and reviewing the team's work\n- Making sure the team consults on difficult or contentious matters\n- Being satisfied that the evidence supports the conclusions and the report\n\nHigher-risk areas need more experienced staff and more persuasive evidence. At Panda, the highest-risk area has an inexperienced senior and too few hours, which falls under the first item. See [Engagement Partner Responsibilities](/aud/audit-planning-and-risk-assessment/planning-the-audit#engagement-partner-responsibilities).",
+      "text": "This question tests the engagement partner's responsibility for the team itself. Under AU-C 220, as revised by SAS 146, the engagement partner takes overall responsibility for managing and achieving quality on the engagement. That includes:\n\n- Making sure the team collectively has the **competence and capabilities**, and the **time**, to perform the audit\n- Directing, supervising, and reviewing the work of team members\n- Making sure consultation takes place on difficult or contentious matters\n- Being satisfied that sufficient appropriate evidence supports the conclusions and that the auditor's report is appropriate\n\nPlanning ties into the first responsibility through risk. Among the factors that shape planning, higher-risk areas get more experienced staff and more persuasive evidence. And because the time budget sets the hours for each area and staff level, a budget that leaves too few hours for a high-risk area undercuts the work before it starts.\n\nAt Panda, inventory is the highest-risk area, the senior assigned to it has never audited a manufacturer, and the budget is short. That is a gap in both competence and time, the two things the first responsibility names. The partner closes it before fieldwork, by changing the staffing, adding hours, or planning closer supervision. The engagement letter, the communication with governance, and the engagement quality review are all real parts of the audit, but none of them is about whether the team can do the work. See [Engagement Partner Responsibilities](/aud/audit-planning-and-risk-assessment/planning-the-audit#engagement-partner-responsibilities).",
       "followups": [
         "Does PCAOB AS 1000 give the partner the same responsibility?",
         "Why do higher-risk areas need more experienced staff?",
         "Can the partner delegate staffing decisions to the manager?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00193.mcq-explain-choices": 2,
-    "MCQ-AUD-00193.mcq-concept": 2,
+    "MCQ-AUD-00193.mcq-explain-choices": 3,
+    "MCQ-AUD-00193.mcq-concept": 3,
     "MCQ-AUD-00193.mcq-remember": 1
   }
 }

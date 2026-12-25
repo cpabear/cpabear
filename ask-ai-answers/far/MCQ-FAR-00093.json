@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00093.mcq-steps.v2",
+      "id": "MCQ-FAR-00093.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Take payables and interest.** $90,000 + $12,000 = $102,000.\n2. **Add gift cards.** $102,000 + $18,000 = $120,000.\n3. **Add declared dividends.** $120,000 + $30,000 = $150,000.\n4. **Add one note installment.** $500,000 / 5 = $100,000, so $150,000 + $100,000 = **$250,000**.\n\nLeave out the Year 8 bonds.",
+      "text": "1. **Take the plainly current items.** Accounts payable $90,000 and accrued interest $12,000: $102,000.\n2. **Add the unearned revenue.** The $18,000 of gift cards will be redeemed in Year 3, so it is a current liability: $102,000 + $18,000 = $120,000.\n3. **Add the declared cash dividend.** Declared December 20, Year 2, so it is a liability at year-end: $120,000 + $30,000 = $150,000.\n4. **Split the installment note.** $500,000 / 5 = $100,000 a year. The installment due June 30, Year 3, is current: $150,000 + $100,000 = $250,000. The other $400,000 is noncurrent.\n5. **Leave the bonds out.** The $300,000 is due in Year 8, so it is noncurrent.\n6. **Total current liabilities: $250,000.**\n\nOn the exam, every installment note gets split: find the payment due in the next 12 months and move only that amount to current liabilities.",
       "followups": [
         "What if the note were due in one payment in Year 3?",
         "How much would Grizzly report as noncurrent liabilities?",
         "Would refinancing the first installment change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00093.mcq-explain-choices": 1,
     "MCQ-FAR-00093.mcq-concept": 1,
-    "MCQ-FAR-00093.mcq-steps": 2
+    "MCQ-FAR-00093.mcq-steps": 3
   }
 }

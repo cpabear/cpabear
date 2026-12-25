@@ -3,33 +3,33 @@
   "hash": "ecc4442bd386",
   "answers": [
     {
-      "id": "MCQ-AUD-00397.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00397.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the match, because it is the control important to the conclusion. AS 2201 directs the auditor to test the controls important to whether the assessed risk is sufficiently addressed.\n\n**All three, because each is mapped to the assertion in the matrix.** Being in the matrix does not require testing. Redundant controls need not be tested unless redundancy is itself a control objective.\n\n**The match, because it is the control important to the conclusion.** This is the answer. The match addresses the risk by itself, so the auditor tests it and its supporting general IT controls.\n\n**The two manual controls, because an automated control needs no testing.** An automated control still needs testing. With effective general IT controls, one test may be enough.\n\n**The budget comparison, because it covers every department's purchases.** Wide coverage is not precision. Comparing totals with budget would miss most invalid purchases.",
+      "text": "The answer is the match, because it is the control important to the conclusion. In an integrated audit, AS 2201 directs the auditor to test the controls that are important to its conclusion about whether the entity's controls sufficiently address the assessed risk of misstatement for each relevant assertion. The auditor has concluded that the three-way match does that by itself.\n\n**All three, because each is mapped to the assertion in the matrix.** AS 2201 does not require testing every control related to a relevant assertion, or testing redundant controls, unless redundancy is itself a control objective. Being on the matrix does not make a control a key control.\n\n**The match, because it is the control important to the conclusion.** This is the answer. The conclusion rests on the match, so the auditor tests it, together with the general IT controls that support it. The AP supervisor's review and the budget comparison are redundant to that conclusion and need not be tested.\n\n**The two manual controls, because an automated control needs no testing.** An automated control still needs testing, though often less of it: with effective general IT controls, it may need only one test, while a manual control needs a sample across the period. That efficiency is a reason to choose the match, not to skip it.\n\n**The budget comparison, because it covers every department's purchases.** Breadth is not precision. A comparison of totals with budget would catch only large, sustained patterns, so it is a weak basis for concluding that each invoice is valid.",
       "followups": [
         "When would the auditor test a redundant control?",
         "Why can one test be enough for an automated control?",
         "Would the answer differ in a nonissuer audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00397.mcq-concept.v2",
+      "id": "MCQ-AUD-00397.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Several controls may address one risk, but the auditor need not test them all. In an integrated audit, AS 2201 says to test those important to the conclusion that the assessed risk for each relevant assertion is sufficiently addressed. Redundant controls can be skipped unless redundancy is itself an objective.\n\nGood choices:\n\n- act directly and precisely on transactions\n- cover several assertions or locations where possible\n- are efficient to test\n\nAt Polar, the automated match alone is enough, so the auditor tests it and its supporting general IT controls.\n\nSee [Choosing the Controls to Test](/aud/internal-control/controls-in-business-processes#choosing-the-controls-to-test).",
+      "text": "This question tests how the auditor chooses which controls to test.\n\nA risk and control matrix often maps several controls to one risk, and the auditor does not test them all. For an integrated audit, AS 2201 states the rule: test the controls that are important to the auditor's conclusion about whether the entity's controls sufficiently address the assessed risk of misstatement for each relevant assertion. It is not necessary to test every control related to an assertion, or to test redundant controls, unless redundancy is itself a control objective. Auditors often call the selected controls key controls.\n\nThree habits guide the choice:\n\n- **Direct and precise beats broad.** A control that acts on each transaction is better than a review of totals against budget.\n- **Wider reach is efficient.** A control that covers several assertions or locations at once makes testing more efficient.\n- **Weigh the evidence needed.** An automated control backed by effective general IT controls may need only one test; a manual control needs a sample across the period.\n\nAt Polar, all three controls touch the occurrence of purchases, but the auditor has concluded that the automated three-way match, supported by effective general IT controls, sufficiently addresses the risk by itself. It checks every invoice directly, and it is efficient to test. The AP supervisor's weekly review of large payments and the monthly budget comparison are redundant to that conclusion. So the auditor tests the match and the general IT controls behind it. See [Choosing the Controls to Test](/aud/internal-control/controls-in-business-processes#choosing-the-controls-to-test).",
       "followups": [
         "What if the general IT controls were not effective?",
         "What makes a control redundant to the conclusion?",
         "How are key controls chosen in a financial statement audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00397.mcq-explain-choices": 2,
-    "MCQ-AUD-00397.mcq-concept": 2,
+    "MCQ-AUD-00397.mcq-explain-choices": 3,
+    "MCQ-AUD-00397.mcq-concept": 3,
     "MCQ-AUD-00397.mcq-remember": 1
   }
 }

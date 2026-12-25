@@ -3,33 +3,33 @@
   "hash": "57f29a08888c",
   "answers": [
     {
-      "id": "MCQ-AUD-00451.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00451.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a confirmation sent by the bank directly to the auditor. It is independent, outside evidence, written, and it reaches the auditor directly.\n\n**A copy of the signed note agreement kept in Kodiak's legal files.** It shows the original terms but is a copy held by Kodiak. It does not show the year-end balance.\n\n**The controller's oral explanation of the balance and the terms.** This is oral evidence from inside the company, which is weak. It would need corroboration.\n\n**The amortization schedule prepared by Kodiak's treasury staff.** It is an internal calculation that depends on Kodiak's controls and inputs.\n\n**A confirmation sent by the bank directly to the auditor.** This is the answer. The lender knows the balance and terms, and its reply cannot be altered by Kodiak.",
+      "text": "The answer is a confirmation sent by the bank directly to the auditor. Evidence is generally more reliable when it comes from an independent source outside the entity, reaches the auditor directly, and is documentary rather than oral, and the bank's confirmation has all of those features.\n\n**A copy of the signed note agreement kept in Kodiak's legal files.** The agreement is good evidence of the original terms, but it is a copy held by the entity, and copies are less reliable than originals. More important, it shows the terms at signing, not the balance at year-end, so it says nothing about payments or amendments since.\n\n**The controller's oral explanation of the balance and the terms.** Oral evidence is less reliable than documentary evidence, and it comes from inside the entity. Inquiry alone rarely provides sufficient appropriate evidence; the auditor corroborates it.\n\n**The amortization schedule prepared by Kodiak's treasury staff.** The schedule is generated inside the entity, so its reliability depends on Kodiak's controls and on the inputs the staff used. It is a calculation from Kodiak's own figures, not independent evidence of what Kodiak owes.\n\n**A confirmation sent by the bank directly to the auditor.** This is the answer. The bank is the lender, so it knows the balance and terms, and it is independent of Kodiak. Its written reply comes straight to the auditor, so Kodiak has no chance to alter it. It covers both the year-end balance and the terms in one piece of evidence.\n\nThe $800,000 amount and the three-year term set the scene; the question turns entirely on the reliability of each source.",
       "followups": [
         "When is evidence from an outside source less reliable?",
         "How do effective controls affect internal evidence?",
         "What is the auditor's duty if a document looks altered?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00451.mcq-concept.v2",
+      "id": "MCQ-AUD-00451.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Reliability** is how far evidence can be trusted. Factors include the source's independence, whether controls are effective, whether the auditor gets it directly, and its form:\n\n| Factor | More reliable | Less reliable |\n|---|---|---|\n| Source | Independent, outside | Inside the entity |\n| How obtained | Directly by the auditor | Indirectly |\n| Form | Documentary | Oral |\n| Version | Original | Copy |\n\nThese are general rules with exceptions. An outside source must also be knowledgeable and independent. A lender knows its own loan and is independent of the borrower, so its confirmation is best. See [Appropriateness: Relevance and Reliability](/aud/audit-evidence-and-procedures/audit-evidence#appropriateness-relevance-and-reliability).",
+      "text": "This question tests the **reliability** of audit evidence, one half of appropriateness (the other is relevance).\n\nReliability is about how far evidence can be trusted. SAS 142 directs the auditor to consider attributes such as accuracy, completeness, authenticity, and susceptibility to management bias, along with the credibility of the source. The standards also offer general guidance, each item subject to exceptions:\n\n| Factor | More reliable | Less reliable |\n|---|---|---|\n| Source | Independent, outside the entity | Generated inside the entity |\n| Internal controls | Internal, with effective controls | Internal, with weak controls |\n| How obtained | Directly by the auditor | Indirectly or by inference |\n| Form | Documentary | Oral |\n| Original vs. copy | Original | Copy, scan, or other transformed version |\n\nApplied to Kodiak's note:\n\n- The bank confirmation is external, obtained directly, and documentary.\n- The amortization schedule is internal, and only as good as Kodiak's controls.\n- The copy of the agreement is internal, a copy, and dated at signing.\n- The controller's explanation is internal and oral.\n\nThe confirmation wins on every factor that applies. The exceptions matter too: an outside source is less reliable if it is not knowledgeable or not independent of the entity, but a lender is both knowledgeable about its own loan and independent of the borrower.\n\nSo the bank's confirmation is the most reliable evidence of the note's balance and terms. See [Appropriateness: Relevance and Reliability](/aud/audit-evidence-and-procedures/audit-evidence#appropriateness-relevance-and-reliability).",
       "followups": [
         "What makes evidence relevant to an assertion?",
         "Why is a scan less reliable than the original document?",
         "How does susceptibility to management bias affect reliability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00451.mcq-explain-choices": 2,
-    "MCQ-AUD-00451.mcq-concept": 2,
+    "MCQ-AUD-00451.mcq-explain-choices": 3,
+    "MCQ-AUD-00451.mcq-concept": 3,
     "MCQ-AUD-00451.mcq-remember": 1
   }
 }

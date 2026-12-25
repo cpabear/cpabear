@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01145.mcq-concept.v2",
+      "id": "MCQ-AUD-01145.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "SSAE 23 replaced the term \"other practitioner\" with two terms. The dividing question is whether the other firm is on the engagement team.\n\n| Term | On the engagement team? | How its work is used |\n|---|---|---|\n| Participating practitioner | Yes, under the engagement partner's direction and supervision | Its work is part of the engagement team's work |\n| Referred-to practitioner | No | It reports on part of the subject matter, and the practitioner's report may refer to that work |\n\nSSAE 23 applies to engagements beginning on or after December 15, 2025.\n\nThicket & Den's staff work under the engagement partner's direction and supervision, so it is a participating practitioner. Birch & Burrow is off the team, issues its own report, and will be referred to, so it is a referred-to practitioner. See [Using the Work of Other Practitioners](/aud/attestation-and-review-engagements/attestation-engagements#using-the-work-of-other-practitioners).",
+      "text": "This question tests the two terms SSAE 23 uses for other firms involved in an attestation engagement. Large engagements often draw on more than one firm, and the attestation standards sort those firms by how they relate to the engagement team. SSAE 23 aligned the attestation standards with the quality management standards and replaced the old term \"other practitioner\" with two terms:\n\n| Term | On the engagement team? | How its work is used |\n|---|---|---|\n| Participating practitioner | Yes, under the engagement partner's direction and supervision | Its work is part of the engagement team's work |\n| Referred-to practitioner | No | It reports on part of the subject matter, and the practitioner's report may refer to that work |\n\nSSAE 23 applies to engagements beginning on or after December 15, 2025.\n\nAt Bear Co., Thicket & Den lends staff who test emissions data at Bear's plants under the direction and supervision of Honeycomb & Hollow's engagement partner, so it is a participating practitioner. Birch & Burrow examines the foreign subsidiary's emissions, issues its own report, is not on the engagement team, and will be referred to, so it is a referred-to practitioner. The answer is participating practitioner; referred-to practitioner. See [Using the Work of Other Practitioners](/aud/attestation-and-review-engagements/attestation-engagements#using-the-work-of-other-practitioners).",
       "followups": [
         "What would make Birch & Burrow a participating practitioner?",
         "Who directs a participating practitioner's work?",
         "Does a referred-to practitioner issue its own report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01145.mcq-explain-choices": 1,
-    "MCQ-AUD-01145.mcq-concept": 2,
+    "MCQ-AUD-01145.mcq-concept": 3,
     "MCQ-AUD-01145.mcq-remember": 1
   }
 }

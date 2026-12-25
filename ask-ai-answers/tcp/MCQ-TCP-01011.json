@@ -3,28 +3,28 @@
   "hash": "4443c2f11d77",
   "answers": [
     {
-      "id": "MCQ-TCP-01011.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01011.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $10,000 for Pat and $60,000 for Alex. A §743(b) adjustment gives only the buyer extra basis, which offsets the buyer's share of gain.\n\n**$0; $60,000.** This lets Pat's adjustment erase Pat's whole share. It covers only the $50,000 of appreciation Pat paid for, so the later $10,000 is taxable.\n\n**$10,000; $60,000.** This is the answer. Each 25% partner gets $60,000 of the gain of $540,000 - $300,000 = $240,000. Pat's adjustment is the $150,000 paid less a $100,000 share of inside basis, or $50,000, which leaves Pat $10,000.\n\n**$47,500; $47,500.** This raises the partnership's basis by $50,000 and splits the $190,000 left. That is how a §734(b) adjustment works.\n\n**$60,000; $60,000.** This ignores the adjustment, which the §754 election provides.",
+      "text": "The answer is $10,000 for Pat and $60,000 for Alex. A §743(b) adjustment gives the buyer, and only the buyer, a special basis in the partnership's assets equal to the difference between his outside basis and his share of inside basis. When the partnership sells an asset, the adjustment offsets the buyer's share of the gain.\n\n**$0; $60,000.** This gets Alex right but lets Pat's adjustment wipe out all of his share of the gain. The adjustment is $50,000, the appreciation Pat paid for when he bought in. The land then rose another $40,000, and Pat's 25% share of that rise, $10,000, is taxable to him.\n\n**$10,000; $60,000.** This is the answer. Each 25% partner is allocated $60,000 of Grizzly's $240,000 gain. Pat's $50,000 adjustment to the land reduces his to $10,000. Alex has no adjustment, so he reports $60,000.\n\n**$47,500; $47,500.** This treats Pat's $50,000 as an increase in Grizzly's own basis in the land, to $350,000, so the gain is $190,000 and each partner's share is $47,500. That is how a §734(b) adjustment works, because it belongs to the partnership. A §743(b) adjustment is for the transferee partner only.\n\n**$60,000; $60,000.** This ignores the adjustment, which is what would happen without a §754 election and without a substantial built-in loss. Pat would then be taxed on $50,000 of gain he effectively paid for when he bought Sam's interest.\n\n| | Pat | Alex |\n|---|---|---|\n| Share of $240,000 gain | $60,000 | $60,000 |\n| §743(b) adjustment | ($50,000) | None |\n| **Taxable gain** | **$10,000** | **$60,000** |",
       "followups": [
         "How would a negative §743(b) adjustment work on a sale?",
         "What if Grizzly also held inventory?",
         "Does the §754 election affect Sam's gain on the sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01011.mcq-concept.v3",
+      "id": "MCQ-TCP-01011.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A buyer effectively pays for a share of the appreciation already in the assets. Without an adjustment, the buyer would be taxed on it again at sale.\n\n- With a §754 election (or when mandatory), the adjustment = buyer's outside basis - buyer's share of inside basis.\n- §755 spreads it by the buyer's share of built-in gain or loss in each asset.\n- It belongs to the buyer only.\n\nPat's $150,000 basis exceeds a $100,000 share of inside basis, and the whole excess goes to the land, so only later appreciation is taxed to Pat. See [Basis Adjustment for the Buyer (§743(b))](/tcp/entity-tax-compliance/partnerships#basis-adjustment-for-the-buyer-743b).",
+      "text": "The question tests how a §743(b) adjustment works after a purchase. The idea: when Pat buys an interest for its value, he has effectively paid for his share of the appreciation already in the partnership's assets. Without an adjustment, his share of inside basis stays at the old figure, and he would be taxed on that appreciation when the partnership sells. The §743(b) adjustment gives Pat alone a basis that reflects his price.\n\nThe rule:\n\n- With a §754 election in effect (or when the adjustment is mandatory), the buyer's adjustment = the buyer's outside basis - the buyer's share of the partnership's inside basis.\n- Under §755, it is allocated among the assets by the buyer's share of the built-in gain or loss in each.\n- It belongs to the buyer only; the other partners' bases in the assets do not change.\n\nPat's outside basis is $150,000, and his share of inside basis is 25% × $400,000 = $100,000, so his adjustment is $50,000, all to the land, which holds all the built-in gain (25% × $200,000). When Grizzly sells the land for $540,000, its gain is $240,000, and each 25% partner is allocated $60,000. Pat's adjustment offsets $50,000 of his, leaving $10,000, his share of the appreciation after he bought in. Alex reports his full $60,000.\n\nSee [Basis Adjustment for the Buyer (§743(b))](/tcp/entity-tax-compliance/partnerships#basis-adjustment-for-the-buyer-743b).",
       "followups": [
         "How is an adjustment split between inventory and land?",
         "What if Grizzly had no §754 election?",
         "Does the election apply to later transfers too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01011.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01011.mcq-explain-choices": 3,
-    "MCQ-TCP-01011.mcq-concept": 3,
+    "MCQ-TCP-01011.mcq-explain-choices": 4,
+    "MCQ-TCP-01011.mcq-concept": 4,
     "MCQ-TCP-01011.mcq-steps": 2
   }
 }

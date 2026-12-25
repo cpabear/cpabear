@@ -3,33 +3,33 @@
   "hash": "e3fbd154a25b",
   "answers": [
     {
-      "id": "MCQ-AUD-01033.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01033.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it considers internal control in designing procedures, without an opinion on it. Outside an integrated audit, controls are considered only to design procedures.\n\n**It considers internal control in designing procedures, without an opinion on it.** This is the answer. Saying so keeps the committee from reading a clean report as a verdict on the controls.\n\n**It expresses an opinion on internal control as part of the financial statement audit.** That opinion comes only from an integrated audit, which Cub has not engaged the auditor to perform.\n\n**It reports every deficiency it finds in writing, however minor.** Only significant deficiencies and material weaknesses must be in writing. The audit is not designed to find every deficiency.\n\n**It has no responsibility for internal control, which belongs to management alone.** Management is responsible for internal control, but the auditor still must understand the relevant controls to assess risks and design procedures.",
+      "text": "The answer is that it considers internal control in designing procedures, without an opinion on it. When the auditor communicates its responsibilities, it explains that it considers internal control relevant to the audit to design procedures appropriate in the circumstances, not to express an opinion on the effectiveness of internal control, unless it is performing an integrated audit.\n\n**It considers internal control in designing procedures, without an opinion on it.** This is the answer. Cub has not engaged the auditor to report on internal control, so this is an ordinary financial statement audit. The auditor uses its understanding of controls to assess risks and plan its work, and says so, so that the committee does not read a clean audit report as a verdict on the controls.\n\n**It expresses an opinion on internal control as part of the financial statement audit.** An opinion on internal control comes only from an integrated audit, which a nonissuer must engage the auditor to perform. Cub has not done so.\n\n**It reports every deficiency it finds in writing, however minor.** The auditor must communicate significant deficiencies and material weaknesses in writing. It does not promise to find or report every deficiency in writing, because the audit is not designed to find them all.\n\n**It has no responsibility for internal control, which belongs to management alone.** Management is responsible for internal control, but the auditor is not uninvolved. It obtains an understanding of the controls relevant to the audit and uses it to assess risks and design procedures.\n\nCub's 25% revenue growth is there to distract. It may affect the auditor's risk assessment, but it does not change the auditor's responsibility for internal control.",
       "followups": [
         "How could Cub get an opinion on its internal control?",
         "What does reasonable assurance mean for the committee?",
         "Which deficiencies must the auditor communicate in writing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01033.mcq-concept.v2",
+      "id": "MCQ-AUD-01033.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The auditor's first communication sets expectations, so a clean report is not read as more than it is. The auditor explains that:\n\n- it is responsible for forming and expressing an opinion on the financial statements;\n- the audit is designed to provide reasonable, not absolute, assurance;\n- the audit does not relieve management or those charged with governance of their own responsibilities; and\n- it considers internal control to design its procedures, not to express an opinion on internal control, unless it is performing an integrated audit.\n\nBecause Cub has not engaged the auditor to report on internal control, the auditor tells the member it will consider the controls but not give an opinion on them. See [The Auditor's Responsibilities](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#the-auditors-responsibilities).",
+      "text": "This question tests how the auditor describes its own responsibilities to those charged with governance, and in particular its responsibility for internal control.\n\nThe idea is to set expectations early. Committee members often assume an audit checks everything, guarantees accuracy, and evaluates the controls. The auditor's first communication corrects that picture, so a clean report is not read as more than it is.\n\nThe auditor explains that:\n\n- it is responsible for forming and expressing an opinion on the financial statements;\n- the audit is designed to provide reasonable, not absolute, assurance;\n- the audit does not relieve management or those charged with governance of their own responsibilities; and\n- it considers internal control to design its procedures, not to express an opinion on internal control, unless it is performing an integrated audit.\n\nThese points are usually covered in the engagement letter, which can be shared with the committee.\n\n| Engagement | What the auditor does with internal control |\n|---|---|\n| Financial statement audit only | Obtains an understanding to assess risks and design procedures; no opinion |\n| Integrated audit (if a nonissuer engages the auditor for one) | Also expresses an opinion on internal control |\n\nCub has not engaged the auditor to report on internal control, so the auditor tells the committee member that it considers internal control in designing its procedures but will not express an opinion on it. See [The Auditor's Responsibilities](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#the-auditors-responsibilities).",
       "followups": [
         "What else does the auditor tell the committee at planning?",
         "Does the engagement letter cover these responsibilities?",
         "How would the auditor answer a board member expecting a guarantee?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01033.mcq-explain-choices": 2,
-    "MCQ-AUD-01033.mcq-concept": 2,
+    "MCQ-AUD-01033.mcq-explain-choices": 3,
+    "MCQ-AUD-01033.mcq-concept": 3,
     "MCQ-AUD-01033.mcq-remember": 1
   }
 }

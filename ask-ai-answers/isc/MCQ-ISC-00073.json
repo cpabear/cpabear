@@ -3,33 +3,33 @@
   "hash": "1f6bcbe2b240",
   "answers": [
     {
-      "id": "MCQ-ISC-00073.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00073.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is back up the changes at least every 4 hours. The recovery point objective (RPO) is the most data Panda can afford to lose, measured in time, and nightly backups can lose up to 24 hours.\n\n**Back up the changes at least every 4 hours.** This is the answer. Incremental backups or replication run at least that often keep the possible loss within 4 hours.\n\n**Switch the nightly backup from full to differential.** This changes what is copied, not how often. One backup a night still misses 4 hours.\n\n**Keep a second copy of each backup in the main office.** The copy in another region already protects against losing the site. Another copy does not reduce the gap between backups.\n\n**Test restores monthly rather than once a quarter.** The last test took 6 hours, within the 12-hour recovery time objective. More testing does not reduce the data that could be lost.",
+      "text": "The answer is back up the changes at least every 4 hours. The recovery point objective (RPO) is the most data Panda can afford to lose, measured in time, and a nightly backup can leave up to 24 hours unprotected.\n\n**Back up the changes at least every 4 hours.** This is the answer. With one backup at midnight, a failure late in the day loses nearly a full day of billing data, six times the 4-hour objective. Incremental backups or replication at least every 4 hours close the gap.\n\n**Switch the nightly backup from full to differential.** A differential changes what each backup copies, not how often backups run. Once a night is still once a night, so the 4-hour RPO is still missed.\n\n**Keep a second copy of each backup in the main office.** The encrypted copy in another region already survives a site-level disaster. A second local copy does not change how much data could be lost between backups.\n\n**Test restores monthly rather than once a quarter.** Testing matters, and Panda already does it: the last test restored the system in 6 hours, within the 12-hour recovery time objective. More frequent tests do not shorten the gap between backups.\n\nThe other facts, encryption, off-site storage in another region, and a tested 6-hour restore, show that the rest of the strategy is sound. They are there to see whether the RPO gets checked on its own.",
       "followups": [
         "Would hourly incremental backups be enough here?",
         "Is missing the RPO a design deficiency?",
         "How does the tested restore compare with the RTO?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00073.mcq-concept.v2",
+      "id": "MCQ-ISC-00073.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Judge a backup design against each objective and control separately. Ask whether:\n\n- backups run often enough for the RPO\n- they are stored in a separate location\n- restores are tested\n- backups are encrypted\n- the restore procedure is documented\n- a tested restore finishes within the recovery time objective (RTO)\n\nThe **recovery point objective (RPO)** is the largest acceptable data loss, measured in time. It sets how often data must be copied.\n\nPanda's off-site copies, encryption, and tested 6-hour restore hold up. Its one failure is frequency: nightly backups cannot meet a 4-hour RPO.\n\nSee [Recovery Considerations](/isc/information-systems/availability#recovery-considerations).",
+      "text": "This question tests how to evaluate a backup strategy against its recovery objectives, one question at a time.\n\nThe chapter lists the questions to ask: does the backup frequency meet the RPO, are backups stored in a separate location, are restores tested, are backups encrypted, and is the restore procedure documented. The recovery time objective (RTO) adds one more: can the tested restore finish in time? Checking Panda's design:\n\n| Question | Panda's strategy | Met? |\n|---|---|---|\n| Does the backup frequency meet the 4-hour RPO? | One full backup a night | No |\n| Are backups stored in a separate location? | Cloud storage in another region | Yes |\n| Are restores tested? | A test restore last quarter | Yes |\n| Are backups encrypted? | Yes | Yes |\n| Does the tested restore meet the 12-hour RTO? | 6 hours | Yes |\n\nThe RPO is the largest acceptable data loss, measured in time, so it sets how often data must be backed up or replicated. With a 4-hour RPO, backups must run at least every 4 hours. A nightly backup, however well protected, can lose up to 24 hours of billing data. The chapter's Illini Security example shows the same gap: a strategy not designed to meet its stated objective is a design deficiency, however reliably the backup runs.\n\nEverything else in Panda's design passes, so the one change needed is to back up the changes at least every 4 hours. See [Recovery Considerations](/isc/information-systems/availability#recovery-considerations).",
       "followups": [
         "Why keep at least one backup offline or immutable?",
         "Would replication meet the RPO instead of backups?",
         "Why must the restore procedure be documented?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00073.mcq-explain-choices": 2,
-    "MCQ-ISC-00073.mcq-concept": 2,
+    "MCQ-ISC-00073.mcq-explain-choices": 3,
+    "MCQ-ISC-00073.mcq-concept": 3,
     "MCQ-ISC-00073.mcq-remember": 1
   }
 }

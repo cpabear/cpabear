@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00566.mcq-concept.v2",
+      "id": "MCQ-BAR-00566.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An award with only service conditions may be expensed straight-line over the total service period. But cumulative cost can never be less than the value already vested, because that part is earned.\n\nSo cumulative cost is the **greater** of straight-line cost and the grant-date value of vested tranches. Grizzly's large first tranche, half the award, makes this floor apply at the end of both Year 1 and Year 2. See [Graded Vesting](/bar/technical-accounting-assets-and-revenue/stock-compensation#graded-vesting).",
+      "text": "This question tests straight-line attribution for a graded-vesting award, and the floor that comes with it.\n\nThe idea: when an award vests in pieces, the entity may elect to spread its whole cost evenly over the total service period instead of treating each tranche separately. But it may not recognize less cost than the part of the award that has already vested. A vested RSU is earned outright, so its cost cannot still be waiting in the future.\n\nThe rule: under the straight-line election, which is available only for awards with service conditions alone, cumulative cost at each date is the **greater** of straight-line cumulative cost and the grant-date value of the tranches vested.\n\nGrizzly's total cost is 8,000 × $30 = $240,000. Half vests at the end of Year 1, a quarter at the end of Year 2, and a quarter at the end of Year 3:\n\n| | Year 1 | Year 2 | Year 3 |\n|---|--:|--:|--:|\n| Straight-line cumulative | $80,000 | $160,000 | $240,000 |\n| Value vested, cumulative | 120,000 | 180,000 | 240,000 |\n| Cumulative cost (greater) | 120,000 | 180,000 | 240,000 |\n| Cost for the year | $120,000 | $60,000 | $60,000 |\n\nThe heavy first tranche makes the floor bind in both Years 1 and 2. Year 2 cost is $60,000. See [Graded Vesting](/bar/technical-accounting-assets-and-revenue/stock-compensation#graded-vesting).",
       "followups": [
         "Why must cumulative cost cover the vested tranches?",
         "How would graded attribution spread this award?",
         "Does the floor ever bind when tranches are equal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00566.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00566.mcq-explain-choices": 1,
-    "MCQ-BAR-00566.mcq-concept": 2,
+    "MCQ-BAR-00566.mcq-concept": 3,
     "MCQ-BAR-00566.mcq-steps": 1
   }
 }

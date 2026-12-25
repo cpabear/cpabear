@@ -3,33 +3,33 @@
   "hash": "ec1a1c2dbd85",
   "answers": [
     {
-      "id": "MCQ-AUD-01171.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-01171.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is none, because the fire occurred after the report date. The subsequent discovery steps reach only facts that existed at the report date and might have changed the report.\n\n**None, because the fire occurred after the report date.** This is the answer. The warehouse was standing on December 31, Year 2, and at the March 10, Year 3, report date. The accountant need not watch for later events, and Kodiak reports the $800,000 loss in Year 3.\n\n**Ask management to revise the Year 2 statements for the fire.** Revision applies only to facts that existed at the report date.\n\n**Seek to prevent further use of the review report.** This comes only after a fact calls for revision and management fails to inform users.\n\n**Reissue the report with an emphasis-of-matter paragraph.** An event about three months later does not affect the Year 2 statements or the conclusion on them.",
+      "text": "The answer is none, because the fire occurred after the report date. The subsequent discovery steps reach only facts that existed at the report date and might have changed the report. A fire on June 5, Year 3, is a new event.\n\n**None, because the fire occurred after the report date.** This is the answer. Birch & Burrow dated its report March 10, Year 3, on statements as of December 31, Year 2. The warehouse was still standing on both dates, so the Year 2 statements were not misstated when they were issued, and the review report rests on facts that were true then. The accountant has no duty to keep watching for events after the report date. Kodiak reports the $800,000 loss in its Year 3 statements.\n\n**Ask management to revise the Year 2 statements for the fire.** Revision is considered only for a fact that existed at the report date. Compare inventory destroyed by a flood in late December, Year 2, and discovered after the report: that loss was a fact at the balance sheet date, and the statements missed it. The June fire is not that kind of fact.\n\n**Seek to prevent further use of the review report.** This is the last of the subsequent discovery steps. It comes only after a fact calls for revision and management fails to act to inform users. Neither condition is present here.\n\n**Reissue the report with an emphasis-of-matter paragraph.** Nothing calls for a new report. An event almost three months after the report date does not affect the Year 2 statements or the accountant's conclusion on them.\n\nThe bank's continued use of the Year 2 statements is there to distract. Users' reliance matters under these steps only when a fact that existed at the report date shows the statements were wrong.",
       "followups": [
         "What if the fire had happened on December 28, Year 2?",
         "What happens if management refuses to inform users?",
         "Do these same steps apply to a compilation report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01171.mcq-concept.v3",
+      "id": "MCQ-AUD-01171.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "After dating the review report, the accountant has no duty to keep watching the client. A narrow duty remains: if the accountant learns of facts that **existed at the report date** and might have changed the report, it must act, because users may still rely on wrong statements. The steps are to discuss with management, determine whether revision is needed, consider whether users are informed, and, if management does not act, seek to prevent further use.\n\nNew events do not count. A flood before year-end would count, but a June 5, Year 3, fire came after the March 10 report. See [Subsequent Discovery of Facts](/aud/attestation-and-review-engagements/accounting-and-review-services#subsequent-discovery-of-facts).",
+      "text": "This question tests how far the accountant's duty reaches once the review report is dated. The engagement is over at that point, but a narrow duty survives: if the accountant later learns of facts that **existed at the report date** and might have changed the report, the accountant must act, because users may still be relying on statements that were wrong when the report was issued. The duty does not cover new events, and the accountant has no obligation to keep watching the client after the report date.\n\nWhen the duty applies, AR-C 80 and AR-C 90 call for these steps, in order:\n\n1. Discuss the matter with management (and, if appropriate, those charged with governance).\n2. Determine whether the financial statements need revision.\n3. If they do, consider whether management is taking appropriate action to inform users likely to rely on them.\n4. If management does not act, notify management and those charged with governance that the accountant will seek to prevent further use of the report, and consider legal advice.\n\nEverything turns on when the fact arose:\n\n| Fact learned after the report date | Existed at the report date? | Steps apply? |\n|---|---|---|\n| Inventory destroyed by a flood before year-end | Yes | Yes |\n| Kodiak's warehouse fire on June 5, Year 3 | No | No |\n\nKodiak's fire came almost three months after the March 10, Year 3, report and more than five months after the December 31, Year 2, balance sheet. The Year 2 statements were right when they were issued, and the bank's continued use of them does not make them wrong. Kodiak reports the $800,000 loss in its Year 3 statements, so the accountant has no responsibility for the fire. See [Subsequent Discovery of Facts](/aud/attestation-and-review-engagements/accounting-and-review-services#subsequent-discovery-of-facts).",
       "followups": [
         "Who decides whether the Year 2 statements need revision?",
         "Why does the duty continue after the engagement ends?",
         "How is this different from a misstatement found during the review?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01171.mcq-explain-choices": 3,
-    "MCQ-AUD-01171.mcq-concept": 3,
+    "MCQ-AUD-01171.mcq-explain-choices": 4,
+    "MCQ-AUD-01171.mcq-concept": 4,
     "MCQ-AUD-01171.mcq-remember": 2
   }
 }

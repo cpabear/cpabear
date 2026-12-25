@@ -3,28 +3,28 @@
   "hash": "8e87c1764a75",
   "answers": [
     {
-      "id": "MCQ-TCP-00556.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00556.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $90,000; $5,000. Dana recognizes no loss, the new shares take the $90,000 basis, and §362(e)(2) cuts Polar's basis to the $60,000 value.\n\n**$60,000; $5,000.** Without an election, only Polar's basis is reduced. Dana's stock keeps the full $90,000.\n\n**$60,000; $35,000.** This is the result of the §362(e)(2)(C) election, which lowers stock basis instead and leaves Polar a $90,000 basis. No election was made.\n\n**$90,000; $5,000.** This is the answer. The $30,000 built-in loss survives in Dana's stock. Polar's loss is $60,000 - $55,000 = $5,000.\n\n**$90,000; $35,000.** This would let the same $30,000 loss be deducted twice. Section 362(e)(2) prevents it.",
+      "text": "The answer is $90,000; $5,000. Dana owns 100% of Polar after the transfer, so §351 applies and she recognizes no loss. Her new shares take her $90,000 basis in the equipment. Because the equipment's $90,000 basis exceeds its $60,000 FMV, §362(e)(2) cuts Polar's basis by the $30,000 net built-in loss, to $60,000, so the sale for $55,000 produces a $5,000 loss.\n\n**$60,000; $5,000.** This limits both bases to FMV. Without the election, only the corporation's basis in the property is reduced. Dana's stock keeps the property's full $90,000 basis, so the built-in loss survives once, in her stock.\n\n**$60,000; $35,000.** This is the result of the §362(e)(2)(C) election, which reduces Dana's stock basis to FMV and leaves Polar the full $90,000 carryover basis, so Polar's loss would be $90,000 - $55,000 = $35,000. Dana and Polar did not make it.\n\n**$90,000; $5,000.** This is the answer. The $30,000 built-in loss is preserved in Dana's stock; Polar's loss is only the $5,000 decline after the contribution.\n\n**$90,000; $35,000.** This gives both Dana and Polar the $90,000 basis, so the same $30,000 loss could be deducted twice, once by Polar on the sale and again by Dana on her stock. Section 362(e)(2) prevents that.\n\nHad Dana sold the equipment to an unrelated buyer and contributed the cash, she could have deducted the $30,000 loss herself in 2026.",
       "followups": [
         "When would Dana and Polar want the election?",
         "Why couldn't Dana sell the equipment to Polar instead?",
         "What if the equipment were worth more than its basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00556.mcq-concept.v3",
+      "id": "MCQ-TCP-00556.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Under §351, a contribution by owners with 80% control is tax-free, so a built-in loss is not recognized. Normally that would copy the loss into both the stock basis and the corporation's property basis. §362(e)(2) keeps it in only one:\n\n- The shareholder's stock takes the property's basis.\n- If total basis exceeds total FMV, the corporation's basis is cut by the net built-in loss.\n- By election under §362(e)(2)(C), the stock basis is cut to FMV instead.\n\nDana made no election, so Polar takes FMV and the loss stays in the stock. See [Contributing Property](/tcp/entity-tax-planning/tax-planning-for-c-corporations#contributing-property).",
+      "text": "This question tests how §351 and §362(e)(2) treat a contribution of property worth less than its basis.\n\nIn plain English, contributing property to a controlled corporation is tax-free, so a built-in loss is not recognized. The basis rules would normally copy that loss into two places: the shareholder's new stock and the corporation's basis in the property. Section 362(e)(2) keeps the loss in only one place.\n\nThe rules:\n\n- A contribution is tax-free under §351 if the contributors have 80% control immediately afterward. Dana owns 100%, so she meets the test alone.\n- The shareholder's new stock takes her basis in the property.\n- If the property's total basis exceeds its total FMV, §362(e)(2) reduces the corporation's basis by the net built-in loss.\n- By an election under §362(e)(2)(C), the shareholder's stock basis is reduced to the property's FMV instead.\n\n| | No election (this question) | With the election |\n|---|---:|---:|\n| Dana's basis in 20 new shares | $90,000 | $60,000 |\n| Polar's basis in the equipment | 60,000 | 90,000 |\n| Polar's loss on the sale for $55,000 | 5,000 | 35,000 |\n\nWithout the election, the answer is $90,000; $5,000. The election suits a shareholder who expects to keep the stock and a corporation that expects to sell or depreciate the property. See [Contributing Property](/tcp/entity-tax-planning/tax-planning-for-c-corporations#contributing-property).",
       "followups": [
         "How can Dana deduct the $30,000 loss now?",
         "Does §362(e)(2) apply to appreciated property?",
         "What if Dana later sells the 20 new shares for $60,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00556.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00556.mcq-explain-choices": 3,
-    "MCQ-TCP-00556.mcq-concept": 3,
+    "MCQ-TCP-00556.mcq-explain-choices": 4,
+    "MCQ-TCP-00556.mcq-concept": 4,
     "MCQ-TCP-00556.mcq-steps": 2
   }
 }

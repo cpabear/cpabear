@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00737.mcq-concept.v3",
+      "id": "MCQ-TCP-00737.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "For an individual, the depreciation-related gain on a building, **unrecaptured §1250 gain**, is taxed at up to 25%. It starts as the lesser of the building's gain or depreciation. It cannot exceed the net §1231 gain, and any lookback recapture comes out of it first.\n\nAvery's layer is $120,000. The net §1231 gain, $200,000 - $30,000 = $170,000, is larger, so it does not limit the layer. The 2023 loss of $25,000 then comes out as ordinary income, leaving $120,000 - $25,000 = $95,000. See [Character: Apply the Rules in Order](/tcp/property-transactions/how-to-review-asset-disposition-schedules#character-apply-the-rules-in-order).",
+      "text": "This question tests how the rate layers for an individual's §1231 gain are built, in order.\n\nPart of the gain on a building reflects depreciation the owner already deducted. For an individual, that part, unrecaptured §1250 gain, is taxed at up to 25% rather than 0%, 15%, or 20%. It starts as the lesser of the building's gain or its depreciation, and two limits follow, in this order: it cannot exceed the net §1231 gain, and it is reduced first by any lookback recapture.\n\n| Avery | Amount |\n|---|---:|\n| Building gain (no §1250 recapture with straight-line) | $200,000 |\n| Unrecaptured §1250 gain: lesser of gain or $120,000 of depreciation | 120,000 |\n| Net §1231 gain: $200,000 - $30,000 land loss | 170,000 |\n| Lookback: 2023 net §1231 loss, ordinary income | (25,000) |\n| Long-term capital gain | 145,000 |\n| Taxed at up to 25%: $120,000 (within $170,000) - $25,000 | 95,000 |\n| Taxed at 0%, 15%, or 20% | 50,000 |\n\nThe land loss does not reduce the 25% layer, because the $170,000 net gain is still more than the $120,000 layer. The lookback's $25,000, though, comes out of the 25% layer first.\n\nThat leaves $95,000 at up to 25%. See [Character: Apply the Rules in Order](/tcp/property-transactions/how-to-review-asset-disposition-schedules#character-apply-the-rules-in-order).",
       "followups": [
         "Where is unrecaptured §1250 gain entered on Schedule D?",
         "Would a C corporation have a 25% layer here?",
         "How far back does the lookback reach?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00737.mcq-steps.v3",
+      "id": "MCQ-TCP-00737.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Check recapture.** Straight-line depreciation means none.\n2. **Find the depreciation layer.** The lesser of $200,000 gain or $120,000 depreciation: $120,000.\n3. **Net §1231.** $200,000 - $30,000 = $170,000, which does not limit the layer.\n4. **Apply the lookback.** The 2023 loss makes $25,000 ordinary.\n5. **Take it from the 25% layer.** $120,000 - $25,000 = **$95,000**.",
+      "text": "1. **Check for §1250 recapture.** The building was depreciated straight-line, so there is none, and the whole $200,000 gain is §1231 gain.\n2. **Find the potential unrecaptured §1250 gain.** Lesser of the $200,000 gain or the $120,000 of depreciation: $120,000.\n3. **Net the §1231 items.** $200,000 - $30,000 land loss = $170,000 net §1231 gain.\n4. **Apply the first limit.** Unrecaptured §1250 gain cannot exceed the net §1231 gain. $120,000 is below $170,000, so it stays $120,000.\n5. **Apply the lookback.** The 2023 net §1231 loss of $25,000 is within the five prior years and not yet recaptured, so $25,000 of the gain is ordinary income.\n6. **Take the lookback out of the 25% layer first.** $120,000 - $25,000 = $95,000.\n7. **Check the rest.** Long-term capital gain is $170,000 - $25,000 = $145,000: $95,000 at up to 25% and $50,000 at 0%, 15%, or 20%.\n\nAnswer: $95,000.\n\nOrder matters: the depreciation layer, then the net §1231 limit, then the lookback. Taking them in another order produces the wrong choices.",
       "followups": [
         "What if the building had been sold at a $100,000 gain?",
         "Is the $25,000 lookback amount taxed at ordinary rates?",
         "Which Form 4797 line shows the lookback amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00737.mcq-explain-choices": 2,
-    "MCQ-TCP-00737.mcq-concept": 3,
-    "MCQ-TCP-00737.mcq-steps": 3
+    "MCQ-TCP-00737.mcq-concept": 4,
+    "MCQ-TCP-00737.mcq-steps": 4
   }
 }

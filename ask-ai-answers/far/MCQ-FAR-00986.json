@@ -3,33 +3,33 @@
   "hash": "8be9d9f3dbb1",
   "answers": [
     {
-      "id": "MCQ-FAR-00986.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00986.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Gain of $15,000.\" Roll accumulated depreciation forward to find the amount removed: $960,000 + $180,000 - $990,000 = $150,000. Book value is $200,000 - $150,000 = $50,000.\n\n**Loss of $135,000.** This compares the $65,000 with original cost and ignores accumulated depreciation.\n\n**Loss of $105,000.** This uses the $30,000 net change as the amount removed, for a $170,000 book value. It forgets the $180,000 of new depreciation.\n\n**Gain of $15,000.** This is the answer: $65,000 - $50,000.\n\n**Gain of $45,000.** This treats the $180,000 of depreciation expense, which covers all assets, as the amount on the equipment sold.",
+      "text": "The answer is \"Gain of $15,000.\" The accumulated depreciation removed on the sale is found by rolling the account forward: $960,000 + $180,000 - $990,000 = $150,000. The equipment's book value was $200,000 - $150,000 = $50,000, and $65,000 of proceeds gives a $15,000 gain.\n\n**Loss of $135,000.** This compares the $65,000 of proceeds with the equipment's original cost of $200,000 and ignores its accumulated depreciation. A gain or loss is measured against book value, cost less accumulated depreciation.\n\n**Loss of $105,000.** This treats the $30,000 net change in accumulated depreciation ($990,000 - $960,000) as the amount removed on the sale, for a book value of $170,000. But the account also rose by the year's $180,000 of depreciation, so the amount removed was $150,000.\n\n**Gain of $15,000.** This is the answer. Beginning accumulated depreciation of $960,000, plus $180,000 of depreciation, less the amount removed, equals the ending $990,000, so $150,000 was removed. Book value is $50,000, proceeds $65,000, and the gain $15,000:\n\n```journal\nDr. Cash[a] 65,000\nDr. Accumulated depreciation[ca] 150,000\nCr. Equipment[a] 200,000\nCr. Gain on sale of equipment[g] 15,000\n```\n\n**Gain of $45,000.** This treats the year's $180,000 of depreciation as the accumulated depreciation on the equipment sold, for a book value of $20,000. Depreciation expense covers all of Polar's assets for one year; the amount on the equipment sold comes from the roll-forward.",
       "followups": [
         "How is the $15,000 gain shown in the cash flow statement?",
         "What if Polar had sold two assets this year?",
         "Where does the gain go on Polar's income statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00986.mcq-concept.v2",
+      "id": "MCQ-FAR-00986.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Accumulated depreciation grows with depreciation expense and shrinks when an asset is sold. When a question omits the amount on a sold asset, solve for it from the balances:\n\n| Accumulated depreciation | Amount |\n|---|---:|\n| January 1, Year 2 | $960,000 |\n| Plus depreciation expense | 180,000 |\n| Less removed on the sale | (150,000) |\n| December 31, Year 2 | $990,000 |\n\nThen book value is cost less that amount, $50,000, and proceeds above it are a gain. See [How the Statements Tie Together](/far/financial-statement-presentation/sample-financial-statements#how-the-statements-tie-together).",
+      "text": "This question tests the roll-forward of accumulated depreciation, one of the ties that run through a set of statements. When a question does not give the accumulated depreciation on an asset that was sold, you can find it from the account's beginning and ending balances and the year's depreciation.\n\nAccumulated depreciation is a contra-asset. It grows with each year's depreciation expense and shrinks when an asset is sold or retired, because the asset's accumulated depreciation is removed along with its cost:\n\n| Accumulated depreciation | Amount |\n|---|---:|\n| January 1, Year 2 | $960,000 |\n| Plus depreciation expense | 180,000 |\n| Less removed on the sale | (150,000) |\n| December 31, Year 2 | $990,000 |\n\nThe removed amount is the plug: $960,000 + $180,000 - $990,000 = $150,000. With it, the sale works the usual way. Book value is cost less accumulated depreciation, $200,000 - $150,000 = $50,000, and the $65,000 of proceeds exceeds it by $15,000, so Polar reports a gain of $15,000.\n\nThe figures match Bear Co.'s own Year 2 roll-forward in the chapter, where the same $150,000 is removed and the $15,000 gain appears in operating income and is subtracted in operating activities. See [How the Statements Tie Together](/far/financial-statement-presentation/sample-financial-statements#how-the-statements-tie-together).",
       "followups": [
         "How would the equipment account roll forward here?",
         "Why is the gain subtracted in operating activities?",
         "What if ending accumulated depreciation were $1,010,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00986.mcq-explain-choices": 2,
-    "MCQ-FAR-00986.mcq-concept": 2,
+    "MCQ-FAR-00986.mcq-explain-choices": 3,
+    "MCQ-FAR-00986.mcq-concept": 3,
     "MCQ-FAR-00986.mcq-remember": 1
   }
 }

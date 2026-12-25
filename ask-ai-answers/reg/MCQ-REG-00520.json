@@ -3,33 +3,33 @@
   "hash": "6d7b8b7a5903",
   "answers": [
     {
-      "id": "MCQ-REG-00520.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00520.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is passive, because it comes from a rental activity. A rental activity is passive however much the owner participates, unless the owner is a real estate professional, and Ned is not.\n\n**Passive, because it comes from a rental activity.** This is the answer. The loss keeps its rental character when it passes through on the K-1.\n\n**Nonpassive, because Ned works more than 500 hours in it.** The 500-hour test shows material participation, which makes a business nonpassive. It does not work for a rental.\n\n**Nonpassive, because Ned owns at least 10% of the LLC.** Ownership is not participation. The 10% level matters only for a special allowance that lets some passive rental losses be deducted.\n\n**Portfolio income, because it is reported on a K-1.** Portfolio income is interest, dividends, and similar investment income. A K-1 does not change an item's character, and this is a rental loss.",
+      "text": "The answer is passive, because it comes from a rental activity. Rental activities are passive regardless of how much the owner participates, unless the owner is a real estate professional, and the question says Ned is not.\n\n**Passive, because it comes from a rental activity.** This is the answer. The K-1 loss keeps its character as a rental item when it passes through, and a rental loss is passive for anyone who is not a real estate professional. Ned's 600 hours do not change that.\n\n**Nonpassive, because Ned works more than 500 hours in it.** Working more than 500 hours is a test of material participation, and material participation is what makes a business nonpassive. Rental activities are the exception: they are passive even with material participation. That is why 600 hours would settle the question for a business but not here.\n\n**Nonpassive, because Ned owns at least 10% of the LLC.** Ownership is not participation, and a rental activity is passive whatever the owner's share. Owning at least 10% matters only for a special allowance that lets some rental losses be deducted despite being passive. It does not change the classification.\n\n**Portfolio income, because it is reported on a K-1.** Portfolio income is interest, dividends, and similar investment income. Coming through a K-1 does not make an item portfolio income; each item keeps its own character, and this one is a rental loss.\n\nThe question settles that Ned is not a real estate professional; his 2,000 hours as an engineer, far more than his rental hours, are why. Whether any of the $15,000 can be deducted in 2026 is a separate question, answered by the passive activity rules.",
       "followups": [
         "Would the loss be passive if the LLC ran a restaurant?",
         "What if Ned were a real estate professional?",
         "What happens to a suspended passive loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00520.mcq-concept.v2",
+      "id": "MCQ-REG-00520.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each K-1 item keeps its character when it passes through, and the owner classifies it as passive or nonpassive on the owner's own return.\n\n- **A business** is passive if the owner does not materially participate. Working more than 500 hours a year shows material participation.\n- **A rental activity** is passive regardless of participation, unless the owner is a real estate professional.\n\nNed's 600 hours would make a business nonpassive, but not a rental. As a full-time engineer, he is not a real estate professional, so the loss is passive. See [Passive Activity Considerations](/reg/taxation-of-individuals/pass-through-entity-reporting#passive-activity-considerations).",
+      "text": "This question tests how a pass-through item is classified as passive or nonpassive. Every K-1 item is classified on the owner's return under §469, and the item keeps its character when it passes through: a rental loss from a partnership is still a rental loss to the partner.\n\nTwo rules decide the label, and they work differently:\n\n| Kind of activity | Passive when |\n|---|---|\n| A business | The owner does not materially participate |\n| A rental activity | Always, regardless of participation, unless the owner is a real estate professional |\n\nFor a business, participation is the test, and 500 hours a year would show material participation. For a rental activity, participation does not matter, except for a real estate professional.\n\nNed's LLC rents out an apartment building, so the rental rule applies. His 600 hours of screening tenants and arranging repairs would make a business nonpassive, but they cannot make a rental nonpassive. He works 2,000 hours a year as an engineer, so he is not a real estate professional. His $15,000 K-1 loss is passive.\n\nClassification is only the first step. Passive losses can offset only passive income, and whether Ned can use any of the loss in 2026 depends on the passive activity rules, including a special allowance for some rental losses. See [Passive Activity Considerations](/reg/taxation-of-individuals/pass-through-entity-reporting#passive-activity-considerations).",
       "followups": [
         "Is rental income from a K-1 passive too?",
         "Where does Ned report the K-1 rental loss?",
         "Could the loss offset passive income from another K-1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00520.mcq-explain-choices": 2,
-    "MCQ-REG-00520.mcq-concept": 2,
+    "MCQ-REG-00520.mcq-explain-choices": 3,
+    "MCQ-REG-00520.mcq-concept": 3,
     "MCQ-REG-00520.mcq-remember": 1
   }
 }

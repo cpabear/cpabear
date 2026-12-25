@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01339.mcq-concept.v2",
+      "id": "MCQ-BAR-01339.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A moving average smooths out monthly ups and downs. Each new month, the newest result comes in and the oldest drops out.\n\nA three-month moving average forecasts the next period as the sum of the three latest actual results divided by 3. Each counts equally, so the forecast lags behind a strong trend. Exponential smoothing helps by giving the latest result more weight.\n\nKodiak's sales rose every month, so its $240,000 forecast trails May's $275,000.\n\nSee [Forecasting Techniques](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#forecasting-techniques).",
+      "text": "The question tests the moving average, one of the forecasting techniques the chapter describes.\n\nThe idea: monthly results bounce around. Averaging the latest few months smooths out the bounces, so the forecast reflects the underlying level rather than last month's noise. Each new month, the oldest month drops out and the newest one comes in, so the average moves along with the data.\n\nThe rule for a three-period moving average: the forecast for the next period is the sum of the three most recent actual results divided by 3. Each period counts equally. That equal weighting is both the strength and the weakness of the method: it smooths well, but it lags behind a strong trend, because older months pull the average back toward where sales used to be. Exponential smoothing addresses that by giving the most recent result more weight through the smoothing constant.\n\nApplied to Kodiak: the three most recent months are March ($210,000), April ($235,000), and May ($275,000). Their average, $720,000 ÷ 3, is $240,000, the forecast for June. January and February are no longer in the window. Because Kodiak's sales have climbed every month, the forecast trails May's actual sales by $35,000, which is the lag the chapter warns about.\n\nSee [Forecasting Techniques](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#forecasting-techniques).",
       "followups": [
         "How does the smoothing constant change an exponential smoothing forecast?",
         "What does regression add that a moving average lacks?",
         "How would Kodiak measure which method is more accurate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01339.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01339.mcq-explain-choices": 1,
-    "MCQ-BAR-01339.mcq-concept": 2,
+    "MCQ-BAR-01339.mcq-concept": 3,
     "MCQ-BAR-01339.mcq-steps": 1
   }
 }

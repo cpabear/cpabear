@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00804.mcq-concept.v2",
+      "id": "MCQ-TCP-00804.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "§1274 stops a seller from raising the price and dropping the interest to turn interest into capital gain. It values the note at the present value of its payments at the AFR.\n\nIf that is below the stated principal, the difference is original issue discount (OID): interest to the seller, deducted by the buyer as it accrues. The amount realized and basis drop to the present value. §1274 applies since the price exceeds $250,000.\n\nA 3-year note takes the short-term AFR (terms of 3 years or less): $400,000 × 0.888996 = $355,598. Less the $150,000 basis, Morgan realizes $205,598. See [Seller-Financed Sales and Original Issue Discount (IRC §1274)](/tcp/property-transactions/related-party-transactions#seller-financed-sales-and-original-issue-discount-irc-1274).",
+      "text": "This question tests §1274, which recasts part of the price in a seller-financed sale as interest when the note's interest rate is too low.\n\nIn plain English, a seller who finances a sale could raise the price and drop the interest, turning ordinary interest income into capital gain. Section 1274 undoes that by valuing the note at what it is really worth: the present value of its payments, discounted at the AFR.\n\nThe steps:\n\n1. Compute the present value of all payments on the note at the AFR for its term.\n2. If the present value is less than the stated principal, the difference is original issue discount, which the seller reports as interest income and the buyer deducts as it accrues.\n3. The selling price, and so the seller's amount realized and the buyer's basis, is reduced to the present value.\n\n| Item | Amount |\n|---|---:|\n| Stated price | $400,000 |\n| Less: OID | (44,402) |\n| Amount realized, $400,000 × 0.888996 | $355,598 |\n| Morgan's basis | (150,000) |\n| Gain realized | $205,598 |\n\nThe note runs from January 1, 2027, to December 31, 2029, 3 years, so it takes the short-term AFR, which covers terms of 3 years or less. The price is over $250,000, so §1274 rather than §483 applies.\n\nSo Morgan realizes $205,598. See [Seller-Financed Sales and Original Issue Discount (IRC §1274)](/tcp/property-transactions/related-party-transactions#seller-financed-sales-and-original-issue-discount-irc-1274).",
       "followups": [
         "What if the price had been $240,000?",
         "Is Morgan's gain capital gain or ordinary income?",
         "Which AFR applies to a 10-year note?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00804.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00804.mcq-explain-choices": 1,
-    "MCQ-TCP-00804.mcq-concept": 2,
+    "MCQ-TCP-00804.mcq-concept": 3,
     "MCQ-TCP-00804.mcq-steps": 1
   }
 }

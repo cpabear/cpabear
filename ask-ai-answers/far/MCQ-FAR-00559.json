@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00559.mcq-concept.v2",
+      "id": "MCQ-FAR-00559.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Both lease types start with the same ROU asset and liability. They differ afterward:\n\n| | Operating lease | Finance lease |\n|---|---|---|\n| Expense | Single straight-line lease cost | Interest plus amortization, front-loaded |\n| Cash flows | Whole payment in operating | Interest in operating, principal in financing |\n| Total expense over the life | Equals total payments | Equals total payments |\n\nSo in Year 1 an operating lease shows less expense than a finance lease, but more of its cash leaves through operating activities. See [Comparison: Operating vs. Finance Lease](/far/special-topics-and-transactions/lease-accounting#comparison-operating-vs-finance-lease).",
+      "text": "This question tests how lease classification changes the financial statements. Both an operating lease and a finance lease put the same ROU asset and lease liability on the balance sheet at commencement. Classification changes the income statement and the statement of cash flows.\n\n| | Operating lease | Finance lease |\n|---|---|---|\n| Expense | Single straight-line lease cost | Interest plus amortization, front-loaded |\n| Cash flows | Whole payment in operating | Interest in operating, principal in financing |\n| Total expense over the life | Equals total payments | Equals total payments |\n\nAn example with round numbers shows the gap. Say Bear Co. leases equipment for five years at $24,000 a year, paid at year-end, at 6%, so the liability and ROU asset start at $101,097.\n\n| Year 1 | Operating lease | Finance lease |\n|---|--:|--:|\n| Expense | $24,000 | $6,066 interest + $20,219 amortization = $26,285 |\n| Operating cash outflow | $24,000 | $6,066 |\n\nSo, compared with a finance lease, the operating lease gives lower Year 1 expense and higher Year 1 operating cash outflows: \"Lower; higher.\" In the later years the finance lease's interest falls and its expense drops below the payment, so the totals match over the five years. See [Comparison: Operating vs. Finance Lease](/far/special-topics-and-transactions/lease-accounting#comparison-operating-vs-finance-lease).",
       "followups": [
         "Does classification change the ROU asset at commencement?",
         "What makes a lease a finance lease in the first place?",
         "How are ROU assets obtained shown as noncash activity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00559.mcq-explain-choices": 1,
-    "MCQ-FAR-00559.mcq-concept": 2,
+    "MCQ-FAR-00559.mcq-concept": 3,
     "MCQ-FAR-00559.mcq-remember": 1
   }
 }

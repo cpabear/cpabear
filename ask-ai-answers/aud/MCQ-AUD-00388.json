@@ -3,33 +3,33 @@
   "hash": "abb1a9062519",
   "answers": [
     {
-      "id": "MCQ-AUD-00388.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00388.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the monthly reconciliation of vendor statements to the payables subledger. A detective control finds an error after the transaction is recorded.\n\n**The ERP rejects an invoice number already entered for the same vendor.** This edit check stops a duplicate invoice before it is recorded, so it is preventive.\n\n**The budget holder approves each requisition before a purchase order is issued.** This approval stops an unauthorized purchase before it happens, so it is preventive.\n\n**ERP roles let only the vendor master team add new vendors to the system.** This access restriction keeps unauthorized vendors from being set up, so it is preventive.\n\n**Accounting reconciles vendor statements to the payables subledger monthly.** This is the answer. It compares recorded balances with the vendor's independent record. An unrecorded invoice or a misposted payment shows up as a difference that can then be corrected.",
+      "text": "The answer is the monthly reconciliation of vendor statements to the payables subledger. It is the only one of the four that works after a transaction has been recorded, which is what makes a control detective.\n\n**The ERP rejects an invoice number already entered for the same vendor.** This is a verification, an edit check. It stops a duplicate invoice before it is recorded, so it is preventive.\n\n**The budget holder approves each requisition before a purchase order is issued.** This is an authorization. No purchase order goes out until the approval is given, so an unauthorized purchase is stopped before it happens: preventive.\n\n**ERP roles let only the vendor master team add new vendors to the system.** This is a logical access control. It keeps a fictitious vendor from being set up in the first place, so it is preventive too.\n\n**Accounting reconciles vendor statements to the payables subledger monthly.** This is the answer. A reconciliation compares recorded balances with an independent source after the fact. If an invoice was never recorded, or a payment was posted to the wrong vendor, the vendor's statement and the subledger would disagree, and accounting would find the error in time to correct it. That is what a detective control does.\n\nA sound process has both kinds: preventive controls to stop most errors, and detective controls to catch the ones that get through.",
       "followups": [
         "Can an automated control be detective?",
         "Why does a sound process need both kinds?",
         "Is segregation of duties preventive or detective?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00388.mcq-concept.v2",
+      "id": "MCQ-AUD-00388.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **preventive** control stops an error before it is recorded. A **detective** control finds it afterward, in time to correct it. The test is when the control acts, not whether it is automated or manual.\n\nApprovals, edit checks, access restrictions, and segregation of duties are usually preventive. Reconciliations are usually detective, because they compare balances already recorded with another source and follow up on differences.\n\nAt Grizzly, only the vendor statement reconciliation works after the fact.\n\nSee [Automated and Manual Controls in the Flow](/aud/internal-control/controls-in-business-processes#automated-and-manual-controls-in-the-flow).",
+      "text": "This question tests the difference between preventive and detective controls. Preventive controls stop an error before it is recorded. Detective controls find an error afterward, in time to correct it. What decides it is when the control acts relative to recording, not whether it is automated or manual.\n\nThe chapter's examples from Grizzly's purchasing process show the usual pattern:\n\n| Control type | Example at Grizzly | Usually |\n|---|---|---|\n| Authorization and approval | The budget holder approves the requisition before a purchase order is issued | Preventive |\n| Verification | The three-way match; edit checks that reject unknown vendors and duplicate invoice numbers | Preventive |\n| Reconciliation | Payables subledger to the general ledger; vendor statements to the subledger | Detective |\n| Physical or logical | A locked receiving area; only the vendor master team adds vendors | Preventive |\n| Segregation of duties | Buyers cannot receive goods or add vendors | Preventive |\n\nReconciliations stand out because they work on balances that are already recorded. They compare the entity's records with another source and investigate the differences.\n\nApplied here, the duplicate-invoice check, the requisition approval, and the restriction on adding vendors all act before a transaction reaches the books. The monthly reconciliation of vendor statements to the payables subledger acts after: it would reveal an invoice that was never recorded or a payment posted to the wrong vendor. So the reconciliation is the detective control. See [Automated and Manual Controls in the Flow](/aud/internal-control/controls-in-business-processes#automated-and-manual-controls-in-the-flow).",
       "followups": [
         "Is the three-way match preventive or detective?",
         "Can a manual control be preventive?",
         "Which payroll control is detective?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00388.mcq-explain-choices": 2,
-    "MCQ-AUD-00388.mcq-concept": 2,
+    "MCQ-AUD-00388.mcq-explain-choices": 3,
+    "MCQ-AUD-00388.mcq-concept": 3,
     "MCQ-AUD-00388.mcq-remember": 1
   }
 }

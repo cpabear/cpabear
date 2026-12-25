@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01185.mcq-concept.v2",
+      "id": "MCQ-BAR-01185.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Income tax falls on exchanges such as wages, so it is **derived tax revenue**. On the accrual basis, a government records it when the income is earned, net of expected refunds. When cash arrives does not matter.\n\nSo December, Year 1, withholding belongs to Year 1. The amounts paid in January and April, Year 3, belong to Year 2.\n\nThe general fund adds an availability test. With 60 days, the April payments would be deferred, giving $6,100,000.\n\nSee [Income Taxes](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#income-taxes).",
+      "text": "This question tests how the derived tax revenue rule applies to an income tax.\n\nAn income tax falls on exchanges between other parties, an employer paying wages or a business earning profits, so it is a **derived tax revenue**. The underlying exchange is the earning of the income. On the accrual basis, the government recognizes revenue in the period taxpayers earn the income, net of the refunds it expects to pay on that income. When the cash arrives does not matter. Withholding that exceeds the tax due is not revenue, because the government expects to refund it.\n\n| Item | Income earned in | Year 2 government-wide |\n|---|---|--:|\n| Withheld from Year 2 wages, remitted in Year 2 | Year 2 | $6,000,000 |\n| Withheld from December, Year 2, wages, remitted January, Year 3 | Year 2 | 500,000 |\n| Balances paid with returns in April, Year 3 | Year 2 | 700,000 |\n| Expected refunds of Year 2 overwithholding | Year 2 | (400,000) |\n| Withheld from December, Year 1, wages, remitted January, Year 2 | Year 1 | 0 |\n| Income tax revenue | | $6,800,000 |\n\nThe general fund adds the availability test. With a 60-day period, the April payments are a deferred inflow of resources at year-end, so fund revenue would be $6,800,000 - $700,000 = $6,100,000. See [Income Taxes](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#income-taxes).",
       "followups": [
         "Was the $450,000 a receivable at the end of Year 1?",
         "What if the expected refunds were $600,000?",
         "Does the general fund also net the expected refunds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01185.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01185.mcq-explain-choices": 1,
-    "MCQ-BAR-01185.mcq-concept": 2,
+    "MCQ-BAR-01185.mcq-concept": 3,
     "MCQ-BAR-01185.mcq-steps": 1
   }
 }

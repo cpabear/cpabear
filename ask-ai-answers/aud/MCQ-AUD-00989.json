@@ -3,33 +3,33 @@
   "hash": "4be6b86257cc",
   "answers": [
     {
-      "id": "MCQ-AUD-00989.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00989.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the schedule covers the year ended June 30, Year 1, not the calendar year. An \"in relation to\" opinion requires the schedule to cover the same period as the audited statements.\n\n**The auditor expressed a qualified opinion on the financial statements.** Only an adverse opinion or a disclaimer rules out an \"in relation to\" opinion. A qualification carries into the schedule opinion if the matter affects the schedule.\n\n**GAAP does not require Panda to present the schedule.** That is what makes it supplementary information. It is no barrier.\n\n**The schedule covers the year ended June 30, Year 1, not the calendar year.** This is the answer. Deriving it from the general ledger is not enough; the period must match too.\n\n**The schedule will be issued separately, with the audited statements readily available.** The information must accompany the audited statements or they must be readily available, so Panda meets this.",
+      "text": "The answer is the schedule covers the year ended June 30, Year 1, not the calendar year. An \"in relation to\" opinion requires supplementary information that covers the same period as the audited financial statements, and Panda's statements are for the year ended December 31, Year 1.\n\n**The auditor expressed a qualified opinion on the financial statements.** Of the possible opinions on the statements, only an adverse opinion or a disclaimer rules out an \"in relation to\" opinion. A qualification is carried into the opinion on the schedule if the qualified matter affects it, but it does not prevent the opinion.\n\n**GAAP does not require Panda to present the schedule.** Not being required by the framework is what makes the schedule supplementary information rather than RSI. It is no barrier to reporting on it.\n\n**The schedule covers the year ended June 30, Year 1, not the calendar year.** This is the answer. A schedule for a different fiscal year cannot be fairly stated in relation to statements for the year ended December 31. Being derived from the general ledger is not enough; the period must match too.\n\n**The schedule will be issued separately, with the audited statements readily available.** The information must accompany the audited statements, or the audited statements must be readily available. Panda meets the second condition, so this fact does not prevent the opinion.",
       "followups": [
         "What if the auditor had issued an adverse opinion instead?",
         "How does a qualification carry into the schedule's opinion?",
         "What makes audited statements readily available?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00989.mcq-concept.v2",
+      "id": "MCQ-AUD-00989.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The \"in relation to\" opinion borrows its support from the audit. So it works only when the information comes from the same records and period, on a sound audit base.\n\nUnder AU-C 725, the auditor can give it only if:\n\n- the information is derived from, and relates directly to, the records used to prepare the statements, and covers the **same period**;\n- the auditor audited the statements and did not give an **adverse opinion or disclaimer**; and\n- the information accompanies the audited statements, or they are **readily available**.\n\nPanda's June 30 schedule fails the period condition.\n\nSee [Supplementary Information in Relation to the Financial Statements as a Whole](/aud/completing-the-audit-and-reporting/supplementary-information#supplementary-information-in-relation-to-the-financial-statements-as-a-whole).",
+      "text": "This question tests the conditions for reporting on supplementary information in relation to the financial statements as a whole. The idea: the \"in relation to\" opinion borrows its support from the audit of the financial statements. It works only when the information comes from the same records and the same period, and when the audit gives a sound base.\n\nUnder AU-C 725, the auditor can give the opinion only if:\n\n- the information is derived from, and relates directly to, the records used to prepare the financial statements, and **covers the same period**;\n- the auditor **audited** the financial statements and did not issue an **adverse opinion or a disclaimer** on them; and\n- the information **accompanies** the audited statements, or the audited statements are **readily available**.\n\nTesting Panda's facts against the list:\n\n| Fact | Effect |\n|---|---|\n| Qualified opinion on the statements | No barrier: only an adverse opinion or a disclaimer rules it out |\n| GAAP does not require the schedule | No barrier: that is what makes it supplementary information |\n| Schedule for the year ended June 30, Year 1 | Fails: the statements are for the year ended December 31, Year 1 |\n| Issued separately, statements readily available | No barrier |\n\nThe schedule is derived from Panda's general ledger, but it covers a different year, so the auditor cannot give the opinion. See [Supplementary Information in Relation to the Financial Statements as a Whole](/aud/completing-the-audit-and-reporting/supplementary-information#supplementary-information-in-relation-to-the-financial-statements-as-a-whole).",
       "followups": [
         "What procedures does the auditor perform on the schedule?",
         "Could a firm that did not audit Panda report on it?",
         "Where in the report does the \"in relation to\" opinion appear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00989.mcq-explain-choices": 2,
-    "MCQ-AUD-00989.mcq-concept": 2,
+    "MCQ-AUD-00989.mcq-explain-choices": 3,
+    "MCQ-AUD-00989.mcq-concept": 3,
     "MCQ-AUD-00989.mcq-remember": 1
   }
 }

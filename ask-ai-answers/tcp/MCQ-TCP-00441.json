@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00441.mcq-concept.v2",
+      "id": "MCQ-TCP-00441.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A trust has a grantor who funds it, a trustee who manages it, and beneficiaries. An **income beneficiary** receives current income. A **remainderman** receives the principal (corpus) when the trust ends.\n\nTheir interests can conflict, because what goes to corpus does not go to the income beneficiary. Here the gain added to principal helps Pat, not Dana.\n\nPat takes the property only at Dana's death, so Pat is a remainderman. See [The Parties and the Corpus](/tcp/entity-tax-compliance/trusts#the-parties-and-the-corpus).",
+      "text": "This question tests the roles of the parties to a trust. A trust has a grantor who creates and funds it, a trustee who manages it, and beneficiaries who benefit from it. The beneficiaries split further by what they receive and when.\n\n| Role | Who it is here | What they do or receive |\n|---|---|---|\n| Grantor | Alex | Created the trust and funded it with stock |\n| Trustee | First Polar Bank | Manages the stock and makes the distributions |\n| Income beneficiary | Dana | Receives the current income for her life |\n| Remainderman | Pat | Receives the corpus when the trust ends |\n\nThe corpus is the trust's principal: the property transferred to it, plus items such as capital gains that the instrument or state law adds to principal. Income beneficiaries and remaindermen have interests that can conflict, because a dollar labeled income goes to one and a dollar labeled corpus goes to the other. Here the instrument adds the $30,000 gain to principal, so it grows what Pat will someday receive and does nothing for Dana.\n\nPat receives nothing until Dana dies and then takes the trust property, so she is a remainderman. See [The Parties and the Corpus](/tcp/entity-tax-compliance/trusts#the-parties-and-the-corpus).",
       "followups": [
         "How are trustee fees split between income and corpus?",
         "Would Alex be taxed on the trust's income?",
         "What happens to the trust when Dana dies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00441.mcq-explain-choices": 1,
-    "MCQ-TCP-00441.mcq-concept": 2,
+    "MCQ-TCP-00441.mcq-concept": 3,
     "MCQ-TCP-00441.mcq-remember": 1
   }
 }

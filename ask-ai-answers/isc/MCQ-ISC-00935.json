@@ -3,16 +3,16 @@
   "hash": "d1d724d9ea03",
   "answers": [
     {
-      "id": "MCQ-ISC-00935.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00935.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 4; $0. `COUNT(Amount)` and `MIN` ignore NULLs, the unpriced orders, but a zero is a real amount.\n\n**3; $650.** This treats order 304's zero as if it were missing. A no-charge order has a known amount, so it counts.\n\n**4; $0.** This is the answer. Orders 301, 303, 304, and 305 have amounts, and the smallest is $0.\n\n**6; $0.** This counts every row, as `COUNT(*)` does, including the two unpriced orders.\n\n**6; NULL.** `COUNT(Amount)` and `MIN` skip NULLs, so they neither count nor rank them.",
+      "text": "The answer is 4; $0. Every aggregate function except `COUNT(*)` ignores NULLs, but a zero is a known value, so it is counted and can be the minimum.\n\n**3; $650.** This treats order 304's zero as if it were missing, leaving three amounts with $650 the smallest. A zero means the order was priced at nothing, a known amount, so `COUNT(Amount)` counts it and `MIN` returns it.\n\n**4; $0.** This is the answer. Four orders have an amount: 301 ($1,800), 303 ($650), 304 ($0), and 305 ($2,400). `COUNT(Amount)` counts them, and `MIN` returns the smallest, $0.\n\n**6; $0.** The minimum is right, but this counts every row, which is what `COUNT(*)` does. `COUNT(Amount)` counts only the rows where Amount has a value, so orders 302 and 306 are left out.\n\n**6; NULL.** This treats NULL as a value that is counted and sorts below everything else. `COUNT(Amount)` and `MIN` both ignore NULLs, so the two unpriced orders affect neither result.\n\n| Function | Rows it looks at | Result |\n|---|---|---:|\n| `COUNT(*)` | All 6 rows | 6 |\n| `COUNT(Amount)` | 4 rows with an amount | 4 |\n| `MIN(Amount)` | The same 4 values | $0 |\n| `MAX(Amount)` | The same 4 values | $2,400 |\n\nThe gap between `COUNT(*)` and `COUNT(Amount)`, 2, is the number of orders not yet priced, which a reviewer should follow up.",
       "followups": [
         "What would AVG(Amount) return for these orders?",
         "How can I list the orders not yet priced?",
         "Does COUNT(DISTINCT Amount) count the zero?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-ISC-00935.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00935.mcq-explain-choices": 2,
+    "MCQ-ISC-00935.mcq-explain-choices": 3,
     "MCQ-ISC-00935.mcq-concept": 1,
     "MCQ-ISC-00935.mcq-steps": 1
   }

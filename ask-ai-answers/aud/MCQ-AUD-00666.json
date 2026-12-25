@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00666.mcq-concept.v2",
+      "id": "MCQ-AUD-00666.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Some companies hold checks to improve the current ratio. They record vendor payments in late December but mail them in January. Cash and payables both look lower though vendors are unpaid.\n\nWhen current assets and current liabilities fall by equal amounts, a ratio above 1 to 1 rises. The correction restores both:\n\n```journal\nDec 31, Year 1\nDr. Cash[a] 200,000\nCr. Accounts payable[l] 200,000\n```\n\nFor Bear, the reported ratio met the 1.8 to 1 covenant, but the corrected one does not, so the auditor considers the loan's classification. The cutoff bank statement exposes held checks, which clear late. See [Holding Checks at Year-End](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#holding-checks-at-year-end).",
+      "text": "This question tests a year-end scheme that involves no theft: holding checks to improve the current ratio. A company writes checks to its vendors in late December, records them as paid, and keeps them in a drawer until January. The books show less cash and fewer payables, but the vendors have not been paid.\n\nThe arithmetic is what makes it attractive. When current assets and current liabilities fall by the same amount, the current ratio rises whenever it is above 1 to 1, and a loan covenant that requires a minimum ratio gives management a reason to try it. The correction reverses the December entries, restoring both cash and payables at year-end, and records the payments in January, when the checks were released:\n\n```journal\nDec 31, Year 1\nDr. Cash[a] 200,000\nCr. Accounts payable[l] 200,000\n```\n\nFor Bear Co.:\n\n| | As reported | Corrected |\n|---|---:|---:|\n| Current assets | $1,200,000 | $1,400,000 |\n| Current liabilities | $600,000 | $800,000 |\n| Current ratio | 2.00 to 1 | 1.75 to 1 |\n\nThe reported 2.00 to 1 clears the covenant's 1.8 to 1; the true 1.75 to 1 does not. That is why the auditor then considers whether the covenant violation affects the classification of the loan. The cutoff bank statement is how the scheme comes to light: checks mailed promptly clear within a week or so, while held checks clear late. See [Holding Checks at Year-End](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#holding-checks-at-year-end).",
       "followups": [
         "Why does the ratio rise only when it is above 1?",
         "What does the cutoff statement show for held checks?",
         "When are the payments recorded after the correction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00666.mcq-steps.v2",
+      "id": "MCQ-AUD-00666.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Undo the early entry.** The $200,000 checks were not mailed until January 14, so cash and payables are restored.\n2. **Correct current assets.** $1,200,000 + $200,000 = $1,400,000.\n3. **Correct current liabilities.** $600,000 + $200,000 = $800,000.\n4. **Compute the ratio.** $1,400,000 ÷ $800,000 = **1.75 to 1**.\n\nThis is below the required 1.8, so Bear is in violation.",
+      "text": "1. **See what the scheme did.** Bear recorded $200,000 of checks on December 30 but mailed them on January 14, Year 2. The entry reduced cash and accounts payable by $200,000 each, though the cash had not left and the vendors had not been paid.\n2. **Restore current assets.** $1,200,000 + $200,000 = $1,400,000.\n3. **Restore current liabilities.** $600,000 + $200,000 = $800,000.\n4. **Compute the corrected ratio.** $1,400,000 ÷ $800,000 = 1.75 to 1.\n5. **Compare with the covenant.** 1.75 is below the required 1.8, so Bear is in violation. As reported, $1,200,000 ÷ $600,000 = 2.00 to 1 appeared to comply.\n\nBear's current ratio after the correction is 1.75 to 1.\n\nOn the exam, an error that hits cash and payables by the same amount changes both sides of the ratio. Two of the wrong choices here, 1.50 and 2.33, each fix only one side.",
       "followups": [
         "What if Bear had held $100,000 of checks instead?",
         "Does the auditor ask vendors when payments arrived?",
         "Is holding checks a fraud if nothing was stolen?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00666.mcq-explain-choices": 1,
-    "MCQ-AUD-00666.mcq-concept": 2,
-    "MCQ-AUD-00666.mcq-steps": 2
+    "MCQ-AUD-00666.mcq-concept": 3,
+    "MCQ-AUD-00666.mcq-steps": 3
   }
 }

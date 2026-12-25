@@ -3,33 +3,33 @@
   "hash": "c9faf6d7d578",
   "answers": [
     {
-      "id": "MCQ-BAR-01036.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01036.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as a discretely presented component unit. Under GASB 39, a foundation can be one even with no board appointments, and this one meets all three tests.\n\n**Not at all, because Bear City appoints none of its board.** Appointment is not the only route. A unit is also included if leaving it out would be misleading.\n\n**As a related organization, with note disclosure only.** A related organization has a board majority appointed by the government. This one does not, and it meets GASB 39.\n\n**As a blended component unit, because it exclusively benefits the city.** GASB 39 foundations are discretely presented, even though they exist to benefit the government.\n\n**As a discretely presented component unit.** This is the answer. Its resources are almost entirely for the city's direct benefit, the city can access most of them, and they are significant.",
+      "text": "The answer is as a discretely presented component unit. Under GASB 39, a legally separate, tax-exempt organization such as a foundation is a discretely presented component unit when three criteria are met, and the parks foundation meets all three even though Bear City appoints none of its board.\n\n**Not at all, because Bear City appoints none of its board.** Appointing a voting majority is one route to component unit status, but not the only one. The third route is that leaving the organization out would be misleading, and GASB 39 applies it to foundations whoever chooses their boards.\n\n**As a related organization, with note disclosure only.** A related organization is one whose board majority the primary government appoints without being financially accountable for it. Bear City appoints no board members, and the foundation meets the GASB 39 criteria, so it is included, not just disclosed.\n\n**As a blended component unit, because it exclusively benefits the city.** Exclusive benefit is a blending criterion for other component units, but GASB 39 requires a legally separate, tax-exempt organization that meets its criteria to be discretely presented, even though it exists to benefit the primary government.\n\n**As a discretely presented component unit.** This is the answer. The foundation's resources are used almost entirely to improve Bear City's parks (direct benefit), the city can access most of them (access to a majority), and they are significant to the city. All three GASB 39 criteria are met.\n\nCompare the chapter's Bear City Arts Foundation: the city cannot access its resources, so leaving it out is not misleading, and it is only a related organization.",
       "followups": [
         "What if the city could not access the foundation's resources?",
         "Would the parks foundation be a major component unit?",
         "Which statements show the foundation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01036.mcq-concept.v2",
+      "id": "MCQ-BAR-01036.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A foundation can hold money almost entirely for a government while run by its own board. So GASB 39 looks at where the money goes, not who governs.\n\nA legally separate, tax-exempt organization is a discretely presented component unit when all three are true:\n\n1. Its resources are entirely or almost entirely for the direct benefit of the primary government, its component units, or its constituents.\n2. The primary government or its component units are entitled to, or can otherwise access, a majority of them.\n3. Those resources are significant to the primary government.\n\nThe parks foundation meets all three.\n\nSee [Component Unit Criteria](/bar/governmental-financial-statements/financial-reporting-entity#component-unit-criteria).",
+      "text": "This question tests the third route to component unit status, **misleading to exclude**, as GASB 39 applies it to foundations.\n\nThe idea: a foundation may raise and hold money almost entirely for a government while being run by its own board. A reader of the government's report would be misled if those resources were left out just because the government does not appoint the board. So GASB 39 looks at where the money goes, not at who governs.\n\nThe rule: a legally separate, tax-exempt organization is a discretely presented component unit when all three of these are true:\n\n1. Its resources are entirely or almost entirely for the direct benefit of the primary government, its component units, or its constituents.\n2. The primary government or its component units are entitled to, or can otherwise access, a majority of those resources.\n3. Those resources are significant to the primary government.\n\n| Criterion | Bear City Parks Foundation |\n|---|---|\n| Direct benefit | Yes: used almost entirely to improve the city's parks |\n| Access to a majority | Yes: the city can access most of the resources |\n| Significant | Yes |\n\nAll three are met, so the foundation is a discretely presented component unit, reported in the government-wide statements apart from the primary government, even though Bear City appoints none of its board and is not otherwise financially accountable for it. See [Component Unit Criteria](/bar/governmental-financial-statements/financial-reporting-entity#component-unit-criteria).",
       "followups": [
         "How is the Arts Foundation different from this one?",
         "What are the other two routes to component unit status?",
         "Can a foundation that meets GASB 39 ever be blended?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01036.mcq-explain-choices": 2,
-    "MCQ-BAR-01036.mcq-concept": 2,
+    "MCQ-BAR-01036.mcq-explain-choices": 3,
+    "MCQ-BAR-01036.mcq-concept": 3,
     "MCQ-BAR-01036.mcq-remember": 1
   }
 }

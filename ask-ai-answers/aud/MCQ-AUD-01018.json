@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01018.mcq-concept.v2",
+      "id": "MCQ-AUD-01018.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Spend audit effort where the risk is. The auditor selects the controls that address the risk for each relevant assertion, not every control. The evidence needed for each depends on its risk.\n\nThe work of others, such as internal auditors, can be used, but the higher the risk, the more the auditor should do itself.\n\n| Control risk | Evidence needed | Who does the work |\n|---|---|---|\n| Higher | More | Mostly the auditor |\n| Lower | Less | Others' work, such as internal audit, can be used more |\n\nHigh competence and objectivity make Polar's internal audit work usable, but it still fits best in lower-risk areas.\n\nSee [The Top-Down, Risk-Based Approach](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-top-down-risk-based-approach).",
+      "text": "This question tests two linked ideas in AS 2201's top-down, risk-based approach: how much evidence each control needs, and where the work of others fits.\n\nThe idea is to spend audit effort where the risk is. The auditor does not test every control. It selects the controls that address the risk of misstatement for each relevant assertion, and for each one, the amount of evidence it needs depends on the risk associated with that control. Higher-risk controls get more testing.\n\nThe work of others, such as internal auditors, follows the same logic in reverse. The auditor can use it, but the higher the risk, the more of the work the auditor should do itself. So others' work fits best in lower-risk areas.\n\n| Control risk | Evidence needed | Who does the work |\n|---|---|---|\n| Higher | More | Mostly the auditor |\n| Lower | Less | Others' work, such as internal audit, can be used more |\n\nPolar's internal audit function is highly competent and objective, which makes its work usable. It does not change where that work belongs. The auditor matches its evidence to each control's risk and uses internal audit mainly for the lower-risk areas. See [The Top-Down, Risk-Based Approach](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-top-down-risk-based-approach).",
       "followups": [
         "Which controls does the top-down approach select for testing?",
         "How do walkthroughs fit before selecting controls?",
         "Does interim testing need more roll-forward for risky controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01018.mcq-explain-choices": 1,
-    "MCQ-AUD-01018.mcq-concept": 2,
+    "MCQ-AUD-01018.mcq-concept": 3,
     "MCQ-AUD-01018.mcq-remember": 1
   }
 }

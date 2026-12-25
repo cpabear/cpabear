@@ -3,16 +3,16 @@
   "hash": "0aca3576f6e8",
   "answers": [
     {
-      "id": "MCQ-TCP-00837.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00837.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $4,200. The senior deduction is $6,000 for each taxpayer 65 or older, reduced by 6% of MAGI above $150,000 on a joint return.\n\n**$0.** This uses the $75,000 threshold for other filers: 6% × ($180,000 - $75,000) = $6,300, more than the $6,000 deduction. On a joint return the threshold is $150,000.\n\n**$4,200.** This is the answer. Only Sam is 65 or older, so start with $6,000. MAGI is $30,000 over the threshold, and 6% × $30,000 = $1,800. That leaves $6,000 - $1,800 = $4,200.\n\n**$6,000.** This skips the phase-out. The couple's MAGI is $30,000 over the joint threshold, so the deduction shrinks.\n\n**$8,400.** This gives each spouse $4,200. Pat is 62, so only Sam qualifies.",
+      "text": "The answer is $4,200. The senior deduction is $6,000 for each taxpayer age 65 or older, reduced by 6% of MAGI above $150,000 on a joint return.\n\n**$0.** This uses the $75,000 threshold that applies to other filers: 6% × ($180,000 - $75,000) = $6,300, which would wipe out the $6,000 deduction. On a joint return the threshold is $150,000, so the reduction is much smaller.\n\n**$4,200.** This is the answer. Only Sam is 65 or older, so the starting amount is $6,000. MAGI exceeds $150,000 by $30,000, and 6% × $30,000 = $1,800. The deduction is $6,000 - $1,800 = $4,200.\n\n**$6,000.** This leaves out the phase-out. The deduction starts falling once MAGI passes $150,000 on a joint return, and the couple's MAGI is $30,000 over.\n\n**$8,400.** This gives each spouse a reduced $4,200 deduction. Each qualifying spouse on a joint return gets one, but Pat is 62, so only Sam qualifies.\n\nA few conditions round out the rule: a married couple must file jointly, and the Social Security number must be on the return. The deduction is taken after AGI, so it lowers taxable income but not AGI, and it is available whether the couple takes the standard deduction or itemizes. Its dollar amount and threshold are fixed in the statute, not indexed, which is why they can be tested.",
       "followups": [
         "Can Sam and Pat take it if they itemize?",
         "Would filing separate returns change the result?",
         "Does excluded foreign income count in MAGI here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00837.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00837.mcq-explain-choices": 2,
+    "MCQ-TCP-00837.mcq-explain-choices": 3,
     "MCQ-TCP-00837.mcq-concept": 1,
     "MCQ-TCP-00837.mcq-steps": 1
   }

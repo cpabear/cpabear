@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00246.mcq-concept.v2",
+      "id": "MCQ-FAR-00246.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A long-lived asset held for use is tested when something, such as falling demand, suggests its carrying amount may not be recovered. There are two steps:\n\n1. **Recoverability.** Is the carrying amount more than the **undiscounted** future cash flows? If so, the asset is impaired.\n2. **Measurement.** The loss is the carrying amount minus **fair value**.\n\nGrizzly's $430,000 of cash flows is below $500,000, so the loss is $500,000 - $360,000 = $140,000. Costs to sell apply only to assets held for sale. Under U.S. GAAP, this loss is never reversed. See [Impairment of Assets Held for Use](/far/assets/property-plant-and-equipment#impairment-of-assets-held-for-use).",
+      "text": "This question tests **impairment of a long-lived asset held for use**. The idea: an asset's carrying amount should not exceed what the company can recover from it. When a triggering event, such as a sharp drop in demand for what the machine makes, suggests it might, the asset is tested.\n\nThe test has two steps, with two different yardsticks:\n\n1. **Recoverability.** Compare the carrying amount with the sum of **undiscounted** expected future cash flows. If the cash flows are lower, the carrying amount is not recoverable.\n2. **Measurement.** Write the asset down to **fair value**. The loss is the carrying amount minus fair value.\n\nFor Grizzly's machine:\n\n| Step | Comparison | Result |\n|---|---|---|\n| 1. Recoverability | $430,000 of cash flows against a $500,000 carrying amount | Not recoverable |\n| 2. Measurement | $500,000 - $360,000 fair value | $140,000 loss |\n\n```journal\nDec 31, Year 2\nDr. Impairment loss[lo] 140,000\nCr. Accumulated depreciation[ca] 140,000\n```\n\nCosts to sell play no part, because Grizzly is keeping the machine; they belong to the held-for-sale model. The $360,000 becomes the new cost basis, depreciated over the remaining useful life, and under U.S. GAAP the loss is never reversed. See [Impairment of Assets Held for Use](/far/assets/property-plant-and-equipment#impairment-of-assets-held-for-use).",
       "followups": [
         "What events trigger an impairment test?",
         "Can the loss be reversed if fair value recovers?",
         "How would held-for-sale measurement differ here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00246.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00246.mcq-explain-choices": 1,
-    "MCQ-FAR-00246.mcq-concept": 2,
+    "MCQ-FAR-00246.mcq-concept": 3,
     "MCQ-FAR-00246.mcq-steps": 1
   }
 }

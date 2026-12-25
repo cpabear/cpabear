@@ -3,16 +3,16 @@
   "hash": "3c5fcd569f08",
   "answers": [
     {
-      "id": "MCQ-TCP-00947.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00947.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $25,000. Foreign tax above the credit limit carries back 1 year first, then forward 10.\n\n**$0.** This compares the $150,000 with all $210,000 of U.S. tax. The limit is only the U.S. tax on foreign income: $210,000 × $500,000 / $1,000,000 = $105,000.\n\n**$20,000.** This is the amount carried back to 2025, not forward. It is 2025's unused room: $90,000 - $70,000.\n\n**$25,000.** This is the answer. The excess is $150,000 - $105,000 = $45,000. After $20,000 goes to 2025, $45,000 - $20,000 = $25,000 goes forward.\n\n**$45,000.** This carries the whole excess forward. It skips the required 1-year carryback to 2025, which absorbs part of it first.",
+      "text": "The answer is $25,000. Foreign income taxes above the foreign tax credit limitation carry back 1 year first, to the extent that year has unused limitation, and only the rest carries forward, for up to 10 years.\n\n**$0.** This compares the $150,000 of foreign tax with Bear Co.'s total U.S. tax of $210,000 and credits all of it. The credit is limited to the U.S. tax on foreign-source income: $210,000 × $500,000 / $1,000,000 = $105,000. Otherwise the foreign tax would also reduce the U.S. tax on Bear Co.'s U.S. income.\n\n**$20,000.** This is the amount that carries back to 2025, not the amount that carries forward. In 2025, Bear Co.'s limitation was $90,000 and it paid only $70,000, leaving $20,000 of room for the carryback.\n\n**$25,000.** This is the answer. The 2026 excess is $150,000 - $105,000 = $45,000. The carryback absorbs $20,000 in 2025, and $45,000 - $20,000 = $25,000 carries forward to 2027.\n\n**$45,000.** This carries the whole excess forward and skips the carryback. Excess credits go back 1 year first; only what that year cannot absorb moves forward.\n\n| Step | Amount |\n|---|---|\n| 2026 limitation | $105,000 |\n| 2026 excess ($150,000 - $105,000) | $45,000 |\n| Room in 2025 ($90,000 - $70,000) | $20,000 |\n| Carryforward to 2027 | $25,000 |\n\nThe $20,000 credited in 2025 produces a refund of 2025 tax. The room in 2025 is its unused limitation, not its whole $90,000 limitation, because 2025's own foreign taxes already used $70,000 of it.",
       "followups": [
         "How long can the $25,000 carryforward be used?",
         "Do NCTI-basket excess credits carry over the same way?",
         "When would deducting foreign taxes beat crediting them?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00947.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00947.mcq-explain-choices": 2,
+    "MCQ-TCP-00947.mcq-explain-choices": 3,
     "MCQ-TCP-00947.mcq-concept": 1,
     "MCQ-TCP-00947.mcq-steps": 1
   }

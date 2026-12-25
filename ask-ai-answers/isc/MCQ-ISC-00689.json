@@ -3,33 +3,33 @@
   "hash": "0b68be073d45",
   "answers": [
     {
-      "id": "MCQ-ISC-00689.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00689.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to inspect the incident log and help desk event records. They show what happened during the period and how Polar classified it, so the service auditor can form its own expectation.\n\n**Inquire of the chief information officer whether any incidents occurred.** Inquiry is never enough alone, and it would just repeat management's view.\n\n**Inspect Polar's subscription agreements and service level agreements.** These show the services and commitments, not what actually happened.\n\n**Inspect the incident log and help desk event records.** This is the answer. The service auditor reevaluates each classification and expects disclosure of incidents from control failures or that caused a significant failure to meet commitments or requirements.\n\n**Walk through one customer's support request from receipt to resolution.** A walkthrough shows implementation, not which incidents occurred over the period.",
+      "text": "The answer is to inspect the incident log and help desk event records. They show the events that occurred during the period and how Polar classified them, so the service auditor can form its own expectation of which were incidents that DC4 requires the description to disclose.\n\n**Inquire of the chief information officer whether any incidents occurred.** Inquiry is a useful start, but it is never enough alone. Here it would simply repeat management's view, which the draft already states. An expectation built from the same source as the draft cannot test it.\n\n**Inspect Polar's subscription agreements and service level agreements.** Contracts and service level agreements show the services and commitments (DC1 and DC2). They tell the service auditor what a significant failure would be measured against, but not what actually happened during the period.\n\n**Inspect the incident log and help desk event records.** This is the answer. These records list the system events of the period and how management classified each one. The service auditor reevaluates that classification and expects the description to disclose the incidents that resulted from control failures or caused a significant failure to meet a commitment or requirement.\n\n**Walk through one customer's support request from receipt to resolution.** A walkthrough shows that the system and controls the description presents have been implemented. Following one request says little about which incidents occurred across the whole period.",
       "followups": [
         "What if the incident log itself is incomplete?",
         "Which other records can reveal unlogged incidents?",
         "How does the service auditor reevaluate management's classification?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00689.mcq-concept.v2",
+      "id": "MCQ-ISC-00689.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The service auditor forms its own expectation from evidence, then compares the draft with it. Each procedure suits different parts of the description:\n\n| Procedure | What it shows |\n|---|---|\n| Inquiry | How the system works and recent events; never enough alone |\n| Contracts and service level agreements | Services and commitments (DC1, DC2) |\n| Incident and change logs, network diagrams, vendor list | Components, subservice organizations, incidents (DC4), changes (DC9) |\n| Subservice organizations' SOC reports | CSOC coverage and CUECs |\n| Observation and walkthroughs | Implementation |\n\nTo test \"no significant incidents,\" it needs the incident and help desk records.\n\nSee [Understanding the System and Its Boundaries](/isc/soc-engagements/the-system-description#understanding-the-system-and-its-boundaries).",
+      "text": "This question tests how the service auditor builds its own understanding of the system before judging the description.\n\nThe idea: the service auditor does not read management's draft and ask, \"Does this sound right?\" It first forms its own expectation of what each criterion should produce, from evidence, and then compares the draft with that expectation. If the vendor list shows a provider the system depends on, it expects DC7 disclosures; if the change log shows a new platform, it expects DC9 disclosures; if the incident records show significant failures, it expects DC4 disclosures.\n\nThe rule: each procedure is suited to particular parts of the description.\n\n| Procedure | What it shows |\n|---|---|\n| Inquiry of management and staff | How the system works and recent incidents and changes; never enough alone |\n| Inspection of contracts and service level agreements | The services and commitments (DC1, DC2) |\n| Inspection of the incident and change logs, network diagrams, inventories, and the vendor list | Components, possible subservice organizations, incidents (DC4), and changes (DC9) |\n| Reading subservice organizations' SOC reports | Whether CSOCs are covered there, and CUECs that fall on the service organization |\n| Observation and walkthroughs | Whether the system and controls have been implemented |\n\nPolar's draft says no significant incidents occurred. To test that, the service auditor needs a record of what happened during the period, which only the incident log and help desk records provide. It reviews how Polar classified each event and sets its own expectation of the DC4 disclosures. See [Understanding the System and Its Boundaries](/isc/soc-engagements/the-system-description#understanding-the-system-and-its-boundaries).",
       "followups": [
         "What does a walkthrough not show about the period?",
         "Why is inquiry never enough by itself?",
         "How does the service auditor learn where the boundaries lie?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00689.mcq-explain-choices": 2,
-    "MCQ-ISC-00689.mcq-concept": 2,
+    "MCQ-ISC-00689.mcq-explain-choices": 3,
+    "MCQ-ISC-00689.mcq-concept": 3,
     "MCQ-ISC-00689.mcq-remember": 1
   }
 }

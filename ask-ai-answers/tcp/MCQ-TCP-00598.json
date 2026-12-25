@@ -3,33 +3,33 @@
   "hash": "1561014532d6",
   "answers": [
     {
-      "id": "MCQ-TCP-00598.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00598.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is None. The election ends only after 3 consecutive years that each end with AE&P and have passive investment income above 25% of gross receipts. Panda paid out its AE&P in 2025, so the third year never came.\n\n**December 31, 2025.** This counts 2025, although Panda had no AE&P at year-end. A termination would also take effect on the first day of the fourth year, not the last day of the third.\n\n**January 1, 2026.** This counts 2023, 2024, and 2025. Each year also needs AE&P at year-end, and 2025 had none.\n\n**January 1, 2027.** This counts 2024, 2025, and 2026. Neither 2025 nor 2026 ended with AE&P, however high the passive income.\n\n**None.** This is the answer. Only 2023 and 2024 met both tests. With no AE&P, passive income can no longer threaten the election.",
+      "text": "The answer is None. Excess passive investment income ends an election only after 3 consecutive years that each end with accumulated E&P and have passive investment income above 25% of gross receipts. Panda purged its AE&P during 2025, so the third year never came.\n\n**December 31, 2025.** This makes two mistakes. It ends the election on the last day of the third year, but a termination for passive income takes effect on the first day of the fourth year. And it counts 2025 as a year with AE&P, though Panda had none at the end of 2025.\n\n**January 1, 2026.** This counts 2023, 2024, and 2025 as three consecutive years. Passive income exceeded 25% in all three, but the test also needs AE&P at the end of each year. Panda's distributions under the AE&P-first election left it with none at the end of 2025, so 2025 does not count.\n\n**January 1, 2027.** This counts 2024, 2025, and 2026. Panda had no AE&P at the end of 2025 or 2026, so neither year counts, however high its passive income.\n\n**None.** This is the answer. Panda met both tests in 2023 and 2024 only. With its AE&P gone, the passive income rule can no longer threaten its election, no matter how much passive income it earns in later years.\n\nThe election also ended the §1375 tax, which applies only in a year that ends with AE&P. Without it, Panda's S election would have ended on January 1, 2026.",
       "followups": [
         "Who must consent to the AE&P-first election?",
         "What if Panda had purged its AE&P in 2026 instead?",
         "Could a deemed dividend have worked without cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00598.mcq-concept.v2",
+      "id": "MCQ-TCP-00598.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The rule targets former C corporations that keep old C corporation earnings and live largely off investments.\n\nAn election ends if, for **3 consecutive tax years**, passive investment income exceeds 25% of gross receipts **and** the corporation has accumulated E&P at the end of **each** year. Termination takes effect on the **first day of the fourth year**.\n\nRemoving all AE&P stops the rule. Panda's AE&P-first election let it distribute its AE&P in 2025, so the streak stopped at two years. See [Planning Around Termination](/tcp/entity-tax-planning/tax-planning-for-s-corporations#planning-around-termination).",
+      "text": "This question tests the passive investment income termination rule and how eliminating accumulated E&P defeats it.\n\nIn plain English, the rule targets a former C corporation that keeps old C corporation earnings and lives mostly off investments. Both conditions must hold at once: too much passive income, and leftover C corporation earnings. Take away either one, and the rule stops. An S corporation that never had C years, or that has paid out all its AE&P, can earn any amount of passive income without risk to its election.\n\nThe rule: an election ends if, for **3 consecutive tax years**, the corporation has passive investment income above 25% of gross receipts **and** accumulated E&P at the end of **each** year. The termination takes effect on the **first day of the fourth year**.\n\n| Year | Passive income above 25%? | AE&P at year-end? | Counts? |\n|---|---|---|---|\n| 2023 | Yes | Yes | Yes |\n| 2024 | Yes | Yes | Yes |\n| 2025 | Yes | No | No |\n| 2026 | Yes | No | No |\n\nThe streak stops at two. The §1368(e)(3) election, made with shareholder consent, let Panda distribute AE&P before AAA, and the 2025 distributions used it all up. Without the election, the 2025 distributions would have come from AAA first, AE&P would have remained, and the election would have ended on January 1, 2026. See [Planning Around Termination](/tcp/entity-tax-planning/tax-planning-for-s-corporations#planning-around-termination).",
       "followups": [
         "What does the §1375 tax cost in a failing year?",
         "Do active rents count as passive investment income?",
         "When is the AE&P-first election worth its cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00598.mcq-explain-choices": 2,
-    "MCQ-TCP-00598.mcq-concept": 2,
+    "MCQ-TCP-00598.mcq-explain-choices": 3,
+    "MCQ-TCP-00598.mcq-concept": 3,
     "MCQ-TCP-00598.mcq-remember": 1
   }
 }

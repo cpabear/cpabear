@@ -3,33 +3,33 @@
   "hash": "16e4fed0e2f8",
   "answers": [
     {
-      "id": "MCQ-AUD-00164.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00164.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is communicate the information promptly to the firm so it can act. AU-C 220 requires this when new information might have led the firm to decline the engagement.\n\n**Withdraw from the engagement and notify Panda's board of directors.** The partner does not decide alone. Withdrawal is a firm decision under its policies.\n\n**Communicate the information promptly to the firm so it can act.** This is the answer. Panda hid the CFO's dismissal, and the partner believes the firm would have declined.\n\n**Complete the audit as planned, because acceptance was already decided.** Acceptance is not final when new facts would have changed it.\n\n**Add a paragraph to the auditor's report describing the CFO's history.** The report is not the place to handle an acceptance problem.",
+      "text": "The answer is communicate the information promptly to the firm so it can act. AU-C 220 makes the engagement partner the link back to the firm: when the team learns information that may have caused the firm to decline the engagement had it known before accepting, the partner communicates it promptly to the firm, so that the firm and the engagement partner can take the necessary action.\n\n**Withdraw from the engagement and notify Panda's board of directors.** Withdrawal is one possible outcome, but the partner does not decide alone. The firm decides under its SQMS 1 policies, which may call for consultation within the firm or with legal counsel, considering whether a professional, legal, or regulatory requirement obliges the firm to continue, and discussing the possible action with management and those charged with governance first. If the firm does withdraw, it informs management and those charged with governance of the decision and the reasons.\n\n**Communicate the information promptly to the firm so it can act.** This is the answer. Panda concealed the CFO's dismissal during acceptance, and the partner believes the firm would have declined the engagement had it known. That is exactly the information AU-C 220 requires the partner to bring to the firm.\n\n**Complete the audit as planned, because acceptance was already decided.** Acceptance decisions are made with the information available at the time, and they are not final when new information would have changed them. SQMS 1 requires the firm to have policies for exactly this situation.\n\n**Add a paragraph to the auditor's report describing the CFO's history.** The auditor's report is not the place to address a client acceptance problem. The question is whether the firm should continue, and the firm decides that under its policies.",
       "followups": [
         "Must the firm report a withdrawal to a regulator?",
         "Who does the firm consult before deciding to withdraw?",
         "What acceptance duties does the engagement partner have at the start?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00164.mcq-concept.v2",
+      "id": "MCQ-AUD-00164.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Firms accept clients based on what they know then. When something hidden comes out, the decision needs a second look, and the firm takes it.\n\n- **Engagement partner (AU-C 220):** tell the firm promptly, so both can act.\n- **Firm (SQMS 1):** have policies for this. They may include consultation, legal counsel, whether law or professional rules require continuing, and talking with management and those charged with governance.\n\nIf it withdraws, it tells management and governance why, and considers whether to report to a regulator. See [Information Found After Acceptance](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#information-found-after-acceptance).",
+      "text": "This question tests what happens when an engagement team learns, after acceptance, something that would have changed the acceptance decision.\n\nThe idea: a firm decides to accept or continue a client with the information it has at the time. Clients sometimes hide things, such as why they changed auditors, an owner under investigation for fraud, or a manager's record of dishonesty. When that comes out mid-audit, the decision needs a second look, and the firm, not one partner, takes it.\n\nThe rule has two halves:\n\n| Who | What the standards require |\n|---|---|\n| Engagement partner (AU-C 220) | Communicate the information promptly to the firm, so that the firm and the engagement partner can take the necessary action |\n| Firm (SQMS 1) | Have policies for the situation, which may call for consultation within the firm or with legal counsel, considering whether a professional, legal, or regulatory requirement obliges it to continue, and discussing possible action with management and those charged with governance |\n\nIf the firm decides to withdraw, it informs management and those charged with governance of the decision and the reasons, and considers whether it must report the withdrawal to a regulator.\n\nApplied to Panda: the CFO was dismissed by a former employer for falsifying expense reports, Panda concealed it during acceptance, and the partner believes the firm would have declined. That is the information AU-C 220 targets. The partner's job is to get it to the firm promptly; withdrawal, if it comes, is a firm decision reached under its policies. See [Information Found After Acceptance](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#information-found-after-acceptance).",
       "followups": [
         "Which SQMS 1 component covers acceptance and continuance?",
         "What does the firm tell management if it withdraws?",
         "Does the same duty apply when continuing an existing client?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00164.mcq-explain-choices": 2,
-    "MCQ-AUD-00164.mcq-concept": 2,
+    "MCQ-AUD-00164.mcq-explain-choices": 3,
+    "MCQ-AUD-00164.mcq-concept": 3,
     "MCQ-AUD-00164.mcq-remember": 1
   }
 }

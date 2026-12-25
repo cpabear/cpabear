@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00749.mcq-concept.v2",
+      "id": "MCQ-BAR-00749.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When a sale and leaseback counts as a sale, its two halves are accounted for separately. The sale produces a gain or loss. The leaseback is an ordinary lease.\n\nFirst classify the leaseback with the lessee criteria. If it is operating and nothing else blocks a sale, the seller records a right-of-use asset and lease liability. The liability is the present value of the payments, at the implicit rate if readily determinable, otherwise the incremental borrowing rate.\n\nPolar's leaseback is operating: its term is 40% of the remaining life, and its payments are worth 78% of fair value.\n\nSee [When the Transfer Is a Sale](/bar/technical-accounting-combinations-and-reporting/leases#when-the-transfer-is-a-sale).",
+      "text": "This question tests the seller-lessee's accounting when a sale and leaseback qualifies as a sale.\n\nThe idea: once the transfer counts as a sale, the two halves of the deal are accounted for separately. The sale half is an ordinary sale of equipment, with a gain or loss. The lease half is an ordinary lease, measured the way any lessee measures one.\n\nThe rule: the seller-lessee first classifies the leaseback with the lessee criteria. If the leaseback is operating and nothing else blocks a sale, the seller-lessee derecognizes the asset, recognizes the full gain or loss, and records a right-of-use asset and a lease liability at the present value of the lease payments, using the implicit rate if readily determinable or otherwise its incremental borrowing rate.\n\n| Test | Polar's leaseback | Met? |\n|---|---|---|\n| Lease term | 4 ÷ 10 = 40% of remaining life | No |\n| Present value | $90,000 × 3.465106 = $311,860, 78% of $400,000 | No |\n| Ownership, purchase option, specialized | None | No |\n\nThe leaseback is operating, so the transfer is a sale:\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 400,000\nCr. Equipment[a] 260,000\nCr. Gain on Sale of Equipment[g] 140,000\n```\n\n```journal\nJan 1, Year 1\nDr. Right-of-Use Asset[a] 311,860\nCr. Lease Liability[l] 311,860\n```\n\nThe lease liability is $311,860. See [When the Transfer Is a Sale](/bar/technical-accounting-combinations-and-reporting/leases#when-the-transfer-is-a-sale).",
       "followups": [
         "Why does the gain go entirely to Year 1?",
         "How would a repurchase option change these entries?",
         "What if the sale price were $450,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00749.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00749.mcq-explain-choices": 1,
-    "MCQ-BAR-00749.mcq-concept": 2,
+    "MCQ-BAR-00749.mcq-concept": 3,
     "MCQ-BAR-00749.mcq-steps": 1
   }
 }

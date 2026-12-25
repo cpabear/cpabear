@@ -3,33 +3,33 @@
   "hash": "c5636e2bcc01",
   "answers": [
     {
-      "id": "MCQ-AUD-00969.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00969.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the letter communicating control deficiencies. Only it carries an alert restricting its use, because the auditor's look at internal control was limited.\n\n**The engagement letter that Bear's CEO acknowledges.** It sets out terms and has no such alert.\n\n**The confirmation request sent to Sun Bear Sporting Goods.** It is a request for evidence, not a report.\n\n**The representation letter signed by the CEO and CFO.** This is management's letter to the auditor, confirming its statements, and it has no alert.\n\n**The letter communicating control deficiencies.** This is the answer. Readers could mistake it for assurance, so AU-C 265 limits it to management, those charged with governance, others within the organization, and any governmental authority to which the auditor must report.",
+      "text": "The answer is the letter communicating control deficiencies. Of the five letters, only the communication of internal control deficiencies carries an alert restricting its use, because the auditor's consideration of internal control was limited.\n\n**The engagement letter that Bear's CEO acknowledges.** The engagement letter sets out the terms of the audit, and Bear's CEO acknowledges and agrees to them. It has no alert restricting who may use it.\n\n**The confirmation request sent to Sun Bear Sporting Goods.** The request asks a customer to confirm its balance directly to the auditor. It is a request for evidence, not a report, and it carries no restricted-use alert.\n\n**The representation letter signed by the CEO and CFO.** This is management's letter to the auditor, confirming management's representations. It carries no alert restricting its use either.\n\n**The letter communicating control deficiencies.** This is the answer. The auditor considered internal control only as a basis for designing audit procedures, not to express an opinion on it, and the consideration was not designed to find every deficiency. Because readers outside the organization could mistake the letter for assurance about Bear's controls, AU-C 265 requires it to end with an alert restricting its use to management, those charged with governance, others within the organization, and any governmental authority to which the auditor is required to report. The sample letter's alert names management, the audit committee, the board of directors, and others within the organization.\n\nThe legal letter, the fifth of the five, carries no such alert either.",
       "followups": [
         "What does the sample letter's restricted-use alert say exactly?",
         "Does the no-material-weakness letter carry the same alert?",
         "Who signs the communication of control deficiencies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00969.mcq-concept.v2",
+      "id": "MCQ-AUD-00969.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A restricted-use alert limits a document to readers who can understand its context. It is used where others might take it as more than it is.\n\nIn an audit, internal control is considered only to design procedures, not to give an opinion, and not to find all deficiencies. An outsider could read the deficiency letter as a full evaluation. So AU-C 265 requires it to end with an alert.\n\nThe other letters are agreements, requests, or management's statements, and carry none. See [Communication of Internal Control Deficiencies](/aud/completing-the-audit-and-reporting/sample-audit-letters#communication-of-internal-control-deficiencies).",
+      "text": "This question tests which audit letter restricts its use, and why.\n\nThe idea: a restricted-use alert limits a document to the readers who can understand its context. It appears where a broader audience could take the document as more than it is.\n\nThe communication of internal control deficiencies is that kind of document. In a financial statement audit, the auditor considers internal control only to design its procedures, not to express an opinion on it, and the consideration is not designed to identify all deficiencies. A letter listing a material weakness and a significant deficiency could be misread, outside the company, as a complete evaluation of its controls. So AU-C 265 requires the letter to end with an alert restricting its use to management, those charged with governance, others within the organization, and any governmental authority to which the auditor is required to report.\n\nThat alert is the fourth part of the letter's fixed structure:\n\n1. The auditor considered internal control only as a basis for designing procedures, not to express an opinion on it.\n2. The consideration was not designed to find all deficiencies.\n3. Definitions of the deficiency categories, and the deficiencies in each, with their potential effects.\n4. The alert restricting use.\n\nThe other letters in Bear's audit, the engagement letter, the confirmation request, the legal letter, and the representation letter, are agreements, requests, or management's statements, and none carries an alert. So the letter communicating control deficiencies is the one with the restricted-use alert. See [Communication of Internal Control Deficiencies](/aud/completing-the-audit-and-reporting/sample-audit-letters#communication-of-internal-control-deficiencies).",
       "followups": [
         "Why can't the letter say no significant deficiencies exist?",
         "Is the alert required even if only one deficiency is reported?",
         "When must the letter reach management and the board?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00969.mcq-explain-choices": 2,
-    "MCQ-AUD-00969.mcq-concept": 2,
+    "MCQ-AUD-00969.mcq-explain-choices": 3,
+    "MCQ-AUD-00969.mcq-concept": 3,
     "MCQ-AUD-00969.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01019.mcq-concept.v2",
+      "id": "MCQ-AUD-01019.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "AS 2201 defines a material weakness as a deficiency, or combination, with a **reasonable possibility** that a material misstatement of the annual or interim statements will not be prevented or detected on time. A reasonable possibility means \"reasonably possible\" or \"probable,\" as ASC 450 uses them, so more than remote.\n\nThe ICFR opinion has three forms: unqualified with no material weakness, adverse with one or more, and a disclaimer for a scope restriction. There is no qualified opinion.\n\nKodiak's inventory is material, there is no compensating control, and misstatement is reasonably possible. That makes a material weakness and an adverse opinion.\n\nSee [Classifying Control Deficiencies](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#classifying-control-deficiencies).",
+      "text": "This question combines two rules: how a deficiency is classified, and what opinion each classification leads to.\n\n**Classification.** AS 2201 defines a material weakness as a deficiency, or combination of deficiencies, such that there is a **reasonable possibility** that a material misstatement of the annual or interim financial statements will not be prevented or detected on a timely basis. A reasonable possibility exists when the likelihood is either \"reasonably possible\" or \"probable,\" as ASC 450 uses those terms. Put simply, the bar is more than remote.\n\n| Likelihood of a material misstatement | Reasonable possibility? |\n|---|---|\n| Remote | No |\n| Reasonably possible | Yes |\n| Probable | Yes |\n\nSeverity depends on what could go wrong, and a compensating control helps only if it is precise enough to catch a material misstatement.\n\n**Opinion.** The ICFR opinion has only three forms: unqualified when no material weakness exists, adverse when one or more do, and a disclaimer when a scope restriction keeps the auditor from obtaining sufficient evidence. There is no qualified opinion.\n\nKodiak's deficiency affects inventory, which is material, no compensating control exists, and a material misstatement is reasonably possible though not probable. That lands in the middle row: a reasonable possibility, so a material weakness. With a material weakness at year-end, the opinion on ICFR is adverse. See [Classifying Control Deficiencies](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#classifying-control-deficiencies).",
       "followups": [
         "Does the auditor have to estimate likelihood as a percentage?",
         "What makes a deficiency significant rather than material?",
         "What are the indicators of a material weakness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01019.mcq-explain-choices": 1,
-    "MCQ-AUD-01019.mcq-concept": 2,
+    "MCQ-AUD-01019.mcq-concept": 3,
     "MCQ-AUD-01019.mcq-remember": 1
   }
 }

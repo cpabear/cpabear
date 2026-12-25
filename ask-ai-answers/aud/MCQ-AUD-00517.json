@@ -3,33 +3,33 @@
   "hash": "43270ca17efc",
   "answers": [
     {
-      "id": "MCQ-AUD-00517.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00517.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Confirming a sample of the balances directly with Panda's customers.\" Higher risk needs more persuasive evidence, and a reply straight from a customer is strong evidence that balances exist.\n\n**Asking more people in the credit department about the large balances.** More inquiry adds quantity, not quality, and the staff are not independent.\n\n**Confirming a sample of the balances with Panda's customers.** This is the answer. Sales bonuses create a motive to record fake sales, and outside confirmation addresses that directly.\n\n**Comparing days sales outstanding by month instead of only at year-end.** This is still an analytic, weaker than a test of details.\n\n**Performing the same procedures earlier, at an interim date.** Higher risk calls for testing at or near year-end, not earlier.",
+      "text": "The answer is confirming a sample of the balances directly with Panda's customers. Higher assessed risk calls for more persuasive evidence, and the nature of the procedure matters most. A confirmation comes from outside Panda and goes straight to the auditor, giving direct evidence that the balances exist.\n\n**Asking more people in the credit department about the large balances.** More inquiry adds quantity, not quality. Inquiry of the client's staff is weak evidence however many people are asked, and the staff work for the company whose sales team has a reason to inflate recorded sales. Testing more items with a weak procedure does not make it a strong one.\n\n**Confirming a sample of the balances with Panda's customers.** This is the answer. The bonuses on recorded sales create an incentive to record sales, and receivables, that do not exist. A customer's reply that it owes the amount, sent directly to the auditor, is external, direct evidence about existence, the assertion at risk. Changing the nature of the procedure adds the most persuasiveness.\n\n**Comparing days sales outstanding by month instead of only at year-end.** A more detailed analytical procedure is still an analytical procedure. It might hint that receivables look high, but for a higher-risk existence assertion, a test of details with external evidence is stronger.\n\n**Performing the same procedures earlier, at an interim date.** Higher risk calls for testing at or near year-end, not earlier. Moving weak procedures to an interim date makes them weaker evidence about the year-end balance and adds a remaining period to cover.",
       "followups": [
         "Should the confirmation sample also be larger now?",
         "Which assertion would the aging analysis address?",
         "Why is external evidence more reliable than inquiry?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00517.mcq-concept.v2",
+      "id": "MCQ-AUD-00517.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The higher the assessed risk, the more persuasive the evidence must be. The auditor can change the **nature** (more direct and reliable), **timing** (at or near year-end), or **extent** (more items) of the work.\n\nNature matters most. External confirmation beats internal inquiry, and more of a weak procedure does not make it strong.\n\nPanda's sales bonuses raise the risk of receivables that do not exist, so confirming balances with customers is the best change.\n\nSee [Nature, Timing, and Extent](/aud/audit-evidence-and-procedures/substantive-procedures#nature-timing-and-extent).",
+      "text": "This question tests how the auditor responds to a higher assessed risk: by making evidence more persuasive, mostly by changing its nature.\n\nThe rule is simple to state. The higher the assessed risk of material misstatement, the more persuasive the evidence must be, and persuasiveness comes from all three dimensions of a substantive procedure:\n\n| Dimension | Response to higher risk |\n|---|---|\n| Nature | More reliable, more direct evidence: tests of details, external confirmations, physical inspection |\n| Timing | At or near year-end |\n| Extent | Larger samples, more items tested |\n\nNature matters most. For a high-risk assertion, an external confirmation is stronger than an internal inquiry, and a test of details is usually stronger than an analytical procedure. Extent helps too, but testing more items with a weak procedure does not make it a strong one.\n\nAt Panda, sales staff earn bonuses on recorded sales, which raises the risk that receivables include balances that do not exist. The original plan used two weak forms of evidence: inquiry of the credit manager and a comparison of days sales outstanding. More inquiry is more of the same, a monthly comparison is still an analytical procedure, and moving the work earlier weakens it. Confirming balances with customers changes the nature to external, direct evidence about existence. See [Nature, Timing, and Extent](/aud/audit-evidence-and-procedures/substantive-procedures#nature-timing-and-extent).",
       "followups": [
         "How do sales bonuses raise the risk for existence?",
         "When would an analytical procedure be persuasive enough?",
         "What else could test the existence of receivables?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00517.mcq-explain-choices": 2,
-    "MCQ-AUD-00517.mcq-concept": 2,
+    "MCQ-AUD-00517.mcq-explain-choices": 3,
+    "MCQ-AUD-00517.mcq-concept": 3,
     "MCQ-AUD-00517.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "1837a32a91dc",
   "answers": [
     {
-      "id": "MCQ-AUD-00982.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00982.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is in a separate Other Information section of the auditor's report. Under AU-C 720, the report has that section when the auditor obtained some or all of the other information by the report date.\n\n**In an other-matter paragraph, since the letter is not in the statements.** The letter is outside the statements, but annual report material has its own section under AU-C 720.\n\n**In a separate Other Information section of the auditor's report.** This is the answer. The section describes the auditor's responsibilities and the results of reading the letter.\n\n**In an emphasis-of-matter paragraph that refers readers to the letter.** That paragraph points to a matter disclosed in the statements, and the letter is not part of them.\n\n**Nowhere, because the letter is outside the audited statements.** The auditor does not audit the letter, but it reads it for material inconsistency and says so in the report, even when it finds none.",
+      "text": "The answer is in a separate Other Information section of the auditor's report. Under AU-C 720, when the auditor has obtained some or all of the other information by the report date, the report includes a section headed \"Other Information\" that describes the auditor's responsibilities and the results of reading it.\n\n**In an other-matter paragraph, since the letter is not in the statements.** This is the closest trap. The letter does lie outside the financial statements, which is half of the test for an other-matter paragraph, but other information in an annual report has its own section under AU-C 720. It is not reported in an other-matter paragraph.\n\n**In a separate Other Information section of the auditor's report.** This is the answer. Honeycomb & Hollow obtained and read the chief executive's letter before the report date, so the report includes the Other Information section, which describes the auditor's responsibilities for the letter and the results of reading it.\n\n**In an emphasis-of-matter paragraph that refers readers to the letter.** An emphasis-of-matter paragraph points to a matter disclosed in the financial statements. The letter is not part of the statements, so there is no note to point to.\n\n**Nowhere, because the letter is outside the audited statements.** The auditor does not audit the letter, but it does read it and consider whether it is materially inconsistent with the statements, and the report describes that responsibility in the Other Information section.\n\nThe finding of no material inconsistency does not remove the section. The section reports the auditor's responsibilities and its results whatever they are.",
       "followups": [
         "What if the letter were inconsistent with the statements?",
         "Does the auditor give any assurance on the letter?",
         "Is a five-year summary of operating data also other information?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00982.mcq-concept.v2",
+      "id": "MCQ-AUD-00982.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The auditor reads other information in an annual report, such as a letter to shareholders, and considers whether it is materially inconsistent with the statements or its audit knowledge. It gives no opinion on it.\n\nWhen it has obtained some or all of it by the report date, the report has a separate Other Information section. So Bear's letter goes there, not in an emphasis-of-matter or other-matter paragraph.\n\n| Item | Where the report addresses it |\n|---|---|\n| A properly disclosed matter in the statements | Emphasis-of-matter paragraph |\n| A matter about the audit, the auditor's responsibilities, or the report (a predecessor, a reviewed prior year, supplementary information, a restriction on use) | Other-matter paragraph |\n| Other information in the annual report, such as Bear's letter to shareholders | Other Information section |\n\nSee [When an Other-Matter Paragraph Is Required](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#when-an-other-matter-paragraph-is-required).",
+      "text": "This question tests where an annual report's other information is addressed in the auditor's report. Two features of the letter pull in different directions: it lies outside the financial statements, which sounds like other matter, but it is the kind of document AU-C 720 treats on its own.\n\nThe rule: other information, such as a letter to shareholders in an annual report, is something the auditor reads, considering whether it is materially inconsistent with the statements or with the auditor's knowledge from the audit. The auditor expresses no opinion on it. When the auditor has obtained some or all of it by the report date, the report includes a separate section headed \"Other Information.\"\n\nEach kind of extra content has its own place:\n\n| Item | Where the report addresses it |\n|---|---|\n| A properly disclosed matter in the statements | Emphasis-of-matter paragraph |\n| A matter about the audit, the auditor's responsibilities, or the report (a predecessor, a reviewed prior year, supplementary information, a restriction on use) | Other-matter paragraph |\n| Other information in the annual report, such as Bear's letter to shareholders | Other Information section |\n\nBear's auditor obtained and read the letter before the report date, so the report addresses it in a separate Other Information section. See [When an Other-Matter Paragraph Is Required](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#when-an-other-matter-paragraph-is-required).",
       "followups": [
         "What exactly does the Other Information section say?",
         "How does supplementary information differ from other information?",
         "Does the auditor audit anything in the shareholder letter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00982.mcq-explain-choices": 2,
-    "MCQ-AUD-00982.mcq-concept": 2,
+    "MCQ-AUD-00982.mcq-explain-choices": 3,
+    "MCQ-AUD-00982.mcq-concept": 3,
     "MCQ-AUD-00982.mcq-remember": 1
   }
 }

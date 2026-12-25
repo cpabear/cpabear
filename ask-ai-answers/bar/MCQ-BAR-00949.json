@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00949.mcq-concept.v2",
+      "id": "MCQ-BAR-00949.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The debt service schedule shows future principal and interest. Variable rates reset, so GASB 38 sets one rule: compute interest at the **rate in effect at the statement date**. Do not use a forecast, an average, or the rate at issuance. The notes also describe how the rate changes, here weekly with a market index.\n\nSo Grizzly uses 3%, its June 30, Year 2, rate. Principal of $1,000,000 goes in its own column.\n\nSee [Variable-Rate and Short-Term Debt](/bar/governmental-financial-statements/notes-to-financial-statements#variable-rate-and-short-term-debt).",
+      "text": "This question tests how **variable-rate debt** appears in the schedule of debt service requirements to maturity.\n\nThe idea: the schedule shows the principal and interest a government will pay in each future year. Fixed-rate interest is known in advance; variable-rate interest is not, because the rate resets with a market index. GASB 38 picks one rate so every government does it the same way: the rate at the statement date.\n\nThe rule: interest requirements for variable-rate debt are computed using the **rate in effect at the statement date**, not a forecast, an average, or the rate at issuance, and the notes describe the terms by which the rate changes. The reader sees the debt service the government would pay if today's rate held, and learns what would make it change.\n\n| Rate | Source | Used in the schedule? |\n|---|---|---|\n| 2% | At issuance | No |\n| 3% | At the statement date, June 30, Year 2 | Yes |\n| 4% | Advisor's forecast for fiscal Year 3 | No |\n\nApplied here: the $1,000,000 principal payment is due on June 30, Year 3, the last day of the year, so $15,000,000 is outstanding throughout fiscal Year 3. Interest is $15,000,000 × 3% = $450,000, shown in the interest column, with the $1,000,000 in the principal column. The section's Bear City example works the same way: $20,000,000 × 3% = $600,000. See [Variable-Rate and Short-Term Debt](/bar/governmental-financial-statements/notes-to-financial-statements#variable-rate-and-short-term-debt).",
       "followups": [
         "What other debt needs its own schedule under GASB 38?",
         "How would fixed-rate bonds appear in the same schedule?",
         "What if the rate were 3.5% at June 30, Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00949.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00949.mcq-explain-choices": 1,
-    "MCQ-BAR-00949.mcq-concept": 2,
+    "MCQ-BAR-00949.mcq-concept": 3,
     "MCQ-BAR-00949.mcq-steps": 1
   }
 }

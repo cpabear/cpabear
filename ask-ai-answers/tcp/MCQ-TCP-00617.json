@@ -3,45 +3,45 @@
   "hash": "3e96ca0fc863",
   "answers": [
     {
-      "id": "MCQ-TCP-00617.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00617.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $20,000. Distributed receivables stay ordinary forever, but distributed inventory is ordinary only if sold within 5 years.\n\n**$0.** This treats the receivables as capital. Under §735 they are ordinary whenever collected, and Sam's basis is $0.\n\n**$20,000.** This is the answer. Collecting gives $20,000 of ordinary income. The inventory was sold after 6 years and held as investment, so its $25,000 - $12,000 = $13,000 gain is capital.\n\n**$26,000.** This adds the $6,000 of gain built in at distribution, $18,000 - $12,000. After 5 years none of the gain stays ordinary.\n\n**$33,000.** This treats all $13,000 as ordinary too. That applies only to a sale within 5 years.",
+      "text": "The answer is $20,000. Distributed receivables are ordinary forever, but distributed inventory is ordinary only if the partner disposes of it within 5 years after the distribution.\n\n**$0.** This treats the receivables as capital assets in Sam's hands. Under §735, unrealized receivables distributed by a partnership produce ordinary income whenever the partner collects or sells them. Sam took Kodiak's $0 basis, so collecting $20,000 gives him $20,000 of ordinary income.\n\n**$20,000.** This is the answer. The receivables give Sam $20,000 - $0 = $20,000 of ordinary income. The inventory took Kodiak's $12,000 basis, and Sam sold it six years after the distribution, past the 5-year window. Its character now depends on how Sam held it, as an investment, so his $25,000 - $12,000 = $13,000 gain is capital gain.\n\n**$26,000.** This adds the $18,000 - $12,000 = $6,000 of gain the inventory carried at the distribution: $20,000 + $6,000 = $26,000. Section 735 does not keep a slice of the gain ordinary after 5 years. Once the window closes, none of the inventory gain is ordinary.\n\n**$33,000.** This treats all of the inventory gain as ordinary: $20,000 + $13,000 = $33,000. That would be right if Sam had sold within 5 years, but he waited six, and he held the inventory as an investment.\n\nSam's $50,000 outside basis is there only to confirm he can take both items at Kodiak's basis, $0 + $12,000 = $12,000 in all. It does not affect character.",
       "followups": [
         "What if Sam had sold the inventory after four years?",
         "Does Sam's holding period include Kodiak's for the inventory?",
         "What basis does Sam have left in his interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00617.mcq-concept.v3",
+      "id": "MCQ-TCP-00617.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Section 735 stops a partnership from turning ordinary income into capital gain by handing assets to a partner who holds them differently.\n\n| Distributed property | Character when the partner disposes of it |\n|---|---|\n| Unrealized receivables | Ordinary, whenever disposed of |\n| Inventory items | Ordinary if within 5 years after distribution; later, depends on the partner's use |\n\nThe 5 years run only from the distribution, not from the partnership's holding period. So Sam's receivables are ordinary and the inventory is not. See [Character of Distributed Property (§735)](/tcp/entity-tax-planning/tax-planning-for-partnerships#character-of-distributed-property-735).",
+      "text": "This question tests **§735**, the rule that ties the character of distributed property to what it was in the partnership's hands.\n\nIn plain English, a partnership cannot launder ordinary income by handing assets to a partner who holds them differently. Receivables and inventory would have produced ordinary income if the partnership had collected or sold them, so §735 keeps them ordinary after a distribution, receivables for good and inventory for a set period.\n\n| Distributed property | Character when the partner disposes of it |\n|---|---|\n| Unrealized receivables | Ordinary, whenever disposed of |\n| Inventory items | Ordinary if disposed of within 5 years after the distribution; after that, depends on how the partner holds them |\n\nThe 5 years for inventory run only from the distribution. For other purposes the partner's holding period includes the partnership's, but not for this window.\n\nApplied to Sam:\n\n| Item | Basis to Sam | Amount realized | Gain | Character |\n|---|---:|---:|---:|---|\n| Receivables, collected after 2 years | $0 | $20,000 | $20,000 | Ordinary |\n| Inventory, sold after 6 years and held as an investment | 12,000 | 25,000 | 13,000 | Capital |\n\nOrdinary income totals $20,000. Section 735 is the distribution counterpart of §724, which does the same job for contributed property. See [Character of Distributed Property (§735)](/tcp/entity-tax-planning/tax-planning-for-partnerships#character-of-distributed-property-735).",
       "followups": [
         "How does §724 compare with §735?",
         "Why are the receivables ordinary no matter how long Sam waits?",
         "What if the partnership had distributed land instead of inventory?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00617.mcq-steps.v3",
+      "id": "MCQ-TCP-00617.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Set Sam's bases.** The receivables take $0 and the inventory $12,000, both within the $50,000 outside basis.\n2. **Collect the receivables.** Sam has $20,000 - $0 = $20,000 of gain, which is ordinary whenever collected.\n3. **Sell the inventory.** The gain is $25,000 - $12,000 = $13,000.\n4. **Test the 5-year window.** The sale came six years after the distribution and Sam held it as an investment, so that gain is capital.\n5. **Total the ordinary income:** **$20,000**.",
+      "text": "1. **Set Sam's bases.** In a nonliquidating distribution, each item takes Kodiak's basis, limited by outside basis. Total inside basis is $0 + $12,000 = $12,000, well under his $50,000, so the receivables take $0 and the inventory $12,000.\n2. **Collect the receivables.** $20,000 - $0 = $20,000 of gain.\n3. **Characterize the receivables.** Unrealized receivables are ordinary whenever disposed of: $20,000 ordinary.\n4. **Sell the inventory.** $25,000 - $12,000 = $13,000 of gain.\n5. **Check the inventory window.** Six years after the distribution is past 5 years, so character follows Sam's use. He held it as an investment: $13,000 capital.\n6. **Total the ordinary income.** $20,000 + $0 = $20,000.\n\nAnswer: $20,000.\n\nOn §735 questions, write down the time between the distribution and the sale for each item. Receivables never escape ordinary treatment; inventory escapes only after 5 years.",
       "followups": [
         "What if Sam had sold the inventory for $10,000?",
         "What if Sam sold the receivables instead of collecting them?",
         "What if Sam had held the inventory for resale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00617.mcq-explain-choices": 3,
-    "MCQ-TCP-00617.mcq-concept": 3,
-    "MCQ-TCP-00617.mcq-steps": 3
+    "MCQ-TCP-00617.mcq-explain-choices": 4,
+    "MCQ-TCP-00617.mcq-concept": 4,
+    "MCQ-TCP-00617.mcq-steps": 4
   }
 }

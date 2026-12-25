@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00727.mcq-steps.v2",
+      "id": "MCQ-TCP-00727.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Roll the fixed assets forward.** Disposals at cost are $2,400,000 + $350,000 - $2,520,000 = $230,000.\n2. **Compare with the schedule.** $230,000 - $180,000 listed = $50,000 missing, traced to the scrapped machine.\n3. **Find its basis.** $50,000 - $42,000 = $8,000.\n4. **Compute the loss.** $0 proceeds - $8,000 basis = an **$8,000** ordinary loss, in Part II of Form 4797.\n\nThe roll-forward difference is cost, not loss. Subtract depreciation first.",
+      "text": "1. **Roll the tax fixed assets forward.** Beginning cost + additions - ending cost = disposals: $2,400,000 + $350,000 - $2,520,000 = $230,000.\n2. **Compare with the schedule.** The two sales listed have a cost of $180,000, so $230,000 - $180,000 = $50,000 of cost is unaccounted for.\n3. **Trace the difference.** The reviewer ties the $50,000 to the packaging machine scrapped in August.\n4. **Find the machine's adjusted basis.** $50,000 cost - $42,000 of tax depreciation = $8,000.\n5. **Compute the loss.** Proceeds of $0 - basis of $8,000 = an $8,000 loss.\n6. **Characterize and place it.** Scrapping produces an ordinary loss, entered in Part II of Form 4797.\n\nAnswer: $8,000.\n\nWhen a roll-forward does not tie, the difference is the cost of the missing asset, not its loss. Subtract the asset's depreciation before deducting anything.",
       "followups": [
         "Does a scrapped machine get depreciation in its final year?",
         "Where does the Part II loss go on Form 1120?",
         "What if the roll-forward difference were $60,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00727.mcq-explain-choices": 1,
     "MCQ-TCP-00727.mcq-concept": 1,
-    "MCQ-TCP-00727.mcq-steps": 2
+    "MCQ-TCP-00727.mcq-steps": 3
   }
 }

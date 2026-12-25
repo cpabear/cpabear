@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01666.mcq-concept.v2",
+      "id": "MCQ-BAR-01666.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Net investment in capital assets is capital assets net of depreciation, less the debt used to acquire, build, or improve them, leaving out unspent proceeds.\n\nThe funds do not carry these balances, so rebuild them: capital outlay adds to capital assets and depreciation reduces them; bond proceeds add to debt and principal payments reduce it. Compensated absences are not capital-related. See [Step 3: Statement of Net Position](/bar/governmental-financial-statements/government-wide-financial-statements#step-3-statement-of-net-position).",
+      "text": "The question tests the third step in preparing the government-wide statements: building the statement of net position, and in particular its first component, net investment in capital assets.\n\nThe idea: the governmental funds do not carry capital assets or long-term debt, so the worksheet rebuilds both balances from the beginning amounts and the year's fund activity. Net investment in capital assets then compares the two.\n\nThe rule: net investment in capital assets is capital assets net of accumulated depreciation, less the outstanding debt used to acquire, build, or improve them, leaving out debt whose proceeds are unspent. The balances come from the same adjustments as the first step: capital outlay adds to capital assets, depreciation reduces them, bond proceeds add to bonds payable, and principal payments reduce it.\n\nApplied to Bear County:\n\n- Capital assets, net: $30,000,000 + $5,000,000 - $2,000,000 = $33,000,000.\n- Bonds payable: $12,000,000 + $4,000,000 - $1,000,000 = $15,000,000, all capital-related, with the proceeds spent.\n- Net investment in capital assets: $33,000,000 - $15,000,000 = $18,000,000.\n\nThe compensated absences are a liability of governmental activities but not capital-related, so they fall in unrestricted net position. See [Step 3: Statement of Net Position](/bar/governmental-financial-statements/government-wide-financial-statements#step-3-statement-of-net-position) in the chapter, which builds the same lines for its example.",
       "followups": [
         "How is unrestricted net position determined?",
         "What if some bonds had paid for operating costs?",
         "How do the two government-wide statements tie together?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01666.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01666.mcq-explain-choices": 1,
-    "MCQ-BAR-01666.mcq-concept": 2,
+    "MCQ-BAR-01666.mcq-concept": 3,
     "MCQ-BAR-01666.mcq-steps": 1
   }
 }

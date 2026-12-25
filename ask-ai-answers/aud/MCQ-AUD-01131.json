@@ -3,33 +3,33 @@
   "hash": "bed0e410153f",
   "answers": [
     {
-      "id": "MCQ-AUD-01131.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01131.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the CPA may examine it, but the report must restrict its use. Criteria must be available to the intended users, not necessarily to the public.\n\n**The CPA must decline, because suitable criteria must be publicly available.** Public availability is not required. Bear and Grizzly both have the agreement.\n\n**The CPA may perform agreed-upon procedures, but not an examination.** The terms are suitable, so nothing rules out an examination.\n\n**The CPA may examine it, but the report must restrict its use.** This is the answer. Criteria available only to specified parties call for a restricted-use alert.\n\n**The CPA may examine it and issue a report for general use.** General readers could not see the agreement, so they could not tell what was measured.",
+      "text": "The answer is that the CPA may examine it, but the report must restrict its use. Suitable criteria must be relevant, objective, measurable, and complete, and they must also be available to the intended users. Available to the intended users is not the same as available to the public.\n\n**The CPA must decline, because suitable criteria must be publicly available.** This overstates the availability rule. The criteria must be available to the intended users, either publicly or in the practitioner's report. Bear and Grizzly both have the agreement, so the engagement can go ahead with a restricted report.\n\n**The CPA may perform agreed-upon procedures, but not an examination.** Nothing about the criteria rules out an examination. The license terms pass all four tests of suitability, and their limited availability affects who may use the report, not which engagement the CPA may perform.\n\n**The CPA may examine it, but the report must restrict its use.** This is the answer. When suitable criteria are available only to specified parties, the examination report includes an alert restricting its use to those parties, here Bear and Grizzly.\n\n**The CPA may examine it and issue a report for general use.** A general-use report could reach readers who have never seen the confidential agreement, so they could not tell what the schedule was measured against. That is exactly the case the restricted-use alert is for.\n\nThe CPA's finding that the terms are relevant, objective, measurable, and complete settles suitability, so the only open question is who may use the report.",
       "followups": [
         "When else does an examination report need a restricted-use alert?",
         "Who is the responsible party in this engagement?",
         "Does Bear's written assertion change who may use the report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01131.mcq-concept.v2",
+      "id": "MCQ-AUD-01131.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A report makes sense only if readers know the criteria the subject matter was measured against. So criteria face two tests:\n\n1. **Suitability:** relevant, objective, measurable, and complete. Without it, the practitioner may not accept.\n2. **Availability:** available to the intended users, publicly or in the report.\n\nThe second concerns intended users, not the world. If criteria are available only to specified parties, or suit only a limited group, the examination or review report restricts its use.\n\nThe license terms are suitable but confidential, so the report is restricted to Bear and Grizzly. See [The Building Blocks: Subject Matter, Criteria, and Assertions](/aud/attestation-and-review-engagements/attestation-engagements#the-building-blocks-subject-matter-criteria-and-assertions).",
+      "text": "This question tests what suitable criteria require, and what happens when suitable criteria are not public.\n\nEvery attestation engagement measures a subject matter against criteria, the benchmarks used to evaluate it. A reader can only make sense of the practitioner's report if the reader knows what the subject matter was measured against. So the criteria face two tests:\n\n1. **Suitability.** They must be relevant, objective, measurable, and complete. If they are not, the practitioner may not accept the engagement.\n2. **Availability.** They must be available to the intended users, either publicly or in the practitioner's report.\n\nThe second test asks about the intended users, not the whole world. When the criteria are available only to specified parties, or suit only a limited group of users (for example, the parties who helped develop them), the engagement can still go ahead, but the examination or review report includes an alert restricting its use to those parties.\n\n| Criteria are | Effect |\n|---|---|\n| Suitable and publicly available | The engagement proceeds; no restriction is needed on that account |\n| Suitable but available only to specified parties | The engagement proceeds; the report restricts its use to those parties |\n| Not suitable | The practitioner may not accept the engagement |\n\nBear's royalty schedule is measured against the terms of a confidential license agreement. The CPA has found those terms relevant, objective, measurable, and complete, so they are suitable. Only Bear and Grizzly can see them, so the report is restricted to them. That is why the CPA may examine the schedule, but the report must restrict its use. See [The Building Blocks: Subject Matter, Criteria, and Assertions](/aud/attestation-and-review-engagements/attestation-engagements#the-building-blocks-subject-matter-criteria-and-assertions).",
       "followups": [
         "Would a review report on the schedule need the same alert?",
         "What does \"objective\" mean for criteria?",
         "Is an agreed-upon procedures report restricted automatically?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01131.mcq-explain-choices": 2,
-    "MCQ-AUD-01131.mcq-concept": 2,
+    "MCQ-AUD-01131.mcq-explain-choices": 3,
+    "MCQ-AUD-01131.mcq-concept": 3,
     "MCQ-AUD-01131.mcq-remember": 1
   }
 }

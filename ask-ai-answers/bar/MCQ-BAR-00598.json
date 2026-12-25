@@ -3,33 +3,33 @@
   "hash": "e7b223c914a8",
   "answers": [
     {
-      "id": "MCQ-BAR-00598.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00598.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Polar, because its former owners hold most of the votes and board seats. Bear only issued the shares, so it is the legal acquirer. This is a reverse acquisition.\n\n**Polar, because its former owners hold most of the votes and board seats.** This is the answer. They hold 65% of the votes and appoint most of the board, and Polar is about twice Bear's size.\n\n**Bear, because it is the primary beneficiary of a VIE that is a business.** That was the rule before ASU 2025-03. Now a VIE that is a business, acquired mainly by exchanging equity, is judged by the usual acquirer factors.\n\n**Bear, because it issued the equity interests that carried out the exchange.** The issuer is usually the acquirer, but not when votes, board control, and size point the other way.\n\n**Neither, because the exchange creates a joint venture under joint control.** Joint control needs shared control. Here Polar's former owners control alone.",
+      "text": "The answer is Polar, because its former owners hold most of the votes and board seats. Bear is the legal acquirer, since it issued the shares, but Polar is the accounting acquirer. This is a reverse acquisition.\n\n**Polar, because its former owners hold most of the votes and board seats.** This is the answer. The deal was done mainly by exchanging equity interests, so the acquirer is found by weighing the factors that show which entity obtained control. Polar's former owners hold 65% of the combined entity's voting rights and appoint a majority of its board, and Polar is about twice Bear's size. Every factor points to Polar. Under ASU 2025-03, those factors apply even though Polar is a VIE that meets the definition of a business.\n\n**Bear, because it is the primary beneficiary of a VIE that is a business.** This was the rule before ASU 2025-03, when the primary beneficiary of a VIE was always the acquirer. Under current U.S. GAAP, a VIE that is a business, acquired mainly by exchanging equity interests, is evaluated with the same acquirer factors as any other entity.\n\n**Bear, because it issued the equity interests that carried out the exchange.** The issuer of the shares is usually the acquirer, but not always. When voting rights, board control, and relative size all point the other way, the issuer is only the legal acquirer.\n\n**Neither, because the exchange creates a joint venture under joint control.** Joint control needs two or more parties that share control. Here one group, Polar's former owners, controls the combined entity, so this is a business combination with an acquirer.\n\nBecause Polar is the accounting acquirer, Bear's assets and liabilities, not Polar's, are the ones measured at fair value.",
       "followups": [
         "Is the company that pays cash always the acquirer?",
         "When did ASU 2025-03 take effect?",
         "What if Bear's former owners controlled the board?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00598.mcq-concept.v2",
+      "id": "MCQ-BAR-00598.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The acquirer is the entity that obtains control, not necessarily the one issuing shares. A smaller company can issue so many shares to a larger company's owners that they end up in charge. That is a **reverse acquisition**.\n\nFactors to weigh in a share exchange include:\n\n- which former owners hold more voting rights;\n- which group controls the board and senior management;\n- which entity is significantly larger; and\n- which entity paid a premium.\n\nUnder ASU 2025-03, these factors also apply to a legal acquiree that is a VIE and a business. It is effective for annual periods beginning after December 15, 2026, prospectively, with testing allowed from January 1, 2027.\n\nSee [Identifying the Acquirer and the Acquisition Date](/bar/technical-accounting-combinations-and-reporting/business-combinations#identifying-the-acquirer-and-the-acquisition-date).",
+      "text": "This question tests how to identify the acquirer when shares, not cash, change hands, and a 2027 change to that rule.\n\nThe idea: the acquirer is the entity that obtains control, and the legal form of the deal does not decide it. When a company pays cash, the payer is usually the acquirer. When the deal is a share exchange, the company issuing shares is usually the acquirer, but a smaller company can issue so many shares to a larger company's owners that those owners end up running the combined entity. Then the legal acquiree is the acquirer for accounting purposes: a **reverse acquisition**.\n\nThe factors to weigh in a share exchange include:\n\n- which group of former owners holds the larger share of the combined entity's voting rights,\n- which group controls the board and senior management,\n- which entity is significantly larger, and\n- which entity paid a premium.\n\n**ASU 2025-03.** Before it, when the legal acquiree was a VIE, its primary beneficiary was always treated as the acquirer. Now, when the deal is done mainly by exchanging equity interests and the legal acquiree is a VIE that meets the definition of a business, the same factors apply. The ASU is effective for annual periods beginning after December 15, 2026, applies prospectively, and is eligible for testing starting January 1, 2027.\n\nApplied here: Polar's former owners hold 65% of the votes and appoint most of the board, and Polar is about twice Bear's size. Polar is the accounting acquirer, and Bear's assets and liabilities are measured at fair value. See [Identifying the Acquirer and the Acquisition Date](/bar/technical-accounting-combinations-and-reporting/business-combinations#identifying-the-acquirer-and-the-acquisition-date).",
       "followups": [
         "Does ASU 2025-03 apply to earlier acquisitions?",
         "Why will ASU 2025-03 create more reverse acquisitions?",
         "Does paying a premium point to the acquirer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00598.mcq-explain-choices": 2,
-    "MCQ-BAR-00598.mcq-concept": 2,
+    "MCQ-BAR-00598.mcq-explain-choices": 3,
+    "MCQ-BAR-00598.mcq-concept": 3,
     "MCQ-BAR-00598.mcq-remember": 1
   }
 }

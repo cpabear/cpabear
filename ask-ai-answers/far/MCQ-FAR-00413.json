@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00413.mcq-concept.v2",
+      "id": "MCQ-FAR-00413.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A noncancelable take-or-pay contract that financed the supplier's facility and has over a year left is an unconditional purchase obligation. Nothing is recorded, but ASC 440 requires disclosure of:\n\n- its nature and term\n- the **fixed and determinable portion**, in total and for each of the next five years\n- the nature of any **variable components**\n- the amounts purchased in each year presented\n\nThe fixed portion is the minimum quantity times the fixed price for every remaining year. The index surcharge is variable, so it is only described.\n\nHere that is 7 years at $100,000.\n\nSee [Unconditional Purchase Obligations](/far/liabilities/commitments-and-warranties#unconditional-purchase-obligations).",
+      "text": "This question tests what goes into the **fixed and determinable portion** of an unconditional purchase obligation.\n\nA take-or-pay contract that is noncancelable, was negotiated as part of the supplier's financing, and has more than one year left is an unconditional purchase obligation. Nothing is recorded, because the purchases have not happened, but ASC 440 requires disclosure of:\n\n- the nature and term of the obligation,\n- the fixed and determinable portion at the balance sheet date, **in total and for each of the next five years**,\n- the nature of any **variable components**, and\n- the amounts purchased under the obligation in each year an income statement is presented.\n\nThe fixed and determinable portion is the part whose amount is already known: the minimum quantity times the fixed price, for every remaining year. A price that moves with an index cannot be known in advance, so it is a variable component, described in words rather than added in.\n\n| Item at December 31, Year 2 | Treatment |\n|---|---|\n| 5,000 units at $20, Year 3 through Year 9 | Fixed: 7 × $100,000 = $700,000 in total |\n| Each of the next five years, Year 3 through Year 7 | Fixed: $100,000 a year |\n| Energy surcharge tied to an index | Variable component, described |\n| Year 2 purchases of 6,000 units | Amount purchased, disclosed |\n\nSo the answer is $700,000. See [Unconditional Purchase Obligations](/far/liabilities/commitments-and-warranties#unconditional-purchase-obligations).",
       "followups": [
         "What if the surcharge were fixed at $3 a unit?",
         "Why don't purchases above the minimum count?",
         "When would Kodiak recognize a loss on this contract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00413.mcq-steps.v2",
+      "id": "MCQ-FAR-00413.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Count the years left.** Year 3 through Year 9: 7.\n2. **Find the fixed yearly amount.** 5,000 × $20 = $100,000.\n3. **Leave out the surcharge.** It varies with an index.\n4. **Total it.** 7 × $100,000 = **$700,000**.",
+      "text": "1. **Confirm disclosure is required.** The contract is noncancelable, tied to Polar's financing, and has seven years left: an unconditional purchase obligation.\n2. **Count the remaining years.** The contract runs Year 2 through Year 9. At December 31, Year 2, Year 2 is done, so Year 3 through Year 9 remain: 7 years.\n3. **Find the fixed amount per year.** Minimum units × fixed price: 5,000 × $20 = $100,000. Leave out the surcharge, which varies with an index.\n4. **Total it.** 7 × $100,000 = $700,000.\n5. **Fill in the rest of the note.** $100,000 for each of Year 3 through Year 7, a description of the surcharge, and the Year 2 purchases.\n\nThe answer is $700,000.\n\nOn the exam, split every price into the part that is fixed and the part that moves. Only the fixed part, times the minimum quantity, goes into the fixed and determinable amount.",
       "followups": [
         "What if only five years remained on the contract?",
         "How are the Year 2 purchases disclosed?",
         "What if the minimum were 6,000 units a year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00413.mcq-explain-choices": 1,
-    "MCQ-FAR-00413.mcq-concept": 2,
-    "MCQ-FAR-00413.mcq-steps": 2
+    "MCQ-FAR-00413.mcq-concept": 3,
+    "MCQ-FAR-00413.mcq-steps": 3
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01772.mcq-concept.v2",
+      "id": "MCQ-BAR-01772.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Net investment in capital assets is capital assets, net, less the debt that financed them, plus or minus related deferrals.\n\nThe debt is measured at **carrying amount**, including unamortized premiums and discounts. A premium raises it above face. A discount lowers it, which makes net investment in capital assets higher. Lease liabilities count too.\n\nThe compensated absences liability financed no capital asset, so it is left out. The measure follows what the statement of net position itself reports for the debt. See [The Rule](/bar/governmental-transactions-and-items/net-position-and-components#the-rule).",
+      "text": "The question tests how to measure the debt in net investment in capital assets. The component shows how much of net position is tied up in capital assets after taking away what the government still owes on them, so the debt is measured the way the statement of net position reports it: at its carrying amount.\n\nThe rule: net investment in capital assets is capital assets net of accumulated depreciation and amortization, less the outstanding balances of bonds, notes, leases, and other borrowings attributable to acquiring, constructing, or improving those assets, including unamortized premiums and discounts, plus or minus related deferred outflows and inflows of resources.\n\nA premium raises the carrying amount of bonds above face, and a discount lowers it below face. So a discount means less debt is subtracted, and net investment in capital assets is higher.\n\nApplied to Kodiak County:\n\n- Net capital assets: $48,000,000 - $15,000,000 = $33,000,000.\n- Library bonds at carrying amount: $21,000,000 - $600,000 = $20,400,000.\n- Lease liabilities, which finance the right-to-use assets: $1,400,000.\n- Net investment in capital assets: $33,000,000 - $20,400,000 - $1,400,000 = $11,200,000.\n\nThe compensated absences liability financed no capital asset and stays in unrestricted net position. See [The Rule](/bar/governmental-transactions-and-items/net-position-and-components#the-rule) for what counts as capital-related debt.",
       "followups": [
         "What if the library bonds had unspent proceeds at year-end?",
         "How does a deferred loss on refunding affect this?",
         "Are subscription liabilities capital-related debt too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01772.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01772.mcq-explain-choices": 1,
-    "MCQ-BAR-01772.mcq-concept": 2,
+    "MCQ-BAR-01772.mcq-concept": 3,
     "MCQ-BAR-01772.mcq-steps": 1
   }
 }

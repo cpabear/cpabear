@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00889.mcq-concept.v2",
+      "id": "MCQ-TCP-00889.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A noncorporate taxpayer's business losses can offset only a limited amount of nonbusiness income each year.\n\nThe excess business loss is total business deductions minus total business income and gains, minus the threshold ($256,000, or $512,000 joint, for 2026). Wages, interest, and dividends are not business income. The limit comes after basis, at-risk, and passive limits, so a passive loss counts only in the year it is allowed. The excess joins the NOL carried to the next year.\n\nHere the Kodiak sale released suspended losses, so Peyton must count them in 2026.\n\nSee [Excess Business Loss Limitation (IRC §461(l))](/tcp/passive-activity-and-at-risk-loss-limitations#excess-business-loss-limitation-irc-461l).",
+      "text": "The question tests the excess business loss limit and its place at the end of the order of limits.\n\nThe idea: after the basis, at-risk, and passive hurdles, a noncorporate taxpayer's total business losses for the year can offset only a capped amount of nonbusiness income. The rest waits a year, as part of an NOL.\n\nThe rule, §461(l): the excess business loss is the amount by which total deductions from all trades or businesses exceed total business income and gains plus the threshold, $256,000 ($512,000 for joint filers) for 2026. Wages, interest, and dividends are not business income. Because the limit comes last, it counts only losses the earlier hurdles allowed: a passive loss stays out while suspended and enters the computation in the year it is allowed. The excess becomes part of the NOL carried to the next year.\n\nApplied to Peyton: the sole proprietorship's $300,000 loss cleared basis and at-risk, and Peyton materially participates, so it counts. The fully taxable sale of the whole Kodiak interest to an unrelated buyer released $40,000 of suspended losses, which are nonpassive in 2026 and also count. Business income is Polar Inc.'s $20,000; the $8,000 of dividends is not. The excess is $340,000 - $20,000 - $256,000 = $64,000.\n\nSee [Excess Business Loss Limitation (IRC §461(l))](/tcp/passive-activity-and-at-risk-loss-limitations#excess-business-loss-limitation-irc-461l).",
       "followups": [
         "Why is the 2026 threshold lower than 2025's?",
         "Do spouses combine business losses on a joint return?",
         "What is the threshold for 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00889.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00889.mcq-explain-choices": 1,
-    "MCQ-TCP-00889.mcq-concept": 2,
+    "MCQ-TCP-00889.mcq-concept": 3,
     "MCQ-TCP-00889.mcq-steps": 1
   }
 }

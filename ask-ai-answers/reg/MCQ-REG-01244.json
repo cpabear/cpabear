@@ -3,28 +3,28 @@
   "hash": "8730480a2556",
   "answers": [
     {
-      "id": "MCQ-REG-01244.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01244.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $76,000. A guaranteed payment is ordinary income to the partner. A distribution is a withdrawal of income already taxed.\n\n**$56,000.** This totals the cash received, $36,000 + $20,000. Partners are taxed on their share of income, not on withdrawals.\n\n**$76,000.** This is the answer: the $36,000 payment plus 25% × $160,000 = $40,000.\n\n**$85,000.** This adds the payment back to income ($196,000), takes 25% ($49,000), and adds $36,000. Polar already deducted the payment.\n\n**$96,000.** This adds the $20,000 distribution to the $76,000. The distribution only reduces outside basis.",
+      "text": "The answer is $76,000. A guaranteed payment is compensation, deductible by the partnership and ordinary income to the partner, while a distribution is a withdrawal of income the partner is already taxed on.\n\n**$56,000.** This adds up the cash Morgan received: the $36,000 guaranteed payment and the $20,000 distribution. A partner is not taxed on cash withdrawals. He is taxed on his share of the partnership's income whether or not it is distributed, so his $40,000 share counts and the $20,000 distribution does not.\n\n**$76,000.** This is the answer. Morgan reports the $36,000 guaranteed payment plus 25% of the $160,000 of ordinary business income, $40,000: $36,000 + $40,000 = $76,000.\n\n**$85,000.** This adds the guaranteed payment back to ordinary business income ($160,000 + $36,000 = $196,000), takes 25% of that ($49,000), and then adds the $36,000 payment again. Polar deducts the payment, so the income the partners share is $160,000, and adding it back counts part of the payment twice.\n\n**$96,000.** This adds the $20,000 distribution to the $76,000 of income. The distribution is a draw against profits already included in Morgan's $40,000 share, so taxing it too would tax the same income twice. It reduces his outside basis instead.\n\n| Item | Deductible by Polar? | Income to Morgan? |\n|---|---|---|\n| Guaranteed payment, $36,000 | Yes | Yes |\n| Share of ordinary business income, $40,000 | Not applicable | Yes |\n| Distribution, $20,000 | No | No |",
       "followups": [
         "Is Morgan's guaranteed payment subject to self-employment tax?",
         "How does the $20,000 distribution affect Morgan's basis?",
         "What if Polar had a loss after the guaranteed payment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01244.mcq-concept.v2",
+      "id": "MCQ-REG-01244.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A partner can be paid in two ways. A guaranteed payment is pay for services or capital, set without regard to partnership income. The partnership deducts it, and the partner reports it as ordinary income. A distribution is a withdrawal. It is not deductible or separately taxed, and it reduces outside basis. Each partner is taxed on the income share whether or not cash is paid.\n\nMorgan has $36,000 plus 25% of $160,000, $40,000, for $76,000. The $20,000 draw adds nothing.\n\nSee [Guaranteed payments](/reg/taxation-of-entities/general-partnership#guaranteed-payments).",
+      "text": "The question tests the difference between a **guaranteed payment** and a **distribution**.\n\n**The idea.** A partnership can pay a partner in two ways. It can pay him a set amount for his work, as it would pay an outsider: that is compensation. Or it can hand him part of the profits he already owns: that is a withdrawal. Compensation is taxed when paid. A withdrawal is not, because the partner is taxed on his share of the profits as the partnership earns them.\n\n**The rule.** A guaranteed payment is a payment to a partner for services or for the use of capital, determined without regard to the partnership's income. The partnership deducts it in computing ordinary business income, and the partner reports it as ordinary income. A distribution is not deductible, is not separately taxed, and reduces outside basis. Each partner reports his share of partnership income whether or not cash is distributed.\n\n**Applied here.** Polar deducts Morgan's $36,000, and he reports it as income. His 25% share of the $160,000 of ordinary business income, $40,000, is taxed to him regardless of what he withdraws. The $20,000 draw comes out of income already taxed, so his total is $36,000 + $40,000 = $76,000.\n\nSee [Guaranteed payments](/reg/taxation-of-entities/general-partnership#guaranteed-payments).",
       "followups": [
         "Does a guaranteed payment change Morgan's outside basis?",
         "Is a guaranteed payment qualified business income?",
         "In which tax year does Morgan report a guaranteed payment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01244.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01244.mcq-explain-choices": 2,
-    "MCQ-REG-01244.mcq-concept": 2,
+    "MCQ-REG-01244.mcq-explain-choices": 3,
+    "MCQ-REG-01244.mcq-concept": 3,
     "MCQ-REG-01244.mcq-steps": 1
   }
 }

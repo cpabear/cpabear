@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01172.mcq-concept.v2",
+      "id": "MCQ-AUD-01172.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The date on a compilation report shows when the accountant's work ended. AR-C 80 requires the report to be dated as of the date the compilation was completed, with the signature and city and state.\n\nThe report is short: no title, addressee, or headings. It says management is responsible, the accountant compiled under SSARSs without auditing, reviewing, or verifying, and gives no opinion, conclusion, or assurance.\n\nBirch & Burrow completed the compilation on February 10, Year 3, not on the balance sheet, approval, or delivery date. See [Compilation Report](/aud/attestation-and-review-engagements/sample-accountant-reports#compilation-report).",
+      "text": "This question tests what the date on a compilation report means. The date tells readers when the accountant's work on the statements ended. AR-C 80 requires the report to be dated as of the date the accountant completed the compilation, and to carry the accountant's or firm's signature and the city and state.\n\nThe compilation report is short: one paragraph, with no title, no addressee, and no section headings. It says that management is responsible for the statements, that the accountant performed a compilation under the SSARSs, that the accountant did not audit or review the statements and was not required to verify the information, and that the accountant expresses no opinion or conclusion and provides no assurance. The work the date marks is the compilation itself, which here ended when the accountant finished reading the statements for obvious material misstatements.\n\nThe stem gives four dates, and only one is the end of that work:\n\n| Date | Event | Report date? |\n|---|---|---|\n| December 31, Year 2 | Balance sheet date | No |\n| February 7, Year 3 | Management approves the statements | No |\n| February 10, Year 3 | Birch & Burrow completes the compilation | Yes |\n| February 18, Year 3 | Report goes to the bank | No |\n\nSo the report bears February 10, Year 3. See [Compilation Report](/aud/attestation-and-review-engagements/sample-accountant-reports#compilation-report).",
       "followups": [
         "What sentence in the compilation report shows it gives no assurance?",
         "Why does a compilation report have no title?",
         "Can the report be dated before management approves the statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01172.mcq-explain-choices": 1,
-    "MCQ-AUD-01172.mcq-concept": 2,
+    "MCQ-AUD-01172.mcq-concept": 3,
     "MCQ-AUD-01172.mcq-remember": 1
   }
 }

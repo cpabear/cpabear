@@ -15,21 +15,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00494.mcq-concept.v3",
+      "id": "MCQ-TCP-00494.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Income from a regularly carried on, unrelated business is taxable unless an exclusion applies. A partnership shelters nothing: an exempt partner's share of its unrelated business income keeps that character.\n\n| Polar's income | Rule | Unrelated business income? |\n|---|---|---|\n| Campus cafeteria for students | Convenience exclusion | No |\n| Research for a federal agency | Research income exclusion | No |\n| Thrift shop selling donated clothing | Donated merchandise exclusion | No |\n| Share of a partnership's hotel income | Partner's share of the partnership's unrelated business income | Yes |\n\nSo only the hotel share is taxable. A hotel is not substantially related to education. See [Types of Unrelated Business Income](/tcp/entity-tax-compliance/tax-exempt-organizations#types-of-unrelated-business-income).",
+      "text": "This question tests the exclusions from unrelated business income and one kind of income that is taxed however it is held: an exempt partner's share of a partnership's unrelated business income.\n\nIncome is unrelated business income if it comes from a trade or business, regularly carried on, that is not substantially related to the exempt purpose, unless an exclusion applies. Several activities are excluded by name. A partnership, on the other hand, does not shelter anything: when the partnership runs an unrelated business, the exempt partner's share keeps that character, as if the partner ran the business itself.\n\n| Polar's income | Rule | Unrelated business income? |\n|---|---|---|\n| Campus cafeteria for students | Convenience exclusion | No |\n| Research for a federal agency | Research income exclusion | No |\n| Thrift shop selling donated clothing | Donated merchandise exclusion | No |\n| Share of a partnership's hotel income | Partner's share of the partnership's unrelated business income | Yes |\n\nA hotel is not substantially related to education, so Polar's share of its income is unrelated business income. The other three activities each fall under an exclusion the chapter lists. See [Types of Unrelated Business Income](/tcp/entity-tax-compliance/tax-exempt-organizations#types-of-unrelated-business-income).",
       "followups": [
         "Is bingo income ever taxed?",
         "Which other activities are excluded entirely?",
         "Would research for a private company be excluded too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00494.mcq-explain-choices": 2,
-    "MCQ-TCP-00494.mcq-concept": 3,
+    "MCQ-TCP-00494.mcq-concept": 4,
     "MCQ-TCP-00494.mcq-remember": 1
   }
 }

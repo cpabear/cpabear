@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01002.mcq-concept.v2",
+      "id": "MCQ-BAR-01002.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Material outside the basic financial statements gets different auditor attention:\n\n| Category | Examples | Auditor's role |\n|---|---|---|\n| RSI | MD&A, budgetary comparison, pension and OPEB schedules | Limited procedures; no opinion |\n| Other supplementary information | Combining and individual fund statements, federal awards schedule | When engaged, opinion in relation to the statements as a whole |\n| Other information | Introductory and statistical sections | Read for material inconsistencies |\n\nOnly the combining statements are other supplementary information. See [RSI Versus Other Supplementary Information](/bar/governmental-financial-statements/required-supplementary-information#rsi-versus-other-supplementary-information).",
+      "text": "This question tests the three kinds of material outside the basic financial statements, and how much the auditor says about each.\n\nThe idea: an auditor can report on information only as far as the work done on it supports. Other supplementary information is drawn from the same records as the statements, so it can be tested and reported on in relation to them. RSI is required by GASB, but the auditor only inquires and compares. Other information is only read.\n\n| Category | Examples | Auditor's responsibility |\n|---|---|---|\n| RSI | MD&A, budgetary comparison, pension and OPEB schedules | Limited procedures; no opinion |\n| Other supplementary information | Combining statements, individual fund statements, the schedule of expenditures of federal awards | When engaged, an opinion on whether it is fairly stated in relation to the financial statements as a whole |\n| Other information | The introductory and statistical sections | Read for material inconsistencies; no opinion |\n\nBear City engaged Honeycomb & Hollow to report on supplementary information in relation to the financial statements as a whole. Of the four items, only the combining statements for the nonmajor governmental funds are other supplementary information, so they are the only item that can carry that opinion. The budgetary comparison and the OPEB schedule are RSI, and the property tax tables are other information. See [RSI Versus Other Supplementary Information](/bar/governmental-financial-statements/required-supplementary-information#rsi-versus-other-supplementary-information).",
       "followups": [
         "Why doesn't omitting combining statements depart from GAAP?",
         "Where do combining statements sit in the ACFR?",
         "What does \"in relation to\" the statements mean?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01002.mcq-explain-choices": 1,
-    "MCQ-BAR-01002.mcq-concept": 2,
+    "MCQ-BAR-01002.mcq-concept": 3,
     "MCQ-BAR-01002.mcq-remember": 1
   }
 }

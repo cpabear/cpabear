@@ -3,33 +3,33 @@
   "hash": "15462a9c45ab",
   "answers": [
     {
-      "id": "MCQ-AUD-00005.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00005.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is keeping a retired founding partner's name in the firm name. A firm name may include the names of past owners.\n\n**Selling 60% of its voting rights to non-CPA employees of the firm.** CPAs must hold a majority of both financial interests and voting rights. This would leave CPAs only 40% of the votes.\n\n**Selling 30% of its equity to investors who do not work for the firm.** CPAs would still have a majority. But each non-CPA owner must be actively engaged in serving the firm's clients as a principal occupation.\n\n**Adding \"Members of the AICPA\" though one CPA partner is not a member.** A firm may use this only if all of its CPA owners are AICPA members.\n\n**Keeping a retired founding partner's name in the firm name.** This is the answer. Hollow is a past owner, so the name may stay.",
+      "text": "The answer is keeping a retired founding partner's name in the firm name. The Form of Organization and Name Rule allows a firm name to include the names of past owners, so Hollow's name can stay after she retires.\n\n**Selling 60% of its voting rights to non-CPA employees of the firm.** CPAs must own a majority of the firm in both financial interests and voting rights. The employees may well be actively engaged in the firm's work, but with 60% of the votes, non-CPAs would control the firm and CPAs would hold only 40%.\n\n**Selling 30% of its equity to investors who do not work for the firm.** Thirty percent would leave CPAs with a majority, so the size is not the problem. Each non-CPA owner must be actively engaged in providing services to the firm's clients as his or her principal occupation, and passive outside investors are not.\n\n**Adding \"Members of the AICPA\" though one CPA partner is not a member.** A firm may describe itself as members of the AICPA only if all of its CPA owners are members. One partner is not, so the designation would mislead.\n\n**Keeping a retired founding partner's name in the firm name.** This is the answer. A firm name may include the names of one or more past owners, so keeping a founder's name after she retires and sells her interest back is permitted.\n\nThe two sales fail for different reasons: the voting sale breaks the majority test, and the equity sale breaks the requirement that non-CPA owners work in the firm.",
       "followups": [
         "Who must have ultimate responsibility for the firm's attest work?",
         "Could a non-CPA IT specialist own 10% of the firm?",
         "What forms of organization may a CPA firm take?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00005.mcq-concept.v2",
+      "id": "MCQ-AUD-00005.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The Form of Organization and Name Rule keeps CPA firms under CPA control and firm names honest. A member may practice public accounting only in a form of organization permitted by AICPA Council resolutions, under a name that is not misleading.\n\nNon-CPAs may own part of a firm if:\n\n- CPAs own a majority, in both financial interests and voting rights.\n- Each non-CPA owner actively serves the firm's clients as a principal occupation.\n- A CPA has ultimate responsibility for attest work.\n\nA firm name may include past owners' names. \"Members of the AICPA\" requires that all CPA owners be members.\n\nSo Honeycomb may keep Hollow's name. The other three changes each break a rule. See [Form of Organization and Firm Names](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#form-of-organization-and-firm-names).",
+      "text": "This question tests the Form of Organization and Name Rule, which keeps CPA firms in the hands of CPAs and keeps firm names from misleading the public.\n\nThe rule lets a member practice public accounting only in a form of organization permitted by resolutions of the AICPA's Council, such as a proprietorship, partnership, limited liability partnership or company, or professional corporation, and only under a firm name that is not misleading. Non-CPAs may own part of a firm, within limits:\n\n- CPAs must own a majority of the firm, in both financial interests and voting rights.\n- Each non-CPA owner must be actively engaged in providing services to the firm's clients as his or her principal occupation.\n- A CPA must have ultimate responsibility for the firm's attest work.\n\nThe name rules serve the same purpose. A firm name may include the names of past owners, and a firm may call itself \"Members of the American Institute of Certified Public Accountants\" only if all of its CPA owners are AICPA members.\n\nApplied to Honeycomb & Hollow, the 60% voting sale would put non-CPAs in control, the 30% sale to outside investors would bring in passive owners, and the AICPA designation would be untrue for one partner. Hollow's name is a past owner's name, which the rule expressly permits, so keeping it is the change the firm may make. See [Form of Organization and Firm Names](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#form-of-organization-and-firm-names).",
       "followups": [
         "Could the firm sell 30% to non-CPAs who work there?",
         "What if the non-member partner joined the AICPA?",
         "Can a CPA firm practice as a professional corporation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00005.mcq-explain-choices": 2,
-    "MCQ-AUD-00005.mcq-concept": 2,
+    "MCQ-AUD-00005.mcq-explain-choices": 3,
+    "MCQ-AUD-00005.mcq-concept": 3,
     "MCQ-AUD-00005.mcq-remember": 1
   }
 }

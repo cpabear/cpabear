@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00573.mcq-concept.v2",
+      "id": "MCQ-AUD-00573.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A confirmation persuades only because it is a direct written reply from an outsider. If it may not have come from that outsider, its content proves nothing, even when it agrees with the records.\n\nWarning signs include:\n\n- A reply from an unexpected email address\n- A reply routed through the client\n- Signs that a response was altered\n\nAny of these calls for follow-up, such as contacting the respondent through details the auditor verified. A phone call can help resolve doubt, but it cannot replace the written reply. A reply that proves unreliable also affects the assessed risks, including fraud, and other procedures.\n\nPanda's webmail reply is an unexpected address. See [Is the Response Reliable?](/aud/audit-evidence-and-procedures/external-confirmations#is-the-response-reliable)",
+      "text": "This question tests whether a confirmation response is reliable, which depends on where it came from as much as on what it says.\n\nA confirmation is persuasive only because it is a direct written reply from a third party. If the reply might not have come from that third party, its content proves nothing, however neatly it agrees with the records. So before relying on a response, the auditor considers whether it really came from the confirming party and reached the auditor directly.\n\nWarning signs include:\n\n- A reply from an unexpected email address\n- A reply routed through the client\n- Signs that a response was altered\n\nAny of these calls for follow-up, such as contacting the confirming party directly through details the auditor verified itself. An oral response is not an external confirmation, so a phone call can help resolve doubts but cannot stand in for the written reply.\n\nApplied to Panda: the auditor sent the request to an address it took from the customer's website, but the reply came back from a free webmail account whose name only resembles the customer's. That is the unexpected-address warning sign, so the auditor contacts the customer directly to verify that it sent the reply. If the auditor concludes the response is not reliable, it evaluates the effect on its assessment of the related risks of material misstatement, including the risk of fraud, and on its other procedures. See [Is the Response Reliable?](/aud/audit-evidence-and-procedures/external-confirmations#is-the-response-reliable)",
       "followups": [
         "How does restrictive language affect a response's reliability?",
         "Why isn't an oral response an external confirmation?",
         "What if the client forwards a reply it received?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00573.mcq-explain-choices": 1,
-    "MCQ-AUD-00573.mcq-concept": 2,
+    "MCQ-AUD-00573.mcq-concept": 3,
     "MCQ-AUD-00573.mcq-remember": 1
   }
 }

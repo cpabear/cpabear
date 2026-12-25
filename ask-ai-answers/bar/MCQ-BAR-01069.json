@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01069.mcq-concept.v2",
+      "id": "MCQ-BAR-01069.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Enabling legislation is how a government restricts resources by its own action. It authorizes a levy or charge and requires that the money be used only for named purposes. That requirement must be legally enforceable by an external party.\n\nThe notes must disclose how much of net position is restricted this way. Restrictions from grantors, creditors, or other governments' laws are left out.\n\nSo only the hotel tax and 911 fee ordinances count. See [Restrictions From Enabling Legislation](/bar/governmental-transactions-and-items/net-position-and-components#restrictions-from-enabling-legislation).",
+      "text": "This question tests the note disclosure for net position restricted by enabling legislation.\n\nThe idea: most restrictions come from someone outside the government, such as a grantor, a creditor, or another government's law. Enabling legislation is the one way a government can restrict resources by its own action. Because the restriction is self-made, readers are told how much of net position it covers.\n\nThe rule: enabling legislation authorizes the government to levy or charge for resources and requires that they be used only for the purposes it names, and that requirement must be legally enforceable by an external party. GASB 46 requires the notes to disclose the portion of total net position restricted by enabling legislation. Restrictions imposed by others are left out of that amount.\n\n| Source | Who imposed the restriction | In the disclosure? |\n|---|---|---|\n| Federal highway grant, $800,000 | Grantor | No |\n| Motor fuel tax, $500,000 | The state, another government | No |\n| Hotel tax, $300,000 | The city's own ordinance | Yes |\n| 911 fee, $200,000 | The city's own ordinance | Yes |\n| Debt service reserve, $400,000 | Creditors, by covenant | No |\n\nAll five, $2,200,000 in total, are restricted net position. Only the two the city created, $300,000 + $200,000 = $500,000, make up the disclosure. See [Restrictions From Enabling Legislation](/bar/governmental-transactions-and-items/net-position-and-components#restrictions-from-enabling-legislation).",
       "followups": [
         "What makes a restriction legally enforceable?",
         "What if the city spent hotel tax money on something else?",
         "Can a council resolution count as enabling legislation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01069.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01069.mcq-explain-choices": 1,
-    "MCQ-BAR-01069.mcq-concept": 2,
+    "MCQ-BAR-01069.mcq-concept": 3,
     "MCQ-BAR-01069.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "f5cc835de478",
   "answers": [
     {
-      "id": "MCQ-FAR-00931.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00931.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Polar records the fee and the payable at December 31.\" Intercompany balances must agree before elimination, so the company that has not yet recorded an item does so in the right period.\n\n**Bear reverses the fee to agree with Polar's payable.** Bear's charge for December services is valid. Reversing it would make both records wrong.\n\n**Polar records the fee and the payable at December 31.** This is the answer. Polar owed the fee at year-end. Its payable becomes $44,000 + $6,000 = $50,000, which matches Bear's.\n\n**The group eliminates $44,000 and expenses the difference.** The cause of the $6,000 is known. Forcing it to expense hides Polar's missing entry.\n\n**Polar records the fee when the bill arrives in January.** Polar received the services in December, so the expense and payable belong in Year 2.",
+      "text": "The answer is \"Polar records the fee and the payable at December 31.\" Intercompany balances must agree before they are eliminated, and the company that has not caught up records the item in the right period.\n\n**Bear reverses the fee to agree with Polar's payable.** The fee is a valid charge for December services, so Bear's receivable is right. Reversing it would make the two records agree by making both wrong.\n\n**Polar records the fee and the payable at December 31.** This is the answer. Polar received the services in December, so it owed the fee at year-end. Once Polar records it, both balances are $44,000 + $6,000 = $50,000, and the pair is eliminated in full.\n\n**The group eliminates $44,000 and expenses the difference.** This plugs a difference whose cause is known. Polar owes the fee, so the fix is Polar's entry, after which the whole $50,000 is eliminated.\n\n**Polar records the fee when the bill arrives in January.** Polar received the services in December. Recording the fee in January puts its expense and payable in the wrong year, and the balances still disagree at December 31.\n\nPolar's entry:\n\n```journal\nDec 31, Year 2\nDr. Management fee expense[x] 6,000\nCr. Payable to Bear[l] 6,000\n```\n\nThe consolidation then eliminates the $50,000 receivable and payable, along with Bear's fee revenue and Polar's fee expense.",
       "followups": [
         "What if Bear had billed the fee in error?",
         "Why are intercompany balances eliminated in full?",
         "How is cash mailed by Polar on December 30 handled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00931.mcq-concept.v2",
+      "id": "MCQ-FAR-00931.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Consolidated statements eliminate intercompany balances in full, so the two records must agree first. A difference is often an item one company has not yet recorded. That company records it as of the balance sheet date.\n\nBear performed and billed the services in December, so its $50,000 is right. Polar owed the fee at year-end, even though the bill arrived on January 5. Polar records it, raising its payable to $50,000.\n\nThe consolidation then eliminates the balances, and also Bear's fee revenue against Polar's fee expense.\n\nSee [Reconciling Intercompany Balances](/far/accounting-basics/reconciliations-and-rollforwards#reconciling-intercompany-balances).",
+      "text": "Companies in a group keep two records of every balance between them: Bear's receivable from Polar is Polar's payable to Bear. Consolidated statements eliminate the pair in full, so the two must agree first. A difference left in place would show up as an amount the group owes itself, and one forced out with a plug would hide its cause.\n\nThe reconciliation works like any other with two halves. Most differences are items in transit, recorded by one company and not yet by the other. The chapter lists cash sent but not received, goods shipped FOB shipping point but not yet recorded by the buyer, and a charge the parent has billed that has not reached the subsidiary. Each is recorded as of the balance sheet date by the company that has not caught up.\n\nBear's $6,000 management fee is the third kind. Bear performed the services and billed them in December, so its $50,000 receivable is right. Polar received the services in December, so it owed the fee at year-end, even though the bill reached it on January 5. Polar records the fee as an expense and a payable at December 31, which brings its payable to $50,000.\n\nWith both records at $50,000, the consolidation eliminates the receivable and payable in full, and also Bear's fee revenue against Polar's fee expense, since the group cannot earn revenue from itself.\n\nThe wrong responses either change the record that is right, plug a known difference, or wait for paperwork that only confirms a December expense. See [Reconciling Intercompany Balances](/far/accounting-basics/reconciliations-and-rollforwards#reconciling-intercompany-balances).",
       "followups": [
         "Why must the balances agree before elimination?",
         "How would goods in transit to Polar be handled?",
         "Does the ownership percentage change the elimination?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00931.mcq-explain-choices": 2,
-    "MCQ-FAR-00931.mcq-concept": 2,
+    "MCQ-FAR-00931.mcq-explain-choices": 3,
+    "MCQ-FAR-00931.mcq-concept": 3,
     "MCQ-FAR-00931.mcq-remember": 1
   }
 }

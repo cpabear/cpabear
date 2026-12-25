@@ -3,33 +3,33 @@
   "hash": "2e06adafe59c",
   "answers": [
     {
-      "id": "MCQ-AUD-00145.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00145.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to add a paragraph disclaiming an opinion on management's response. Readers might think the auditor checked it, so the auditor may say the response was not subjected to audit procedures and that no opinion is expressed on it.\n\n**Decline, since management's response may not accompany the letter.** Nothing prohibits including it. The disclaimer handles the risk of misunderstanding.\n\n**Test the corrective actions so the letter can say they work.** AU-C 265 does not require the auditor to evaluate the response. A financial statement audit gives no basis to assure that controls now work.\n\n**Delay the communication until the corrective actions are complete.** The letter is due no later than 60 days after the report release date, whether or not anything is fixed.\n\n**Add a paragraph disclaiming an opinion on management's response.** This is the answer. The firm can meet the board's request without appearing to vouch for the response.",
+      "text": "The answer is to add a paragraph disclaiming an opinion on management's response. When management's written response is included in a document that also contains the auditor's written communication, readers may assume the auditor checked what management says. The auditor may add a paragraph stating that the response was not subjected to the auditing procedures applied in the audit of the financial statements and that it expresses no opinion on it.\n\n**Decline, since management's response may not accompany the letter.** Nothing prohibits including management's written response in the same document. Boards often want to read the two together. The auditor deals with the risk of misunderstanding by making clear that it has not audited the response, not by refusing.\n\n**Test the corrective actions so the letter can say they work.** AU-C 265 does not require the auditor to evaluate management's response, and an audit of the financial statements provides no basis for assuring anyone that controls now work. Saying so in the letter would be the kind of assurance on internal control the communication is built to avoid.\n\n**Delay the communication until the corrective actions are complete.** The written communication is due by its deadline, no later than 60 days after the report release date, whether or not management has fixed anything. Even deficiencies remediated during the audit are communicated, and a promise to fix them neither delays nor replaces the letter.\n\n**Add a paragraph disclaiming an opinion on management's response.** This is the answer. The firm agrees to the board's request and protects readers from assuming the response was audited. Its own communication keeps all the required elements: definitions, descriptions and potential effects, the context about the limits of the audit, and the restricted-use alert.",
       "followups": [
         "Must the auditor include management's response at all?",
         "Can the letter itself suggest remedial actions?",
         "Does including the response change the letter's required elements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00145.mcq-concept.v2",
+      "id": "MCQ-AUD-00145.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Management's response may sit beside the auditor's letter, but readers must not think the auditor stands behind it. Under AU-C 265:\n\n- The auditor's communication need not include a response, and the auditor need not evaluate one.\n- If management's **written response** is in the same document, the auditor **may** add a paragraph disclaiming an opinion on it: it was not subjected to audit procedures.\n- A response or a promise to fix does not change or delay the auditor's own communication.\n\nSo Polar's firm can include the response, add the disclaimer, and send the letter on schedule. See [Management's Response to the Written Communication](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#managements-response-to-the-written-communication).",
+      "text": "This question tests how the auditor handles management's written response to the communication of significant deficiencies. In plain English, the auditor can let management's answer sit next to its letter, but it must make clear that it has not checked what management says.\n\nThe rules under AU-C 265:\n\n- The auditor's communication **need not include** management's response, and the auditor **need not evaluate** one.\n- The auditor **may** include suggestions for remedial action, and the communication **may** describe management's actual or proposed responses. Neither is required.\n- When management's **written response** is included in a document that also contains the auditor's written communication, the auditor **may add a paragraph disclaiming an opinion** on it: the response was not subjected to the auditing procedures applied in the audit of the financial statements, and the auditor expresses no opinion on it.\n- Including a response does not change the auditor's own communication, which keeps its required elements, and a promise to fix the deficiencies does not delay or replace it.\n\nThe reason for the disclaimer is that readers who see the two documents bound together may assume the auditor stands behind both.\n\nAt Polar, management wrote a response describing its corrective actions, the board wants it in the same document, and the firm has not tested the actions. The firm can agree, add the disclaiming paragraph, and send its communication on its normal schedule, with no need to test the actions or wait for them. See [Management's Response to the Written Communication](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#managements-response-to-the-written-communication).",
       "followups": [
         "What wording does the disclaiming paragraph use?",
         "When is Polar's written communication due?",
         "Is the disclaiming paragraph required or optional?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00145.mcq-explain-choices": 2,
-    "MCQ-AUD-00145.mcq-concept": 2,
+    "MCQ-AUD-00145.mcq-explain-choices": 3,
+    "MCQ-AUD-00145.mcq-concept": 3,
     "MCQ-AUD-00145.mcq-remember": 1
   }
 }

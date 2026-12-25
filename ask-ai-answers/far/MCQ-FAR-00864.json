@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00864.mcq-concept.v2",
+      "id": "MCQ-FAR-00864.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Debt-to-EBITDA shows how many years of EBITDA it would take to repay what a company has borrowed. A lower ratio is safer.\n\nDebt-to-EBITDA = interest-bearing debt ÷ EBITDA\n\n- **Debt** is borrowed money, such as notes and bonds, including the current portion. Accounts payable and accrued expenses are left out, unlike in debt-to-assets and debt-to-equity.\n- **EBITDA** is net income plus interest, taxes, depreciation, and amortization.\n\nDebt is measured at year-end, EBITDA for the year. If a loan agreement defines these terms differently, its definitions control. Kodiak's ratio of 2.00 is within its 3.0 limit.\n\nSee [Debt-to-EBITDA](/far/specialized-reporting/financial-ratio-analysis#debt-to-ebitda).",
+      "text": "Debt-to-EBITDA measures leverage against earning power rather than against assets or equity. It answers a lender's practical question: how many years of operating earnings, before interest, taxes, and noncash charges, would it take to repay what the company has borrowed?\n\nDebt-to-EBITDA = interest-bearing debt ÷ EBITDA\n\nTwo definitions matter:\n\n- **Debt** is borrowed money: notes, bonds, and other loans, including the current portion of long-term debt. Operating liabilities such as accounts payable and accrued expenses are left out, which makes this ratio narrower than debt-to-assets and debt-to-equity, which use total liabilities.\n- **EBITDA** is net income plus interest, taxes, depreciation, and amortization.\n\nDebt is measured at year-end and EBITDA for the year. Loan agreements commonly cap the ratio as a covenant, and a covenant test follows the agreement's own definitions when they differ from the usual ones.\n\nFor Kodiak:\n\n| | Amount |\n|---|---:|\n| Current portion of long-term notes | $100,000 |\n| Long-term notes, less current portion | 700,000 |\n| Interest-bearing debt | $800,000 |\n| EBITDA: $220,000 + $60,000 + $70,000 + $50,000 | $400,000 |\n| Debt-to-EBITDA: $800,000 ÷ $400,000 | 2.00 |\n\nAt 2.00, Kodiak is within its 3.0 limit: two years of EBITDA would repay its borrowings. A lower ratio is safer. See [Debt-to-EBITDA](/far/specialized-reporting/financial-ratio-analysis#debt-to-ebitda).",
       "followups": [
         "Why are accounts payable left out of debt here?",
         "Is a debt-to-EBITDA ratio of 2.00 considered safe?",
         "What if the agreement defined debt as total liabilities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00864.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00864.mcq-explain-choices": 1,
-    "MCQ-FAR-00864.mcq-concept": 2,
+    "MCQ-FAR-00864.mcq-concept": 3,
     "MCQ-FAR-00864.mcq-steps": 1
   }
 }

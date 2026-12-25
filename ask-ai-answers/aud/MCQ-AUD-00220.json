@@ -3,33 +3,33 @@
   "hash": "5c674208783e",
   "answers": [
     {
-      "id": "MCQ-AUD-00220.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00220.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the $20,000 overstatement of inventory. Cub's ratio is $3,000,000 ÷ $2,000,000 = 1.50, exactly the covenant minimum, so any overstated current asset hides a violation.\n\n**$12,000 overstatement of equipment.** Equipment is noncurrent, so the ratio does not change. It is also small.\n\n**$20,000 overstatement of inventory.** This is the answer. Corrected current assets are $2,980,000, and $2,980,000 ÷ $2,000,000 = 1.49, below 1.50. That makes it material by nature.\n\n**$100,000 misclassification of selling expense as administrative expense.** This moves money between expense lines. Net income and the ratio stay the same.\n\n**$110,000 overstatement of depreciation expense.** It is below the $120,000 materiality and does not touch current assets or liabilities.",
+      "text": "The answer is the $20,000 overstatement of inventory. None of the four misstatements reaches the $120,000 overall materiality, so the question turns on what each one does, and only one changes the number Cub's lender watches.\n\nCub's reported current ratio is $3,000,000 ÷ $2,000,000 = 1.50, exactly the covenant minimum. Any overstatement of current assets, however small, puts the true ratio below the line.\n\n**$12,000 overstatement of equipment.** Equipment is a noncurrent asset, so correcting it leaves current assets, and the 1.50 ratio, unchanged. At $12,000 it is also only a tenth of materiality.\n\n**$20,000 overstatement of inventory.** This is the answer. Inventory is a current asset. Corrected, current assets are $3,000,000 - $20,000 = $2,980,000, and the ratio is $2,980,000 ÷ $2,000,000 = 1.49, below the covenant's 1.50. The misstatement makes Cub appear to comply with a covenant it actually violates, so it is qualitatively material, though it is only one-sixth of overall materiality.\n\n**$100,000 misclassification of selling expense as administrative expense.** This moves an amount between two operating expense lines. Total expenses, net income, and the current ratio are all unchanged, and $100,000 is below materiality.\n\n**$110,000 overstatement of depreciation expense.** This is the largest of the four and the closest to $120,000, which makes it tempting, but it is still below materiality. It also understates income rather than overstating it, and depreciation touches neither current assets nor current liabilities, so the covenant is unaffected.",
       "followups": [
         "What if inventory were understated by $20,000 instead?",
         "Would an understated accounts payable matter here too?",
         "Can a misstatement that flips profit to loss be small?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00220.mcq-concept.v2",
+      "id": "MCQ-AUD-00220.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A misstatement below overall materiality can still be material because of what it does. This is **qualitative materiality**. Examples are a misstatement that:\n\n- Turns a profit into a loss, or a loss into a profit\n- Causes a debt covenant violation, or hides one\n- Involves fraud or an illegal act\n- Increases management's bonus\n- Hides a change in earnings or another trend\n\nCub's ratio sits exactly on its covenant minimum, so the small inventory error matters to the lender. See [Qualitative Materiality](/aud/audit-planning-and-risk-assessment/materiality#qualitative-materiality).",
+      "text": "This question tests qualitative materiality: a misstatement below overall materiality can still be material because of what it does. The definition asks whether a misstatement would influence the judgment of a reasonable user, and some small misstatements change exactly the facts users act on. Size is only half the test.\n\nThe chapter lists the usual examples, a misstatement that:\n\n- Turns a profit into a loss, or a loss into a profit\n- Causes the entity to violate, or to appear to comply with, a debt covenant\n- Involves fraud or an illegal act\n- Increases management's bonus\n- Hides a change in earnings or another trend\n\nCub's loan agreement makes the current ratio one of those facts, and the reported ratio sits exactly at the minimum:\n\n| Version | Current assets | Current liabilities | Current ratio |\n|---|---:|---:|---:|\n| As reported | $3,000,000 | $2,000,000 | 1.50 |\n| Inventory corrected | $2,980,000 | $2,000,000 | 1.49 |\n\nCorrecting the $20,000 inventory overstatement drops the ratio below 1.50, so the draft statements make Cub appear to comply with a covenant it violates. A lender would want to know that, whatever the amount. The other three misstatements are below $120,000 and leave current assets alone, so none of them touches the covenant or any other feature on the chapter's list.\n\nThat is why the $20,000 overstatement of inventory, the second smallest of the four, is the one most likely material. See [Qualitative Materiality](/aud/audit-planning-and-risk-assessment/materiality#qualitative-materiality).",
       "followups": [
         "Why does fraud make a small misstatement material?",
         "Does qualitative materiality lower overall materiality itself?",
         "How would a misstatement that hides a trend look?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00220.mcq-explain-choices": 2,
-    "MCQ-AUD-00220.mcq-concept": 2,
+    "MCQ-AUD-00220.mcq-explain-choices": 3,
+    "MCQ-AUD-00220.mcq-concept": 3,
     "MCQ-AUD-00220.mcq-remember": 1
   }
 }

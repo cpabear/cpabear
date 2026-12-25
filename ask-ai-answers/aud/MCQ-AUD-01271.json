@@ -3,33 +3,33 @@
   "hash": "514a13655358",
   "answers": [
     {
-      "id": "MCQ-AUD-01271.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01271.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to obtain evidence of the actual shipping date. Professional skepticism means testing an explanation against evidence that could contradict it, without assuming management is dishonest.\n\n**Accept the explanation.** An altered date on a year-end shipping document may signal misstatement, even if it is only one document. The change moves a $240,000 sale from Year 2 into Year 1.\n\n**Obtain evidence of the actual shipping date.** This is the answer. The carrier's records, or the customer's receiving records, come from outside Bear and show when the goods left. If they show January 3, the sale belongs in Year 2.\n\n**Ask for a signed statement.** This is the same explanation from the same person. It says nothing about whether the document is authentic or when the goods shipped.\n\n**Conclude fraud and withdraw.** A skeptical auditor assumes neither honesty nor dishonesty. One altered document calls for investigation, not a conclusion before the evidence is in.",
+      "text": "The answer is to obtain evidence of the actual shipping date, such as the carrier's records. Professional skepticism means probing an explanation with evidence that could contradict it and questioning whether a document is authentic, without assuming that management is dishonest.\n\n**Accept the explanation.** This takes the sales manager's account at face value. An altered date on a year-end shipping document is exactly the kind of condition that may indicate misstatement, and being only one document does not make it unimportant: the change moves a $240,000 sale from Year 2 into Year 1.\n\n**Obtain evidence of the actual shipping date.** This is the skeptical response. The carrier's records, or the customer's receiving records, come from outside Bear and show when the goods actually left. If they show December 30, the explanation holds; if they show January 3, the sale belongs in Year 2.\n\n**Ask for a signed statement.** A written statement repeats the same explanation from the same person. It is still inquiry, and it says nothing about whether the document is authentic or when the goods shipped.\n\n**Conclude fraud and withdraw.** This overstates skepticism. A skeptical auditor assumes neither that management is honest nor that it is dishonest. One altered document calls for investigation, not a conclusion reached before the evidence is in.\n\nThe 6% growth in sales does not change what the altered date calls for.",
       "followups": [
         "What if the carrier's records show January 3?",
         "Does skepticism mean assuming management is dishonest?",
         "How does skepticism apply to reports from the client's systems?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01271.mcq-concept.v2",
+      "id": "MCQ-AUD-01271.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Professional skepticism is an attitude: a questioning mind, alertness to signs of possible misstatement from error or fraud, and a critical assessment of evidence.\n\nA skeptical auditor lets the evidence decide. It does not assume management is dishonest, or unquestionably honest. It probes explanations, looks for evidence that could contradict them, questions whether documents are authentic and reliable, and waits for sufficient evidence before concluding.\n\nHere a hand-changed shipping date moves a $240,000 sale into Year 1. The sales manager's explanation may be true, but it is not evidence. Test it against a source the manager cannot shape, such as the carrier's records.\n\nSee [Professional Skepticism](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#professional-skepticism).",
+      "text": "The question tests professional skepticism: an attitude that includes a questioning mind, alertness to conditions that may indicate misstatement due to error or fraud, and a critical assessment of audit evidence.\n\nIn plain English, a skeptical auditor lets the evidence decide. It does not assume management is dishonest, but it does not assume management is unquestionably honest either. In practice that means probing explanations instead of accepting them at face value, looking for evidence that could contradict management's assertions, questioning whether documents are authentic and information is reliable, and holding off on a conclusion until the evidence is sufficient.\n\nApplied to Bear: a bill of lading with a hand-changed shipping date is a condition that may indicate misstatement, because the change moves a $240,000 sale from January 3, Year 2, into Year 1. The sales manager's explanation may be true, but an explanation is not evidence. The skeptical step is to test it against a source the explanation cannot shape, such as the carrier's record of when the goods left. A signed statement from the same person adds nothing new, and declaring fraud skips the evidence altogether.\n\nThe chapter's section on [Professional Skepticism](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#professional-skepticism) explains the attitude and how it applies from planning through the final review.",
       "followups": [
         "How is skepticism different from professional judgment?",
         "When in the audit does skepticism apply?",
         "How would an auditor look for channel stuffing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01271.mcq-explain-choices": 2,
-    "MCQ-AUD-01271.mcq-concept": 2,
+    "MCQ-AUD-01271.mcq-explain-choices": 3,
+    "MCQ-AUD-01271.mcq-concept": 3,
     "MCQ-AUD-01271.mcq-remember": 1
   }
 }

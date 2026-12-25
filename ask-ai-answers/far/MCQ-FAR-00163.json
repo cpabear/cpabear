@@ -3,33 +3,33 @@
   "hash": "3f26dfb81eda",
   "answers": [
     {
-      "id": "MCQ-FAR-00163.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00163.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is April 10, Year 3. Management looks one year past the date the statements are issued (or available to be issued).\n\n**April 10, Year 2.** This is the issuance date, where the going concern window starts, not ends.\n\n**December 31, Year 2.** This counts from the balance sheet date. The year runs from issuance.\n\n**February 28, Year 3.** This is the note's due date. One debt's maturity does not set the window.\n\n**April 10, Year 3.** This is the answer: one year after issuance. It takes in the $3,000,000 note.",
+      "text": "The answer is April 10, Year 3. Under ASC 205-40, management evaluates whether there is substantial doubt about the entity's ability to continue as a going concern within one year after the date the financial statements are issued (or available to be issued). Polar's statements are issued April 10, Year 2, so the window runs through April 10, Year 3.\n\n**April 10, Year 2.** This is the issuance date itself. It ends the subsequent events period, but it is where the going concern window starts, not where it ends.\n\n**December 31, Year 2.** This looks one year past the balance sheet date, as current liabilities are classified. ASC 205-40 starts the one-year window on the issuance date instead, so the evaluation reaches about three months further.\n\n**February 28, Year 3.** This is the note's due date. The evaluation period is set by the issuance date, not by the maturity of any one obligation. Management must consider every obligation coming due through April 10, Year 3.\n\n**April 10, Year 3.** This is the answer: one year after the April 10, Year 2, issuance date.\n\nThe choice of window matters here. The $3,000,000 note is due February 28, Year 3, more than a year after the balance sheet date, so a window starting at December 31, Year 1, would miss it. Measured from the issuance date, it falls inside the window, and Polar's forecast that it cannot repay the note is a condition that can raise substantial doubt.",
       "followups": [
         "When does substantial doubt exist?",
         "What if Polar's plans could cover the repayment?",
         "Does the evaluation also apply to interim periods?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00163.mcq-concept.v2",
+      "id": "MCQ-FAR-00163.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Financial statements assume the entity will keep operating. Each annual and interim period, management checks that by looking ahead one year from the date the statements are **issued** (or available to be issued), not from the balance sheet date.\n\nSubstantial doubt exists when it is probable that the entity will be unable to meet its obligations as they come due within that year. Management uses what is known or reasonably knowable at issuance.\n\nPolar issues on April 10, Year 2, so the window ends April 10, Year 3. That brings in the February 28, Year 3, note. See [Going Concern](/far/financial-statement-presentation/notes-to-financial-statements#going-concern).",
+      "text": "This question tests the going concern evaluation period under ASC 205-40.\n\nThe idea: financial statements are prepared on the assumption that the entity will keep operating. Each period, management checks whether that assumption still holds by looking ahead a year. The question is where that year begins.\n\nThe rule: for every annual and interim period, management evaluates whether conditions and events, considered together, raise substantial doubt about the entity's ability to continue as a going concern within one year after the date the financial statements are issued (or available to be issued). Substantial doubt exists when it is probable that the entity will be unable to meet its obligations as they become due within that year. The evaluation uses what is known or reasonably knowable at the issuance date, including events after year-end.\n\n| Date | Role |\n|---|---|\n| December 31, Year 1 | Balance sheet date |\n| April 10, Year 2 | Issuance date: the subsequent events period ends, and the going concern window begins |\n| February 28, Year 3 | The $3,000,000 note falls due, inside the window |\n| April 10, Year 3 | The going concern window ends |\n\nStarting the window at issuance means the evaluation looks at the year readers will actually be relying on the statements. For Polar, that brings the February 28, Year 3, note into view, even though it is due more than a year after the balance sheet date. The evaluation runs through April 10, Year 3. See [Going Concern](/far/financial-statement-presentation/notes-to-financial-statements#going-concern).",
       "followups": [
         "What do the notes disclose when doubt is raised?",
         "Can management's plans alleviate the doubt?",
         "When does the liquidation basis apply instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00163.mcq-explain-choices": 2,
-    "MCQ-FAR-00163.mcq-concept": 2,
+    "MCQ-FAR-00163.mcq-explain-choices": 3,
+    "MCQ-FAR-00163.mcq-concept": 3,
     "MCQ-FAR-00163.mcq-remember": 1
   }
 }

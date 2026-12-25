@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00788.mcq-concept.v2",
+      "id": "MCQ-AUD-00788.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under ASC 450-20, a loss is accrued only when it is probable and can be reasonably estimated. Product liability meets both. The employment suit is probable but not estimable, so it is disclosed. The $150,000 supplier suit is only reasonably possible, so it is disclosed.\n\nFor a range, accrue the best estimate if one exists. Only if no amount is better than another is the minimum accrued, with the additional loss disclosed. Panda's lawyer gives $350,000 as best, so accrue that. The auditor checks this against the lawyer's response. See [What the Auditor Is Evaluating](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#what-the-auditor-is-evaluating).",
+      "text": "This question tests both conditions for accruing a loss contingency, and how to measure a loss estimated as a range.\n\nUnder ASC 450-20, a loss is accrued only when it is probable and the amount can be reasonably estimated. Each condition can fail on its own:\n\n| Lawsuit | Probable? | Estimable? | Treatment |\n|---|---|---|---|\n| Product liability | Yes | Yes: $350,000 best estimate within $200,000 to $600,000 | Accrue $350,000 |\n| Employment | Yes | No | Disclose the suit and state that an estimate cannot be made |\n| Supplier contract | No, reasonably possible | $150,000 | Disclose with the estimate; no accrual |\n\nFor a range, the measurement rule has two branches. If an amount in the range is a better estimate than any other, accrue that amount. Only when no amount is better than another does the entity accrue the minimum and disclose the possible additional loss. Panda's lawyer gives $350,000 as the best estimate, so the minimum rule does not apply.\n\nThe auditor's job is to check that Panda followed these rules, using the lawyer's response and management's agreement with it. The total accrual is $350,000. See [What the Auditor Is Evaluating](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#what-the-auditor-is-evaluating).",
       "followups": [
         "Why is an unestimable probable loss not accrued?",
         "What if the supplier suit were remote instead?",
         "Where does the auditor get the lawyer's assessments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-00788.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-00788.mcq-explain-choices": 1,
-    "MCQ-AUD-00788.mcq-concept": 2,
+    "MCQ-AUD-00788.mcq-concept": 3,
     "MCQ-AUD-00788.mcq-steps": 1
   }
 }

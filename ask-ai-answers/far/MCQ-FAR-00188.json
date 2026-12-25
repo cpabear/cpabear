@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00188.mcq-concept.v2",
+      "id": "MCQ-FAR-00188.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Polar recorded the expected loss when it built the allowance. Writing off a specific customer only names which account that loss was.\n\n```journal\nMar 15, Year 2\nDr. Allowance for credit losses[ca] 4,000\nCr. Accounts receivable[a] 4,000\n```\n\nGross receivables and the allowance both fall, so net receivables do not change. No expense account is touched, so net income does not change. Expense comes only from adjusting the allowance to its required balance. See [Recording the Allowance, Write-Offs, and Recoveries](/far/assets/cash-and-receivables#recording-the-allowance-write-offs-and-recoveries).",
+      "text": "This question tests what a write-off does under the allowance method.\n\nThe idea in plain English: Polar already recorded the expected loss when it built the allowance, in the period of the sale. When a specific customer later goes out of business, the loss is not new. Polar is only naming which account the allowance was for.\n\nThe rule: a write-off removes the specific account from both receivables and the allowance. It does **not** create credit loss expense.\n\n| Account | Before | Write-off | After |\n|---|---:|---:|---:|\n| Accounts receivable | Gross | - $4,000 | Gross - $4,000 |\n| Allowance for credit losses | $12,000 | - $4,000 | $8,000 |\n| Net receivables | Gross - $12,000 | No change | Gross - $12,000 |\n\nSince gross receivables and the allowance fall by the same amount, net receivables stay the same, and since the entry debits the allowance rather than an expense, net income is unaffected:\n\n```journal\nMar 15, Year 2\nDr. Allowance for credit losses[ca] 4,000\nCr. Accounts receivable[a] 4,000\n```\n\nCredit loss expense comes only from the adjustment that brings the allowance to its required balance. So the answer is no effect on net receivables and no effect on net income. See [Recording the Allowance, Write-Offs, and Recoveries](/far/assets/cash-and-receivables#recording-the-allowance-write-offs-and-recoveries).",
       "followups": [
         "How does a recovery of a written-off account work?",
         "How does the year-end adjustment set credit loss expense?",
         "What would the direct write-off method record instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00188.mcq-explain-choices": 1,
-    "MCQ-FAR-00188.mcq-concept": 2,
+    "MCQ-FAR-00188.mcq-concept": 3,
     "MCQ-FAR-00188.mcq-remember": 1
   }
 }

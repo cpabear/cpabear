@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00972.mcq-concept.v2",
+      "id": "MCQ-REG-00972.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Inventory keeps moving: goods are sold, cash comes in, and new goods are bought. Two rules let a lender's interest follow the business.\n\n- **After-acquired property.** A clause covering what the debtor owns \"or later acquires\" reaches each new item once the debtor gets rights in it. Consumer goods are the exception: it reaches only those acquired within 10 days after the lender gives value.\n- **Proceeds.** The interest attaches automatically to identifiable proceeds, such as cash, checks, or receivables from selling the collateral. If the original interest was perfected, so is this one.\n\nSo Grizzly's new inventory and sales cash are covered, but its store equipment is not. See [After-Acquired Property and Proceeds](/reg/business-law/debtor-creditor-relationships#after-acquired-property-and-proceeds).",
+      "text": "The question tests two ways a security interest reaches property the debtor did not have when it signed: after-acquired property clauses and proceeds.\n\nThe idea: inventory is always moving. Goods are sold, cash comes in, and new goods are bought with it. A lender secured by inventory would soon have nothing if its interest stayed with the original goods, so Article 9 lets the interest follow the business.\n\nThe rules:\n\n- **After-acquired property.** A clause covering property the debtor \"now owns or later acquires\" attaches the security interest to each new item as soon as the debtor gets rights in it, with no new agreement. The only limit is for consumer goods, which the clause reaches only if acquired within 10 days after the secured party gives value.\n- **Proceeds.** A security interest attaches automatically to identifiable proceeds, such as cash, checks, or accounts receivable, received when the collateral is sold, whether or not the agreement mentions them. If the original interest was perfected, so is the interest in the proceeds.\n\nApplied here: the $180,000 of inventory bought after January 2 is covered by the clause, and the $45,000 in the separate account is identifiable cash proceeds of inventory sales. The store equipment is neither inventory nor proceeds. The collateral totals $225,000.\n\nSee [After-Acquired Property and Proceeds](/reg/business-law/debtor-creditor-relationships#after-acquired-property-and-proceeds).",
       "followups": [
         "Why can buyers take the inventory free of Polar Bank's interest?",
         "Does Polar Bank need a new filing for the new inventory?",
         "Would a supplier's PMSI in new inventory beat Polar Bank?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00972.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00972.mcq-explain-choices": 1,
-    "MCQ-REG-00972.mcq-concept": 2,
+    "MCQ-REG-00972.mcq-concept": 3,
     "MCQ-REG-00972.mcq-steps": 1
   }
 }

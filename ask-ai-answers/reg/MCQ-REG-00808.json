@@ -3,33 +3,33 @@
   "hash": "9b0de7ab5d82",
   "answers": [
     {
-      "id": "MCQ-REG-00808.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00808.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is bonus depreciation on equipment placed in service this year. Items that can affect partners differently are separately stated. Bonus depreciation cannot affect them differently.\n\n**Gain on sale of land used in the business for five years.** This is §1231 gain. Each partner nets it with other §1231 items, so it goes on Schedule K, line 10.\n\n**Interest earned on the partnership's business savings account.** Interest is portfolio income, separately stated on line 5, even on business cash.\n\n**Section 179 expense on equipment placed in service this year.** Its dollar and business income limits apply again to each partner, so it goes on line 12.\n\n**Bonus depreciation on equipment placed in service this year.** This is the answer. It is a depreciation method with no partner-level limit, so it is deducted on page 1 with regular depreciation.",
+      "text": "The answer is bonus depreciation on equipment placed in service this year. An item is separately stated when it can affect partners differently. Bonus depreciation cannot, so it stays in ordinary business income; the other three can.\n\n**Gain on sale of land used in the business for five years.** Land used in a business and held more than a year is §1231 property. Land is not depreciated, so there is no recapture to send to page 1. The gain goes on Form 4797, Part I, and Schedule K, line 10, where each partner nets it with his or her own §1231 gains and losses.\n\n**Interest earned on the partnership's business savings account.** Interest is portfolio income, separately stated on Schedule K, line 5, even when it is earned on the business's own cash.\n\n**Section 179 expense on equipment placed in service this year.** The partnership makes the §179 election, but the deduction is separately stated on Schedule K, line 12, because its dollar limit and business income limit apply again on each partner's return.\n\n**Bonus depreciation on equipment placed in service this year.** This is the answer. Bonus depreciation is a depreciation method applied at the partnership level, with no partner-level limit, so it is deducted on page 1 with regular depreciation.\n\nThe two depreciation choices are the ones to keep apart. Both give a large first-year deduction for new equipment, but only §179 is limited again by the owner. That is also why a software message flagging bonus depreciation in ordinary business income is cleared with a note rather than a change.",
       "followups": [
         "Why does a §179 limit apply again at the partner level?",
         "Would a gain on equipment be separately stated too?",
         "What if Kodiak had held the land only six months?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00808.mcq-concept.v2",
+      "id": "MCQ-REG-00808.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Ordinary business income nets the items every partner treats the same way. An item whose tax result can depend on the partner's own situation goes separately on Schedule K.\n\n| Item | Why | Where |\n|---|---|---|\n| §1231 gain on land | Netted with partner's other §1231 items | Line 10 |\n| Interest on savings | Portfolio income | Line 5 |\n| §179 expense | Partner-level limits | Line 12 |\n| Bonus depreciation | No partner-level limit | Page 1 |\n\nSee [Classification reference](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#classification-reference).",
+      "text": "This question tests the line between ordinary business income and separately stated items. In plain English, ordinary business income is the net of items that every owner treats the same way. Anything whose tax result can depend on the owner's own situation is pulled out and reported on Schedule K, so each owner can apply his or her own rules to it.\n\nApply that test to each item:\n\n| Item | Can it affect partners differently? | Where it goes on Form 1065 |\n|---|---|---|\n| §1231 gain on business land | Yes: each partner nets it with his or her own §1231 items | Schedule K, line 10 |\n| Interest on business savings | Yes: it is portfolio income | Schedule K, line 5 |\n| §179 expense | Yes: its dollar and business income limits apply again to each partner | Schedule K, line 12 |\n| Bonus depreciation | No: there is no partner-level limit | Page 1 depreciation |\n\nBonus depreciation is simply a depreciation method. Once the partnership computes it, every partner takes a share of the result as part of ordinary business income, along with sales, wages, rent, and regular depreciation.\n\nThe same logic explains the §179 contrast. The partnership elects §179, but the limits look at each partner's own total §179 deductions and business income, so the deduction has to reach the partners separately. See [Classification reference](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#classification-reference).",
       "followups": [
         "Which items are nondeductible rather than separately stated?",
         "Where does a partnership report charitable contributions?",
         "Are guaranteed payments part of ordinary business income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00808.mcq-explain-choices": 2,
-    "MCQ-REG-00808.mcq-concept": 2,
+    "MCQ-REG-00808.mcq-explain-choices": 3,
+    "MCQ-REG-00808.mcq-concept": 3,
     "MCQ-REG-00808.mcq-remember": 1
   }
 }

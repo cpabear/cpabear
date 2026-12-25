@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00627.mcq-concept.v3",
+      "id": "MCQ-TCP-00627.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Low basis at contribution mirrors gain not yet taxed. When the partnership sells the land, §704(c) taxes Alex on the deferred gain, and that gain raises Alex's outside basis.\n\n| | Alex | Pat |\n|---|---:|---:|\n| Basis after contribution | $50,000 | $200,000 |\n| Built-in gain ($200,000 - $50,000) | 150,000 | 0 |\n| Later gain ($260,000 - $200,000), split equally | 30,000 | 30,000 |\n| Basis after the sale | $230,000 | $230,000 |\n\nThe tax gain of $210,000 covers the built-in gain, so the ceiling rule does not bind. Both end with equal basis. See [Appreciated Property and §704(c)](/tcp/entity-tax-planning/tax-planning-for-partnerships#appreciated-property-and-704c).",
+      "text": "This question combines two rules: §704(c), which decides who is taxed on a built-in gain, and the basis rules, which carry each partner's taxed income into outside basis.\n\nIn plain English, Alex's low outside basis at contribution is the mirror of the gain he did not pay tax on. Pat paid $200,000 cash and has a $200,000 basis; Alex put in property worth the same but carrying only $50,000 of basis. When the partnership sells the land and §704(c) taxes Alex on the deferred gain, that gain flows into his outside basis and closes the gap.\n\n| | Alex | Pat |\n|---|---:|---:|\n| Outside basis after contribution | $50,000 | $200,000 |\n| Built-in gain ($200,000 - $50,000) | 150,000 | 0 |\n| Later appreciation ($260,000 - $200,000), split 50/50 | 30,000 | 30,000 |\n| Outside basis after the sale | $230,000 | $230,000 |\n\nThe traditional method allocates the full $150,000 to Alex because Sun Bear's $210,000 tax gain is large enough; the ceiling rule does not bind. Both partners end with $230,000 of basis, matching their equal shares of the partnership's $460,000 of cash ($200,000 from Pat plus $260,000 from the sale). The built-in gain was deferred at contribution, taxed to Alex at the sale, and now his basis matches Pat's. See [Appreciated Property and §704(c)](/tcp/entity-tax-planning/tax-planning-for-partnerships#appreciated-property-and-704c).",
       "followups": [
         "Why does a gain allocation increase outside basis?",
         "What if Sun Bear had distributed the land to Pat instead?",
         "When would the ceiling rule bind on this land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00627.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00627.mcq-explain-choices": 2,
-    "MCQ-TCP-00627.mcq-concept": 3,
+    "MCQ-TCP-00627.mcq-concept": 4,
     "MCQ-TCP-00627.mcq-steps": 2
   }
 }

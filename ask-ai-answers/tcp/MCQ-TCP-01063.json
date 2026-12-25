@@ -3,28 +3,28 @@
   "hash": "0db2702c8b10",
   "answers": [
     {
-      "id": "MCQ-TCP-01063.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01063.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $9,000. Dividends are usually excluded, but debt-financed income is taxed in proportion to the debt: $240,000 / $600,000 = 40%. The same share of deductions is allowed.\n\n**$9,000.** This is the answer. 40% × $36,000 = $14,400, less 40% × $11,000 = $4,400 of interest, less the $1,000 specific deduction.\n\n**$13,400.** This deducts no margin interest: $14,400 - $1,000. The 40% share of the interest is deductible.\n\n**$14,000.** This uses the 60% not financed by debt: 60% × ($36,000 - $11,000) - $1,000.\n\n**$24,000.** This taxes all the dividends and deducts all the interest: $36,000 - $11,000 - $1,000. Only the debt-financed share counts.",
+      "text": "The answer is $9,000. Dividends are normally excluded from UBTI, but income from debt-financed property is taxed in proportion to the debt, and the same proportion of the property's deductions is allowed.\n\nThe debt-financed percentage is average acquisition indebtedness divided by average adjusted basis: $240,000 / $600,000 = 40%.\n\n**$9,000.** This is the answer. Gross UBTI is 40% × $36,000 = $14,400, the deductible interest is 40% × $11,000 = $4,400, and $14,400 - $4,400 - $1,000 specific deduction = $9,000.\n\n**$13,400.** This taxes the right share of the dividends, $14,400, but deducts none of the margin interest, leaving $14,400 - $1,000. The debt-financed percentage applies to the deductions too, so $4,400 of the interest is allowed.\n\n**$14,000.** This uses 60%, the share of the basis that is not financed by debt: 60% × ($36,000 - $11,000) = $15,000, less $1,000. The taxable share is the debt-financed percentage, debt over basis, which is 40%.\n\n**$24,000.** This taxes all of the dividends and deducts all of the interest: $36,000 - $11,000 - $1,000. Only the debt-financed share of the income and deductions counts; the rest of the dividends stays excluded.\n\n| Item | Total | Debt-financed share (40%) |\n|---|---:|---:|\n| Dividends | $36,000 | $14,400 |\n| Margin interest | (11,000) | (4,400) |\n| Net | $25,000 | $10,000 |\n| Specific deduction | | (1,000) |\n| UBTI | | $9,000 |\n\nThe $20,000 of bank interest is excluded passive income and plays no part.",
       "followups": [
         "How would paying down the margin loan change the percentage?",
         "Is gain on selling the stock taxed as well?",
         "What tax rate applies to Grizzly's $9,000 of UBTI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01063.mcq-concept.v3",
+      "id": "MCQ-TCP-01063.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "An exempt organization that borrows to invest pays tax on the share of income the debt financed, even on normally excluded dividends, interest, rent, or gain.\n\nThe share is average acquisition indebtedness divided by average adjusted basis. The same share of the property's deductions is allowed, followed by the $1,000 specific deduction.\n\nHere the share is $240,000 / $600,000 = 40%: $14,400 of dividends less $4,400 of interest less $1,000 is $9,000. The bank interest has no debt behind it, so it stays excluded. See [Debt-Financed Property](/tcp/entity-tax-compliance/tax-exempt-organizations#debt-financed-property).",
+      "text": "The question tests debt-financed property, the rule that turns otherwise excluded investment income into unrelated business income when the investment is bought with borrowed money.\n\nThe idea: an exempt organization that borrows to buy investments is using its exemption to leverage up, earning untaxed income on money that is not its own. To prevent that, the Code taxes the share of the income that the debt financed.\n\nThe rule: when an exempt organization buys income-producing property with borrowed money, part of the income, and part of any gain on sale, is UBTI, even if it would otherwise be excluded as dividends, interest, rent, or a capital gain. The taxable share is the debt-financed percentage: average acquisition indebtedness for the year divided by the property's average adjusted basis. The same percentage of the property's deductions is allowed. Then the usual $1,000 specific deduction applies.\n\nApplied to Grizzly: the stock was bought partly on margin, so it is debt-financed property. The debt-financed percentage is $240,000 / $600,000 = 40%. Of the $36,000 of dividends, $14,400 is gross UBTI, and $4,400 of the $11,000 of margin interest is deductible, leaving $10,000. After the $1,000 specific deduction, UBTI is $9,000. The bank interest has no debt behind it, so it stays excluded.\n\nThe chapter's example uses a rented building, in [Debt-Financed Property](/tcp/entity-tax-compliance/tax-exempt-organizations#debt-financed-property).",
       "followups": [
         "Why is rent from real property normally excluded?",
         "Would a debt-free stock purchase produce any UBTI?",
         "Is the same percentage used for a building's depreciation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01063.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01063.mcq-explain-choices": 3,
-    "MCQ-TCP-01063.mcq-concept": 3,
+    "MCQ-TCP-01063.mcq-explain-choices": 4,
+    "MCQ-TCP-01063.mcq-concept": 4,
     "MCQ-TCP-01063.mcq-steps": 2
   }
 }

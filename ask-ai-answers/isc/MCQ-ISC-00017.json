@@ -3,33 +3,33 @@
   "hash": "5b6717dd7148",
   "answers": [
     {
-      "id": "MCQ-ISC-00017.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00017.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is notifying Bear promptly of a security incident affecting its data. Under SaaS the provider runs the application and everything beneath it, so it is the one placed to detect incidents and tell Bear.\n\n**Deciding which Bear employees get administrator rights.** Identity and access management stays with the customer under every service model, including SaaS.\n\n**Classifying Bear's data by its sensitivity.** Data classification and protection always remain the customer's job.\n\n**Notifying Bear promptly of a security incident affecting its data.** This is the answer. It is one of the provider's usual duties. Bear cannot see inside the provider's environment, so it depends on being told.\n\n**Performing the complementary user entity controls in the provider's SOC report.** These are, by definition, controls the provider assumes customers perform. Bear should confirm that it does.",
+      "text": "The answer is notifying Bear promptly of a security incident affecting its data. Under SaaS the provider runs the application and every layer beneath it, so it is the one in a position to detect incidents there, and prompt notice to affected customers is one of its usual responsibilities.\n\n**Deciding which Bear employees get administrator rights.** Identity and access management stays with the customer under every service model, even SaaS. Bear decides who needs administrator rights and sets them up in the application.\n\n**Classifying Bear's data by its sensitivity.** Data classification and protection always remain the customer's job, whatever the service model. Bear knows which of its data is sensitive and how it must be handled.\n\n**Notifying Bear promptly of a security incident affecting its data.** This is the answer. The chapter lists the provider's usual responsibilities: operating and securing the layers it controls, keeping the service available as the SLA promises, notifying customers promptly of security incidents and outages that affect them, handling data lawfully, and giving customers assurance through SOC reports. Bear cannot see into the provider's environment, so it depends on the provider to tell it.\n\n**Performing the complementary user entity controls in the provider's SOC report.** Complementary user entity controls are, by definition, the controls the provider assumes its customers will perform. They are Bear's, and Bear should confirm that it actually performs them.\n\nThe three wrong choices all sit on the customer's side of the line: access, data, and the user entity controls stay with Bear even though the provider runs almost the whole stack.",
       "followups": [
         "What should Bear's contract say about incident notification?",
         "Who keeps the SaaS application available if a server fails?",
         "How does Bear get assurance over the provider's controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00017.mcq-concept.v2",
+      "id": "MCQ-ISC-00017.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The provider must deliver its service on the terms of its contract and service level agreement. Its usual duties are:\n\n- operating and securing the layers it controls,\n- keeping the service available as the agreement promises,\n- notifying customers promptly of security incidents and outages,\n- handling data lawfully, and returning or deleting it when the contract ends,\n- giving customers assurance over its controls, usually through SOC reports.\n\nThe customer keeps identity and access management, data classification and protection, and the complementary user entity controls in the SOC report. So Bear should check that the contract assigns duties clearly and monitor the provider. See [Role and Responsibilities of the Cloud Service Provider](/isc/information-systems/it-infrastructure#role-and-responsibilities-of-the-cloud-service-provider).",
+      "text": "This question tests the cloud service provider's own responsibilities, and how they differ from the duties the customer keeps.\n\nThe provider's role is to deliver the service it sells, on the terms in its contract and service level agreement (SLA). Whatever the model, the chapter lists five responsibilities it usually has:\n\n1. Operating and securing the layers it controls: always the facilities, hardware, network, and virtualization layer, plus the operating system under PaaS and the application under SaaS.\n2. Keeping the service available as the SLA promises, with its own redundancy, backups, and disaster recovery, and a controlled change process.\n3. Notifying customers promptly of security incidents and outages that affect them.\n4. Handling data lawfully, and returning or deleting it when the contract ends.\n5. Giving customers assurance over its controls, usually through SOC reports.\n\nThe customer keeps its own side under every model:\n\n| Customer duty | Why it stays with the customer |\n|---|---|\n| Identity and access management | The customer decides who should have access to its systems |\n| Data classification and protection | The data is the customer's |\n| Complementary user entity controls | The provider's SOC report assumes the customer performs them |\n\nBear uses SaaS, so the provider runs nearly everything, yet administrator rights, data classification, and the CUECs remain Bear's. Prompt incident notification is on the provider's list, which makes it the answer. The customer's job is to confirm that the contract assigns these duties clearly and to monitor that the provider meets them. See [Role and Responsibilities of the Cloud Service Provider](/isc/information-systems/it-infrastructure#role-and-responsibilities-of-the-cloud-service-provider).",
       "followups": [
         "What happens to Bear's data when the contract ends?",
         "How should Bear monitor whether the provider meets the SLA?",
         "Who configures the SaaS application's settings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00017.mcq-explain-choices": 2,
-    "MCQ-ISC-00017.mcq-concept": 2,
+    "MCQ-ISC-00017.mcq-explain-choices": 3,
+    "MCQ-ISC-00017.mcq-concept": 3,
     "MCQ-ISC-00017.mcq-remember": 1
   }
 }

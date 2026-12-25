@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01327.mcq-concept.v2",
+      "id": "MCQ-REG-01327.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The payroll factor measures where the company's workforce does its work. It compares pay of employees working in the state with total pay everywhere. Where they live, and where payroll is processed, do not matter.\n\nState A payroll is $600,000 + $400,000 = $1,000,000 of $2,000,000, or 50%. The equally weighted percentage is (20% + 50% + 20%) ÷ 3 = 30%, applied to business income. Nonbusiness interest is allocated to the commercial domicile, State B, so State A does not tax it.\n\nSee [The traditional three-factor formula](/reg/taxation-of-entities/state-and-local-taxation#the-traditional-three-factor-formula).",
+      "text": "The question tests the payroll factor of UDITPA's three-factor formula, and in particular which state gets an employee's pay.\n\nThe idea: each factor measures how much of the business's activity happens in the state. The payroll factor measures where the company's workforce does its work, because that is where the business uses the state's labor.\n\nThe rule: the payroll factor compares compensation paid to employees working in the state with total compensation everywhere. Under the equally weighted formula, the apportionment percentage is the average of the property, payroll, and sales factors, and the state taxes that percentage of apportionable business income. Nonbusiness income is not apportioned; nonbusiness interest goes to the commercial domicile.\n\nApplied to Polar: everyone at the State A plant works in State A, whether they live in State A or State B, and it does not matter that payroll is processed at headquarters in State B. State A payroll is $600,000 + $400,000 = $1,000,000, half of the $2,000,000 total. The percentage is (20% + 50% + 20%) ÷ 3 = 30%, so State A taxes 30% × $3,000,000 = $900,000. The $150,000 of nonbusiness interest is allocated to State B, Polar's commercial domicile.\n\nThe chapter explains each factor in [The traditional three-factor formula](/reg/taxation-of-entities/state-and-local-taxation#the-traditional-three-factor-formula).",
       "followups": [
         "How would double-weighting the sales factor change the answer?",
         "What property values go into the property factor?",
         "Which sales go in the numerator of the sales factor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01327.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-01327.mcq-explain-choices": 1,
-    "MCQ-REG-01327.mcq-concept": 2,
+    "MCQ-REG-01327.mcq-concept": 3,
     "MCQ-REG-01327.mcq-steps": 1
   }
 }

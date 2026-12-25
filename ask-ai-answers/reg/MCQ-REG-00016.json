@@ -3,28 +3,28 @@
   "hash": "8c87e88998b4",
   "answers": [
     {
-      "id": "MCQ-REG-00016.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00016.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $3,000. The §6694(b) penalty for willful or reckless conduct is the greater of $5,000 or 75% of the preparer's income from the return. It is reduced by any §6694(a) penalty already paid for the same return.\n\n**$0.** Paying the first penalty reduces the second but does not cancel it.\n\n**$3,000.** This is the answer. 75% × $12,000 = $9,000, which is more than $5,000. After the $6,000 already paid, $9,000 - $6,000 = $3,000.\n\n**$9,000.** This is the full §6694(b) penalty, without the $6,000 reduction.\n\n**$12,000.** This uses the client's tax as the base: 75% × $24,000 = $18,000, and $18,000 - $6,000 = $12,000. The base is Alex's $12,000 fee.",
+      "text": "The answer is $3,000. The §6694(b) penalty is the greater of $5,000 or 75% of the income Alex derived from the return, and it is reduced by any §6694(a) penalty paid for the same return: the greater of $5,000 or 75% × $12,000 = $9,000, less the $6,000 already paid, leaves $3,000.\n\n**$0.** This treats the §6694(a) payment as a bar to §6694(b). It is not. The two penalties do not stack, but paying the first only reduces the second, so Alex still owes the difference.\n\n**$3,000.** This is the answer. 75% × $12,000 = $9,000, which is more than $5,000, so the §6694(b) penalty is $9,000. Subtracting the $6,000 §6694(a) penalty Alex paid leaves $9,000 - $6,000 = $3,000. In total Alex pays $9,000 of §6694 penalties for this return.\n\n**$9,000.** This is the §6694(b) penalty before the reduction. The Code reduces it by any §6694(a) penalty paid for the same position, so charging the full $9,000 on top of the $6,000 would stack the penalties.\n\n**$12,000.** This uses the wrong base: 75% of the client's $24,000 understatement is $18,000, and $18,000 - $6,000 = $12,000. The preparer penalties are measured by the income the preparer derived from the return, the $12,000 fee, not by the client's tax.\n\nThe $6,000 §6694(a) penalty itself checks out: the greater of $1,000 or 50% × $12,000 = $6,000.",
       "followups": [
         "What if the IRS had assessed only §6694(b)?",
         "Could the IRS also seek an injunction against Alex?",
         "Could Alex also face criminal prosecution for this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00016.mcq-concept.v3",
+      "id": "MCQ-REG-00016.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The Code has two levels of penalty for a preparer whose position understates a client's tax:\n\n| | §6694(a) | §6694(b) |\n|---|---|---|\n| Conduct | A position the preparer knew or should have known was unreasonable | A willful attempt to understate tax, or reckless or intentional disregard of rules and regulations |\n| Penalty | Greater of $1,000 or 50% of the preparer's income from the return | Greater of $5,000 or 75% of the preparer's income from the return |\n\nThe two do not add together. The §6694(b) penalty is reduced by any §6694(a) penalty paid for the same position.\n\nAlex fabricated deductions, so §6694(b) applies, less what Alex already paid. The client's $24,000 understatement does not enter the computation, because both penalties are based on the preparer's income. See [Willful or Reckless Conduct: §6694(b)](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#willful-or-reckless-conduct-6694b).",
+      "text": "This question tests the §6694(b) penalty for willful or reckless conduct, and how it interacts with §6694(a).\n\nIn plain English, the Code has two tiers of penalty for a preparer whose position understates a client's tax. The lower tier punishes carelessness about the standards; the higher tier punishes deliberate or reckless cheating. A preparer who falls into both pays the higher amount, not both added together.\n\n| | §6694(a) | §6694(b) |\n|---|---|---|\n| Conduct | A position the preparer knew or should have known was unreasonable | A willful attempt to understate tax, or reckless or intentional disregard of rules and regulations |\n| Penalty | Greater of $1,000 or 50% of the preparer's income from the return | Greater of $5,000 or 75% of the preparer's income from the return |\n\nThe interaction rule: the §6694(b) penalty is reduced by any §6694(a) penalty paid for the same position.\n\nAlex fabricated deductions, a willful attempt to understate tax. The §6694(b) penalty is the greater of $5,000 or 75% × $12,000 = $9,000. Alex already paid $6,000 under §6694(a), so the §6694(b) penalty is reduced to $9,000 - $6,000 = $3,000. The $24,000 understatement plays no part, because both penalties are measured by the preparer's income from the return. See [Willful or Reckless Conduct: §6694(b)](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#willful-or-reckless-conduct-6694b).",
       "followups": [
         "Is reckless disregard enough for §6694(b) without intent?",
         "Can Circular 230 sanctions apply on top of these penalties?",
         "Is Alex's conduct also aiding and abetting under §6701?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00016.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00016.mcq-explain-choices": 3,
-    "MCQ-REG-00016.mcq-concept": 3,
+    "MCQ-REG-00016.mcq-explain-choices": 4,
+    "MCQ-REG-00016.mcq-concept": 4,
     "MCQ-REG-00016.mcq-steps": 2
   }
 }

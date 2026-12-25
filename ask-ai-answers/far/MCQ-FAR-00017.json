@@ -3,33 +3,33 @@
   "hash": "90938cd93330",
   "answers": [
     {
-      "id": "MCQ-FAR-00017.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00017.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Neutrality, a component of faithful representation.\" Choosing the estimate that hits a bonus target is bias, even if each estimate is honestly labeled.\n\n**Neutrality, a component of faithful representation.** This is the answer. Neutral information is free from bias in selection or presentation.\n\n**Predictive value, a component of relevance.** This is about helping users predict outcomes. The problem here is how the amount is chosen.\n\n**Freedom from error, a component of faithful representation.** An estimate can be free from error if clearly described as one and properly prepared. The defect here is bias.\n\n**Verifiability, an enhancing qualitative characteristic.** Independent observers might well agree each estimate is acceptable. The bias is in which one is picked.",
+      "text": "The answer is \"Neutrality, a component of faithful representation.\" Picking among acceptable estimates to hit a bonus target is bias in selection, even when every estimate is honestly labeled.\n\n**Neutrality, a component of faithful representation.** This is the answer. A neutral depiction is free from bias in the selection or presentation of information. Kodiak's management lets the bonus plan decide which estimate to report, so the choice is slanted toward a desired result. Because faithful representation is a fundamental characteristic, information that lacks it is not useful, however relevant it is.\n\n**Predictive value, a component of relevance.** Predictive value concerns whether information helps users form expectations about future outcomes. A warranty liability can have that value. The problem here is not the kind of information reported but the slant in choosing the amount.\n\n**Freedom from error, a component of faithful representation.** This is the closest wrong answer. Free from error means the description has no errors or omissions, and an estimate can meet it if it is clearly described as an estimate and the process used to make it was applied without error. Kodiak describes each amount accurately as an estimate, so the defect is bias, not error.\n\n**Verifiability, an enhancing qualitative characteristic.** Verifiability means knowledgeable, independent observers could reach consensus that a depiction is faithful, and each of Kodiak's acceptable estimates may well pass that test. The practice most directly fails a fundamental characteristic, through bias in what is selected.",
       "followups": [
         "Can an estimate ever be free from error?",
         "Would always choosing the lowest estimate also impair neutrality?",
         "What term did faithful representation replace?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00017.mcq-concept.v2",
+      "id": "MCQ-FAR-00017.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Faithful representation, a fundamental characteristic, has three components:\n\n- **Complete:** includes all a user needs to understand the item.\n- **Neutral:** free from bias in selection or presentation.\n- **Free from error:** no errors or omissions in the description or process. It does not mean perfectly precise.\n\nNeutrality is about why something is chosen. Kodiak's numbers are accurate and labeled, but management picks them to meet a bonus target. An accurate description cannot cure that bias.\n\nSee [Faithful Representation](/far/introduction-and-conceptual-framework/conceptual-framework#faithful-representation).",
+      "text": "This question tests neutrality, one of the three components of faithful representation.\n\nFaithful representation is a fundamental qualitative characteristic. Information faithfully represents an economic phenomenon when it is:\n\n- **Complete:** it includes everything a user needs to understand the phenomenon.\n- **Neutral:** it is free from bias in the selection or presentation of information.\n- **Free from error:** the description has no errors or omissions. This does not mean perfect precision: an estimate can be free from error if it is clearly described as an estimate and the process used to make it was applied without error.\n\nNeutrality is about the reason behind a choice. Information is biased when it is selected or presented to steer users toward a result. An accurate description of each number does not cure that, because the bias lies in which number is chosen.\n\nKodiak's practice fits exactly. Each estimate is acceptable and accurately labeled, so nothing suggests an error. But management chooses among them by asking which one meets the earnings target in the executive bonus plan, so the selection is biased. That impairs neutrality, and because faithful representation is fundamental, the damage is serious: information without it is not useful. That is why the answer is neutrality, a component of faithful representation. See [Faithful Representation](/far/introduction-and-conceptual-framework/conceptual-framework#faithful-representation).",
       "followups": [
         "What does completeness require of a depiction?",
         "Why is faithful representation a fundamental characteristic?",
         "How does verifiability relate to faithful representation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00017.mcq-explain-choices": 2,
-    "MCQ-FAR-00017.mcq-concept": 2,
+    "MCQ-FAR-00017.mcq-explain-choices": 3,
+    "MCQ-FAR-00017.mcq-concept": 3,
     "MCQ-FAR-00017.mcq-remember": 1
   }
 }

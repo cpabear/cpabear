@@ -3,33 +3,33 @@
   "hash": "887fe7abad11",
   "answers": [
     {
-      "id": "MCQ-AUD-00737.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00737.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as a current asset, separate from accounts payable. A debit balance is a claim against that vendor.\n\n**As a current asset, separate from accounts payable.** This is the answer. Duplicate payments are a receivable, and advances are a prepayment. Accounts payable stays at the $620,000 of credit balances.\n\n**As a reduction of the credit balances in accounts payable.** This is the ledger's netting: $620,000 - $35,000 = $585,000. It understates liabilities and assets by $35,000 and can hide an unrecovered overpayment.\n\n**As an addition to the credit balances in accounts payable.** This would report $620,000 + $35,000 = $655,000 of payables. But Kodiak does not owe the $35,000.\n\n**As an expense of the year in which the payments were made.** A duplicate payment is usually recoverable, and an advance becomes inventory or an expense only when the goods or services arrive.",
+      "text": "The answer is as a current asset, separate from accounts payable. A debit balance is a claim against that vendor, not a reduction of what Kodiak owes its other vendors.\n\n**As a current asset, separate from accounts payable.** This is the answer. The duplicate payments are amounts the vendors owe Kodiak, so they become a receivable, and the advance payments are goods or services Kodiak has paid for, so they become a prepayment. Accounts payable is reported at the $620,000 of credit balances, with the $35,000 shown among current assets.\n\n**As a reduction of the credit balances in accounts payable.** This is what the ledger's net total does: $620,000 - $35,000 = $585,000. GAAP does not allow a debit balance with one vendor to be offset against amounts owed to different vendors. Netting understates both the liabilities and the assets by $35,000, and it can hide an overpayment that was never recovered.\n\n**As an addition to the credit balances in accounts payable.** This would report $620,000 + $35,000 = $655,000 of payables. But the debit balances are amounts the vendors owe Kodiak or goods Kodiak has already paid for, not amounts Kodiak owes.\n\n**As an expense of the year in which the payments were made.** A duplicate payment is usually recoverable from the vendor, and an advance becomes inventory or an expense only when the goods or services arrive. Neither is an expense now.\n\nThe agreement of the $585,000 net total with the general ledger and the two clean confirmations are there to distract. They show the records are consistent, not that the debit balances are presented correctly.",
       "followups": [
         "What should the auditor do about the duplicate payments?",
         "Which debit balances does the auditor investigate first?",
         "Do debit balances ever suggest a fictitious vendor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00737.mcq-concept.v2",
+      "id": "MCQ-AUD-00737.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A vendor with a debit balance owes the client, not the other way around. This happens when the client pays an invoice twice, pays in advance, or returns goods after paying for them. The amount is an asset. It cannot be offset against amounts owed to other vendors, so the auditor proposes reclassifying material debit balances to current assets.\n\nThe auditor also investigates the larger ones by examining the related payments and correspondence. Netting can hide an unrecovered overpayment or a payment to a vendor that does not exist. A duplicate payment also signals that expenditure cycle controls failed.\n\nSo Kodiak should show $620,000 as accounts payable and $35,000 as current assets, even though the net $585,000 agrees with the general ledger. See [Debit Balances in Accounts Payable](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#debit-balances-in-accounts-payable).",
+      "text": "This question tests how debit balances in accounts payable are presented, and why the auditor looks for them.\n\nIn plain English, a vendor with a debit balance owes the client, not the other way around. That happens when the client pays an invoice twice, pays in advance, or returns goods after paying for them. The amount is a claim against that vendor, so it is an asset. GAAP does not allow it to be offset against amounts owed to different vendors, because netting understates both the liability and the asset.\n\nFor Kodiak:\n\n| | Amount |\n|---|---|\n| Credit balances, 140 vendors: accounts payable | $620,000 |\n| Debit balances, 6 vendors: current assets | $35,000 |\n| Net total in the subsidiary ledger | $585,000 |\n\nThe ledger's $585,000 agrees with the general ledger, but agreement shows only that the records are consistent. Presented that way, payables and current assets would each be understated by $35,000. The auditor proposes reclassifying material debit balances to current assets: a receivable for the duplicate payments and a prepayment for the advances.\n\nThe auditor's work goes further than presentation. It investigates the larger debit balances by examining the related payments and correspondence, since netting can hide an overpayment that was never recovered or a payment to a vendor that does not exist. And a debit balance caused by a duplicate payment is a sign that the expenditure cycle's controls failed. See [Debit Balances in Accounts Payable](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#debit-balances-in-accounts-payable).",
       "followups": [
         "Which control should have stopped the duplicate payments?",
         "How would the reclassification entry look?",
         "Do returned goods create a debit balance too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00737.mcq-explain-choices": 2,
-    "MCQ-AUD-00737.mcq-concept": 2,
+    "MCQ-AUD-00737.mcq-explain-choices": 3,
+    "MCQ-AUD-00737.mcq-concept": 3,
     "MCQ-AUD-00737.mcq-remember": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "0ff94664fc45",
   "answers": [
     {
-      "id": "MCQ-TCP-01002.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01002.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $12,000; $48,000. Only the part of the minimum that the 40% share fails to cover is a guaranteed payment.\n\n**$0; $60,000.** Dana's share of $120,000 is only $48,000. The extra $12,000 is a guaranteed payment.\n\n**$12,000; $43,200.** This figures 40% after deducting the payment. The share is figured before it.\n\n**$12,000; $48,000.** This is the answer. 40% × $120,000 = $48,000, which is $12,000 short of $60,000.\n\n**$60,000; $24,000.** This treats the whole minimum as guaranteed, which would fit only a fixed payment on top of a share.",
+      "text": "The answer is $12,000; $48,000. When an agreement promises a partner a share of income but not less than a minimum, only the part of the minimum that the share fails to cover is a guaranteed payment. The share itself, figured before any guaranteed payment, remains the partner's distributive share.\n\n**$0; $60,000.** This treats the whole $60,000 as a distributive share. Dana's 40% share of Kodiak's $120,000 is only $48,000. The $12,000 the other partners make up is a guaranteed payment, which Kodiak deducts.\n\n**$12,000; $43,200.** This gets the guaranteed payment right but figures Dana's 40% after deducting it: 40% × $108,000. Her share is figured before any guaranteed payment, so the deduction for her shortfall falls entirely on the other partners.\n\n**$12,000; $48,000.** This is the answer. Her share is 40% × $120,000 = $48,000, which falls $12,000 short of $60,000. The $12,000 is a guaranteed payment, and the $48,000 is her distributive share.\n\n**$60,000; $24,000.** This treats the whole minimum as a guaranteed payment, deducts it, and gives Dana 40% of the $60,000 left. That would be right for a fixed $60,000 payment on top of a 40% share. A minimum is different: only the shortfall is guaranteed.\n\n| | Dana | Other partners |\n|---|---|---|\n| Guaranteed payment | $12,000 | $0 |\n| Distributive share of $108,000 | $48,000 | $60,000 |\n| **Total income** | **$60,000** | **$60,000** |",
       "followups": [
         "What if Kodiak's income were $200,000 instead?",
         "Is the $12,000 subject to self-employment tax?",
         "Is the $60,000 of cash itself taxable to Dana?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01002.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01002.mcq-explain-choices": 2,
+    "MCQ-TCP-01002.mcq-explain-choices": 3,
     "MCQ-TCP-01002.mcq-concept": 1,
     "MCQ-TCP-01002.mcq-steps": 1
   }

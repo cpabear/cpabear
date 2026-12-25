@@ -3,16 +3,16 @@
   "hash": "d40022325a82",
   "answers": [
     {
-      "id": "MCQ-REG-00793.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00793.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $21,000: $13,000 of stock basis after the adjustments that come before losses, plus $8,000 of debt basis from Derek's direct loan.\n\n**$13,000.** This is only the stock basis: $20,000 + $4,000 - $10,000 - $1,000. Once losses use up stock basis, they reduce debt basis, so the $8,000 loan supports $8,000 more.\n\n**$21,000.** This is the answer. Tax-exempt interest raises stock basis. The distribution and penalties lower it before any loss, leaving $13,000. Adding $8,000 gives $21,000. The other $30,000 - $21,000 = $9,000 is suspended and carried forward.\n\n**$26,000.** This adds the $5,000 bank loan Derek guaranteed. A guarantee gives no debt basis, because Kodiak owes the bank, not Derek.\n\n**$30,000.** This takes the loss before the distribution. Basis would then be $20,000 + $4,000 - $1,000 + $8,000 = $31,000, enough for the whole loss. But distributions reduce stock basis before losses do.",
+      "text": "The answer is $21,000. After the basis adjustments that come before losses, Derek has $13,000 of stock basis, and his direct loan gives him $8,000 of debt basis: $13,000 + $8,000 = $21,000.\n\n**$13,000.** This is Derek's stock basis after the income, distribution, and nondeductible items: $20,000 + $4,000 - $10,000 - $1,000 = $13,000. It stops there and leaves out his debt basis. Once losses reduce stock basis to zero, they reduce debt basis, and Derek's $8,000 loan made directly to Kodiak gives him $8,000 more.\n\n**$21,000.** This is the answer. Stock basis rises for the tax-exempt interest, then falls for the distribution and the penalties, leaving $13,000. The $30,000 loss uses that $13,000 and then the $8,000 of debt basis, so $21,000 is deductible and $30,000 - $21,000 = $9,000 is suspended and carried forward.\n\n**$26,000.** This counts the $5,000 bank loan Derek guaranteed: $21,000 + $5,000. A guarantee does not give an S corporation shareholder debt basis. Kodiak owes that money to the bank, not to Derek.\n\n**$30,000.** This applies the loss before the distribution. Taken in that order, Derek would have $20,000 + $4,000 - $1,000 + $8,000 = $31,000 of basis, enough for the whole loss. But stock basis is reduced by distributions before losses, so the $10,000 distribution uses basis that would otherwise absorb the loss.\n\nThe question asks for the limit before the at-risk and passive activity rules, so the basis limit is the only one applied.",
       "followups": [
         "When can Derek deduct the suspended $9,000?",
         "What if Kodiak had not made the distribution?",
         "How does income next year restore Derek's debt basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00793.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00793.mcq-explain-choices": 2,
+    "MCQ-REG-00793.mcq-explain-choices": 3,
     "MCQ-REG-00793.mcq-concept": 1,
     "MCQ-REG-00793.mcq-steps": 1
   }

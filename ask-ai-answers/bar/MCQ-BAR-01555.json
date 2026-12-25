@@ -3,28 +3,28 @@
   "hash": "3ec653784345",
   "answers": [
     {
-      "id": "MCQ-BAR-01555.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01555.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $1,030,000. Equity changes only through the shares Bear issues (20,000 × $40 = $800,000, net of issue costs), the NCI, and the fees expensed.\n\n**$730,000.** This leaves out the $300,000 NCI, which is reported in consolidated equity.\n\n**$1,030,000.** This is the answer: $800,000 - $20,000 + $300,000 - $50,000.\n\n**$1,050,000.** This ignores the $20,000 of share issue costs, which reduce APIC.\n\n**$1,080,000.** This treats the $50,000 of fees as part of the price. They are expensed, which lowers equity.\n\nCash paid and the earn-out liability do not touch equity.",
+      "text": "The answer is $1,030,000. In the acquisition, consolidated equity changes only through the shares Bear issues (net of their issue costs), the noncontrolling interest, and the fees Bear expenses; the cash paid and the earn-out liability affect assets and liabilities, not equity.\n\n**$730,000.** This leaves out the noncontrolling interest: $800,000 - $20,000 - $50,000. Under U.S. GAAP, the NCI is measured at fair value and reported in consolidated equity, separately from Bear's own equity, so the $300,000 increases total equity.\n\n**$1,030,000.** This is the answer: $800,000 (20,000 × $40) - $20,000 + $300,000 - $50,000 = $1,030,000.\n\n**$1,050,000.** This records the shares at their full $800,000 fair value and ignores the $20,000 to register and issue them. Share issue costs are the one acquisition cost that is not expensed; they reduce additional paid-in capital.\n\n**$1,080,000.** This treats the $50,000 of legal and advisory fees as part of the price, so they reach goodwill instead of earnings. Acquisition-related costs are expensed as incurred, which lowers retained earnings by $50,000.\n\n| Item | Effect on equity |\n|---|---|\n| Shares issued at fair value | +$800,000 |\n| Share issue costs | -$20,000 (APIC) |\n| Noncontrolling interest | +$300,000 |\n| Legal and advisory fees | -$50,000 (retained earnings) |\n| Cash paid, earn-out liability | None |\n\nGoodwill, ($500,000 + $800,000 + $60,000 + $300,000) - $1,500,000 = $160,000, is an asset and does not change equity directly.",
       "followups": [
         "How is the earn-out remeasured if its value rises?",
         "How much goodwill belongs to the noncontrolling interest?",
         "What entry records the $800,000 of shares?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01555.mcq-concept.v2",
+      "id": "MCQ-BAR-01555.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An acquisition mostly swaps assets and liabilities. Equity changes only when the acquirer issues ownership, outside owners keep an interest, or it bears a cost.\n\n- Shares issued are at fair value: par to common stock, rest to APIC.\n- Share issue costs reduce APIC; other deal costs are expensed, lowering retained earnings.\n- The NCI is at fair value, in equity.\n- A cash earn-out is a liability.\n\nSo equity rises $800,000 - $20,000 + $300,000 - $50,000. Goodwill is $160,000, an asset that does not change equity.\n\nSee [Comprehensive Example: Bear Co. Acquires 75% of Polar Inc.](/bar/technical-accounting-combinations-and-reporting/business-combinations#comprehensive-example-bear-co-acquires-75-of-polar-inc).",
+      "text": "The question tests the whole acquisition entry, the way the chapter's comprehensive example puts it together, by asking what it does to consolidated equity.\n\nThe idea: an acquisition exchanges assets for assets, liabilities, and equity. Most of the entry (cash out, net assets in, goodwill, the earn-out liability) changes assets and liabilities. Equity moves only where the acquirer issues ownership interests, where outside owners keep an interest, or where it bears a cost.\n\nThe rules that matter:\n\n- **Shares issued** are part of the consideration at their acquisition-date fair value, split between common stock at par and additional paid-in capital.\n- **Share issue costs** reduce additional paid-in capital; other acquisition costs are expensed, reducing retained earnings.\n- **The noncontrolling interest** is measured at fair value and reported in equity, separately from the parent's equity.\n- **Contingent consideration** payable in cash is a liability, so it does not affect equity at acquisition.\n\nApplied to Bear: common stock rises by $20,000 and additional paid-in capital by $780,000, less the $20,000 of issue costs. The $300,000 NCI is added to consolidated equity. The $50,000 of fees is expensed. The total is $800,000 - $20,000 + $300,000 - $50,000 = $1,030,000. Goodwill is ($500,000 + $800,000 + $60,000 + $300,000) - $1,500,000 = $160,000, which balances the entry but is not equity.\n\nThe chapter builds the full entry in [Comprehensive Example: Bear Co. Acquires 75% of Polar Inc.](/bar/technical-accounting-combinations-and-reporting/business-combinations#comprehensive-example-bear-co-acquires-75-of-polar-inc).",
       "followups": [
         "How would an equity-classified earn-out change the answer?",
         "What is Bear's journal entry for the acquisition?",
         "Which costs are capitalized in an asset acquisition?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01555.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01555.mcq-explain-choices": 2,
-    "MCQ-BAR-01555.mcq-concept": 2,
+    "MCQ-BAR-01555.mcq-explain-choices": 3,
+    "MCQ-BAR-01555.mcq-concept": 3,
     "MCQ-BAR-01555.mcq-steps": 1
   }
 }

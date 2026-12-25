@@ -3,28 +3,28 @@
   "hash": "5767bf3708aa",
   "answers": [
     {
-      "id": "MCQ-FAR-01171.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01171.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $4,000; $16,000. Payable covers the months since the last payment. Expense covers every month the note was outstanding.\n\n**$0; $12,000.** This records only the interest paid. Interest for November and December, $4,000, has also built up.\n\n**$4,000; $16,000.** This is the answer. Payable is $200,000 × 12% × 2/12 = $4,000. Expense is $200,000 × 12% × 8/12 = $16,000.\n\n**$4,000; $24,000.** This expenses a full year. The note was outstanding only eight months, from May 1.\n\n**$16,000; $16,000.** This ignores the November 1 payment. The first six months are already paid.",
+      "text": "The answer is $4,000; $16,000. Interest accrues with time, so at year-end Kodiak accrues interest from the last payment date to the balance sheet date, and the year's expense covers every month the note was outstanding.\n\n**$0; $12,000.** This records interest only when it is paid. Kodiak paid $12,000 on November 1, but interest kept accruing in November and December. Those two months, $4,000, are an expense and a liability of Year 1 even though they are not paid until May 1, Year 2.\n\n**$4,000; $16,000.** This is the answer. Interest payable is two months: $200,000 × 12% × 2/12 = $4,000. Interest expense covers the eight months from May 1 to December 31: $200,000 × 12% × 8/12 = $16,000, which is the $12,000 paid plus the $4,000 accrued.\n\n**$4,000; $24,000.** This accrues the payable correctly but expenses a full year's interest, $200,000 × 12%. The note was signed May 1, Year 1, so it was outstanding for only eight months of the year.\n\n**$16,000; $16,000.** This accrues interest from the date of the note, May 1, to year-end, and ignores the November 1 payment. The six months through October 31 were paid in cash, so they are no longer owed. Only the interest since the last payment date is a liability.\n\nThe year-end entry:\n\n```journal\nDec 31, Year 1\nDr. Interest expense[x] 4,000\n    Cr. Interest payable[l] 4,000\n```",
       "followups": [
         "What entry records the May 1, Year 2, payment?",
         "How would a note that states no interest be recorded?",
         "What if interest were paid only at maturity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01171.mcq-concept.v2",
+      "id": "MCQ-FAR-01171.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Interest builds up as long as the money is borrowed, whether or not a payment is due.\n\n- **Interest payable:** principal × annual rate × months since the last payment ÷ 12.\n- **Interest expense:** all the months in the period that the note was outstanding, paid or accrued.\n\nKodiak last paid on November 1, so two months are payable. The note dates from May 1, so eight months are expense. See [Notes Payable and Accrued Interest](/far/liabilities/current-liabilities-and-contingencies#notes-payable-and-accrued-interest).",
+      "text": "The question tests accrued interest on a note payable. Interest is the cost of using borrowed money over time, so it builds up every day the money is outstanding, whether or not a payment is due. At each reporting date, the borrower records the interest that has built up since it last paid.\n\nThe rule: accrued interest equals principal × annual rate × months since the last payment ÷ 12. The expense for a period covers every month in it that the note was outstanding, whether that interest was paid during the period or accrued at its end.\n\nApplied to Kodiak: the note bears 12% on $200,000, or $2,000 a month. It was signed May 1, Year 1. Kodiak paid the first six months, $12,000, on November 1. At December 31, two months have passed since that payment, so Kodiak accrues $200,000 × 12% × 2/12 = $4,000 of interest payable. Interest expense for Year 1 is the eight months from May 1 to December 31: $12,000 paid plus $4,000 accrued, or $16,000. When Kodiak pays $12,000 on May 1, Year 2, $4,000 settles the payable and $8,000 is Year 2 expense.\n\nSee [Notes Payable and Accrued Interest](/far/liabilities/current-liabilities-and-contingencies#notes-payable-and-accrued-interest) for the formula and the chapter's example of a six-month note.",
       "followups": [
         "How is the note itself classified at December 31, Year 1?",
         "What changes if the note pays interest only at maturity?",
         "How does a discounted note create interest expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01171.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01171.mcq-explain-choices": 2,
-    "MCQ-FAR-01171.mcq-concept": 2,
+    "MCQ-FAR-01171.mcq-explain-choices": 3,
+    "MCQ-FAR-01171.mcq-concept": 3,
     "MCQ-FAR-01171.mcq-steps": 1
   }
 }

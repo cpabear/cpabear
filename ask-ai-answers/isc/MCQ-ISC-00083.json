@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00083.mcq-concept.v2",
+      "id": "MCQ-ISC-00083.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A SOC 2® examination that includes availability adds three criteria to the common criteria.\n\n| Criterion | Covers |\n|---|---|\n| A1.1 | Monitoring and managing processing capacity to meet demand |\n| A1.2 | Environmental protections, software, data backup processes, and recovery infrastructure |\n| A1.3 | Testing recovery plan procedures, including whether backup data is complete and can be restored |\n\nTaking backups and storing them off site puts protection in place (A1.2). Restoring them and comparing counts and totals proves recovery works (A1.3).\n\nSee [Availability Controls in a SOC 2® Engagement](/isc/information-systems/availability#availability-controls-in-a-soc-2-engagement).",
+      "text": "This question tests how the three availability criteria in a SOC 2® examination divide the work.\n\nWhen a SOC 2® engagement includes the availability category, three criteria apply in addition to the common criteria. One way to see them is as three stages: enough capacity, protection in place, and proof that recovery works.\n\n| Criterion | Covers | Examples from the chapter |\n|---|---|---|\n| A1.1 | Monitoring and managing processing capacity to meet demand | Capacity monitoring, adding capacity when needed |\n| A1.2 | Environmental protections, software, data backup processes, and recovery infrastructure | Backups, offsite storage, replication, recovery sites, UPS and generators |\n| A1.3 | Testing recovery plan procedures, including whether backup data is complete and can be restored | Test restores, recovery plan tests |\n\nThe line between A1.2 and A1.3 is the one this question turns on. Taking backups and keeping them off site puts protection in place, so it maps to A1.2. Restoring those backups to a test server and comparing record counts and totals with production shows that the data is complete and can be restored, so it maps to A1.3.\n\nPanda's quarterly test restore is a test of the recovery procedures, so the answer is A1.3. See [Availability Controls in a SOC 2® Engagement](/isc/information-systems/availability#availability-controls-in-a-soc-2-engagement).",
       "followups": [
         "Which criterion covers a UPS and a generator?",
         "Where does capacity monitoring fit among the criteria?",
         "What would make this control a design deficiency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00083.mcq-explain-choices": 1,
-    "MCQ-ISC-00083.mcq-concept": 2,
+    "MCQ-ISC-00083.mcq-concept": 3,
     "MCQ-ISC-00083.mcq-remember": 1
   }
 }

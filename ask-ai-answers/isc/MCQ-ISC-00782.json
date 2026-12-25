@@ -3,33 +3,33 @@
   "hash": "6c1b2b4b0e59",
   "answers": [
     {
-      "id": "MCQ-ISC-00782.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00782.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is no exceptions noted; qualified. The import control did what it was designed to do. The problem is a missing control, which goes to the design opinion.\n\n**No exceptions noted; unmodified.** The results entry is right, but clean results cannot reveal a missing control. Nothing detects a file that never arrives, so PI1.2 is not met.\n\n**No exceptions noted; qualified.** This is the answer. All 25 rejected files were handled as described. The trailer comparison runs only on files that arrive. The missing control is a design deficiency confined to PI1.2, so the design opinion is qualified. In a Type 2 report, operating effectiveness is qualified too.\n\n**Exception noted; qualified.** The opinion effect is right. But a results entry reports deviations in the tested control, and it had none.\n\n**Exception noted; adverse.** The control had no exceptions, and a problem confined to one criterion is qualified. Adverse is for pervasive problems.",
+      "text": "The answer is no exceptions noted; qualified. The import control did exactly what it was designed to do, so its results are clean. The problem is a control that does not exist, and that goes to the opinion on design.\n\n**No exceptions noted; unmodified.** The results entry is right, but clean results cannot reveal a missing control. Nothing detects a file that never arrives, no other control addresses that risk, so PI1.2 is not met, and the design opinion cannot be unmodified.\n\n**No exceptions noted; qualified.** This is the answer. The trailer comparison was tested on 25 rejected files, and each was handled as described, so the import control's result reads \"No exceptions noted.\" Separately, a trailer comparison runs only on files that arrive. The missing control over files that never arrive is a design deficiency, and because the problem is confined to PI1.2, the opinion on suitability of design is qualified.\n\n**Exception noted; qualified.** The opinion effect is right, but the results entry is not. A results entry reports deviations in the control that was tested, and the import control operated as described every time. A missing control is not an exception in the control that exists.\n\n**Exception noted; adverse.** Both halves go too far. The import control had no exceptions, and a problem confined to one criterion leads to a qualified opinion; an adverse opinion is for problems that are pervasive.\n\nIn a Type 2 report, the design deficiency would also qualify the opinion on operating effectiveness for PI1.2.",
       "followups": [
         "Where does the missing control show up in the report?",
         "Would the description need to disclose any missing-file incidents?",
         "What control would close the gap for missing files?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00782.mcq-concept.v2",
+      "id": "MCQ-ISC-00782.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The results entry and the opinion answer different questions. The entry says what the test of one control found. The opinion says whether each criterion was met, considering all controls, present or missing.\n\n| | Results entry | Design opinion |\n|---|---|---|\n| Question | Did this control operate as described? | Would the controls, performed as described, meet PI1.2? |\n| Grizzly's facts | 25 rejected files handled as described | Nothing detects a file that never arrives |\n| Conclusion | \"No exceptions noted\" | Qualified for PI1.2 |\n\nA trailer comparison checks only files that arrive, so it cannot catch a missing one. In a Type 2 report, the qualification reaches operating effectiveness too.\n\nSee [Case 1: Processing Integrity](/isc/soc-engagements/soc-2-control-cases#case-1-processing-integrity).",
+      "text": "This question tests the difference between what the results entry reports and what the opinion concludes, and it combines Case 1's design deficiency with the rules for writing a result.\n\nThe idea: the results entry and the opinion answer different questions. The results entry describes what the service auditor's test of one control found. The opinion says whether each criterion was met, considering every control that addresses it and every control that is missing.\n\n| | Results entry for the import control | Opinion on suitability of design |\n|---|---|---|\n| Question it answers | Did this control operate as described in the items tested? | Would the controls, performed as described, meet PI1.2? |\n| Grizzly's facts | 25 rejected files, each handled as described | Nothing detects a file that never arrives |\n| Conclusion | \"No exceptions noted\" | Qualified for PI1.2 |\n\nA trailer comparison checks each file against its own trailer, so it runs only on files that arrive. A file that never arrives slips past it however well it operates. That gap is a design deficiency, and with no other control addressing the risk, PI1.2 is not met. The problem is confined to one criterion, so the opinion is qualified, not adverse, and in a Type 2 report the \"except for\" reaches operating effectiveness as well.\n\nCase 1 reaches the same result for Polar Inc.: the import control's result reads \"No exceptions noted,\" since the control did what it was designed to do, and the opinion is qualified. See [Case 1: Processing Integrity](/isc/soc-engagements/soc-2-control-cases#case-1-processing-integrity).",
       "followups": [
         "How did the service auditor learn of Polar's missing files?",
         "What does the paragraph before a qualified opinion explain?",
         "When would a missing control make the opinion adverse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00782.mcq-explain-choices": 2,
-    "MCQ-ISC-00782.mcq-concept": 2,
+    "MCQ-ISC-00782.mcq-explain-choices": 3,
+    "MCQ-ISC-00782.mcq-concept": 3,
     "MCQ-ISC-00782.mcq-remember": 1
   }
 }

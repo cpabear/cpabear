@@ -3,33 +3,33 @@
   "hash": "c843f922c6e9",
   "answers": [
     {
-      "id": "MCQ-ISC-00351.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00351.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the app maker that tracks browsing in Italy to build profiles for targeted ads. That is monitoring behavior in the EU, so the GDPR applies without an EU presence.\n\n**A retailer whose English-language website can be viewed from the EU but ships only to U.S. addresses.** Mere access is not offering goods there, and nothing targets the EU.\n\n**A bank that holds checking accounts for French citizens who live and work in Chicago.** Location matters, not citizenship, and these customers are in the United States.\n\n**A hospital that treats a German tourist injured while visiting Illinois.** The patient was in the United States, and the hospital neither offers services nor monitors in the EU.\n\n**An app maker that tracks the browsing of users in Italy to build profiles for targeted ads.** This is the answer. Online tracking and profiling of people in the EU is monitoring.",
+      "text": "The answer is the app maker that tracks the browsing of users in Italy to build profiles for targeted ads. Tracking and profiling people online is monitoring their behavior, and the users are in the EU, so the GDPR applies even though the company has no presence there.\n\n**A retailer whose English-language website can be viewed from the EU but ships only to U.S. addresses.** Having a website that people in the EU can visit is not offering goods or services to them. The signs of targeting the EU, such as prices in euros, a site in an EU language with the option to order in it, or delivery to EU addresses, are all missing. Shipping only to the United States points the other way.\n\n**A bank that holds checking accounts for French citizens who live and work in Chicago.** For an organization outside the EU, the GDPR's reach turns on where the people are, not on their citizenship. These customers are in the United States, so serving them does not bring the bank under the GDPR.\n\n**A hospital that treats a German tourist injured while visiting Illinois.** The patient was in the United States when the hospital treated her, and the hospital does not offer its services to people in the EU or monitor them there. Her nationality does not change that.\n\n**An app maker that tracks the browsing of users in Italy to build profiles for targeted ads.** This is the answer. Monitoring includes tracking people's behavior online, such as profiling them to target ads or predict their preferences. These users are in Italy while they are tracked, so the app maker is covered for that processing.",
       "followups": [
         "Would prices in euros bring the retailer under the GDPR?",
         "Does the app maker need a representative in Italy?",
         "What if the French customers moved back to Paris?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00351.mcq-concept.v2",
+      "id": "MCQ-ISC-00351.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The GDPR reaches organizations two ways:\n\n| Branch | Who | When it applies |\n|---|---|---|\n| Establishment | An organization established in the EU | To its processing, wherever the processing takes place |\n| Targeting | An organization outside the EU | When it offers goods or services to people who are in the EU, or monitors their behavior there |\n\nAll four companies are only in the United States, so only targeting applies. What matters is where people are, not citizenship. Offering goods needs more than website access; signs include euro prices, an EU language with ordering, or EU delivery. Monitoring includes tracking and profiling online.\n\nOnly the app maker meets this, since it tracks users while they are in Italy.\n\nSee [Scope](/isc/regulations-standards-and-frameworks/#scope).",
+      "text": "This question tests the territorial scope of the GDPR: which organizations its rules reach.\n\nThe GDPR applies to processing of personal data by two kinds of organizations:\n\n| Branch | Who | When it applies |\n|---|---|---|\n| Establishment | An organization established in the EU | To its processing, wherever the processing takes place |\n| Targeting | An organization outside the EU | When it offers goods or services to people who are in the EU, or monitors their behavior there |\n\nAll four companies here are established only in the United States, so only the second branch can reach them. Two points decide it:\n\n- **Location, not citizenship.** What matters is where the people are when the organization offers them goods or services or monitors them. French citizens living in Chicago and a German tourist in Illinois are in the United States.\n- **Targeting, not mere access.** A website people in the EU can visit does not by itself mean the organization offers them anything. Signs that it does include prices in euros, a site in an EU language with ordering in that language, and delivery to EU addresses. **Monitoring** includes tracking people online and profiling them to target ads or predict their preferences.\n\nThe retailer, the bank, and the hospital fail both points. The app maker tracks users while they are in Italy and profiles them for ads, which is monitoring their behavior in the EU. So the app maker is the one subject to the GDPR. See [Scope](/isc/regulations-standards-and-frameworks/#scope).",
       "followups": [
         "Does the GDPR apply to an EU company's U.S. customers?",
         "What does monitoring include besides ad profiling?",
         "Must a U.S. company covered by the GDPR appoint anyone?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00351.mcq-explain-choices": 2,
-    "MCQ-ISC-00351.mcq-concept": 2,
+    "MCQ-ISC-00351.mcq-explain-choices": 3,
+    "MCQ-ISC-00351.mcq-concept": 3,
     "MCQ-ISC-00351.mcq-remember": 1
   }
 }

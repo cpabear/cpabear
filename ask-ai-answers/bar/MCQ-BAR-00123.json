@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00123.mcq-concept.v2",
+      "id": "MCQ-BAR-00123.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A job cost sheet collects a job's actual direct materials and direct labor, then adds overhead at predetermined rates. Under ABC, there is one rate for each activity, applied to the job's use of that activity's driver. These rates replace the single plantwide rate on labor hours.\n\nJob 512 uses a lot of labor but needs few setups and little machine time. So the old labor hour rate charged it more overhead than ABC does.\n\nSee [Activity-Based Costing (ABC)](/bar/business-analysis-historical/activity-based-and-variable-costing#activity-based-costing-abc).",
+      "text": "This review question combines job order costing with activity-based overhead. A job cost sheet collects a job's direct materials and direct labor at actual cost and adds overhead applied at predetermined rates. Under ABC, there is one rate per activity, each applied to the job's use of that activity's driver, in place of one plantwide rate on labor hours.\n\n| Job 512 | Computation | Amount |\n|---|---|---:|\n| Direct materials | Given | $6,000 |\n| Direct labor | 200 hours × $20 | 4,000 |\n| Setups | 3 × $250 | 750 |\n| Design engineering | 10 hours × $80 | 800 |\n| Machining | 40 machine hours × $30 | 1,200 |\n| Total job cost | | $12,750 |\n| Per table | $12,750 ÷ 20 | $637.50 |\n\nThe old plantwide rate would have charged 200 × $15 = $3,000 of overhead, $250 more than ABC's $2,750. Job 512 uses a lot of labor but needs few setups and little machine time, so a labor hour rate overcharged it. ABC charges it only for the activities it actually used.\n\nThe two arithmetic traps both apply a rate to the wrong driver: a setup per table instead of per batch, or the machine hour rate on labor hours. See [Activity-Based Costing (ABC)](/bar/business-analysis-historical/activity-based-and-variable-costing#activity-based-costing-abc).",
       "followups": [
         "Which of the three activities is batch-level here?",
         "Why does a labor-heavy job lose overhead under ABC?",
         "How would a job with 10 setups fare under ABC?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00123.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00123.mcq-explain-choices": 1,
-    "MCQ-BAR-00123.mcq-concept": 2,
+    "MCQ-BAR-00123.mcq-concept": 3,
     "MCQ-BAR-00123.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "c4060db8bb01",
   "answers": [
     {
-      "id": "MCQ-BAR-00023.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00023.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Customers paid their invoices more slowly.\" Credit sales did not change, so a longer collection period means average receivables grew.\n\n**More of Cub's sales were made for cash.** Cash sales never enter receivables. Credit sales held steady, so this cannot slow their collection.\n\n**Customers paid their invoices more slowly.** This is the answer. Unpaid invoices pile up when customers wait longer. Going from 30 to 42 days means average receivables grew about 40%.\n\n**Cub tightened the credit standards for new customers.** Stricter standards keep out slow payers. That would tend to shorten the collection period.\n\n**A lockbox system sped up the collection of payments.** A lockbox gets payments to the bank faster. That would lower days sales outstanding, not raise it.",
+      "text": "The answer is \"Customers paid their invoices more slowly.\" Days sales outstanding is 365 divided by receivables turnover, and turnover is net credit sales divided by average receivables. With credit sales flat, DSO can rise only if average receivables grew.\n\n**More of Cub's sales were made for cash.** Cash sales never pass through receivables, so they are not in the ratio at all. And the stem says credit sales did not change, so a shift toward cash sales cannot lengthen the time it takes to collect them.\n\n**Customers paid their invoices more slowly.** This is the answer. With credit sales the same, a rise from 30 to 42 days means turnover fell from about 12.2 to about 8.7 times (365 ÷ 30 and 365 ÷ 42), and average receivables grew by 42 ÷ 30 - 1 = 40%. Receivables pile up when customers take longer to pay.\n\n**Cub tightened the credit standards for new customers.** Tighter standards screen out slow payers, which shortens the collection period rather than lengthening it.\n\n**A lockbox system sped up the collection of payments.** A lockbox gets customers' payments into the bank faster, which lowers receivables and DSO. It pushes the ratio the wrong way.\n\nAn analyst would next look at the aging schedule and ask whether the allowance for credit losses has kept pace with the slower collections.",
       "followups": [
         "How does DSO compare with Cub's credit terms?",
         "What would an aging schedule show here?",
         "How would looser credit standards affect DSO?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00023.mcq-concept.v2",
+      "id": "MCQ-BAR-00023.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Days sales outstanding (DSO) is the average time it takes to collect a credit sale.\n\n- Receivables turnover = Net credit sales ÷ Average net receivables\n- DSO = 365 ÷ Receivables turnover\n\nDSO rises when turnover falls. That happens only if credit sales fall or average receivables rise. Credit sales did not change, so receivables must have grown.\n\nTest each explanation by which way it moves receivables. Only slower payment raises them. An analyst would check the aging schedule next.\n\nSee [Activity and Efficiency Ratios](/bar/business-analysis-historical/financial-statement-analysis#activity-and-efficiency-ratios).",
+      "text": "This question tests how to read a change in an activity ratio, the BAR skill of explaining what probably caused it.\n\nThe idea: days sales outstanding is the average number of days it takes to collect a credit sale. It comes from two inputs:\n\n- Receivables turnover = Net credit sales ÷ Average net receivables\n- DSO = 365 ÷ Receivables turnover\n\nA higher DSO means a lower turnover, and turnover can fall only if credit sales fall or average receivables rise. The stem rules out the first: credit sales were about the same. So average receivables must have grown, by 42 ÷ 30 = 1.4 times, or 40%. Receivables grow without more sales when customers take longer to pay.\n\nThen test each choice by the direction it would push DSO:\n\n| Explanation | Effect on receivables | Effect on DSO |\n|---|---|---|\n| More cash sales | None (cash sales skip receivables) | None, with credit sales flat |\n| Slower customer payments | Increase | Increase |\n| Tighter credit standards | Decrease | Decrease |\n| Lockbox system | Decrease | Decrease |\n\nOnly slower payments push DSO up, so that is the answer. The analyst's next steps are the aging schedule, to see which accounts are slowing, and a check on whether the allowance for credit losses has kept pace. See [Activity and Efficiency Ratios](/bar/business-analysis-historical/financial-statement-analysis#activity-and-efficiency-ratios).",
       "followups": [
         "What if credit sales had also risen 40%?",
         "Why does DSO use credit sales, not total sales?",
         "What was Cub's receivables turnover in each year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00023.mcq-explain-choices": 2,
-    "MCQ-BAR-00023.mcq-concept": 2,
+    "MCQ-BAR-00023.mcq-explain-choices": 3,
+    "MCQ-BAR-00023.mcq-concept": 3,
     "MCQ-BAR-00023.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "18673a2ee78b",
   "answers": [
     {
-      "id": "MCQ-ISC-00039.mcq-explain-choices.v3",
+      "id": "MCQ-ISC-00039.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is hash total. The slip holds a sum of employee numbers, a figure with no meaning of its own, which the system recomputes after keying.\n\n**Check digit.** A check digit is computed from one identification number to catch a mistyped number. It is not a total of a batch.\n\n**Record count.** This counts the documents. A ticket keyed under the wrong employee number would still leave a count of 60.\n\n**Dollar total.** This adds a money field, such as gross pay. Employee numbers are not money.\n\n**Hash total.** This is the answer. A ticket added, dropped, or keyed under a different employee number changes the sum.",
+      "text": "The answer is hash total. The control slip holds the sum of the 60 employee numbers, a field nobody uses as a total, and the payroll system recomputes that sum after keying and compares the two. That is a hash total, one of the three kinds of batch totals.\n\n**Check digit.** A check digit is computed by formula from the other digits of a single identification number, such as the last digit of a bank routing number. It catches one number being mistyped at entry. It is not a total of a batch and needs no control slip.\n\n**Record count.** A record count compares the number of documents, 60 tickets here. It would catch a ticket added or dropped, but not one keyed under the wrong employee number, because the count would still be 60. The slip shows a sum of employee numbers, not a count.\n\n**Dollar total.** A dollar (financial) total adds a money field, such as gross pay, before and after entry. Employee numbers are not amounts, and their sum means nothing as money.\n\n**Hash total.** This is the answer. A hash total sums a field that has no meaning as a total, such as employee or vendor numbers. Nobody uses the figure itself; it exists only so that a ticket added, dropped, or keyed under a different employee number changes the total and shows up. That makes it the batch total that catches a ticket charged to the wrong employee, which neither a record count nor a total of hours would reveal.",
       "followups": [
         "How does a run-to-run total differ from a batch total?",
         "What would a duplicate check catch that batch totals miss?",
         "Which processing integrity criterion covers input controls like this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00039.mcq-concept.v3",
+      "id": "MCQ-ISC-00039.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Before a batch is keyed, someone computes a control figure from the documents. After keying, the system computes it again, and a difference means something was added, dropped, or changed.\n\n| Batch total | What it adds | What a difference reveals |\n|---|---|---|\n| Record count | The number of documents | A document added or dropped |\n| Dollar (financial) total | A money field, such as gross pay | An amount keyed wrong, added, or dropped |\n| Hash total | A field with no meaning as a total, such as employee numbers | A document added, dropped, or keyed under a different number |\n\nA hash total is meaningless on purpose. Panda's slip sums employee numbers, so it catches a ticket under the wrong employee, which a count would miss. See [Controls Over Processing Integrity](/isc/information-systems/enterprise-and-accounting-information-systems#controls-over-processing-integrity).",
+      "text": "This question tests batch totals, an input control. The idea: before a batch of documents is keyed, someone prepares a control figure from the documents themselves. After keying, the system computes the same figure from what was entered. If the two differ, something was added, dropped, or changed between the paper and the system.\n\nThere are three kinds, and they differ in what they add up:\n\n| Batch total | What it adds | What a difference reveals |\n|---|---|---|\n| Record count | The number of documents | A document added or dropped |\n| Dollar (financial) total | A money field, such as gross pay | An amount keyed wrong, added, or dropped |\n| Hash total | A field with no meaning as a total, such as employee numbers | A document added, dropped, or keyed under a different number |\n\nThe hash total is the odd one: its figure is meaningless on purpose. The sum of 60 employee numbers is a number nobody would ever read, and that is fine, because it exists only to change if any number in it changes.\n\nPanda's slip holds the sum of the employee numbers on the 60 time tickets, and the payroll system recomputes that sum after keying, so the control is a hash total. Its strength here is a ticket keyed under the wrong employee number: the record count would still be 60 and a total of hours would still agree, but the sum of employee numbers would not. A check digit is a separate input control that validates one identification number at a time, not a batch. See [Controls Over Processing Integrity](/isc/information-systems/enterprise-and-accounting-information-systems#controls-over-processing-integrity).",
       "followups": [
         "When would a dollar total be the better batch total?",
         "What does a validity check compare an entry against?",
         "Would a batch total catch a ticket lost after entry?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00039.mcq-explain-choices": 3,
-    "MCQ-ISC-00039.mcq-concept": 3,
+    "MCQ-ISC-00039.mcq-explain-choices": 4,
+    "MCQ-ISC-00039.mcq-concept": 4,
     "MCQ-ISC-00039.mcq-remember": 2
   }
 }

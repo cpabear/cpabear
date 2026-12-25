@@ -3,16 +3,16 @@
   "hash": "189c640a6b7b",
   "answers": [
     {
-      "id": "MCQ-TCP-01121.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01121.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $49,000; $21,000. The built-in loss belongs only to Morgan, and only the later decline is shared.\n\n**$9,000; $21,000.** This loses the $40,000 built-in loss. Grizzly keeps Morgan's $130,000 basis, and only the other partners treat it as $90,000.\n\n**$21,000; $49,000.** This splits the whole $70,000 loss 30/70, shifting built-in loss to the others.\n\n**$40,000; $30,000.** This gives the others all of the later $30,000 decline. Morgan shares 30% of it.\n\n**$49,000; $21,000.** This is the answer. Built-in loss is $130,000 - $90,000 = $40,000, plus 30% × $30,000 = $9,000 for Morgan. The others take 70% × $30,000 = $21,000.",
+      "text": "The answer is $49,000 to Morgan and $21,000 to the other partners. A built-in loss on contributed property can be taken into account only by the contributing partner, and only the decline after the contribution is shared.\n\n**$9,000; $21,000.** This acts as if Grizzly's basis were stepped down to the $90,000 value, so the $40,000 built-in loss disappears. Grizzly keeps Morgan's $130,000 basis. Treating the basis as FMV applies only to allocations to the other partners; Morgan keeps her built-in loss.\n\n**$21,000; $49,000.** This splits the whole $70,000 loss 30/70 under the agreement, giving the other partners $28,000 of loss that arose before the land was theirs to share. The built-in loss rule in §704(c) prevents exactly that shift.\n\n**$40,000; $30,000.** This gives Morgan the built-in loss but then gives the other partners all of the $30,000 decline after the contribution. Morgan is a 30% partner, so she shares in that decline: $9,000 of it is hers.\n\n**$49,000; $21,000.** This is the answer: Morgan's $40,000 built-in loss plus 30% × $30,000 = $9,000, and the other partners' 70% × $30,000 = $21,000.\n\n| Loss | Morgan | Other partners |\n|---|---|---|\n| Built-in loss ($130,000 - $90,000) | $40,000 | $0 |\n| Decline after contribution ($90,000 - $60,000) | $9,000 | $21,000 |\n| Total | $49,000 | $21,000 |",
       "followups": [
         "Could Morgan have deducted the loss sooner?",
         "Is Morgan's loss capital or ordinary?",
         "How does the loss affect Morgan's outside basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01121.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01121.mcq-explain-choices": 2,
+    "MCQ-TCP-01121.mcq-explain-choices": 3,
     "MCQ-TCP-01121.mcq-concept": 1,
     "MCQ-TCP-01121.mcq-steps": 1
   }

@@ -3,28 +3,28 @@
   "hash": "5fab559e3fb4",
   "answers": [
     {
-      "id": "MCQ-TCP-00970.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00970.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $773,000. Gain on depreciable property sold within the group is deferred and taken in as fast as the buyer's extra depreciation.\n\n**$770,000.** This defers the whole $30,000 gain. The seller takes in $30,000 ÷ 10 = $3,000 in 2026, matching the extra depreciation.\n\n**$773,000.** This is the answer. Remove the gain and add back the matched part: $800,000 - $30,000 + $3,000 = $773,000.\n\n**$783,000.** This matches all $13,000 of Cub Supply's depreciation. Only the extra $3,000 on the stepped-up basis is matched.\n\n**$800,000.** This keeps the whole gain in income, though it is an intercompany item.",
+      "text": "The answer is $773,000. A gain on depreciable property sold between members is deferred and taken into account each year in an amount equal to the buyer's extra depreciation, so the group's net deduction stays what a single corporation would have deducted.\n\n**$770,000.** This defers the whole $30,000 gain ($100,000 - $70,000). For depreciable property, the seller does not wait for an outside sale: it takes in each year an amount that matches the buyer's extra depreciation, $30,000 ÷ 10 = $3,000 in 2026.\n\n**$773,000.** This is the answer. The separate figures include the whole $30,000 gain and Cub Supply's $13,000 of depreciation. Taking out the gain and putting back the matched $3,000 gives $800,000 - $30,000 + $3,000 = $773,000.\n\n**$783,000.** This matches all $13,000 of Cub Supply's depreciation. Only the extra $3,000 on the stepped-up basis is matched. The other $10,000 continues Bear Co.'s own schedule, which a single corporation would have deducted anyway.\n\n**$800,000.** This makes no adjustment, leaving the whole gain in 2026 income. The gain is an intercompany item and is deferred.\n\n| Item | Separate figures | Consolidated |\n|---|---:|---:|\n| Bear Co.'s gain | $30,000 | $3,000 |\n| Cub Supply's depreciation | ($13,000) | ($13,000) |\n| Net | $17,000 | ($10,000) |\n\nThe consolidated net deduction, $10,000, is exactly the depreciation Bear Co. would have taken had it kept the machine. The $3,000 of gain is ordinary income because it offsets ordinary depreciation.",
       "followups": [
         "How much gain is still deferred at the end of 2026?",
         "What happens if Cub Supply sells the machine in 2028?",
         "Why is the matched gain ordinary income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00970.mcq-concept.v2",
+      "id": "MCQ-TCP-00970.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Had Bear Co. kept the machine, it would have deducted $10,000 a year. A sale at a gain gives the buyer a higher basis and more depreciation.\n\nThe buyer depreciates the excess over the seller's basis as new property. The seller takes its gain into account each year in an amount equal to that extra depreciation, as ordinary income. The rest comes in when the machine leaves the group or is accelerated.\n\nHere the extra is $30,000 ÷ 10 = $3,000, so the net deduction stays $10,000.\n\nSee [Depreciable Property](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#depreciable-property).",
+      "text": "The question tests the matching rule for depreciable property.\n\n**The idea.** If Bear Co. had kept the machine, it would have deducted $10,000 a year. Selling it to Cub Supply at a gain gives Cub Supply a higher basis and higher depreciation. Inside one corporation, neither the gain nor the extra depreciation would exist, so the regulations net them against each other.\n\n**The rule.** The buyer depreciates its full cost: it continues the seller's schedule on the seller's adjusted basis and depreciates the excess as new property. The seller takes its gain into account each year in an amount equal to the buyer's extra depreciation. That gain is ordinary income, because it offsets an ordinary deduction. Whatever is still deferred comes in when the buyer sells the property outside the group, or under the acceleration rule.\n\n**Applied here.** Bear Co.'s gain is $100,000 - $70,000 = $30,000. Cub Supply deducts $10,000 on the carried-over $70,000 plus $30,000 ÷ 10 = $3,000 on the excess, $13,000 in all. Bear Co. takes $3,000 of its gain into account and defers $27,000. The separate figures include the whole gain, so CTI is $800,000 - $30,000 + $3,000 = $773,000, and the group's net deduction stays $10,000.\n\nSee [Depreciable Property](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#depreciable-property).",
       "followups": [
         "How is this different from land sold between members?",
         "What if Bear Co. sold Cub Supply's stock in 2027?",
         "Does Cub Supply continue Bear Co.'s remaining recovery period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00970.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00970.mcq-explain-choices": 2,
-    "MCQ-TCP-00970.mcq-concept": 2,
+    "MCQ-TCP-00970.mcq-explain-choices": 3,
+    "MCQ-TCP-00970.mcq-concept": 3,
     "MCQ-TCP-00970.mcq-steps": 1
   }
 }

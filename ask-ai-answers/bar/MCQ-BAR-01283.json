@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01283.mcq-concept.v2",
+      "id": "MCQ-BAR-01283.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Predetermined overhead rate = estimated total overhead ÷ estimated allocation base**\n\nBoth are set at the start of the year, so jobs can be costed as they finish, without waiting for year-end totals. Actual hours and actual overhead never change the rate.\n\nWhen overhead is a fixed amount plus a variable rate, first compute the total at the **estimated** activity. Here that is $480,000 + $240,000.\n\nSee [The Predetermined Overhead Rate](/bar/business-analysis-historical/costing-methods#the-predetermined-overhead-rate).",
+      "text": "The question tests how a predetermined overhead rate is built.\n\nOverhead cannot be traced to jobs, so it is applied at a rate. The rate is set at the start of the year from estimates, because actual overhead is not known until the year ends and jobs need costs, and prices, before then. One annual rate also keeps identical jobs from costing more in a month with a large bill or a slow month.\n\nThe rule: POHR = estimated total manufacturing overhead ÷ estimated total allocation base. When overhead is given as a fixed amount plus a variable amount per unit of the base, build the estimated total at the estimated level of activity first.\n\nFor Sun Bear Co.:\n\n- Estimated variable overhead: 60,000 machine hours × $4 = $240,000\n- Estimated total overhead: $480,000 + $240,000 = $720,000\n- POHR: $720,000 ÷ 60,000 = $12.00 per machine hour\n\nDuring the year, each job is charged $12.00 for each machine hour it actually uses. The 64,000 actual hours and $752,000 of actual overhead do not change the rate. They show up later, when applied overhead of $768,000 is compared with actual overhead to give the $16,000 overapplied balance.\n\nSee [The Predetermined Overhead Rate](/bar/business-analysis-historical/costing-methods#the-predetermined-overhead-rate) for why the rate uses estimates.",
       "followups": [
         "How does an overapplied balance affect cost of goods sold?",
         "What happens if actual hours run well above the estimate?",
         "How is applied overhead recorded in the journal entries?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01283.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01283.mcq-explain-choices": 1,
-    "MCQ-BAR-01283.mcq-concept": 2,
+    "MCQ-BAR-01283.mcq-concept": 3,
     "MCQ-BAR-01283.mcq-steps": 1
   }
 }

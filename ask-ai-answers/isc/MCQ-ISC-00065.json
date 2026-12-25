@@ -3,33 +3,33 @@
   "hash": "8ebbbd02b9fc",
   "answers": [
     {
-      "id": "MCQ-ISC-00065.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00065.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is it runs, but a second failure would lose the data. RAID 5 has one set of parity, and the first failure uses it up.\n\n**It runs, but a second failure would lose the data.** This is the answer. The array works out the missing disk's data from parity and the other three disks. Until the new disk is rebuilt, nothing covers another failure.\n\n**It runs and can survive one more disk failure.** That takes RAID 6, which keeps two sets of parity. RAID 5 can lose only one disk.\n\n**It stops until the new disk is installed and rebuilt.** RAID is meant to keep running through a disk failure. It continues on the other three disks.\n\n**It has lost the data stored on the failed disk.** That would happen with RAID 0, which has no redundancy. RAID 5 can rebuild the data from parity.",
+      "text": "The answer is it runs, but a second failure would lose the data. RAID 5 has one set of parity, and the first failure uses it up.\n\n**It runs, but a second failure would lose the data.** This is the answer. RAID 5 stripes data with parity across all four disks, so the array keeps serving data, working out the failed disk's share from parity on the other three. But with the parity already filling in for the missing disk, nothing is left to cover a second failure until the new disk is installed and rebuilt.\n\n**It runs and can survive one more disk failure.** Surviving two failures takes RAID 6, which keeps two sets of parity. RAID 5 can lose only one disk.\n\n**It stops until the new disk is installed and rebuilt.** RAID exists so that a disk failure does not stop the system. The array keeps running on the three remaining disks.\n\n**It has lost the data stored on the failed disk.** That would be true of RAID 0, which stripes data with no redundant copy. RAID 5 can rebuild the failed disk's data from parity on the others.\n\nFor three days, Grizzly's database depends on all three remaining disks. That exposure is why spare disks are often kept on hand, why large arrays use RAID 6, and why the array still needs backups.",
       "followups": [
         "Would RAID 6 still be protected during those three days?",
         "Why keep spare disks on hand?",
         "Does RAID 5 protect against a deleted table?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00065.mcq-concept.v2",
+      "id": "MCQ-ISC-00065.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "RAID 5 spreads data and parity across all its disks. Parity is extra information that lets the array work out any one missing disk's data. The array gives up one disk's worth of space for this.\n\nAfter one disk fails, the array keeps running, but its protection is used up. A second failure before the rebuild finishes loses the data. So Grizzly is exposed from Monday until the new disk is rebuilt.\n\nLarge arrays often use RAID 6, which survives a second failure. No RAID level is a backup, because deletions and encryption hit every disk. See [Redundant Disks: RAID](/isc/information-systems/availability#redundant-disks-raid).",
+      "text": "This question tests what RAID 5 parity does, and what it leaves exposed while a failed disk waits to be replaced.\n\nRAID 5 stripes data across all the disks and adds parity: extra information, spread across the disks, from which the array can work out any one missing disk's data. It gives up one disk's worth of space for that protection and survives the failure of any one disk.\n\nThe key point is what happens after a failure. The array keeps running, working out the missing data from parity as it is read. But the parity is now doing that job, so the array has no protection left. Until the failed disk is replaced and rebuilt, a second failure loses the data.\n\n| State of Grizzly's array | Runs? | Survives another failure? |\n|---|---|---|\n| All four disks healthy | Yes | Yes, any one |\n| Monday to Thursday, one disk failed | Yes | No |\n| After the new disk is rebuilt | Yes | Yes, any one |\n\nThis is one reason large arrays often use RAID 6, which keeps a second set of parity and so survives a second failure during a rebuild. And RAID, like mirroring, is not a backup: a deleted or encrypted file is deleted or encrypted on every disk at once.\n\nSo from Monday to Thursday, Grizzly's array runs, but a second failure would lose the data. See [Redundant Disks: RAID](/isc/information-systems/availability#redundant-disks-raid).",
       "followups": [
         "How much space does Grizzly's array give up for parity?",
         "What would RAID 0 do after one failure?",
         "Why do large arrays often choose RAID 6?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00065.mcq-explain-choices": 2,
-    "MCQ-ISC-00065.mcq-concept": 2,
+    "MCQ-ISC-00065.mcq-explain-choices": 3,
+    "MCQ-ISC-00065.mcq-concept": 3,
     "MCQ-ISC-00065.mcq-remember": 1
   }
 }

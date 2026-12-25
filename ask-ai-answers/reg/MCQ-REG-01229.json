@@ -3,16 +3,16 @@
   "hash": "73ae3e2e5c26",
   "answers": [
     {
-      "id": "MCQ-REG-01229.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01229.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $6,525. The standard mileage rate applies only to business miles and replaces the car's actual operating costs.\n\n**$6,525.** This is the answer: 9,000 miles from the office to client sites × $0.725 = $6,525.\n\n**$8,865.** This adds 60% of the gas and insurance, $2,340. The mileage rate already covers them, so Jamie cannot deduct both.\n\n**$9,425.** This counts the 4,000 home-to-office miles as business miles, 13,000 in all. Driving from home to a regular workplace is commuting, a personal expense.\n\n**$10,875.** This applies the rate to all 15,000 miles. The commuting and the 2,000 miles of personal errands are not business use.",
+      "text": "The answer is $6,525. Under the standard mileage rate, a sole proprietor deducts business miles times the rate, and the rate takes the place of the car's actual operating costs.\n\n**$6,525.** This is the answer: 9,000 business miles × $0.725 = $6,525. Driving between Bear Co.'s office and client sites is business travel, and the rate already covers the gas, insurance, repairs, and depreciation that go with those miles.\n\n**$8,865.** This adds the business share of the gas and insurance on top of the standard mileage amount. Business use is 9,000 ÷ 15,000 = 60%, and 60% × ($2,400 + $1,500) = $2,340, so $6,525 + $2,340 = $8,865. The two methods are alternatives: Jamie deducts either actual costs or the standard rate, never both for the same operating costs.\n\n**$9,425.** This counts the 4,000 miles between Jamie's home and her office as business miles: 13,000 × $0.725 = $9,425. Commuting between home and a regular workplace is a personal expense, however necessary the drive is. Jamie has no home office, so those trips run from her residence to her regular workplace.\n\n**$10,875.** This applies the rate to all 15,000 miles. The 2,000 miles of personal errands are plainly personal use, and the commuting miles are personal too, so neither counts.\n\n| Miles | Purpose | Deductible? |\n|---|---|---|\n| 9,000 | Office to client sites | Yes |\n| 4,000 | Home to office | No, commuting |\n| 2,000 | Personal errands | No |",
       "followups": [
         "How would Jamie figure the deduction using actual costs?",
         "Why is commuting to the office not deductible?",
         "Are business travel meals deductible too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01229.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01229.mcq-explain-choices": 2,
+    "MCQ-REG-01229.mcq-explain-choices": 3,
     "MCQ-REG-01229.mcq-concept": 1,
     "MCQ-REG-01229.mcq-steps": 1
   }

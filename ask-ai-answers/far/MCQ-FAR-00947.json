@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00947.mcq-concept.v2",
+      "id": "MCQ-FAR-00947.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A rollforward is beginning balance + increases - decreases = ending balance. When only one line is missing, solve for it. A disposal shows up in both rollforwards:\n\n| | Cost | Accumulated depreciation |\n|---|---:|---:|\n| Beginning | $480,000 | $210,000 |\n| Purchases | 90,000 | |\n| Transfer from construction in progress | 30,000 | |\n| Depreciation | | 48,000 |\n| Disposal (solved for) | (70,000) | (22,000) |\n| Ending | $530,000 | $236,000 |\n\nThe sold machine's book value is $48,000, so $41,000 of proceeds means a $7,000 loss.\n\nIn a real review, lines come from documents, not solving. In an exam question, solve for the missing line.\n\nSee [Corrected Rollforward and Entries](/far/accounting-basics/reconciling-inventory-ppe-and-payables#corrected-rollforward-and-entries).",
+      "text": "This question tests the rollforward identity used in reverse: beginning balance, plus increases, less decreases, equals ending balance. When every line but one is known, the missing line can be solved for.\n\nProperty, plant, and equipment has two rollforwards, and a disposal shows up in both:\n\n| | Cost | Accumulated depreciation |\n|---|---:|---:|\n| Beginning | $480,000 | $210,000 |\n| Purchases | 90,000 | |\n| Transfer from construction in progress | 30,000 | |\n| Depreciation | | 48,000 |\n| Disposal (solved for) | (70,000) | (22,000) |\n| Ending | $530,000 | $236,000 |\n\nThe transfer is an increase in equipment, so it belongs in the cost rollforward with the purchases. Depreciation is the only increase in accumulated depreciation, so the disposal is what depreciation added that the ending balance does not show.\n\nThe machine's book value is $70,000 - $22,000 = $48,000, and selling it for $41,000 gives a $7,000 loss.\n\nIn a real reconciliation, the chapter warns, a rollforward line is sourced from a document, never solved for: a solved-for line agrees by construction and proves nothing. On the exam, though, solving for the missing line is exactly how a question like this is answered. See [Corrected Rollforward and Entries](/far/accounting-basics/reconciling-inventory-ppe-and-payables#corrected-rollforward-and-entries).",
       "followups": [
         "Why shouldn't a real rollforward line be solved for?",
         "How does an impairment fit into these rollforwards?",
         "What would the sale's investing cash flow be?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00947.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00947.mcq-explain-choices": 1,
-    "MCQ-FAR-00947.mcq-concept": 2,
+    "MCQ-FAR-00947.mcq-concept": 3,
     "MCQ-FAR-00947.mcq-steps": 1
   }
 }

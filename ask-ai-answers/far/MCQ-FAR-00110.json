@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00110.mcq-concept.v2",
+      "id": "MCQ-FAR-00110.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Financing activities cover getting resources from owners and creditors, returning them to owners, and repaying borrowings. Report the **cash that moved**:\n\n- A bond issued at a discount brings in less than face.\n- Dividends count when paid, not when declared.\n- A finance lease payment splits: principal is financing, interest is operating.\n\nInterest paid is operating under U.S. GAAP. A stock dividend uses no cash, so it is not reported.\n\nSee [Financing Activities](/far/financial-statement-presentation/statement-of-cash-flows#financing-activities).",
+      "text": "This question tests what belongs in financing activities and at what amount. Financing cash flows come from obtaining resources from owners and creditors, returning resources to owners, and repaying amounts borrowed. The amount is always the cash that moved, and that is where most errors come from.\n\nThree adjustments turn Kodiak's list into cash:\n\n- **Bonds issued at a discount.** The inflow is the cash received, $500,000 × 98% = $490,000, not the face amount.\n- **Dividends.** They are reported when paid. Dividends declared of $80,000, less the $10,000 increase in dividends payable ($25,000 - $15,000), leaves $70,000 paid.\n- **Finance lease payments.** Each payment is split. The $51,000 of principal is financing; the $9,000 of interest is operating, like all interest paid.\n\nThree amounts stay out of the financing section entirely: the $20,000 of bond interest and the $9,000 of lease interest, which are operating, and the 10% stock dividend, which moves amounts within equity and uses no cash.\n\n| Kodiak Corp.: Financing Activities | Amount |\n|---|---:|\n| Proceeds from issuing bonds | $490,000 |\n| Dividends paid | (70,000) |\n| Purchase of treasury stock | (40,000) |\n| Principal payments on finance lease | (51,000) |\n| Net cash provided by financing activities | $329,000 |\n\nSee [Financing Activities](/far/financial-statement-presentation/statement-of-cash-flows#financing-activities).",
       "followups": [
         "Why is interest paid operating but dividends paid financing?",
         "Would bonds issued at a premium change the inflow?",
         "Is the stock dividend disclosed anywhere?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00110.mcq-steps.v2",
+      "id": "MCQ-FAR-00110.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the bond proceeds.** $500,000 × 98% = $490,000.\n2. **Find dividends paid.** Payable rose $25,000 - $15,000 = $10,000, so paid is $80,000 - $10,000 = $70,000.\n3. **Take the treasury stock.** $40,000 outflow.\n4. **Take lease principal.** $60,000 - $9,000 = $51,000.\n5. **Net them.** $490,000 - $70,000 - $40,000 - $51,000 = **$329,000**.\n\nLeave out interest (operating) and the stock dividend (no cash).",
+      "text": "1. **Find the bond proceeds.** Bonds issued at 98 bring in $500,000 × 98% = $490,000.\n2. **Convert dividends declared to dividends paid.** Dividends payable rose by $25,000 - $15,000 = $10,000, so that much was declared but not paid. Dividends paid = $80,000 - $10,000 = $70,000.\n3. **Take the treasury stock purchase.** A $40,000 outflow.\n4. **Split the finance lease payments.** Principal = $60,000 - $9,000 = $51,000, a financing outflow. The $9,000 of interest is operating.\n5. **Set aside what is not financing.** The $20,000 of bond interest is operating. The stock dividend uses no cash and is not reported.\n6. **Net it.** $490,000 - $70,000 - $40,000 - $51,000 = $329,000.\n\nOn the exam, whenever a list says \"declared,\" look for a change in dividends payable: the statement wants the cash paid.",
       "followups": [
         "What if the bonds had been issued at 102?",
         "How is acquiring equipment under a finance lease reported?",
         "Where does the bond interest show under the indirect method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00110.mcq-explain-choices": 1,
-    "MCQ-FAR-00110.mcq-concept": 2,
-    "MCQ-FAR-00110.mcq-steps": 2
+    "MCQ-FAR-00110.mcq-concept": 3,
+    "MCQ-FAR-00110.mcq-steps": 3
   }
 }

@@ -3,33 +3,33 @@
   "hash": "fc7522b04672",
   "answers": [
     {
-      "id": "MCQ-AUD-00843.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00843.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a qualified opinion, because the disclosure is inadequate. Kodiak's notes never state that substantial doubt exists, and the effect is material but not pervasive.\n\n**An unmodified opinion with a going concern section.** That requires adequate disclosure. A section cannot make up for a note that omits the doubt.\n\n**An adverse opinion, because the going concern basis is inappropriate.** That applies when the basis should not be used, typically with imminent liquidation. It is not imminent here.\n\n**A qualified opinion, because the disclosure is inadequate.** This is the answer. GAAP requires the conditions, management's evaluation and plans, and a statement of substantial doubt. \"A technical matter\" falls short.\n\n**A disclaimer of opinion, because the outcome is uncertain.** A disclaimer responds to missing evidence or, rarely, several significant uncertainties. The auditor has reached a conclusion.",
+      "text": "The answer is a qualified opinion, because the disclosure is inadequate. When substantial doubt remains, the opinion depends on the disclosure. Kodiak's notes call the default \"a technical matter under discussion with the lender\" and never state that substantial doubt exists, so the statements depart from GAAP, and the auditor judged the effect material but not pervasive.\n\n**An unmodified opinion with a going concern section.** That is the report when substantial doubt remains and the disclosure is adequate. A going concern section points readers to a proper note; it cannot make up for a note that leaves the doubt out.\n\n**An adverse opinion, because the going concern basis is inappropriate.** An adverse opinion for an inappropriate basis applies only when the statements use the going concern basis and the auditor judges that basis should not have been used, typically because liquidation is imminent. Kodiak's liquidation is not imminent, so the basis is still appropriate. The problem is the disclosure.\n\n**A qualified opinion, because the disclosure is inadequate.** This is the answer. When doubt remains, GAAP requires the notes to describe the conditions, management's evaluation of them, and its plans, and to state that there is substantial doubt about the entity's ability to continue as a going concern within one year after the statements are issued or available to be issued. Calling the default a technical matter, with no statement of substantial doubt, falls short. Inadequate disclosure is a departure from GAAP, and because its effect is material but not pervasive, the opinion is qualified.\n\n**A disclaimer of opinion, because the outcome is uncertain.** A disclaimer responds to an inability to obtain sufficient appropriate evidence, or, rarely, to several significant uncertainties together. Kodiak's auditor has the evidence it needs and has reached a conclusion. Uncertainty about the future is what a going concern disclosure is for; it is not a scope limitation.",
       "followups": [
         "What if the effect of the omission were pervasive?",
         "What must Kodiak's note say to be adequate?",
         "When is the going concern basis itself inappropriate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00843.mcq-concept.v2",
+      "id": "MCQ-AUD-00843.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The going concern conclusion itself never modifies the opinion. A problem with the statements or evidence does:\n\n| Situation | Effect on the report |\n|---|---|\n| Doubt remains; disclosure adequate | Unmodified opinion, plus a going concern section (nonissuer) or explanatory paragraph (issuer) |\n| Doubt remains; disclosure inadequate | Qualified or adverse opinion, because inadequate disclosure is a departure from GAAP |\n| Going concern basis used but inappropriate | Adverse opinion |\n| Not enough evidence to evaluate going concern | Qualified opinion or disclaimer (scope limitation) |\n\nWhen doubt remains, ASC 205-40 requires the conditions, management's evaluation and plans, and a statement of substantial doubt about continuing for one year after issuance (or availability).\n\nKodiak's vague description is inadequate disclosure. Liquidation is not imminent, so the basis is fine, and the effect is not pervasive: a qualified opinion.\n\nSee [Other Outcomes](/aud/completing-the-audit-and-reporting/going-concern#other-outcomes).",
+      "text": "This question tests how the auditor's opinion depends on what went wrong once substantial doubt remains.\n\nThe going concern conclusion itself never modifies the opinion. What modifies it is a problem with the statements or with the evidence:\n\n| Situation | Effect on the report |\n|---|---|\n| Doubt remains; disclosure adequate | Unmodified opinion, plus a going concern section (nonissuer) or explanatory paragraph (issuer) |\n| Doubt remains; disclosure inadequate | Qualified or adverse opinion, because inadequate disclosure is a departure from GAAP |\n| Going concern basis used but inappropriate | Adverse opinion |\n| Not enough evidence to evaluate going concern | Qualified opinion or disclaimer (scope limitation) |\n\nWhen doubt remains, ASC 205-40 requires the notes to describe the principal conditions, management's evaluation of their significance, and its plans, and to state that there is substantial doubt about the entity's ability to continue as a going concern within one year after the date the statements are issued (or available to be issued).\n\nKodiak is in default with no committed refinancing, and the auditor concludes that substantial doubt remains. Management will not disclose it, describing the default only as \"a technical matter under discussion with the lender.\" That is inadequate disclosure, the second row. Liquidation is not imminent, so the going concern basis is fine, and the auditor has its evidence. With an effect that is material but not pervasive, the opinion is qualified. See [Other Outcomes](/aud/completing-the-audit-and-reporting/going-concern#other-outcomes).",
       "followups": [
         "How does the liquidation basis change the report?",
         "Can several uncertainties lead to a disclaimer?",
         "Would an issuer's auditor reach the same opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00843.mcq-explain-choices": 2,
-    "MCQ-AUD-00843.mcq-concept": 2,
+    "MCQ-AUD-00843.mcq-explain-choices": 3,
+    "MCQ-AUD-00843.mcq-concept": 3,
     "MCQ-AUD-00843.mcq-remember": 1
   }
 }

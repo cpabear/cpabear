@@ -3,28 +3,28 @@
   "hash": "5384ee9036f9",
   "answers": [
     {
-      "id": "MCQ-TCP-01197.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01197.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $80,000. Section 751 makes the gain from hot assets ordinary, and the amount realized includes the seller's share of liabilities.\n\n**$20,000.** This leaves the $60,000 of liabilities out of the amount realized: $200,000 - $140,000 = $60,000 gain, less the $40,000 of ordinary income.\n\n**$50,000.** This also makes the investment land's $30,000 ordinary. Investment land is not a hot asset.\n\n**$80,000.** This is the answer. The amount realized is $200,000 + $60,000 = $260,000, so the gain is $260,000 - $140,000 = $120,000. Less $25,000 recapture and $15,000 receivables leaves $80,000.\n\n**$95,000.** This omits the receivables. A cash-method partnership's uncollected bills are hot assets.",
+      "text": "The answer is $80,000. A partnership interest is a capital asset, but §751 makes the part of the gain from the partnership's hot assets ordinary income, and the amount realized includes the seller's share of partnership liabilities.\n\n**$20,000.** This leaves Morgan's $60,000 share of the liabilities out of the amount realized: $200,000 - $140,000 = $60,000 of gain, less $40,000 of ordinary income. Her outside basis includes that share, so the amount realized must include her relief from it too.\n\n**$50,000.** This treats the $30,000 of gain on Panda's investment land as ordinary along with the recapture and the receivables. Land held as an investment is not a hot asset. Only unrealized receivables and inventory bring ordinary income through §751.\n\n**$80,000.** This is the answer. The gain is $260,000 - $140,000 = $120,000. Her $25,000 share of the §1245 recapture and her $15,000 share of the uncollected receivables, $40,000 in all, are ordinary income under §751, and the remaining $80,000 is long-term capital gain.\n\n**$95,000.** This makes the recapture ordinary but not the receivables. A cash-method partnership's uncollected bills have no basis because they have never been taxed, and they are unrealized receivables, a hot asset.\n\n| Part of the gain | Character | Amount |\n|---|---|---:|\n| §1245 recapture | Ordinary (Form 4797, Part II) | $25,000 |\n| Uncollected receivables | Ordinary (Form 4797, Part II) | $15,000 |\n| The rest of the gain | Long-term capital (Form 8949) | $80,000 |\n| Total gain | | $120,000 |",
       "followups": [
         "What if Morgan had sold S corporation stock instead?",
         "Does partnership inventory also count as a hot asset?",
         "Who supplies the §751 figures to the selling partner?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01197.mcq-concept.v3",
+      "id": "MCQ-TCP-01197.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A partnership interest is a capital asset, but **§751** stops a partner from turning ordinary income into capital gain by selling it. The price attributable to unrealized receivables and inventory is ordinary. Those receivables include a cash-method partnership's uncollected bills and potential §1245 recapture.\n\nThe amount realized includes the seller's share of liabilities. Ordinary amounts go on Form 4797, Part II, and capital gain on Form 8949.\n\nMorgan's $120,000 gain has $40,000 ordinary, leaving $80,000. The investment land changes nothing. See [Selling a Partnership Interest or S Corporation Stock](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-a-partnership-interest-or-s-corporation-stock).",
+      "text": "The question tests how the gain on a sale of a partnership interest is split between ordinary income and capital gain.\n\nThe idea: a partnership interest is a capital asset, but a partner should not be able to turn the partnership's ordinary income into capital gain just by selling the interest instead of waiting for the partnership to collect its bills or sell its equipment. Section 751 looks through the interest to the partnership's hot assets.\n\nThe rule: the part of the price attributable to unrealized receivables and inventory is ordinary income. Unrealized receivables include a cash-method partnership's uncollected bills and the §1245 recapture the partnership would have if it sold its depreciable property at FMV. The seller's ordinary income is her share of the ordinary income the partnership would recognize on those assets in a sale of everything at FMV, and the rest of the gain is capital gain. The amount realized includes the seller's share of partnership liabilities. The ordinary part goes on Form 4797, Part II, and only the capital part goes on Form 8949.\n\nApplied here: Morgan's amount realized is $200,000 + $60,000 = $260,000, for a $120,000 gain. Her $40,000 share of the recapture and the receivables is ordinary, and the investment land, a capital asset inside the partnership, changes nothing. That leaves $80,000 of long-term capital gain. S corporation stock would be different: it has no such look-through, so its whole gain would be capital gain.\n\nSee [Selling a Partnership Interest or S Corporation Stock](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-a-partnership-interest-or-s-corporation-stock).",
       "followups": [
         "Why doesn't §751 apply to S corporation stock?",
         "What if Panda had no liabilities at all?",
         "Where does the $40,000 of ordinary income go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01197.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01197.mcq-explain-choices": 3,
-    "MCQ-TCP-01197.mcq-concept": 3,
+    "MCQ-TCP-01197.mcq-explain-choices": 4,
+    "MCQ-TCP-01197.mcq-concept": 4,
     "MCQ-TCP-01197.mcq-steps": 2
   }
 }

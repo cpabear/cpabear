@@ -3,33 +3,33 @@
   "hash": "397065d2345f",
   "answers": [
     {
-      "id": "MCQ-REG-00733.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00733.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it cannot elect a new classification effective before January 1, 2030. After changing classification by election, an LLC generally cannot change again for 60 months from the date that election took effect.\n\n**It can elect partnership status for 2028 by filing a new Form 8832.** That is only three years after January 1, 2025, and Polar Ventures has not asked the IRS for permission to change sooner.\n\n**It cannot elect a new classification effective before January 1, 2030.** This is the answer. Sixty months, or five years, after January 1, 2025, is January 1, 2030.\n\n**It cannot elect a new classification effective before January 1, 2032.** This counts from 2027, when the members decided. The clock runs from the earlier election's effective date.\n\n**It can never be taxed as a partnership again, because the election is permanent.** The 60-month rule only delays the next change. It does not forbid it.",
+      "text": "The answer is that it cannot elect a new classification effective before January 1, 2030. After an LLC changes its classification by election, it generally cannot change again for 60 months, counted from the date the earlier election took effect.\n\n**It can elect partnership status for 2028 by filing a new Form 8832.** This ignores the 60-month rule. An election effective in 2028 would come only three years after the January 1, 2025, election took effect, and Polar Ventures has not asked the IRS for permission to change sooner.\n\n**It cannot elect a new classification effective before January 1, 2030.** This is the answer. The clock starts on January 1, 2025, the effective date of the election to be taxed as a C corporation. Sixty months is five years, so the earliest effective date for a new election is January 1, 2030. Until then, Polar Ventures files Form 1120 and pays corporate tax.\n\n**It cannot elect a new classification effective before January 1, 2032.** This counts 60 months from 2027, the year the members decided to change. The decision does not start the clock; the effective date of the earlier election does.\n\n**It can never be taxed as a partnership again, because the election is permanent.** A classification election is not permanent. The 60-month rule only delays the next change.\n\nThe 2019 formation date is there to distract. The years Polar Ventures spent as a partnership by default do not count toward the 60 months, which run only from the election that changed its classification.",
       "followups": [
         "What if the members had decided to change in 2031?",
         "Can the IRS allow a change before 60 months?",
         "Which form would elect partnership status again?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00733.mcq-concept.v2",
+      "id": "MCQ-REG-00733.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An LLC can change its tax classification by election, but not back and forth at will. After one elected change, it generally cannot change again for 60 months. The count starts on the date the election took effect, not when the owners decide to change. The IRS can permit an earlier change.\n\nPolar Ventures' 60 months began on January 1, 2025, so the earliest new election takes effect January 1, 2030. Changing back will not be free: a corporation that elects partnership status is treated as liquidating, which is taxable. See [Elections](/reg/taxation-of-entities/limited-liability-company#elections).",
+      "text": "This question tests the 60-month rule for classification elections.\n\nAn LLC can change its tax classification by election, but it cannot switch back and forth at will. Once it changes its classification by election, it generally cannot change again for 60 months. The 60 months run from the date the election took effect, not from the date the owners decide they want something else.\n\nApply it to Polar Ventures:\n\n| Date | Event |\n|---|---|\n| 2019 | Formed; a partnership by default |\n| January 1, 2025 | Election to be taxed as a C corporation takes effect; the 60 months start |\n| 2027 | Members decide to return to partnership status |\n| January 1, 2030 | 60 months after January 1, 2025; the earliest effective date for a new election |\n\nThe decision in 2027 does not restart or shorten the clock. The stem also closes off the exceptions: Polar Ventures' ownership has not changed, and it has not asked the IRS for permission to change sooner. Until January 1, 2030, it stays a C corporation, files Form 1120, and pays corporate tax.\n\nWhen it does change back, the move will not be free. A corporation that elects partnership status is treated as liquidating completely, which is a taxable event for the corporation and its members. See [Elections](/reg/taxation-of-entities/limited-liability-company#elections).",
       "followups": [
         "Why is leaving corporate status a taxable liquidation?",
         "Did the default partnership years count toward the 60 months?",
         "Is moving into corporate status taxable too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00733.mcq-explain-choices": 2,
-    "MCQ-REG-00733.mcq-concept": 2,
+    "MCQ-REG-00733.mcq-explain-choices": 3,
+    "MCQ-REG-00733.mcq-concept": 3,
     "MCQ-REG-00733.mcq-remember": 1
   }
 }

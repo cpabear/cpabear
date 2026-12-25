@@ -3,16 +3,16 @@
   "hash": "4a2632155889",
   "answers": [
     {
-      "id": "MCQ-FAR-01066.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01066.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $262,000. The bonds' carrying amount of $312,000 ($300,000 + $12,000) moves to equity. Par of $50,000 (10,000 × $5) goes to common stock and the rest to APIC, with no gain or loss.\n\n**$238,000.** This subtracts the premium as if it were a discount: $300,000 - $12,000 - $50,000. A premium adds to the carrying amount.\n\n**$250,000.** This ignores the unamortized premium: $300,000 - $50,000. The whole carrying amount moves into equity.\n\n**$262,000.** This is the answer: $312,000 - $50,000.\n\n**$300,000.** This uses the market value of the shares, $350,000 (10,000 × $35), less par. Market price is not used on original conversion terms.",
+      "text": "The answer is $262,000. When bonds convert under their original terms, their carrying amount moves into equity: par value to common stock and the rest to APIC, with no gain or loss.\n\n**$238,000.** This treats the $12,000 premium as a discount and subtracts it: $300,000 - $12,000 - $50,000. A premium is added to the face amount, so the carrying amount is $312,000, not $288,000.\n\n**$250,000.** This uses the $300,000 face amount and ignores the unamortized premium: $300,000 - $50,000. The whole carrying amount, including the premium, leaves liabilities and enters equity.\n\n**$262,000.** This is the answer. The carrying amount is $300,000 + $12,000 = $312,000. Common stock is credited for par, 10,000 shares × $5 = $50,000, and APIC for the rest: $312,000 - $50,000 = $262,000.\n\n**$300,000.** This records the shares at their market value, 10,000 × $35 = $350,000, and credits APIC for $350,000 - $50,000. The market price is not used for a conversion under the original terms, and using it would mean recognizing a $38,000 loss, which the rule does not allow.\n\n```journal\nJul 1, Year 2\nDr. Bonds payable[l] 300,000\nDr. Premium on bonds payable[l] 12,000\n    Cr. Common stock[e] 50,000\n    Cr. Additional paid-in capital[e] 262,000\n```\n\nIn the statement of changes in stockholders' equity, the common stock column rises by $50,000 and the APIC column by $262,000, so total equity rises by $312,000.",
       "followups": [
         "How is the conversion shown in the statement of cash flows?",
         "What if the bonds had an unamortized discount instead?",
         "How does converting preferred stock affect total equity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01066.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01066.mcq-explain-choices": 2,
+    "MCQ-FAR-01066.mcq-explain-choices": 3,
     "MCQ-FAR-01066.mcq-concept": 1,
     "MCQ-FAR-01066.mcq-steps": 1
   }

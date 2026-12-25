@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00698.mcq-concept.v2",
+      "id": "MCQ-FAR-00698.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When cash flows are uncertain, the **expected present value technique** weights each outcome by its probability and discounts the result. Risk must be counted exactly once:\n\n| Where the risk goes | Cash flows | Rate |\n|---|---|---|\n| In the rate | Expected cash flows, unadjusted | Risk-free rate plus a risk premium |\n| In the cash flows | Expected cash flows less a risk adjustment | Risk-free rate |\n\nKodiak's expected cash flow has no risk adjustment, so it uses the 8% rate. The most likely amount plays no part. See [Expected Cash Flows](/far/special-topics-and-transactions/fair-value-measurement#expected-cash-flows).",
+      "text": "This question tests the expected present value technique, used when the amount or timing of cash flows is uncertain.\n\nThe idea: rather than bet on one outcome, average all of them, weighting each by how likely it is. That **expected cash flow** is then discounted, with market participants' risk reflected exactly once, in one of two ways:\n\n| Where the risk goes | Cash flows | Rate |\n|---|---|---|\n| In the rate | Expected cash flows, unadjusted | Risk-free rate plus a risk premium |\n| In the cash flows | Expected cash flows less a risk adjustment | Risk-free rate |\n\nCounting risk twice, or leaving it out, misstates fair value. The other technique in the chapter, the **discount rate adjustment technique**, instead discounts the single most likely set of cash flows at a rate that includes a risk premium.\n\nFor Kodiak's investment:\n\n- Expected cash flow: 20% × $50,000 + 60% × $150,000 + 20% × $300,000 = $10,000 + $90,000 + $60,000 = $160,000\n- The cash flows carry no risk adjustment, so the rate is the 8% that includes the premium: $160,000 × 0.857339 = $137,174\n\nThe most likely amount, $150,000, plays no part in this technique. See [Expected Cash Flows](/far/special-topics-and-transactions/fair-value-measurement#expected-cash-flows).",
       "followups": [
         "What does a risk adjustment to the cash flows look like?",
         "Which technique fits cash flows with uncertain timing?",
         "How did the chapter's one-year contract example work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00698.mcq-steps.v2",
+      "id": "MCQ-FAR-00698.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Weight the outcomes.** 20% × $50,000 = $10,000; 60% × $150,000 = $90,000; 20% × $300,000 = $60,000.\n2. **Add them** to get the expected cash flow: $160,000.\n3. **Choose the rate:** 8%, since the cash flows are not risk-adjusted.\n4. **Discount two years.** $160,000 × 0.857339 = **$137,174**.",
+      "text": "1. **Weight each outcome by its probability.**\n   - 20% × $50,000 = $10,000\n   - 60% × $150,000 = $90,000\n   - 20% × $300,000 = $60,000\n2. **Add them for the expected cash flow.** $10,000 + $90,000 + $60,000 = $160,000.\n3. **Choose the rate.** The expected cash flow has no risk adjustment of its own, so discount at the 8% rate that includes the risk premium, not the 4% risk-free rate.\n4. **Choose the factor.** A single amount in two years calls for the present value of $1 for two periods at 8%: 0.857339.\n5. **Discount.** $160,000 × 0.857339 = $137,174.24, or $137,174 rounded.\n\nThe answer is $137,174.\n\nOn the exam, check that risk is counted once: a risk-adjusted rate with unadjusted cash flows, or the risk-free rate with risk-adjusted cash flows, never both and never neither.",
       "followups": [
         "How would I deduct a risk adjustment instead?",
         "Why is a simple average of the outcomes wrong?",
         "Does the most likely amount ever matter for fair value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00698.mcq-explain-choices": 1,
-    "MCQ-FAR-00698.mcq-concept": 2,
-    "MCQ-FAR-00698.mcq-steps": 2
+    "MCQ-FAR-00698.mcq-concept": 3,
+    "MCQ-FAR-00698.mcq-steps": 3
   }
 }

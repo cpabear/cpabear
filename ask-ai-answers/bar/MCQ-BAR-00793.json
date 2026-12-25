@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00793.mcq-concept.v2",
+      "id": "MCQ-BAR-00793.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Readers want to know how much revenue depends on one customer. If a single external customer provides **10% or more** of total revenue, the company discloses that fact, the revenue from each such customer, and the segments reporting it. It need not name them.\n\nA group under common control is one customer. So is each of the federal government, a state government, a local government, and a foreign government.\n\nHere the federal departments combine, and so do Kodiak and Sloth Security. Those two customers total $11,500,000.\n\nSee [The Full Set of Disclosures](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-full-set-of-disclosures).",
+      "text": "This question tests the major customer disclosure, one of the entity-wide disclosures under ASC 280.\n\nThe idea: readers want to know how much of a company's revenue depends on a single customer, since losing that customer would hurt. So the disclosure looks through legal form to the real source of the business: companies under common control are one customer, and so is each government.\n\nThe rule: when revenue from a single external customer is 10% or more of total revenue, the company discloses that fact, the amount of revenue from each such customer, and the segment or segments reporting it. It does not have to name the customer. A group of entities under common control counts as one customer, and so do the federal government, a state government, a local government, and a foreign government, each on its own.\n\n| Customer, after grouping | Revenue | At least $5,000,000? |\n|---|---:|---|\n| Federal government (three departments) | $6,000,000 | Yes |\n| Kodiak group (Kodiak and Sloth Security) | 5,500,000 | Yes |\n| State government | 4,500,000 | No |\n| National retailer | 4,000,000 | No |\n\nThe two major customers provide $6,000,000 + $5,500,000 = $11,500,000, which is why the answer is $11,500,000. See [The Full Set of Disclosures](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-full-set-of-disclosures).",
       "followups": [
         "What other entity-wide disclosures are required?",
         "Would a city and a county count as one customer?",
         "Does the test use total revenue or segment revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00793.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00793.mcq-explain-choices": 1,
-    "MCQ-BAR-00793.mcq-concept": 2,
+    "MCQ-BAR-00793.mcq-concept": 3,
     "MCQ-BAR-00793.mcq-steps": 1
   }
 }

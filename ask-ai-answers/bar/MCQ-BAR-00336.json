@@ -3,33 +3,33 @@
   "hash": "e4ad59dea5e4",
   "answers": [
     {
-      "id": "MCQ-BAR-00336.mcq-explain-choices.v3",
+      "id": "MCQ-BAR-00336.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to share the risk by buying insurance. It is the cheapest response that keeps any single loss within the $1,000,000 tolerance.\n\n**Accept the risk and absorb any claims.** This costs nothing up front, but a single claim could still be $3,000,000, three times the tolerance.\n\n**Reduce the risk with the quality program.** Its expected cost is lowest, $250,000, but a $3,000,000 claim is still possible.\n\n**Share the risk by buying the insurance.** This is the answer. Expected cost is $340,000 + 10% × $250,000 = $365,000, and the largest loss is $250,000.\n\n**Avoid the risk by dropping the product line.** This meets the tolerance but costs $500,000 a year, more than insurance.",
+      "text": "The answer is to share the risk by buying the insurance. Under COSO, a response must bring the residual risk within the entity's appetite and tolerance at a sensible cost. Kodiak's tolerance is that no single loss may exceed $1,000,000, so the first test is the largest loss each response leaves possible; cost decides only among the responses that pass.\n\n**Accept the risk and absorb any claims.** The expected cost is 10% × $3,000,000 = $300,000 a year, but a single claim could still cost $3,000,000, three times the tolerance.\n\n**Reduce the risk with the quality program.** This has the lowest total expected cost: $100,000 + 5% × $3,000,000 = $100,000 + $150,000 = $250,000. But the program lowers only the likelihood. A $3,000,000 claim is still possible, so the residual risk stays outside the $1,000,000 tolerance. Ranking the responses on expected cost alone leads here.\n\n**Share the risk by buying the insurance.** This is the answer. Total expected cost is $340,000 + 10% × $250,000 = $340,000 + $25,000 = $365,000, more than accepting the risk, but the insurance caps any loss at the $250,000 deductible, well within tolerance.\n\n**Avoid the risk by dropping the product line.** This also keeps every loss within tolerance, since the risk disappears. But it gives up $500,000 a year of contribution margin, $135,000 more than the insurance's expected $365,000.\n\n| Response | Total expected cost | Largest possible loss | Within $1,000,000? |\n|---|---:|---:|---|\n| Accept | $300,000 | $3,000,000 | No |\n| Reduce | 250,000 | 3,000,000 | No |\n| Share | 365,000 | 250,000 | Yes |\n| Avoid | 500,000 | 0 | Yes |",
       "followups": [
         "Why does the insurance cost more than accepting the risk?",
         "Could Kodiak combine the quality program with insurance?",
         "What if the tolerance were $5,000,000 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00336.mcq-concept.v3",
+      "id": "MCQ-BAR-00336.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A response should bring the **residual risk** within the entity's appetite at a sensible cost. An average can hide the worst case, so apply two tests:\n\n1. **Check the tolerance.** Rule out responses that leave a possible loss above $1,000,000: accepting and the quality program.\n2. **Compare cost.** Among the rest, pick the cheaper total expected cost. That is insurance, not dropping the product line.\n\nInsurance costs more than accepting on average, because the premium covers the insurer's costs and profit. See [Weighing the Costs and Benefits of a Response](/bar/business-analysis-prospective/risk-management#weighing-the-costs-and-benefits-of-a-response).",
+      "text": "This question tests how COSO's ERM framework weighs the cost of a risk response against the risk that remains after it.\n\nThe idea: every response costs something, so it helps to compare them in numbers. A first tool is the **expected loss**, likelihood × impact. Add a response's annual cost to the expected loss that remains after it, and the sum is its total expected cost. But an average hides the worst case: a response with a low average cost can still leave a single loss the entity cannot live with.\n\nThe rule: COSO lists the factors management weighs in selecting a response, among them the risk's severity, the entity's risk appetite, and the response's costs and benefits, which should be in proportion to the severity of the risk. The aim is a **residual risk** within the entity's appetite, at a sensible cost. A **tolerance** is the specific, measurable limit management sets; Kodiak's is that no single loss may exceed $1,000,000.\n\nThat gives a two-step test:\n\n1. **Screen on the tolerance.** Accepting the risk and the quality program both leave a $3,000,000 claim possible, so both fail, even though the quality program's total expected cost of $100,000 + 5% × $3,000,000 = $250,000 is the lowest of the four.\n2. **Choose the cheaper survivor.** The insurance caps any loss at the $250,000 deductible, at a total expected cost of $340,000 + 10% × $250,000 = $365,000. Dropping the product line removes the risk but costs $500,000 a year in lost contribution margin.\n\nThe insurance is the cheaper response that brings the residual risk within tolerance, so Kodiak should share the risk. That it costs more than accepting is normal: the premium must cover the insurer's expected payouts plus its own costs and profit. See [Weighing the Costs and Benefits of a Response](/bar/business-analysis-prospective/risk-management#weighing-the-costs-and-benefits-of-a-response).",
       "followups": [
         "How is risk appetite different from tolerance?",
         "What are COSO's five risk responses?",
         "Does sharing a risk make it disappear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00336.mcq-explain-choices": 3,
-    "MCQ-BAR-00336.mcq-concept": 3,
+    "MCQ-BAR-00336.mcq-explain-choices": 4,
+    "MCQ-BAR-00336.mcq-concept": 4,
     "MCQ-BAR-00336.mcq-remember": 2
   }
 }

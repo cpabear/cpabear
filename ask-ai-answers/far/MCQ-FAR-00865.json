@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00865.mcq-concept.v2",
+      "id": "MCQ-FAR-00865.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The dividend payout ratio is the share of common shareholders' earnings paid to them as dividends. The rest is retained.\n\nDividend payout ratio = dividends per common share ÷ EPS\n\nBoth parts belong to common shareholders. So EPS is (net income - preferred dividends) ÷ weighted average common shares. Preferred shareholders rank ahead, so their dividends come off first and are not part of the payout.\n\nFor Grizzly, $1.20 ÷ $3.00 = 40.0%. The $45 market price is not used; it belongs to the P/E ratio and dividend yield.\n\nSee [Dividend Payout Ratio](/far/specialized-reporting/financial-ratio-analysis#dividend-payout-ratio).",
+      "text": "The dividend payout ratio shows what share of the earnings available to common shareholders a company pays out as common dividends. The rest is retained in the business.\n\nDividend payout ratio = dividends per common share ÷ EPS\n\nBoth parts belong to the common shareholders. EPS here is basic EPS, (net income - preferred dividends) ÷ weighted average common shares, so the preferred dividends come out of earnings before the comparison. They are a claim that ranks ahead of the common shareholders, not part of the common payout.\n\nFor Grizzly:\n\n| Step | Calculation | Result |\n|---|---|---:|\n| Earnings available to common | $650,000 - $50,000 | $600,000 |\n| Basic EPS | $600,000 ÷ 200,000 shares | $3.00 |\n| Payout ratio | $1.20 ÷ $3.00 | 40.0% |\n\nThe same answer comes from totals: common dividends of $1.20 × 200,000 = $240,000, divided by $600,000 of earnings available to common, is 40.0%. Grizzly paid out 40% and kept 60%.\n\nThe market price belongs to two other ratios: the P/E ratio ($45 ÷ $3.00 = 15.0) and the dividend yield ($1.20 ÷ $45 = 2.7%), which compares the dividend with the price rather than with earnings. Whether a payout ratio is high or low \"enough\" depends on the company's dividend policy. See [Dividend Payout Ratio](/far/specialized-reporting/financial-ratio-analysis#dividend-payout-ratio).",
       "followups": [
         "Why does basic EPS use weighted average shares?",
         "Does a high payout ratio mean a company is healthy?",
         "How does the payout ratio relate to the P/E ratio?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00865.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00865.mcq-explain-choices": 1,
-    "MCQ-FAR-00865.mcq-concept": 2,
+    "MCQ-FAR-00865.mcq-concept": 3,
     "MCQ-FAR-00865.mcq-steps": 1
   }
 }

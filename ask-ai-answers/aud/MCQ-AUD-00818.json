@@ -3,21 +3,21 @@
   "hash": "ea62b66d76b6",
   "answers": [
     {
-      "id": "MCQ-AUD-00818.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00818.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to tell management and the board that the auditor will act to prevent reliance on its report. The fictitious receivable existed at the report date, and management will neither revise nor inform users.\n\n**Take no further action, because its responsibility ended on the report date.** The report date ends the search, not the duty to act on a fact that would have changed the report.\n\n**Extend its subsequent events procedures to the current date.** The auditor need not perform more procedures. The problem is already known.\n\n**Reissue its report with a qualified opinion and send it to known users.** Modifying the opinion is for refusals before release. This report was released on March 12.\n\n**Tell management and the board that it will act to prevent reliance on its report.** This is the answer. If they still do nothing, the auditor takes appropriate action, which may include notifying regulators and known users, usually after consulting legal counsel.",
+      "text": "The answer is to tell management and the board that the auditor will act to prevent reliance on its report. The report has been released, the fictitious receivable existed at the report date, and management will neither revise the statements nor inform the people who received them.\n\n**Take no further action, because its responsibility ended on the report date.** The report date ends the auditor's duty to search for new information, not its duty to act. A fact that existed at the report date and has come to the auditor's attention must be dealt with, and a $900,000 fictitious receivable would have changed the report.\n\n**Extend its subsequent events procedures to the current date.** After the report date, the auditor has no obligation to perform audit procedures on the statements, and nothing here calls for a new search. The problem is already known. What remains is how to respond to management's refusal.\n\n**Reissue its report with a qualified opinion and send it to known users.** Modifying the opinion is the response when management refuses to revise before the report is released, while the auditor still controls the report. Panda's report went out on March 12. After release, the auditor answers a refusal by acting to prevent reliance on the report already in users' hands.\n\n**Tell management and the board that it will act to prevent reliance on its report.** This is the answer. The auditor has already discussed the matter with management and the board, and management refuses to revise or to inform the bank and other recipients. So the auditor notifies management and those charged with governance, here Panda's board, that it will seek to prevent future reliance on its report. If they still do not act, the auditor takes appropriate action, which may include notifying regulators and known users, usually after consulting legal counsel.",
       "followups": [
         "What if management agreed to restate the statements?",
         "Who might the auditor notify if the board still refuses?",
         "Why consult legal counsel before notifying users?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00818.mcq-concept.v3",
+      "id": "MCQ-AUD-00818.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "After release, the auditor discusses the fact with management and those charged with governance, determines whether revision is needed, and asks how management will address it.\n\n- **Management revises:** the auditor audits the revision, issues a new report that tells readers about the restatement and refers to the note on it, and assesses management's steps to inform recipients.\n- **Management neither revises nor informs users:** the auditor notifies management and those charged with governance that it will seek to prevent future reliance.\n- **Still nothing:** the auditor takes appropriate action, possibly notifying regulators and known users, usually after consulting counsel.\n\nPanda's management refuses both, so the auditor gives that notice next.\n\nSee [After the Report Is Released](/aud/completing-the-audit-and-reporting/subsequent-events#after-the-report-is-released).",
+      "text": "This question tests the auditor's response to a subsequently discovered fact after the report has been released, when management will not cooperate.\n\nA subsequently discovered fact existed at the report date and, had the auditor known of it, might have changed the report. After release, the steps begin as they do before release: discuss the matter with management and those charged with governance, determine whether the statements need revision, and if so ask how management intends to address it. The paths then split:\n\n| Management | The auditor |\n|---|---|\n| Revises the statements | Audits the revision and issues a new report, with an emphasis-of-matter paragraph on the restatement when the revision corrects a material misstatement; assesses management's steps to inform those who received the original statements |\n| Neither revises nor informs users | Notifies management and those charged with governance that it will seek to prevent future reliance on its report |\n| Still does nothing | Takes appropriate action to prevent reliance, which may include notifying regulators and known users, usually after consulting legal counsel |\n\nFor Panda, the $900,000 fictitious receivable was in the year-end balance sheet, so it existed at the report date and would have changed the report. The report was released on March 12. The auditor has talked with management and the board, and management refuses both to revise and to inform the bank and others. So the next step is to tell management and the board that the auditor will seek to prevent future reliance on its report. A qualified opinion is not the tool here, because the report is already out. See [After the Report Is Released](/aud/completing-the-audit-and-reporting/subsequent-events#after-the-report-is-released).",
       "followups": [
         "How is this different from a refusal before release?",
         "What must the new report say if Panda restates?",
@@ -28,8 +28,8 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00818.mcq-explain-choices": 2,
-    "MCQ-AUD-00818.mcq-concept": 3,
+    "MCQ-AUD-00818.mcq-explain-choices": 3,
+    "MCQ-AUD-00818.mcq-concept": 4,
     "MCQ-AUD-00818.mcq-remember": 1
   }
 }

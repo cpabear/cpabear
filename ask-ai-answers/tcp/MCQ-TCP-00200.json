@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00200.mcq-concept.v2",
+      "id": "MCQ-TCP-00200.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Death benefits are normally income tax-free. But when a policy is **transferred for value** (sold), the buyer excludes only what was paid for it plus later premiums. The rest is ordinary income. This stops tax-free profit from others' deaths.\n\nThe rule does not apply to a transfer:\n\n- to the insured, or to a partner of the insured,\n- to a partnership in which the insured is a partner,\n- to a corporation in which the insured is a shareholder or officer,\n- or in which the buyer's basis carries over from the seller, as in a gift.\n\nA **co-shareholder** of the insured is not on the list. That is the trap when a corporation sells its policies to shareholders for a new cross-purchase agreement. See [Selling a Policy: The Transfer-for-Value Rule](/tcp/personal-financial-planning/#selling-a-policy-the-transfer-for-value-rule).",
+      "text": "This question tests the transfer-for-value rule, the main exception to the tax-free treatment of life insurance death benefits.\n\nIn plain English, death benefits are normally income tax-free. But if anyone could buy a policy on someone else's life and collect the profit tax-free, policies would become investments in other people's deaths. So when a policy is sold, the buyer later excludes only what it put in, and the rest of the death benefit is ordinary income. Some transfers are exempt because they are not that kind of bet.\n\nThe rule from the chapter: when a policy is transferred for value, the buyer excludes what it paid plus the premiums it paid afterward. The rule does not apply to a transfer:\n\n- to the insured,\n- to a partner of the insured,\n- to a partnership in which the insured is a partner,\n- to a corporation in which the insured is a shareholder or officer,\n- or when the buyer's basis carries over from the seller, as in a gift.\n\nA sale to a **co-shareholder** of the insured is not on the list. That is exactly what happens when a corporation sells the policies it owns to its shareholders to fund a new cross-purchase agreement.\n\n| Dana | Amount |\n|---|---:|\n| Death benefit | $400,000 |\n| Less price paid for the policy | (35,000) |\n| Less premiums paid after the transfer | (15,000) |\n| Included in gross income | $350,000 |\n\nThe chapter's ways around it are to buy new policies, or to hold them through a partnership of the shareholders. See [Selling a Policy: The Transfer-for-Value Rule](/tcp/personal-financial-planning/#selling-a-policy-the-transfer-for-value-rule).",
       "followups": [
         "What is a cross-purchase agreement?",
         "Why does a sale to the insured escape the rule?",
         "How does Connelly affect corporate-owned policies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00200.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00200.mcq-explain-choices": 1,
-    "MCQ-TCP-00200.mcq-concept": 2,
+    "MCQ-TCP-00200.mcq-concept": 3,
     "MCQ-TCP-00200.mcq-steps": 1
   }
 }

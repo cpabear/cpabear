@@ -3,45 +3,45 @@
   "hash": "bcbf5a3a4a37",
   "answers": [
     {
-      "id": "MCQ-REG-00782.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00782.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $220,000. Ordinary business income nets only items needing no special treatment on the shareholder's return: $800,000 - $300,000 - $150,000 - $90,000 - $40,000 = $220,000.\n\n**$150,000.** This also deducts the $70,000 distribution. Distributions are not expenses; they reduce Lin's stock basis.\n\n**$185,000.** This nets the §179 expense and contributions: $220,000 - $25,000 - $10,000 = $185,000. Both are separately stated because limits apply on Lin's return.\n\n**$220,000.** This is the answer. Lin's reasonable salary is deductible wages.\n\n**$310,000.** This leaves out Lin's $90,000 salary. A sole shareholder's reasonable pay is still deductible.",
+      "text": "The answer is $220,000. Ordinary business income nets only the items that need no special treatment at the shareholder level: $800,000 - $300,000 - $150,000 - $90,000 - $40,000 = $220,000.\n\n**$150,000.** This also deducts the $70,000 of distributions: $220,000 - $70,000 = $150,000. Distributions to a shareholder are not an expense of the corporation. They are neither income nor deductions on Form 1120-S; they reduce Lin's stock basis.\n\n**$185,000.** This nets the §179 expense and the charitable contributions into ordinary income: $220,000 - $25,000 - $10,000 = $185,000. Both are separately stated on Schedule K and the K-1, because each is subject to limits that each shareholder applies on his or her own return.\n\n**$220,000.** This is the answer. Gross receipts less cost of goods sold, both salaries, and regular MACRS depreciation make up ordinary business income. Lin's $90,000 salary is reasonable compensation, so it is deductible wages like any other employee's pay, and it is reported on his W-2.\n\n**$310,000.** This leaves out Lin's $90,000 salary: $220,000 + $90,000 = $310,000. Being the sole shareholder does not make his pay nondeductible. A shareholder who works for the corporation must be paid reasonable compensation, and that compensation is wages.\n\nThe three items left out of ordinary business income still reach Lin: the §179 expense and the contributions as separately stated deductions on his K-1, and the distributions as a reduction of his stock basis.",
       "followups": [
         "Why is §179 expense separately stated but MACRS depreciation is not?",
         "How do the distributions affect Lin's stock basis?",
         "Would a penalty paid by Panda reduce ordinary income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00782.mcq-concept.v3",
+      "id": "MCQ-REG-00782.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "An S corporation nets most items into ordinary business income. An item that could affect shareholders differently, because a limit applies on their returns, is stated separately:\n\n| Item | Treatment |\n|---|---|\n| Gross receipts, cost of goods sold | Ordinary business income |\n| Salaries, including reasonable compensation to shareholders | Ordinary business income |\n| Regular MACRS depreciation | Ordinary business income |\n| §179 expense | Separately stated (shareholder-level limits) |\n| Charitable contributions | Separately stated (each shareholder's AGI limits) |\n| Distributions to shareholders | Neither: they reduce stock basis |\n\nSo the §179 expense and contributions go on Lin's K-1, and the distributions are not deducted. See [Ordinary business income and separately stated items](/reg/taxation-of-entities/s-corporation#ordinary-business-income-and-separately-stated-items).",
+      "text": "This question tests the split between ordinary business income and separately stated items on Form 1120-S. An S corporation computes its income much like a partnership. Anything that could affect shareholders differently, because a limit or special rule applies on the shareholder's own return, is stated separately so each shareholder can apply it. Everything else is netted into one figure, ordinary business income.\n\n| Item | Treatment |\n|---|---|\n| Gross receipts, cost of goods sold | Ordinary business income |\n| Salaries, including reasonable compensation to shareholders | Ordinary business income |\n| Regular MACRS depreciation | Ordinary business income |\n| §179 expense | Separately stated (shareholder-level limits) |\n| Charitable contributions | Separately stated (each shareholder's AGI limits) |\n| Distributions to shareholders | Neither: they reduce stock basis |\n\nApplied to Panda: $800,000 - $300,000 - $150,000 - $90,000 - $40,000 = $220,000. The $25,000 of §179 expense and $10,000 of contributions go to Lin's K-1 as separate lines. The $70,000 of distributions is not deductible at all.\n\nFor reviewing a draft Form 1120-S, the chapter points to three kinds of misclassification: a separately stated item netted into ordinary income, a nondeductible item deducted, and a distribution deducted as if it were salary. Avoiding all three gives $220,000. See [Ordinary business income and separately stated items](/reg/taxation-of-entities/s-corporation#ordinary-business-income-and-separately-stated-items).",
       "followups": [
         "Is municipal bond interest part of ordinary business income?",
         "How does Lin report his share of the §179 expense?",
         "What if Lin's salary were unreasonably low?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00782.mcq-steps.v3",
+      "id": "MCQ-REG-00782.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Start with gross receipts.** $800,000.\n2. **Subtract cost of goods sold.** $500,000 remains.\n3. **Subtract both salaries.** $500,000 - $150,000 - $90,000 = $260,000.\n4. **Subtract MACRS depreciation.** $260,000 - $40,000 = **$220,000**.\n5. **Set aside the rest.** The §179 expense and contributions are separately stated, and the distributions are not deductible.",
+      "text": "1. **Start with gross receipts.** $800,000.\n2. **Subtract cost of goods sold.** $800,000 - $300,000 = $500,000.\n3. **Subtract both salaries.** The employees' $150,000 and Lin's $90,000 of reasonable compensation: $500,000 - $150,000 - $90,000 = $260,000.\n4. **Subtract regular depreciation.** MACRS depreciation of $40,000: $260,000 - $40,000 = $220,000.\n5. **Set aside the separately stated items.** The $25,000 of §179 expense and the $10,000 of charitable contributions go to Schedule K and Lin's K-1, not into ordinary income.\n6. **Leave out the distributions.** The $70,000 paid to Lin is not deductible; it reduces his stock basis.\n7. **Answer.** Ordinary business income is $220,000.\n\nOn the exam, go down the list and tag each item before you add anything: \"ordinary\", \"separate\", or \"not deductible\". Wages to a shareholder are ordinary; distributions never are.",
       "followups": [
         "What if Panda also had a $20,000 long-term capital gain?",
         "Does the §179 expense reduce Lin's stock basis?",
         "Does Lin owe payroll taxes on the $220,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00782.mcq-explain-choices": 3,
-    "MCQ-REG-00782.mcq-concept": 3,
-    "MCQ-REG-00782.mcq-steps": 3
+    "MCQ-REG-00782.mcq-explain-choices": 4,
+    "MCQ-REG-00782.mcq-concept": 4,
+    "MCQ-REG-00782.mcq-steps": 4
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00224.mcq-concept.v2",
+      "id": "MCQ-AUD-00224.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Setting overall materiality takes two decisions: which benchmark, and which figure to apply the percentage to. Normalizing is about the second. When an unusual event makes earnings exceptionally high or low, the auditor may use earnings without the one-time item, or an average of recent years. Users judge a business by its ongoing earnings.\n\nFor example, Bear usually earns about $4,000,000, but a one-time $3,000,000 settlement cuts this year to $1,000,000. Five percent of that is $50,000, far below the usual $200,000. See [Normalized and Annualized Benchmarks](/aud/audit-planning-and-risk-assessment/materiality#normalized-and-annualized-benchmarks).",
+      "text": "This question tests when the auditor normalizes the benchmark figure. Setting overall materiality is two decisions: which benchmark (pretax income, revenue, total expenses, and so on), and which figure to apply the percentage to. Normalizing belongs to the second.\n\nThe rule: materiality is based on the relevant financial data, adjusted for significant changes in circumstances. When an unusual event makes the current year's earnings exceptionally high or low, the auditor may conclude that a normalized figure better reflects what users focus on: pretax income excluding the one-time item, or an average of recent years.\n\nThe reason is that users judge a business by its ongoing earnings. Suppose Bear Co. usually earns about $4,000,000 before taxes, but a one-time $3,000,000 lawsuit settlement cuts this year's figure to $1,000,000. Five percent of $1,000,000 is $50,000, a quarter of the $200,000 that 5% of Bear's usual earnings gives, and it reflects the settlement, not the business.\n\nThe other three clients need something else:\n\n| Client | What it needs |\n|---|---|\n| Steady 5% growth | Nothing: current pretax income works well |\n| Not-for-profit focused on program spending | A different benchmark, total expenses |\n| Many misstatements in prior audits | A lower performance materiality |\n\nSo the client with the lawsuit settlement is the one most likely to get a normalized amount. See [Normalized and Annualized Benchmarks](/aud/audit-planning-and-risk-assessment/materiality#normalized-and-annualized-benchmarks).",
       "followups": [
         "How is normalizing different from annualizing?",
         "Would a major acquisition change the figure used?",
         "What if earnings have been near zero for years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00224.mcq-explain-choices": 1,
-    "MCQ-AUD-00224.mcq-concept": 2,
+    "MCQ-AUD-00224.mcq-concept": 3,
     "MCQ-AUD-00224.mcq-remember": 1
   }
 }

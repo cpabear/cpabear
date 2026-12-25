@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00701.mcq-concept.v2",
+      "id": "MCQ-AUD-00701.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A count before year-end saves time, but it is only as good as the records that carry it forward. So AU-C 501 requires evidence that changes between the count and year-end were properly recorded.\n\nThe usual tool is a rollforward at cost: inventory at the count + purchases in the gap - cost of goods shipped = year-end inventory. When sales are given with a gross margin, cost is sales × (1 - margin). The auditor vouches gap purchases and shipments and tests cutoff at both ends.\n\nHere cost of sales is $300,000 × 60% = $180,000, so inventory is $800,000 + $150,000 - $180,000 = $770,000. The insured amount plays no part. See [Rolling an Early Count Forward](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#rolling-an-early-count-forward).",
+      "text": "This question tests how an auditor carries an early count forward to year-end. A count before year-end saves time at the busiest point of the year, but it is only as good as the records that carry it to the balance sheet date. So whenever the count is early, AU-C 501 requires the auditor to obtain evidence that the changes in inventory between the count date and year-end were properly recorded.\n\nThe usual tool is a rollforward:\n\n**Inventory at the count + purchases received in the gap - cost of goods shipped in the gap = year-end inventory**\n\nEvery term is at cost, because inventory is carried at cost. When sales are given at selling price with a gross margin, the cost of goods sold is sales × (1 - gross margin). The auditor then vouches a sample of the purchases and shipments in the gap to receiving reports, shipping documents, and invoices, tests cutoff at both ends of the gap, and investigates any difference between the rollforward and the year-end records.\n\nAn early count suits Panda: the auditor observed it, the controls over receiving, shipping, and the perpetual records are effective, and the gap is one month. For December:\n\n- Cost of sales: $300,000 × (1 - 40%) = $180,000\n- Year-end inventory: $800,000 + $150,000 - $180,000 = $770,000\n\nThe insured amount plays no part. See [Rolling an Early Count Forward](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#rolling-an-early-count-forward).",
       "followups": [
         "When should the auditor insist on a count at year-end?",
         "What does testing cutoff at both ends of the gap mean?",
         "How is a rollforward different from observing cycle counts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-00701.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-00701.mcq-explain-choices": 1,
-    "MCQ-AUD-00701.mcq-concept": 2,
+    "MCQ-AUD-00701.mcq-concept": 3,
     "MCQ-AUD-00701.mcq-steps": 1
   }
 }

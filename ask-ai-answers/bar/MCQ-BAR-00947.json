@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00947.mcq-concept.v2",
+      "id": "MCQ-BAR-00947.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The statement of net position may split long-term liabilities into two lines: due within one year and due in more than one year. The **long-term liabilities note** supplies the figures.\n\nFor each type of liability, separately for governmental and business-type activities, the note shows the beginning balance, increases, decreases, ending balance, and **amount due within one year**.\n\nThe split uses ending balances. The increases and decreases only explain how each balance changed.\n\nSee [Long-Term Liabilities](/bar/governmental-financial-statements/notes-to-financial-statements#long-term-liabilities).",
+      "text": "This question tests how the **long-term liabilities note** supports the statement of net position.\n\nThe idea: the statement of net position can keep long-term liabilities to two lines, one for what is due within a year and one for the rest. The note carries the detail: a rollforward of each liability and the amount of each due within one year. A reader uses the note's columns to build the two lines.\n\nThe rule: the long-term liabilities note presents, separately for governmental and business-type activities, the beginning balance, increases, decreases, ending balance, and **amount due within one year** for each type of long-term liability.\n\n| Liability | Ending | Due within one year | Due in more than one year |\n|---|--:|--:|--:|\n| General obligation bonds | $44,000,000 | $4,200,000 | $39,800,000 |\n| Lease liabilities | 3,400,000 | 700,000 | 2,700,000 |\n| Compensated absences | 2,800,000 | 900,000 | 1,900,000 |\n| Net pension liability | 16,000,000 | 0 | 16,000,000 |\n| Total | $66,200,000 | $5,800,000 | $60,400,000 |\n\nApplied here: the ending balances are what Grizzly owes at June 30, Year 2. The $5,800,000 due within one year goes on its own line, and the $60,400,000 goes on the line for amounts due in more than one year. The increases and decreases explain how each balance changed during the year, but they do not enter the split. See [Long-Term Liabilities](/bar/governmental-financial-statements/notes-to-financial-statements#long-term-liabilities).",
       "followups": [
         "How does the debt service schedule tie to the rollforward?",
         "Is a separate rollforward shown for business-type activities?",
         "What terms of the bonds must the note describe?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00947.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00947.mcq-explain-choices": 1,
-    "MCQ-BAR-00947.mcq-concept": 2,
+    "MCQ-BAR-00947.mcq-concept": 3,
     "MCQ-BAR-00947.mcq-steps": 1
   }
 }

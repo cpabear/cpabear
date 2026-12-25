@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01172.mcq-concept.v2",
+      "id": "MCQ-BAR-01172.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A transfer moves resources between the city's own funds, so the city as a whole gains nothing. But one column can gain at the other's expense.\n\n- **Both funds in one column:** eliminated.\n- **Between governmental and business-type activities:** shown on the **transfers** line, equal and opposite, zero in total.\n\nGovernmental funds, and internal service funds serving mainly governmental departments, are governmental activities. Enterprise funds are business-type.\n\nSo only the transit subsidy and the water utility's transfer count.\n\nSee [Step 3: The Result](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#step-3-the-result).",
+      "text": "This question tests how interfund transfers are carried into the government-wide statement of activities.\n\nThe idea: a transfer moves resources from one of the city's funds to another. The city as a whole is no richer or poorer, but one column of the government-wide statements can gain at the other's expense. So the treatment depends on where the two funds sit. A transfer between two funds in the same column is eliminated. A transfer between governmental and business-type activities goes on the **transfers** line, equal and opposite in the two columns and zero in the total.\n\nGovernmental funds, and an internal service fund that serves mainly governmental departments, are governmental activities. Enterprise funds are business-type activities.\n\n| Transfer | Crosses columns? | Governmental activities |\n|---|---|---|\n| General fund to debt service fund, $500,000 | No | Eliminated |\n| General fund to transit fund, $250,000 | Yes | ($250,000) |\n| General fund to capital projects fund, $300,000 | No | Eliminated |\n| General fund to motor pool fund, $80,000 | No | Eliminated |\n| Water utility fund to general fund, $100,000 | Yes | $100,000 |\n\nThe transfers line for governmental activities is $100,000 - $250,000 = ($150,000), and $150,000 for business-type activities. See [Step 3: The Result](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#step-3-the-result).",
       "followups": [
         "Do transfers change the primary government's total net position?",
         "How are loans between the columns reported instead?",
         "Why is the motor pool part of governmental activities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01172.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01172.mcq-explain-choices": 1,
-    "MCQ-BAR-01172.mcq-concept": 2,
+    "MCQ-BAR-01172.mcq-concept": 3,
     "MCQ-BAR-01172.mcq-steps": 1
   }
 }

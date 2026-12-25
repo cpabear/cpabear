@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00066.mcq-concept.v2",
+      "id": "MCQ-BAR-00066.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The **margin of safety** is how far sales can fall before the company starts losing money. Breakeven sales are the sales at which operating income is zero.\n\nMargin of safety = expected sales - breakeven sales\n\nA price cut moves both parts. Contribution margin per unit falls, so breakeven rises, even though more units are sold. Here volume goes up by 3,000 units, but breakeven rises from 12,000 to 16,000 units. So the cushion shrinks from $120,000 to $72,000.",
+      "text": "This question tests the margin of safety, and how a price change moves breakeven.\n\nThe idea: the margin of safety is a cushion. It measures how far sales could fall before the company reaches breakeven and starts losing money. A bigger cushion means less risk.\n\nThe rules:\n\n- Breakeven (units) = Fixed costs ÷ CM per unit\n- Margin of safety = Budgeted sales - Breakeven sales\n- Margin of safety % = Margin of safety ÷ Budgeted sales\n\nA price cut changes every piece. The contribution margin per unit falls, so breakeven rises, even as expected volume rises too.\n\n| | Current price | New price |\n|---|---:|---:|\n| Price | $40 | $36 |\n| CM per unit | $16 | $12 |\n| Breakeven units | 12,000 | 16,000 |\n| Breakeven sales | $480,000 | $576,000 |\n| Expected sales | $600,000 | $648,000 |\n| Margin of safety | $120,000 | $72,000 |\n| Margin of safety % | 20% | about 11% |\n\nAt the new price, the margin of safety is $72,000. The price cut adds 3,000 units of volume but leaves Cub closer to breakeven, and operating income falls from 15,000 × $16 - $192,000 = $48,000 to $24,000. A handy check: margin of safety × CM ratio = operating income, and $72,000 × ($12 ÷ $36) = $24,000.",
       "followups": [
         "Why does a lower price raise the breakeven point?",
         "What volume at $36 would match the old operating income?",
         "Can the margin of safety be measured in units?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00066.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00066.mcq-explain-choices": 1,
-    "MCQ-BAR-00066.mcq-concept": 2,
+    "MCQ-BAR-00066.mcq-concept": 3,
     "MCQ-BAR-00066.mcq-steps": 1
   }
 }

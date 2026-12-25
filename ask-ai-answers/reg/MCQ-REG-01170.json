@@ -3,28 +3,28 @@
   "hash": "1728da5fd139",
   "answers": [
     {
-      "id": "MCQ-REG-01170.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01170.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $5,000. The minimum tax credit can reduce the tax only to the tentative minimum tax. The room is the regular tax after other nonrefundable credits, less TMT.\n\n**$5,000.** This is the answer: $62,000 - $2,000 = $60,000, which exceeds the $55,000 TMT by $5,000.\n\n**$7,000.** This ignores the other $2,000 of credits: $62,000 - $55,000.\n\n**$9,000.** This takes the $2,000 of other credits off the TMT instead of off the regular tax, which widens the room.\n\n**$15,000.** This uses the whole credit at once. It cannot push tax below TMT; the rest carries forward.",
+      "text": "The answer is $5,000. The minimum tax credit can reduce the tax only by the amount by which the regular tax, after other nonrefundable credits, exceeds the tentative minimum tax, so it never pushes the tax below the TMT.\n\n**$5,000.** This is the answer. The regular tax after other nonrefundable credits is $62,000 - $2,000 = $60,000, and that exceeds the $55,000 TMT by $5,000. Using $5,000 of the credit brings the tax to $55,000.\n\n**$7,000.** This compares the $62,000 regular tax with the TMT before taking the $2,000 of other nonrefundable credits. Those credits come off first, so they use up part of the room above the TMT: $62,000 - $55,000 = $7,000 overstates the limit by $2,000.\n\n**$9,000.** This subtracts the $2,000 of other credits from the TMT instead of from the regular tax: $62,000 - ($55,000 - $2,000). The limit is the regular tax after the other credits, less the full TMT.\n\n**$15,000.** This uses the entire credit at once. The credit is nonrefundable and cannot reduce the tax below the TMT; whatever is left carries forward.\n\nAfter 2027, Ada has $15,000 - $5,000 = $10,000 of credit to carry forward. The credit has no time limit, so she can keep using it in any later year in which her regular tax, after other nonrefundable credits, is above her TMT. Every dollar of her 2026 AMT counts toward the credit, because all of it came from the incentive stock option bargain element, a deferral item.",
       "followups": [
         "What amount of credit carries forward to 2028?",
         "Would AMT from state and local taxes create a credit?",
         "Why is the ISO bargain element called a deferral item?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01170.mcq-concept.v2",
+      "id": "MCQ-REG-01170.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "AMT caused by deferral items, such as the stock option bargain element, can be recovered later as a minimum tax credit. AMT from exclusion items cannot.\n\nThe credit is nonrefundable and carries forward with no time limit. In a later year it can reduce tax only by the excess of regular tax, after other nonrefundable credits, over that year's TMT.\n\nAda's 2026 AMT all qualifies, but the excess limits what she uses in 2027. The rest carries forward. See [The Minimum Tax Credit](/reg/taxation-of-individuals/tax-computation-and-credits#the-minimum-tax-credit).",
+      "text": "The question tests how a minimum tax credit is used in a later year.\n\nThe idea: some AMT adjustments only shift income between years. The incentive stock option bargain element is counted for the AMT at exercise, which gives the shares a higher AMT basis, so a later sale produces less AMT gain. AMT caused by such deferral items is recovered later as a credit, so the same income is not taxed twice. AMT caused by exclusion items, such as the state and local tax add-back, is never recovered.\n\nThe rule: the minimum tax credit equals the AMT paid minus the AMT that would have been owed if the exclusion items had been the only adjustments. It carries forward with no time limit and is nonrefundable. In a later year, it can reduce the tax only by the amount by which the regular tax, after other nonrefundable credits, exceeds that year's TMT.\n\nApplied to Ada: all $15,000 of her 2026 AMT came from the bargain element, so all of it is credit. In 2027, her regular tax after the $2,000 of other credits is $60,000, and her TMT is $55,000. She can use $60,000 - $55,000 = $5,000, which brings her tax down to exactly her TMT, and $10,000 carries forward. Her AGI of $280,000 plays no part in the limit.\n\nThe chapter explains exclusion and deferral items in [The Minimum Tax Credit](/reg/taxation-of-individuals/tax-computation-and-credits#the-minimum-tax-credit).",
       "followups": [
         "Does the minimum tax credit ever expire?",
         "How is the credit figured when exclusion items also caused AMT?",
         "Why does depreciation count as a deferral item?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01170.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01170.mcq-explain-choices": 2,
-    "MCQ-REG-01170.mcq-concept": 2,
+    "MCQ-REG-01170.mcq-explain-choices": 3,
+    "MCQ-REG-01170.mcq-concept": 3,
     "MCQ-REG-01170.mcq-steps": 1
   }
 }

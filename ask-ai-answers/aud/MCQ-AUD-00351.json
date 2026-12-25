@@ -3,33 +3,33 @@
   "hash": "d9c0a6d1e4d9",
   "answers": [
     {
-      "id": "MCQ-AUD-00351.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00351.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is evaluating whether a nonroutine contract changes the accounting. It needs judgment about something unusual, which a person handles better than a program.\n\n**Evaluating whether a nonroutine contract changes the accounting.** This is the answer. Automated controls cannot handle situations they were not programmed for.\n\n**Applying the approved price to each of 200,000 sales orders a month.** This is high-volume routine work. A program applies the price the same way every time, while people tire and err.\n\n**Rejecting any invoice whose number duplicates one already entered.** A duplicate check is a fixed rule that a program applies to every invoice without exception.\n\n**Recalculating the sales tax on each invoice.** This repeats one formula on every invoice, which suits automation.",
+      "text": "The answer is evaluating whether a nonroutine contract changes the accounting. It is the only task that calls for judgment about something unusual, and that is where a person beats a program.\n\n**Evaluating whether a nonroutine contract changes the accounting.** This is the answer. Automated controls cannot handle situations they were not programmed for, and a nonroutine contract is, by definition, one nobody wrote a rule for in advance. Deciding whether its terms change the accounting takes a person with the right knowledge who can read the contract and think it through.\n\n**Applying the approved price to each of 200,000 sales orders a month.** Large volumes of routine transactions are where automated controls excel. A program applies the price the same way to the 200,000th order as to the first, while a manual control becomes less reliable as volume grows, through error, fatigue, and inconsistency.\n\n**Rejecting any invoice whose number duplicates one already entered.** A duplicate check is a simple, programmable rule. An automated control applies it to every invoice without exception, which no person checking invoices by hand could match.\n\n**Recalculating the sales tax on each invoice.** An automated calculation applies the same formula to every invoice without fatigue or error. Routine calculations suit automation.\n\nThe three wrong choices share a pattern: a fixed rule, applied the same way, to many transactions. The right one is the opposite: a single, unusual item that needs judgment.",
       "followups": [
         "Why do automated controls depend on general IT controls?",
         "Can a manual control depend on IT too?",
         "Why do manual controls weaken as volume grows?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00351.mcq-concept.v2",
+      "id": "MCQ-AUD-00351.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Match the control to the risk. Neither kind is better across the board.\n\n| Characteristic | Automated controls | Manual controls |\n|---|---|---|\n| Consistency | Perform the same way every time | Subject to error, fatigue, and inconsistency |\n| Volume | Handle large volumes efficiently | Become less reliable as volume grows |\n| Judgment | Cannot handle situations they were not programmed for | Can deal with unusual or complex items |\n| Evidence | Leave an electronic trail | Often leave a signature or sign-off |\n| Dependence on GITCs | Directly depend on effective GITCs | Often depend on system-generated reports |\n\nA routine error repeated across many transactions suits an automated control. An unusual or complex item that no rule anticipated needs a person. Kodiak's nonroutine contract is the second kind. See [Automated and Manual Controls](/aud/internal-control/information-technology-controls#automated-and-manual-controls).",
+      "text": "This question tests the strengths and weaknesses of automated and manual controls, and how to match each to a risk.\n\n| Characteristic | Automated controls | Manual controls |\n|---|---|---|\n| Consistency | Perform the same way every time | Subject to error, fatigue, and inconsistency |\n| Volume | Handle large volumes efficiently | Become less reliable as volume grows |\n| Judgment | Cannot handle situations they were not programmed for | Can deal with unusual or complex items |\n| Evidence | Leave an electronic trail | Often leave a signature or sign-off |\n| Dependence on GITCs | Directly depend on effective GITCs | Often depend on system-generated reports |\n\nThe rows point to a simple division of labor. Where the risk is a routine error repeated across many transactions, a program applying a fixed rule is more reliable than a person. Where the risk is an unusual or complex item that no rule anticipated, a person is needed.\n\nKodiak's four risks sort cleanly. Applying approved prices to 200,000 orders a month, rejecting duplicate invoice numbers, and recalculating sales tax are routine, rule-based, and high volume: they suit automated controls. Evaluating whether a nonroutine contract changes the accounting requires judgment about a situation nobody programmed for, so a manual control is better suited.\n\nNeither kind is better across the board. Automated controls are only as good as the general IT controls behind them, and manual controls are only as good as the reports they use. See [Automated and Manual Controls](/aud/internal-control/information-technology-controls#automated-and-manual-controls).",
       "followups": [
         "Why can one test of an automated control cover the whole year?",
         "What evidence does a manual control usually leave?",
         "What is information produced by the entity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00351.mcq-explain-choices": 2,
-    "MCQ-AUD-00351.mcq-concept": 2,
+    "MCQ-AUD-00351.mcq-explain-choices": 3,
+    "MCQ-AUD-00351.mcq-concept": 3,
     "MCQ-AUD-00351.mcq-remember": 1
   }
 }

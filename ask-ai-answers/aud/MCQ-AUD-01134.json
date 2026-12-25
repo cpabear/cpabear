@@ -3,16 +3,16 @@
   "hash": "4c3c0a7a0270",
   "answers": [
     {
-      "id": "MCQ-AUD-01134.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01134.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a qualified opinion directly on the schedule of water usage. The understatement is material but not pervasive, and with a material misstatement, the opinion goes on the subject matter itself.\n\n**A qualified opinion directly on the schedule of water usage.** This is the answer. One plant of six is affected, and management will not revise.\n\n**A qualified opinion on management's assertion about the schedule.** The level is right, but management's assertion is itself wrong, so the opinion goes on the schedule.\n\n**An adverse opinion directly on the schedule of water usage.** Adverse needs a pervasive misstatement, not one limited to one plant.\n\n**An unmodified opinion, with a paragraph emphasizing the understatement.** An emphasis paragraph cannot cure a misstatement. When it is material and uncorrected, the opinion must be modified.",
+      "text": "The answer is a qualified opinion directly on the schedule of water usage. The understatement is material but not pervasive, which calls for a qualified opinion, and once the subject matter is materially misstated, the opinion is stated directly on the subject matter rather than on management's assertion.\n\n**A qualified opinion directly on the schedule of water usage.** This is the answer. The misstatement sits at one of six plants, so it is material but confined, and management will not revise the schedule. The CPA qualifies the opinion, states it on the schedule itself, and describes the understatement at that plant.\n\n**A qualified opinion on management's assertion about the schedule.** The level of modification is right, but the object is wrong. In an assertion-based examination the practitioner may usually report on either the subject matter or the assertion. Here, though, management's assertion that the schedule follows the criteria is itself wrong, and when the subject matter is materially misstated, the opinion is expressed directly on the subject matter.\n\n**An adverse opinion directly on the schedule of water usage.** An adverse opinion is for a misstatement that is both material and pervasive. This one is limited to one plant of six, so it does not reach pervasive.\n\n**An unmodified opinion, with a paragraph emphasizing the understatement.** An emphasis paragraph cannot cure a misstatement. When the subject matter is materially misstated and management does not correct it, the opinion must be modified.",
       "followups": [
         "What if the understatement affected all six plants?",
         "How would a scope limitation change the opinion?",
         "What does the report say about the misstatement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01134.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01134.mcq-explain-choices": 2,
+    "MCQ-AUD-01134.mcq-explain-choices": 3,
     "MCQ-AUD-01134.mcq-concept": 1,
     "MCQ-AUD-01134.mcq-remember": 1
   }

@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00808.mcq-concept.v2",
+      "id": "MCQ-FAR-00808.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Equity converts with **ending balances, not changes**. Equity holds every past year's income, so the changes of all past years add up to today's balances.\n\naccrual equity = modified cash equity + year-end receivables and prepaids - year-end accrued liabilities and unearned revenue\n\nCustomer deposits for unshipped orders are unearned revenue. The $20,000 change in receivables would matter only for income. See [Converting Net Income and Equity](/far/specialized-reporting/modified-cash-basis#converting-net-income-and-equity).",
+      "text": "This question tests converting equity from the modified cash basis to the accrual basis. The key point is that equity converts with **ending balances, not changes**.\n\nHere is why. Each year's income conversion uses that year's changes in the balances. Equity is the sum of every past year's income, less distributions, so the changes of all past years add up to the balances at today's date. At any year-end, accrual equity exceeds modified cash basis equity by exactly the assets the basis leaves out, less the liabilities it leaves out.\n\nThe rule: accrual equity = modified cash basis equity + year-end receivables and prepaids - year-end accrued liabilities and unearned revenue.\n\n| Item Bear's basis does not record | Type | Effect on equity |\n|---|---|---:|\n| Accounts receivable | Asset | +$65,000 |\n| Prepaid rent | Asset | +$9,000 |\n| Accrued salaries payable | Liability | -$22,000 |\n| Customer deposits for orders not shipped | Liability (unearned revenue) | -$15,000 |\n\n$410,000 + $65,000 + $9,000 - $22,000 - $15,000 = $447,000.\n\nThe chapter's Kodiak Partners example checks the idea both ways: beginning accrual capital of $26,000 plus accrual income of $92,500 equals the $118,500 found from ending balances. See [Converting Net Income and Equity](/far/specialized-reporting/modified-cash-basis#converting-net-income-and-equity).",
       "followups": [
         "How do I check accrual equity using beginning capital?",
         "Why don't changes work for converting equity?",
         "What if Bear's basis did not record inventory?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00808.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00808.mcq-explain-choices": 1,
-    "MCQ-FAR-00808.mcq-concept": 2,
+    "MCQ-FAR-00808.mcq-concept": 3,
     "MCQ-FAR-00808.mcq-steps": 1
   }
 }

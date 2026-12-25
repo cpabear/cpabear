@@ -3,28 +3,28 @@
   "hash": "394b78836a7e",
   "answers": [
     {
-      "id": "MCQ-REG-01069.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01069.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $8,200. When listed property falls to 50% or less business use, earlier depreciation above ADS straight-line, at each year's actual business use, is recaptured as ordinary income.\n\n**$4,000.** This compares only 2024: $8,000 claimed minus $4,000 under ADS. Recapture covers 2025 too.\n\n**$8,200.** This is the answer. Casey claimed $8,000 for 2024 and $50,000 × 70% × 32% = $11,200 for 2025, a total of $19,200. ADS allows $4,000 and $50,000 × 70% × 20% = $7,000, a total of $11,000. The excess is $8,200.\n\n**$13,200.** This figures ADS for both earlier years at 2026's 40% use: $50,000 × 40% × (10% + 20%) = $6,000. Each year uses its own business use.\n\n**$19,200.** This recaptures everything. Only the excess over ADS comes back.",
+      "text": "The answer is $8,200. When business use of listed property falls to 50% or less, the excess of the depreciation claimed in earlier years over what ADS straight-line would have allowed for those years, at their actual business use, is recaptured as ordinary income.\n\n**$4,000.** This compares only 2024: $8,000 claimed minus $4,000 of ADS. The recapture covers every earlier year, so 2025's excess, $11,200 - $7,000 = $4,200, is included too.\n\n**$8,200.** Claimed: $50,000 × 80% × 20% = $8,000 for 2024 and $50,000 × 70% × 32% = $11,200 for 2025, or $19,200. ADS at the same percentages: $50,000 × 80% × 10% = $4,000 and $50,000 × 70% × 20% = $7,000, or $11,000. The excess is $19,200 - $11,000 = $8,200.\n\n**$13,200.** This figures the ADS comparison for both earlier years at 2026's 40%: $50,000 × 40% × (10% + 20%) = $6,000, and $19,200 - $6,000 = $13,200. Each earlier year is measured at the business use it actually had.\n\n**$19,200.** This recaptures everything Casey claimed. Casey was entitled to ADS depreciation in those years in any case, so only the excess over ADS comes back.\n\nThe draft's 70% is a separate problem: the log shows 40% for 2026, which both triggers the recapture and ends regular MACRS. The $8,200 is also added to the truck's basis.",
       "followups": [
         "What is Casey's 2026 depreciation on the truck?",
         "Would the answer change if Casey had claimed bonus depreciation?",
         "What is the truck's basis after the recapture?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01069.mcq-concept.v2",
+      "id": "MCQ-REG-01069.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Listed property gets accelerated depreciation, bonus, and Section 179 only while business use stays above 50%. The test applies in every year of the recovery period.\n\nIn the first year use is 50% or less, the taxpayer recaptures the excess of earlier depreciation (including bonus and Section 179) over ADS straight-line at each year's actual use. It is ordinary income, figured on Form 4797, Part IV, and added to basis. From then on, ADS applies as if used from the start.\n\nCasey claimed $19,200 against $11,000 under ADS, so includes $8,200.\n\nSee [Business Use That Falls to 50% or Less](/reg/property-transactions/how-to-review-a-depreciation-schedule#business-use-that-falls-to-50-or-less).",
+      "text": "The question tests what happens when business use of listed property drops to 50% or less after the first year.\n\nThe idea: accelerated depreciation, bonus depreciation, and Section 179 are available for listed property only while business use stays above 50%. The test is not passed once and forgotten. It applies in every year of the recovery period, so a vehicle that drifts into mostly personal use gives back the extra deductions it got while it qualified.\n\nThe rule: in the first year business use is 50% or less, the taxpayer recaptures the excess depreciation: the depreciation claimed in earlier years, including any bonus depreciation and Section 179, minus the depreciation ADS straight-line would have allowed for those years at their actual business use. The excess is ordinary income, figured on Form 4797, Part IV, and it is added to the property's basis. From that year on, the property is depreciated under ADS as if ADS had applied from the start.\n\nApplied here: Casey's truck is listed property, used 80% and then 70% for business, so regular MACRS was allowed for 2024 and 2025, $19,200 in all. ADS at those same percentages would have allowed $11,000. When the 2026 log shows 40%, Casey includes $8,200 in income. Tax software usually carries last year's percentage forward, which is how the draft still shows 70%.\n\nSee [Business Use That Falls to 50% or Less](/reg/property-transactions/how-to-review-a-depreciation-schedule#business-use-that-falls-to-50-or-less).",
       "followups": [
         "Why do software drafts often miss a drop in business use?",
         "Is a pickup over 6,000 pounds subject to the auto caps?",
         "Where is the recapture figured on the return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01069.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01069.mcq-explain-choices": 2,
-    "MCQ-REG-01069.mcq-concept": 2,
+    "MCQ-REG-01069.mcq-explain-choices": 3,
+    "MCQ-REG-01069.mcq-concept": 3,
     "MCQ-REG-01069.mcq-steps": 1
   }
 }

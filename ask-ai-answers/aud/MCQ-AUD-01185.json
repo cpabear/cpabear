@@ -3,33 +3,33 @@
   "hash": "3ce10df81df7",
   "answers": [
     {
-      "id": "MCQ-AUD-01185.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01185.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the assumptions provide a reasonable basis for the forecast. The opinion also states that the forecast follows the AICPA's presentation guidelines.\n\n**That Kodiak will achieve the forecasted net income of $2,400,000.** No practitioner can assure results. The report warns that they usually differ, possibly materially.\n\n**That the assumptions provide a reasonable basis for the forecast.** This is the answer. The lender learns the forecast is built on reasonable assumptions, not that its numbers will come true.\n\n**That nothing came to the firm's attention suggesting the forecast is misstated.** This is negative assurance, a review's wording. A forecast may not be reviewed.\n\n**That Kodiak's Year 2 financial statements are presented fairly.** The opinion covers the Year 3 forecast. The other firm's audit report speaks to Year 2.",
+      "text": "The answer is that the assumptions provide a reasonable basis for the forecast. An examination opinion on a forecast states that the forecast is presented in accordance with the AICPA's presentation guidelines and that the underlying assumptions provide a reasonable basis for management's forecast.\n\n**That Kodiak will achieve the forecasted net income of $2,400,000.** No practitioner can give assurance that forecasted results will be achieved. The report says the opposite: there will usually be differences between forecasted and actual results, and those differences may be material.\n\n**That the assumptions provide a reasonable basis for the forecast.** This is the answer. The examination gives reasonable assurance, expressed as an opinion with two parts: the forecast is presented, in all material respects, in accordance with the guidelines for the presentation of a forecast established by the AICPA, and the underlying assumptions provide a reasonable basis for management's forecast. A lender learns that the forecast is built sensibly on reasonable assumptions, not that its numbers will come true.\n\n**That nothing came to the firm's attention suggesting the forecast is misstated.** This is negative assurance, the language of a review, and a forecast may not be reviewed. An examination gives an opinion.\n\n**That Kodiak's Year 2 financial statements are presented fairly.** The opinion covers the forecast for Year 3, not the historical statements. Kodiak's Year 2 statements were audited by another firm, and that firm's report is what speaks to them.\n\nThe $2,400,000 figure and the other firm's audit are there to distract: neither is what this report covers.",
       "followups": [
         "What other statement does the report add about updating?",
         "Could Honeycomb & Hollow compile the forecast instead?",
         "How would a projection's opinion be worded differently?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01185.mcq-concept.v2",
+      "id": "MCQ-AUD-01185.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A forecast reflects the conditions management expects and the course of action it expects to take. The practitioner cannot know whether they will happen, but can test whether they are reasonable and properly presented.\n\nThe opinion has two parts:\n\n1. The forecast is presented, in all material respects, in accordance with the guidelines for the presentation of a forecast established by the AICPA.\n2. The underlying assumptions provide a reasonable basis for management's forecast.\n\nThe report also warns that actual results usually differ, possibly materially, and that the practitioner has no duty to update. So the lender learns the assumptions are reasonable, not that Kodiak will earn $2,400,000.",
+      "text": "This question tests what an examination opinion on a forecast actually says. A forecast is built from management's expectations: the conditions it expects to exist and the course of action it expects to take. The practitioner cannot know whether those expectations will come true, but it can test whether they are reasonable and whether the forecast is properly presented. That is what the opinion covers.\n\nThe opinion, under AT-C 305 together with AT-C 205, has two parts:\n\n1. The forecast is presented, in all material respects, in accordance with the guidelines for the presentation of a forecast established by the AICPA.\n2. The underlying assumptions provide a reasonable basis for management's forecast.\n\nThe report then adds what the opinion does **not** mean. It warns that \"there will usually be differences between the forecasted and actual results, because events and circumstances frequently do not occur as expected, and those differences may be material,\" and it states that the practitioner has no responsibility to update the report for later events.\n\n| A lender may conclude | A lender may not conclude |\n|---|---|\n| The assumptions are a reasonable basis for the forecast | Kodiak will earn $2,400,000 |\n| The forecast follows the AICPA's presentation guidelines | Kodiak's past statements are fairly presented |\n\nSo the report tells the lender that the assumptions provide a reasonable basis for the forecast. Negative assurance never appears in a report on a forecast, because a forecast may not be reviewed.",
       "followups": [
         "Which engagements are allowed on a forecast?",
         "Why does the opinion have two parts?",
         "Who may use a projection, as opposed to a forecast?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01185.mcq-explain-choices": 2,
-    "MCQ-AUD-01185.mcq-concept": 2,
+    "MCQ-AUD-01185.mcq-explain-choices": 3,
+    "MCQ-AUD-01185.mcq-concept": 3,
     "MCQ-AUD-01185.mcq-remember": 1
   }
 }

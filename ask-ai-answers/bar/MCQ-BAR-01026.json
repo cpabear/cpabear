@@ -3,33 +3,33 @@
   "hash": "fe45bc2e3cb8",
   "answers": [
     {
-      "id": "MCQ-BAR-01026.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01026.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the council must approve its water rate changes. The city already appoints a majority. It also needs the power to impose will, because there is no financial benefit or burden.\n\n**The council must approve its water rate changes.** This is the answer. Approving or modifying rate changes that affect revenues is a power to impose will.\n\n**The city may remove board members for cause.** Only removal at will counts. Removal for cause does not let the city direct the board.\n\n**The authority files its audited statements with the city.** Receiving reports gives the city information, not control over what the authority does.\n\n**The authority sells water only to city residents.** Serving residents is serving the public. It gives the city government no control or financial tie.",
+      "text": "The answer is that the council must approve its water rate changes. Bear City already appoints a voting majority, five of seven. It becomes financially accountable once it can also impose its will or has a financial benefit or burden relationship, and approving rate changes is one of the five ways to impose will.\n\n**The council must approve its water rate changes.** This is the answer. Modifying or approving rate or fee changes that affect an organization's revenues lets the city shape the authority's finances and level of services. With the majority appointment, it makes the city financially accountable and the authority a component unit.\n\n**The city may remove board members for cause.** Only removal at will shows the power to impose will. Removal for cause, such as for misconduct, does not let the city direct the authority's decisions.\n\n**The authority files its audited statements with the city.** Receiving reports gives the city information, not power. It cannot change what the authority does, and it creates no financial benefit or burden.\n\n**The authority sells water only to city residents.** Serving the city's residents is serving the public, not the city government. It neither lets the city impose its will nor creates a financial benefit or burden.\n\nThe stem's statement that Bear City is not obligated for the authority's debt and has no right to its resources rules out a financial benefit or burden, so the answer has to come from the power to impose will.",
       "followups": [
         "What are the other ways to impose will?",
         "What if the city were entitled to the authority's surplus?",
         "Would the authority be blended or discretely presented?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01026.mcq-concept.v2",
+      "id": "MCQ-BAR-01026.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Appointing a board majority is not enough, because members may act on their own once seated. The city must also have a financial benefit or burden, or the power to **impose its will**. Any one of these powers is enough:\n\n1. Removing appointed members at will (not only for cause)\n2. Modifying or approving the budget\n3. Modifying or approving rate or fee changes that affect revenues\n4. Vetoing, overruling, or modifying other board decisions\n5. Appointing, hiring, reassigning, or dismissing those who manage daily operations\n\nCouncil approval of water rates is the third power.\n\nSee [Imposing Will and Financial Benefit or Burden](/bar/governmental-financial-statements/financial-reporting-entity#imposing-will-and-financial-benefit-or-burden).",
+      "text": "This question tests the second half of the appointment test: what counts as the power to **impose will**.\n\nThe idea: appointing a board majority gives a government influence when seats are filled, but once seated, board members may act independently. The government is financially accountable only if it can actually steer the organization's programs, activities, or level of services, or if there is a financial tie between them.\n\nThe rule: with a voting majority appointed, the primary government can impose its will if it has any one of these powers:\n\n1. Removing appointed board members at will\n2. Modifying or approving the budget\n3. Modifying or approving rate or fee changes that affect revenues\n4. Vetoing, overruling, or modifying other decisions of the governing body\n5. Appointing, hiring, reassigning, or dismissing those who manage day-to-day operations\n\nRemoval only for cause is not removal at will.\n\nThe alternative second half, a **financial benefit or burden**, exists if the government is entitled to or can access the organization's resources, must finance its deficits or support it, or is obligated for its debt.\n\nApplied here: the stem rules out a benefit or burden, so the answer must be a power to impose will. Council approval of water rate changes is the third power on the list. Removal for cause, filing audited statements, and serving residents give the city no control over the authority's decisions. See [Imposing Will and Financial Benefit or Burden](/bar/governmental-financial-statements/financial-reporting-entity#imposing-will-and-financial-benefit-or-burden).",
       "followups": [
         "Why doesn't removal for cause count?",
         "Does budget approval work the same way as rate approval?",
         "How would a guarantee of the bonds change things?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01026.mcq-explain-choices": 2,
-    "MCQ-BAR-01026.mcq-concept": 2,
+    "MCQ-BAR-01026.mcq-explain-choices": 3,
+    "MCQ-BAR-01026.mcq-concept": 3,
     "MCQ-BAR-01026.mcq-remember": 1
   }
 }

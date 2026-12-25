@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00537.mcq-concept.v2",
+      "id": "MCQ-BAR-00537.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A modification is a separate contract only if it adds distinct goods and their price reflects their standalone selling price. The original contract then continues unchanged. Otherwise it is prospective (remaining goods distinct) or a cumulative catch-up (not distinct).\n\nA lower price is not necessarily a discount. Here $19 is Panda's standalone price for Grizzly's much larger volume, so the test is met.\n\nSee [Contract Modifications](/bar/technical-accounting-assets-and-revenue/revenue-recognition#contract-modifications).",
+      "text": "This question tests the first branch of the contract modification rules: when a modification is a separate contract.\n\nThe idea: if the parties add goods at what those goods would sell for anyway, the change is really a new deal. Nothing about the old one needs to move. The seller finishes the original contract at the original price and accounts for the new goods at the new price.\n\nThe rule: a modification is a separate contract only if it adds distinct goods or services and the added price reflects their standalone selling price. Otherwise, it is accounted for prospectively, if the remaining goods are distinct from those already transferred, or with a cumulative catch-up, if they are not.\n\n| Test | Panda's modification |\n|---|---|\n| Adds distinct goods? | Yes, each unit is distinct |\n| Priced at standalone selling price? | Yes, $19 is the price for the added volume |\n| Treatment | Separate contract |\n\nYear 2 deliveries:\n\n- Original contract: 500 × $25 = $12,500\n- New contract: 100 × $19 = $1,900\n- Total: $14,400\n\nThe standalone selling price that matters is the one for the added goods in the circumstances of the modification. A price lower than the original can still be the standalone selling price, as here, where it reflects Grizzly's much larger volumes. That is why the answer is $14,400. See [Contract Modifications](/bar/technical-accounting-assets-and-revenue/revenue-recognition#contract-modifications).",
       "followups": [
         "How would the prospective approach handle a $19 discount price?",
         "When is a cumulative catch-up used instead?",
         "Does a separate contract change Year 1's revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00537.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00537.mcq-explain-choices": 1,
-    "MCQ-BAR-00537.mcq-concept": 2,
+    "MCQ-BAR-00537.mcq-concept": 3,
     "MCQ-BAR-00537.mcq-steps": 1
   }
 }

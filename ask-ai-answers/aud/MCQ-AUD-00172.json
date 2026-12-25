@@ -3,33 +3,33 @@
   "hash": "faa0632ab1ec",
   "answers": [
     {
-      "id": "MCQ-AUD-00172.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00172.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is evaluate whether the consultation and its conclusions were appropriate. SQMS 2 requires the reviewer to do this for difficult or contentious matters.\n\n**Repeat the consultation with the national office's leasing group.** The reviewer judges the consultation that happened. Repeating it duplicates the team's work.\n\n**Decide independently whether the agreement contains a lease.** That is the team's judgment. Making it herself would weaken her objectivity.\n\n**Leave the matter out of the review, because the national office resolved it.** A matter needing consultation is usually difficult, so the reviewer looks at it.\n\n**Evaluate whether the consultation and its conclusions were appropriate.** This is the answer. The partner has already had the team consult and implemented the agreed conclusion.",
+      "text": "The answer is evaluate whether the consultation and its conclusions were appropriate. As part of the objective evaluation of the team's significant judgments, SQMS 2 has the engagement quality reviewer evaluate whether appropriate consultation took place on difficult or contentious matters, and the conclusions arising from it.\n\n**Repeat the consultation with the national office's leasing group.** The reviewer evaluates the consultation that took place. Repeating it would duplicate the team's work rather than evaluate it.\n\n**Decide independently whether the agreement contains a lease.** The reviewer evaluates the team's significant judgments rather than making them. Deciding the accounting herself would put her in the team's role and weaken her objectivity, since she would then be measuring the team against her own conclusion.\n\n**Leave the matter out of the review, because the national office resolved it.** A matter that needed consultation is usually difficult or contentious, which is why SQMS 2 directs the reviewer to it rather than away from it. The national office's involvement makes it a matter to look at, not one to skip.\n\n**Evaluate whether the consultation and its conclusions were appropriate.** This is the answer. The engagement partner has done the AU-C 220 part: the team consulted, and the partner implemented the conclusion agreed with the national office. The reviewer now evaluates whether that consultation was appropriate and whether its conclusions hold up.",
       "followups": [
         "What else does the reviewer evaluate on Bear's audit?",
         "What if the reviewer disagrees with the national office?",
         "When can Bear's report be released?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00172.mcq-concept.v2",
+      "id": "MCQ-AUD-00172.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Consultation and review are two layers of safeguard. The team takes a hard question to experts, and the reviewer checks that this was done well.\n\n- **Engagement partner (AU-C 220):** ensures consultation on difficult matters, and that the conclusions are agreed and implemented.\n- **Engagement quality reviewer (SQMS 2):** evaluates whether appropriate consultation took place, and the conclusions from it.\n\nThe reviewer evaluates, without redoing the work or making the team's judgments. So Bear's lease consultation is something to evaluate, not to repeat or skip. See [What the Reviewer Does](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#what-the-reviewer-does).",
+      "text": "This question links two parts of the chapter: the engagement partner's consultation duties under AU-C 220 and the engagement quality reviewer's role under SQMS 2.\n\nThe idea: consultation and review are two layers of the same safeguard. The team takes a hard question to people with more expertise; the reviewer, standing outside the team, then asks whether that was done well. Neither layer replaces the other.\n\n| Who | Standard | Role on a consulted matter |\n|---|---|---|\n| Engagement partner | AU-C 220 | Takes responsibility for consultation on difficult or contentious matters; determines that the conclusions are agreed with the party consulted and implemented |\n| Engagement quality reviewer | SQMS 2 | Evaluates whether appropriate consultation took place on those matters, and the conclusions arising from it |\n\nThe reviewer's work is evaluation throughout. She discusses significant judgments with the team, reviews selected workpapers, considers consultation, evaluates the basis for independence conclusions, and reads the financial statements and the proposed report. She does not reperform the work or make the team's judgments.\n\nApplied to Bear: whether a new equipment agreement contains a lease was hard enough that the team took it to the national office, and the partner implemented the agreed conclusion. For the reviewer, that consultation signals a significant judgment. She evaluates whether the consultation was appropriate and whether its conclusions hold up, rather than repeating it, replacing it with her own answer, or skipping it. See [What the Reviewer Does](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#what-the-reviewer-does).",
       "followups": [
         "When must the team consult under AU-C 220?",
         "What must the reviewer read before finishing the review?",
         "Does an issuer audit's reviewer evaluate consultation too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00172.mcq-explain-choices": 2,
-    "MCQ-AUD-00172.mcq-concept": 2,
+    "MCQ-AUD-00172.mcq-explain-choices": 3,
+    "MCQ-AUD-00172.mcq-concept": 3,
     "MCQ-AUD-00172.mcq-remember": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "40e8713b3b94",
   "answers": [
     {
-      "id": "MCQ-TCP-01098.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01098.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $80,000; $130,000. Section 362(e)(2) nets all the property one shareholder contributes, and only a net built-in loss cuts basis.\n\n**$50,000; $130,000.** This cuts the equipment to FMV on its own. The land's $30,000 gain offsets $30,000 of the equipment's $40,000 loss.\n\n**$80,000; $130,000.** This is the answer. Total basis of $130,000 exceeds total FMV of $120,000 by $10,000, so the equipment's basis is $90,000 - $10,000 = $80,000. Morgan's stock takes the $130,000 basis.\n\n**$90,000; $120,000.** This is the result with the election to reduce stock basis instead. No election was made.\n\n**$90,000; $130,000.** This ignores §362(e)(2), so the $10,000 loss could be deducted twice.",
+      "text": "The answer is $80,000; $130,000. Section 362(e)(2) looks at all the property a shareholder contributes together: only a net built-in loss reduces the corporation's basis, and it reduces only the loss property.\n\n**$50,000; $130,000.** This reduces the equipment to its $50,000 FMV, treating it on its own. The land's $30,000 built-in gain offsets $30,000 of the equipment's $40,000 built-in loss, so the net built-in loss, and the reduction, is only $10,000.\n\n**$80,000; $130,000.** This is the answer. Total basis is $40,000 + $90,000 = $130,000, total FMV is $70,000 + $50,000 = $120,000, and the $10,000 net built-in loss comes off the equipment's basis: $90,000 - $10,000 = $80,000. Morgan's new shares take the $130,000 total basis of the property contributed.\n\n**$90,000; $120,000.** This is the result of the election that §362(e)(2) allows, under which Morgan's stock basis is reduced to the property's $120,000 total FMV and Grizzly keeps the full carryover basis. Morgan and Grizzly did not elect.\n\n**$90,000; $130,000.** This gives both Morgan and Grizzly the full carryover basis, ignoring §362(e)(2). That would let the $10,000 net loss be deducted twice, once on the stock and once on the equipment.\n\nA closing note: §351 applies because Morgan owns 100% after the transfer, so Morgan recognizes neither the $30,000 gain on the land nor the $40,000 loss on the equipment, and the land keeps its $40,000 basis in Grizzly's hands.",
       "followups": [
         "When would the stock basis election make sense here?",
         "What if Morgan contributed only the equipment?",
         "Why sell loss property instead of contributing it?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01098.mcq-concept.v2",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01098.mcq-explain-choices": 3,
+    "MCQ-TCP-01098.mcq-explain-choices": 4,
     "MCQ-TCP-01098.mcq-concept": 2,
     "MCQ-TCP-01098.mcq-steps": 2
   }

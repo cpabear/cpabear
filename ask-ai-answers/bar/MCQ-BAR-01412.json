@@ -3,16 +3,16 @@
   "hash": "00132123cfbe",
   "answers": [
     {
-      "id": "MCQ-BAR-01412.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01412.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $460,000. Grizzly pays 6.5% on the loan and 4.25% on the swap, and receives 5%. The net rate is 5.75%, and 5.75% × $8,000,000 = $460,000.\n\n**$120,000.** This nets the 6.5% loan rate against the 5% received but leaves out the 4.25% Grizzly pays on the swap.\n\n**$340,000.** This is the fixed swap rate alone. Grizzly also still pays the 1.5% spread on the loan.\n\n**$460,000.** This is the answer: the SOFR amounts cancel, leaving 4.25% + 1.5%.\n\n**$520,000.** This is the loan interest alone. It ignores the swap.",
+      "text": "The answer is $460,000. To find a borrower's net cost with a swap, add every rate it pays and subtract every rate it receives: 6.5% + 4.25% - 5% = 5.75% of $8,000,000.\n\n**$120,000.** This nets the 6.5% loan rate against the 5% SOFR received on the swap, leaving 1.5% × $8,000,000. It forgets that the swap also requires Grizzly to pay a fixed 4.25%.\n\n**$340,000.** This is 4.25% × $8,000,000, the fixed swap rate alone. The swap's SOFR leg cancels the SOFR part of the loan, but not the 1.5% spread, which Grizzly still pays to its lender.\n\n**$460,000.** This is the answer. Grizzly pays SOFR + 1.5% on the loan, pays 4.25% on the swap, and receives SOFR. The SOFR amounts cancel, leaving 1.5% + 4.25% = 5.75%, or $460,000.\n\n**$520,000.** This is the loan interest alone, (5% + 1.5%) × $8,000,000. It ignores the swap, which changes Grizzly's net cost even though the loan itself is unchanged.\n\n| Item | Rate |\n|---|---:|\n| Pay on loan (SOFR + 1.5%) | 6.50% |\n| Receive on swap (SOFR) | (5.00%) |\n| Pay on swap (fixed) | 4.25% |\n| Net cost | 5.75% |\n\nThe 3.5% SOFR on the day the swap began is a distractor: what matters is SOFR during the year, and even that cancels out.",
       "followups": [
         "What would the net cost be if SOFR fell to 2%?",
         "When would a receive-fixed swap suit a borrower?",
         "How does an interest rate cap differ from this swap?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01412.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01412.mcq-explain-choices": 2,
+    "MCQ-BAR-01412.mcq-explain-choices": 3,
     "MCQ-BAR-01412.mcq-concept": 1,
     "MCQ-BAR-01412.mcq-steps": 1
   }

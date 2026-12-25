@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00113.mcq-concept.v2",
+      "id": "MCQ-BAR-00113.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Absorption and variable costing differ in one thing: fixed manufacturing overhead.\n\n| Cost | Absorption costing | Variable costing |\n|---|---|---|\n| Direct materials, direct labor, variable overhead | Product cost | Product cost |\n| Fixed manufacturing overhead | Product cost | Period cost |\n| Selling and administrative, fixed or variable | Period cost | Period cost |\n\nSo under variable costing, a unit carries only the factory costs that vary with production. A variable selling cost also varies, but it is incurred to sell the unit, not to make it, so it stays out of inventory.\n\nSee [Absorption Costing and Variable Costing](/bar/business-analysis-historical/activity-based-and-variable-costing#absorption-costing-and-variable-costing).",
+      "text": "This question tests the one difference between absorption costing and variable costing: the treatment of fixed manufacturing overhead.\n\n| Cost | Absorption costing | Variable costing |\n|---|---|---|\n| Direct materials, direct labor, variable overhead | Product cost | Product cost |\n| Fixed manufacturing overhead | Product cost | Period cost |\n| Selling and administrative, fixed or variable | Period cost | Period cost |\n\nEverything else is treated alike. Both methods inventory the three variable manufacturing costs, and both expense all selling and administrative costs as incurred. So the unit cost under variable costing is $14 + $9 + $5 = $28, and under absorption costing it is $28 + ($300,000 ÷ 50,000) = $28 + $6 = $34.\n\nTwo traps sit on either side of the answer. Variable overhead is easy to drop, because \"overhead\" sounds like a period cost, but under variable costing only the fixed part stays out of inventory. The $3 variable selling cost is easy to add, because \"variable\" sounds like a product cost, but selling costs are never product costs. A useful test: if a cost is incurred in the factory to make the unit and it varies with production, it belongs in variable costing inventory. See [Absorption Costing and Variable Costing](/bar/business-analysis-historical/activity-based-and-variable-costing#absorption-costing-and-variable-costing).",
       "followups": [
         "Which method does GAAP require for external reports?",
         "How does the inventory difference affect operating income?",
         "Does the variable selling cost reduce contribution margin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00113.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00113.mcq-explain-choices": 1,
-    "MCQ-BAR-00113.mcq-concept": 2,
+    "MCQ-BAR-00113.mcq-concept": 3,
     "MCQ-BAR-00113.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01020.mcq-concept.v2",
+      "id": "MCQ-BAR-01020.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Only assets in a qualifying trust reduce a pension or OPEB liability. In such a trust, contributions are irrevocable, and assets are dedicated to benefits and protected from creditors.\n\nWith a trust, report the **net** liability (total less plan fiduciary net position). Without one, report the **total** liability, and a note says no assets are accumulated in a qualifying trust. Money the government sets aside and may spend for any purpose does not count. See [OPEB Schedules (GASB 74 and 75)](/bar/governmental-financial-statements/required-supplementary-information#opeb-schedules-gasb-74-and-75).",
+      "text": "This question tests one rule applied to two plans: only assets in a qualifying trust reduce the liability.\n\nThe idea: a pension or OPEB liability is reduced only by assets committed to paying it for good. A qualifying trust has three features: contributions are irrevocable, the assets are dedicated to paying benefits, and the assets are legally protected from creditors. Assets that meet them are plan fiduciary net position and are subtracted. Anything else, including money the government sets aside on its own, is not.\n\n| Plan | Trust? | Liability in the RSI schedule | Grizzly's amount |\n|---|---|---|---|\n| Pension | Qualifying trust | Net pension liability: total pension liability less plan fiduciary net position | $80,000,000 - $62,000,000 = $18,000,000 |\n| OPEB | None (pay-as-you-go) | Total OPEB liability | $14,000,000 |\n\nThe general fund's $3,000,000 can be spent for any purpose, so it fails the trust test and is not netted. The OPEB RSI is the schedule of changes in the total OPEB liability and related ratios, with a note that no assets are accumulated in a qualifying trust.\n\nSo the pension schedule ends at $18,000,000 and the OPEB schedule at $14,000,000. See [OPEB Schedules (GASB 74 and 75)](/bar/governmental-financial-statements/required-supplementary-information#opeb-schedules-gasb-74-and-75).",
       "followups": [
         "Would the pension plan also present a contribution schedule?",
         "What ratio appears in the total OPEB liability schedule?",
         "What if the OPEB plan moved into a qualifying trust?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01020.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01020.mcq-explain-choices": 1,
-    "MCQ-BAR-01020.mcq-concept": 2,
+    "MCQ-BAR-01020.mcq-concept": 3,
     "MCQ-BAR-01020.mcq-steps": 1
   }
 }

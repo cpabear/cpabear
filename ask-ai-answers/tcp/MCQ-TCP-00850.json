@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00850.mcq-concept.v2",
+      "id": "MCQ-TCP-00850.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Social Security benefits become taxable as provisional income (AGI before benefits, plus tax-exempt interest, plus half the benefits) rises. For joint filers, each dollar makes 50 cents of benefits taxable between $32,000 and $44,000, then 85 cents above.\n\nNo more than 85% of benefits can ever be taxable. At that cap, extra income costs only the bracket rate.\n\nSasha and Rowan are already at the cap, so the distribution makes no more benefits taxable.\n\nSee [Social Security Benefits and the Marginal Rate](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#social-security-benefits-and-the-marginal-rate).",
+      "text": "The question tests how Social Security benefits change the marginal rate, and where that effect ends.\n\nFor a retiree who collects Social Security, extra income can do double duty: it is taxed itself, and it can make more of the benefits taxable. Benefits become taxable as provisional income (AGI before the benefits, plus tax-exempt interest, plus half the benefits) passes two base amounts, $32,000 and $44,000 on a joint return. Between them, each extra dollar makes 50 cents of benefits taxable; above the second, 85 cents. But no more than 85% of the benefits can ever be taxable. Once that cap is reached, the extra layer disappears and the next dollar costs only the bracket rate.\n\nHere, provisional income is $80,000 + $20,000 = $100,000. The formula gives 85% × ($100,000 - $44,000) + $6,000 = $53,600, more than 85% of the $40,000 of benefits, so taxable benefits are capped at $34,000. The IRA distribution raises provisional income but cannot raise taxable benefits. Taxable income goes from $81,800 to $91,800, all in the 12% bracket, so the distribution costs $1,200, a 12% rate rather than the 22.2% that applies inside the 85% zone.\n\nSee [Social Security Benefits and the Marginal Rate](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#social-security-benefits-and-the-marginal-rate).",
       "followups": [
         "What are the base amounts for a single filer?",
         "Why does the 85% zone cost 22.2% in the 12% bracket?",
         "How does a Roth conversion before benefits begin help?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00850.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00850.mcq-explain-choices": 1,
-    "MCQ-TCP-00850.mcq-concept": 2,
+    "MCQ-TCP-00850.mcq-concept": 3,
     "MCQ-TCP-00850.mcq-steps": 1
   }
 }

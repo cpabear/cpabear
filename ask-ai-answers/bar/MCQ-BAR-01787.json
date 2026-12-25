@@ -3,16 +3,16 @@
   "hash": "1b32b8fe8754",
   "answers": [
     {
-      "id": "MCQ-BAR-01787.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01787.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0; $1,170,000. Grizzly spends the restricted grant first. With no policy for the rest, it spends committed, assigned, then unassigned.\n\n**$0; $1,120,000.** This spends the $50,000 grant last. Grizzly's policy spends restricted amounts first.\n\n**$0; $1,170,000.** This is the answer. The grant and set-asides cover $170,000, so $30,000 comes from the $1,200,000 of unassigned.\n\n**$40,000; $1,000,000.** This charges all $200,000 to unassigned. Money set aside for roads is used first.\n\n**$40,000; $1,130,000.** This spends unassigned before assigned. The default spends assigned amounts first.",
+      "text": "The answer is $0; $1,170,000. Grizzly spends restricted amounts first under its policy, and because it has no policy for unrestricted amounts, the GASB 54 default applies to them: committed, then assigned, then unassigned.\n\n**$0; $1,120,000.** This spends the grant last. If the committed and assigned amounts went first ($80,000 + $40,000 = $120,000), another $80,000 would come from unassigned, leaving $1,120,000 and the $50,000 grant unspent. Grizzly's policy uses restricted amounts first, so the grant is spent before any unrestricted amount.\n\n**$0; $1,170,000.** This is the answer. The $200,000 uses the $50,000 grant, the $80,000 committed, and the $40,000 assigned, a total of $170,000. The remaining $30,000 comes from unassigned: $1,200,000 - $30,000 = $1,170,000.\n\n**$40,000; $1,000,000.** This charges the whole $200,000 to unassigned fund balance and leaves every amount set aside for roads untouched. Spending for a purpose uses the resources restricted, committed, and assigned to that purpose before general resources.\n\n**$40,000; $1,130,000.** This spends unassigned before assigned: $50,000 restricted, $80,000 committed, then $70,000 from unassigned, with the $40,000 assigned left over. The GASB 54 default spends assigned amounts before unassigned ones.\n\n| Step | Source | Used | Left to cover |\n|---|---|---:|---:|\n| 1 | Restricted grant | $50,000 | $150,000 |\n| 2 | Committed | 80,000 | 70,000 |\n| 3 | Assigned | 40,000 | 30,000 |\n| 4 | Unassigned | 30,000 | 0 |",
       "followups": [
         "What if Grizzly's policy spent unassigned before assigned?",
         "Where does Grizzly disclose its spending order?",
         "What year-end entry removes the spent committed amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01787.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01787.mcq-explain-choices": 2,
+    "MCQ-BAR-01787.mcq-explain-choices": 3,
     "MCQ-BAR-01787.mcq-concept": 1,
     "MCQ-BAR-01787.mcq-steps": 1
   }

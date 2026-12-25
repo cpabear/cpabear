@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00652.mcq-concept.v2",
+      "id": "MCQ-AUD-00652.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "First project the misstatement, then compare the projection with tolerable misstatement. For Polar, $11,500 ÷ $500,000 = 2.3%, and 2.3% × $4,000,000 = $92,000.\n\n- **Well below tolerable:** usually supports the recorded amount.\n- **Close to tolerable:** test more, or ask the client to investigate and correct.\n- **Above tolerable:** does not support the amount.\n\nA nonstatistical sample has no measured allowance for sampling risk. So a projection just under the limit does not show the true misstatement is safely below it.\n\nPolar's $92,000 is close to $100,000, so more testing is needed. The projection, not the amount found, goes on the summary of misstatements. See [Projecting Misstatements from a Nonstatistical Sample](/aud/audit-sampling/sampling-for-substantive-tests#projecting-misstatements-from-a-nonstatistical-sample).",
+      "text": "This question tests how an auditor evaluates a nonstatistical sample in a test of details. There are two steps: project the misstatement found to the population, then compare the projection with tolerable misstatement.\n\nThe projection, by the ratio approach, is the misstatement found divided by the dollars sampled, times the population. For Polar, $11,500 ÷ $500,000 = 2.3%, and 2.3% × $4,000,000 = $92,000.\n\nThe comparison has three outcomes:\n\n| Projected misstatement | Conclusion |\n|---|---|\n| Well below tolerable misstatement | Usually supports the recorded amount |\n| Close to tolerable misstatement | Perform more testing, or ask the client to investigate and correct the population |\n| Above tolerable misstatement | Does not support the recorded amount |\n\nThe middle row exists because of what a nonstatistical sample cannot do. A statistical sample adds a measured allowance for sampling risk to its projection. A nonstatistical sample has no such measure, so when the projection sits just under the line, the auditor cannot tell whether the true misstatement is safely below it.\n\nPolar's $92,000 is only $8,000 below $100,000, so it falls in the middle row: more testing, not acceptance. And the $92,000, not the $11,500 found, goes on the summary of misstatements. See [Projecting Misstatements from a Nonstatistical Sample](/aud/audit-sampling/sampling-for-substantive-tests#projecting-misstatements-from-a-nonstatistical-sample).",
       "followups": [
         "What does investigating and correcting the population involve?",
         "How would a $30,000 projection change the conclusion?",
         "Why is the projection, not the $11,500, carried forward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00652.mcq-explain-choices": 1,
-    "MCQ-AUD-00652.mcq-concept": 2,
+    "MCQ-AUD-00652.mcq-concept": 3,
     "MCQ-AUD-00652.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00841.mcq-concept.v3",
+      "id": "MCQ-REG-00841.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Tax capital tracks a partner's equity at tax amounts, not market values:\n\n- **Add** cash, the adjusted basis of property contributed (less liabilities assumed), and income, including tax-exempt income.\n- **Subtract** losses and deductions (including nondeductible expenses), cash distributed, and the partnership's basis in property distributed.\n\nSo the §179 deduction reduces capital although it is separately stated, and the land comes out at $15,000, not $25,000. See [Partners' capital accounts](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#partners-capital-accounts).",
+      "text": "This question tests how a partner's tax capital account, reported in item L of the K-1, treats deductions and property distributions.\n\nIn plain English, the tax capital account tracks the partner's equity in tax dollars. Everything goes in or out at its tax amount: contributed property at its adjusted basis, and distributed property at the partnership's adjusted basis. Market value is a book concept and stays out.\n\nThe rule: beginning capital, plus cash and the adjusted basis of property contributed (less liabilities assumed), plus the partner's share of income, including tax-exempt income, minus the partner's share of losses and deductions, including nondeductible expenses, minus cash distributed and the partnership's basis in any property distributed.\n\n| Item | Effect | Ben |\n|---|---|---:|\n| Beginning capital | | $60,000 |\n| Share of ordinary business income | Increase | 20,000 |\n| Share of §179 deduction | Decrease | (4,000) |\n| Cash distributed | Decrease | (10,000) |\n| Land distributed, at Polar's adjusted basis | Decrease | (15,000) |\n| Ending capital | | $51,000 |\n\nThe two places the question tests are the §179 deduction, which is separately stated but still reduces capital, and the land, which comes out at $15,000, not its $25,000 value. So item L reports $51,000. See [Partners' capital accounts](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#partners-capital-accounts).",
       "followups": [
         "How would a book capital account treat the land?",
         "Can Ben's tax capital account go below zero?",
         "Does Ben's share of partnership debt affect item L?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00841.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00841.mcq-explain-choices": 2,
-    "MCQ-REG-00841.mcq-concept": 3,
+    "MCQ-REG-00841.mcq-concept": 4,
     "MCQ-REG-00841.mcq-steps": 2
   }
 }

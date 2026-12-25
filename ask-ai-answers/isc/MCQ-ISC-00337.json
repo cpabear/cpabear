@@ -3,33 +3,33 @@
   "hash": "deaf82f7f199",
   "answers": [
     {
-      "id": "MCQ-ISC-00337.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00337.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is clerks logging each invoice in a shared spreadsheet first. The spreadsheet is outside the ERP, so it leaves nothing in the ERP's event log.\n\n**Clerks skip the match on invoices of $5,000 or less.** Each such invoice posts with no match event, so conformance checking would list it.\n\n**Clerks log each invoice in a shared spreadsheet first.** This is the answer. Only watching and asking the clerk found it.\n\n**Clerks release large invoices by override without approval.** The log shows releases under a clerk's user ID with no manager approval event.\n\n**Clerks create and change vendor records, bank accounts included.** The ERP's change log records each vendor master change and its user.",
+      "text": "The answer is clerks logging each invoice in a shared spreadsheet first. The spreadsheet sits outside the ERP system, so logging an invoice in it leaves no event in the ERP's log, and process mining cannot see it.\n\n**Clerks skip the match on invoices of $5,000 or less.** These invoices leave a trace: each one is posted with no match event. Conformance checking compares every case with the documented process, which requires a match on every invoice, so it would list each invoice posted without one, across the whole year.\n\n**Clerks log each invoice in a shared spreadsheet first.** This is the answer. The AP log is a spreadsheet kept on the side. Typing an invoice into it happens entirely outside the ERP, so nothing in the event log records it. The walkthrough found it only by watching the clerk work and asking what she does.\n\n**Clerks release large invoices by override without approval.** These leave a trace too. Each release of an invoice over $10,000 under a clerk's user ID, with no approval event by the manager, would appear in the log, and conformance checking would list every one with the user who released it. The emailed \"OK to pay\" itself is outside the system, but the release by override is not.\n\n**Clerks create and change vendor records, bank accounts included.** The ERP's change log records each vendor master change and the user who made it, so a query of the log would list every change made by an AP clerk, as the walkthrough's look at the October change log already did.\n\nProcess mining sees only what the system records, which is why it complements a walkthrough rather than replacing it.",
       "followups": [
         "What fields would conformance checking use to find the overrides?",
         "Could mining show the manager's emailed approvals?",
         "What else might a walkthrough find that mining cannot?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00337.mcq-concept.v2",
+      "id": "MCQ-ISC-00337.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Process mining reads the ERP event log, with a case ID, activity, timestamp, and usually user ID for each event. It rebuilds every path and lists departures from the documented process.\n\nSo it sees only what the system records. An email approval, a side spreadsheet, or a paper step leaves no event.\n\nOf Polar's four differences, the AP log spreadsheet alone never touches the ERP. That is why mining and walkthroughs work together: the walkthrough shows how people work and why, and mining shows how often each recorded path occurs.\n\nSee [Process Mining](/isc/data-management/reconciling-and-improving-processes#process-mining).",
+      "text": "This question tests the main limit of process mining: it sees only what the system records.\n\nIn plain English, process mining software reads the event log an ERP system writes as it works. Each event has a case ID, an activity, and a timestamp, and usually the user ID. From those, the software rebuilds every path the transactions took, and conformance checking lists every case that departed from the documented process. That makes mining powerful for anything that happens inside the system. Anything that happens outside it, such as an approval by email, a spreadsheet kept on the side, or a step done on paper, leaves no event, so mining cannot see it.\n\nApplied to the four differences from Polar Inc.'s walkthrough notes:\n\n| Difference | Trace in the ERP? |\n|---|---|\n| Skipping the match on invoices of $5,000 or less | Yes, invoices posted with no match event |\n| Logging each invoice in the AP log spreadsheet | No, the spreadsheet is outside the ERP |\n| Releasing large invoices by override | Yes, releases under a clerk's user ID with no manager approval |\n| Clerks changing vendor records | Yes, the vendor master change log names the user |\n\nThree of the four differences would surface across the whole year from the log. The AP log would not, because it never touches the ERP.\n\nThis is why the chapter treats the two techniques as partners. The walkthrough shows how people work and why, including what happens off-system. Mining shows how often each recorded path occurs across the whole population. See [Process Mining](/isc/data-management/reconciling-and-improving-processes#process-mining).",
       "followups": [
         "How does conformance checking find invoices paid without a match?",
         "Why does the user ID matter for the override finding?",
         "Could mining measure how long large invoices wait for approval?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00337.mcq-explain-choices": 2,
-    "MCQ-ISC-00337.mcq-concept": 2,
+    "MCQ-ISC-00337.mcq-explain-choices": 3,
+    "MCQ-ISC-00337.mcq-concept": 3,
     "MCQ-ISC-00337.mcq-remember": 1
   }
 }

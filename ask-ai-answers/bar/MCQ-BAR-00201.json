@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00201.mcq-concept.v2",
+      "id": "MCQ-BAR-00201.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Forecast error is actual minus forecast. Plain averaging lets misses cancel, so two measures do different jobs:\n\n| Measure | Computation | What it shows |\n|---|---|---|\n| Mean absolute deviation (MAD) | Average of the errors without their signs | Accuracy: the typical size of a miss |\n| Bias | Average of the errors with their signs | Direction: whether forecasts lean one way |\n\nA negative bias means actual sales fell short, so forecasts ran high. A steady lean suggests a systematic problem, such as an optimistic assumption, even if the MAD is small.\n\nSee [Measuring Forecast Accuracy](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#measuring-forecast-accuracy).",
+      "text": "This question tests the two measures of past forecast performance. Forecast error is actual minus forecast. Simply averaging the errors does not measure accuracy, because misses above and below cancel out. So two measures do different jobs:\n\n| Measure | Computation | What it shows |\n|---|---|---|\n| Mean absolute deviation (MAD) | Average of the errors without their signs | Accuracy: the typical size of a miss |\n| Bias | Average of the errors with their signs | Direction: whether forecasts lean one way |\n\nFor Panda:\n\n| Quarter | Error (actual - forecast) | Absolute error |\n|---|--:|--:|\n| First | -$20,000 | $20,000 |\n| Second | -30,000 | 30,000 |\n| Third | +10,000 | 10,000 |\n| Fourth | -20,000 | 20,000 |\n| Total | -$60,000 | $80,000 |\n| Average | -$15,000 | $20,000 |\n\nMAD is $20,000. The signed average of -$15,000 means actual sales fell short of the forecasts by $15,000 a quarter on average: the forecasts are biased upward. A consistent lean like this points to a systematic problem, such as an optimistic assumption, and a biased forecast can need correcting even when its MAD is small. See [Measuring Forecast Accuracy](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#measuring-forecast-accuracy).",
       "followups": [
         "What might make sales managers forecast too high?",
         "What if the errors had alternated in sign?",
         "How is MAPE different from MAD?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00201.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00201.mcq-explain-choices": 1,
-    "MCQ-BAR-00201.mcq-concept": 2,
+    "MCQ-BAR-00201.mcq-concept": 3,
     "MCQ-BAR-00201.mcq-steps": 1
   }
 }

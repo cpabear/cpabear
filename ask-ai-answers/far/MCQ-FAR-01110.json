@@ -3,33 +3,33 @@
   "hash": "cfd1ca8839ef",
   "answers": [
     {
-      "id": "MCQ-FAR-01110.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01110.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"In accounts receivable, with the pledge disclosed\". A general pledge only offers the receivables as collateral for a loan. Panda records the loan and leaves the receivables where they are.\n\n**In a separate account for accounts receivable assigned.** This is the treatment for an assignment, where specific receivables are assigned to the lender. Panda pledged its receivables in general.\n\n**Removed from the balance sheet, as receivables sold.** A pledge is a borrowing, not a sale. Panda still bills and collects, and it has transferred nothing.\n\n**As a deduction from the $200,000 note payable.** Collateral is not netted against the loan it secures. The liability and the asset are shown separately.\n\n**In accounts receivable, with the pledge disclosed.** This is the answer.",
+      "text": "The answer is in accounts receivable, with the pledge disclosed. A pledge uses the receivables in general as collateral for a loan: the company records only the loan and discloses the pledge.\n\n**In a separate account for accounts receivable assigned.** This describes an assignment, in which specific receivables are assigned to a lender and moved to Accounts receivable assigned. Panda pledged its receivables in general, which calls for no reclassification.\n\n**Removed from the balance sheet, as receivables sold.** A pledge is a borrowing, not a sale. Panda has not transferred any receivables to the bank, still bills and collects them, and keeps them on its books. Only a transfer that gives up control under ASC 860 removes receivables.\n\n**As a deduction from the $200,000 note payable.** Collateral is not netted against the debt it secures. Panda reports the $200,000 note as a liability and its receivables as an asset, and the disclosure tells readers how the two are linked.\n\n**In accounts receivable, with the pledge disclosed.** This is the answer. The receivables stay where they were, measured as before, net of the allowance for credit losses, and the notes disclose that they secure the bank loan.\n\n| Arrangement | Receivables on the balance sheet | Liability recorded |\n|---|---|---|\n| Pledge | Stay in accounts receivable; pledge disclosed | Loan |\n| Assignment | Moved to accounts receivable assigned | Loan |\n| Sale (factoring) | Removed | Recourse liability, if any |",
       "followups": [
         "How does an assignment of specific receivables work?",
         "When does a transfer of receivables qualify as a sale?",
         "How is a fee on a loan secured by receivables recorded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01110.mcq-concept.v2",
+      "id": "MCQ-FAR-01110.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A transfer of receivables is a sale only if the company gives up control. Otherwise it is a secured borrowing, and the receivables stay on its books.\n\n- **Pledge:** receivables in general are collateral. Record the loan and disclose the pledge.\n- **Assignment:** specific receivables are collateral. Record the loan, move them to a separate account, and disclose.\n\nPanda only pledged, so it records a $200,000 note payable and leaves accounts receivable alone. See [Transfers of Receivables](/far/assets/cash-and-receivables#transfers-of-receivables).",
+      "text": "The question tests how a pledge of receivables differs from an assignment and a sale.\n\nThe idea: a company can raise cash from its receivables in two very different ways. It can sell them, giving up control, or it can borrow against them, using them as collateral. When it only borrows, the receivables are still its own, so they stay on its balance sheet.\n\nThe rule: under ASC 860, a transfer is a sale only if the transferor gives up control; otherwise it is a secured borrowing. The simplest borrowings are:\n\n- **Pledge:** receivables in general serve as collateral. The company records only the loan and discloses the pledge.\n- **Assignment:** specific receivables are assigned to the lender. The company records the loan, moves the assigned receivables to a separate account, and discloses the arrangement.\n\nApplied to Panda: it borrowed $200,000 and pledged its receivables in general, with nothing transferred to the bank. It records a $200,000 note payable, keeps its receivables in accounts receivable at their usual amount, and discloses that they are pledged as collateral. Netting the loan against the receivables, moving them to a separate account, or removing them would each misstate the arrangement.\n\nSee [Transfers of Receivables](/far/assets/cash-and-receivables#transfers-of-receivables).",
       "followups": [
         "What are the three conditions for sale accounting?",
         "How does factoring with recourse differ from a pledge?",
         "How are collections on assigned receivables recorded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01110.mcq-explain-choices": 2,
-    "MCQ-FAR-01110.mcq-concept": 2,
+    "MCQ-FAR-01110.mcq-explain-choices": 3,
+    "MCQ-FAR-01110.mcq-concept": 3,
     "MCQ-FAR-01110.mcq-remember": 1
   }
 }

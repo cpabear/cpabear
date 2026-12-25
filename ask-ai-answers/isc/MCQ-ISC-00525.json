@@ -3,33 +3,33 @@
   "hash": "296ee5d2156b",
   "answers": [
     {
-      "id": "MCQ-ISC-00525.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00525.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as a deviation, because the acceptance came after the deadline. Reported April 1, the finding had to be fixed or accepted by May 1. Neither happened.\n\n**As no deviation, because the CISO formally accepted the risk.** Acceptance counts only within the 30 days. May 20 was 49 days after the report.\n\n**As a deviation, because the acceptance came after the deadline.** This is the answer. Acceptance governs the risk going forward but does not undo the missed deadline.\n\n**As no deviation, because a finding is late only once it is fixed.** A finding still open past its deadline is a deviation, fixed or not.\n\n**As a design deficiency, because the policy permits risk acceptance.** Allowing written acceptance is normal. The design is suitable but was not followed.",
+      "text": "The answer is as a deviation, because the acceptance came after the deadline. Grizzly's control allows 30 days to fix a high-risk finding or formally accept its risk. The finding was first reported April 1, so the deadline was May 1. On May 1 it was neither fixed nor accepted.\n\n**As no deviation, because the CISO formally accepted the risk.** A formal acceptance cures an open finding only if it is made within the time the policy allows. This one came on May 20, 49 days after the finding was reported and 19 days after the deadline.\n\n**As a deviation, because the acceptance came after the deadline.** This is the answer. The control did not operate as designed: by May 1, neither of the two permitted outcomes had happened. The CISO's acceptance on May 20 decides how the risk is handled from then on, but it does not undo the missed deadline.\n\n**As no deviation, because a finding is late only once it is fixed.** A finding still open past its deadline is a deviation whether or not it is ever fixed. Otherwise the most neglected findings, the ones never fixed at all, would never count.\n\n**As a design deficiency, because the policy permits risk acceptance.** Letting management accept a risk in writing is a normal feature of remediation policies, not a flaw in their design. The design here is suitable; it simply was not followed.\n\nThat the CISO signed only after the service auditor asked does not change the classification. The date of the acceptance does the work.",
       "followups": [
         "What if the CISO had signed the acceptance on April 25?",
         "Does the finding still need tracking after May 20?",
         "How does a clean rescan prove a finding was fixed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00525.mcq-concept.v2",
+      "id": "MCQ-ISC-00525.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Many remediation policies allow two outcomes for a finding: fix it, or formally accept the risk. Either one satisfies the control only if it happens by the deadline.\n\nAn acceptance signed late does not cure the late finding. A finding open past its deadline is a deviation whether or not it is later fixed.\n\nGrizzly's finding, reported April 1, had a May 1 deadline. The CISO's May 20 acceptance came too late, so it is an operating deviation.",
+      "text": "This question tests how risk acceptance interacts with a remediation deadline.\n\nThe idea: many remediation policies give management two acceptable outcomes for a finding. It can fix the weakness, or it can decide to live with it and formally accept the risk. Either outcome satisfies the control, but only if it happens by the deadline. The deadline is the moment the control is tested.\n\nThe rule, from the chapter: a finding whose risk was formally accepted under the policy before its deadline is not a deviation, because the policy allows that outcome. An acceptance signed after the deadline does not cure the late finding. And a finding still open past its deadline is a deviation whether or not it is later fixed.\n\n| Status at the deadline | Result |\n|---|---|\n| Fixed, confirmed by a clean rescan | No deviation |\n| Risk formally accepted under the policy | No deviation |\n| Neither fixed nor accepted | Deviation, whatever happens later |\n\nApplied to Grizzly: the high-risk finding was first reported April 1, so the 30-day deadline was May 1. On May 1 it was neither fixed nor accepted. The CISO's acceptance came on May 20. That governs how the risk is handled from then on, but the control had already failed to operate as designed.\n\nSo the service auditor treats the finding as an operating deviation, because the acceptance came after the deadline.",
       "followups": [
         "Why isn't permitting risk acceptance a design flaw?",
         "How would the auditor treat a fix on day 29?",
         "Is a late fix treated the same as a late acceptance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00525.mcq-explain-choices": 2,
-    "MCQ-ISC-00525.mcq-concept": 2,
+    "MCQ-ISC-00525.mcq-explain-choices": 3,
+    "MCQ-ISC-00525.mcq-concept": 3,
     "MCQ-ISC-00525.mcq-remember": 1
   }
 }

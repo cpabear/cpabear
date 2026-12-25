@@ -3,28 +3,28 @@
   "hash": "4ccce44cf79e",
   "answers": [
     {
-      "id": "MCQ-TCP-01198.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01198.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $70,000. The Schedule D worksheet takes the lesser of depreciation or gain, limits it to the net §1231 gain, then subtracts the lookback.\n\n**$50,000.** This also subtracts the machine's $20,000 loss. That matters only through the limit, and $130,000 net §1231 gain exceeds $100,000.\n\n**$70,000.** This is the answer. The lesser of $100,000 depreciation or the $150,000 gain is $100,000. Subtract the $30,000 lookback.\n\n**$80,000.** This subtracts the machine loss from the depreciation: $100,000 - $20,000. The loss matters only through the limit.\n\n**$100,000.** This skips the lookback, which comes out of the 25% gain first.",
+      "text": "The answer is $70,000. The worksheet in the Schedule D instructions starts from the lesser of the building's depreciation or its gain, less any §1250 recapture, limits that to the net §1231 gain, and then subtracts the lookback.\n\n**$50,000.** This subtracts both the machine's $20,000 loss and the $30,000 lookback from the $100,000 of depreciation. The machine's loss matters only through the limit: it reduces the net §1231 gain to $130,000, which is still more than $100,000, so it changes nothing here.\n\n**$70,000.** This is the answer. The lesser of the $100,000 of depreciation or the $150,000 gain is $100,000, with no §1250 recapture after straight-line depreciation. The $130,000 net §1231 gain does not limit it. The $30,000 lookback is then subtracted: $100,000 - $30,000 = $70,000.\n\n**$80,000.** This subtracts the machine's loss directly from the depreciation, $100,000 - $20,000. The loss is a §1231 loss, not a reduction of the building's 25% gain, and it matters only if the net §1231 gain falls below the depreciation.\n\n**$100,000.** This stops after the limit and skips the lookback. Riley's 2023 loss makes $30,000 of the net §1231 gain ordinary income, and that ordinary income comes out of the 25% gain first.\n\nSo Riley's $130,000 net §1231 gain splits three ways: $30,000 of ordinary income, $70,000 of unrecaptured §1250 gain taxed at up to 25%, and $30,000 of long-term capital gain taxed at 0%, 15%, or 20%.",
       "followups": [
         "What if the machine's loss had been $60,000?",
         "How would §1250 recapture on the building change this?",
         "What if Riley's prior loss had been in 2020?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01198.mcq-concept.v3",
+      "id": "MCQ-TCP-01198.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Gain reflecting straight-line depreciation on a building is taxed at up to 25%, and it is part of the §1231 netting.\n\nThe worksheet starts with the lesser of depreciation or gain for each building, less any §1250 recapture. It limits the total to the net §1231 gain, then subtracts the lookback: gain made ordinary by nonrecaptured §1231 losses of the prior five years.\n\nRiley's net §1231 gain, $150,000 - $20,000 = $130,000, exceeds $100,000, so only the $30,000 lookback reduces it, to $70,000. See [Reference: Where Each Disposition Goes](/tcp/property-transactions/how-to-review-asset-disposition-schedules#reference-where-each-disposition-goes).",
+      "text": "The question tests how an individual's unrecaptured §1250 gain is figured from Form 4797, the last step in the chapter's reference section.\n\nThe idea: when a building depreciated straight-line is sold at a gain, the part of the gain that reflects depreciation is not recaptured as ordinary income, but it is taxed at up to 25% rather than the usual 0%, 15%, or 20%. Because that gain is part of the §1231 netting, anything that cuts down the net §1231 gain can cut it down too.\n\nThe rule, as the worksheet in the Schedule D instructions applies it: start from the lesser of the depreciation or the gain for each building in Part III, less any §1250 recapture. Limit the total to the net §1231 gain. Then subtract the lookback, the part of the net §1231 gain treated as ordinary income because of nonrecaptured §1231 losses from the prior five years. The result goes on Schedule D.\n\nApplied here: the building's $100,000 of depreciation is less than its $150,000 gain, and straight-line depreciation leaves no §1250 recapture. Riley's net §1231 gain is $150,000 - $20,000 = $130,000, more than $100,000, so the limit does not bite. Her nonrecaptured 2023 loss of $30,000 makes $30,000 of the net gain ordinary, and it comes out of the 25% gain, leaving $70,000.\n\nSee [Reference: Where Each Disposition Goes](/tcp/property-transactions/how-to-review-asset-disposition-schedules#reference-where-each-disposition-goes).",
       "followups": [
         "What if Riley had no prior §1231 losses?",
         "Where does the building's sale go on Form 4797?",
         "Does a corporation have unrecaptured §1250 gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01198.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01198.mcq-explain-choices": 3,
-    "MCQ-TCP-01198.mcq-concept": 3,
+    "MCQ-TCP-01198.mcq-explain-choices": 4,
+    "MCQ-TCP-01198.mcq-concept": 4,
     "MCQ-TCP-01198.mcq-steps": 2
   }
 }

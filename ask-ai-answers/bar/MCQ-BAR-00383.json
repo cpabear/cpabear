@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00383.mcq-concept.v2",
+      "id": "MCQ-BAR-00383.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Cash in the bank earns nothing, so keep only what operations need and invest the rest. Each purchase or sale costs a fee, so frequent trading shrinks the gain.\n\nNet benefit = (cash - operating needs) × investment yield - transaction costs.\n\nUse the borrowing rate only if the cash repays debt. Money needed soon should not be tied up, or investments may have to be sold at a cost and perhaps a loss. See [Cash Versus Short-Term Investments](/bar/business-analysis-prospective/working-capital-management#cash-versus-short-term-investments).",
+      "text": "This question tests the trade-off between holding cash and investing it.\n\nThe idea: cash in the bank earns nothing, so a company should hold only what it needs to run safely and invest the rest. Investing has costs, though: each purchase or sale of a security carries a fee, and a company that must sell often to pay its bills pays that fee often. The gain from investing is the return on the excess cash less those costs.\n\nThe rule: net benefit = (cash - operating needs) × investment yield - transaction costs.\n\n| Item | Amount |\n|---|---:|\n| Cash beyond operating needs: $1,500,000 - $500,000 | $1,000,000 |\n| Treasury bill income: $1,000,000 × 4.5% | $45,000 |\n| Transaction costs: 30 × $200 | (6,000) |\n| Net annual benefit | $39,000 |\n\nThe yield is the investment rate because Polar has nothing drawn on its line. Freed cash is worth the borrowing rate only when it repays debt.\n\nThe same trade-off explains why surplus cash goes into Treasury bills, commercial paper, money market funds, or negotiable certificates of deposit, chosen for safety and liquidity first and yield second. Cash that will be needed soon would have to be sold again, at a cost and perhaps at a loss. That is why the answer is $39,000. See [Cash Versus Short-Term Investments](/bar/business-analysis-prospective/working-capital-management#cash-versus-short-term-investments).",
       "followups": [
         "At how many transactions would investing stop paying?",
         "How would a tax-exempt investment change the comparison?",
         "When should freed cash be valued at the borrowing rate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00383.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00383.mcq-explain-choices": 1,
-    "MCQ-BAR-00383.mcq-concept": 2,
+    "MCQ-BAR-00383.mcq-concept": 3,
     "MCQ-BAR-00383.mcq-steps": 1
   }
 }

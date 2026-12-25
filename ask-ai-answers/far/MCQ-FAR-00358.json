@@ -3,33 +3,33 @@
   "hash": "414b9555f831",
   "answers": [
     {
-      "id": "MCQ-FAR-00358.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00358.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Disclose the suit and state that the loss cannot be estimated.\" Accrual needs two things: a probable loss and a reasonable estimate. Kodiak has only the first, so it discloses.\n\n**Disclose the suit and state that the loss cannot be estimated.** This is the answer. Nothing is recorded. The note describes the suit and may mention the $3,000,000 claimed.\n\n**Accrue $3,000,000, the amount the plaintiff seeks.** This uses the demand as the estimate. What a plaintiff asks for does not measure the likely loss.\n\n**Disclose the suit only once an estimate of the loss can be made.** Disclosure does not wait for a number. The note says that none can be made yet.\n\n**Neither accrue nor disclose, because the loss cannot be estimated.** A missing estimate blocks only the accrual. A probable loss must still be disclosed.",
+      "text": "The answer is \"Disclose the suit and state that the loss cannot be estimated.\" Accrual needs two things, a probable loss and a reasonable estimate of it, and Kodiak has only the first.\n\n**Disclose the suit and state that the loss cannot be estimated.** This is the answer. The loss is probable, but with discovery just begun, counsel cannot estimate it, so it fails the second test for accrual. Kodiak records nothing and writes a note that describes the suit and says that an estimate of the loss cannot be made. The note may mention the $3,000,000 claimed.\n\n**Accrue $3,000,000, the amount the plaintiff seeks.** The amount a plaintiff demands is not an estimate of the loss. Plaintiffs often ask for far more than they expect to get. With no reasonable estimate, nothing is accrued.\n\n**Disclose the suit only once an estimate of the loss can be made.** Disclosure does not wait for an estimate. The rule anticipates exactly this case: when no estimate can be made, the note says so.\n\n**Neither accrue nor disclose, because the loss cannot be estimated.** Failing the estimation test rules out accrual, not disclosure. A probable loss that cannot be estimated must still be disclosed, and so must a loss that is only reasonably possible.\n\nWhen counsel can later give a reasonable estimate, Kodiak accrues the loss in that period: the best estimate, or the minimum of a range when no amount in it is better than any other.",
       "followups": [
         "What if counsel later gives a range with no best estimate?",
         "Why isn't the plaintiff's demand a reasonable estimate?",
         "Would an estimate received before issuance change Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00358.mcq-concept.v2",
+      "id": "MCQ-FAR-00358.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A loss is accrued only when both are true:\n\n1. It is **probable** that a liability has been incurred at the balance sheet date.\n2. The amount can be **reasonably estimated**.\n\nIf either fails, disclose instead, unless the loss is remote. The note describes the matter and gives an estimate or range, or says none can be made.\n\nKodiak's loss is probable but not yet estimable, so it is disclosed. The $3,000,000 demand is not an estimate. See [Loss Contingencies](/far/liabilities/contingencies-and-commitments#loss-contingencies).",
+      "text": "A loss contingency is accrued, as a liability and an expense, only when both conditions are met:\n\n1. It is **probable** that a liability has been incurred at the balance sheet date.\n2. The amount of the loss can be **reasonably estimated**.\n\nThe first condition asks whether there is a loss; the second asks whether the books can hold a number for it. If either fails, the contingency is disclosed instead (unless it is remote). The disclosure describes the nature of the contingency and gives an estimate of the possible loss or range, or states that an estimate cannot be made.\n\n| Probable? | Estimable? | Treatment |\n|---|---|---|\n| Yes | Yes | Accrue, and disclose as needed |\n| Yes | No | Disclose; say no estimate can be made |\n| Reasonably possible | Either | Disclose |\n\nKodiak sits in the second row. Counsel says an unfavorable outcome is probable, but discovery has just begun and no amount can be reasonably estimated. So Kodiak records no entry and discloses the suit with a statement that the loss cannot be estimated. The $3,000,000 demand is not a substitute for an estimate. That is why the answer is to disclose the suit and say the loss cannot be estimated. See [Loss Contingencies](/far/liabilities/contingencies-and-commitments#loss-contingencies).",
       "followups": [
         "What if the loss were only reasonably possible?",
         "What does the note say for a reasonably possible loss?",
         "When would Kodiak finally record the litigation loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00358.mcq-explain-choices": 2,
-    "MCQ-FAR-00358.mcq-concept": 2,
+    "MCQ-FAR-00358.mcq-explain-choices": 3,
+    "MCQ-FAR-00358.mcq-concept": 3,
     "MCQ-FAR-00358.mcq-remember": 1
   }
 }

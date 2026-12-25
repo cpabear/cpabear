@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00501.mcq-concept.v2",
+      "id": "MCQ-BAR-00501.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each cost goes where its benefit goes.\n\n- Amortization of software that is sold goes to cost of sales.\n- Duplication and packaging are inventory until the copies are sold.\n- Internal-use amortization follows the function it supports, such as administration.\n- Costs before technological feasibility are research and development.\n\nSo only the product's amortization and the cost of copies sold are in cost of sales. See [Presentation](/bar/technical-accounting-assets-and-revenue/internally-developed-software#presentation).",
+      "text": "This question tests where each software-related cost lands on the income statement. Each cost goes where its benefit goes: costs of the product sold go to cost of sales, a system that runs the office is an office cost, and research before feasibility is research.\n\n| Bear's cost | Rule | Year 2 line |\n|---|---|---|\n| Tax product amortization, $120,000 | Amortization of software to be sold goes to cost of sales or a similar expense | Cost of sales |\n| Duplication and packaging, $40,000 | Inventory, charged to cost of sales as units are sold | $30,000 to cost of sales; $10,000 stays in inventory |\n| Expense-reporting system amortization, $45,000 | Internal-use amortization follows the function the software supports | Selling and administrative expense |\n| Coding before technological feasibility, $80,000 | Costs before feasibility are research and development | R&D expense |\n\nDuplication and packaging are not capitalized software. They come after the product masters are finished and are the cost of the physical units, so they follow the units into cost of sales. Only the 3,000 copies sold, 3,000 × $10 = $30,000, are expensed in Year 2.\n\nCost of sales is $120,000 + $30,000 = $150,000. See [Presentation](/bar/technical-accounting-assets-and-revenue/internally-developed-software#presentation).",
       "followups": [
         "What are product masters, exactly?",
         "Where is capitalized internal-use software reported?",
         "Are software impairment losses part of cost of sales?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00501.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00501.mcq-explain-choices": 1,
-    "MCQ-BAR-00501.mcq-concept": 2,
+    "MCQ-BAR-00501.mcq-concept": 3,
     "MCQ-BAR-00501.mcq-steps": 1
   }
 }

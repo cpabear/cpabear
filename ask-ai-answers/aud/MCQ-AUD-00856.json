@@ -3,33 +3,33 @@
   "hash": "a063d452a2b4",
   "answers": [
     {
-      "id": "MCQ-AUD-00856.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00856.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is March 3, Year 2. Under AU-C 580, the representation letter is dated as of the date of the auditor's report, through which the auditor performs subsequent events procedures.\n\n**December 31, Year 1.** This is the balance sheet date. A letter dated then says nothing about later events, which the representations must cover.\n\n**February 24, Year 2.** This is when the controller drafted the letter. A draft may be prepared early, but this date leaves a gap before the report date.\n\n**March 3, Year 2.** This is the answer. The auditor had sufficient appropriate evidence and dated its report that day. Management's representations, including that all subsequent events are adjusted or disclosed, run to the same date.\n\n**March 20, Year 2.** This is when the statements were issued. Subsequent events procedures stop at the report date, though the auditor still responds to facts that come to its attention.",
+      "text": "The answer is March 3, Year 2. Under AU-C 580, the representation letter is dated as of the date of the auditor's report, which is the date through which the auditor performs subsequent events procedures.\n\n**December 31, Year 1.** This is the balance sheet date. The representations must also cover subsequent events through the date of the auditor's report, including management's representation that all subsequent events requiring adjustment or disclosure have been adjusted or disclosed. A letter dated at year-end says nothing about January 1 through March 3, Year 2.\n\n**February 24, Year 2.** This is when Bear's controller prepared the draft. A draft can be prepared early, but the letter itself must be dated as of the report date. A letter dated February 24 would leave a gap from February 24 to March 3, and the auditor would need an updated letter to close it.\n\n**March 3, Year 2.** This is the answer. Honeycomb & Hollow obtained sufficient appropriate audit evidence and dated its report March 3. That is also the end of its subsequent events procedures, so management's representations need to run to the same date. Dating the letter as of the report date keeps the two in step.\n\n**March 20, Year 2.** This is the date Bear issued its financial statements. Subsequent events procedures run to the report date, not to the issuance date. Between March 3 and March 20, the auditor does not keep searching for subsequent events, though it still responds to facts that come to its attention. The letter matches the report date, not the issuance date.",
       "followups": [
         "What if a subsequent event surfaced after March 3?",
         "Is the subsequent events representation required in every audit?",
         "Does the letter cover both years in a comparative report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00856.mcq-concept.v3",
+      "id": "MCQ-AUD-00856.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Management's representations should run to the same date as the auditor's work. So the letter is dated as of the date of the auditor's report, not the balance sheet date.\n\nThe report date is where the auditor's search for subsequent events ends. One required representation says that all subsequent events needing adjustment or disclosure have been handled. It is useful only if it reaches that date. An earlier letter leaves a gap and needs updating.\n\nAfter the report date, the auditor no longer searches for events but still responds to facts that come to its attention. For Bear, the date is March 3, Year 2. See [Date and Periods Covered](/aud/completing-the-audit-and-reporting/written-representations#date-and-periods-covered).",
+      "text": "This question tests how the representation letter's date lines up with the auditor's report.\n\nThe idea is that management's written representations should cover the same period the auditor's work covers. The auditor's report date marks the end of the auditor's search for subsequent events, so it is also the date the representations run to.\n\nThe rule: the representation letter is dated as of the date of the auditor's report, not the balance sheet date. A letter dated earlier leaves a gap, and the auditor would need an updated letter. The representations also cover all the financial statements and periods referred to in the report.\n\nBear's dates, in order:\n\n| Date | What it is | Role for the letter |\n|---|---|---|\n| December 31, Year 1 | Balance sheet date | Too early: misses subsequent events |\n| February 24, Year 2 | Draft letter prepared | Too early: leaves a gap |\n| March 3, Year 2 | Auditor's report date | The letter's date |\n| March 20, Year 2 | Statements issued | Later than the auditor's procedures run |\n\nThe report date matters because one of the required representations is that all subsequent events requiring adjustment or disclosure have been adjusted or disclosed. That statement is only useful if it runs to the end of the auditor's subsequent events procedures, March 3. After that date the auditor no longer searches for subsequent events, but it still responds to facts that come to its attention.\n\nSo the letter is dated March 3, Year 2. See [Date and Periods Covered](/aud/completing-the-audit-and-reporting/written-representations#date-and-periods-covered).",
       "followups": [
         "What if the report were dual dated for a later event?",
         "Can management limit representations to material matters?",
         "What happens if management refuses to sign the letter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00856.mcq-explain-choices": 3,
-    "MCQ-AUD-00856.mcq-concept": 3,
+    "MCQ-AUD-00856.mcq-explain-choices": 4,
+    "MCQ-AUD-00856.mcq-concept": 4,
     "MCQ-AUD-00856.mcq-remember": 2
   }
 }

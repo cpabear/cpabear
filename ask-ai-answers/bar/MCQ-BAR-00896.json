@@ -3,33 +3,33 @@
   "hash": "a939789e38f6",
   "answers": [
     {
-      "id": "MCQ-BAR-00896.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00896.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A deferred inflow, reducing interest expense over the years.\" The fund paid $3,880,000 to retire bonds carried at $4,000,000. The $120,000 difference is deferred.\n\n**A gain in the operating statement for the year of the refunding.** A business would do this. GASB treats a refunding as one borrowing replacing another, so the difference is spread over time.\n\n**A deferred outflow, added to interest expense over the years.** This runs backward. A deferred outflow arises when the price is higher than the carrying amount. Here it is lower.\n\n**An adjustment to the carrying amount of the new revenue bonds.** This was the rule before GASB 65. It is now reported separately as a deferred inflow or outflow.\n\n**A deferred inflow, reducing interest expense over the years.** This is the answer. It is amortized over the shorter of the old bonds' remaining 8 years or the new bonds' 10: $120,000 / 8 = $15,000 a year.",
+      "text": "The answer is \"A deferred inflow, reducing interest expense over the years.\" The airport fund paid $3,880,000 to retire bonds carried at $4,000,000, so it gave up less than the debt it removed. GASB reports that $120,000 difference as a deferred inflow of resources and recognizes it as a reduction of interest expense.\n\n**A gain in the operating statement for the year of the refunding.** This is how a business would report the difference, as a gain on extinguishment. GASB sees a refunding as replacing one borrowing with another, so the difference is deferred and recognized over time as part of interest expense, not as a gain at once.\n\n**A deferred outflow, added to interest expense over the years.** This has the direction backward. A deferred outflow arises when the reacquisition price is higher than the net carrying amount. Here the price, $3,880,000, is $120,000 lower than the $4,000,000 carrying amount.\n\n**An adjustment to the carrying amount of the new revenue bonds.** This was the treatment before GASB 65, when the deferred amount was added to or deducted from the new debt. It is now reported on its own, as a deferred inflow or deferred outflow of resources.\n\n**A deferred inflow, reducing interest expense over the years.** This is the answer. The $120,000 is amortized over the shorter of the old bonds' remaining life (8 years) or the new bonds' life (10 years): $120,000 / 8 = $15,000 a year.\n\n```journal\nJan 1, Year 2\nDr. Revenue Bonds Payable[l] 4,000,000\nCr. Cash[a] 3,880,000\nCr. Deferred Inflow (Gain on Refunding)[di] 120,000\n```",
       "followups": [
         "What is the deferred inflow at December 31, Year 2?",
         "What if the new bonds matured in 6 years?",
         "Do the government-wide statements treat refundings the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00896.mcq-concept.v2",
+      "id": "MCQ-BAR-00896.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a refunding, new bonds pay off old ones. The price paid to retire the old bonds (the **reacquisition price**) rarely equals their **net carrying amount** (face adjusted for unamortized premium or discount). GASB spreads the difference over time as part of interest expense.\n\n| Reacquisition price vs. net carrying amount | Reported as | Effect on interest expense |\n|---|---|---|\n| Higher | Deferred outflow of resources | Increases it |\n| Lower | Deferred inflow of resources | Decreases it |\n\nIt is amortized over the **shorter** of the old debt's remaining life or the new debt's life. Here the price is $120,000 below carrying amount, so it is a deferred inflow. See [Deferred Amounts From Debt Refundings](/bar/governmental-financial-statements/proprietary-funds-financial-statements#deferred-amounts-from-debt-refundings).",
+      "text": "This question tests how a proprietary fund reports the difference that arises when it refunds debt.\n\nThe idea: in a refunding, a fund issues new bonds and uses the proceeds to retire old ones, here by placing the money with an escrow agent to defease them. The old bonds come off the statement of net position. The price paid to retire them, the **reacquisition price**, rarely equals their **net carrying amount**, the face amount adjusted for any unamortized premium or discount. A business would report the difference at once as a gain or loss. GASB views the refunding as one continuing borrowing, so it spreads the difference over time as part of the cost of borrowing.\n\nThe rule:\n\n| Reacquisition price vs. net carrying amount | Reported as | Effect on interest expense |\n|---|---|---|\n| Higher | Deferred outflow of resources | Increases it |\n| Lower | Deferred inflow of resources | Decreases it |\n\nThe amount is recognized over the **shorter** of the remaining life of the old debt or the life of the new debt. Refundings in the government-wide statements follow the same rule.\n\nFor the airport fund, the price of $3,880,000 is $120,000 below the $4,000,000 carrying amount, so the fund reports a $120,000 deferred inflow and reduces interest expense by $120,000 / 8 = $15,000 a year over the old bonds' 8 remaining years. See [Deferred Amounts From Debt Refundings](/bar/governmental-financial-statements/proprietary-funds-financial-statements#deferred-amounts-from-debt-refundings).",
       "followups": [
         "Why does GASB defer the difference instead of recognizing a gain?",
         "How does an unamortized discount change the net carrying amount?",
         "Is the deferred inflow part of net investment in capital assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00896.mcq-explain-choices": 2,
-    "MCQ-BAR-00896.mcq-concept": 2,
+    "MCQ-BAR-00896.mcq-explain-choices": 3,
+    "MCQ-BAR-00896.mcq-concept": 3,
     "MCQ-BAR-00896.mcq-remember": 1
   }
 }

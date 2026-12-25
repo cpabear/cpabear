@@ -3,16 +3,16 @@
   "hash": "ac90491ec4c1",
   "answers": [
     {
-      "id": "MCQ-FAR-00190.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00190.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $1,500. The general ledger changes only for errors in the ledger. The credit memo was never posted there, so receivables are too high by $1,500. The other two errors sit in the subledger.\n\n**$1,500.** This is the answer. The ledger still includes an amount that customers no longer owe.\n\n**$1,900.** This books the whole gap, $86,500 - $84,600, as a plug. Part of that gap comes from subledger errors.\n\n**$2,100.** This also removes the $600 duplicate invoice. The ledger recorded that invoice only once, so only the subledger needs fixing.\n\n**$2,500.** This also removes the valid $1,000 invoice. The ledger is right about it, and the subledger needs it added.",
+      "text": "The answer is $1,500. Adjust the general ledger only for errors in the ledger itself, and only the unposted credit memo is a ledger error.\n\n**$1,500.** This is the answer. The credit memo was approved and entered in the subledger, but never posted to the ledger, so the control account still includes $1,500 that customers no longer owe. The ledger falls to $86,500 - $1,500 = $85,000.\n\n**$1,900.** This books the whole difference between the two records as a plug: $86,500 - $84,600 = $1,900. Part of that difference comes from errors in the subledger, which the ledger does not share. Plugging would make the ledger wrong to match a subledger that is also wrong.\n\n**$2,100.** This also takes the duplicated invoice out of the ledger: $1,500 + $600 = $2,100. The ledger recorded that invoice once, which is correct. The second copy is in the subledger, and it is deleted there.\n\n**$2,500.** This also removes the valid invoice from the ledger to match the subledger: $1,500 + $1,000 = $2,500. The ledger is right about that invoice; the customer's subledger account is missing it and needs it added.\n\nAfter the corrections, both records agree. The ledger is $86,500 - $1,500 = $85,000, and the subledger is $84,600 + $1,000 - $600 = $85,000. The ledger entry:\n\n```journal\nDec 31, Year 2\nDr. Sales returns and allowances[cr] 1,500\nCr. Accounts receivable[a] 1,500\n```",
       "followups": [
         "Why not just plug the difference in the ledger?",
         "What if the credit memo was never approved?",
         "How is the duplicated invoice corrected?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00190.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00190.mcq-steps.v2",
+      "id": "MCQ-FAR-00190.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Credit memo.** Never posted to the ledger, so the ledger is $1,500 too high.\n2. **Other two items.** Both are subledger errors.\n3. **Check.** Ledger: $86,500 - $1,500 = $85,000. Subledger: $84,600 + $1,000 - $600 = $85,000.\n4. **Answer.** Reduce the ledger by **$1,500**.",
+      "text": "1. **Find the difference.** $86,500 - $84,600 = $1,900. This is what needs explaining, not what to book.\n2. **Classify the credit memo.** Entered in the subledger, never posted to the ledger: a ledger error. The ledger is $1,500 too high.\n3. **Classify the missing invoice.** In the ledger, not in the subledger: a subledger error. Add $1,000 to the customer's account.\n4. **Classify the duplicate.** Twice in the subledger, once in the ledger: a subledger error. Remove $600 from the customer's account.\n5. **Check that the corrections close the gap.** Ledger: $86,500 - $1,500 = $85,000. Subledger: $84,600 + $1,000 - $600 = $85,000. They agree.\n6. **Answer.** Reduce the general ledger by $1,500.\n\nOn the exam, the plug is almost always offered as a choice. Book only what is wrong in the ledger, and prove it by showing both records land on the same figure.",
       "followups": [
         "What if the invoice had been entered twice in the ledger?",
         "What entry reduces the ledger by $1,500?",
         "Which corrections need no journal entry at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00190.mcq-explain-choices": 2,
+    "MCQ-FAR-00190.mcq-explain-choices": 3,
     "MCQ-FAR-00190.mcq-concept": 1,
-    "MCQ-FAR-00190.mcq-steps": 2
+    "MCQ-FAR-00190.mcq-steps": 3
   }
 }

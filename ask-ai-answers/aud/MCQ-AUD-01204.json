@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01204.mcq-concept.v2",
+      "id": "MCQ-AUD-01204.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A GAGAS finding tells readers what went wrong, against what standard, why, and with what result. It is built from four elements, usually followed by a recommendation:\n\n| Element | Meaning | In Bear City's finding |\n|---|---|---|\n| Criteria | What should be | A department head approves every disbursement charged to the grant |\n| Condition | What is | 6 of the 40 disbursements tested were paid without approval |\n| Cause | Why it happened | No backup approver was named during the leave |\n| Effect or potential effect | The consequence | Up to $45,000 of costs that do not meet the grant's terms could be charged to it |\n\nSo the condition is the 6 unapproved disbursements. See [Additional Reporting in a GAGAS Financial Audit](/aud/attestation-and-review-engagements/governmental-auditing#additional-reporting-in-a-gagas-financial-audit).",
+      "text": "This question tests the elements of a finding under GAGAS. A finding is more useful when it tells readers not only what went wrong but against what standard, why, and with what result. GAGAS has auditors build each finding from four elements, usually followed by a recommendation:\n\n| Element | Meaning | In Bear City's finding |\n|---|---|---|\n| Criteria | What should be | A department head approves every disbursement charged to the grant |\n| Condition | What is | 6 of the 40 disbursements tested were paid without that approval |\n| Cause | Why it happened | No backup approver was named while the department head was on leave |\n| Effect or potential effect | The consequence of the gap | Up to $45,000 of costs that do not meet the grant's terms could be charged to it |\n\nThe finding is the gap between the condition and the criteria. The cause explains the gap, the effect shows why it matters, and the recommendation, here naming a backup approver, usually addresses the cause.\n\nA finding presented in a GAGAS report is laid out this way, together with the views of responsible officials on it.\n\nSo the condition is that 6 of the 40 disbursements tested were paid without approval. See [Additional Reporting in a GAGAS Financial Audit](/aud/attestation-and-review-engagements/governmental-auditing#additional-reporting-in-a-gagas-financial-audit).",
       "followups": [
         "How does the cause connect to the recommendation?",
         "Is a recommendation required for every finding?",
         "What goes in the GAGAS report besides findings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01204.mcq-explain-choices": 1,
-    "MCQ-AUD-01204.mcq-concept": 2,
+    "MCQ-AUD-01204.mcq-concept": 3,
     "MCQ-AUD-01204.mcq-remember": 1
   }
 }

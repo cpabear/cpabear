@@ -3,33 +3,33 @@
   "hash": "1a4a406f2700",
   "answers": [
     {
-      "id": "MCQ-AUD-00317.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00317.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that senior management often ignores established controls when convenient. That poor tone at the top affects many accounts and assertions.\n\n**Senior management often ignores established controls when convenient.** This is the answer. It weakens the control environment, so the risk is at the financial statement level.\n\n**The shipping clerk also prepares the sales invoices.** This is poor segregation of duties in one cycle. It raises risk for specific assertions about sales, not for the statements as a whole.\n\n**No one independent of the cashier reviews the bank reconciliation.** This weakness is tied to one account. It raises risk for assertions about cash, such as whether it exists.\n\n**Counts at one warehouse are never compared with the perpetual records.** This affects the existence of inventory at one location.",
+      "text": "The answer is that senior management often ignores established controls when convenient. That is a weak tone at the top, a pervasive weakness that can affect many accounts and assertions at once.\n\n**Senior management often ignores established controls when convenient.** This is the answer. Management's disregard for controls weakens the control environment, and a poor tone at the top undermines every other component of internal control. Because it is not tied to any one account, it raises the risk of material misstatement at the financial statement level.\n\n**The shipping clerk also prepares the sales invoices.** This is inadequate segregation of duties in the revenue cycle. It raises the risk for particular assertions about sales, such as occurrence and accuracy, not for the statements as a whole.\n\n**No one independent of the cashier reviews the bank reconciliation.** This raises the risk for particular assertions about cash, such as existence. It is an assertion-level weakness.\n\n**Counts at one warehouse are never compared with the perpetual records.** This raises the risk for the existence of inventory at that one location, again an assertion-level risk.\n\nThe pattern to notice: each wrong choice names one cycle, one account, or one location. The answer names the people who run the whole system. A weakness like that calls for responses at the financial statement level, such as more experienced staff, more unpredictability, and more evidence from outside sources.",
       "followups": [
         "How does the auditor respond to a financial statement level risk?",
         "What does the auditor weigh in assessing a control weakness?",
         "Can compensating controls offset an assertion-level weakness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00317.mcq-concept.v2",
+      "id": "MCQ-AUD-00317.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A weakness in one cycle raises risk for the accounts it touches. A weak control environment raises risk everywhere, because other controls depend on management caring.\n\n| Level | What raises the risk | Example |\n|---|---|---|\n| Financial statement level | Pervasive weaknesses, such as management override or a weak tone at the top | Senior management ignores controls when convenient |\n| Assertion level | Specific weaknesses tied to particular accounts | The shipping clerk prepares invoices, raising the risk for occurrence of sales |\n\nSenior management runs the whole system, so its disregard of controls is not confined to one cycle. See [Effect on the Risk of Material Misstatement](/aud/internal-control/limitations-of-controls-and-management-override#effect-on-the-risk-of-material-misstatement).",
+      "text": "This question tests how limitations in internal control affect the risk of material misstatement, and at which level.\n\nThe idea: some weaknesses are local, and some spread everywhere. A missing control in one cycle raises the risk for the accounts that cycle touches. A weak control environment raises the risk across the board, because every other control depends on management caring whether controls work.\n\n| Level | What raises the risk | Example |\n|---|---|---|\n| Financial statement level | Pervasive weaknesses, such as management override or a weak tone at the top | Senior management ignores controls when convenient |\n| Assertion level | Specific weaknesses tied to particular accounts | The shipping clerk prepares invoices, raising the risk for occurrence of sales |\n\nThe chapter says that when the control environment itself is weak, for example when management shows disregard for controls or for ethics, the auditor treats it as a pervasive risk, because a poor tone at the top undermines every other component.\n\nAt Kodiak, three of the weaknesses are specific. Shipping combined with billing affects sales, an unreviewed reconciliation affects cash, and a warehouse never reconciled to the perpetual records affects inventory at one location. Senior management's habit of ignoring controls when convenient can reach any account, through any entry, so it is the one that raises the risk at the financial statement level. See [Effect on the Risk of Material Misstatement](/aud/internal-control/limitations-of-controls-and-management-override#effect-on-the-risk-of-material-misstatement).",
       "followups": [
         "Why does a poor tone at the top affect every component?",
         "Is management override always a financial statement level risk?",
         "How does a weakness create an opportunity for fraud?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00317.mcq-explain-choices": 2,
-    "MCQ-AUD-00317.mcq-concept": 2,
+    "MCQ-AUD-00317.mcq-explain-choices": 3,
+    "MCQ-AUD-00317.mcq-concept": 3,
     "MCQ-AUD-00317.mcq-remember": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "da728b7410e4",
   "answers": [
     {
-      "id": "MCQ-TCP-01166.mcq-explain-choices.v4",
+      "id": "MCQ-TCP-01166.mcq-explain-choices.v5",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $60,000. A net short-term capital loss reduces the most heavily taxed gains first: 28% gain (collectibles), then unrecaptured §1250 gain, then 0%, 15%, or 20% gain.\n\n**$45,000.** This takes the whole $35,000 loss from the 25% layer: $80,000 - $35,000. The gold coins are collectibles, so their $15,000 of 28% gain absorbs the loss first.\n\n**$60,000.** This is the answer. The loss wipes out the $15,000 of 28% gain. The other $35,000 - $15,000 = $20,000 reduces the $80,000 of unrecaptured §1250 gain to $60,000.\n\n**$80,000.** This leaves the 25% layer untouched. The remaining loss hits it before any 0%, 15%, or 20% gain.\n\n**$100,000.** This is Morgan's whole net capital gain, $120,000 + $15,000 - $35,000. It includes $40,000 of warehouse gain taxed at 0%, 15%, or 20%.",
+      "text": "The answer is $60,000. A net short-term capital loss reduces the gains taxed at the highest rates first: it comes out of 28% gain (collectibles) first, then unrecaptured §1250 gain, and only then the gain taxed at 0%, 15%, or 20%.\n\n**$45,000.** This takes the whole $35,000 short-term loss out of the 25% layer: $80,000 - $35,000. It skips the 28% layer. The gold coins are collectibles, and their $15,000 gain is taxed at up to 28%, so the loss wipes that out first. Only $20,000 of loss is left for the 25% layer.\n\n**$60,000.** This is the answer. The $35,000 loss absorbs the $15,000 of 28% gain, and the remaining $20,000 reduces the $80,000 of unrecaptured §1250 gain to $60,000.\n\n**$80,000.** This leaves the 25% layer untouched, as if the loss left after the coins came out of the gain taxed at 0%, 15%, or 20%. The ordering runs the other way: the loss goes against the highest-rate gains, which favors Morgan, since each dollar of loss then removes a dollar taxed at 25% rather than at 15% or 20%.\n\n**$100,000.** This is Morgan's whole net capital gain: $120,000 + $15,000 - $35,000. Only the part of the warehouse gain that reflects depreciation, after the loss, is in the 25% layer. The other $40,000 of warehouse gain is taxed at 0%, 15%, or 20%.\n\n| Layer | Before the loss | Loss applied | After the loss |\n|---|---|---|---|\n| 28% gain (gold coins) | $15,000 | -$15,000 | $0 |\n| Unrecaptured §1250 gain (25%) | $80,000 | -$20,000 | $60,000 |\n| Gain at 0%, 15%, or 20% | $40,000 | $0 | $40,000 |\n| **Net capital gain** | **$135,000** | **-$35,000** | **$100,000** |",
       "followups": [
         "What if Morgan had no gain on the gold coins?",
         "Does a capital loss carryover follow the same order?",
         "How would §1231 lookback recapture change the 25% amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01166.mcq-concept.v4",
+      "id": "MCQ-TCP-01166.mcq-concept.v5",
       "preset": "mcq-concept",
-      "text": "An individual's long-term gain is taxed in layers: collectibles at up to 28%, unrecaptured §1250 gain (the depreciation-related part of building gain) at up to 25%, and the rest at 0%, 15%, or 20%.\n\nA net short-term capital loss, or a capital loss carryover, comes out of 28% gain first, then unrecaptured §1250 gain, and only then the rest. This favors the taxpayer.\n\nSo Morgan's $35,000 loss removes the coins' $15,000 gain and then $20,000 of the 25% layer. See [Capital Losses and the 25% Layer](/tcp/property-transactions/gains-and-losses-on-asset-disposition#capital-losses-and-the-25-layer).",
+      "text": "The question tests how a capital loss interacts with the rate layers of long-term gain. An individual's net capital gain is not taxed at one rate. Collectibles gain is taxed at up to 28%, unrecaptured §1250 gain (the part of a building's §1231 gain that reflects depreciation) at up to 25%, and the rest at 0%, 15%, or 20%. When the taxpayer also has a capital loss, the question is which layer it shrinks.\n\nThe rule: after long-term and short-term results are netted, a net short-term capital loss, or a capital loss carryover, reduces the gains taxed at the highest rates first. It comes out of 28% gain first, then unrecaptured §1250 gain, and only then gain taxed at 0%, 15%, or 20%. The order favors the taxpayer, because each dollar of loss removes a dollar of the most heavily taxed gain.\n\nApplied to Morgan: the warehouse's $120,000 §1231 gain becomes long-term capital gain, with $80,000 in the 25% layer and $40,000 in the regular layer. The gold coins add $15,000 of 28% gain. The $35,000 short-term loss on stock removes the $15,000 of 28% gain, then $20,000 of the 25% layer. Morgan is left with $60,000 taxed at up to 25% and $40,000 at 0%, 15%, or 20%, a $100,000 net capital gain.\n\nSee [Capital Losses and the 25% Layer](/tcp/property-transactions/gains-and-losses-on-asset-disposition#capital-losses-and-the-25-layer).",
       "followups": [
         "Why are gold coins taxed at a 28% maximum rate?",
         "What makes part of a building's gain unrecaptured §1250 gain?",
         "What if the stock loss exceeded all of Morgan's gains?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01166.mcq-steps.v4",
+      "id": "MCQ-TCP-01166.mcq-steps.v5",
       "preset": "mcq-steps",
-      "text": "1. **Characterize the warehouse gain.** The $120,000 is long-term capital gain: $80,000 at 25% and $120,000 - $80,000 = $40,000 at 0%, 15%, or 20%.\n2. **Add the collectibles.** $15,000 of 28% gain.\n3. **Apply the $35,000 short-term loss to the 28% layer.** It drops to $0, leaving $35,000 - $15,000 = $20,000 of loss.\n4. **Apply the rest to the 25% layer.** $80,000 - $20,000 = **$60,000**.\n\nRun the loss down the layers from the highest rate.",
+      "text": "1. **Characterize the warehouse gain.** With no other §1231 items and no lookback, the $120,000 §1231 gain is long-term capital gain: $80,000 of unrecaptured §1250 gain (25%) and $120,000 - $80,000 = $40,000 at 0%, 15%, or 20%.\n2. **Add the collectibles.** The gold coins, held 3 years, give $15,000 of 28% gain.\n3. **Net the short-term loss.** Net capital gain = $120,000 + $15,000 - $35,000 = $100,000.\n4. **Apply the loss to the 28% layer first.** $35,000 - $15,000 = $20,000 of loss left, and the 28% gain drops to $0.\n5. **Apply the rest to the 25% layer.** $80,000 - $20,000 = $60,000.\n6. **Check.** $0 + $60,000 + $40,000 = $100,000, the net capital gain.\n\nThe answer is $60,000. On the exam, list the layers from the highest rate down and run the loss through them in that order.",
       "followups": [
         "What if the stock loss were only $10,000?",
         "Would a capital loss carryover be applied the same way?",
         "Which rates apply to the $40,000 layer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-01166.mcq-explain-choices": 4,
-    "MCQ-TCP-01166.mcq-concept": 4,
-    "MCQ-TCP-01166.mcq-steps": 4
+    "MCQ-TCP-01166.mcq-explain-choices": 5,
+    "MCQ-TCP-01166.mcq-concept": 5,
+    "MCQ-TCP-01166.mcq-steps": 5
   }
 }

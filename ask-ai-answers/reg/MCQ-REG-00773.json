@@ -3,33 +3,33 @@
   "hash": "6b476a244192",
   "answers": [
     {
-      "id": "MCQ-REG-00773.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00773.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is selling 5% of its stock to a nonresident alien. A nonresident alien is not an eligible shareholder, so the election ends the day of the sale.\n\n**Selling 5% of its stock to a nonresident alien.** This is the answer. Even one share in such hands ends the election.\n\n**Issuing nonvoting common stock to a key employee.** Shares differing only in voting rights count as one class.\n\n**Earning passive income of 40% of gross receipts for 3 years.** That test ends an election only for a corporation with C corporation earnings and profits. Bear has none.\n\n**Admitting a §501(c)(3) public charity as a shareholder.** It is an eligible shareholder, and 41 is far below 100.",
+      "text": "The answer is selling 5% of its stock to a nonresident alien. A nonresident alien is not an eligible shareholder, so the sale breaks the eligibility rules and ends the election on the day it happens.\n\n**Selling 5% of its stock to a nonresident alien.** This is the answer. Only U.S. citizen or resident individuals, estates, certain trusts, and certain exempt organizations may own S stock. The size of the stake does not matter: one share in the hands of a nonresident alien ends the election. The S year ends the day before the sale, and Bear's C corporation year begins on the date of the sale.\n\n**Issuing nonvoting common stock to a key employee.** This confuses voting rights with a second class of stock. An S corporation may have only one class of stock, but shares that differ only in voting rights count as one class, because their rights to distributions and liquidation proceeds are identical.\n\n**Earning passive income of 40% of gross receipts for 3 years.** This applies the excess passive investment income test, which can end an election only for a corporation with accumulated E&P from C corporation years. Bear has been an S corporation since it was formed, so it has no C corporation E&P, and its passive income cannot cost it the election.\n\n**Admitting a §501(c)(3) public charity as a shareholder.** A §501(c)(3) organization is on the list of eligible shareholders. Adding it takes Bear from 40 shareholders to 41, far below the 100-shareholder limit.\n\nThe fact that all 40 shareholders are U.S. citizens sets the baseline: before any of these events, Bear meets every requirement.",
       "followups": [
         "What if the buyer were a resident alien instead?",
         "Can a partnership own stock in an S corporation?",
         "What happens to Bear's income for the year of the sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00773.mcq-concept.v3",
+      "id": "MCQ-REG-00773.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "An S corporation must meet the eligibility rules every day, not only when it elects:\n\n| Requirement | What it means |\n|---|---|\n| Domestic corporation | Organized under U.S. federal or state law |\n| Eligible shareholders only | U.S. citizen or resident individuals, estates, certain trusts, and certain exempt organizations (§501(c)(3) charities and qualified retirement plan trusts); no partnerships, corporations, or nonresident aliens |\n| No more than 100 shareholders | A family counts as one |\n| One class of stock | Identical rights to distributions and liquidation proceeds; voting differences are allowed |\n\nFailing any one ends the election on the date of the event. Only the nonresident alien sale fails a rule here. The passive income test reaches only former C corporations with earnings and profits. See [Eligibility requirements](/reg/taxation-of-entities/s-corporation#eligibility-requirements).",
+      "text": "This question tests the eligibility rules, which an S corporation must meet not only when it elects but every day afterward. Pass-through treatment is a privilege for closely held domestic businesses, so the Code limits who can own the stock and how the stock can be structured.\n\nA corporation must meet all of these:\n\n| Requirement | What it means |\n|---|---|\n| Domestic corporation | Organized under U.S. federal or state law |\n| Eligible shareholders only | U.S. citizen or resident individuals, estates, certain trusts, and certain exempt organizations (§501(c)(3) charities and qualified retirement plan trusts); no partnerships, corporations, or nonresident aliens |\n| No more than 100 shareholders | A family counts as one |\n| One class of stock | Identical rights to distributions and liquidation proceeds; voting differences are allowed |\n\nWhen a corporation fails any requirement, the election ends on the date of the disqualifying event.\n\nApply the table to Bear. Selling stock to a nonresident alien fails the eligible-shareholder rule, so the election ends on the date of the sale. Nonvoting common stock passes the one-class rule, a §501(c)(3) charity is an eligible shareholder, and the passive income test reaches only former C corporations with accumulated E&P, which Bear is not. That is why the sale to a nonresident alien is the only event that terminates the election. See [Eligibility requirements](/reg/taxation-of-entities/s-corporation#eligibility-requirements).",
       "followups": [
         "Which trusts are allowed to own S corporation stock?",
         "When does a shareholder loan create a second class of stock?",
         "Can Bear re-elect S status right after the termination?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00773.mcq-explain-choices": 3,
-    "MCQ-REG-00773.mcq-concept": 3,
+    "MCQ-REG-00773.mcq-explain-choices": 4,
+    "MCQ-REG-00773.mcq-concept": 4,
     "MCQ-REG-00773.mcq-remember": 1
   }
 }

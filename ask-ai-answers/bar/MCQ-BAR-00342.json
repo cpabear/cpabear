@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00342.mcq-concept.v2",
+      "id": "MCQ-BAR-00342.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **put option** on euros gives the right, not the duty, to sell them at a set rate. Grizzly uses it only if that rate beats the market rate. So it sets a floor on the proceeds and keeps the gain if the euro rises. The premium is a cost either way.\n\nA **forward contract** locks in a rate, with no premium and no upside.\n\nAt $1.02, Grizzly exercises. The forward would have paid more this time, but the option wins if the euro rises enough. See [Currency Risk](/bar/business-analysis-prospective/risk-management#currency-risk).",
+      "text": "This question tests how a currency option hedges an expected foreign-currency receipt, and how it differs from a forward contract.\n\nGrizzly will receive €2,000,000 and fears the euro will weaken, so that the euros buy fewer dollars. An **option to sell** euros at $1.08 gives Grizzly the right, but not the obligation, to sell at that rate. It sets a floor under the proceeds, and Grizzly keeps the upside if the euro strengthens. The premium is the price of that flexibility. A **forward contract** locks in a rate, with no premium and no upside.\n\nThe rule: the holder exercises when the option's rate beats the market rate and lets it lapse otherwise; either way, the premium is a cost.\n\n| Spot when paid | Option to sell at $1.08 | Forward at $1.09 |\n|---|---:|---:|\n| $1.02 (exercise) | $2,160,000 - $40,000 = $2,120,000 | $2,180,000 |\n| $1.15 (let it lapse) | $2,300,000 - $40,000 = $2,260,000 | $2,180,000 |\n\nAt the actual spot rate of $1.02, the market is worse than $1.08, so Grizzly exercises and nets $2,120,000. The forward would have done better in this outcome, but the option would have won if the euro had risen. See [Currency Risk](/bar/business-analysis-prospective/risk-management#currency-risk).",
       "followups": [
         "Why would Grizzly choose an option over the forward?",
         "How does an option to buy euros work?",
         "Is the premium refunded if the option lapses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00342.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00342.mcq-explain-choices": 1,
-    "MCQ-BAR-00342.mcq-concept": 2,
+    "MCQ-BAR-00342.mcq-concept": 3,
     "MCQ-BAR-00342.mcq-steps": 1
   }
 }

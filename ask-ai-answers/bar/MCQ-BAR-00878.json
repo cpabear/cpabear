@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00878.mcq-concept.v2",
+      "id": "MCQ-BAR-00878.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The funds record flows of current financial resources. The government-wide statements use full accrual. Each reconciling item is something one side recorded this year and the other did not.\n\n- **Unavailable revenue:** an increase is added, because full accrual already counts it. A decrease, as here, is subtracted, because full accrual counted it in an earlier year.\n- **Pension expense above contributions:** subtracted, because the funds record only contributions.\n- **Internal service fund that mainly serves governmental departments:** its change in net position is included.\n- **Transfers between governmental funds:** no adjustment, because they offset.\n\nSee [Net Change in Fund Balances to Change in Net Position](/bar/governmental-financial-statements/governmental-funds-financial-statements#net-change-in-fund-balances-to-change-in-net-position).",
+      "text": "This question tests the reconciliation of the net change in fund balances to the change in net position of governmental activities.\n\nThe idea: the funds record flows of current financial resources; the government-wide statements record all economic flows on full accrual. Each reconciling item is a flow one side recognized and the other did not, at least not this year.\n\n| Item | Why it differs | Effect |\n|---|---|--:|\n| Net change in fund balances | Starting point | $1,000,000 |\n| Decrease in unavailable revenue | Funds recognized revenue this year that full accrual recognized in an earlier year | (100,000) |\n| Pension expense above contributions | Funds record only contributions; full accrual expenses the rest too | (250,000) |\n| Internal service fund increase | Part of governmental activities but not of the governmental funds | 80,000 |\n| Transfer between two governmental funds | Offsets within governmental activities | 0 |\n| Change in net position | | $730,000 |\n\nUnavailable revenue is the item to slow down on. When it **increases**, the funds have deferred revenue that full accrual already counts this year, so the increase is added. When it **decreases**, as here, the funds are catching up on revenue full accrual counted before, so the decrease is subtracted. See [Net Change in Fund Balances to Change in Net Position](/bar/governmental-financial-statements/governmental-funds-financial-statements#net-change-in-fund-balances-to-change-in-net-position).",
       "followups": [
         "How would capital asset purchases be reconciled?",
         "Why is depreciation a reconciling item?",
         "What if contributions had exceeded pension expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00878.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00878.mcq-explain-choices": 1,
-    "MCQ-BAR-00878.mcq-concept": 2,
+    "MCQ-BAR-00878.mcq-concept": 3,
     "MCQ-BAR-00878.mcq-steps": 1
   }
 }

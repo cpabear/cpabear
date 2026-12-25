@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00215.mcq-concept.v2",
+      "id": "MCQ-BAR-00215.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A control usually makes a loss less likely, not impossible. Its benefit is the reduction in expected loss, which is the loss times its probability. It is worth adding when that reduction exceeds its cost.\n\n| | Probability | Loss | Expected loss |\n|---|---:|---:|---:|\n| Without the control | 20% | $400,000 | $80,000 |\n| With the control | 5% | $400,000 | $20,000 |\n| Expected loss prevented | | | $60,000 |\n\nHere $60,000 exceeds the $45,000 cost. The result is only as good as the probability and loss estimates. The $30,000,000 of payments plays no part.\n\nSee [Reading the Result](/bar/business-analysis-prospective/planning-techniques#reading-the-result).",
+      "text": "This question tests cost-benefit analysis applied to an internal control, using expected values.\n\nThe idea: a control does not make a loss impossible; it makes it less likely. So its benefit is the reduction in expected loss, the loss weighted by its probability, and the control is worth adding when that reduction exceeds what it costs.\n\nThe rule, as the chapter states it: a new internal control is worth adding when the expected losses it prevents exceed its cost.\n\n| | Probability | Loss | Expected loss |\n|---|---:|---:|---:|\n| Without the control | 20% | $400,000 | $80,000 |\n| With the control | 5% | $400,000 | $20,000 |\n| Expected loss prevented | | | $60,000 |\n\nAgainst the $45,000 annual cost, the net benefit is $60,000 - $45,000 = $15,000 a year, so the control is worth adding. Another way to see it: the control cuts the chance of the loss by 15 percentage points, and 15% × $400,000 = $60,000.\n\nAs with any cost-benefit result, the answer holds only if the estimates hold. If the chance without the control were 15% rather than 20%, the control would prevent only 10% × $400,000 = $40,000 and cost more than it saves. See [Reading the Result](/bar/business-analysis-prospective/planning-techniques#reading-the-result).",
       "followups": [
         "What probability would make the control break even?",
         "Does the volume of vendor payments ever matter?",
         "How do nonfinancial factors affect a control decision?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00215.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00215.mcq-explain-choices": 1,
-    "MCQ-BAR-00215.mcq-concept": 2,
+    "MCQ-BAR-00215.mcq-concept": 3,
     "MCQ-BAR-00215.mcq-steps": 1
   }
 }

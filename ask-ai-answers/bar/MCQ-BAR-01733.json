@@ -3,32 +3,32 @@
   "hash": "e69bd3aa524d",
   "answers": [
     {
-      "id": "MCQ-BAR-01733.mcq-explain-choices.v3",
+      "id": "MCQ-BAR-01733.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is after the notes to the basic statements, and not covered by the opinion. GASB 103 makes the budgetary comparison RSI only.\n\n**With the fund statements, before the notes; yes.** This is the old option of presenting it as a basic statement, which GASB 103 removed.\n\n**With the fund statements, before the notes; no.** The opinion part is right, but RSI follows the notes.\n\n**After the notes to the basic statements; yes.** The location is right, but the opinion does not cover RSI.\n\n**After the notes to the basic statements; no.** This is the answer. The auditor applies only limited procedures to it.",
+      "text": "The answer is after the notes to the basic statements, and not covered by the opinion. Under GASB 103 the budgetary comparison is presented only as required supplementary information, which follows the notes and is not part of the basic financial statements the auditor's opinion covers.\n\n**With the fund statements, before the notes; yes.** This describes the older GASB 34 option of presenting the comparison as a basic financial statement. As a basic statement, it would have been covered by the opinion. GASB 103 removed that option, so neither part holds.\n\n**With the fund statements, before the notes; no.** The second part is right: the opinion does not cover the schedule. But the location is the old basic-statement position. Under GASB 103 the schedule is RSI, which comes after the notes to the basic statements.\n\n**After the notes to the basic statements; yes.** The location is right, but RSI is not part of the basic financial statements, so the opinion on those statements does not reach it. The auditor applies limited procedures to RSI instead.\n\n**After the notes to the basic statements; no.** This is the answer. The schedule is RSI, presented after the notes, and the auditor applies limited procedures to it rather than covering it in the opinion.\n\n| | GASB 34 (older rules) | GASB 103 (current rules) |\n|---|---|---|\n| Location | Basic statement or RSI, at the government's choice | RSI only |\n| Variance columns | Optional | Both required |\n| Covered by the opinion | Only as a basic statement | No; the auditor applies limited procedures |",
       "followups": [
         "Where are significant variances in the schedule explained?",
         "What columns must the schedule show under GASB 103?",
         "Which funds must present the schedule as RSI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01733.mcq-concept.v3",
+      "id": "MCQ-BAR-01733.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Under GASB 103, budgetary comparison schedules are presented only as required supplementary information (RSI). GASB 34 had let governments present them as a basic statement instead, and variance columns were optional. Both choices are gone.\n\nAs RSI, the schedule follows the notes and is not covered by the auditor's opinion on the basic financial statements. The auditor applies limited procedures to it. Significant variances in both variance columns are explained in the notes to RSI. See [Presentation Under GASB 103](/bar/governmental-financial-statements/budgetary-comparison-reporting#presentation-under-gasb-103).",
+      "text": "The question tests where the budgetary comparison sits in the annual report and what that placement means for the audit.\n\nThe idea: GASB 103 treats the budgetary comparison as required supporting information rather than one of the core statements. A government must present it, but as required supplementary information (RSI), not as part of the basic financial statements.\n\nThe rule: under GASB Statement No. 103, budgetary comparison schedules are presented only as RSI. The older GASB 34 rules let a government choose between a basic statement and RSI, and made the variance columns optional; GASB 103 removed both choices. Because the schedule is RSI, it sits after the notes to the basic financial statements and is not covered by the auditor's opinion on those statements. The auditor applies limited procedures to it instead. Significant variances in both variance columns are explained in the notes to RSI.\n\nApplied to Bear City: its general fund has a legally adopted annual budget, so the schedule is required. It goes after the notes to the basic statements, and the auditor's opinion on the basic financial statements does not cover it. The schedule's columns (original budget, final budget, actual amounts on the budgetary basis, and the two variance columns) are what GASB 103 requires, but they do not change where the schedule goes or how the auditor treats it.\n\nThe chapter's [Presentation Under GASB 103](/bar/governmental-financial-statements/budgetary-comparison-reporting#presentation-under-gasb-103) section lists each column and what it shows.",
       "followups": [
         "How is the original budget different from the final budget?",
         "Why does the actual column use the budgetary basis?",
         "Is a voluntary schedule for a nonmajor fund RSI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01733.mcq-explain-choices": 3,
-    "MCQ-BAR-01733.mcq-concept": 3
+    "MCQ-BAR-01733.mcq-explain-choices": 4,
+    "MCQ-BAR-01733.mcq-concept": 4
   }
 }

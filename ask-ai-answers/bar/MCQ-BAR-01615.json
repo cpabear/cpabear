@@ -3,28 +3,28 @@
   "hash": "85b6e5e6687a",
   "answers": [
     {
-      "id": "MCQ-BAR-01615.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01615.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $10,000. Operating lease income is spread evenly. Cash received ahead of that income is unearned, so it is a liability.\n\n**$0.** This treats each payment as income when it arrives. Income is straight-line: $180,000 of total payments over four years is $45,000 a year.\n\n**$10,000.** This is the answer. Polar received $100,000 through Year 2 and earned $90,000.\n\n**$15,000.** This is the balance after Year 1: $60,000 received less $45,000 earned. Year 2 reduces it.\n\n**$20,000.** This holds the signing payment like a refundable deposit. It is rent, earned over the lease term.",
+      "text": "The answer is $10,000. In an operating lease, the lessor recognizes lease income straight-line over the lease term, so a payment made in advance is earned over the term, and the excess of cash received over income recognized is a liability.\n\n**$0.** This treats each payment as income when received, so nothing is unearned. Lease income is straight-line, $180,000 ÷ 4 = $45,000 a year, so the $20,000 paid at signing is earned over the four years, not on January 1, Year 1.\n\n**$10,000.** This is the answer. Through Year 2, Polar has received $20,000 + $40,000 + $40,000 = $100,000 and recognized 2 × $45,000 = $90,000. The $10,000 difference is still unearned.\n\n**$15,000.** This is the balance at the end of Year 1: $60,000 received less $45,000 earned. In Year 2, Polar earns $45,000 but receives only $40,000, so the liability falls by $5,000, to $10,000.\n\n**$20,000.** This holds the whole signing payment as a liability until the lease ends, as if it were a refundable security deposit. It is a lease payment, so it goes into the straight-line total and is earned $5,000 a year.\n\n| Year | Cash received | Lease income | Liability at year-end |\n|---|---:|---:|---:|\n| 1 | $60,000 | $45,000 | $15,000 |\n| 2 | $40,000 | $45,000 | $10,000 |\n| 3 | $40,000 | $45,000 | $5,000 |\n| 4 | $40,000 | $45,000 | $0 |",
       "followups": [
         "How would rising payments create a receivable instead?",
         "How would Polar treat a $6,000 leasing commission?",
         "What if collection of the payments were not probable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01615.mcq-concept.v2",
+      "id": "MCQ-BAR-01615.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In an operating lease, the lessor keeps the asset, depreciates it, and earns rent evenly as time passes, whatever the payment schedule.\n\nCash received ahead of straight-line income is a **liability**. Cash behind it is a **receivable**.\n\nSloth's signing payment puts Polar ahead. Each later $40,000 payment is less than the $45,000 earned, so the liability shrinks to zero by the end.\n\nSee [Operating Leases](/bar/technical-accounting-combinations-and-reporting/leases#operating-leases).",
+      "text": "The question tests how a lessor recognizes income in an operating lease when the payments are uneven.\n\nThe idea: in an operating lease, the lessor still owns the asset and is renting it out. It earns the rent evenly as time passes, whatever the payment schedule. When the lessee pays ahead, the lessor still owes the use of the warehouse for that cash, so the excess is a liability until it is earned.\n\nThe rule: in an operating lease, the lessor keeps the asset on its balance sheet, keeps depreciating it, and recognizes lease income on a straight-line basis over the lease term, even if the payments are uneven. Initial direct costs are deferred and expensed over the term. If collection is not probable, lease income to date is limited to the lesser of the straight-line amount and the payments collected.\n\nApplied to Polar: the payments total $20,000 + 4 × $40,000 = $180,000, so lease income is $45,000 a year. Through Year 2, Polar has collected $100,000 and earned $90,000, so it reports a $10,000 liability. The liability shrinks by $5,000 a year as each $40,000 payment falls short of the $45,000 earned, and it reaches zero at the end of the lease. The $25,000 of depreciation is a separate expense on the warehouse Polar still owns.\n\nSee [Operating Leases](/bar/technical-accounting-combinations-and-reporting/leases#operating-leases).",
       "followups": [
         "What is Polar's net Year 1 income from the warehouse?",
         "How would a rent-free first year change the pattern?",
         "When is lease income limited to the payments collected?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01615.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01615.mcq-explain-choices": 2,
-    "MCQ-BAR-01615.mcq-concept": 2,
+    "MCQ-BAR-01615.mcq-explain-choices": 3,
+    "MCQ-BAR-01615.mcq-concept": 3,
     "MCQ-BAR-01615.mcq-steps": 1
   }
 }

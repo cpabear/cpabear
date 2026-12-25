@@ -3,32 +3,32 @@
   "hash": "4b8521e2046d",
   "answers": [
     {
-      "id": "MCQ-AUD-01727.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01727.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is disclaimer; unmodified. Each period gets its own opinion, and the evidence problem affects only Year 2.\n\n**Qualified; unmodified.** A qualified opinion is for possible effects that are material but not pervasive. Uncounted inventory and unverifiable receivables reach most of the Year 2 statements.\n\n**Adverse; unmodified.** Adverse requires a known misstatement. The firm cannot verify the balances, so it does not know whether they are misstated.\n\n**Disclaimer; disclaimer.** Year 1 has sufficient appropriate evidence, including the count.\n\n**Disclaimer; unmodified.** This is the answer. Year 1's ending inventory was audited, and the new receivables system arrived in September, Year 2, so every problem falls in Year 2.",
+      "text": "The answer is disclaimer; unmodified. A report on comparative statements expresses an opinion on each period, and here the evidence problem affects only Year 2.\n\n**Qualified; unmodified.** The Year 1 half is right, but a qualified opinion fits possible effects that are material but not pervasive. The missing count and the unverifiable receivables reach most of the Year 2 balance sheet and, through cost of sales and revenue, most of the Year 2 income statement. That is pervasive.\n\n**Adverse; unmodified.** An adverse opinion requires a known misstatement. The firm does not know whether the Year 2 inventories and receivables, as reported, are misstated; it cannot verify them. Missing evidence leads to a qualified opinion or a disclaimer, never an adverse opinion.\n\n**Disclaimer; disclaimer.** The Year 2 half is right, but the Year 1 statements are supported by sufficient appropriate evidence, including the Year 1 count. The standards let the auditor disclaim on one period while expressing a different opinion on another, so there is no reason to disclaim on Year 1.\n\n**Disclaimer; unmodified.** This is the answer. The Year 1 ending inventory was counted and audited, so it is a sound opening balance for Year 2, and the receivables system was installed in September, Year 2. Every problem falls in Year 2. The firm disclaims an opinion on the Year 2 statements and expresses an unmodified opinion on the Year 1 statements.\n\nIn the chapter's sample, no counts were taken at either year-end, which is why that report disclaims on both years.",
       "followups": [
         "What if the Year 1 count had also been skipped?",
         "Does a disclaimer state that the evidence was sufficient?",
         "Could one statement get a disclaimer and another an opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01727.mcq-concept.v2",
+      "id": "MCQ-AUD-01727.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A disclaimer is for an evidence problem with possible effects that are material and pervasive. In comparative statements, each period is judged on its own evidence and misstatements, so the auditor may disclaim on one and not another.\n\nHere Year 1 was counted and audited, so its statements, and Year 2's opening inventory, are supported. The missing Year 2 count and new receivables system affect Year 2 alone. See [Disclaimer of Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#disclaimer-of-opinion) and [Different Opinions for Different Years](/aud/completing-the-audit-and-reporting/sample-audit-reports#different-opinions-for-different-years).",
+      "text": "The question combines two rules from the chapter: when the auditor disclaims, and how comparative statements can receive different opinions.\n\nThe first rule: a disclaimer is for an evidence problem whose possible effects are material and pervasive. The auditor states that it was engaged to audit the statements and does not express an opinion, because it has no basis for one. The chapter's sample disclaims because Bear took no counts at either year-end and the firm could not verify $7,400,000 of receivables, so the possible effects reach most of the balance sheet and income statement.\n\nThe second rule: a report on comparative statements expresses an opinion on each period presented. Both AICPA and PCAOB standards let the auditor disclaim an opinion, or modify it in another way, for one or more periods while expressing a different opinion on the rest. Each period is judged on its own evidence and its own misstatements.\n\nApplied to this variation: the Year 1 count was taken and the firm obtained sufficient appropriate evidence about all of Year 1, so the Year 1 statements, and the opening inventory for Year 2, are supported. The missing Year 2 count and the receivables system installed in September, Year 2, leave pervasive possible effects on Year 2 alone. So the firm disclaims on Year 2 and expresses an unmodified opinion on Year 1.\n\nSee [Disclaimer of Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#disclaimer-of-opinion) and [Different Opinions for Different Years](/aud/completing-the-audit-and-reporting/sample-audit-reports#different-opinions-for-different-years).",
       "followups": [
         "How does a disclaimer's first sentence differ from an opinion's?",
         "What would the Year 2 disclaimer omit from its responsibilities section?",
         "When would a scope limitation lead only to a qualified opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01727.mcq-explain-choices": 2,
-    "MCQ-AUD-01727.mcq-concept": 2
+    "MCQ-AUD-01727.mcq-explain-choices": 3,
+    "MCQ-AUD-01727.mcq-concept": 3
   }
 }

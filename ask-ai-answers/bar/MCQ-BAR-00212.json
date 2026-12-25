@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00212.mcq-concept.v2",
+      "id": "MCQ-BAR-00212.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Cash flows and the discount rate must be on the same basis. Discount nominal cash flows (actual future dollars) at the nominal rate, and real cash flows (today's prices) at the real rate.\n\nThe two rates are linked: (1 + nominal rate) = (1 + real rate) × (1 + inflation rate).\n\nKodiak's rate is nominal but its $50,000 is at today's prices. So inflate each year's saving once for every year that passes, then discount. The $85,000 cost does not affect the present value of the savings.\n\nSee [Inflation: Keep the Cash Flows and the Rate Consistent](/bar/business-analysis-prospective/planning-techniques#inflation-keep-the-cash-flows-and-the-rate-consistent).",
+      "text": "This question tests the consistency rule for inflation in a cost-benefit analysis.\n\nThe idea: a required return like Kodiak's 10% is almost always nominal, meaning it already includes compensation for the inflation investors expect. Cash flows can be stated two ways as well: nominal, the dollars Kodiak will actually receive after prices rise, or real, at today's prices. Mixing the two misstates the answer. Discounting savings at today's prices with a nominal rate charges the project for inflation in the rate but never credits it in the cash flows, so it understates the present value.\n\nThe rule: discount nominal cash flows at the nominal rate, or real cash flows at the real rate, where (1 + nominal rate) = (1 + real rate) × (1 + inflation rate).\n\n| Year | Saving at today's prices | Nominal saving | Factor at 10% | Present value |\n|---:|---:|---:|---:|---:|\n| 1 | $50,000 | $52,500 | 0.909091 | $47,727 |\n| 2 | $50,000 | $55,125 | 0.826446 | $45,558 |\n| Total | | | | $93,285 |\n\nEach year's saving is inflated once for every year that passes, then discounted at the nominal rate. Discounting the uninflated $50,000 a year at 10% would give only $86,777, and an NPV of $1,777 instead of $8,285. See [Inflation: Keep the Cash Flows and the Rate Consistent](/bar/business-analysis-prospective/planning-techniques#inflation-keep-the-cash-flows-and-the-rate-consistent).",
       "followups": [
         "How do I find the real rate from the nominal rate?",
         "Why does mixing real and nominal understate the NPV?",
         "Which cash flows should not be inflated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00212.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00212.mcq-explain-choices": 1,
-    "MCQ-BAR-00212.mcq-concept": 2,
+    "MCQ-BAR-00212.mcq-concept": 3,
     "MCQ-BAR-00212.mcq-steps": 1
   }
 }

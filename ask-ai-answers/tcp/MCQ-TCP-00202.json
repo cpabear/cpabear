@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00202.mcq-concept.v2",
+      "id": "MCQ-TCP-00202.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Disability benefits follow the premiums. Money that was never taxed going in produces taxable benefits coming out.\n\n| Who paid the premiums | Benefits |\n|---|---|\n| The insured, with after-tax dollars | Tax-free |\n| The employer, excluded from the employee's income | Taxable |\n| The employee, through a cafeteria plan with pretax salary | Taxable (treated as paid by the employer) |\n| Both | Split in proportion to the premiums each paid |\n\nMorgan's cafeteria plan salary was never taxed, so all the premiums count as Panda's. Had Morgan paid 25% with after-tax dollars, $30,000 × 25% = $7,500 would be tax-free. That is the planning choice: give up a small tax break now for tax-free benefits later. See [Disability Insurance](/tcp/personal-financial-planning/#disability-insurance).",
+      "text": "This question tests how disability income benefits are taxed, which depends on who paid the premiums and how.\n\nIn plain English, the tax law gives one break, not two. If the premiums were paid with money that was never taxed, the benefits are taxed when they arrive. If the premiums were paid with after-tax dollars, the benefits come tax-free. A cafeteria plan's pretax salary is money that was never taxed, so premiums paid that way are treated like the employer's.\n\nThe rules from the chapter:\n\n| Who paid the premiums | Benefits |\n|---|---|\n| The insured, with after-tax dollars | Tax-free |\n| The employer, excluded from the employee's income | Taxable |\n| The employee, through a cafeteria plan with pretax salary | Taxable (treated as paid by the employer) |\n| Both | Split in proportion to the premiums each paid |\n\n| Morgan's premiums | Share | Treated as paid by | Taxable benefits |\n|---|---:|---|---:|\n| Panda | 75% | Employer | $22,500 |\n| Morgan, pretax through the cafeteria plan | 25% | Employer | 7,500 |\n| Total | 100% | | $30,000 |\n\nSo all $30,000 is included. Had Morgan paid her 25% with after-tax dollars, $7,500 would have been tax-free. That is the chapter's planning point: paying premiums with after-tax dollars gives up a small exclusion now in exchange for tax-free benefits if a disability comes. See [Disability Insurance](/tcp/personal-financial-planning/#disability-insurance).",
       "followups": [
         "What if Panda reported its premiums as Morgan's wages?",
         "How much of earnings do disability policies usually replace?",
         "What does an any-occupation policy require before paying?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00202.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00202.mcq-explain-choices": 1,
-    "MCQ-TCP-00202.mcq-concept": 2,
+    "MCQ-TCP-00202.mcq-concept": 3,
     "MCQ-TCP-00202.mcq-steps": 1
   }
 }

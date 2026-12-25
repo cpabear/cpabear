@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00544.mcq-concept.v2",
+      "id": "MCQ-FAR-00544.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Loyalty points are a separate performance obligation only if they give a **material right**, a benefit the customer would not get without the purchase. Then:\n\n1. **Allocate** the price between goods and points by relative standalone selling price.\n2. **Recognize** the points' share as they are redeemed, measured against the points **expected** to be redeemed.\n\nThe points' standalone price already allows for points never used. So Polar uses the 40% figure, not 30% of all points. See [Customer Options and Gift Cards](/far/special-topics-and-transactions/revenue-recognition#customer-options-and-gift-cards).",
+      "text": "A customer option, such as loyalty points, is a separate performance obligation only if it gives a **material right**: a benefit the customer would not get without the purchase, such as a discount larger than other customers receive. When it does, the customer is really paying in advance for future goods, so part of the transaction price belongs to the option:\n\n1. **Allocate** the price between the goods and the points by relative standalone selling price. The points' standalone selling price takes into account the points expected never to be redeemed.\n2. **Recognize** the points' share as customers use the option or it expires. Because the standalone selling price already reflects expected non-redemption, progress is measured against the points **expected** to be redeemed.\n\nFor Polar:\n\n| Step | Computation | Amount |\n|---|---|---:|\n| Points' allocation | $180,000 × $20,000 ÷ $200,000 | $18,000 |\n| Goods' allocation | $180,000 × $180,000 ÷ $200,000 | $162,000 |\n| Points revenue in Year 1 | $18,000 × 40% | $7,200 |\n| Contract liability | $18,000 - $7,200 | $10,800 |\n\nThe 30% figure, redemptions against all points awarded, is the wrong base. The Bear Co. loyalty example in [Customer Options and Gift Cards](/far/special-topics-and-transactions/revenue-recognition#customer-options-and-gift-cards) works the same way.",
       "followups": [
         "What journal entry records the goods and points at the sale?",
         "Why does the points' price reflect expected non-redemption?",
         "What if the points gave no material right?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00544.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00544.mcq-explain-choices": 1,
-    "MCQ-FAR-00544.mcq-concept": 2,
+    "MCQ-FAR-00544.mcq-concept": 3,
     "MCQ-FAR-00544.mcq-steps": 1
   }
 }

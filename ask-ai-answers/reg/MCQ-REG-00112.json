@@ -3,33 +3,33 @@
   "hash": "9e7251be7b5d",
   "answers": [
     {
-      "id": "MCQ-REG-00112.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00112.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Bear is liable, because Kodiak was entitled to actual notice. After an agency ends, apparent authority continues until third parties learn of it.\n\n**Bear is not liable, because firing the agent ended all of the agent's authority.** Firing ended actual authority, but not the apparent authority Bear had built with Kodiak over years.\n\n**Bear is not liable, because it published notice of the termination.** Published notice is enough only for those who knew of the agency but never dealt with the agent. Kodiak had dealt with him.\n\n**Bear is not liable, because the agent took the supplies for himself.** What he did with the goods does not defeat Kodiak's reasonable reliance.\n\n**Bear is liable, because Kodiak was entitled to actual notice.** This is the answer. Kodiak never received it, so Bear must pay for the $12,000 order. Its remedy is against the former agent.",
+      "text": "The answer is that Bear is liable, because Kodiak was entitled to actual notice. When a principal ends an agency, the agent's apparent authority continues until third parties learn of the termination, and a third party who dealt with the agent must receive actual notice.\n\n**Bear is not liable, because firing the agent ended all of the agent's authority.** Firing the agent ended his actual authority at once, but not his apparent authority. Bear had held him out to Kodiak as its buyer for years, and that appearance continues as to Kodiak until Kodiak is told.\n\n**Bear is not liable, because it published notice of the termination.** Published, or constructive, notice is enough only for third parties who knew of the agency but had not dealt with the agent. Kodiak had dealt with the agent for several years, so it was entitled to actual notice, and Bear never gave it.\n\n**Bear is not liable, because the agent took the supplies for himself.** What the former agent planned to do with the goods does not affect Kodiak's claim. Kodiak reasonably relied on authority Bear had held out and never withdrew as to Kodiak.\n\n**Bear is liable, because Kodiak was entitled to actual notice.** This is the answer. Kodiak had a long course of dealing with the agent, so his apparent authority continued until Kodiak received actual notice of the termination. It never did, so Bear is bound to pay for the $12,000 order.\n\nBear's remedy is against the former agent who disappeared with the supplies.",
       "followups": [
         "What if Kodiak had read the trade journal notice?",
         "Would the principal's death have required any notice?",
         "Who gets constructive notice instead of actual notice?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00112.mcq-concept.v2",
+      "id": "MCQ-REG-00112.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Firing ends actual authority at once. But a supplier that has filled the agent's orders for years cannot see inside the principal's office, so apparent authority continues until it learns otherwise. The notice required depends on the third party:\n\n| Third party | Notice required to end apparent authority |\n|---|---|\n| Dealt with the agent | Actual notice, such as a direct letter or call |\n| Knew of the agency but had not dealt with the agent | Constructive notice, such as a published notice |\n\nTermination by operation of law, such as the principal's death, needs no notice.\n\nKodiak had dealt with the agent, so the trade journal notice was not enough, and Bear is bound.\n\nSee [Notice to Third Parties](/reg/business-law/agency#notice-to-third-parties).",
+      "text": "This question tests how a principal ends an agent's apparent authority after firing the agent.\n\nFiring ends actual authority immediately. But third parties cannot see inside the principal's office. A supplier that has filled the agent's orders for years still sees the same agent ordering in the same name, so the appearance of authority the principal created lingers until the supplier learns otherwise. The law puts the burden on the principal to clear it up, and how depends on the third party:\n\n| Third party | Notice required to end apparent authority |\n|---|---|\n| Dealt with the agent | Actual notice, such as a direct letter or call |\n| Knew of the agency but had not dealt with the agent | Constructive notice, such as a published notice |\n\nWhen an agency ends by operation of law instead, such as on the principal's death, authority ends immediately and no notice is required.\n\nBear's agent had bought from Kodiak on credit for several years, so Kodiak falls in the first row. Bear published a notice in a trade journal, which would have been enough for someone in the second row, but it never told Kodiak directly, and Kodiak never saw the notice. The former agent's apparent authority continued as to Kodiak, so Bear is bound for the $12,000 order. See [Notice to Third Parties](/reg/business-law/agency#notice-to-third-parties).",
       "followups": [
         "What is the difference between actual and apparent authority?",
         "Does notice matter for an agency coupled with an interest?",
         "Can Bear recover the $12,000 from its former agent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00112.mcq-explain-choices": 2,
-    "MCQ-REG-00112.mcq-concept": 2,
+    "MCQ-REG-00112.mcq-explain-choices": 3,
+    "MCQ-REG-00112.mcq-concept": 3,
     "MCQ-REG-00112.mcq-remember": 1
   }
 }

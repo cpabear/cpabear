@@ -3,45 +3,45 @@
   "hash": "c79cae109004",
   "answers": [
     {
-      "id": "MCQ-REG-00299.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00299.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $103,000. It is $100,000 of ordinary loss under §1244 plus $3,000 of capital loss.\n\n**$3,000.** This treats the whole $130,000 loss as capital. Leo bought new stock directly from a qualifying corporation, so up to $100,000 is ordinary on a joint return.\n\n**$53,000.** This uses the $50,000 limit for a single return. A joint return gets $100,000.\n\n**$100,000.** This forgets the excess. The other $130,000 - $100,000 = $30,000 is a capital loss, and $3,000 of it is deductible this year.\n\n**$103,000.** This is the answer. The loss is $150,000 - $20,000 = $130,000. Of that, $100,000 is ordinary. The other $30,000 is long-term capital loss, with $3,000 deducted now. Total: $100,000 + $3,000 = $103,000.",
+      "text": "The answer is $103,000: $100,000 of ordinary loss under §1244, plus $3,000 of the capital loss above that limit.\n\n**$3,000.** This treats the whole $130,000 loss as a capital loss subject to the $3,000 limit. Leo bought newly issued stock directly from a qualifying small business corporation, so §1244 makes up to $100,000 of the loss ordinary on a joint return, and an ordinary loss is deductible in full.\n\n**$53,000.** This uses the $50,000 ordinary loss limit for a single return: $50,000 + $3,000. Leo and Maya file jointly, so up to $100,000 of the loss is ordinary.\n\n**$100,000.** This deducts the ordinary part but forgets the capital part. The $130,000 - $100,000 = $30,000 above the limit is a long-term capital loss, and with no capital gains to offset, $3,000 of it is deductible this year.\n\n**$103,000.** This is the answer. The loss is $150,000 - $20,000 = $130,000. On the joint return, $100,000 of it is ordinary. The other $30,000 is a long-term capital loss, since Leo held the stock from 2022 to 2026; they deduct $3,000 of it and carry $30,000 - $3,000 = $27,000 forward. Total deduction: $100,000 + $3,000 = $103,000.\n\nThe $400,000 Sun Bear received for its stock is not a distractor: it is under the $1 million limit, which is part of why Sun Bear qualifies as a small business corporation.",
       "followups": [
         "What if Leo had bought his shares from another shareholder?",
         "Does §1244 apply if the stock becomes worthless instead?",
         "How will the $27,000 carryforward be treated next year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00299.mcq-concept.v3",
+      "id": "MCQ-REG-00299.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Section 1244 turns a loss on small business stock from a capital loss into an **ordinary** loss, which can offset wages and other income.\n\n- **Who:** an individual who bought the stock directly from the corporation for money or property. Stock bought from another shareholder or received for services does not count.\n- **Which corporation:** one that received no more than $1 million for its stock and earns most of its receipts from an active business.\n- **How much:** up to $50,000 a year, or $100,000 on a joint return. Any excess is a capital loss.\n\nLeo and Maya meet the tests, so $100,000 is ordinary. The rest is capital and subject to the $3,000 limit.",
+      "text": "This question tests §1244, the exception that turns a loss on small business stock from a capital loss into an ordinary one. Without it, an investor whose small company fails could often deduct only $3,000 of the loss a year. With it, the original investor can deduct a large share of the loss against wages and other income right away.\n\nThe rule:\n\n- **Who qualifies:** an individual who bought the stock **directly from** the corporation, for money or property. Stock bought from another shareholder or on an exchange does not qualify, and neither does stock received for services.\n- **Which corporations:** a small business corporation that received no more than $1 million for its stock and gets most of its receipts from an active business rather than from rents, royalties, dividends, and interest.\n- **How much is ordinary:** up to **$50,000** a year, or **$100,000** on a joint return. Any loss above that is a capital loss.\n\nLeo bought newly issued shares from Sun Bear, a manufacturer that received $400,000 for its stock, so all three conditions are met.\n\n| Item | Amount |\n|---|---:|\n| Loss: $150,000 - $20,000 | $130,000 |\n| Ordinary loss, joint return limit | 100,000 |\n| Long-term capital loss: $130,000 - $100,000 | 30,000 |\n| Capital loss deductible this year | 3,000 |\n| Capital loss carried forward | 27,000 |\n\nThe total deduction against other income is $100,000 + $3,000 = $103,000.",
       "followups": [
         "What would Leo deduct if he filed as single?",
         "What if Sun Bear had received $2 million for its stock?",
         "Does §1244 change the tax on a gain from the stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00299.mcq-steps.v3",
+      "id": "MCQ-REG-00299.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Compute the loss.** $150,000 - $20,000 = $130,000.\n2. **Take the ordinary part.** Leo bought new stock directly from a qualifying corporation, so §1244 makes up to $100,000 ordinary on a joint return.\n3. **Treat the rest as capital.** $130,000 - $100,000 = $30,000, long-term.\n4. **Apply the limit.** With no capital gains, $3,000 is deductible.\n5. **Add.** $100,000 + $3,000 = **$103,000**.",
+      "text": "1. **Compute the loss.** $150,000 - $20,000 = $130,000.\n2. **Confirm that §1244 applies.** Leo bought newly issued stock directly from Sun Bear, a manufacturer that received $400,000 for its stock, under the $1 million limit.\n3. **Split off the ordinary part.** On a joint return, up to $100,000 of the loss is ordinary and fully deductible.\n4. **Treat the rest as a capital loss.** $130,000 - $100,000 = $30,000, long-term because Leo held the stock from 2022 to 2026.\n5. **Apply the capital loss limit.** With no other capital gains, they deduct $3,000 of it and carry $30,000 - $3,000 = $27,000 forward.\n6. **Add the two deductions.** $100,000 + $3,000 = $103,000.\n\nA §1244 question usually ends in two pieces. Once you take the ordinary part, check whether any loss is left over, and if so, run it through the netting and the $3,000 limit like any other capital loss.",
       "followups": [
         "What if Leo had a $30,000 capital gain this year?",
         "Does the kind of business Sun Bear runs matter for §1244?",
         "What if Leo's loss had been only $80,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00299.mcq-explain-choices": 3,
-    "MCQ-REG-00299.mcq-concept": 3,
-    "MCQ-REG-00299.mcq-steps": 3
+    "MCQ-REG-00299.mcq-explain-choices": 4,
+    "MCQ-REG-00299.mcq-concept": 4,
+    "MCQ-REG-00299.mcq-steps": 4
   }
 }

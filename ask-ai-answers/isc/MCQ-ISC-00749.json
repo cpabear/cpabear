@@ -3,33 +3,33 @@
   "hash": "56d6450b2e84",
   "answers": [
     {
-      "id": "MCQ-ISC-00749.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00749.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to obtain December's terminations and include them in the population. A sample speaks only for the population it is drawn from, and this list omits December.\n\n**Select 25 from the 190 listed, since November 30 is close to year-end.** December's terminations could never be chosen, yet the opinion covers the full year.\n\n**Reduce the sample to 23, in proportion to the 11 months covered.** This fits the sample to the gap instead of closing it. Sample size depends on frequency and tolerable rate.\n\n**Obtain management's written statement that December had no terminations.** A representation is not evidence about the population, and the HR system can show December directly.\n\n**Obtain December's terminations and include them in the population.** This is the answer. The auditor also checks the query's period and filters, and compares the list with an independent source such as payroll.",
+      "text": "The answer is to obtain December's terminations and include them in the population. A sample can speak only for the population it is drawn from, and this list leaves out the last month of the period.\n\n**Select 25 from the 190 listed, since November 30 is close to year-end.** December's terminations would have no chance of being selected, so a clean sample could say nothing about a whole month of the period. A Type 2 opinion covers January 1 through December 31, Year 2, and \"close to year-end\" is not the whole period.\n\n**Reduce the sample to 23, in proportion to the 11 months covered.** This shrinks the sample to fit the gap (25 × 11/12 ≈ 23) instead of closing the gap. Sample size depends on how often the control operates and the tolerable rate, not on the share of the period listed, and December would still be untested.\n\n**Obtain management's written statement that December had no terminations.** A representation is not evidence about the population, and there is no reason to think December had none. The service auditor can get December's terminations from the HR system directly.\n\n**Obtain December's terminations and include them in the population.** This is the answer. Adding December gives every termination in the period a chance of selection. Because the list is information produced by Bear, the service auditor also checks the query's period and filters and compares the full-year list with an independent source, such as payroll records, before selecting 25 terminations from the whole year.",
       "followups": [
         "How does the auditor test that the termination list is complete?",
         "Can a representation ever stand in for missing items?",
         "Why compare the HR list with payroll records?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00749.mcq-concept.v2",
+      "id": "MCQ-ISC-00749.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Random selection is fair only among items on the list. A missing item can never be drawn, so a clean sample says nothing about it.\n\nSo before selecting, the service auditor evaluates whether the population is complete and accurate. A list the company produced needs evidence of its reliability: check the query's period and filters, and compare it with an independent source, tracing items from that source into the list.\n\nBear Co.'s list stops at November 30, though the examination runs to December 31. So December is added before 25 terminations are sampled.\n\nSee [Is the Population Complete?](/isc/soc-engagements/evaluating-soc-2-controls#is-the-population-complete)",
+      "text": "This question tests completeness of the population: before sampling, the service auditor makes sure the list it will sample from covers everything the control was supposed to handle during the period.\n\nThe idea: random selection is fair only among the items on the list. An item that is missing from the list can never be drawn, so a clean sample tells the service auditor nothing about it. If a whole month is missing, the sample says nothing about that month.\n\nThe rule: before selecting anything, the service auditor evaluates whether the population is complete and accurate. The list is information produced by the service organization, so the service auditor obtains evidence about its reliability: it checks the period and filters of the query or report that produced the list, and compares the list with an independent source. Tracing items from the independent source into the list is what tests completeness.\n\nApplied to Bear Co.:\n\n| Check | Finding |\n|---|---|\n| Period of the examination | January 1 through December 31, Year 2 |\n| Period of the list | Run December 1; terminations through November 30 only |\n| Gap | December's terminations |\n| Response | Obtain them, check the query's period and filters, compare with an independent source, then sample 25 from the full year |\n\nReducing the sample or relying on a representation would leave December untested. Sample size stays at 25 because it depends on how often the control operates and the tolerable rate, not on how much of the period the list happens to cover.\n\nSo the service auditor obtains December's terminations and includes them in the population before selecting the sample. See [Is the Population Complete?](/isc/soc-engagements/evaluating-soc-2-controls#is-the-population-complete)",
       "followups": [
         "What if the list's filter left out contractors?",
         "How does the auditor test a report a control relies on?",
         "Could deployments with no ticket affect a population too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00749.mcq-explain-choices": 2,
-    "MCQ-ISC-00749.mcq-concept": 2,
+    "MCQ-ISC-00749.mcq-explain-choices": 3,
+    "MCQ-ISC-00749.mcq-concept": 3,
     "MCQ-ISC-00749.mcq-remember": 1
   }
 }

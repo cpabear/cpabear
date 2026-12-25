@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01683.mcq-concept.v2",
+      "id": "MCQ-BAR-01683.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Fund balance is the amount that makes this equation balance: Assets + Deferred outflows = Liabilities + Deferred inflows + Fund balances. Unearned revenue is a liability. Unavailable property taxes are a deferred inflow.\n\nThen classify it:\n\n- **Nonspendable:** such as inventories and prepaid items.\n- **Restricted, committed, assigned:** limited by outsiders, the highest decision-making authority, or intent.\n- **Unassigned:** what is left. Only the general fund shows it as a positive amount.\n\nSee [Step 2: Balance Sheet](/bar/governmental-financial-statements/governmental-funds-financial-statements#step-2-balance-sheet).",
+      "text": "The question tests the second step of the chapter's worked example: building a general fund balance sheet from account balances and classifying its fund balance.\n\nThe idea: once the operating statement has updated fund balance, the balance sheet shows what the fund owns, what it owes, what is deferred, and how the rest is constrained. Fund balance is whatever makes the two sides equal, and its classifications must add up to it.\n\nThe rule:\n\n- Assets + Deferred Outflows of Resources = Liabilities + Deferred Inflows of Resources + Fund Balances.\n- Unearned revenue is a liability; unavailable property taxes are a deferred inflow of resources.\n- Fund balance is classified as nonspendable (inventories, prepaid items), restricted, committed (formal action of the highest decision-making authority), assigned, and unassigned, the residual that only the general fund reports as a positive amount.\n\nApplied to Grizzly County:\n\n- Assets: $1,800,000 + $500,000 + $150,000 + $90,000 + $30,000 = $2,570,000.\n- Liabilities: $640,000 + $70,000 = $710,000. Deferred inflows: $210,000.\n- Total fund balance: $2,570,000 - $710,000 - $210,000 = $1,650,000.\n- Nonspendable: $90,000 + $30,000 = $120,000. Committed: $400,000.\n- Unassigned: $1,650,000 - $120,000 - $400,000 = $1,130,000.\n\nThe chapter's version is [Step 2: Balance Sheet](/bar/governmental-financial-statements/governmental-funds-financial-statements#step-2-balance-sheet), which classifies inventories as nonspendable and the rest as unassigned.",
       "followups": [
         "How does the operating statement update fund balance?",
         "What closing entry moves the year's activity into fund balance?",
         "When would part of this balance be restricted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01683.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01683.mcq-explain-choices": 1,
-    "MCQ-BAR-01683.mcq-concept": 2,
+    "MCQ-BAR-01683.mcq-concept": 3,
     "MCQ-BAR-01683.mcq-steps": 1
   }
 }

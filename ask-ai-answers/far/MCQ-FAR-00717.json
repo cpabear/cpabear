@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00717.mcq-concept.v2",
+      "id": "MCQ-FAR-00717.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The indirect method for an NFP starts with the change in total net assets, not net income.\n\n1. **Add back noncash expenses**, such as depreciation.\n2. **Adjust for operating assets and liabilities.** An increase in accounts payable is added.\n3. **Subtract contributions donors restricted to long-term purposes**, such as an endowment or long-lived assets. Their cash is a financing inflow.\n\nThe restriction must come from a donor. A board designation can be reversed, so the $100,000 stays in operating, while the $250,000 endowment gift comes out.\n\nSee [Indirect Method](/far/specialized-reporting/not-for-profit-accounting#indirect-method).",
+      "text": "This question tests the indirect method for an NFP. A business starts from net income; an NFP starts from the change in total net assets, its counterpart. The reconciliation then does the usual work, plus one NFP step:\n\n1. **Add back noncash expenses**, such as depreciation.\n2. **Adjust for changes in operating assets and liabilities.** An increase in accounts payable is added, because expenses were recorded without paying cash.\n3. **Subtract contributions restricted by donors for long-term purposes.** They are included in the change in net assets, but their cash belongs in financing activities, so the reconciliation takes them out.\n\nThe key word in step 3 is donors. A gift restricted by a donor to an endowment or to acquiring long-lived assets moves to financing. A gift the board designates for a building has no donor restriction. The board can change its mind, so the gift is unrestricted, and its cash stays in operating activities.\n\nFor Bruin:\n\n| | Amount |\n|---|---:|\n| Change in total net assets | $600,000 |\n| Add: depreciation | 80,000 |\n| Add: increase in accounts payable | 15,000 |\n| Less: contribution restricted to permanent endowment | (250,000) |\n| Net cash provided by operating activities | $445,000 |\n\nThe board-designated $100,000 is left alone. See [Indirect Method](/far/specialized-reporting/not-for-profit-accounting#indirect-method).",
       "followups": [
         "Why don't board designations move cash to financing?",
         "What if the donor restricted the gift to a building instead?",
         "Do realized gains on investments get subtracted too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00717.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00717.mcq-explain-choices": 1,
-    "MCQ-FAR-00717.mcq-concept": 2,
+    "MCQ-FAR-00717.mcq-concept": 3,
     "MCQ-FAR-00717.mcq-steps": 1
   }
 }

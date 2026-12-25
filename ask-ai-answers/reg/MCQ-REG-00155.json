@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00155.mcq-concept.v2",
+      "id": "MCQ-REG-00155.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An involuntary petition is one filed by creditors, not by the debtor. It is allowed only under Chapter 7 or 11, and the debtor must generally be failing to pay debts as they come due. The number of creditors needed depends on how many the debtor has:\n\n| The debtor has | Petitioning creditors needed | Their claims must total |\n|---|---|---|\n| 12 or more creditors | At least 3 | At least the minimum |\n| Fewer than 12 creditors | 1 or more | At least the minimum |\n\nThe minimum is adjusted every three years, and here it is $21,050. Claims count only to the extent they are unsecured. They also must not be contingent or subject to a genuine dispute.\n\nBear has 15 creditors, so at least three must join with enough unsecured claims. See [Starting a Case](/reg/business-law/debtor-creditor-relationships#starting-a-case).",
+      "text": "This question tests who may start an involuntary bankruptcy case.\n\nA voluntary petition is filed by the debtor. An involuntary petition is filed by creditors, only under Chapter 7 or 11, and the debtor must generally be failing to pay its debts as they come due. How many creditors must join depends on how many the debtor has:\n\n| The debtor has | Petitioning creditors needed | Their claims must total |\n|---|---|---|\n| 12 or more creditors | At least 3 | At least the minimum |\n| Fewer than 12 creditors | 1 or more | At least the minimum |\n\nThe minimum is adjusted every three years for inflation, and the question sets it at $21,050. The claims that count must be unsecured (only the part above the value of any collateral), not contingent, and not subject to a genuine dispute.\n\nBear has 15 creditors, so the petition needs at least 3 creditors whose unsecured claims total at least $21,050. One creditor alone fails on number, however large its claim. Three creditors owed $6,000 each total only $18,000. Three creditors owed $40,000, of which $35,000 is fully secured, count only $5,000. The group owed $7,500, $8,000, and $9,000 has $24,500 of unsecured claims, so it may file. See [Starting a Case](/reg/business-law/debtor-creditor-relationships#starting-a-case).",
       "followups": [
         "Can creditors force a farmer into bankruptcy?",
         "Does a debtor have to be insolvent to file voluntarily?",
         "How does a partly secured claim count toward the minimum?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00155.mcq-explain-choices": 1,
-    "MCQ-REG-00155.mcq-concept": 2,
+    "MCQ-REG-00155.mcq-concept": 3,
     "MCQ-REG-00155.mcq-remember": 1
   }
 }

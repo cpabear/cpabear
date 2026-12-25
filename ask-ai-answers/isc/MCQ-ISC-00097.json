@@ -3,33 +3,33 @@
   "hash": "6806ce75afd7",
   "answers": [
     {
-      "id": "MCQ-ISC-00097.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00097.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to inspect next-day testing and approval for a sample of the year's emergency changes. That shows whether the policy was followed during the year.\n\n**Inspect next-day testing and approval for a sample of the year's emergency changes.** This is the answer. It checks what the policy requires, on the right set of changes. Comparing the emergency account's log with tickets would also find unrecorded work.\n\n**Inspect the policy to confirm that it contains every element a sound emergency policy needs.** This tests the policy's design. It shows what should happen, not whether anyone did it during the year.\n\n**Ask the on-call managers how they decide whether a change qualifies as an emergency.** Inquiry alone does not show what happened, and it covers only one part of the policy.\n\n**Inspect approvals before deployment for a sample of the year's normal change tickets.** Normal changes follow a different process, so this is the wrong set.",
+      "text": "The answer is to inspect next-day testing and approval for a sample of the year's emergency changes. The auditor wants to know whether the policy operated during the year, and only a sample drawn from the year's emergency changes, checked for what the policy requires after each one, answers that.\n\n**Inspect next-day testing and approval for a sample of the year's emergency changes.** This is the answer. The auditor obtains the complete list of emergency changes for the period, selects a sample, and inspects the documented testing and formal approval for each, checking that they came by the next business day. To round out the test, the auditor would also compare the emergency account's activity log with the change tickets to find emergency work with no ticket at all.\n\n**Inspect the policy to confirm that it contains every element a sound emergency policy needs.** This tests the policy's design: whether it would control emergency changes if it were followed. It shows what should happen, not whether anyone did it during the year. Bear's policy already looks well designed; the question is whether it operated.\n\n**Ask the on-call managers how they decide whether a change qualifies as an emergency.** Inquiry alone does not show what actually happened, because people describe a process the way it is supposed to work. It also addresses only one part of the policy, the decision that a change is an emergency, and not the after-the-fact testing and approval.\n\n**Inspect approvals before deployment for a sample of the year's normal change tickets.** This sample comes from the wrong population. Normal changes follow a different process, so testing them says nothing about whether emergency changes received their after-the-fact testing and approval.\n\nMatching the test to its question is the skill here: design calls for inspecting the policy, operation calls for a sample from the right population.",
       "followups": [
         "Why compare the emergency account's log with the tickets?",
         "What does a high share of emergency changes suggest?",
         "How would the auditor test the policy's design?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00097.mcq-concept.v2",
+      "id": "MCQ-ISC-00097.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Testing **design** asks whether a policy would control emergency changes if followed. Testing **operation** asks whether it was actually followed during the period.\n\nFor design, inspect the policy for what qualifies, who may authorize, a temporary logged emergency account, and after-the-fact documentation, testing, and approval.\n\nFor operation, list the period's emergency changes, sample them, and inspect the approval, testing, and review. Also compare the emergency account's log with the tickets. Documents are needed, since inquiry alone is not enough.\n\nSee [Emergency Changes](/isc/information-systems/change-management#emergency-changes).",
+      "text": "This question tests the difference between testing a control's design and testing its operation, applied to an emergency change policy.\n\nThe idea in plain English: a well-written policy is only a promise. Testing design asks whether the promise is a good one; testing operation asks whether it was kept, change after change, through the period.\n\n| Test | Question | Procedure for an emergency change policy |\n|---|---|---|\n| Design | If followed, would the policy control emergency changes? | Inspect the policy for the required elements: what qualifies, who may authorize, a temporary logged emergency account, and documentation, testing, and approval after the fact |\n| Operation | Was the policy followed during the period? | Obtain the list of emergency changes, select a sample, inspect the after-the-fact approval, testing, and review, and compare the emergency account's activity log with the tickets |\n\nTwo features make an operating test sound. The sample comes from the right population, here the year's emergency changes, not normal ones. And the evidence is documentation of what happened, not someone's description of it, since inquiry alone is not enough.\n\nApplied to Bear Co., the policy lets an on-call manager approve by phone, provides a temporary logged emergency account, and requires documented testing and formal approval by the next business day. The auditor wants to know whether it operated during the year. Inspecting next-day testing and approval for a sample of the year's emergency changes does exactly that. Reading the policy tests design, asking managers is inquiry, and normal tickets are the wrong population. See [Emergency Changes](/isc/information-systems/change-management#emergency-changes).",
       "followups": [
         "What counts as a deviation in an emergency change sample?",
         "Why is standing developer access a design weakness?",
         "What did the auditor find at Panda Industries?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00097.mcq-explain-choices": 2,
-    "MCQ-ISC-00097.mcq-concept": 2,
+    "MCQ-ISC-00097.mcq-explain-choices": 3,
+    "MCQ-ISC-00097.mcq-concept": 3,
     "MCQ-ISC-00097.mcq-remember": 1
   }
 }

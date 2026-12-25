@@ -3,28 +3,28 @@
   "hash": "8428a23c4caa",
   "answers": [
     {
-      "id": "MCQ-TCP-01182.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01182.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a $15,000 gain, with the missed depreciation claimed on Form 3115 filed for 2026. Basis falls by depreciation allowed **or allowable** (§1016(a)(2)).\n\n**($15,000); there is nothing to claim.** This reduces basis only by the $40,000 claimed. Basis falls by the full $70,000.\n\n**$15,000; it can no longer be claimed.** The missed depreciation can generally be recovered with a method change.\n\n**$15,000; by amending its 2023 and 2024 returns.** Missing depreciation on two or more consecutive returns adopts a method, changed with Form 3115, not amendment.\n\n**$15,000; on Form 3115 filed for 2026.** This is the answer. The basis is $100,000 - $70,000 = $30,000, and $45,000 - $30,000 = $15,000.",
+      "text": "The answer is a $15,000 gain, with the missed depreciation claimed on Form 3115 filed for 2026. Basis is reduced by depreciation allowed or allowable (§1016(a)(2)), so depreciation the client failed to claim still reduces basis, and the client recovers it through an accounting method change rather than losing it.\n\n**($15,000); there is nothing to claim.** This is the draft's result. It reduces basis only by the $40,000 claimed, for a $60,000 basis and a $15,000 loss. Basis falls by the $70,000 allowable whether or not it was claimed, so the basis is $30,000 and the sale is a gain.\n\n**$15,000; it can no longer be claimed.** The gain is right, but the missed depreciation is not lost. A client that missed depreciation can generally claim it with an automatic accounting method change, even in the year it sells the asset.\n\n**$15,000; by amending its 2023 and 2024 returns.** Missing depreciation on two or more consecutive returns adopts an accounting method, and a method is changed with Form 3115, not by amending the earlier returns.\n\n**$15,000; on Form 3115 filed for 2026.** The basis is $100,000 - $70,000 = $30,000, and $45,000 - $30,000 = $15,000 of gain. Because the depreciation was missed on two consecutive returns, Panda claims it through an automatic method change on Form 3115 filed for the year of sale.\n\nThis is why Form 4797 asks for \"depreciation allowed or allowable\": the reviewer checks basis against what the client was entitled to, not only what it deducted.",
       "followups": [
         "Why does basis drop for depreciation never claimed?",
         "How does tax basis differ from book basis on a sale?",
         "What if Panda had claimed 100% bonus depreciation instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01182.mcq-concept.v2",
+      "id": "MCQ-TCP-01182.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Basis falls by the depreciation the law allowed, whether or not the client deducted it (§1016(a)(2)). That is why Form 4797 asks for \"depreciation allowed or allowable.\"\n\nMissed depreciation is often recoverable. If it was missed on two or more consecutive returns, the client can generally claim it with an automatic method change on Form 3115 for the year of sale.\n\nSo Panda's basis is $30,000, not the draft's $60,000, and the sale is a $15,000 gain. See [Accuracy: Amount Realized and Adjusted Basis](/tcp/property-transactions/how-to-review-asset-disposition-schedules#accuracy-amount-realized-and-adjusted-basis).",
+      "text": "The question tests the accuracy of adjusted basis when the client did not claim all the depreciation it was entitled to.\n\nThe idea: depreciation is not optional for basis purposes. A client cannot skip depreciation in some years and keep a higher basis to cut the gain on a later sale. Basis falls each year by the depreciation the law allowed, whether or not the client deducted it.\n\nThe rule: §1016(a)(2) reduces basis by depreciation allowed or allowable, which is why Form 4797 asks for \"depreciation allowed or allowable.\" Missed depreciation can often be recovered: when it was missed on two or more consecutive returns, the client can generally claim it with an automatic accounting method change on Form 3115 filed for the year of sale.\n\nApplied to Panda: the allowable depreciation is $70,000, so the machine's basis is $100,000 - $70,000 = $30,000, and the sale for $45,000 is a $15,000 gain. The draft used the $40,000 claimed, for a $60,000 basis and a $15,000 loss. Because Panda missed $30,000 on its 2023 and 2024 returns, two consecutive years, it files Form 3115 for 2026 to claim that depreciation rather than amending those returns.\n\nSee [Accuracy: Amount Realized and Adjusted Basis](/tcp/property-transactions/how-to-review-asset-disposition-schedules#accuracy-amount-realized-and-adjusted-basis).",
       "followups": [
         "Does the same rule apply to depreciation skipped in the sale year?",
         "Why must basis come from the tax fixed-asset records?",
         "How does a reviewer spot missed depreciation in the ledger?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01182.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01182.mcq-explain-choices": 2,
-    "MCQ-TCP-01182.mcq-concept": 2,
+    "MCQ-TCP-01182.mcq-explain-choices": 3,
+    "MCQ-TCP-01182.mcq-concept": 3,
     "MCQ-TCP-01182.mcq-steps": 1
   }
 }

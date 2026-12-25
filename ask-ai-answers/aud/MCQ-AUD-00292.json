@@ -3,33 +3,33 @@
   "hash": "3b98ae44db9b",
   "answers": [
     {
-      "id": "MCQ-AUD-00292.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00292.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an unmodified opinion with a separate going concern section. There is substantial doubt, but Cub's notes describe it adequately, so the statements are fairly presented.\n\n**A qualified opinion, because the license may be revoked after year-end.** That needs a material misstatement or a scope limitation. Neither exists.\n\n**An unmodified opinion with a separate going concern section.** This is the answer. The report must address the doubt in its own section. For an issuer, PCAOB standards call it an explanatory paragraph.\n\n**An unmodified opinion with an emphasis-of-matter paragraph on the license.** The opinion is right, but that paragraph is discretionary. Substantial doubt requires a going concern section.\n\n**A disclaimer of opinion, because the outcome of the hearing is uncertain.** A disclaimer is for evidence the auditor cannot get, with possibly pervasive effects. An adequately disclosed uncertainty is not that.",
+      "text": "The answer is an unmodified opinion with a separate going concern section. The move to revoke the license raises substantial doubt about Cub's ability to continue as a going concern, but Cub's notes describe the matter and management's plans adequately. The statements are fairly presented, so the opinion is unmodified, and the report adds a separate section on the substantial doubt.\n\n**A qualified opinion, because the license may be revoked after year-end.** A qualified opinion responds to a material misstatement or a scope limitation. Neither exists here: the auditor has the evidence it needs, and the disclosures about the license are adequate. An uncertain future event, properly disclosed, does not make the statements wrong.\n\n**An unmodified opinion with a separate going concern section.** This is the answer. Substantial doubt with adequate disclosure leaves the opinion unmodified but requires the report to address the doubt in its own section. Under PCAOB standards, for an issuer, it would be an explanatory paragraph.\n\n**An unmodified opinion with an emphasis-of-matter paragraph on the license.** The opinion is right but the paragraph is not. An emphasis-of-matter paragraph is one the auditor adds at its discretion to draw attention to a properly disclosed matter. Substantial doubt about going concern calls for a separate going concern section with its own heading.\n\n**A disclaimer of opinion, because the outcome of the hearing is uncertain.** A disclaimer responds to an inability to obtain sufficient appropriate evidence whose possible effects are pervasive. An uncertainty that is adequately disclosed does not keep the auditor from forming an opinion.\n\nHere, noncompliance with liquor laws reaches the report not through a fine but through the threat to the business itself.",
       "followups": [
         "What if Cub's notes did not disclose the substantial doubt?",
         "Is an issuer's report different for going concern?",
         "Could the liquor violations also bring fines to evaluate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00292.mcq-concept.v2",
+      "id": "MCQ-AUD-00292.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Noncompliance can threaten a business's survival, not just add a fine. If a needed license may be revoked, the auditor evaluates whether there is substantial doubt about going concern.\n\n| Situation | Effect on the report |\n|---|---|\n| Substantial doubt, adequately disclosed | Unmodified opinion with a separate going concern section (an explanatory paragraph under PCAOB standards) |\n| A material misstatement management will not correct | Qualified or adverse opinion |\n| Evidence the auditor cannot obtain | Qualified opinion or disclaimer |\n\nCub's notes are adequate, so the first row applies. See [Effect on the Auditor's Report](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#effect-on-the-auditors-report).",
+      "text": "This question tests one of the ways noncompliance reaches the auditor's report: not through a fine or a misstatement, but through a threat to the entity's survival.\n\nSome laws are fundamental to the business. When a regulator moves to revoke a license the entity depends on, the question is whether the entity can keep operating at all. So the auditor evaluates whether there is substantial doubt about the entity's ability to continue as a going concern for a reasonable period of time, as the Going Concern chapter describes.\n\nThe report then depends on what the auditor finds:\n\n| Situation | Effect on the report |\n|---|---|\n| Substantial doubt, adequately disclosed | Unmodified opinion with a separate going concern section (an explanatory paragraph under PCAOB standards) |\n| A material misstatement management will not correct | Qualified or adverse opinion |\n| Evidence the auditor cannot obtain | Qualified opinion or disclaimer |\n\nThe state liquor commission is moving to revoke the license Cub's concert venues depend on, and the auditor has concluded there is substantial doubt. Cub's notes describe the matter and management's plans adequately, so the statements are fairly presented. Nothing is misstated and no evidence is missing, so neither a qualified opinion nor a disclaimer fits. The doubt still has to be flagged in the report, and the tool for that is a separate going concern section, not a discretionary emphasis-of-matter paragraph.\n\nSo the report includes an unmodified opinion with a separate going concern section. See [Effect on the Auditor's Report](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#effect-on-the-auditors-report).",
       "followups": [
         "Why isn't an emphasis-of-matter paragraph enough here?",
         "Which laws can threaten an entity's ability to continue?",
         "What if the auditor couldn't get evidence about the hearing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00292.mcq-explain-choices": 2,
-    "MCQ-AUD-00292.mcq-concept": 2,
+    "MCQ-AUD-00292.mcq-explain-choices": 3,
+    "MCQ-AUD-00292.mcq-concept": 3,
     "MCQ-AUD-00292.mcq-remember": 1
   }
 }

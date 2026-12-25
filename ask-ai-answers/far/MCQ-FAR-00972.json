@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00972.mcq-concept.v2",
+      "id": "MCQ-FAR-00972.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Recognizing an asset and starting depreciation are two separate questions.\n\n**Recognition follows receipt and title.** Grizzly got both on December 28, so it records the asset and a liability in Year 2. With no invoice yet, the liability is accrued.\n\n**Depreciation follows the in-service date.** It starts in the month an asset is placed in service, not when it is bought or delivered. That was January Year 3, so Year 2 has none.\n\nSee [Construction in Progress](/far/accounting-basics/reconciling-inventory-ppe-and-payables#construction-in-progress).",
+      "text": "This question combines two rules that are easy to run together: when an asset and its liability are recognized, and when depreciation starts.\n\n**Recognition follows receipt and title.** Grizzly received the machine on December 28, with title passing on delivery, so it owned the machine and owed for it at December 31. That makes it a Year 2 asset and liability, whenever the invoice arrives. With no invoice by year-end, the liability is accrued, as with goods received but not invoiced. A search for unrecorded liabilities, through invoices received after year-end, is what turns this up.\n\n**Depreciation follows the in-service date.** An asset is depreciated from the month it is placed in service, not the month it is bought or delivered. The machine was installed and placed in service on January 15, Year 3, so it has no depreciation in Year 2.\n\n| Question | Decided by | Date | Year 2 result |\n|---|---|---|---|\n| Is it a Year 2 asset and liability? | Receipt and title | December 28, Year 2 | $48,000 |\n| Is there Year 2 depreciation? | Placed in service | January 15, Year 3 | $0 |\n\nThe same logic appears with construction in progress, where depreciation begins only when a project is placed in service, whatever the paperwork says. See [Construction in Progress](/far/accounting-basics/reconciling-inventory-ppe-and-payables#construction-in-progress).\n\nSo Grizzly adds $48,000 to equipment and no depreciation.",
       "followups": [
         "Why doesn't arrival start depreciation?",
         "What if title passed when the supplier shipped it?",
         "How are installation costs added to the machine?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00972.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00972.mcq-explain-choices": 1,
-    "MCQ-FAR-00972.mcq-concept": 2,
+    "MCQ-FAR-00972.mcq-concept": 3,
     "MCQ-FAR-00972.mcq-steps": 1
   }
 }

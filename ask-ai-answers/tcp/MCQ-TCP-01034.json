@@ -3,28 +3,28 @@
   "hash": "1d71ef4ca715",
   "answers": [
     {
-      "id": "MCQ-TCP-01034.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01034.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $4,000; $0. Outside basis takes increases, then distributions, then losses, so excess cash is taxed and the loss is suspended.\n\n**$4,000; $0.** This is the answer. Basis is $40,000 + $2,000 = $42,000. The $46,000 of cash exceeds it by $4,000, leaving no basis for the loss.\n\n**$6,000; $0.** This omits the $2,000 of tax-exempt interest, which raises basis before the cash is tested.\n\n**$19,000; $0.** This removes her $15,000 liability share. It stays in basis since it did not change.\n\n**$34,000; $30,000.** This takes the loss first. Distributions come first. The guaranteed payment is not a basis item.",
+      "text": "The answer is $4,000; $0. A partner's outside basis takes increases first, then distributions, and losses last, so when basis runs short the excess cash is taxed under §731 and the loss is suspended under §704(d).\n\n**$4,000; $0.** This is the answer. Basis before distributions is $40,000 + $2,000 = $42,000. The $46,000 of cash exceeds it by $4,000, which is gain, and basis is then zero, so none of the $30,000 loss is allowed.\n\n**$6,000; $0.** This leaves out the $2,000 of tax-exempt interest: $46,000 - $40,000 = $6,000. Tax-exempt income increases outside basis, and it does so before distributions are tested.\n\n**$19,000; $0.** This removes Dana's $15,000 share of Kodiak's liabilities from basis: $46,000 - ($25,000 + $2,000) = $19,000. A partner's share of partnership liabilities is part of outside basis. Her share did not change, so it adds or subtracts nothing this year, but it stays in the basis the cash is tested against.\n\n**$34,000; $30,000.** This takes the loss first: $42,000 - $30,000 = $12,000, and $46,000 - $12,000 = $34,000 of gain. Distributions reduce basis before losses do, which keeps the cash tax-free as far as basis goes and leaves the loss to wait for future basis.\n\nThe $20,000 guaranteed payment is in none of these computations. It is ordinary and self-employment income to Dana, but Kodiak deducted it in arriving at the loss, so it is not a basis item.\n\n| Step | Basis |\n|---|---:|\n| Beginning, including $15,000 of liabilities | $40,000 |\n| Tax-exempt interest | 2,000 |\n| Cash distributions | (46,000) |\n| Gain under §731(a) | 4,000 |\n| Basis left for the loss | $0 |",
       "followups": [
         "Is Dana's §731 gain capital or ordinary?",
         "When can Dana deduct the suspended $30,000 loss?",
         "What if Dana's share of liabilities rose by $10,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01034.mcq-concept.v3",
+      "id": "MCQ-TCP-01034.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Distributions and losses compete for the same outside basis, and distributions go first.\n\nOutside basis includes the partner's share of liabilities. The partner's share of income raises it, tax-exempt income included, but guaranteed payments do not. Money distributed beyond basis is a gain under §731(a). Losses are then allowed only up to the basis left, and the rest is suspended under §704(d).\n\nSo Dana can report a gain and deduct no loss in the same year. See the [Solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution-1) to Exercise 2.",
+      "text": "The question tests the order of a partner's basis adjustments and what happens when basis runs out.\n\nThe idea: distributions and losses compete for the same outside basis. Distributions get first claim, so cash comes out tax-free as long as basis covers it, and anything beyond that is taxed now. Losses get only the basis that is left, and the rest waits.\n\nThe rules:\n\n- Outside basis includes the partner's share of partnership liabilities.\n- It rises first by income items, including tax-exempt income. Guaranteed payments are not basis items, because the partnership deducts them.\n- Distributions of money then reduce it. Money in excess of basis is gain under §731(a), generally capital gain.\n- Losses come last and are allowed only to the extent of the basis that remains. The rest is suspended under §704(d) and carried forward.\n\nApplied to Dana: $40,000 + $2,000 = $42,000. The $46,000 of cash exceeds that by $4,000 of gain, leaving zero basis, so the $30,000 loss is suspended in full. She reports a gain and cannot deduct a loss in the same year, just as Jamie does in Exercise 2, where a $10,000 gain sits beside a $24,000 suspended loss.\n\nSee the [Solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution-1) to Exercise 2 for the full schedule.",
       "followups": [
         "How do changes in Dana's share of liabilities affect basis?",
         "Does an S corporation shareholder follow the same order?",
         "What restores basis so the suspended loss can be used?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01034.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01034.mcq-explain-choices": 3,
-    "MCQ-TCP-01034.mcq-concept": 3,
+    "MCQ-TCP-01034.mcq-explain-choices": 4,
+    "MCQ-TCP-01034.mcq-concept": 4,
     "MCQ-TCP-01034.mcq-steps": 2
   }
 }

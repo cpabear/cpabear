@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00185.mcq-concept.v2",
+      "id": "MCQ-TCP-00185.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A SIMPLE IRA lets a small employer (100 or fewer employees) offer salary deferrals without the cost of a 401(k). In exchange, the employer must contribute each year, using one of two formulas:\n\n| Option | Who receives it | Amount |\n|---|---|---|\n| Matching | Employees who defer | Dollar for dollar, up to 3% of compensation |\n| Nonelective | Every eligible employee | 2% of compensation, deferral or not |\n\nEvery contribution is fully vested at once.\n\nBear chose the match, so each employee gets the lesser of their deferral or 3% of pay. An employee who defers nothing gets nothing.\n\nSee [SEP and SIMPLE IRAs](/tcp/personal-financial-planning/#sep-and-simple-iras).",
+      "text": "This question tests the employer contribution in a SIMPLE IRA plan.\n\nIn plain English, a SIMPLE IRA lets a small employer (100 or fewer employees) offer a salary-deferral plan without the cost and paperwork of a 401(k). In exchange, the employer must put something in each year, and it picks one of two formulas. One rewards employees who save; the other goes to everyone.\n\nThe rules from the chapter:\n\n| Option | Who receives it | Amount |\n|---|---|---|\n| Matching contribution | Employees who defer | Dollar for dollar, up to 3% of the employee's compensation |\n| Nonelective contribution | Every eligible employee | 2% of compensation, whether or not the employee defers |\n\nEvery contribution is fully vested at once.\n\nBear chose the match:\n\n| Employee | Pay | Deferred | 3% of pay | Match (the lesser) |\n|---|---:|---:|---:|---:|\n| Pat | $70,000 | $6,000 | $2,100 | $2,100 |\n| Quinn | 40,000 | 0 | 1,200 | 0 |\n| Total | | | | $2,100 |\n\nThe match is the lesser of the deferral and 3% of pay, so Pat's $6,000 deferral is matched only to $2,100, and Quinn gets nothing. Under the 2% option Bear would have paid $2,200, more than the match here, because Quinn would have received $800 too. See [SEP and SIMPLE IRAs](/tcp/personal-financial-planning/#sep-and-simple-iras).",
       "followups": [
         "How does a SEP's contribution rule differ from a SIMPLE's?",
         "Can Bear skip its SIMPLE contribution in a lean year?",
         "What is the additional tax on an early SIMPLE withdrawal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00185.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00185.mcq-explain-choices": 1,
-    "MCQ-TCP-00185.mcq-concept": 2,
+    "MCQ-TCP-00185.mcq-concept": 3,
     "MCQ-TCP-00185.mcq-steps": 1
   }
 }

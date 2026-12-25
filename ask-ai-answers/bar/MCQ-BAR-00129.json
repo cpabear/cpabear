@@ -3,16 +3,16 @@
   "hash": "750debf68373",
   "answers": [
     {
-      "id": "MCQ-BAR-00129.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00129.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the production volume variance. Spending matched the budget, so the $12,000 comes only from making 9,000 units when the rate assumed 10,000. The units not made never absorbed their share.\n\n**Fixed overhead spending variance.** This compares actual fixed overhead with the budget. They were equal, so it is zero.\n\n**Sales volume variance.** This measures contribution margin from selling more or fewer units. Fixed costs do not enter it.\n\n**Variable overhead efficiency variance.** This concerns variable overhead and extra input hours, not fixed overhead.\n\n**Production volume variance.** This is the answer. The 1,000 units not made, at a $12 rate, leave $12,000 of fixed overhead unapplied.",
+      "text": "The answer is the production volume variance. Actual fixed overhead equaled the budget, so nothing was spent over or under; the whole $12,000 comes from applying fixed overhead to fewer units than the rate assumed.\n\n**Fixed overhead spending variance.** This compares actual fixed overhead with the budget. The stem says they were equal, so the spending variance is zero.\n\n**Sales volume variance.** This compares the flexible budget with the static budget, and both hold fixed costs at the budgeted amount. It measures the contribution margin gained or lost on units sold, not fixed overhead left unapplied.\n\n**Variable overhead efficiency variance.** This concerns variable overhead and the input hours used to make the output. Fixed overhead is a lump sum that no input quantity drives.\n\n**Production volume variance.** This is the answer. The rate is $12,000 ÷ 1,000 units = $12 a unit, so the budget is 10,000 × $12 = $120,000, and the 9,000 units made absorbed only 9,000 × $12 = $108,000. The $12,000 left unapplied is the cost of capacity not used, an unfavorable production volume variance.\n\nThe flexible budget report showing no fixed cost variance is a clue, not a contradiction. A flexible budget never flexes fixed costs, so the production volume variance has no place in it. It exists only because standard costing applies fixed overhead to each unit.",
       "followups": [
         "Why is the production volume variance left off the variance map?",
         "Would variable costing show this $12,000 variance?",
         "What if Grizzly had made 11,000 units?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00129.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00129.mcq-explain-choices": 2,
+    "MCQ-BAR-00129.mcq-explain-choices": 3,
     "MCQ-BAR-00129.mcq-concept": 1,
     "MCQ-BAR-00129.mcq-remember": 1
   }

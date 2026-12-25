@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00283.mcq-concept.v2",
+      "id": "MCQ-TCP-00283.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Both §382 and SRLY stop buyers from using a corporation's old losses. Buying a loss corporation outright triggers both.\n\n- **§382** applies after an ownership change (5% shareholders up more than 50 points in three years). Each year, old losses are capped at the corporation's stock value × the long-term tax-exempt rate.\n- **SRLY** limits an old loss to the member's own contribution to CTI (80% of it for a post-2017 loss).\n- **Overlap rule:** if the corporation joins within six months of an ownership change, only §382 applies.\n\nThe group's 80% limit still applies. See [Losses Brought Into the Group: SRLY and §382](/tcp/entity-tax-compliance/consolidated-returns#losses-brought-into-the-group-srly-and-382).",
+      "text": "This question tests the overlap rule between the SRLY limit and §382.\n\nThe idea: both rules aim at the same abuse, buying a loss corporation to use its losses. When a group buys a loss corporation outright, the purchase triggers both. Rather than stack two limits, the regulations apply only §382 when the two events coincide.\n\nThe rules:\n\n- **§382** applies after an ownership change, an increase of more than 50 percentage points in ownership by 5% shareholders within three years. It caps the annual use of pre-change losses at the value of the loss corporation's stock times the long-term tax-exempt rate.\n- **SRLY** limits a loss from a year when the member was not in the group to the member's own contribution to CTI (80% of it for a post-2017 loss).\n- **The overlap rule:** if the corporation joins the group within six months of an ownership change, only §382 applies.\n- The group's 80% limit on CTI still applies.\n\n| Limit | Computation | Applies here? |\n|---|---|---|\n| §382 | $4,000,000 × 3.5% = $140,000 | Yes, and it binds |\n| Group's 80% limit | 80% × $1,000,000 = $800,000 | Yes, but it does not bind |\n| SRLY | 80% × $100,000 = $80,000 | No: overlap rule |\n\nThe group deducts $140,000, and CTI is $860,000. See [Losses Brought Into the Group: SRLY and §382](/tcp/entity-tax-compliance/consolidated-returns#losses-brought-into-the-group-srly-and-382).",
       "followups": [
         "When does the SRLY rule matter on its own?",
         "What if Salmon Logistics joined a year after the purchase?",
         "Does the overlap rule apply to capital loss carryovers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00283.mcq-steps.v2",
+      "id": "MCQ-TCP-00283.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Ownership change.** Buying 100% is more than 50 points.\n2. **Overlap rule.** It joins at the same time, so SRLY is off.\n3. **§382 limit.** $4,000,000 × 3.5% = $140,000.\n4. **Group limit.** 80% × $1,000,000 = $800,000.\n5. **Deduct the lowest** of $900,000, $140,000, and $800,000: $140,000.\n6. **CTI.** $1,000,000 - $140,000 = $860,000.\n\nThe answer is $860,000.",
+      "text": "1. **Test for an ownership change.** Grizzly buys 100% of Salmon Logistics, far more than a 50-point increase, so §382 applies.\n2. **Apply the overlap rule.** Salmon Logistics joins the group at the same moment as the ownership change, within six months, so the SRLY limit is turned off.\n3. **Compute the §382 limitation.** $4,000,000 × 3.5% = $140,000.\n4. **Compute the group's 80% limit.** 80% × $1,000,000 = $800,000.\n5. **Take the lowest of the NOL and the limits.** $900,000, $140,000, and $800,000: the deduction is $140,000.\n6. **Compute CTI.** $1,000,000 - $140,000 = $860,000. The other $900,000 - $140,000 = $760,000 carries forward.\n\nThe answer is $860,000.\n\nOn the exam, decide which regime applies before you compute anything. A purchase of 80% or more at once means §382 alone; a step from a long-held majority up to 80% means SRLY.",
       "followups": [
         "Which stock value goes into the §382 computation?",
         "How much 2026 tax does the Grizzly group pay?",
         "What if the long-term tax-exempt rate were 2%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00283.mcq-explain-choices": 1,
-    "MCQ-TCP-00283.mcq-concept": 2,
-    "MCQ-TCP-00283.mcq-steps": 2
+    "MCQ-TCP-00283.mcq-concept": 3,
+    "MCQ-TCP-00283.mcq-steps": 3
   }
 }

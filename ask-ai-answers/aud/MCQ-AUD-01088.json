@@ -3,33 +3,33 @@
   "hash": "283c4313edb9",
   "answers": [
     {
-      "id": "MCQ-AUD-01088.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01088.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to discuss it with management and ask if a qualified party was consulted. Heavy filter returns cast doubt on the 99.9% claim, and the science is outside the auditor's expertise.\n\n**Engage a specialist to test the filter and report on the claim.** The auditor does not audit other information or gather evidence to verify it.\n\n**Express a qualified opinion on the financial statements.** The statements are fairly presented. A problem in other information does not modify the opinion.\n\n**Describe the claim as a misstatement in the report's Other Information section.** That is for a misstatement the auditor has concluded exists and that remains uncorrected. So far there is only a doubt, not yet raised with management.\n\n**Discuss it with management and ask if a qualified party was consulted.** This is the answer. If the auditor still concluded the claim was materially misstated and management would not fix it, it would then escalate.",
+      "text": "The answer is to discuss it with management and ask if a qualified party was consulted. The high level of filter returns the auditor saw in auditing the allowance for sales returns gives it reason to doubt the 99.9% claim, so it raises the apparent misstatement. But the claim is outside the auditor's expertise, and for such a matter, discussing it with management and asking whether management has consulted a qualified party is usually enough.\n\n**Engage a specialist to test the filter and report on the claim.** The auditor does not audit the other information or gather evidence to verify it. Testing the product goes well beyond reading the information and considering it in light of what the auditor already knows.\n\n**Express a qualified opinion on the financial statements.** The statements, including the returns allowance, are fairly presented. A possible misstatement of the other information does not modify the opinion on the statements.\n\n**Describe the claim as a misstatement in the report's Other Information section.** The auditor describes a misstatement only after concluding that one exists and that it remains uncorrected after discussion with management and, if needed, those charged with governance. Polar's auditor has only a doubt, and it has not yet raised it with management.\n\n**Discuss it with management and ask if a qualified party was consulted.** This is the answer. It respects both sides of the auditor's role: the auditor acts on what its audit work told it, and it does not pretend to judge filtration science. If the discussion left the auditor concluding that the claim is materially misstated and management would not correct it, the auditor would then escalate as for any other misstatement of the other information.",
       "followups": [
         "Who counts as a qualified party here?",
         "What if management admits the claim is unsupported?",
         "Why don't the high returns affect the opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01088.mcq-concept.v2",
+      "id": "MCQ-AUD-01088.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The auditor reads the annual report as an informed reader, not an expert in everything in it. It considers other information against the statements and its audit knowledge, and discusses anything that appears materially misstated with management.\n\nFor a matter outside its knowledge, such as a scientific product claim, it is usually enough to ask whether management consulted a qualified party, such as legal counsel. The auditor does not audit or verify the claim.\n\nThe filter returns seen while auditing the sales returns allowance are enough to raise the claim, but not to conclude it is wrong. The opinion is not affected. See [Responding to a Problem](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#responding-to-a-problem).",
+      "text": "This question tests how far the auditor's duty goes when the other information makes a claim the auditor cannot judge. The idea is that the auditor reads the annual report as an informed reader, not as an expert in everything it covers.\n\nUnder AU-C 720, the auditor reads the other information, considers it against the financial statements and its knowledge from the audit, and remains alert for other information that appears to be materially misstated. When something appears misstated, it discusses the matter with management. The auditor is not expected to be an expert in every subject the other information touches. When a statement falls outside its knowledge, such as a scientific claim about a product, discussing it with management and asking whether management has consulted a qualified party, such as legal counsel, is usually enough. The auditor does not audit the claim or seek evidence to verify it.\n\nFor Polar, the audit gave the auditor a reason for doubt: the high level of filter returns it saw while auditing the allowance for sales returns. That is enough to raise the 99.9% claim with management. It is not enough to conclude that a misstatement exists, and the auditor lacks the expertise to settle the science. So it discusses the claim with management and asks whether a qualified party was consulted. The financial statements, including the returns allowance, are fairly presented, so the opinion is not affected. See [Responding to a Problem](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#responding-to-a-problem).",
       "followups": [
         "When does the auditor go to those charged with governance?",
         "Does the auditor need evidence before raising a concern?",
         "What if the filter claim were in a press release?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01088.mcq-explain-choices": 2,
-    "MCQ-AUD-01088.mcq-concept": 2,
+    "MCQ-AUD-01088.mcq-explain-choices": 3,
+    "MCQ-AUD-01088.mcq-concept": 3,
     "MCQ-AUD-01088.mcq-remember": 1
   }
 }

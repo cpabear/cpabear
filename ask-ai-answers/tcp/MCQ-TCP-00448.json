@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00448.mcq-concept.v2",
+      "id": "MCQ-TCP-00448.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Trust accounting income is the amount available to the income beneficiaries. The trust instrument decides what counts, then state law where the instrument is silent. It is not taxable income.\n\n| Item | Goes to | Cub Family Trust |\n|---|---|---:|\n| Taxable interest | Income | $40,000 |\n| Tax-exempt interest | Income | 6,000 |\n| Cash dividends | Income | 14,000 |\n| Half of the trustee fees | Charged to income | (4,000) |\n| Accounting income | | $56,000 |\n\nThe rest goes to corpus, the trust's principal: the $5,000 stock dividend, the $20,000 capital gain, and the other $4,000 of fees.\n\nSo tax-exempt interest counts in full although it is never taxed. The capital gain is left out although the trust pays tax on it. See [Trust Accounting Income](/tcp/entity-tax-compliance/trusts#trust-accounting-income).",
+      "text": "This question tests trust accounting income, the amount available to the income beneficiaries. It is set by the trust instrument first, and by state law where the instrument is silent. It is not taxable income.\n\n| Item | Goes to | Cub Family Trust |\n|---|---|---:|\n| Taxable interest | Income | $40,000 |\n| Tax-exempt interest | Income | 6,000 |\n| Cash dividends | Income | 14,000 |\n| Half of the trustee fees | Charged to income | (4,000) |\n| Accounting income | | $56,000 |\n\nThe rest goes to corpus: the $5,000 stock dividend, which is part of the principal investment, the $20,000 capital gain, and the other $4,000 of fees.\n\nTwo contrasts with taxable income help. Tax-exempt interest is in accounting income in full, though it is never taxed. The capital gain is out of accounting income, though it is taxable to the trust. Each item lands where the instrument puts it, which is why the instrument is the first thing to read.\n\nAccounting income matters later in the chapter: it is the amount a simple trust must distribute, and it is the base for dividing depreciation between the trust and its beneficiaries. See [Trust Accounting Income](/tcp/entity-tax-compliance/trusts#trust-accounting-income).",
       "followups": [
         "How does a depreciation reserve affect accounting income?",
         "Why is a stock dividend part of corpus?",
         "Who pays tax on the $20,000 capital gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00448.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00448.mcq-explain-choices": 1,
-    "MCQ-TCP-00448.mcq-concept": 2,
+    "MCQ-TCP-00448.mcq-concept": 3,
     "MCQ-TCP-00448.mcq-steps": 1
   }
 }

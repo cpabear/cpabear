@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01564.mcq-concept.v2",
+      "id": "MCQ-BAR-01564.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "While Bear controls Polar, moving shares to outsiders is just a deal among owners. It is an equity transaction.\n\n- Adjust the NCI's carrying amount for the ownership change.\n- Record any difference from the price in additional paid-in capital.\n- Record no gain or loss, do not remeasure, and leave goodwill and net assets unchanged.\n\nA loss of control would instead be treated as a sale. See [Control Is Kept: An Equity Transaction](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#control-is-kept-an-equity-transaction).",
+      "text": "The question tests how a parent accounts for a change in its ownership while it keeps control.\n\nThe idea: as long as Bear controls Polar, the consolidated group is the same before and after the sale. Bear has only moved 15% of Polar from its own share to the outside owners. A deal among the group's owners is an equity transaction, like issuing shares, so it produces no gain or loss.\n\nThe rule: when the parent keeps control, it adjusts the NCI's carrying amount for the change in ownership and records any difference between the price and that adjustment in additional paid-in capital. There is no gain or loss, and goodwill and the subsidiary's net assets do not change. Nothing is remeasured to fair value.\n\nApplied to Polar: the 15% sold carries $300,000 of Polar's $2,000,000 of net assets, so the NCI rises from $200,000 to $500,000. Bear received $270,000, $30,000 less than the carrying amount it gave up, so its APIC decreases by $30,000. The $1,800,000 appraisal plays no part, because nothing is remeasured while control is kept.\n\nThe contrast is a loss of control, which is treated as a sale, with a gain or loss in net income.\n\nSee [Control Is Kept: An Equity Transaction](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#control-is-kept-an-equity-transaction).",
       "followups": [
         "How does buying shares back from the NCI work?",
         "What changes if the sale leaves Bear without control?",
         "Why does the shortfall go to APIC instead of a loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01564.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01564.mcq-explain-choices": 1,
-    "MCQ-BAR-01564.mcq-concept": 2,
+    "MCQ-BAR-01564.mcq-concept": 3,
     "MCQ-BAR-01564.mcq-steps": 1
   }
 }

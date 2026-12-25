@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00751.mcq-concept.v3",
+      "id": "MCQ-TCP-00751.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "When insurance exceeds adjusted basis, a casualty produces a gain, which on depreciated equipment is recapture up to the depreciation taken. Recapture is usually taxed at once, but **§1033** lets the client defer it too by buying similar §1245 property within two years after the end of the year of the gain.\n\nGain is recognized only to the extent proceeds exceed the replacement's cost, and the deferred gain reduces its basis.\n\nSun Bear's $35,000 is all reinvested in the $55,000 forklift, so none is recognized, and the new basis is $55,000 - $35,000 = $20,000. See [Casualties and Thefts on Form 4684](/tcp/property-transactions/how-to-review-asset-disposition-schedules#casualties-and-thefts-on-form-4684).",
+      "text": "This question tests how §1033 deferral works for a casualty gain on depreciated equipment.\n\nWhen insurance exceeds the adjusted basis, a casualty produces a gain, not a loss. On depreciable property, that gain is recapture first. Recapture is normally recognized at once, even on an installment sale, but §1033 is different: the client can defer the gain by buying similar property within two years after the end of the year the gain is realized, and if the replacement is also §1245 property, the deferral covers the recapture too.\n\nHow much is deferred depends on reinvestment. Gain is recognized only to the extent the proceeds exceed the replacement's cost, and the deferred gain reduces the replacement's basis.\n\n| Sun Bear's forklift | Amount |\n|---|---:|\n| Insurance proceeds | $35,000 |\n| Adjusted basis after 100% bonus | 0 |\n| Realized gain, all potential §1245 recapture | $35,000 |\n| Proceeds not reinvested: $35,000 - $55,000, not below zero | $0 |\n| Gain recognized | $0 |\n| Replacement's cost | $55,000 |\n| Less deferred gain | (35,000) |\n| Replacement's basis | $20,000 |\n\nThe deferred recapture carries into the new forklift through its lower basis. The draft made two errors that go together: it treated the recapture as undeferrable, and it recorded the replacement at full cost. The answer is $0; $20,000. See [Casualties and Thefts on Form 4684](/tcp/property-transactions/how-to-review-asset-disposition-schedules#casualties-and-thefts-on-form-4684).",
       "followups": [
         "Does §1033 deferral require an election?",
         "How does a condemnation's replacement period differ?",
         "Must the replacement be the same kind of machine?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00751.mcq-steps.v3",
+      "id": "MCQ-TCP-00751.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Find the old basis.** $50,000 - $50,000 bonus depreciation = $0.\n2. **Compute the realized gain.** $35,000 - $0 = $35,000.\n3. **Check the replacement.** Timely and §1245 property, so deferral covers the recapture.\n4. **Find the recognized gain.** The $35,000 of proceeds does not exceed the $55,000 cost: **$0**.\n5. **Find the new basis.** $55,000 - $35,000 deferred = **$20,000**.",
+      "text": "1. **Find the old forklift's basis.** $50,000 cost - $50,000 of bonus depreciation = $0.\n2. **Compute the realized gain.** $35,000 of insurance - $0 = $35,000, all potential §1245 recapture because it is less than the $50,000 of depreciation.\n3. **Check the replacement.** Bought in October 2026, well within two years after the end of 2026, and §1245 property like the old forklift, so the deferral covers the recapture.\n4. **Compute the gain recognized.** Proceeds of $35,000 less the $55,000 replacement cost is below zero, so $0.\n5. **Compute the deferred gain.** $35,000 - $0 = $35,000.\n6. **Compute the new basis.** $55,000 - $35,000 = $20,000.\n7. **Answer in the order asked.** $0; $20,000.\n\nUnder §1033, the gain recognized is the proceeds not reinvested, never more than the realized gain. Compare the proceeds with the replacement's cost, not with the old asset's basis.",
       "followups": [
         "What if the replacement had cost $28,000?",
         "Is the casualty reported on Form 4684 or Form 4797?",
         "Does the new forklift's depreciation start from $20,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00751.mcq-explain-choices": 2,
-    "MCQ-TCP-00751.mcq-concept": 3,
-    "MCQ-TCP-00751.mcq-steps": 3
+    "MCQ-TCP-00751.mcq-concept": 4,
+    "MCQ-TCP-00751.mcq-steps": 4
   }
 }

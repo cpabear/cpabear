@@ -3,33 +3,33 @@
   "hash": "3d0fd233f038",
   "answers": [
     {
-      "id": "MCQ-AUD-00875.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00875.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an unmodified opinion on the receivables, in a separate report. After an adverse opinion, that is allowed when three conditions are met.\n\n**An unmodified opinion on the balance sheet, in a separate report.** A single statement is always a major portion of the complete set, so this is not allowed.\n\n**An unmodified opinion on the receivables, in a separate report.** This is the answer. No law prohibits it, it is not published with the adverse report, and receivables at 7% of total assets are not a major portion.\n\n**An unmodified opinion on the receivables, in the existing report.** That would be a piecemeal opinion, contradicting the adverse opinion.\n\n**No opinion on the receivables, in any report.** An adverse opinion does not rule out a later separate report when the conditions are met.",
+      "text": "The answer is an unmodified opinion on the receivables, in a separate report. After an adverse opinion on the complete set, a separate report on a specific element is allowed when three conditions are met, and Sloth's facts meet all three.\n\n**An unmodified opinion on the balance sheet, in a separate report.** A single financial statement is always treated as a major portion of the complete set. After an adverse opinion on the complete set, an unmodified opinion on the balance sheet is not allowed, even in a separate report.\n\n**An unmodified opinion on the receivables, in a separate report.** This is the answer. The three conditions are that no law or regulation prohibits the opinion, the report is not published together with the report containing the adverse opinion, and the element is not a major portion of the complete set. Receivables at 7% of total assets are not a major portion, the report goes only to the lender, and no law or regulation prohibits it.\n\n**An unmodified opinion on the receivables, in the existing report.** An opinion on a specific element in the report that contains the adverse opinion would be a piecemeal opinion, which would contradict the overall conclusion and appear to outweigh it.\n\n**No opinion on the receivables, in any report.** An adverse opinion on the complete set does not rule out every later opinion on its parts. A separate report on a specific element is allowed when the conditions are met.\n\nThe separate audit used materiality set for the receivables, as an audit of a specific element does. The 60% figure for investments explains why the complete set received an adverse opinion; it does not affect the receivables.",
       "followups": [
         "What if the lender planned to publish both reports together?",
         "Why is a whole statement always a major portion?",
         "Would the answer change after a disclaimer instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00875.mcq-concept.v2",
+      "id": "MCQ-AUD-00875.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A report with an adverse opinion or disclaimer on the whole may not include an unmodified opinion on any part. But AU-C 805 allows a separate engagement and report on a specific element, with its own materiality. After an adverse opinion or disclaimer, it may be unmodified only if:\n\n1. no law or regulation prohibits it;\n2. it is not published with the adverse or disclaimer report; and\n3. the element is not a major portion of the complete set.\n\nA single statement always counts as major. Sloth meets all three, with receivables at 7% of total assets. See [Reporting on a Single Statement or Element](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#reporting-on-a-single-statement-or-element).",
+      "text": "This question tests when an auditor may report on a specific element of statements that received an adverse opinion.\n\nTwo rules work together. The piecemeal rule says that a report with an adverse opinion or a disclaimer on the statements as a whole may not also include an unmodified opinion on any part of them. AU-C 805 then allows a separate engagement and report on a specific element, account, or item, with materiality set for that element. After an adverse opinion or a disclaimer, that separate report may carry an unmodified opinion only if:\n\n1. no law or regulation prohibits it;\n2. the report is not published together with the report containing the adverse opinion or disclaimer; and\n3. the element is not a major portion of the complete set.\n\nA single financial statement is always treated as a major portion, so an unmodified opinion on, say, the balance sheet is not allowed after an adverse opinion, even in a separate report.\n\nSloth's adverse opinion came from its accounting for investments, 60% of total assets. The lender wants audited receivables, 7% of total assets, which is not a major portion. The report goes only to the lender and will not be published with the adverse opinion, and no law or regulation prohibits it. All three conditions are met, so the auditor may issue an unmodified opinion on the receivables in a separate report. See [Reporting on a Single Statement or Element](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#reporting-on-a-single-statement-or-element).",
       "followups": [
         "Why must the reports not be published together?",
         "How does the piecemeal rule differ from this separate report?",
         "Why audit the receivables with lower materiality?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00875.mcq-explain-choices": 2,
-    "MCQ-AUD-00875.mcq-concept": 2,
+    "MCQ-AUD-00875.mcq-explain-choices": 3,
+    "MCQ-AUD-00875.mcq-concept": 3,
     "MCQ-AUD-00875.mcq-remember": 1
   }
 }

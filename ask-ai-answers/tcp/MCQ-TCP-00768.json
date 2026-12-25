@@ -3,45 +3,45 @@
   "hash": "204fa498b067",
   "answers": [
     {
-      "id": "MCQ-TCP-00768.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00768.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $80,000. Unrecaptured §1250 gain is the part of a building's gain that reflects its depreciation, taxed at up to 25%. Depreciation allowable counts, whether or not it was claimed.\n\n**$0.** Straight-line depreciation means no §1250 recapture (ordinary income). The part of the §1231 gain that reflects depreciation is still unrecaptured §1250 gain.\n\n**$30,000.** This is the gain above original cost, $420,000 - $390,000. It is taxed at 0%, 15%, or 20%, not 25%.\n\n**$60,000.** This uses only the depreciation claimed. A building listed for rent is in service even while vacant, so the 2021 and 2022 depreciation was allowable.\n\n**$80,000.** This is the answer. Adjusted basis is $390,000 - $80,000 = $310,000, so the gain is $420,000 - $310,000 = $110,000, all §1231 gain. With no other §1231 items or past losses, unrecaptured §1250 gain is the lesser of the $110,000 gain or the $80,000 of depreciation.",
+      "text": "The answer is $80,000. Basis falls by the depreciation allowable, so the gain reflects all $80,000 of it, and that part of a straight-line building's §1231 gain is unrecaptured §1250 gain.\n\n**$0.** This confuses §1250 recapture with unrecaptured §1250 gain. Straight-line depreciation leaves nothing to recapture as ordinary income, but the part of the §1231 gain that reflects depreciation is still unrecaptured §1250 gain, taxed at up to 25%.\n\n**$30,000.** This is the gain above the building's original cost: $420,000 - $390,000 = $30,000. That slice is taxed at 0%, 15%, or 20%. The 25% layer is the other part of the gain, the part that comes from depreciation.\n\n**$60,000.** This uses the depreciation Riley's returns claimed. A building listed for rent is in service even while it stands vacant, so depreciation was allowable for 2021 and 2022, and basis falls by depreciation allowed or allowable. With the missing $20,000 deducted through Form 3115 on the 2026 return, all $80,000 has been deducted, and the gain and the 25% layer both reflect it.\n\n**$80,000.** This is the answer. Adjusted basis is $390,000 - $80,000 = $310,000, so the gain is $420,000 - $310,000 = $110,000. There is no §1250 recapture, so all $110,000 is §1231 gain, and with no other §1231 items and no earlier §1231 losses, it is long-term capital gain. Unrecaptured §1250 gain is the lesser of the gain ($110,000) or the depreciation ($80,000), or $80,000. The other $30,000 is taxed at 0%, 15%, or 20%.",
       "followups": [
         "How does Form 3115 recover the missed $20,000?",
         "Why is a vacant building listed for rent still in service?",
         "Where does unrecaptured §1250 gain go on Schedule D?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00768.mcq-concept.v3",
+      "id": "MCQ-TCP-00768.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Depreciation lowers basis whether or not the owner claimed it, and it shows up in the gain when a building sells. A building listed for rent is in service even while vacant.\n\n- **Adjusted basis** is cost less depreciation allowed or allowable.\n- A straight-line building has no **§1250 recapture**, so its whole gain is §1231 gain.\n- **Unrecaptured §1250 gain** is the lesser of the gain or the depreciation, limited to the net §1231 gain and reduced first by any lookback (ordinary income for earlier §1231 losses). It is taxed at up to 25%.\n- Depreciation missed on two returns in a row can generally be recovered on **Form 3115** with the current return.\n\nSo all $80,000 counts for Riley, not just the $60,000 claimed. See [Solution](/tcp/property-transactions/reviewing-asset-disposition-schedules#solution).",
+      "text": "This question tests two rules that work together: basis falls by the depreciation allowable, not just the depreciation claimed, and the part of a building's gain that reflects depreciation is taxed at up to 25%.\n\nIn plain English, the tax law treats depreciation as taken whether or not the owner took it. A building listed for rent is in service even while it stands vacant, so Riley's depreciation for 2021 and 2022 was allowable, and basis came down by it. When the building sells, the gain includes that depreciation.\n\nThe rules:\n\n1. **Adjusted basis** is cost less depreciation allowed or allowable.\n2. **§1250 recapture** is zero for a building depreciated straight-line, so its whole gain is §1231 gain.\n3. **Unrecaptured §1250 gain** is the lesser of the gain or the depreciation, limited to the net §1231 gain and reduced first by any lookback. It is long-term capital gain taxed at up to 25%.\n4. Depreciation missed on two consecutive returns can generally be recovered by filing **Form 3115** with the current return.\n\n| Riley's building | Amount |\n|---|---:|\n| Price allocated to the building | $420,000 |\n| Adjusted basis ($390,000 - $80,000) | 310,000 |\n| Gain, all §1231 | $110,000 |\n| Unrecaptured §1250 gain (lesser of gain or $80,000) | $80,000 |\n| Rest, taxed at 0%, 15%, or 20% | $30,000 |\n\nRiley has no other §1231 items and no lookback, so nothing reduces the 25% layer. With the missing $20,000 deducted through Form 3115 on the 2026 return, all $80,000 has been deducted, so the answer is $80,000. Logan's exercise raises his depreciation to $187,500 for the same reason in its [Solution](/tcp/property-transactions/reviewing-asset-disposition-schedules#solution).",
       "followups": [
         "What if the building had been sold at a loss?",
         "How does the lookback reduce unrecaptured §1250 gain?",
         "Would a corporation have a §291 amount here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00768.mcq-steps.v3",
+      "id": "MCQ-TCP-00768.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Find the depreciation that reduces basis.** The full $80,000 allowable, not the $60,000 claimed, since the vacant building was still in service.\n2. **Compute adjusted basis.** $390,000 - $80,000 = $310,000.\n3. **Compute the gain.** $420,000 - $310,000 = $110,000. It is all §1231 gain, with no §1250 recapture on a straight-line building.\n4. **Net and check the lookback.** No other §1231 items or earlier losses, so it is all long-term capital gain.\n5. **Take the lesser of gain or depreciation.** $80,000, taxed at up to 25%. The other $30,000 is taxed at 0%, 15%, or 20%.",
+      "text": "1. **Find the depreciation that reduces basis.** Basis falls by depreciation allowed or allowable. The building was in service while listed for rent, so the full $80,000 counts, not the $60,000 claimed.\n2. **Compute adjusted basis.** $390,000 - $80,000 = $310,000.\n3. **Compute the gain on the building.** $420,000 - $310,000 = $110,000. There were no selling expenses to add to basis.\n4. **Check for §1250 recapture.** The building was depreciated straight-line, so there is none, and all $110,000 is §1231 gain.\n5. **Net §1231 items and check the lookback.** Riley has no other §1231 items and no §1231 losses in earlier years, so the $110,000 is a net §1231 gain, all long-term capital gain.\n6. **Take the lesser of the gain or the depreciation.** Lesser of $110,000 or $80,000 = $80,000, taxed at up to 25%.\n7. **Split out the rest.** $110,000 - $80,000 = $30,000, the gain above original cost, taxed at 0%, 15%, or 20%.\n\nAnswer: $80,000.\n\nWhen a building stood empty, ask whether it was in service. Listed for rent means it was, and its depreciation counts whether or not it was claimed.",
       "followups": [
         "What if Riley had a $20,000 nonrecaptured §1231 loss?",
         "How is the 25% gain entered on Schedule D?",
         "Does the Form 3115 deduction go on Schedule E?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00768.mcq-explain-choices": 3,
-    "MCQ-TCP-00768.mcq-concept": 3,
-    "MCQ-TCP-00768.mcq-steps": 3
+    "MCQ-TCP-00768.mcq-explain-choices": 4,
+    "MCQ-TCP-00768.mcq-concept": 4,
+    "MCQ-TCP-00768.mcq-steps": 4
   }
 }

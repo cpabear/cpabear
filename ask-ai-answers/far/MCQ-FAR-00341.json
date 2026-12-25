@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00341.mcq-concept.v2",
+      "id": "MCQ-FAR-00341.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When the estimated retirement cost changes, the liability changes by the present value of the change. The asset retirement cost moves with it, so the effect flows through later depreciation rather than hitting income at once.\n\nThe rate depends on direction:\n\n- **Increase:** the current credit-adjusted risk-free rate. It is a new layer.\n- **Decrease:** the original rate. It reduces a layer already recorded.\n\nPeriods run from the revision to settlement, here 6.\n\nSee [Asset Retirement Obligations (ASC 410-20)](/far/liabilities/current-liabilities-and-contingencies#asset-retirement-obligations-asc-410-20).",
+      "text": "This question tests how a change in the estimated retirement cost is measured for an asset retirement obligation (ARO).\n\nIn plain English: an ARO is carried at the present value of the future retirement cost. When the estimate of that cost changes, the liability changes by the present value of the change, and the asset retirement cost moves with it, so the change flows through future depreciation rather than hitting income at once.\n\nThe rule is in the rate:\n\n| Revision | Discount rate | Why |\n|---|---|---|\n| Increase in estimated cash flows | Current credit-adjusted risk-free rate | Adds a new layer to the obligation, measured like a new liability |\n| Decrease in estimated cash flows | Original rate used when the obligation was first recognized | Reduces the layer already recorded, at the rate it was recorded at |\n\nThe periods run from the revision to the settlement date.\n\nApplied to Panda: the estimate falls by $200,000, so use the original 6%. The removal is due at the end of Year 10, and the revision happens at the beginning of Year 5, leaving 6 periods (Years 5 through 10). $200,000 × 0.704961 = $140,992. Panda reduces both the ARO and the storage facility's asset retirement cost by $140,992. From Year 5 on, accretion is computed on the reduced liability, and depreciation on the reduced asset retirement cost. See [Asset Retirement Obligations (ASC 410-20)](/far/liabilities/current-liabilities-and-contingencies#asset-retirement-obligations-asc-410-20).",
       "followups": [
         "How does ASC 420 treat a revised exit cost estimate?",
         "What is accretion's rate after the revision?",
         "How is the settlement gain or loss measured later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00341.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00341.mcq-explain-choices": 1,
-    "MCQ-FAR-00341.mcq-concept": 2,
+    "MCQ-FAR-00341.mcq-concept": 3,
     "MCQ-FAR-00341.mcq-steps": 1
   }
 }

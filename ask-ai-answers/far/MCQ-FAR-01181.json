@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01181.mcq-concept.v2",
+      "id": "MCQ-FAR-01181.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An exit cost liability is recorded at present value. It grows toward the payments as they get closer. That growth is **accretion expense**, which is not interest cost and is never capitalized.\n\nUnder ASC 420, accretion and any change in estimated cash flows, up or down, use the rate from the first measurement. An asset retirement obligation differs: an increase uses the current rate.\n\nSo Bear ignores the new 10% rate. See [Changes in Exit Cost Liabilities](/far/liabilities/current-liabilities-and-contingencies#changes-in-exit-cost-liabilities).",
+      "text": "This question tests how an exit cost liability changes after it is first recognized. A liability measured at present value is smaller than the cash that will be paid. As the payment dates approach, the discount unwinds and the liability grows toward the payments; that growth is accretion expense.\n\nThe rule, under ASC 420: the liability changes for two reasons. The passage of time increases it through accretion expense, which is not interest cost and is never capitalized. A revision of the estimated cash flows is remeasured using the credit-adjusted risk-free rate used when the liability was first measured, whether the estimate rises or falls. Both use the original rate, so a later change in the company's rate affects neither. This differs from an asset retirement obligation, where an increase in the estimate is discounted at the current rate.\n\nApplied to Bear: the liability started at $25,000 × 3.312127 = $82,803 at 8%. Year 2 accretion of $6,624 and the $25,000 payment brought it to $64,427, the present value of the three payments left ($25,000 × 2.577097). Year 3 accretion is $64,427 × 8% = $5,154. The rise in Bear's rate to 10% changes nothing, because the original rate governs.\n\nThe chapter's section on [Changes in Exit Cost Liabilities](/far/liabilities/current-liabilities-and-contingencies#changes-in-exit-cost-liabilities) works a similar contract at 6%.",
       "followups": [
         "How would a $5,000 increase in each payment be measured?",
         "Where is a remeasurement reported in the income statement?",
         "How does this compare with revising an asset retirement obligation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01181.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-01181.mcq-explain-choices": 1,
-    "MCQ-FAR-01181.mcq-concept": 2,
+    "MCQ-FAR-01181.mcq-concept": 3,
     "MCQ-FAR-01181.mcq-steps": 1
   }
 }

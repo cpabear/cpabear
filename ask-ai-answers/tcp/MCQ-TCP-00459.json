@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00459.mcq-concept.v2",
+      "id": "MCQ-TCP-00459.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A non-grantor trust must file Form 1041 if any one of three tests is met:\n\n1. It has **any taxable income**.\n2. Its **gross income is $600 or more**.\n3. It has a **beneficiary who is a nonresident alien**.\n\nAll four trusts have only $500 of gross income and no nonresident alien beneficiary. So only taxable income matters. The trusts that distribute all $500 have none. The one that distributes $450 keeps $500 - $450 = $50, which its $100 exemption covers.\n\nThe complex trust that keeps all $500 has $500 - $100 = $400 of taxable income, so it must file. See [Filing Form 1041](/tcp/entity-tax-compliance/trusts#filing-form-1041).",
+      "text": "This question tests who must file Form 1041. A non-grantor trust files if it meets any one of three tests:\n\n1. It has **any taxable income**.\n2. Its **gross income is $600 or more**.\n3. It has a **beneficiary who is a nonresident alien**.\n\nThe tests are separate, so a trust with small gross income must still file if anything is left taxable after its deductions and exemption.\n\n| Trust | Gross income | Distribution deduction | Exemption | Taxable income | Must file? |\n|---|---:|---:|---:|---:|---|\n| Simple, distributes $500 | $500 | $500 | $300 | $0 | No |\n| Complex, distributes $500 | 500 | 500 | 100 | 0 | No |\n| Complex, distributes $450 | 500 | 450 | 100 | 0 | No |\n| Complex, accumulates $500 | 500 | 0 | 100 | 400 | Yes |\n\nAll four fall short of $600 of gross income, and none has a nonresident alien beneficiary, so the taxable income test decides. Only the trust that keeps everything has income left after its $100 exemption: $500 - $100 = $400.\n\nFor a calendar-year trust, the return is due April 15, with an automatic 5½-month extension available. See [Filing Form 1041](/tcp/entity-tax-compliance/trusts#filing-form-1041).",
       "followups": [
         "Does a trust pay estimated tax like an individual?",
         "Can a trust choose a fiscal year?",
         "What if one beneficiary were a nonresident alien?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00459.mcq-explain-choices": 1,
-    "MCQ-TCP-00459.mcq-concept": 2,
+    "MCQ-TCP-00459.mcq-concept": 3,
     "MCQ-TCP-00459.mcq-remember": 1
   }
 }

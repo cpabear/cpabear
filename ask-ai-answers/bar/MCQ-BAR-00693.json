@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00693.mcq-concept.v2",
+      "id": "MCQ-BAR-00693.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Goodwill and acquisition-date fair value adjustments belong to the foreign entity and are kept in its functional currency. Under the current rate method, they are translated at the balance sheet date rate, like its other assets.\n\nSo the dollar amount of goodwill moves with the pound. A drop goes to OCI as a translation adjustment. It is not an impairment loss.\n\nA subsidiary remeasured into dollars is different: its goodwill keeps its historical dollar amount. See [Translation in the Consolidation Process](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#translation-in-the-consolidation-process).",
+      "text": "This question tests where goodwill from a foreign acquisition belongs for translation.\n\nThe idea: when Bear bought Grizzly, it paid for a business that earns pounds, and the goodwill is part of that business, just like Grizzly's equipment and receivables. So ASC 830 treats goodwill and the acquisition-date fair value adjustments as assets and liabilities of the foreign entity, kept in its functional currency. When Grizzly's statements are translated, goodwill goes along at the current rate.\n\n| Date | Rate | Goodwill in dollars |\n|---|---|--:|\n| Acquisition | $1.40 | $280,000 |\n| December 31, Year 1 | 1.30 | 260,000 |\n| December 31, Year 2 | 1.25 | 250,000 |\n\nEach year's change is part of the translation adjustment in OCI, not an impairment loss. The goodwill has not lost value in pounds; the pound has lost value in dollars. In Year 2, £200,000 × ($1.30 - $1.25) = $10,000 of the translation loss in OCI comes from goodwill.\n\nContrast a subsidiary whose functional currency is the dollar: it is remeasured, and its goodwill, a nonmonetary asset, keeps its historical dollar amount. Grizzly's functional currency is the pound, so its goodwill is translated: $250,000. See [Translation in the Consolidation Process](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#translation-in-the-consolidation-process).",
       "followups": [
         "How is depreciation of a fair value adjustment translated?",
         "Does goodwill's part of the CTA stay in consolidated AOCI?",
         "How much of the decline arose in Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00693.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00693.mcq-explain-choices": 1,
-    "MCQ-BAR-00693.mcq-concept": 2,
+    "MCQ-BAR-00693.mcq-concept": 3,
     "MCQ-BAR-00693.mcq-steps": 1
   }
 }

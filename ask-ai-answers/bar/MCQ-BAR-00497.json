@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00497.mcq-concept.v2",
+      "id": "MCQ-BAR-00497.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Before a company shows that a product can be built to its design, spending is research and development. Feasibility is reached when it completes either:\n\n- a detailed program design, or\n- without one, a working model tested and confirmed to match the product design.\n\nCosts are then capitalized until general release, when amortization begins. A funding commitment does not start capitalization. See [Scope and Technological Feasibility](/bar/technical-accounting-assets-and-revenue/internally-developed-software#scope-and-technological-feasibility).",
+      "text": "This question tests the milestone that starts capitalization for software to be sold. Until a company has shown the product can actually be built to its design, its spending is research: the outcome is uncertain, so the costs are research and development expense. Technological feasibility marks the point where that uncertainty is resolved.\n\nThe rule under ASC 985-20: technological feasibility is established when the company has completed either:\n\n- a detailed program design, or\n- if it does not use one, a working model that has been tested and confirmed to be consistent with the product design.\n\nCosts are capitalized from that point until the product is available for general release, when amortization begins.\n\n| Event | Role for software to be sold |\n|---|---|\n| Funding commitment | None; it starts capitalization only for internal-use software |\n| Coding begins | None; coding before feasibility is R&D |\n| Tested working model, with no detailed program design | Capitalization starts |\n| General release | Capitalization stops; amortization starts |\n\nPanda prepares no detailed program design, so its working model, once tested against the product design, is the milestone. In practice the working model often comes close to release, so little is capitalized. See [Scope and Technological Feasibility](/bar/technical-accounting-assets-and-revenue/internally-developed-software#scope-and-technological-feasibility).",
       "followups": [
         "How are costs after general release treated?",
         "How is the capitalized game cost amortized?",
         "Does buying a finished component skip the milestone test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00497.mcq-explain-choices": 1,
-    "MCQ-BAR-00497.mcq-concept": 2,
+    "MCQ-BAR-00497.mcq-concept": 3,
     "MCQ-BAR-00497.mcq-remember": 1
   }
 }

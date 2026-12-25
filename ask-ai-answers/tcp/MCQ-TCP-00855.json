@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00855.mcq-concept.v2",
+      "id": "MCQ-TCP-00855.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each year a taxpayer takes the larger of itemized deductions or the standard deduction. For joint filers in 2026 that is $32,200, plus $1,650 for each spouse 65 or older.\n\nSome deductions come on top either way. The senior deduction is one: $6,000 per spouse 65 or older, reduced by 6% of MAGI over $150,000. The qualified business income (QBI) deduction is another.\n\nSo compare itemized deductions with the standard deduction including age additions.\n\nSee [Deductions: Itemize or Take the Standard Deduction](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deductions-itemize-or-take-the-standard-deduction).",
+      "text": "The question tests the itemize-or-standard choice and which deductions sit outside it.\n\nEach year, a taxpayer deducts the larger of itemized deductions or the standard deduction. For a 2026 joint return, the standard deduction is $32,200, plus $1,650 for each spouse 65 or older. Some deductions are allowed either way and do not affect the choice, such as the senior deduction and the QBI deduction. The senior deduction is $6,000 for each spouse 65 or older, reduced by 6% of MAGI over $150,000 on a joint return.\n\nThe practical point for year-end planning is to compare itemized deductions with the right standard deduction, including the additional amounts for age, before deciding whether bunching or prepaying deductions would help.\n\nEllis and Jamie are both over 65, so their standard deduction is $32,200 + $3,300 = $35,500. Their itemized deductions of $34,000 fall short, so they take the standard deduction. Their MAGI of $120,000 is under $150,000, so each takes the full $6,000 senior deduction, $12,000 in all. Their total deductions from AGI are $35,500 + $12,000 = $47,500. With itemized deductions this close to the line, a year of bunched charitable gifts could let them itemize in that year.\n\nSee [Deductions: Itemize or Take the Standard Deduction](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deductions-itemize-or-take-the-standard-deduction).",
       "followups": [
         "How does a donor-advised fund make bunching practical?",
         "What if only one spouse were 65?",
         "Does the QBI deduction depend on itemizing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00855.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00855.mcq-explain-choices": 1,
-    "MCQ-TCP-00855.mcq-concept": 2,
+    "MCQ-TCP-00855.mcq-concept": 3,
     "MCQ-TCP-00855.mcq-steps": 1
   }
 }

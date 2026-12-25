@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01329.mcq-concept.v2",
+      "id": "MCQ-FAR-01329.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The buyer carries intercompany goods at the seller's price. To get back to the group's cost, remove the seller's profit.\n\nA gross margin on sales is already a share of the selling price, so apply it directly. A markup on cost must be restated first: markup ÷ (1 + markup).\n\nAll of the profit comes out of inventory. Because this sale is upstream, Bear and the noncontrolling interest share it 70/30.\n\nSee [Markups on Cost and Gross Margins on Sales](/far/special-topics-and-transactions/consolidated-financial-statements#markups-on-cost-and-gross-margins-on-sales).",
+      "text": "The question tests how to find unrealized intercompany profit when the profit is given as a percentage, and which base that percentage uses.\n\nThe idea: the buyer carries intercompany goods at the seller's selling price. To bring them back to the group's cost, you remove the seller's profit, and you need that profit as a share of the selling price.\n\nThe rule: a gross margin on sales is already a percentage of the selling price, so it applies directly to the buyer's inventory. A markup on cost is a percentage of cost, so first restate it as a share of the selling price: markup ÷ (1 + markup). A 25% markup on cost, for example, is 25/125, or 20%, of the selling price.\n\nApplied here: Polar earns a 20% gross margin on sales, so the profit in Bear's $90,000 of goods is 20% × $90,000 = $18,000, and the goods are reported at $72,000. Had Polar marked its goods up 20% on cost, the profit would be $90,000 × 20/120 = $15,000. The sale is upstream, so the $18,000 is shared 70/30 between Bear and the noncontrolling interest, but all of it comes out of inventory.\n\nSee [Markups on Cost and Gross Margins on Sales](/far/special-topics-and-transactions/consolidated-financial-statements#markups-on-cost-and-gross-margins-on-sales).",
       "followups": [
         "How do I convert a gross margin to a markup?",
         "Would a downstream sale change the inventory amount?",
         "What entry removes the unrealized profit from inventory?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01329.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-01329.mcq-explain-choices": 1,
-    "MCQ-FAR-01329.mcq-concept": 2,
+    "MCQ-FAR-01329.mcq-concept": 3,
     "MCQ-FAR-01329.mcq-steps": 1
   }
 }

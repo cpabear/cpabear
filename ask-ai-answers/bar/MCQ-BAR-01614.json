@@ -3,28 +3,28 @@
   "hash": "bc2e4271c24e",
   "answers": [
     {
-      "id": "MCQ-BAR-01614.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01614.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $24,000. The selling profit is deferred, so the net investment starts at the $96,000 carrying amount. Everything Kodiak recovers above that is interest.\n\n**$4,000.** This takes four payments, $100,000, less $96,000. It leaves out the $20,000 guaranteed residual.\n\n**$9,103.** This is only the deferred profit, $105,103 - $96,000. Kodiak also earns interest for financing the equipment.\n\n**$14,897.** This takes the $120,000 of total cash less $105,103. That is sales-type interest, with the profit booked at the start.\n\n**$24,000.** This is the answer. Payments plus residual are $120,000, and $120,000 - $96,000 = $24,000.",
+      "text": "The answer is $24,000. A direct financing lease defers any selling profit into the net investment, so over the lease, interest income equals everything the lessor recovers less a net investment measured without the profit.\n\n**$4,000.** This takes the four payments, $100,000, less the $96,000 net investment, and leaves out the $20,000 guaranteed residual. That residual is still in the net investment at the end of the lease; Kodiak recovers it when the equipment comes back, or from the insurer if the equipment is worth less. Interest is earned on that part too.\n\n**$9,103.** This is only the deferred selling profit, $105,103 - $96,000. That profit does come into income through interest, but Kodiak also earns interest for financing the equipment, $14,897 over the term.\n\n**$14,897.** This is the interest on a $105,103 net investment, $120,000 - $105,103. That is the sales-type treatment, which recognizes the $9,103 profit at commencement. A direct financing lease defers the profit, so the net investment is lower and the interest higher.\n\n**$24,000.** This is the answer: $100,000 of payments plus the $20,000 residual, less the $96,000 net investment.\n\n| | Sales-type | Direct financing |\n|---|---:|---:|\n| Profit at commencement | $9,103 | $0 |\n| Net investment | $105,103 | $96,000 |\n| Interest over the lease | $14,897 | $24,000 |\n| Total income | $24,000 | $24,000 |\n\nTotal income is the same either way; a direct financing lease moves the profit from commencement into interest.",
       "followups": [
         "What if the carrying amount equaled the fair value?",
         "What if Kodiak had paid a $2,000 commission?",
         "What entry records the equipment's return at the end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01614.mcq-concept.v2",
+      "id": "MCQ-BAR-01614.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A direct financing lease is accounted for like a sales-type lease, except that no selling profit is booked at commencement. The profit is deferred in the net investment and earned as part of interest. A selling loss is still recognized at once.\n\nSo Kodiak's net investment starts at $105,103 - $9,103 = $96,000, the carrying amount. Interest is everything it recovers above that. Total income matches a sales-type lease; only the timing differs.\n\nSee [Direct Financing Leases](/bar/technical-accounting-combinations-and-reporting/leases#direct-financing-leases).",
+      "text": "The question tests how a direct financing lease differs from a sales-type lease.\n\nThe idea: a direct financing lease arises when the lessee has not effectively bought the asset, but the payments plus a third party's residual guarantee give the lessor back substantially all of its value. The lessor is treated as a lender rather than a seller, so it books no profit at the start. Any profit built into the payments is earned over the lease, as part of the interest.\n\nThe rule: a direct financing lease is accounted for like a sales-type lease, with one difference: the lessor does not recognize a selling profit at commencement. The profit is deferred and included in the net investment, so it comes into income over the lease term through the interest rate. A selling loss is still recognized at commencement, and initial direct costs are included in the net investment.\n\nApplied to Kodiak: the lease receivable is $105,103, but the $9,103 profit over the $96,000 carrying amount is deferred, so the net investment is $96,000. Kodiak recovers $100,000 of payments plus the $20,000 guaranteed residual, so interest over the four years totals $120,000 - $96,000 = $24,000, which includes the $9,103 deferred profit.\n\nSee [Direct Financing Leases](/bar/technical-accounting-combinations-and-reporting/leases#direct-financing-leases).",
       "followups": [
         "How does a lessor decide a lease is direct financing?",
         "What if Kodiak's carrying amount exceeded fair value?",
         "What entry does Kodiak make when the equipment returns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01614.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01614.mcq-explain-choices": 2,
-    "MCQ-BAR-01614.mcq-concept": 2,
+    "MCQ-BAR-01614.mcq-explain-choices": 3,
+    "MCQ-BAR-01614.mcq-concept": 3,
     "MCQ-BAR-01614.mcq-steps": 1
   }
 }

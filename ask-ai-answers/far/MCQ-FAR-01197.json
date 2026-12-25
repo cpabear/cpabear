@@ -3,28 +3,28 @@
   "hash": "dbc3a67b251f",
   "answers": [
     {
-      "id": "MCQ-FAR-01197.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01197.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $6,000; $18,000. The guarantor records the $30,000 fee as a liability for standing ready to pay. It moves to income as the risk runs off, here evenly over five years.\n\n**$0; $0.** This took all $30,000 as income when it was received in Year 1. The fee pays for a five-year promise, so it is earned over five years.\n\n**$0; $30,000.** This holds the whole fee until the guarantee ends. The risk declines as time passes, so part of the fee is earned each year.\n\n**$6,000; $18,000.** This is the answer. Yearly income is $30,000 ÷ 5 = $6,000. After two years, $12,000 has been earned, so the liability is $30,000 - $12,000 = $18,000.\n\n**$6,000; $24,000.** The Year 2 income is right, but this reduces the liability for Year 2 only. Another $6,000 was released in Year 1.",
+      "text": "The answer is $6,000; $18,000. A guarantor records a guarantee fee as a liability for its stand-ready obligation and releases it to income as it is released from risk, here evenly over five years.\n\n**$0; $0.** This recognizes the whole $30,000 fee as income when Polar received it in Year 1, leaving nothing for later years. The fee pays for a promise that runs five years, so it is a liability first and is earned over the term.\n\n**$0; $30,000.** This keeps the whole fee as a liability until the guarantee ends, as if Polar earned nothing until it was released from the whole obligation. Polar is released from risk as time passes, so it reduces the liability systematically, $6,000 a year.\n\n**$6,000; $18,000.** Each year, $30,000 ÷ 5 = $6,000 moves from the liability to guarantee fee income. By December 31, Year 2, two years have passed, so the liability is $30,000 - $12,000 = $18,000, and Year 2 income is $6,000.\n\n**$6,000; $24,000.** This gets Year 2 income right but reduces the liability for Year 2 only. Polar also released $6,000 in Year 1, so the balance at the end of Year 2 is $18,000, not $24,000.\n\nDefault being remote does not change the entries: the stand-ready obligation is recognized at inception however unlikely payment is. Polar also discloses the $600,000 maximum potential amount of future payments.",
       "followups": [
         "What else does Polar disclose about the guarantee?",
         "What if Cub were Polar's subsidiary?",
         "How is the chance of actually paying accounted for?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01197.mcq-concept.v2",
+      "id": "MCQ-FAR-01197.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A guarantee carries two obligations: to stand ready for the whole term, and to pay if the borrower defaults. Standing ready is real from day one, even when default is remote.\n\n- At the start, record a liability at the **fair value** of standing ready. An arm's-length fee from an unrelated party, in a standalone deal, serves as fair value.\n- Reduce it, crediting income, as the guarantor is released from risk, usually by systematic amortization over the term.\n- Disclose the guarantee, including the maximum potential future payments, even if payment is remote.\n\nSo Polar records $30,000 and releases $6,000 a year, leaving $18,000 after two years.\n\nSee [Guarantees](/far/liabilities/contingencies-and-commitments#guarantees).",
+      "text": "This question tests how a guarantor accounts for a guarantee issued for a fee.\n\nThe idea: a guarantee creates two obligations at once. The guarantor must stand ready to pay for the whole term, and it must actually pay if the borrower defaults. The default may be remote, but the stand-ready obligation is real from the first day, and the fee is what the guarantor charges for it.\n\nThe rule (ASC 460):\n\n- At inception, the guarantor recognizes a liability for the **fair value** of its stand-ready obligation, even when payment is remote. A fee from a standalone, arm's-length transaction with an unrelated party is used as that fair value.\n- The liability is reduced, with a credit to income, as the guarantor is released from risk, usually by systematic amortization over the term.\n- The guarantor discloses the guarantee, including the maximum potential amount of future payments, even when payment is remote.\n\nApplied to Polar: the $30,000 arm's-length fee is the fair value, so Polar records it as a guarantee liability on January 1, Year 1. Straight-line over five years releases $6,000 a year to guarantee fee income. At December 31, Year 2, two years have passed, so the liability is $18,000, and Year 2 income is $6,000:\n\n```journal\nDec 31, Year 2\nDr. Guarantee liability[l] 6,000\n    Cr. Guarantee fee income[r] 6,000\n```\n\nThe chapter explains guarantees in [Guarantees](/far/liabilities/contingencies-and-commitments#guarantees).",
       "followups": [
         "What if Polar received no fee for the guarantee?",
         "Which guarantees are disclosed but not recognized?",
         "What if Cub's default became probable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01197.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01197.mcq-explain-choices": 2,
-    "MCQ-FAR-01197.mcq-concept": 2,
+    "MCQ-FAR-01197.mcq-explain-choices": 3,
+    "MCQ-FAR-01197.mcq-concept": 3,
     "MCQ-FAR-01197.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00768.mcq-concept.v2",
+      "id": "MCQ-BAR-00768.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In an operating lease, the lessor records lease income straight-line, even when payments rise.\n\nIn the early years, income is more than the cash collected. The **cumulative** gap is a deferred rent receivable. Later, larger payments collect it, and it reaches zero by the end of the lease. If payments run ahead of income, the gap is a liability.\n\nSo Kodiak's Year 2 balance includes the gaps from both years. The commission and depreciation do not affect it.\n\nSee [Operating Leases](/bar/technical-accounting-combinations-and-reporting/leases#operating-leases).",
+      "text": "This question tests what straight-line lease income does to an operating lessor's balance sheet when the payments rise.\n\nThe idea: Panda pays for four years of use with payments that climb each year, but each year's use of the warehouse is worth the same. So Kodiak recognizes the same income every year. In the early years, that income is more than the cash it collects, and the gap is rent Kodiak has earned but not yet received. In the later years, the larger payments collect it.\n\nThe rule: in an operating lease, the lessor recognizes lease income on a straight-line basis over the lease term, even if the payments are uneven. The cumulative difference between income recognized and payments received is a deferred rent receivable (or, if payments run ahead, a liability).\n\n| Year | Payment | Lease income | Change in receivable | Ending receivable |\n|---|--:|--:|--:|--:|\n| 1 | $100,000 | $115,000 | $15,000 | $15,000 |\n| 2 | 110,000 | 115,000 | 5,000 | 20,000 |\n| 3 | 120,000 | 115,000 | (5,000) | 15,000 |\n| 4 | 130,000 | 115,000 | (15,000) | 0 |\n\nThe Year 2 entry:\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 110,000\nDr. Deferred Rent Receivable[a] 5,000\nCr. Lease Income[r] 115,000\n```\n\nAt December 31, Year 2, the receivable is $20,000. See [Operating Leases](/bar/technical-accounting-combinations-and-reporting/leases#operating-leases).",
       "followups": [
         "What if the payments declined each year instead?",
         "How is the $8,000 commission expensed each year?",
         "Why doesn't Kodiak derecognize the warehouse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00768.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00768.mcq-explain-choices": 1,
-    "MCQ-BAR-00768.mcq-concept": 2,
+    "MCQ-BAR-00768.mcq-concept": 3,
     "MCQ-BAR-00768.mcq-steps": 1
   }
 }

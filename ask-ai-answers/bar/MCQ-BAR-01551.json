@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01551.mcq-concept.v2",
+      "id": "MCQ-BAR-01551.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Polar controls Kodiak, so it records 100% of the net assets. The 40% it does not own appears in equity as the NCI.\n\n- Record all identifiable net assets at fair value.\n- Measure the NCI at fair value, usually from the market price of shares not bought.\n- Goodwill = consideration + NCI fair value - identifiable net assets (full goodwill).\n- The acquirer's price can include a control premium, so the NCI's per-share value may be lower.\n\nSo the NCI is $1,080,000 and goodwill $380,000.\n\nSee [Noncontrolling Interest](/bar/technical-accounting-combinations-and-reporting/business-combinations#noncontrolling-interest).",
+      "text": "The question tests how the noncontrolling interest (NCI) is measured when the acquirer obtains control with less than 100% of the shares.\n\nThe idea: Polar controls all of Kodiak, so it records all of Kodiak's identifiable assets and liabilities, not just 60% of them. The 40% it does not own belongs to outside shareholders and appears in equity as the NCI.\n\nThe rules under U.S. GAAP:\n\n- **100% of the net assets.** The acquirer records 100% of the identifiable assets and liabilities at fair value.\n- **NCI at fair value.** The NCI is measured at its acquisition-date fair value, usually based on the market price of the shares the acquirer did not buy, and presented in equity, separately from the parent's equity.\n- **Full goodwill.** Goodwill = consideration + fair value of NCI - identifiable net assets, so it includes the NCI's portion.\n- **Control premium.** The NCI's fair value per share may be lower than the acquirer's price per share, because that price can include a premium for control.\n\nApplied to Polar: the NCI is 40,000 shares × $27 = $1,080,000, not 40,000 × $30 and not 40% of the net assets. Goodwill is ($1,800,000 + $1,080,000) - $2,500,000 = $380,000, of which $80,000 belongs to the NCI.\n\nThe chapter works a similar 80% example in [Noncontrolling Interest](/bar/technical-accounting-combinations-and-reporting/business-combinations#noncontrolling-interest).",
       "followups": [
         "How does IFRS measure the noncontrolling interest differently?",
         "What journal entry records this acquisition?",
         "How much goodwill belongs to Polar?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01551.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01551.mcq-explain-choices": 1,
-    "MCQ-BAR-01551.mcq-concept": 2,
+    "MCQ-BAR-01551.mcq-concept": 3,
     "MCQ-BAR-01551.mcq-steps": 1
   }
 }

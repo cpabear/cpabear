@@ -3,16 +3,16 @@
   "hash": "53ad86b4c723",
   "answers": [
     {
-      "id": "MCQ-FAR-01412.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01412.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $154,000. Start with cash-basis income, adjust for each balance change, add back the equipment purchase, and subtract depreciation. Receivables rose $9,000, inventory fell $6,000, payables rose $4,000, and yearly depreciation is $5,000.\n\n**$114,000.** This subtracts depreciation but does not add back the $40,000 purchase, so the equipment is charged twice.\n\n**$139,000.** This subtracts the $15,000 of dividends. Dividends reduce equity, not net income.\n\n**$154,000.** This is the answer: $120,000 + $9,000 - $6,000 - $4,000 + $40,000 - $5,000 = $154,000.\n\n**$159,000.** This adds back the purchase but forgets depreciation of $40,000 ÷ 8 = $5,000.",
+      "text": "The answer is $154,000. To convert cash-basis net income to the accrual basis, apply each balance change once, and when starting from pure cash-basis income, add back equipment purchases and subtract depreciation.\n\n**$114,000.** This subtracts the $5,000 of depreciation but never adds back the $40,000 equipment purchase that the pure cash basis deducted. The equipment's cost is then charged twice in Year 2: once in full and once as depreciation.\n\n**$139,000.** This subtracts the $15,000 of dividends. Dividends are distributions to owners, not expenses, so they reduce equity but never net income, on either basis.\n\n**$154,000.** This is the answer: $120,000 + $9,000 increase in receivables - $6,000 decrease in inventory - $4,000 increase in payables + $40,000 equipment purchase - $5,000 depreciation.\n\n**$159,000.** This adds back the equipment purchase but forgets depreciation. On the accrual basis the equipment's cost is spread over its eight-year life, $40,000 ÷ 8 = $5,000 a year.\n\n| Item | Why | Effect |\n|---|---|---|\n| Receivables up $9,000 | Revenue earned, not collected | +$9,000 |\n| Inventory down $6,000 | Goods sold were paid for in Year 1 | -$6,000 |\n| Payables up $4,000 | Goods bought, not yet paid for | -$4,000 |\n| Equipment purchase | Deducted by the cash basis | +$40,000 |\n| Depreciation | Not deducted by the cash basis | -$5,000 |\n\nInventory and payables belong in the conversion because the pure cash basis deducted purchases as they were paid.",
       "followups": [
         "How would Polar convert its year-end equity?",
         "What if the equipment had been bought on July 1?",
         "Would the answer change starting from modified cash basis income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01412.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01412.mcq-explain-choices": 2,
+    "MCQ-FAR-01412.mcq-explain-choices": 3,
     "MCQ-FAR-01412.mcq-concept": 1,
     "MCQ-FAR-01412.mcq-steps": 1
   }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00769.mcq-concept.v2",
+      "id": "MCQ-AUD-00769.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "At the end of the audit, the auditor concludes whether each significant estimate and its disclosures are reasonable or misstated. As part of this, it obtains written representations that the methods, significant assumptions, and data are appropriate.\n\nManagement can speak only to what it controls: how it made the estimates. It cannot say they match the auditor's amounts or will not change, or that the auditor chose its assumptions. The representations support, and do not replace, the other evidence. See [Concluding on Estimates](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#concluding-on-estimates).",
+      "text": "This question tests the written representations the auditor obtains about accounting estimates, as part of concluding on them.\n\nAt the end of the audit, the auditor decides whether each significant estimate and its related disclosures are reasonable in the context of the framework or are misstated. As part of that conclusion, it obtains written representations from management that the methods, significant assumptions, and data used in making the estimates are appropriate.\n\nThe content of the representation follows from who is responsible for what:\n\n| Party | Responsibility |\n|---|---|\n| Management | Makes the estimates: chooses the method, the significant assumptions, and the data, and is responsible for them |\n| Auditor | Evaluates the estimates, by testing management's process, developing its own point estimate or range, or using events up to the report date |\n\nManagement can speak to what it controls: how it made the estimates. It cannot represent that its amounts match the auditor's, because the auditor's amount is the auditor's tool. It cannot represent that the estimates will not change, because estimates are uncertain by nature. And it cannot say the auditor chose its assumptions, because that would put the auditor in management's role.\n\nThe representations are evidence, but weak evidence on their own: they support, and do not replace, the evidence the auditor gathers about the estimates. So Bear's management represents that the methods, significant assumptions, and data are appropriate. See [Concluding on Estimates](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#concluding-on-estimates).",
       "followups": [
         "How much evidence does a low-risk estimate need?",
         "Why do disclosures matter when concluding on estimates?",
         "How does the auditor decide an estimate is misstated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00769.mcq-explain-choices": 1,
-    "MCQ-AUD-00769.mcq-concept": 2,
+    "MCQ-AUD-00769.mcq-concept": 3,
     "MCQ-AUD-00769.mcq-remember": 1
   }
 }

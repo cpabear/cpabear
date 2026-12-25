@@ -3,33 +3,33 @@
   "hash": "47dea3a022eb",
   "answers": [
     {
-      "id": "MCQ-AUD-00586.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00586.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is tests of payroll controls by a compliance team that reports to the audit committee. Under AS 2201, how much the auditor can use depends on the competence and objectivity of those who did the work, and on the control's risk.\n\n**Tests of disbursement controls by the payables supervisor who operates them.** Testing controls you run yourself means low objectivity, and that work cannot be used.\n\n**Tests of payroll controls by a compliance team reporting to the audit committee.** This is the answer. Such a team is normally competent and objective, and routine payroll controls are lower risk.\n\n**Tests of sales order controls by an untrained new staff accountant.** Low competence rules the work out, however objective the person is.\n\n**Tests of the controls over revenue estimates by internal audit.** These controls cover complex judgments and carry higher risk, so Honeycomb does more of the testing itself.",
+      "text": "The answer is tests of payroll controls by a compliance team that reports to the audit committee. In an integrated audit, AS 2201 lets the auditor use the work of internal auditors, other company personnel, and third parties working under the direction of management or the audit committee. How much it can use depends on the competence and objectivity of the people who did the work, and on the risk of the controls tested.\n\n**Tests of disbursement controls by the payables supervisor who operates them.** The supervisor is testing controls he runs himself, so his objectivity is low. AS 2201 bars using the work of people with a low degree of objectivity, however competent they are.\n\n**Tests of payroll controls by a compliance team reporting to the audit committee.** This is the answer. A team whose core job is testing, reporting to the audit committee, normally brings the competence and objectivity AS 2201 looks for, and Grizzly's payroll processing is routine, so its controls carry lower risk. Both factors point toward the most use.\n\n**Tests of sales order controls by an untrained new staff accountant.** A low level of competence rules out using the work, however objective the person is.\n\n**Tests of the controls over revenue estimates by internal audit.** Internal auditors may be competent and objective, but controls over complex, judgmental estimates carry higher risk. As the risk associated with a control increases, the auditor does more of the work on that control itself, so Honeycomb uses this work less.\n\nBetween the two groups whose work can be used, risk decides: routine payroll controls carry less risk than controls over complex revenue estimates.",
       "followups": [
         "Could Honeycomb use a consulting firm's tests of controls?",
         "Why do testers whose core job is testing bring more objectivity?",
         "Does AS 2201 require the auditor to use others' work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00586.mcq-concept.v2",
+      "id": "MCQ-AUD-00586.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In an integrated audit, AS 2201 lets the auditor use work by internal auditors, other company staff, and third parties working for management or the audit committee.\n\nThe more **competent** and **objective** those people are, the more their work can be used. Low competence or low objectivity rules it out, and strength in one does not offset weakness in the other. **Risk** matters too: the riskier the control, the more the auditor tests it itself.\n\nSo Grizzly's routine payroll tests, done by a competent and objective team, can be used most. See [Using the Work of Others in an Integrated Audit](/aud/audit-evidence-and-procedures/using-the-work-of-others#using-the-work-of-others-in-an-integrated-audit).",
+      "text": "This question tests whose work the auditor may use in an integrated audit of an issuer, and how much.\n\nIn an integrated audit, the auditor reports on internal control over financial reporting as well as on the financial statements, and AS 2201 widens the circle of people whose work it may use: internal auditors, other company personnel, and third parties working under the direction of management or the audit committee.\n\nTwo qualities decide how much of that work the auditor can use: the competence and the objectivity of the people who did it. The higher both are, the more it may use. They are separate thresholds, not a trade-off. The auditor does not use the work of people with a low degree of objectivity, however competent, or a low level of competence, however objective. Risk matters too: as the risk associated with a control increases, the auditor does more of the work on that control itself.\n\n| Work at Grizzly | Deciding factor | Use |\n|---|---|---|\n| Payables supervisor testing controls he runs | Low objectivity | None |\n| Untrained new staff accountant | Low competence | None |\n| Internal audit testing controls over revenue estimates | Higher risk of the controls | Limited; Honeycomb does more itself |\n| Compliance team reporting to the audit committee, testing payroll controls | Competent and objective; lower risk | Most |\n\nApplied to Grizzly: two sets of tests fail a threshold, and of the two that pass, the routine payroll controls carry less risk than the complex, judgmental revenue estimates. So Honeycomb can use the compliance team's payroll tests most extensively. See [Using the Work of Others in an Integrated Audit](/aud/audit-evidence-and-procedures/using-the-work-of-others#using-the-work-of-others-in-an-integrated-audit).",
       "followups": [
         "Which third parties' work may the auditor use here?",
         "How does a control's risk change the auditor's own testing?",
         "Which standard governs using internal audit in an issuer audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00586.mcq-explain-choices": 2,
-    "MCQ-AUD-00586.mcq-concept": 2,
+    "MCQ-AUD-00586.mcq-explain-choices": 3,
+    "MCQ-AUD-00586.mcq-concept": 3,
     "MCQ-AUD-00586.mcq-remember": 1
   }
 }

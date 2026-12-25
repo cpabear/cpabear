@@ -3,33 +3,33 @@
   "hash": "b10522820d59",
   "answers": [
     {
-      "id": "MCQ-TCP-00062.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00062.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is paying the last 2029 state estimate in December 2029. The SALT cap stays above $40,000 through 2029 and drops to $10,000 from 2030.\n\n**Delaying a December 2026 gift to January 2027.** The 0.5% floor on itemized gifts started in 2026 and is permanent. It applies in 2027 too.\n\n**Deferring overtime pay from December 2028 into January 2029.** This goes the wrong way. The overtime deduction ends after 2028, so 2029 pay is fully taxable.\n\n**Paying deductible expenses before the 2/37 limit starts in 2027.** The limit already started in 2026, is permanent, and reaches only the 37% bracket.\n\n**Paying the last 2029 state estimate in December 2029.** This is the answer. Taylor's $25,000 fits under the high cap in 2029, but only $10,000 a year is deductible from 2030. A cash-method taxpayer may deduct an estimate paid in December if the tax is reasonably expected to be owed.",
+      "text": "The answer is paying the last 2029 state estimate in December 2029, not January 2030. The SALT cap stays above $40,000 through 2029 and drops back to $10,000 for 2030 and later, so for Taylor a state tax payment is worth more in 2029.\n\n**Delaying a December 2026 gift to January 2027.** The 0.5% floor on itemized charitable gifts started in 2026 and is permanent. It applies in 2027 just as in 2026, so waiting avoids nothing. A scheduled change favors moving an item only when the rule differs on the two sides of the date.\n\n**Deferring overtime pay from December 2028 into January 2029.** This points the wrong way. The overtime deduction applies for 2025 through 2028 only, so overtime received in 2029 is fully taxable. The scheduled end of the deduction favors receiving overtime pay by December 2028, not after.\n\n**Paying deductible expenses before the 2/37 limit starts in 2027.** The premise is wrong: the 2/37 limit started in 2026, is permanent, and reaches only taxpayers in the 37% bracket. It gives no reason to move a deduction out of 2027.\n\n**Paying the last 2029 state estimate in December 2029.** This is the answer. Taylor's $25,000 of state taxes fits under the cap through 2029, but only $10,000 a year is deductible from 2030. A cash-method taxpayer deducts a fourth-quarter estimate paid in December if the tax is reasonably expected to be owed, so paying it by December 31, 2029, keeps it in the last year with the high cap.\n\nTaylor's MAGI is well below the phase-down threshold, so the phase-down does not shrink the cap in any of these years.",
       "followups": [
         "How much does the SALT cap rise each year through 2029?",
         "Which other deductions end after 2028?",
         "Why did planners rush gifts into 2025?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00062.mcq-concept.v2",
+      "id": "MCQ-TCP-00062.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Usually you take a deduction in the year your rate is highest. When the law changes on a set date, the year also matters even at the same rate.\n\n| Provision | Scheduled change |\n|---|---|\n| SALT cap | $40,400 for 2026, rising 1% a year through 2029; $10,000 from 2030 |\n| Tips, overtime, car loan interest, and senior deductions | 2025 through 2028 only |\n| 0.5% floor on gifts and 2/37 limit | Permanent from 2026 |\n\nTaylor's taxes of about $25,000 fit under the 2029 cap but not the 2030 one, so pay before 2030.\n\nSee [Changing Tax Law](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#changing-tax-law).",
+      "text": "This question tests how scheduled changes in the law affect timing. The basic principle is to take a deduction in the year it saves the most. Usually that depends on the taxpayer's rate. When the law itself changes on a set date, the same deduction can be worth more on one side of the date, even at the same rate.\n\nAfter OBBBA, most of the old deadlines are gone: the TCJA brackets and the larger standard deduction are permanent. The scheduled changes still in the law are narrower:\n\n| Provision | Scheduled change | Timing it favors |\n|---|---|---|\n| SALT cap | $40,400 for 2026, rising 1% a year through 2029; $10,000 from 2030 | Paying state and local taxes before 2030 |\n| Tips, overtime, car loan interest, and senior deductions | Apply for 2025 through 2028 only | Receiving tips and overtime by 2028 |\n| 0.5% floor on itemized gifts | Permanent from 2026 | No timing change; bunching instead |\n| 2/37 limit | Permanent from 2026, 37% bracket only | Changes value, not timing |\n\nTaylor itemizes, pays about $25,000 of state taxes a year, stays in one bracket, and is far below the phase-down threshold. Only one rule changes on a date that matters: the cap falling from above $40,000 in 2029 to $10,000 in 2030. A December 2029 payment of the fourth-quarter estimate is deductible in 2029, when the whole amount fits under the cap. Paid in January 2030, it would add nothing, because Taylor's 2030 taxes would already exceed the $10,000 cap. See [Changing Tax Law](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#changing-tax-law).",
       "followups": [
         "What happens to the phase-down threshold after 2029?",
         "How does the 0.5% floor make bunching more attractive?",
         "Which provisions take effect after 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00062.mcq-explain-choices": 2,
-    "MCQ-TCP-00062.mcq-concept": 2,
+    "MCQ-TCP-00062.mcq-explain-choices": 3,
+    "MCQ-TCP-00062.mcq-concept": 3,
     "MCQ-TCP-00062.mcq-remember": 1
   }
 }

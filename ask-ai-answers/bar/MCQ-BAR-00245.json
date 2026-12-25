@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00245.mcq-concept.v2",
+      "id": "MCQ-BAR-00245.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Information is valuable only if it could change what you do. Solve a decision tree backward: take expected values at uncertain points, and pick the best branch at each decision.\n\nWithout the test, Kodiak launches, for $75,000. With it, Kodiak launches only on success, for $180,000 before cost.\n\nThe expected value of perfect information is $180,000 - $75,000 = $105,000, the most Kodiak should pay. At $40,000, the test is worth buying.\n\nSee [Decision Trees and the Value of Information](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#decision-trees-and-the-value-of-information).",
+      "text": "This question tests decision trees and the value of information.\n\nThe idea: information is valuable only when it could change what you do. Without the test, Kodiak decides blind. Launching has a positive expected NPV, so it would launch and accept a 70% chance of losing $150,000. A test that reveals the outcome lets Kodiak launch only when the product will succeed and skip it when it will fail.\n\nThe rule: solve a tree backward from the payoffs. At each uncertain point, take the expected value of the outcomes; at each decision, choose the branch with the highest expected value.\n\n| Path | Success (30%) | Failure (70%) | Expected NPV |\n|---|---:|---:|---:|\n| Launch without the test | $600,000 | ($150,000) | $75,000 |\n| Buy the test, then decide | $600,000 (launch) | $0 (do not launch) | $180,000 |\n| Less: cost of the test | | | (40,000) |\n| Buy the test, net | | | $140,000 |\n\nThe expected value of perfect information (EVPI) is $180,000 - $75,000 = $105,000, the same as the expected loss the test avoids, 0.70 × $150,000. It is the most Kodiak should pay for a perfectly reliable test. At $40,000, the test is well worth buying, and with it the expected NPV is $140,000. See [Decision Trees and the Value of Information](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#decision-trees-and-the-value-of-information).",
       "followups": [
         "Why is EVPI a ceiling on what any forecast is worth?",
         "What if the test cost $120,000?",
         "How does Bear Co.'s cooler-line example compare?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00245.mcq-steps.v2",
+      "id": "MCQ-BAR-00245.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Value launching without the test.** 0.30 × $600,000 + 0.70 × (-$150,000) = $75,000. That beats $0, so Kodiak would launch.\n2. **Value the success branch.** 0.30 × $600,000 = $180,000.\n3. **Value the failure branch.** Kodiak does not launch: 0.70 × $0 = $0.\n4. **Subtract the test cost.** $180,000 - $40,000 = $140,000.\n\nThe answer is **$140,000**, more than $75,000. The most Kodiak should pay for the test is a different figure, $105,000.",
+      "text": "1. **Value launching without the test.** 0.30 × $600,000 + 0.70 × (-$150,000) = $180,000 - $105,000 = $75,000. That beats the $0 of not launching, so without the test Kodiak would launch.\n2. **Value the success branch with the test.** The test shows success 30% of the time, and Kodiak launches: 0.30 × $600,000 = $180,000.\n3. **Value the failure branch with the test.** The test shows failure 70% of the time, and Kodiak does not launch: 0.70 × $0 = $0.\n4. **Add the branches.** $180,000 + $0 = $180,000, the expected NPV of deciding with perfect information.\n5. **Subtract the cost of the test.** $180,000 - $40,000 = $140,000.\n6. **Compare.** $140,000 is more than $75,000, so the test is worth buying.\n\nThe answer is $140,000.\n\nOn the exam, read whether the question asks for the expected NPV with the test, net of its cost, or the most Kodiak should pay for it, the EVPI of $105,000. They are different numbers.",
       "followups": [
         "What if success had only a 20% probability?",
         "Should Kodiak buy the test if it cost $110,000?",
         "How is the EVPI found from these numbers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00245.mcq-explain-choices": 1,
-    "MCQ-BAR-00245.mcq-concept": 2,
-    "MCQ-BAR-00245.mcq-steps": 2
+    "MCQ-BAR-00245.mcq-concept": 3,
+    "MCQ-BAR-00245.mcq-steps": 3
   }
 }

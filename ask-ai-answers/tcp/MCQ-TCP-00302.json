@@ -3,28 +3,28 @@
   "hash": "6b0568286661",
   "answers": [
     {
-      "id": "MCQ-TCP-00302.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00302.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $970,000. Bear Co.'s net profit on the construction fee is deferred because Kodiak Realty capitalized the fee. The rent needs no adjustment.\n\n**$920,000.** This removes the whole $80,000 fee. Bear Co.'s $50,000 of costs are deferred with it, so only the $30,000 net profit comes out.\n\n**$940,000.** This also removes the $30,000 rent income. Cub Supply deducted the rent in the same year, so the two sides already offset.\n\n**$970,000.** This is the answer: $1,000,000 - $30,000.\n\n**$1,000,000.** This makes no adjustment for the fee. Kodiak Realty capitalized it into an unfinished building, so there is no deduction yet to offset Bear Co.'s profit.",
+      "text": "The answer is $970,000. Bear Co.'s $30,000 net profit on the construction management fee is deferred because Kodiak Realty capitalized the fee, and the rent needs no adjustment.\n\n**$920,000.** This defers the whole $80,000 fee: $1,000,000 - $80,000. But Bear Co.'s intercompany item includes its own costs of doing the work. Its $50,000 of salaries and other costs are deferred along with the fee, so only the net profit, $80,000 - $50,000 = $30,000, comes out of CTI.\n\n**$940,000.** This defers the $30,000 profit on the fee but also removes Bear Co.'s $30,000 of rent income: $1,000,000 - $30,000 - $30,000. Cub Supply deducted the rent in the same year, so Bear Co.'s income and Cub Supply's deduction already cancel inside the $1,000,000. Removing only the income side understates CTI.\n\n**$970,000.** This is the answer: $1,000,000 - $30,000. The rent offsets by itself, and the fee's net profit waits until Kodiak Realty depreciates the building.\n\n**$1,000,000.** This makes no adjustment for the fee. When the paying member deducts a fee in the same year, nothing is needed, but Kodiak Realty capitalized this one into a building still under construction. There is no deduction to match yet, so Bear Co.'s profit is deferred until Kodiak Realty places the building in service and depreciates it.\n\nThe difference between the two intercompany items is what B does with the payment: deducted now, as with the rent, or capitalized, as with the fee.",
       "followups": [
         "When will Bear Co. take the $30,000 into account?",
         "What if Kodiak Realty had deducted the fee instead?",
         "How is intercompany interest handled in CTI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00302.mcq-concept.v2",
+      "id": "MCQ-TCP-00302.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When one member pays another and deducts the payment, income and deduction fall in the same year and cancel. No adjustment is needed.\n\nIt is different when the payer capitalizes the cost. Then the payee's net profit, after its own costs of doing the work, is deferred. It is taken into account as the payer depreciates the asset.\n\nHere the rent cancels on its own. The fee's $80,000 - $50,000 = $30,000 profit is deferred, so CTI is $970,000.\n\nSee [Services, Rent, and Interest](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#services-rent-and-interest).",
+      "text": "This question tests intercompany services and rent, and the one case where they need an adjustment.\n\nIn plain English, when one member pays another for services or rent and deducts the payment, the payee's income and the payer's deduction land in the same year and cancel out. The group's total is already right, and nothing needs to change. The adjustment is needed only when the payer capitalizes the cost into an asset, because then the payee has income now and the payer has no deduction yet.\n\nThe rules from the chapter:\n\n1. Intercompany fees, rent, and interest that the payer deducts in the same year offset in CTI. Keep both sides in; removing only one is a common error.\n2. If B capitalizes the cost, S's income is deferred and taken into account as B depreciates the asset.\n3. S's intercompany item includes its own costs of doing the work, so what is deferred is S's net profit.\n\n| Item | B's treatment | Adjustment to CTI |\n|---|---|---:|\n| Rent from Cub Supply | Deducted in 2026 | $0 |\n| Fee from Kodiak Realty, $80,000 - $50,000 costs | Capitalized into the building | ($30,000) |\n\nCTI is $1,000,000 - $30,000 = $970,000. See [Services, Rent, and Interest](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#services-rent-and-interest).",
       "followups": [
         "Why are Bear Co.'s salaries deferred along with the fee?",
         "How fast does the deferred profit come back?",
         "What if the building were placed in service in 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00302.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00302.mcq-explain-choices": 2,
-    "MCQ-TCP-00302.mcq-concept": 2,
+    "MCQ-TCP-00302.mcq-explain-choices": 3,
+    "MCQ-TCP-00302.mcq-concept": 3,
     "MCQ-TCP-00302.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00205.mcq-concept.v2",
+      "id": "MCQ-TCP-00205.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Beneficiary designations and survivorship come first. The will controls only what is left.\n\n- Retirement accounts and life insurance pass to the named beneficiary.\n- A bank account with a payable-on-death (POD) designation, or a brokerage account with a transfer-on-death (TOD) designation, passes to that person.\n- Property with no designation or survivorship feature passes under the will.\n\nThese designated transfers skip probate, whatever the will says. The twist here is the IRA: its designation controls, but it names the estate, so it ends up under the will. See [Beneficiary Designations](/tcp/personal-financial-planning/#beneficiary-designations).",
+      "text": "This question tests the order of control at death: beneficiary designations and survivorship come first, and the will governs only what is left.\n\nIn plain English, a will is the default instruction for a person's property, but many assets carry their own instructions. A retirement account, a life insurance policy, a bank account with a payable-on-death (POD) designation, and a brokerage account with a transfer-on-death (TOD) designation go straight to the person named, without probate, whatever the will says. Only property with no other instruction, or whose instruction points back to the estate, passes under the will.\n\nThe chapter's rules:\n\n| Asset | Passes under |\n|---|---|\n| Retirement accounts | The beneficiary designation |\n| Life insurance | The beneficiary designation on the policy |\n| Bank accounts | A POD designation |\n| Brokerage accounts | A TOD designation |\n| Other property | The will, unless jointly owned with survivorship |\n\n| Pat's asset | Directed by | Under the will |\n|---|---|---:|\n| Residence, sole name | Nothing else | $600,000 |\n| Brokerage account | TOD to niece | 0 |\n| Traditional IRA | Designation names the estate | 300,000 |\n| Life insurance | Designation names son | 0 |\n| Bank account | POD to daughter | 0 |\n| Total | | $900,000 |\n\nThe IRA is the twist: the designation controls, but it names the estate, so the IRA ends up under the will. See [Beneficiary Designations](/tcp/personal-financial-planning/#beneficiary-designations).",
       "followups": [
         "Does avoiding probate keep an asset out of the gross estate?",
         "Why does the form control for a 401(k)?",
         "When should a client review beneficiary designations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00205.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00205.mcq-explain-choices": 1,
-    "MCQ-TCP-00205.mcq-concept": 2,
+    "MCQ-TCP-00205.mcq-concept": 3,
     "MCQ-TCP-00205.mcq-steps": 1
   }
 }

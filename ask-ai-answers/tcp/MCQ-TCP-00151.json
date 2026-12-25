@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00151.mcq-concept.v2",
+      "id": "MCQ-TCP-00151.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A gift is valued at fair market value on the date it is made. For publicly traded stock, that is the **average of the highest and lowest selling prices** on that date.\n\nThe closing price, the price on another day, and the donor's cost do not set the value. If the stock did not trade that day, the value comes from a weighted average of prices on the nearest trading days before and after.\n\nStock given outright is a present interest, so the annual exclusion comes off the value.\n\nSee [Valuing Gifts of Stock](/tcp/gift-taxation/#valuing-gifts-of-stock).",
+      "text": "This question tests how a gift of publicly traded stock is valued. Every gift is measured at its FMV on the date of the gift, and for stock traded on an exchange or over the counter, the regulations fix the method: FMV is the **mean of the highest and lowest quoted selling prices** on the gift date (Reg. §25.2512-2(b)).\n\nThat rule shuts out the other figures a question may offer:\n\n| Figure | Sets the gift's value? |\n|---|---|\n| Mean of the gift date's high and low | Yes |\n| Closing price on the gift date | No |\n| Price on another day, such as the day before | No |\n| Donor's cost (basis) | No |\n\nIf the stock did not trade on the gift date, the value is a weighted average of the means on the nearest trading dates before and after, with the closer date counting more.\n\nFor Dana, the mean is ($96 + $104) ÷ 2 = $100, so 500 shares are worth $50,000. An outright gift of shares is a present interest, so the nephew's $19,000 annual exclusion applies, leaving a $31,000 taxable gift. Dana's $20,000 basis plays no part in the gift. It carries over to the nephew and matters only when he sells. See [Valuing Gifts of Stock](/tcp/gift-taxation/#valuing-gifts-of-stock).",
       "followups": [
         "How is the value set when the gift falls on a weekend?",
         "When does the gift-date value become the donee's basis?",
         "Why doesn't the closing price count?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00151.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00151.mcq-explain-choices": 1,
-    "MCQ-TCP-00151.mcq-concept": 2,
+    "MCQ-TCP-00151.mcq-concept": 3,
     "MCQ-TCP-00151.mcq-steps": 1
   }
 }

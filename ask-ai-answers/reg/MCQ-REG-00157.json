@@ -3,33 +3,33 @@
   "hash": "2f31c179a25e",
   "answers": [
     {
-      "id": "MCQ-REG-00157.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00157.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Ava, a salaried individual whose debts are within the limits. Chapter 13 is only for individuals with regular income whose debts fall under the limits.\n\n**Ava, a salaried individual whose debts are within the limits.** This is the answer. Her salary can fund a 3- to 5-year plan, and she keeps her property.\n\n**Ben, an individual who has no job or other source of regular income.** A plan is paid from future income, so Ben has nothing to fund it. He could file under Chapter 7.\n\n**Grizzly Partners, a partnership that earns steady consulting fees.** A partnership is not an individual, whatever it earns. It would reorganize under Chapter 11.\n\n**Polar Co., a corporation that earns steady revenue from its stores.** A corporation is not an individual either. It would use Chapter 11, often Subchapter V if it is a small business.",
+      "text": "The answer is Ava, a salaried individual whose debts are within the limits. Chapter 13 is available only to individuals with regular income whose debts fall under the limits, and Ava meets all three conditions.\n\n**Ava, a salaried individual whose debts are within the limits.** This is the answer. She is an individual, her salary is regular income, and her debts are within the limits. Under Chapter 13 she keeps her property and pays creditors from future income under a 3- to 5-year plan, which is what each of these debtors wants.\n\n**Ben, an individual who has no job or other source of regular income.** Ben passes the first test but fails the second. A Chapter 13 plan is paid from future income, so a debtor with no regular income has nothing to fund it. Ben could file under Chapter 7.\n\n**Grizzly Partners, a partnership that earns steady consulting fees.** Steady income does not help a debtor that is not an individual. A partnership that wants to keep operating while it restructures its debts would use Chapter 11.\n\n**Polar Co., a corporation that earns steady revenue from its stores.** The same problem: a corporation is not an individual. Polar Co. would file under Chapter 11, often under Subchapter V if it is a small business.\n\nAll four debtors want what Chapter 13 offers, keeping their property and repaying from future income, but only one of them can use it.",
       "followups": [
         "How long does a Chapter 13 plan last?",
         "Can Ava's creditors force her into Chapter 13?",
         "What is the Chapter 7 means test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00157.mcq-concept.v2",
+      "id": "MCQ-REG-00157.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Three main chapters do different jobs:\n\n| Chapter | What it does | Who uses it |\n|---|---|---|\n| 7 | Liquidation: a trustee sells nonexempt property and pays creditors | Individuals and businesses |\n| 11 | Reorganization: the debtor keeps operating, usually as debtor in possession, under a confirmed plan | Mainly businesses; small businesses can use Subchapter V |\n| 13 | Adjustment of debts: the debtor keeps their property and pays creditors from future income under a 3- to 5-year plan | Only individuals with regular income whose debts fall under the limits |\n\nChapter 13 requires that the debtor be an **individual**, have **regular income**, and owe no more than the limits.\n\nAva meets all three. Ben lacks income, and a partnership or corporation fails the first test. See [The Three Main Chapters](/reg/business-law/debtor-creditor-relationships#the-three-main-chapters).",
+      "text": "This question tests who may use Chapter 13, the chapter for repaying debts over time.\n\nThe three main chapters do different jobs:\n\n| Chapter | What it does | Who uses it |\n|---|---|---|\n| 7 | Liquidation: a trustee sells nonexempt property and pays creditors | Individuals and businesses |\n| 11 | Reorganization: the debtor keeps operating, usually as debtor in possession, under a confirmed plan | Mainly businesses; small businesses can use Subchapter V |\n| 13 | Adjustment of debts: the debtor keeps their property and pays creditors from future income under a 3- to 5-year plan | Only individuals with regular income whose debts fall under the limits |\n\nChapter 13 has three requirements. The debtor must be an individual, since Chapter 13 is the adjustment of debts of an individual. The debtor must have regular income, because the plan is paid from future income. And the debts must fall under limits that are adjusted every three years.\n\nAva, with a salary and debts within the limits, meets all three. Ben is an individual but has no regular income to fund a plan, so Chapter 7 fits him. Grizzly Partners and Polar Co. have steady income, but a partnership and a corporation are not individuals, so they would reorganize under Chapter 11. That is why Ava is the one who may file under Chapter 13. See [The Three Main Chapters](/reg/business-law/debtor-creditor-relationships#the-three-main-chapters).",
       "followups": [
         "Who controls the business in Chapter 11?",
         "Can an individual file under Chapter 11?",
         "Why can't a corporation get a Chapter 7 discharge?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00157.mcq-explain-choices": 2,
-    "MCQ-REG-00157.mcq-concept": 2,
+    "MCQ-REG-00157.mcq-explain-choices": 3,
+    "MCQ-REG-00157.mcq-concept": 3,
     "MCQ-REG-00157.mcq-remember": 1
   }
 }

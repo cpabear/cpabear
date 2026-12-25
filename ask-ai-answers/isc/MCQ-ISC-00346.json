@@ -3,33 +3,33 @@
   "hash": "795ef7f39154",
   "answers": [
     {
-      "id": "MCQ-ISC-00346.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00346.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to notify the members within 60 days and report to HHS within 60 days after the year ends. With 350 affected, the breach is below the 500 mark.\n\n**Notify the members within 72 hours, and notify HHS at the same time.** Seventy-two hours is the GDPR's deadline for notifying the supervisory authority. HIPAA allows up to 60 days, and this breach is too small for immediate HHS notice.\n\n**Notify the members within 60 days, and notify HHS at the same time.** Simultaneous HHS notice applies at 500 or more people.\n\n**Notify the members within 60 days, and report to HHS within 60 days after the year ends.** This is the answer. Members get notice without unreasonable delay, by August 9, Year 1, at the latest. Smaller breaches are logged and reported annually.\n\n**Notify the members, HHS, and prominent media outlets in the members' state within 60 days.** Media notice requires more than 500 residents of a state.",
+      "text": "The answer is to notify the members within 60 days and report to HHS within 60 days after the year ends. With 350 people affected, the breach is below the 500 mark that would bring HHS in at once.\n\n**Notify the members within 72 hours, and notify HHS at the same time.** Seventy-two hours is the GDPR's deadline for a controller to notify the supervisory authority. HIPAA gives a covered entity up to 60 days to notify individuals, and this breach is too small for HHS to hear about it at the same time.\n\n**Notify the members within 60 days, and notify HHS at the same time.** The member notice is right, but notice to HHS at the same time as the individuals is required only when a breach affects 500 or more people. This one affects 350.\n\n**Notify the members within 60 days, and report to HHS within 60 days after the year ends.** This is the answer. Every breach of unsecured PHI requires notice to the affected individuals without unreasonable delay and no later than 60 days after discovery: here, by August 9, Year 1, counting from June 10. A breach affecting fewer than 500 people may be logged and reported to HHS within 60 days after the end of the calendar year in which it was discovered.\n\n**Notify the members, HHS, and prominent media outlets in the members' state within 60 days.** Media notice is required only when a breach affects more than 500 residents of a state or jurisdiction. All 350 members live in one state, but 350 is well short of that, so no media notice is needed, and HHS can wait for the annual report.\n\nNote that 60 days is the outer limit, not a target: the individual notices are due without unreasonable delay.",
       "followups": [
         "What changes if the breach affected 600 members?",
         "When must a business associate tell Bear about a breach?",
         "Does the 60 days run from the breach or its discovery?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00346.mcq-concept.v2",
+      "id": "MCQ-ISC-00346.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "HIPAA's notices scale with the breach's size:\n\n| Breach size | Individuals | HHS | Media |\n|---|---|---|---|\n| Fewer than 500 people | Without unreasonable delay, within 60 days of discovery | Logged and reported within 60 days after the end of the calendar year | None |\n| 500 or more people | Same | At the same time as the individuals | Prominent media outlets in any state or jurisdiction with more than 500 affected residents |\n\nMembers must always be notified without unreasonable delay, within 60 days. Bear's 350-member breach, found June 10, Year 1, goes to members by August 9, Year 1. It goes in the Year 1 log, reported to HHS within 60 days after December 31, Year 1, with no media notice.\n\nSee [The Three HIPAA Rules](/isc/regulations-standards-and-frameworks/#the-three-hipaa-rules).",
+      "text": "This question tests how the HIPAA Breach Notification Rule scales its notices with the size of a breach.\n\nThe idea: every affected person hears about a breach of unsecured PHI, but the regulator and the public hear about it on a timetable that depends on how many people it touches. Small breaches are batched into an annual report; large ones are reported at once, and very large concentrations in one place reach the news media.\n\n| Breach size | Individuals | HHS | Media |\n|---|---|---|---|\n| Fewer than 500 people | Without unreasonable delay, within 60 days of discovery | Logged and reported within 60 days after the end of the calendar year | None |\n| 500 or more people | Same | At the same time as the individuals | Prominent media outlets in any state or jurisdiction with more than 500 affected residents |\n\nBear discovered the breach on June 10, Year 1, and it affects 350 members, all in one state. That puts it in the first row: the members must be notified by August 9, Year 1, at the latest, and the breach goes in Bear's log for Year 1, which it reports to HHS within 60 days after December 31, Year 1. No media notice is due.\n\nSo Bear notifies the members within 60 days and reports to HHS within 60 days after the year ends. See [The Three HIPAA Rules](/isc/regulations-standards-and-frameworks/#the-three-hipaa-rules).",
       "followups": [
         "What is unsecured PHI, and how does encryption change things?",
         "How is HIPAA's clock different from the GDPR's?",
         "Does a smaller breach still need a risk assessment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00346.mcq-explain-choices": 2,
-    "MCQ-ISC-00346.mcq-concept": 2,
+    "MCQ-ISC-00346.mcq-explain-choices": 3,
+    "MCQ-ISC-00346.mcq-concept": 3,
     "MCQ-ISC-00346.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00412.mcq-concept.v2",
+      "id": "MCQ-BAR-00412.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Judge each source on two things: its cost per dollar, and whether it lasts as long as the need.\n\n**Cost per dollar** is annual cost ÷ cash provided. Total cost misleads when sources provide different amounts.\n\n**The matching principle** says to finance a permanent need with a permanent source. Short-term money used for a permanent need must be refinanced again and again.\n\nSo the cheapest source is not always right. Grizzly's need is permanent, which rules out the seasonal line even though it is cheapest. Among the permanent sources, just-in-time costs least. See [Integrated Case: Funding Panda's New Product Line](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#integrated-case-funding-pandas-new-product-line).",
+      "text": "This question tests how to choose among sources of working capital: by cost per dollar of cash provided, and by whether the source lasts as long as the need.\n\nTotal annual cost misleads when sources provide different amounts of cash, so each is put on the same footing as cost per dollar: annual cost ÷ cash provided. But the cheapest source is not always right. The matching principle says a permanent need should be financed with a permanent source. Short-term money used for a permanent need is the aggressive strategy: it is not paid down after the season, and the company must keep refinancing it.\n\n| Source | Cost per dollar | Fits a permanent need? |\n|---|---:|---|\n| Seasonal bank line | $82,500 ÷ $1,500,000 = 5.5% | No: short-term money |\n| Just-in-time deliveries | $96,000 ÷ $1,600,000 = 6.0% | Yes: a lasting cut in inventory |\n| Five-year term loan | $112,500 ÷ $1,500,000 = 7.5% | Yes |\n| Stretch payables to 60 days | $225,000 ÷ $1,500,000 = 15.0% | Ruled out on cost and supplier damage |\n\nGrizzly's need is permanent, which rules out the line even though it is cheapest. Of the permanent sources, just-in-time costs least, so Grizzly should adopt it and keep the term loan as a fallback in case the suppliers prove less reliable than expected. The chapter reaches the same recommendation for Panda's stove line. See [Integrated Case: Funding Panda's New Product Line](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#integrated-case-funding-pandas-new-product-line).",
       "followups": [
         "How would each source affect Grizzly's current ratio?",
         "Why does just-in-time's cost exclude the cost of money?",
         "What is refinancing risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00412.mcq-explain-choices": 1,
-    "MCQ-BAR-00412.mcq-concept": 2,
+    "MCQ-BAR-00412.mcq-concept": 3,
     "MCQ-BAR-00412.mcq-remember": 1
   }
 }

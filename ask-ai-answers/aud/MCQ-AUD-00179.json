@@ -3,33 +3,33 @@
   "hash": "a66afc98f56b",
   "answers": [
     {
-      "id": "MCQ-AUD-00179.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00179.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the warranty reserve, a significant risk, tested by a senior new to Kodiak this year. AU-C 300 scales direction, supervision, and review to risk and staff experience. Both point here.\n\n**Cash, low risk, a senior with four years on Kodiak's cash.** Low risk and a senior who knows the area call for lighter supervision.\n\n**Prepaid expenses, low risk, a senior with industry experience.** Low risk and relevant experience also call for less.\n\n**The warranty reserve, a significant risk, a senior new to Kodiak.** This is the answer. A significant risk and an unfamiliar senior call for more frequent check-ins and closer review.\n\n**Payroll, low risk with effective controls, a senior who designed last year's tests.** Effective controls, low risk, and familiarity call for less.",
+      "text": "The answer is the warranty reserve, a significant risk, tested by a senior new to Kodiak this year. AU-C 300 requires the auditor to plan the nature, timing, and extent of the direction and supervision of team members and the review of their work, and the two factors that vary across these choices, assessed risk and the experience of the person doing the work, both point to the warranty reserve.\n\n**Cash, low risk, a senior with four years on Kodiak's cash.** A low assessed risk and a senior who knows the area well both point to lighter supervision and a routine review.\n\n**Prepaid expenses, low risk, a senior with industry experience.** A low-risk area tested by someone with relevant experience calls for less supervision than an area with a significant risk.\n\n**The warranty reserve, a significant risk, a senior new to Kodiak.** This is the answer. Risk is the main driver: a higher assessed risk of material misstatement ordinarily calls for more extensive and timelier direction and supervision and a more detailed review of the work. A senior who does not yet know the client adds to the need, because the capabilities and competence of the people doing the work are also a factor. In practice that could mean briefing the senior before testing begins, checking in regularly while the work is under way, and a detailed review of the working papers by a more experienced member of the team.\n\n**Payroll, low risk with effective controls, a senior who designed last year's tests.** Effective controls, a low assessed risk, and a senior who knows the work all call for less supervision, not more.\n\nEach wrong choice pairs a low-risk area with someone who knows it. Only the warranty reserve pairs a significant risk with a senior who is new to the client.",
       "followups": [
         "Is planning supervision part of the strategy or the plan?",
         "Does the PCAOB set a similar rule for issuer audits?",
         "What if the warranty senior had audited Kodiak before?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00179.mcq-concept.v3",
+      "id": "MCQ-AUD-00179.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "**Direction** is telling staff what to do and which risks to watch, **supervision** is following their progress, and **review** checks that the work supports the conclusions. AU-C 300 requires planning all three, based on:\n\n- the entity's size and complexity;\n- the audit area;\n- **assessed risk of material misstatement**; and\n- **team members' capabilities and competence**.\n\nRisk is the main driver: higher risk calls for more extensive, timelier direction and detailed review. PCAOB AS 1201 says the same for issuers. The warranty reserve has both high risk and a new senior. See [Planning Direction, Supervision, and Review](/aud/audit-planning-and-risk-assessment/planning-the-audit#planning-direction-supervision-and-review).",
+      "text": "This question tests how the auditor plans direction, supervision, and review.\n\nIn plain terms, direction is telling team members what to do and which risks to watch for, supervision is following their progress and dealing with problems as they come up, and review is checking that the finished work supports the conclusions reached. AU-C 300 requires the auditor to plan the nature, timing, and extent of all three. This planning is part of the resources side of the overall audit strategy, and a requirement of its own.\n\nHow much the auditor plans depends on:\n\n- the size and complexity of the entity;\n- the area of the audit;\n- the assessed risks of material misstatement; and\n- the capabilities and competence of the team members doing the work.\n\nRisk is the main driver. A higher assessed risk ordinarily calls for more extensive and timelier direction and supervision and a more detailed review. Less experienced team members call for more as well. PCAOB AS 1201 states the same principle for issuer audits.\n\nApplied to Kodiak, cash, prepaid expenses, and payroll are low-risk areas staffed by seniors who know the client, the industry, or the tests. The warranty reserve is a significant risk, and the senior assigned to it is new to Kodiak. Both factors point the same way, so that area gets the most extensive direction and supervision and the most detailed review. See [Planning Direction, Supervision, and Review](/aud/audit-planning-and-risk-assessment/planning-the-audit#planning-direction-supervision-and-review).",
       "followups": [
         "How does the overall audit strategy differ from the audit plan?",
         "What did the Bear Co. example plan for revenue?",
         "Can the strategy change once fieldwork has started?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00179.mcq-explain-choices": 3,
-    "MCQ-AUD-00179.mcq-concept": 3,
+    "MCQ-AUD-00179.mcq-explain-choices": 4,
+    "MCQ-AUD-00179.mcq-concept": 4,
     "MCQ-AUD-00179.mcq-remember": 2
   }
 }

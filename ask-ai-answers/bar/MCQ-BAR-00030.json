@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00030.mcq-steps.v2",
+      "id": "MCQ-BAR-00030.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Build EBITDA.** $500,000 + $80,000 + $160,000 + $120,000 + $40,000 = $900,000.\n2. **Do not add back** restructuring charges or stock-based compensation.\n3. **Divide debt by EBITDA.** $2,700,000 ÷ $900,000 = **3.00x**.\n4. **Compare with the limit.** 3.00x is below 3.25, so Grizzly complies.",
+      "text": "1. **Read the definition.** The agreement defines EBITDA as net income plus interest, income taxes, depreciation, and amortization, with no other adjustments.\n2. **Build EBITDA.** $500,000 + $80,000 + $160,000 + $120,000 + $40,000 = $900,000.\n3. **Leave the other items alone.** Net income is after all of the expenses listed, so the $60,000 of restructuring charges and $40,000 of stock-based compensation are already deducted. The agreement does not add them back, so they stay deducted.\n4. **Compute the ratio.** $2,700,000 ÷ $900,000 = 3.00x.\n5. **Compare with the limit.** 3.00x is below 3.25, so Grizzly meets the covenant.\n\nThe answer is 3.00x.\n\nOn the exam, when a question spells out a definition, use exactly that definition. Extra items in the table, like the restructuring charges here, are often there to lead you to adjusted EBITDA.",
       "followups": [
         "What would the ratio be on adjusted EBITDA?",
         "How much could EBITDA fall before Grizzly breaches the limit?",
         "Would subtracting cash change the ratio here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00030.mcq-explain-choices": 1,
     "MCQ-BAR-00030.mcq-concept": 1,
-    "MCQ-BAR-00030.mcq-steps": 2
+    "MCQ-BAR-00030.mcq-steps": 3
   }
 }

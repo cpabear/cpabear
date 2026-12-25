@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00551.mcq-concept.v2",
+      "id": "MCQ-TCP-00551.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The required annual payment is the lesser of 100% of this year's tax or 100% of last year's (if last year was a full 12 months with tax due), paid in four 25% installments.\n\nA **large corporation**, one with taxable income of $1 million or more in any of the 3 preceding years, may use last year's tax for the **first installment only**. It makes up the shortfall with the second and bases the rest on this year.\n\nPanda is large. So its first payment is 25% of $400,000 = $100,000, and the second is 25% of $560,000 = $140,000 plus the $40,000 shortfall. See [Required Installments](/tcp/entity-tax-planning/tax-planning-for-c-corporations#required-installments).",
+      "text": "This question tests the estimated tax rules for a large corporation.\n\nIn plain English, most corporations can avoid an underpayment penalty by paying, over the year, as much as last year's tax. A large corporation gets that shortcut only for its first payment. After that, it must pay on this year's tax and catch up whatever the first payment left short.\n\nThe rules:\n\n- The required annual payment is the lesser of 100% of the current year's tax or 100% of the prior year's tax (if the prior year was a full 12-month year with a positive tax), paid in four installments of 25%.\n- A **large corporation** had taxable income of $1 million or more in any of the 3 preceding years. It can use the prior-year amount for its first installment only, must make up the shortfall with the second, and bases the rest on the current year.\n\n| Installment | Amount | Basis |\n|---|---:|---|\n| 1st (April 15) | $100,000 | 25% of last year's $400,000 |\n| 2nd (June 15) | 180,000 | 25% of $560,000 plus the $40,000 shortfall |\n| 3rd (September 15) | 140,000 | 25% of $560,000 |\n| 4th (December 15) | 140,000 | 25% of $560,000 |\n| Total | $560,000 | |\n\nPanda had more than $1,000,000 of taxable income in each of the last 3 years, so it is large, and its second installment is $180,000. See [Required Installments](/tcp/entity-tax-planning/tax-planning-for-c-corporations#required-installments).",
       "followups": [
         "Could Panda use the annualized income method instead?",
         "What if Panda's 2026 tax were less than $400,000?",
         "How is the underpayment penalty computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00551.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00551.mcq-explain-choices": 1,
-    "MCQ-TCP-00551.mcq-concept": 2,
+    "MCQ-TCP-00551.mcq-concept": 3,
     "MCQ-TCP-00551.mcq-steps": 1
   }
 }

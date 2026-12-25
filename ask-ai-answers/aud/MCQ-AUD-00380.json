@@ -3,33 +3,33 @@
   "hash": "0009ae27a04e",
   "answers": [
     {
-      "id": "MCQ-AUD-00380.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00380.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is reconciling invoice counts and totals from the old system to the new. It compares what left with what arrived.\n\n**Training customer service clerks on the new ERP before go-live.** Training helps people use the system. It does not show the invoices arrived intact.\n\n**Restricting access to the new ERP to the employees who need it.** Access limits protect data once loaded. They would not reveal a dropped invoice.\n\n**Having users sign off on test results for the new ERP's invoice layouts and reports.** This checks how the new system works, not the converted data.\n\n**Reconciling invoice counts and totals from the old system to the new.** This is the answer. A mismatch in count or amount shows lost, duplicated, or changed invoices.",
+      "text": "The answer is reconciling invoice counts and totals from the old system to the new. The risk is in the move itself, and only this control compares what left the old system with what arrived in the new one.\n\n**Training customer service clerks on the new ERP before go-live.** Training helps people use the new system correctly from the start. It does nothing to show that the 6,200 invoices already in the old system arrived intact.\n\n**Restricting access to the new ERP to the employees who need it.** Access restrictions protect data once it is in the new system. They do not compare what was loaded with what was in the old one, so an invoice dropped in the load would never surface.\n\n**Having users sign off on test results for the new ERP's invoice layouts and reports.** Testing invoice layouts and reports checks how the new system works going forward, not whether the converted data are complete and accurate.\n\n**Reconciling invoice counts and totals from the old system to the new.** This is the answer. Agreeing the number of open invoices loaded, 6,200, and their total amount to the same figures from the old billing system shows whether any invoices were lost, duplicated, or changed in the move. A difference in the count points to invoices dropped or loaded twice, and a difference in the total points to changed amounts as well. Each difference is investigated before the old system is retired.",
       "followups": [
         "What other conversion controls are typical?",
         "Who should approve the conversion results?",
         "How would the auditor test this reconciliation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00380.mcq-concept.v2",
+      "id": "MCQ-AUD-00380.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A system replacement needs controls over the new system and over the **conversion**, the one-time move of data, which can lose, duplicate, or change records. Typical conversion controls are:\n\n- reconciling record counts and control totals at cutover;\n- comparing account balances before and after;\n- clearing exception reports from the load; and\n- having someone independent of the project approve results before retiring the old system.\n\nFor Ursa's 6,200 invoices, reconciling counts and totals is the direct check. See [When the Process Changes During the Year](/aud/internal-control/business-processes-and-walkthroughs#when-the-process-changes-during-the-year).",
+      "text": "This question tests the controls that cover the move from one system to another.\n\nWhen an entity replaces a system, it needs two sets of controls: those over the new system itself, and those over the **conversion**, the one-time move of data from the old system to the new. Data moved in a conversion, such as open invoices, customer and vendor master records, inventory quantities, and ledger balances, can be lost, duplicated, or changed on the way. Typical conversion controls:\n\n- Reconcile record counts and control totals from the old system to the new one at cutover\n- Compare account balances before and after\n- Clear the exception reports from the data load\n- Have someone independent of the project approve the results before the old system is retired\n\nThe chapter's example shows the first control at work: Polar's July 1 reconciliation showed that the 4,812 open invoices and $9,630,000 of receivables in the old system agreed to the new one.\n\nUrsa's risk is the same: 6,200 open invoices moved, and some could have been dropped or altered. A count and a total from each side, agreed at cutover with every difference investigated, address that risk directly. Training, access restrictions, and user testing are sound go-live practices, but none of them would detect a missing invoice. See [When the Process Changes During the Year](/aud/internal-control/business-processes-and-walkthroughs#when-the-process-changes-during-the-year).",
       "followups": [
         "Why is a new IT system a risk of material misstatement?",
         "Does the auditor need to understand the old system too?",
         "What does comparing balances before and after add?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00380.mcq-explain-choices": 2,
-    "MCQ-AUD-00380.mcq-concept": 2,
+    "MCQ-AUD-00380.mcq-explain-choices": 3,
+    "MCQ-AUD-00380.mcq-concept": 3,
     "MCQ-AUD-00380.mcq-remember": 1
   }
 }

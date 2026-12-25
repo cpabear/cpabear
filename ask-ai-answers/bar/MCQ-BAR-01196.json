@@ -3,33 +3,33 @@
   "hash": "c99c9244371c",
   "answers": [
     {
-      "id": "MCQ-BAR-01196.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01196.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is derived tax revenue; when the guests' hotel stays occur. A hotel tax falls on an exchange, the room rental.\n\n**Derived tax revenue; when the guests' hotel stays occur.** This is the answer. Like a sales tax, it falls on a sale between others and is recognized when the stay occurs.\n\n**Derived tax revenue; when the hotels remit the tax.** The class is right, but the stay, not the payment, triggers revenue.\n\n**Imposed nonexchange revenue; when the tax rate is adopted.** Every tax is set by a government. Adopting a rate taxes nothing yet.\n\n**Imposed nonexchange revenue; in the period for which levied.** That is the property tax rule, not for room rentals.",
+      "text": "The answer is derived tax revenue; when the guests' hotel stays occur. A hotel tax falls on room rentals, exchanges between hotels and their guests, so it is a derived tax revenue, recognized when the underlying exchange occurs.\n\n**Derived tax revenue; when the guests' hotel stays occur.** This is the answer. GASB 33 classifies a tax by what it is imposed on, and like a sales tax, the hotel tax rides on a transaction between two other parties. On the accrual basis, derived tax revenue is recognized when the exchange occurs, net of estimated refunds, so tax on December stays that hotels remit by January 20 is revenue of the year of the stays.\n\n**Derived tax revenue; when the hotels remit the tax.** The classification is right, but the timing follows the date the cash arrives. On the accrual basis, the underlying exchange, the stay, triggers the revenue. The remittance date matters only for the availability test in the governmental funds.\n\n**Imposed nonexchange revenue; when the tax rate is adopted.** This classifies the tax by who sets it. Every tax is imposed by a government; what makes this one derived is that it falls on an exchange between other parties. And no tax revenue arises when a rate is adopted, because nothing has been taxed yet.\n\n**Imposed nonexchange revenue; in the period for which levied.** This applies the property tax rule. A hotel tax falls on room rentals, not on people or property, so it is a derived tax revenue, and the period-for-which-levied rule does not apply.",
       "followups": [
         "How would the general fund treat tax on December stays?",
         "Is a tax on restaurant meals derived too?",
         "What if a hotel paid January's tax in advance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01196.mcq-concept.v2",
+      "id": "MCQ-BAR-01196.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "GASB 33 classifies a tax by what it falls on, not who sets it. A tax on an exchange between others is **derived**: sales, income, motor fuel, and hotel taxes. A charge on people or property with no exchange is **imposed**: property taxes and fines.\n\n| Class | Revenue recognized |\n|---|---|\n| Derived tax revenue | When the underlying exchange occurs, net of estimated refunds |\n| Imposed: property taxes | In the period for which they are levied |\n| Imposed: fines and other assessments | When the claim becomes enforceable |\n\nSo tax on a December 28 stay is that year's revenue, even if remitted in January. Governmental funds also require availability.\n\nSee [The Four Classes](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#the-four-classes).",
+      "text": "This question tests how GASB 33 classifies a tax and how the class sets the timing of revenue.\n\nA tax is classified by what it falls on, not by who sets it. Every tax is imposed by a government, so that cannot be the test. A tax that falls on an exchange between two other parties is a **derived tax revenue**: sales, income, and motor fuel taxes, and a hotel tax on room rentals. A tax or assessment that falls on people or property, with no exchange behind it, is an **imposed nonexchange revenue**: property taxes and fines.\n\nEach class has its own trigger on the accrual basis:\n\n| Class | Revenue recognized |\n|---|---|\n| Derived tax revenue | When the underlying exchange occurs, net of estimated refunds |\n| Imposed: property taxes | In the period for which they are levied |\n| Imposed: fines and other assessments | When the claim becomes enforceable |\n\nBear City's 5% hotel tax falls on room rentals between hotels and their guests, so it is derived, and the underlying exchange is the stay. Tax on a guest's December 28 stay is revenue of that year, even though the hotel remits it by January 20. In the governmental funds, the revenue must also be available. See [The Four Classes](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#the-four-classes).",
       "followups": [
         "What journal entry accrues tax on December stays?",
         "Would the general fund recognize the January remittances?",
         "How do expected refunds affect derived tax revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01196.mcq-explain-choices": 2,
-    "MCQ-BAR-01196.mcq-concept": 2,
+    "MCQ-BAR-01196.mcq-explain-choices": 3,
+    "MCQ-BAR-01196.mcq-concept": 3,
     "MCQ-BAR-01196.mcq-remember": 1
   }
 }

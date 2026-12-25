@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00742.mcq-concept.v2",
+      "id": "MCQ-FAR-00742.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An NFP's financing activities include:\n\n| Financing item | Direction |\n|---|---|\n| Proceeds from borrowing | Inflow |\n| Repayment of principal | Outflow |\n| Cash contributions donors restrict to endowment | Inflow |\n| Cash contributions donors restrict to acquiring long-lived assets | Inflow |\n\nOnly cash counts, so a pledge appears when collected, not when made. Spending the money is separate: buying equipment is investing, even with restricted gifts.\n\nSo Polar counts the $300,000 collected, not the $200,000 pledged, and leaves out the equipment.\n\nSee [Statement of Cash Flows](/far/specialized-reporting/not-for-profit-accounting#statement-of-cash-flows).",
+      "text": "This question tests financing activities for an NFP. They include the usual business items plus one NFP addition.\n\n| Financing item | Direction |\n|---|---|\n| Proceeds from borrowing | Inflow |\n| Repayment of principal | Outflow |\n| Cash contributions donors restrict to endowment | Inflow |\n| Cash contributions donors restrict to acquiring long-lived assets | Inflow |\n\nThe NFP addition reflects how an NFP builds its long-term base. A business raises long-term capital by borrowing or selling stock. An NFP raises much of it through gifts that donors lock into an endowment or into buildings and equipment, so those gifts are financing inflows too.\n\nTwo limits keep the line clean. First, only cash counts. A pledge is recorded as a receivable and revenue when made, but it reaches the statement of cash flows only when collected, which is why Polar's $300,000 of collections counts and its $200,000 of new pledges does not. Second, spending the money is a separate activity. Buying equipment is investing, even when restricted gifts pay for it.\n\nFor Polar: $300,000 + $150,000 + $250,000 - $100,000 = $600,000 of net cash provided by financing activities. The $120,000 for laboratory equipment is an investing outflow. See [Statement of Cash Flows](/far/specialized-reporting/not-for-profit-accounting#statement-of-cash-flows).",
       "followups": [
         "Is a gift restricted to a program operating or financing?",
         "Where will the $200,000 appear once collected?",
         "Why are long-term restricted gifts financing, not investing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00742.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00742.mcq-explain-choices": 1,
-    "MCQ-FAR-00742.mcq-concept": 2,
+    "MCQ-FAR-00742.mcq-concept": 3,
     "MCQ-FAR-00742.mcq-steps": 1
   }
 }

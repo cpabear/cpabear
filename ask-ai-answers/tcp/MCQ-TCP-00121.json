@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00121.mcq-concept.v2",
+      "id": "MCQ-TCP-00121.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The passive rules stop investors from using losses from businesses they do not run to shelter other income. A passive activity is a business without material participation, or a rental.\n\nIncome falls into three groups: active (wages), portfolio (dividends and interest), and passive. A passive loss offsets only passive income. Any net passive loss is suspended and carried forward.\n\nSo only Panda's $6,000 can absorb Avery's loss. See [Passive Activity Loss Rules (IRC §469)](/tcp/passive-activity-and-at-risk-loss-limitations/#passive-activity-loss-rules-irc-469).",
+      "text": "This question tests the three baskets of income under the passive activity rules, and which basket a passive loss can reach.\n\nIn plain English, the passive rules stop investors from using losses from businesses they do not run to shelter their other income. A passive loss can be used only against passive income.\n\n| Basket | Avery's items | Absorbs a passive loss? |\n|---|---|---|\n| Active (nonpassive) | $95,000 of wages | No |\n| Portfolio | $10,000 of dividends, $12,000 of interest | No |\n| Passive | Kodiak's $30,000 loss, Panda's $6,000 of income | Yes, within the basket |\n\nThe rule: a passive activity is a trade or business in which the taxpayer does not materially participate, or a rental activity. Income and losses from all passive activities are netted each year, and a net passive loss is suspended and carried forward. Portfolio income is never passive.\n\nAvery does not materially participate in either partnership, so both are passive. Netting them, $6,000 - $30,000 = a $24,000 net passive loss, which is suspended. That leaves $6,000 of the Kodiak loss deductible, offset by the Panda income, which is why the answer is $6,000. See [Passive Activity Loss Rules (IRC §469)](/tcp/passive-activity-and-at-risk-loss-limitations/#passive-activity-loss-rules-irc-469).",
       "followups": [
         "What counts as portfolio income besides dividends and interest?",
         "Could income from a rental absorb the Kodiak loss?",
         "How is the suspended loss released later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00121.mcq-steps.v2",
+      "id": "MCQ-TCP-00121.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Sort the income.** Kodiak and Panda are passive. Dividends and interest are portfolio, and wages are active.\n2. **Net the passive items.** $6,000 - $30,000 = -$24,000.\n3. **Find the deductible part.** $30,000 - $24,000 = **$6,000**.\n4. **Suspend the rest.** $24,000 carries forward.",
+      "text": "1. **Confirm the loss reaches the passive rules.** The $30,000 Kodiak loss already clears the basis and at-risk limits.\n2. **Sort each item into its basket.** Passive: Kodiak's $30,000 loss and Panda's $6,000 of income, since Avery does not materially participate in either. Portfolio: $10,000 of dividends and $12,000 of interest. Active: $95,000 of wages.\n3. **Net the passive basket.** $6,000 - $30,000 = ($24,000), a net passive loss.\n4. **Find the deductible part.** The Kodiak loss offsets passive income only: $30,000 - $24,000 = $6,000.\n5. **Suspend the rest.** The $24,000 is assigned to Kodiak, the only loss activity, and carried forward.\n\nAnswer: $6,000.\n\nOn the exam, label every income item active, portfolio, or passive before you net anything. Dividends and interest in a passive loss question are usually there to be wrongly placed in the passive basket.",
       "followups": [
         "What if Panda allocated Avery $8,000 of income?",
         "Does the suspended $24,000 ever expire?",
         "What if Avery also owned a rental with $5,000 of income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00121.mcq-explain-choices": 1,
-    "MCQ-TCP-00121.mcq-concept": 2,
-    "MCQ-TCP-00121.mcq-steps": 2
+    "MCQ-TCP-00121.mcq-concept": 3,
+    "MCQ-TCP-00121.mcq-steps": 3
   }
 }

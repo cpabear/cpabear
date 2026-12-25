@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01424.mcq-concept.v2",
+      "id": "MCQ-FAR-01424.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A stock dividend or split cuts the same company into more pieces, with no new resources. So shares are restated as if the change had always been in place, which keeps years comparable.\n\nIt is treated as occurring at the start of the earliest period presented, and prior-year EPS is restated. That includes one made after year-end but before the statements are issued. Shares issued for cash are weighted only from their issue date.\n\nSo Grizzly restates Year 1 for the dividend, not for the October shares. See [Stock Dividends and Stock Splits](/far/specialized-reporting/public-company-reporting#stock-dividends-and-stock-splits).",
+      "text": "The question tests how stock dividends and stock splits affect EPS, including EPS for earlier years.\n\nThe idea: a stock dividend or split cuts the same company into more pieces. No resources come in and earnings do not change, so counting the new shares only from their issue date would make EPS drop for no economic reason. Instead, the shares are restated as if the change had always been in place, which keeps EPS comparable from year to year.\n\nThe rule: a stock dividend or split is treated as if it occurred at the beginning of the earliest period presented. The shares are retroactively adjusted for all periods presented, and prior-year EPS is restated. The same applies to a split or stock dividend after year-end but before the statements are issued. Shares issued for cash are different: they bring in resources and are weighted from their issue date.\n\nApplied to Grizzly: the 20% stock dividend in Year 2 restates Year 1's 200,000 shares to 240,000. Year 1 EPS in the comparative statements becomes $720,000 ÷ 240,000 = $3.00. The 30,000 shares issued for cash on October 1, Year 2, affect only Year 2, from October 1.\n\nSee [Stock Dividends and Stock Splits](/far/specialized-reporting/public-company-reporting#stock-dividends-and-stock-splits).",
       "followups": [
         "What is Grizzly's weighted average share count for Year 2?",
         "What if the dividend came after year-end but before issuance?",
         "How would a 3-for-2 split change Year 1 EPS?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01424.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-01424.mcq-explain-choices": 1,
-    "MCQ-FAR-01424.mcq-concept": 2,
+    "MCQ-FAR-01424.mcq-concept": 3,
     "MCQ-FAR-01424.mcq-steps": 1
   }
 }

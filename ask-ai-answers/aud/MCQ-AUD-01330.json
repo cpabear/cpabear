@@ -3,16 +3,16 @@
   "hash": "7c56d8611060",
   "answers": [
     {
-      "id": "MCQ-AUD-01330.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01330.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Establish them with the audit committee, with a letter each year.\" Under AS 1301, an issuer's auditor agrees the terms with the audit committee and gives it the engagement letter annually.\n\n**Agree them with Bear's CFO, as the firm did with Polar's.** That works for a nonissuer. For an issuer, the audit committee is the party.\n\n**Establish them with the audit committee, with a letter each year.** This is the answer.\n\n**Rely on last year's engagement letter, since the terms are unchanged.** The letter is required every year, changed or not.\n\n**Agree them with management or the audit committee, at the firm's choice.** That is close to the AICPA rule. The PCAOB gives no choice.",
+      "text": "The answer is \"Establish them with the audit committee, with a letter each year.\" For an issuer, the PCAOB's AS 1301 makes the audit committee the party with whom the auditor establishes the terms of the engagement, and the engagement letter is provided to the committee annually.\n\n**Agree them with Bear's CFO, as the firm did with Polar's.** This carries the AICPA approach over to an issuer. For Polar, a nonissuer, agreeing the terms with management is acceptable. For Bear, the audit committee, not the CFO, is the party.\n\n**Establish them with the audit committee, with a letter each year.** This is the answer. The firm records the terms in an engagement letter and provides it to Bear's audit committee annually.\n\n**Rely on last year's engagement letter, since the terms are unchanged.** Unchanged terms do not remove the annual requirement. The letter goes to the audit committee every year, so the committee sees the terms each year whether or not they changed.\n\n**Agree them with management or the audit committee, at the firm's choice.** This is close to the AICPA rule, under which the terms are agreed with management or those charged with governance. Under PCAOB standards there is no such choice: the audit committee is the auditor's counterpart.\n\n| | AICPA (Polar) | PCAOB (Bear) |\n|---|---|---|\n| Recipient of the communications | Those charged with governance | The audit committee |\n| Terms of the engagement | Agreed with management or those charged with governance | Established with the audit committee; engagement letter provided annually |",
       "followups": [
         "What other communications differ between AICPA and PCAOB?",
         "Who are those charged with governance for a nonissuer?",
         "Must the auditor discuss critical audit matters with the committee?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01330.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01330.mcq-explain-choices": 2,
+    "MCQ-AUD-01330.mcq-explain-choices": 3,
     "MCQ-AUD-01330.mcq-concept": 1
   }
 }

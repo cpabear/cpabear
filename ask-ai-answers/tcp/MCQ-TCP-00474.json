@@ -3,45 +3,45 @@
   "hash": "5a6ff36e7d08",
   "answers": [
     {
-      "id": "MCQ-TCP-00474.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00474.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"$15,000; it keeps its exemption.\" The tax looks at one year, but loss of exemption looks at four years combined.\n\n**$0; it keeps its exemption.** This treats 150% as where the tax starts. The tax applies to any lobbying above the year's nontaxable amount.\n\n**$15,000; it keeps its exemption.** This is the answer. The tax is 25% × ($160,000 - $100,000) = $15,000. Lobbying for 2023 through 2026 totals $560,000 against $400,000, or 140%, under the 150% ceiling.\n\n**$15,000; it loses its exemption.** This tests 2026 alone, which is 160%. The ceiling applies to the current and three prior years combined.\n\n**$40,000; it keeps its exemption.** This taxes all $160,000 at 25%, not just the excess.",
+      "text": "The answer is \"$15,000; it keeps its exemption.\" The 25% tax applies to each year's excess over the nontaxable amount, while loss of exemption depends on lobbying over four years combined.\n\n**$0; it keeps its exemption.** This treats 150% of the limit as the point where the tax begins. The tax applies to any lobbying above the year's nontaxable amount; 150% is the ceiling for losing the exemption.\n\n**$15,000; it keeps its exemption.** This is the answer. For 2026, lobbying exceeds the $100,000 nontaxable amount by $160,000 - $100,000 = $60,000, and 25% × $60,000 = $15,000. For the exemption, lobbying for 2023 through 2026 is $120,000 + $130,000 + $150,000 + $160,000 = $560,000 against nontaxable amounts of $400,000, or 140%, under the 150% ceiling.\n\n**$15,000; it loses its exemption.** The tax is right, but this applies the ceiling to 2026 alone, when lobbying was $160,000 / $100,000 = 160% of the limit. The test asks whether lobbying normally exceeds 150%, measured on the combined amounts for the current year and the three years before it.\n\n**$40,000; it keeps its exemption.** This taxes all $160,000 of the 2026 lobbying: 25% × $160,000 = $40,000. The tax reaches only the excess over the nontaxable amount.\n\nPanda does no grassroots lobbying, so there is no separate grassroots excess to compare. Had its lobbying for the four years exceeded 150% × $400,000 = $600,000, it would have lost its exemption.",
       "followups": [
         "How much 2026 lobbying would have cost Panda its exemption?",
         "Did Panda owe the 25% tax for 2023 too?",
         "What if Panda had $40,000 of grassroots lobbying?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00474.mcq-concept.v3",
+      "id": "MCQ-TCP-00474.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Under the §501(h) election, lobbying too much has two separate consequences over different periods.\n\n| Consequence | Measured over | Trigger | Result |\n|---|---|---|---|\n| §4911 excise tax | The current year | Lobbying above the nontaxable amount | 25% of the excess |\n| Loss of exemption | The current year and the three years before it, combined | Lobbying above 150% of the nontaxable amounts | Exemption revoked |\n\nPanda's 2026 excess of $60,000 costs $15,000. Over four years, $560,000 against $400,000 of nontaxable amounts is 140%, so it keeps its exemption, although 2026 alone reached 160%. See [The §501(h) Lobbying Election](/tcp/entity-tax-compliance/tax-exempt-organizations#the-501h-lobbying-election).",
+      "text": "This question tests the two separate consequences of lobbying too much under the §501(h) election, and the different periods they use.\n\nThe election works like a speed limit with a fine and a license suspension. Every year Panda goes over its nontaxable amount, it pays a fine: a 25% excise tax on the excess. It loses the license, its exemption, only if it habitually goes far over the limit: lobbying that normally exceeds 150% of its limits.\n\n| Consequence | Measured over | Trigger | Result |\n|---|---|---|---|\n| §4911 excise tax | The current year | Lobbying above the nontaxable amount | 25% of the excess |\n| Loss of exemption | The current year and the three years before it, combined | Lobbying above 150% of the nontaxable amounts | Exemption revoked |\n\nFor 2026, Panda's excess is $160,000 - $100,000 = $60,000, so the tax is 25% × $60,000 = $15,000. For the exemption, four years of lobbying total $560,000 against $400,000 of nontaxable amounts: $560,000 / $400,000 = 140%. The ceiling is 150% × $400,000 = $600,000, so Panda stays under it even though 2026 alone reached 160%.\n\nThat is why the answer is $15,000, and Panda keeps its exemption. See [The §501(h) Lobbying Election](/tcp/entity-tax-compliance/tax-exempt-organizations#the-501h-lobbying-election).",
       "followups": [
         "How is Panda's $100,000 nontaxable amount computed?",
         "What if Panda's 2026 lobbying had been $210,000?",
         "Can a church use the §501(h) election?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00474.mcq-steps.v3",
+      "id": "MCQ-TCP-00474.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Find the 2026 excess.** $160,000 - $100,000 = $60,000.\n2. **Compute the tax.** 25% × $60,000 = **$15,000**.\n3. **Total four years of lobbying.** $120,000 + $130,000 + $150,000 + $160,000 = $560,000.\n4. **Find the ceiling.** Losing the exemption takes lobbying above 150% of the nontaxable amounts. They total $400,000, and 150% × $400,000 = $600,000.\n5. **Compare.** $560,000 is under $600,000, so Panda **keeps its exemption**.\n\nDo not test the exemption on 2026 alone.",
+      "text": "1. **Find the 2026 excess.** $160,000 - $100,000 = $60,000.\n2. **Compute the tax.** 25% × $60,000 = $15,000. The tax looks only at the current year.\n3. **Add four years of lobbying.** $120,000 + $130,000 + $150,000 + $160,000 = $560,000.\n4. **Add four years of nontaxable amounts.** 4 × $100,000 = $400,000.\n5. **Find the ceiling.** 150% × $400,000 = $600,000.\n6. **Compare.** $560,000 is under $600,000 (140% of the limits), so lobbying does not normally exceed 150%. Panda keeps its exemption.\n7. **Answer in the order asked.** Tax first, then the exemption: $15,000; it keeps its exemption.\n\nOn the exam, do not test the exemption on the current year alone. Panda's $160,000 is 160% of its 2026 limit, and that is the number one wrong choice is built on.",
       "followups": [
         "How much tax did Panda owe for 2025?",
         "How does grassroots lobbying change the tax computation?",
         "Does paying the §4911 tax affect Panda's exemption?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00474.mcq-explain-choices": 3,
-    "MCQ-TCP-00474.mcq-concept": 3,
-    "MCQ-TCP-00474.mcq-steps": 3
+    "MCQ-TCP-00474.mcq-explain-choices": 4,
+    "MCQ-TCP-00474.mcq-concept": 4,
+    "MCQ-TCP-00474.mcq-steps": 4
   }
 }

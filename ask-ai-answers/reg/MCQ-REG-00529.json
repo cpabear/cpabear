@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00529.mcq-concept.v2",
+      "id": "MCQ-REG-00529.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "At death, the heir's basis in the interest becomes its fair market value. The increase over the decedent's basis, called a step-up, later reduces gain or increases loss. That gives part of the same benefit as a deduction.\n\nSo the decedent's final return deducts suspended losses only to the extent they exceed the step-up. The rest is never deducted.\n\nHere the step-up is $62,000 - $50,000 = $12,000, so $30,000 - $12,000 = $18,000 is deductible. By contrast, a taxable sale to an unrelated party releases all losses, and a gift releases none. See [Disposing of a Passive Activity](/reg/taxation-of-individuals/loss-limitations#disposing-of-a-passive-activity).",
+      "text": "This question tests what happens to suspended passive losses when the owner dies.\n\nThe idea is to avoid a double benefit. At death, the heir's basis in the interest becomes its fair market value. When that is higher than the decedent's basis, the heir gets a higher basis that will reduce gain or increase loss later, which gives part of the same benefit as a deduction. So the law lets the decedent deduct only the part of the suspended losses that the step-up does not already cover.\n\nThe rule: suspended losses are deductible on the decedent's final return only to the extent they exceed the step-up in the interest's basis.\n\n| Item | Amount |\n|---|---:|\n| Fair market value at death (the heir's basis) | $62,000 |\n| Pia's basis | (50,000) |\n| Step-up | $12,000 |\n| Suspended losses | $30,000 |\n| Less the step-up | (12,000) |\n| Deductible on the final return | $18,000 |\n\nThe $18,000 offsets any income on the final return, and the $12,000 equal to the step-up is never deducted. Compare the other dispositions: a fully taxable sale of the entire interest to an unrelated party releases all of the losses, and a gift releases none, adding them to the donee's basis. Death falls between the two. See [Disposing of a Passive Activity](/reg/taxation-of-individuals/loss-limitations#disposing-of-a-passive-activity).",
       "followups": [
         "What if Pia had sold the interest before dying?",
         "What if Pia had given the interest away instead?",
         "Does the heir ever deduct the lost $12,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00529.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00529.mcq-explain-choices": 1,
-    "MCQ-REG-00529.mcq-concept": 2,
+    "MCQ-REG-00529.mcq-concept": 3,
     "MCQ-REG-00529.mcq-steps": 1
   }
 }

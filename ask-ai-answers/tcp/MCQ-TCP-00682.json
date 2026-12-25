@@ -3,45 +3,45 @@
   "hash": "bc8e57d168de",
   "answers": [
     {
-      "id": "MCQ-TCP-00682.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00682.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $43,000. Recapture comes first, so the truck's gain leaves the netting. The land's gain and the equipment's loss net to an ordinary §1231 loss.\n\n**$3,000.** This applies the capital loss limit. A net §1231 loss is ordinary and fully deductible.\n\n**$31,000.** This puts the truck's $12,000 gain in the netting. It is below the $30,000 of depreciation, so all of it is §1245 ordinary income.\n\n**$43,000.** This is the answer. The land's $7,000 gain less the equipment's $50,000 loss is a $43,000 net loss.\n\n**$50,000.** This leaves out the land's gain. All §1231 gains and losses are netted before the result is characterized.",
+      "text": "The answer is $43,000. Recapture comes first, so the truck's gain leaves the netting as ordinary income, and the land's gain and the equipment's loss net to an ordinary §1231 loss.\n\n**$3,000.** This treats the net §1231 loss as a capital loss, deductible against ordinary income only up to $3,000 a year. A net §1231 loss is an ordinary loss, fully deductible with no $3,000 limit.\n\n**$31,000.** This puts the truck's gain into the netting: $7,000 + $12,000 - $50,000 = a $31,000 loss. The truck's $12,000 gain is less than its $30,000 of depreciation, so all of it is §1245 ordinary income, and none is left over as §1231 gain.\n\n**$43,000.** This is the answer. After recapture, the §1231 items are the land's $7,000 gain and the equipment's $50,000 loss: $7,000 - $50,000 = a $43,000 net §1231 loss. It is ordinary, so Morgan deducts all of it.\n\n**$50,000.** This deducts the equipment loss on its own and leaves the land's gain out. All §1231 gains and losses for the year are netted before the result is characterized, so the land's $7,000 gain reduces the loss.\n\nThe $80,000 of wages is there to distract. It shows Morgan has plenty of ordinary income to absorb the loss, but it does not change the netting. The clean five-year history does not matter either, because the lookback rule applies only to net gains. This $43,000 loss will, however, make up to $43,000 of Morgan's net §1231 gains in the next 5 years ordinary.",
       "followups": [
         "Why does the equipment loss have no recapture?",
         "How will this loss affect a §1231 gain next year?",
         "What if the truck's gain had been $40,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00682.mcq-concept.v3",
+      "id": "MCQ-TCP-00682.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "First, depreciation recapture makes part of each gain ordinary income. Only what remains goes into the §1231 netting.\n\n- §1245 makes gain on equipment and vehicles ordinary up to all depreciation taken.\n- A loss has nothing to recapture, so it is a §1231 loss.\n- A net §1231 gain is long-term capital gain. A net loss is ordinary, deductible against wages without the $3,000 capital loss limit.\n\nMorgan's truck gain is entirely recapture, so only the land gain and the equipment loss are netted. See [The §1231 Netting Process](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-1231-netting-process).",
+      "text": "This question tests the order of operations for business property: recapture first, then §1231 netting, then the character of the net.\n\nIn plain English, depreciation recapture pulls out the part of each gain that came from past depreciation deductions and taxes it as ordinary income. What is left of each asset's gain or loss goes into the §1231 pot. A net loss in the pot is the good outcome for the taxpayer: it is ordinary, so it offsets wages and other income without the $3,000 capital loss limit.\n\nThe rules:\n\n1. **§1245 recapture** makes gain on equipment and vehicles ordinary income up to all depreciation taken.\n2. A sale **at a loss** has nothing to recapture; the loss is a §1231 loss.\n3. All remaining §1231 gains and losses are **netted**. A net gain is long-term capital gain; a net loss is ordinary.\n\n| Asset | Gain (loss) | §1245 recapture | Into §1231 netting |\n|---|---:|---:|---:|\n| Land | $7,000 | $0 | $7,000 |\n| Truck | 12,000 | 12,000 | 0 |\n| Equipment | (50,000) | 0 | (50,000) |\n| Net §1231 | | | ($43,000) |\n\nThe truck's gain is all recapture because it is less than the $30,000 of depreciation. The $43,000 net loss is ordinary and fully deductible against the $80,000 of wages. That is why the answer is $43,000. See [The §1231 Netting Process](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-1231-netting-process).",
       "followups": [
         "Why is a net §1231 loss better than a capital loss?",
         "Does land ever have depreciation recapture?",
         "What if the truck had sold for more than its cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00682.mcq-steps.v3",
+      "id": "MCQ-TCP-00682.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Recapture the truck's gain.** $12,000 is less than $30,000 of depreciation, so all of it is ordinary income.\n2. **Keep the land's gain.** No depreciation, so $7,000 is §1231 gain.\n3. **Keep the equipment's loss.** A $50,000 loss has nothing to recapture.\n4. **Net the §1231 items.** $7,000 - $50,000 = a $43,000 loss.\n5. **Characterize it.** It is ordinary and fully deductible.\n\nAnswer: **$43,000**.",
+      "text": "1. **Apply recapture to each gain.** Truck: gain $12,000, depreciation $30,000. The gain is less than the depreciation, so all $12,000 is §1245 ordinary income. Land: no depreciation, so its $7,000 gain is all §1231 gain.\n2. **Skip recapture on the loss.** The equipment was sold at a $50,000 loss, so nothing is recaptured; it is a §1231 loss.\n3. **Net the §1231 items.** $7,000 - $50,000 = a $43,000 net §1231 loss.\n4. **Characterize the result.** A net §1231 loss is ordinary and fully deductible, with no $3,000 limit.\n5. **Set aside the extras.** The wages do not enter the netting, and the lookback rule applies only to net gains.\n\nAnswer: $43,000.\n\nStrip out recapture before you net. A gain that is smaller than the asset's depreciation contributes nothing to the §1231 netting.",
       "followups": [
         "What if the land's gain had been $60,000?",
         "What if the equipment had been held only six months?",
         "Would a §1231 gain from a partnership change the netting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00682.mcq-explain-choices": 3,
-    "MCQ-TCP-00682.mcq-concept": 3,
-    "MCQ-TCP-00682.mcq-steps": 3
+    "MCQ-TCP-00682.mcq-explain-choices": 4,
+    "MCQ-TCP-00682.mcq-concept": 4,
+    "MCQ-TCP-00682.mcq-steps": 4
   }
 }

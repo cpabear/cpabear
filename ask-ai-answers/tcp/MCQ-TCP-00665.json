@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00665.mcq-concept.v2",
+      "id": "MCQ-TCP-00665.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Section 1031 is not elective. It applies whenever its requirements are met, to losses as well as gains. So if you exchange real property worth less than its basis, the loss is deferred and increases the basis of the new property.\n\nTo deduct the loss, avoid an exchange: sell for cash in a taxable sale and buy the replacement separately. The buyer must not be a related party, because §267 disallows a loss on a sale to one, such as a shareholder who owns more than 50% of the seller.\n\nSo only the sale to an unrelated buyer lets Bear recognize its $120,000 loss. See [Comparing the Three Outcomes](/tcp/property-transactions/nontaxable-disposition-of-assets#comparing-the-three-outcomes).",
+      "text": "This question tests a feature of §1031 that works against a taxpayer with a loss: it is not elective.\n\nSection 1031 applies whenever its requirements are met, to losses as well as gains. A taxpayer that exchanges real property worth less than its basis cannot recognize the loss; the loss is deferred in full and increases the basis of the new property. So a taxpayer that wants the deduction must avoid an exchange altogether: sell the property for cash in a taxable sale and buy the replacement in a separate transaction. And the buyer must not be a related party, because §267 disallows a loss on a sale to, for example, a shareholder who owns more than 50% of the seller.\n\n| Bear's approach | §1031 applies? | The $120,000 loss |\n|---|---|---|\n| Direct exchange | Yes | Deferred; new land's basis $500,000 |\n| Exchange through a qualified intermediary | Yes | Deferred |\n| Cash sale to its sole shareholder | No | Disallowed under §267 |\n| Cash sale to an unrelated buyer, separate purchase | No | Recognized |\n\nThis is the trap the chapter flags: when a like-kind exchange involves property worth less than its basis, the answer is no loss recognized. See [Comparing the Three Outcomes](/tcp/property-transactions/nontaxable-disposition-of-assets#comparing-the-three-outcomes).",
       "followups": [
         "Does §1033 ever defer a loss?",
         "What if Bear's land had a gain instead?",
         "Why doesn't using a QI turn it into a sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00665.mcq-explain-choices": 1,
-    "MCQ-TCP-00665.mcq-concept": 2,
+    "MCQ-TCP-00665.mcq-concept": 3,
     "MCQ-TCP-00665.mcq-remember": 1
   }
 }

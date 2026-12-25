@@ -3,33 +3,33 @@
   "hash": "5130fa8df0e6",
   "answers": [
     {
-      "id": "MCQ-FAR-00210.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00210.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Goods billed to a customer at its request but still available for other orders\". In a bill-and-hold arrangement, control passes only if, among other things, the seller cannot use the goods elsewhere.\n\n**Goods billed to a customer at its request, set aside in its name, and ready to ship.** These meet all four criteria. The customer controls them, so Panda excludes them.\n\n**Goods another manufacturer consigned to Panda for sale to Panda's customers.** Panda only sells them for the other company, which owns them until they are sold.\n\n**Goods a customer sent back for warranty repairs, to be returned to it in January.** The customer owns these. Panda holds them only to repair them.\n\n**Goods billed to a customer at its request but still available for other orders.** This is the answer. Billing alone does not pass control.",
+      "text": "The answer is \"Goods billed to a customer at its request but still available for other orders.\" In a bill-and-hold arrangement, goods leave the seller's inventory only when all four criteria are met, and goods Panda can still use for other orders fail the last one.\n\n**Goods billed to a customer at its request, set aside in its name, and ready to ship.** These meet all four bill-and-hold criteria: the customer asked for the arrangement (a substantive reason), the goods are identified separately as the customer's, they are ready for physical transfer, and, set aside in the customer's name, they cannot be used by Panda or sent to another customer. The customer has control, so they are not Panda's inventory.\n\n**Goods another manufacturer consigned to Panda for sale to Panda's customers.** Panda is the consignee. The consignor keeps title until the goods are sold to a third party, so they stay in the other manufacturer's inventory.\n\n**Goods a customer sent back for warranty repairs, to be returned to it in January.** These were sold earlier and belong to the customer. Panda holds them only to repair them.\n\n**Goods billed to a customer at its request but still available for other orders.** This is the answer. Because Panda can still use the goods to fill other orders, the fourth criterion fails: the seller must not be able to use the goods or direct them to another customer. Control has not passed, so Panda keeps the goods in inventory and recognizes no revenue for them.\n\nThe common thread: being in Panda's warehouse does not make goods Panda's inventory, and being billed does not take them out.",
       "followups": [
         "What counts as a substantive reason for bill-and-hold?",
         "When does Panda recognize revenue on the unsegregated goods?",
         "Can goods in the seller's warehouse ever be the customer's?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00210.mcq-concept.v2",
+      "id": "MCQ-FAR-00210.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Location does not decide whose inventory goods are. Title and control do.\n\nIn a **bill-and-hold** arrangement, the seller bills the customer but keeps the goods. The customer has control only if all four are true:\n\n1. The reason for the arrangement is substantive.\n2. The goods are identified separately as the customer's.\n3. They are ready for physical transfer.\n4. The seller cannot use them or direct them to another customer.\n\nIf any fails, the goods stay in the seller's inventory, with no revenue. See [Repurchase Agreements and Bill-and-Hold Sales](/far/assets/inventory#repurchase-agreements-and-bill-and-hold-sales).",
+      "text": "This question tests who owns goods that sit in a seller's own warehouse. Location never decides: title does, and under ASC 606, control.\n\nA bill-and-hold arrangement is the trickiest case. The seller bills the customer but keeps the goods at the customer's request. The customer obtains control, and the goods leave the seller's inventory, only when all four criteria are met:\n\n1. The reason for the arrangement is substantive (the customer has no space for the goods yet, say).\n2. The goods are identified separately as the customer's.\n3. They are ready for physical transfer.\n4. The seller cannot use them or direct them to another customer.\n\nIf any one fails, the goods stay in the seller's inventory, and no revenue is recognized.\n\nApplied to Panda's warehouse:\n\n| Goods | Whose inventory | Why |\n|---|---|---|\n| Billed, set aside in the customer's name, ready to ship | The customer's | All four criteria met |\n| Billed, still available for other orders | Panda's | Fails the fourth criterion |\n| Consigned to Panda by another manufacturer | The consignor's | The consignor keeps title until sale |\n| A customer's goods in for warranty repair | The customer's | Sold earlier; Panda only repairs them |\n\nOnly the goods Panda can still use to fill other orders remain Panda's inventory. See [Repurchase Agreements and Bill-and-Hold Sales](/far/assets/inventory#repurchase-agreements-and-bill-and-hold-sales).",
       "followups": [
         "Why does ASC 606 look at control instead of title?",
         "What happens to revenue if one criterion fails?",
         "How is a repurchase agreement similar to bill-and-hold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00210.mcq-explain-choices": 2,
-    "MCQ-FAR-00210.mcq-concept": 2,
+    "MCQ-FAR-00210.mcq-explain-choices": 3,
+    "MCQ-FAR-00210.mcq-concept": 3,
     "MCQ-FAR-00210.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "096aa31deb0f",
   "answers": [
     {
-      "id": "MCQ-AUD-00994.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00994.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a reference to the March 3 report and its qualified opinion. A separate report must tie itself to the audit it rests on.\n\n**An opinion on the schedule qualified for the inventory matter.** A qualification carries over only if the matter affects the schedule. It does not affect selling expenses.\n\n**A reference to the March 3 report and its qualified opinion.** This is the answer. The report gives its date and describes the qualification, whether or not it affects the schedule.\n\n**A statement that the schedule was audited as if it stood alone.** It was not. The work uses the statements' materiality.\n\n**A date no later than March 3, the date of the report on the statements.** The separate report is dated no earlier than completion of the schedule procedures, which follow Polar's May request.",
+      "text": "The answer is a reference to the March 3 report and its qualified opinion. A separate report on supplementary information ties itself to the audit it rests on: it states that the auditor audited the financial statements, refers to the auditor's report on them, and gives that report's date, the nature of the opinion expressed, and any modification of it.\n\n**An opinion on the schedule qualified for the inventory matter.** A qualification carries into the \"in relation to\" opinion only when the qualified matter affects the supplementary information. The inventory misstatement does not affect selling expenses, and the firm found no misstatement in the schedule, so the opinion on it is unmodified.\n\n**A reference to the March 3 report and its qualified opinion.** This is the answer. The separate report refers to the report dated March 3, Year 2, and describes the qualified opinion and its modification, whether or not the qualified matter affects the schedule. A reader who receives only the schedule and the separate report needs to know what kind of audit opinion the \"in relation to\" opinion rests on.\n\n**A statement that the schedule was audited as if it stood alone.** An \"in relation to\" opinion uses the materiality for the financial statements as a whole. The auditor does not audit the schedule as if it stood alone.\n\n**A date no later than March 3, the date of the report on the statements.** The separate report is dated no earlier than the date the firm completes its procedures on the schedule. Polar asked in May, so the report is dated when that work is done, not as of the earlier report.",
       "followups": [
         "What if the inventory matter did affect the schedule?",
         "Must Polar make its statements readily available here?",
         "What would the report say if the opinion had been adverse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00994.mcq-concept.v2",
+      "id": "MCQ-AUD-00994.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A separate report travels without the auditor's report on the statements, so it must say what audit it rests on.\n\nUnder AU-C 725, along with the \"in relation to\" opinion, it:\n\n- states that the auditor audited the financial statements;\n- refers to that report, giving its date, the nature of the opinion, and any modification; and\n- is dated no earlier than when the procedures on the information were completed.\n\nMentioning the qualification does not mean qualifying the schedule opinion. The inventory matter does not affect selling expenses.\n\nSee [Reporting Separately From the Financial Statements](/aud/completing-the-audit-and-reporting/supplementary-information#reporting-separately-from-the-financial-statements).",
+      "text": "This question tests what a separate report on supplementary information must contain. The idea: a separate report travels without the auditor's report on the statements, so it has to tell the reader what audit it rests on.\n\nUnder AU-C 725, along with the \"in relation to\" opinion, a separate report:\n\n- states that the auditor audited the financial statements;\n- refers to the auditor's report on them, giving its date, the nature of the opinion expressed, and any modification of it; and\n- is dated no earlier than the date the auditor completed its procedures on the supplementary information.\n\nTwo separate questions arise for Polar:\n\n| Question | Answer |\n|---|---|\n| Does the separate report mention the qualification? | Yes: it describes the March 3, Year 2, report and its qualified opinion |\n| Is the opinion on the schedule qualified? | No: the inventory matter does not affect selling expenses, and the schedule has no misstatement |\n\nThe first is about describing the audit; the second is about whether the qualified matter reaches the schedule. Keeping them apart is the key to the question.\n\nSo the separate report must include a reference to the March 3 report and its qualified opinion, alongside an unmodified \"in relation to\" opinion on the schedule, dated when the firm completes its procedures in May. See [Reporting Separately From the Financial Statements](/aud/completing-the-audit-and-reporting/supplementary-information#reporting-separately-from-the-financial-statements).",
       "followups": [
         "How would an other-matter paragraph version differ?",
         "What makes the audited statements readily available?",
         "Why can't the separate report be dated March 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00994.mcq-explain-choices": 2,
-    "MCQ-AUD-00994.mcq-concept": 2,
+    "MCQ-AUD-00994.mcq-explain-choices": 3,
+    "MCQ-AUD-00994.mcq-concept": 3,
     "MCQ-AUD-00994.mcq-remember": 1
   }
 }

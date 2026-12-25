@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00882.mcq-concept.v2",
+      "id": "MCQ-REG-00882.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A state starts with federal taxable income, then:\n\n1. **Makes its modifications.** Add back state income taxes and interest on other states' bonds. Subtract interest on U.S. obligations.\n2. **Removes nonbusiness income,** leaving apportionable business income.\n3. **Apportions** that income by the state's formula.\n4. **Adds nonbusiness income allocated to the state.**\n\nFor Grizzly, apportionable income is $1,500,000 + $60,000 - $30,000 - $90,000 = $1,440,000. At 40%, that is $576,000. The dividends go to State B, the commercial domicile, so State A adds nothing.\n\nSee [Computing state taxable income](/reg/taxation-of-entities/state-and-local-taxation#computing-state-taxable-income).",
+      "text": "This question combines the state modifications to federal taxable income with UDITPA's split between business and nonbusiness income.\n\nIn plain English, a state starts from the federal number, fixes the places where its rules differ, then pulls out income that belongs entirely to one state before dividing the rest by formula. The chapter's five steps:\n\n1. Start with federal taxable income.\n2. Make the state's modifications: add back state income taxes deducted federally, add back interest on other states' bonds, and subtract interest on U.S. obligations.\n3. Remove nonbusiness income to leave apportionable business income.\n4. Apportion the business income using the state's formula.\n5. Add nonbusiness income allocated to the state.\n\n| Step | Grizzly | Running total |\n|---|---:|---:|\n| Federal taxable income | | $1,500,000 |\n| Add back state income taxes | +$60,000 | 1,560,000 |\n| Subtract U.S. Treasury interest | (30,000) | 1,530,000 |\n| Remove nonbusiness dividends | (90,000) | 1,440,000 |\n| Apportion at 40% | | 576,000 |\n| Add nonbusiness income allocated to State A | 0 | $576,000 |\n\nThe dividends are nonbusiness income allocated to the commercial domicile, State B, so State A adds none of them. Grizzly's State A taxable income is $576,000. See [Computing state taxable income](/reg/taxation-of-entities/state-and-local-taxation#computing-state-taxable-income).",
       "followups": [
         "Where would nonbusiness rent from real property go?",
         "Would interest on other states' bonds change the result?",
         "How would State A's formula produce 40%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00882.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00882.mcq-explain-choices": 1,
-    "MCQ-REG-00882.mcq-concept": 2,
+    "MCQ-REG-00882.mcq-concept": 3,
     "MCQ-REG-00882.mcq-steps": 1
   }
 }

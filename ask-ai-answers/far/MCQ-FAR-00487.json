@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00487.mcq-steps.v2",
+      "id": "MCQ-FAR-00487.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Read the agreement.** Profits are 60:40. Losses are not mentioned.\n2. **Pick the rule.** Losses follow the profit ratio.\n3. **Apply Polar's share.** 40% × $60,000 = **$24,000**.\n\nCapital balances and time worked are not used.",
+      "text": "1. **Read the agreement.** Profits: 60% to Bear, 40% to Polar. Losses: not mentioned.\n2. **Pick the rule.** When an agreement states a ratio for profits but not for losses, losses are shared in the profit ratio. Equal sharing applies only when the agreement is silent on both.\n3. **Set aside the other facts.** Capital balances ($100,000 and $150,000) and time worked (half-time and full-time) are not terms of the agreement, so they do not affect the division.\n4. **Apply Polar's share.** 40% × $60,000 = $24,000.\n5. **Check.** Bear absorbs 60% × $60,000 = $36,000, and $36,000 + $24,000 = $60,000.\n\nPolar's share of the loss is $24,000.\n\nOn the exam, find the agreement's sharing terms first. Facts about capital and hours matter only if the agreement turns them into interest or salary allowances.",
       "followups": [
         "What would Polar's capital be after the loss?",
         "How would a $20,000 salary allowance to Polar change this?",
         "What if Kodiak had a $60,000 profit instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00487.mcq-explain-choices": 1,
     "MCQ-FAR-00487.mcq-concept": 1,
-    "MCQ-FAR-00487.mcq-steps": 2
+    "MCQ-FAR-00487.mcq-steps": 3
   }
 }

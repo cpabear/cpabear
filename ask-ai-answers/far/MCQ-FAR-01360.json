@@ -3,16 +3,16 @@
   "hash": "07891a81d453",
   "answers": [
     {
-      "id": "MCQ-FAR-01360.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01360.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a description of the valuation technique and the inputs used. The swap is a recurring Level 2 measurement, since its significant inputs are observable.\n\n**Quantitative information about unobservable inputs.** This is required only for Level 3, where unobservable inputs drive the value.\n\n**A reconciliation of balances.** This is required only for recurring Level 3 measurements.\n\n**The reason for measuring at fair value.** This is for nonrecurring measurements. Panda measures the swap every period.\n\n**A description of the technique and inputs.** This is the answer. It is required for Level 2 and 3.",
+      "text": "The answer is a description of the valuation technique and the inputs used. Fair value disclosures grow with the judgment behind a measurement, and the swap is a recurring Level 2 measurement.\n\n**Quantitative information about unobservable inputs.** This applies only to Level 3 measurements, where unobservable inputs drive the value. The swap's significant inputs, the SOFR yield curve and credit spreads, are observable, so it is Level 2.\n\n**A reconciliation of balances.** This is required only for recurring Level 3 measurements, showing purchases, sales, gains and losses, and transfers into or out of Level 3. Panda is a public business entity, but the swap is Level 2, so no reconciliation is required.\n\n**The reason for measuring at fair value.** This applies to a nonrecurring measurement, such as an impaired asset written down to fair value once. Panda remeasures the swap at the end of every period, so its measurement is recurring.\n\n**A description of the technique and inputs.** This is the answer. For every Level 2 and Level 3 measurement, the entity describes the valuation techniques and inputs it used, along with any change in technique.\n\n| Disclosure | Level 1 | Level 2 | Level 3 |\n|---|---|---|---|\n| Fair value and level | Yes | Yes | Yes |\n| Techniques and inputs | No | Yes | Yes |\n| Quantitative unobservable inputs | No | No | Yes |\n| Reconciliation (recurring, public) | No | No | Yes |",
       "followups": [
         "What extra disclosure does a nonrecurring measurement need?",
         "What transfers appear in the Level 3 reconciliation?",
         "What would make the swap a Level 3 measurement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01360.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01360.mcq-explain-choices": 2,
+    "MCQ-FAR-01360.mcq-explain-choices": 3,
     "MCQ-FAR-01360.mcq-concept": 1,
     "MCQ-FAR-01360.mcq-remember": 1
   }

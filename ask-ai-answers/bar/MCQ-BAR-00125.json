@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00125.mcq-concept.v2",
+      "id": "MCQ-BAR-00125.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under U.S. GAAP, fixed overhead is allocated on **normal capacity**. The rate is not raised when production is abnormally low. The overhead left unallocated, $80,000 here, is expensed that year.\n\nVariable costing expenses all fixed overhead anyway, so the $80,000 creates no difference between the two methods. The only difference is the overhead that absorption costing holds in ending inventory, priced at the normal-capacity rate.\n\nSee [Normal Capacity and Abnormal Costs](/bar/business-analysis-historical/activity-based-and-variable-costing#normal-capacity-and-abnormal-costs).",
+      "text": "This review question combines two rules from the chapter: the reconciliation of absorption and variable costing income, and the GAAP rule for abnormally low production.\n\n**Normal capacity.** Under U.S. GAAP, fixed overhead is allocated on normal capacity, and the rate is not raised when production is abnormally low. Grizzly's rate is $400,000 ÷ 20,000 = $20 a unit. The 16,000 units produced absorb $320,000, and the other $80,000 is unallocated overhead, expensed in Year 2.\n\n**Reconciliation.** Variable costing expenses all $400,000 of fixed overhead. Absorption costing expenses what flows through cost of goods sold plus the unallocated amount, and defers the rest in ending inventory:\n\n| Fixed overhead, Year 2 | Absorption | Variable |\n|---|---:|---:|\n| In cost of goods sold, 13,000 × $20 | $260,000 | |\n| Unallocated, expensed | 80,000 | |\n| Expensed as incurred | | $400,000 |\n| Total expensed | $340,000 | $400,000 |\n| Deferred in ending inventory, 3,000 × $20 | $60,000 | $0 |\n\nAbsorption costing expenses $60,000 less, so its income is $300,000 + $60,000 = $360,000. The unallocated $80,000 creates no difference, because both methods expense it in Year 2. Only the overhead deferred in inventory separates the two incomes, priced at the normal-capacity rate rather than at $400,000 ÷ 16,000 = $25. See [Normal Capacity and Abnormal Costs](/bar/business-analysis-historical/activity-based-and-variable-costing#normal-capacity-and-abnormal-costs).",
       "followups": [
         "What fixed overhead sits in ending inventory?",
         "How does variable costing treat the strike's idle cost?",
         "What would actual costing have reported here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00125.mcq-steps.v2",
+      "id": "MCQ-BAR-00125.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Set the rate on normal capacity.** $400,000 ÷ 20,000 units = $20 a unit, even though the strike cut output.\n2. **Find the units added to inventory.** 16,000 made - 13,000 sold = 3,000.\n3. **Find the fixed overhead held in them.** 3,000 × $20 = $60,000.\n4. **Add it to variable costing income,** because inventory grew: $300,000 + $60,000 = **$360,000**.",
+      "text": "1. **Compute the normal-capacity rate.** $400,000 ÷ 20,000 = $20 a unit. Production was abnormally low, so the rate is not raised.\n2. **Find the change in inventory.** No beginning inventory, and 16,000 produced - 13,000 sold = 3,000 units in ending inventory.\n3. **Find the fixed overhead deferred.** 3,000 × $20 = $60,000.\n4. **Adjust variable costing income.** Inventory grew, so absorption income is higher: $300,000 + $60,000 = $360,000.\n5. **Check the unallocated overhead.** 4,000 units short of normal capacity × $20 = $80,000, expensed under absorption costing and already expensed under variable costing, so it does not affect the difference.\n\nThe answer is $360,000.\n\nOn the exam, a strike or breakdown that cuts production below normal capacity does not change the rate per unit. Use the normal-capacity rate for both the inventory deferral and the unallocated overhead.",
       "followups": [
         "What if Grizzly had sold all 16,000 units?",
         "Where does the $80,000 of unallocated overhead go?",
         "Is any of the $80,000 carried into Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00125.mcq-explain-choices": 1,
-    "MCQ-BAR-00125.mcq-concept": 2,
-    "MCQ-BAR-00125.mcq-steps": 2
+    "MCQ-BAR-00125.mcq-concept": 3,
+    "MCQ-BAR-00125.mcq-steps": 3
   }
 }

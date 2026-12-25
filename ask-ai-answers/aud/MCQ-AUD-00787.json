@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00787.mcq-concept.v2",
+      "id": "MCQ-AUD-00787.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Two separate questions apply. For litigation, is the suit properly accounted for and disclosed, and is there enough evidence? Cub disclosed it and the lawyer responded fully, so there is no misstatement or scope limitation. An outcome too uncertain to evaluate is an inherent uncertainty, not a refusal.\n\nFor going concern, a suit larger than the entity's resources can raise substantial doubt, which under GAAP covers one year after the statements are issued (or available to be issued). Doubt remains after management's plans, and disclosure is adequate. So the opinion is unmodified, with a separate going concern section. Inadequate disclosure would lead to a qualified or adverse opinion. See [Litigation That Threatens Going Concern](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#litigation-that-threatens-going-concern).",
+      "text": "This question tests how two separate questions, one about litigation and one about going concern, combine in the report.\n\nA lawsuit large enough to exceed the entity's resources is a condition that can raise substantial doubt about its ability to continue as a going concern for a reasonable period, which under U.S. GAAP is one year after the date the financial statements are issued (or available to be issued). The auditor then works under AU-C 570 as well as AU-C 501, and answers two questions:\n\n| Question | Cub's facts | Result |\n|---|---|---|\n| Litigation: is the suit properly accounted for and disclosed, and does the auditor have the evidence? | Disclosed in the notes; the lawyer responded fully | No misstatement and no scope limitation |\n| Going concern: does substantial doubt remain after management's plans? | Yes, with adequate disclosure | A separate going concern section |\n\nThe lawyer's statement that the outcome is too uncertain to evaluate does not change the litigation answer. It is an inherent uncertainty, not a refusal to provide information, and it is the very uncertainty the going concern section describes.\n\nSo the opinion is unmodified, with a separate section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern\". If the disclosures were inadequate, the opinion would instead be qualified or adverse for a departure from the framework. See [Litigation That Threatens Going Concern](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#litigation-that-threatens-going-concern).",
       "followups": [
         "Which management plans could alleviate the doubt?",
         "What if the lawyer had refused to respond?",
         "How does Sloth Security's example compare with Cub's?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00787.mcq-explain-choices": 1,
-    "MCQ-AUD-00787.mcq-concept": 2,
+    "MCQ-AUD-00787.mcq-concept": 3,
     "MCQ-AUD-00787.mcq-remember": 1
   }
 }

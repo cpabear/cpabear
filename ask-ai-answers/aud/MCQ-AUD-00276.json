@@ -3,33 +3,33 @@
   "hash": "48e360c7474c",
   "answers": [
     {
-      "id": "MCQ-AUD-00276.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00276.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is federal income tax law. It directly determines amounts in the statements, so the auditor must obtain sufficient appropriate evidence about compliance.\n\n**Workplace safety rules for its factories.** These affect the statements only if broken. They are \"other laws,\" with only specified procedures required.\n\n**Federal income tax law.** This is the answer. It decides tax expense, the liability, and deferred taxes.\n\n**Data privacy rules for its customer records.** They govern data handling, not amounts, so they are other laws.\n\n**Anti-bribery provisions of the FCPA.** The FCPA could bring large fines but determines no amount. Fine size does not change a law's category.",
+      "text": "The answer is federal income tax law. Tax law determines amounts in Kodiak's statements directly, so the auditor's responsibility for it is the same as for any other material misstatement: obtain sufficient appropriate evidence about compliance.\n\n**Workplace safety rules for its factories.** These govern how Kodiak runs its plants. They reach the statements only if they are broken, through fines or lawsuits, so they are other laws. For them the auditor performs the specified procedures (inquiry of management and those charged with governance, and inspection of correspondence with regulators) and stays alert, but it does not test compliance directly.\n\n**Federal income tax law.** This is the answer. The tax law tells Kodiak how much to record: income tax expense, the tax liability, and deferred taxes. The auditor tests compliance as part of its procedures on those amounts, for example by recalculating income tax expense under the law.\n\n**Data privacy rules for its customer records.** A breach could bring penalties, but the rules do not determine any amount or disclosure. They govern how Kodiak handles data, which makes them other laws with the narrower responsibility.\n\n**Anti-bribery provisions of the FCPA.** Bribery could bring material fines, but the FCPA does not tell Kodiak how much to record. Anti-corruption laws are one of the chapter's examples of other laws, so the auditor performs the specified procedures rather than testing compliance.\n\nThe stem's point that every violation could bring fines larger than materiality is there to distract. The size of a possible fine does not move a law into the direct-effect category. What decides the category is whether the law determines amounts and disclosures.",
       "followups": [
         "Are pension laws like ERISA direct-effect laws too?",
         "What procedures apply to the workplace safety rules?",
         "Does AS 2405 draw the same line for issuers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00276.mcq-concept.v2",
+      "id": "MCQ-AUD-00276.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "AU-C 250 has two categories:\n\n| Category | Examples | Auditor's duty |\n|---|---|---|\n| Direct effect on material amounts and disclosures | Tax, pension laws such as ERISA, terms that set grant or contract revenue | Sufficient appropriate evidence about compliance |\n| Other laws | Environmental, safety, antitrust, privacy, anti-corruption, licenses | Specified procedures; not designed to detect all noncompliance |\n\nThe test: if a law tells you how much to record or what to disclose, it has a direct effect. A large possible fine does not change that. Kodiak's income tax law qualifies.\n\nSee [Two Categories of Laws and Regulations](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#two-categories-of-laws-and-regulations).",
+      "text": "This question tests the two categories of laws and regulations in AU-C 250, and the different responsibility the auditor has for each.\n\nThe idea: some laws do the accounting for the entity. A tax law sets the amount of tax expense, and a grant's terms set how much revenue is earned. Other laws govern how the business runs and show up in the statements only when they are broken, as fines, penalties, or lawsuits. The auditor can test the first kind like any other amount, but it is not a lawyer and cannot police every operating rule.\n\n| Category | Examples | Auditor's responsibility |\n|---|---|---|\n| Direct effect: generally recognized to have a direct effect on the determination of material amounts and disclosures | Tax laws, pension laws such as ERISA, terms that determine revenue on government contracts and grants | Obtain sufficient appropriate evidence about compliance, as for any other material misstatement |\n| Other laws | Environmental, workplace safety, antitrust, data privacy, anti-corruption (FCPA), operating licenses | Perform specified procedures to help identify noncompliance that may have a material effect; no requirement to design procedures to detect all of it |\n\nThe chapter's practical test: if a law tells you how much to record or what to disclose, it has a direct effect. If it governs how the business operates, it belongs to the other category.\n\nFor Kodiak, federal income tax law decides income tax expense, the tax liability, and deferred taxes, so it has a direct effect and the auditor obtains evidence about compliance. The safety, privacy, and anti-bribery rules govern operations. Their possible fines may exceed materiality, but a large fine does not change the category. So the answer is federal income tax law. See [Two Categories of Laws and Regulations](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#two-categories-of-laws-and-regulations).",
       "followups": [
         "How would the auditor test compliance with the tax law?",
         "Is a government contract's cost rule a direct-effect law?",
         "Why isn't the auditor required to find all noncompliance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00276.mcq-explain-choices": 2,
-    "MCQ-AUD-00276.mcq-concept": 2,
+    "MCQ-AUD-00276.mcq-explain-choices": 3,
+    "MCQ-AUD-00276.mcq-concept": 3,
     "MCQ-AUD-00276.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "6f02047762d7",
   "answers": [
     {
-      "id": "MCQ-BAR-01024.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01024.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as a discretely presented component unit. The district is fiscally dependent on Bear City, the city must fund its deficits, and no blending criterion is met.\n\n**As a related organization, disclosed only in the notes.** That is for an organization whose board the government appoints without being financially accountable for it. Bear City appoints no one here, and it is accountable.\n\n**As a discretely presented component unit.** This is the answer. Needing council approval for its budget and tax levy makes the district fiscally dependent. The duty to fund deficits is a financial burden.\n\n**As a blended component unit, reported as a special revenue fund.** Blending needs a closer tie. The district has its own elected board, serves the public, and repays bonds from its own levy.\n\n**As a separate primary government, outside Bear City's reporting entity.** An elected board is not enough. The district fails fiscal independence.",
+      "text": "The answer is as a discretely presented component unit. The district is legally separate but fiscally dependent on Bear City, the city must fund its deficits, and the district meets no blending criterion.\n\n**As a related organization, disclosed only in the notes.** A related organization is one whose board majority the primary government appoints without being financially accountable for it. Bear City does not appoint this board at all, and it is financially accountable through another route: fiscal dependency plus a financial burden.\n\n**As a discretely presented component unit.** This is the answer. The district cannot adopt its budget or levy its property tax without the council's approval, so it is fiscally dependent. City law obligates Bear City to fund any deficit, a financial burden. Fiscal dependency plus a financial benefit or burden relationship makes the district a component unit. It meets no blending criterion, so it is presented discretely: in the government-wide statements, apart from the primary government, and left out of the fund statements.\n\n**As a blended component unit, reported as a special revenue fund.** Blending requires a much closer tie: a governing body substantively the same as the city's (plus a benefit or burden or operational responsibility), services almost entirely to the city, debt repaid almost entirely with the city's resources, or the city as sole corporate member of a nonprofit. The district has its own elected board, serves the public, and repays its bonds from its own tax levy.\n\n**As a separate primary government, outside Bear City's reporting entity.** An elected board is only one of three criteria for a primary government. The district is also legally separate, but it fails fiscal independence, because it needs the council's approval for its budget and its tax levy.",
       "followups": [
         "What if the city had no duty to fund the deficits?",
         "What would make the school district blended instead?",
         "Where do discretely presented units appear in the statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01024.mcq-concept.v2",
+      "id": "MCQ-BAR-01024.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A legally separate organization belongs in a government's report if the government is financially accountable for it. One route is **fiscal dependency plus a financial benefit or burden**.\n\n- An organization is fiscally dependent if it cannot adopt its budget, levy taxes or set rates, or issue debt without the government's approval.\n- A legal duty to fund its deficits is a burden.\n\nThe school district has both, so it is a component unit. It meets no blending criterion, so it is **discretely presented**: in the government-wide statements, apart from the primary government, and not in the fund statements.\n\nSee [Component Unit Criteria](/bar/governmental-financial-statements/financial-reporting-entity#component-unit-criteria).",
+      "text": "This question tests the full reporting entity analysis, worked in the order the chapter recommends.\n\nThe idea: a legally separate organization belongs in a government's report if the government is financially accountable for it. That accountability can come through the board (appointing a voting majority) or through the purse (fiscal dependency), and either route needs a second fact. Once an organization is in, the next question is whether it is so close to the government that it is blended, or kept apart.\n\n| Step | Question | Bear City School District |\n|---|---|---|\n| 1 | Legally separate? | Yes |\n| 2 | Primary government (elected, separate, fiscally independent)? | No: needs council approval of its budget and tax levy |\n| 3 | Component unit? | Yes: fiscally dependent, and the city must fund its deficits |\n| 4 | Any blending criterion? | No: its own elected board, serves the public, repays its own bonds |\n| Result | | Discretely presented |\n\nThe rule for step 3: an organization is **fiscally dependent** if it cannot adopt its budget, levy taxes or set rates, or issue debt without the primary government's approval. A fiscally dependent organization is a component unit when there is also a potential **financial benefit or burden** relationship, and a legal obligation to finance the organization's deficits is a burden.\n\nA discretely presented component unit is reported in the government-wide statements, in columns and rows apart from the primary government, and left out of the fund statements. See [Component Unit Criteria](/bar/governmental-financial-statements/financial-reporting-entity#component-unit-criteria).",
       "followups": [
         "Why isn't fiscal dependency alone enough?",
         "Which powers does fiscal dependency look at?",
         "How would a blended district appear in the fund statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01024.mcq-explain-choices": 2,
-    "MCQ-BAR-01024.mcq-concept": 2,
+    "MCQ-BAR-01024.mcq-explain-choices": 3,
+    "MCQ-BAR-01024.mcq-concept": 3,
     "MCQ-BAR-01024.mcq-remember": 1
   }
 }

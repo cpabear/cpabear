@@ -3,33 +3,33 @@
   "hash": "cc270f90a639",
   "answers": [
     {
-      "id": "MCQ-BAR-00736.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00736.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to derecognize the right-of-use asset, record a net investment, and keep the lease liability. The sublease covers 7 of the 9 remaining years of economic life, so it is sales-type. Polar has not released Bear.\n\n**Derecognize the right-of-use asset, record a net investment, and keep the lease liability.** This is the answer. The net investment replaces the right of use that Bear passed to Sloth. Bear still owes Polar.\n\n**Derecognize the right-of-use asset and the lease liability, and record a net investment.** The liability comes off only if Polar releases Bear.\n\n**Keep the right-of-use asset and the lease liability, and record sublease income straight-line.** This is operating sublease accounting. Here 7 ÷ 9 = 78% is a major part (75% or more is the benchmark).\n\n**Keep the right-of-use asset and the lease liability, and record a net investment.** This counts the same right of use twice, since the net investment replaces the asset.",
+      "text": "The answer is to derecognize the right-of-use asset, record a net investment, and keep the lease liability. The sublease covers 7 of the equipment's 9 remaining years, 78% of its remaining economic life, so it is a sales-type lease, and Polar has not released Bear from the head lease.\n\n**Derecognize the right-of-use asset, record a net investment, and keep the lease liability.** This is the answer. Bear has passed its right of use to Sloth, so the net investment in the sublease takes the place of the right-of-use asset. Bear still owes Polar, so it keeps accounting for the lease liability as before.\n\n**Derecognize the right-of-use asset and the lease liability, and record a net investment.** This treats the sublease as ending Bear's own lease. Only a release from Polar would do that. Without one, Bear still owes the head-lease payments.\n\n**Keep the right-of-use asset and the lease liability, and record sublease income straight-line.** This is the accounting for an operating sublease. Measured against the equipment, seven of nine remaining years is a major part of its remaining economic life (75% or more is the benchmark), so the sublease is sales-type.\n\n**Keep the right-of-use asset and the lease liability, and record a net investment.** This counts the same right of use twice. Once Bear has passed it to Sloth under a sales-type sublease, the net investment represents it, and the right-of-use asset comes off the books.\n\nThe fact that the head lease is a finance lease for Bear does not change any of this. The sublease is classified on its own, against the equipment.",
       "followups": [
         "How is the net investment in the sublease measured?",
         "What if the sublease covered only four remaining years?",
         "What if Polar had released Bear from the head lease?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00736.mcq-concept.v2",
+      "id": "MCQ-BAR-00736.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Bear is now a lessor to Sloth and still a lessee to Polar. It classifies the sublease by reference to the underlying asset:\n\n| Sublease classification | Right-of-use asset from the head lease | Lease liability from the head lease | Sublease |\n|---|---|---|---|\n| Operating | Kept | Kept | Sublease income recognized straight-line |\n| Sales-type or direct financing | Derecognized | Kept | Net investment in the sublease recognized |\n\nThe lease liability stays either way, unless Polar releases Bear.\n\nThis sublease covers 78% of the remaining economic life, so it is sales-type: the net investment replaces the right-of-use asset.\n\nSee [Subleases](/bar/technical-accounting-combinations-and-reporting/leases#subleases).",
+      "text": "This question tests what a sublease's classification does to the intermediate lessor's balances from the head lease.\n\nThe idea: Bear now stands between two parties. Facing Sloth, it is a lessor, and what it holds depends on whether it has, in substance, sold its right of use. Facing Polar, it is still a lessee that owes rent, whatever it does with the equipment.\n\nThe rule: the sublease is classified by reference to the underlying asset. Then:\n\n| Sublease classification | Right-of-use asset from the head lease | Lease liability from the head lease | Sublease |\n|---|---|---|---|\n| Operating | Kept | Kept | Sublease income recognized straight-line |\n| Sales-type or direct financing | Derecognized | Kept | Net investment in the sublease recognized |\n\nThe lease liability stays in both rows, because only the original lessor can release the intermediate lessor from it.\n\nApplied here: on January 1, Year 2, the equipment has 10 - 1 = 9 years of economic life left, and the sublease covers 7 of them, 7 ÷ 9 = 78%, a major part. The sublease is sales-type, so Bear moves to the second row: the net investment replaces the right-of-use asset, and the liability to Polar stays. See [Subleases](/bar/technical-accounting-combinations-and-reporting/leases#subleases).",
       "followups": [
         "Why is the sublease judged against the equipment, not the right-of-use asset?",
         "Does Bear keep recording interest on the lease liability?",
         "What income does Bear earn from Sloth after commencement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00736.mcq-explain-choices": 2,
-    "MCQ-BAR-00736.mcq-concept": 2,
+    "MCQ-BAR-00736.mcq-explain-choices": 3,
+    "MCQ-BAR-00736.mcq-concept": 3,
     "MCQ-BAR-00736.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00428.mcq-concept.v2",
+      "id": "MCQ-BAR-00428.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **nominal** return counts dollars. A **real** return counts purchasing power. The exact Fisher relationship links them:\n\n(1 + nominal rate) = (1 + real rate) × (1 + inflation rate)\n\nThe approximation, nominal = real + inflation, leaves out the small cross term (6% × 4%).\n\nTo find a nominal rate, multiply the factors. To find a real rate, divide. Inflation from a price index is the change ÷ the starting level. The 7% borrowing rate does not matter here. See [Real and Nominal Values](/bar/business-analysis-prospective/economic-and-market-influences#real-and-nominal-values).",
+      "text": "This question tests the Fisher relationship between nominal and real rates of return.\n\nThe idea: a nominal return counts dollars, and a real return counts purchasing power. If prices rise 4% this year, an investment has to grow 4% just to buy what it bought before, and more than that to leave Kodiak better off.\n\nThe rules:\n\n- Inflation from a price index is the change divided by the starting level: (130.0 - 125.0) ÷ 125.0 = 4%.\n- **Approximate Fisher equation:** real rate ≈ nominal rate - inflation rate, so nominal ≈ real + inflation.\n- **Exact Fisher relationship:** (1 + nominal rate) = (1 + real rate) × (1 + inflation rate).\n\nApplied to Kodiak: 1.06 × 1.04 = 1.1024, so the investment must earn a nominal 10.24%.\n\nWhy the exact answer is a little more than 6% + 4%: picture $100 invested. To keep pace with prices, it must grow to $104. To earn 6% of real growth on top, Kodiak needs 6% more on that $104, not on the original $100: $104 × 1.06 = $110.24. The extra $0.24 is the cross term, 6% × 4%.\n\nThe direction of the calculation matters too. To go from a nominal rate to a real one, divide, as in the chapter's example, where a 7% bond with 3% inflation earns (1.07 ÷ 1.03) - 1 = 3.88% real. To go from real to nominal, as here, multiply. See [Real and Nominal Values](/bar/business-analysis-prospective/economic-and-market-influences#real-and-nominal-values).",
       "followups": [
         "How does a real price differ from a real rate?",
         "What happens to bond prices when expected inflation rises?",
         "Which price index is the broadest measure of inflation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00428.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00428.mcq-explain-choices": 1,
-    "MCQ-BAR-00428.mcq-concept": 2,
+    "MCQ-BAR-00428.mcq-concept": 3,
     "MCQ-BAR-00428.mcq-steps": 1
   }
 }

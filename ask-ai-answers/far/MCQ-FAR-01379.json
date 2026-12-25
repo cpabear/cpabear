@@ -3,16 +3,16 @@
   "hash": "9834829b8e52",
   "answers": [
     {
-      "id": "MCQ-FAR-01379.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01379.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $60,000. A recipient holding money for someone else owes a liability, unless the donor gave it power to redirect the gift or the two organizations are financially interrelated. Only Bear Haven's gift has neither.\n\n**$60,000.** This is the answer. Bruin is just an agent and owes this cash to Bear Haven.\n\n**$100,000.** This adds the hospital's $40,000. Because Bruin and the hospital are interrelated, that gift is Bruin's contribution revenue.\n\n**$160,000.** This adds Polar's $100,000. Bruin may redirect it, so it is Bruin's own revenue.\n\n**$200,000.** This records all three as liabilities just because each names a beneficiary.",
+      "text": "The answer is $60,000. A recipient that holds assets for a beneficiary the donor named reports contribution revenue if it has variance power or is financially interrelated with the beneficiary; otherwise it is an agent and reports a liability.\n\n**$60,000.** This is the answer. The gift for Bear Haven comes with no power to redirect it, and Bruin and Bear Haven are not financially interrelated, so Bruin holds the $60,000 as an agent, with a liability to Bear Haven.\n\n**$100,000.** This also treats the $40,000 gift for Bear Valley Hospital as a liability: $60,000 + $40,000. Bruin has no variance power over that gift, but it is financially interrelated with the hospital, so the gift is Bruin's contribution revenue, and the hospital reports an interest in Bruin's net assets.\n\n**$160,000.** This treats the $100,000 gift for Polar University as a liability because the donor named Polar: $60,000 + $100,000. The donor explicitly gave Bruin the unilateral power to redirect the gift, which is variance power, so the gift is Bruin's contribution.\n\n**$200,000.** This treats every gift that names a beneficiary as an agency transaction. Variance power and a financial interrelationship each make a gift the recipient's contribution, so only one of the three is a liability.\n\n| Gift | Variance power? | Interrelated? | Bruin reports |\n|---|---|---|---|\n| Polar, $100,000 | Yes | No | Contribution revenue |\n| Bear Haven, $60,000 | No | No | Liability |\n| Bear Valley, $40,000 | No | Yes | Contribution revenue |",
       "followups": [
         "How does Polar University report the $100,000 gift?",
         "What makes two NFPs financially interrelated?",
         "How does Bear Haven report its $60,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01379.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01379.mcq-explain-choices": 2,
+    "MCQ-FAR-01379.mcq-explain-choices": 3,
     "MCQ-FAR-01379.mcq-concept": 1,
     "MCQ-FAR-01379.mcq-steps": 1
   }

@@ -3,33 +3,33 @@
   "hash": "78f6e9b484a9",
   "answers": [
     {
-      "id": "MCQ-TCP-00663.mcq-explain-choices.v4",
+      "id": "MCQ-TCP-00663.mcq-explain-choices.v5",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the sale must occur more than 5 years after the 2023 exchange. A home acquired in a §1031 exchange has this extra wait for the §121 exclusion.\n\n**Jordan must reinvest the proceeds in another home within 2 years.** This confuses §121 with §1033. The §121 exclusion requires no reinvestment.\n\n**Jordan must first report the gain deferred in the 2023 exchange.** Nothing requires this. The deferred gain stays in the house's basis until the sale.\n\n**Jordan must have lived in the house for at least 5 years.** The use test requires only 2 of the 5 years before the sale. The other 5-year rule runs from the exchange.\n\n**The sale must occur more than 5 years after the 2023 exchange.** This is the answer. Jordan will meet the use test in 2026 but must wait until sometime in 2028. Even then, gain allocated to the rental period (nonqualified use) is not excluded.",
+      "text": "The answer is that the sale must occur more than 5 years after the 2023 exchange. A home acquired in a §1031 exchange qualifies for the §121 exclusion only if it is sold more than 5 years after the exchange, on top of the usual ownership and use test.\n\n**Jordan must reinvest the proceeds in another home within 2 years.** This confuses §121 with §1033, which defers gain on an involuntary conversion only to the extent the proceeds are reinvested in replacement property. The §121 exclusion requires no reinvestment: the gain it covers is simply excluded.\n\n**Jordan must first report the gain deferred in the 2023 exchange.** The gain deferred in the exchange stays in the house's carryover basis. Nothing requires it to be reported separately or first; it is simply part of the gain when the house is sold.\n\n**Jordan must have lived in the house for at least 5 years.** This mixes up two different 5-year rules. The use test requires only that Jordan owned and used the house as a principal residence for 2 of the 5 years before the sale. The 5-year rule for exchanged homes measures time since the exchange, not time lived in the house.\n\n**The sale must occur more than 5 years after the 2023 exchange.** This is the answer. The rule keeps a taxpayer from deferring gain on a rental in a like-kind exchange and then excluding that gain by moving in. Jordan, who moved in during 2024, will meet the 2-of-5-years use test in 2026, but a sale qualifies only once more than 5 years have passed since the 2023 exchange, sometime in 2028. Until then, the whole gain on a sale is taxable. Even after that, the share of the gain allocated to the time Jordan rented the house out is gain from nonqualified use, which the exclusion does not cover.",
       "followups": [
         "How is the gain from nonqualified use computed?",
         "What is the most gain Jordan, who is single, can exclude?",
         "Does time after moving out count as nonqualified use?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00663.mcq-concept.v4",
+      "id": "MCQ-TCP-00663.mcq-concept.v5",
       "preset": "mcq-concept",
-      "text": "Section 121 excludes up to $250,000 of gain on a principal residence ($500,000 joint) if you owned and used it for 2 of the last 5 years. Section 1031 defers gain on exchanged business or investment real property.\n\nCombined, they invite abuse: exchange one rental for another, move in, and exclude the deferred gain. Two rules limit this:\n\n- A home acquired in a §1031 exchange qualifies only if sold more than 5 years after the exchange.\n- Even then, gain for nonqualified use (time after 2008 when it was not your principal residence, such as early rental years) is not excluded. The share is that time over your total ownership.\n\nJordan exchanged in 2023, so a sale cannot qualify until sometime in 2028. See [A Framework for Reviewing Transactions](/tcp/property-transactions/nontaxable-disposition-of-assets#a-framework-for-reviewing-transactions).",
+      "text": "This question tests how the §121 home sale exclusion interacts with a §1031 like-kind exchange.\n\nOn its own, §121 lets a taxpayer exclude up to $250,000 of gain on a principal residence ($500,000 on a joint return) if the taxpayer owned and used it as a principal residence for 2 of the 5 years before the sale. Section 1031 defers gain on an exchange of business or investment real property by carrying it into the basis of the property received.\n\nPut the two together and there is an obvious abuse: exchange a rental for another rental, deferring the gain, then move into the new property for 2 years and exclude the deferred gain along with the rest. The Code blocks this in two layers:\n\n| Rule | What it requires |\n|---|---|\n| 5-year rule for exchanged homes | A home acquired in a §1031 exchange qualifies only if sold more than 5 years after the exchange |\n| Nonqualified use | Even then, gain allocated to time after 2008 when the home was not the principal residence, such as rental years before moving in, is not excluded |\n\nThe nonqualified share is the nonqualified time divided by the whole time the home was owned.\n\nJordan exchanged into the house in 2023 and moved in during 2024. The use test will be met in 2026, but no sale qualifies until more than 5 years after the 2023 exchange, sometime in 2028. That holding requirement is the condition the question asks for, so it is the answer. See [A Framework for Reviewing Transactions](/tcp/property-transactions/nontaxable-disposition-of-assets#a-framework-for-reviewing-transactions).",
       "followups": [
         "How is the basis of the exchanged house figured?",
         "What if Jordan had bought the rental house for cash?",
         "How do §121 and §1033 combine for a destroyed home?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00663.mcq-explain-choices": 4,
-    "MCQ-TCP-00663.mcq-concept": 4,
+    "MCQ-TCP-00663.mcq-explain-choices": 5,
+    "MCQ-TCP-00663.mcq-concept": 5,
     "MCQ-TCP-00663.mcq-remember": 2
   }
 }

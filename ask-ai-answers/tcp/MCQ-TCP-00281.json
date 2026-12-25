@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00281.mcq-concept.v2",
+      "id": "MCQ-TCP-00281.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A loss incurred while a corporation is a member is a group loss, usable against anyone's income. Attributing it to a member matters only if that member leaves. Only a loss from before joining (a separate return limitation year, or SRLY, loss) is limited to that member's own income.\n\nA loss arising after 2017 has no carryback and an indefinite carryforward, and it can offset only 80% of CTI before the deduction. So the deduction is $280,000, and $320,000 carries forward. See [The CNOL and the 80% Limit](/tcp/entity-tax-compliance/consolidated-returns#the-cnol-and-the-80-limit).",
+      "text": "This question tests the difference between a group's own CNOL and a loss a member brings into the group.\n\nThe idea: a loss incurred while a corporation is a member is a group loss, and the group can use it against anyone's income. Attributing it to the member that produced it is bookkeeping for the day that member leaves. Only a loss from before a member joined is fenced off to that member's own income.\n\nThe rules:\n\n- A CNOL follows the single-corporation NOL rules: for a loss arising after 2017, no carryback, an indefinite carryforward, and a deduction limited to 80% of CTI computed before the NOL deduction.\n- The CNOL is attributed to the members that produced it, which matters when a member leaves.\n- The SRLY rule limits only losses from years when the member was not part of the group.\n\n| | Group's CNOL | SRLY loss |\n|---|---|---|\n| When it arose | While the member was in the group | Before the member joined |\n| What it offsets | All members' income | Only the loss member's own contribution to CTI |\n| What the 80% limit applies to | The group's CTI | The member's contribution |\n\nPanda Retail has been a member since 2015, so the 2024 loss is a CNOL. The deduction is 80% × $350,000 = $280,000, which leaves CTI of $70,000 and $320,000 to carry forward. See [The CNOL and the 80% Limit](/tcp/entity-tax-compliance/consolidated-returns#the-cnol-and-the-80-limit).",
       "followups": [
         "What if Panda Retail had joined the group in 2025?",
         "Can the CNOL be carried back to earlier group years?",
         "How is a CNOL split between two loss members?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00281.mcq-steps.v2",
+      "id": "MCQ-TCP-00281.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Classify.** Arose in 2024 while Panda Retail was a member: the group's loss, not SRLY.\n2. **Ignore attribution.** Panda Retail stays, so its $25,000 limits nothing.\n3. **80% limit.** 80% × $350,000 = $280,000, less than the $600,000 available.\n4. **Finish.** CTI is $350,000 - $280,000 = $70,000; $600,000 - $280,000 = $320,000 carries forward.\n\nThe answer is $280,000.",
+      "text": "1. **Classify the loss.** It arose in 2024, while Panda Retail was a member (since 2015), so it is the group's CNOL, not a SRLY loss.\n2. **Set aside the attribution.** Panda Retail is staying in the group, so the CNOL offsets every member's income. Its $25,000 contribution does not limit anything.\n3. **Apply the 80% limit.** 80% × $350,000 = $280,000.\n4. **Compare with the CNOL available.** $600,000 is more than $280,000, so the limit controls. The deduction is $280,000.\n5. **Finish.** CTI is $350,000 - $280,000 = $70,000, and $600,000 - $280,000 = $320,000 carries forward.\n\nThe answer is $280,000.\n\nOn the exam, before you apply any member-level limit, ask when the loss arose. A loss from a year the member was in the group is the group's loss.",
       "followups": [
         "What if Panda Retail were sold at the end of 2026?",
         "What if CTI before the NOL deduction were $900,000?",
         "Which deductions come before the 80% limit is measured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00281.mcq-explain-choices": 1,
-    "MCQ-TCP-00281.mcq-concept": 2,
-    "MCQ-TCP-00281.mcq-steps": 2
+    "MCQ-TCP-00281.mcq-concept": 3,
+    "MCQ-TCP-00281.mcq-steps": 3
   }
 }

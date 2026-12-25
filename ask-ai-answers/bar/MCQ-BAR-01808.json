@@ -3,16 +3,16 @@
   "hash": "8c3f4d8e3a5d",
   "answers": [
     {
-      "id": "MCQ-BAR-01808.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01808.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $800,000. A government may record early next year's debt service this year if it has provided the resources and payment is due within one month after year-end. Both are true here.\n\n**$150,000.** This records only the July 15 interest. It ignores the option Bear uses for the January 15 payment.\n\n**$287,500.** This accrues interest to December 31. Governmental funds do not accrue interest.\n\n**$300,000.** This adds January 15 interest but omits the $500,000 principal installment.\n\n**$800,000.** This is the answer: $150,000 of July interest + $500,000 principal + $150,000 January interest.",
+      "text": "The answer is $800,000. Debt service expenditures are normally recognized when due, but a government may report a payment due early next year in the year it provides the resources, if the payment is due within one month after year-end.\n\n**$150,000.** This records only the interest that came due during Year 1, on July 15: $6,000,000 × 5% × 6/12. That is the usual rule, but Bear City uses the option whenever the conditions are met, and they are met here: the general fund provided the $650,000 in December, and the payment is due January 15, within one month.\n\n**$287,500.** This accrues interest from July 15 to December 31, $6,000,000 × 5% × 5.5/12 = $137,500, and adds it to the July payment. Accruing interest is a government-wide practice. A governmental fund does not accrue interest; under the option, it reports the whole January 15 payment, principal and interest.\n\n**$300,000.** This adds the January 15 interest ($150,000) to the July interest but leaves out the $500,000 principal installment. The option covers principal and interest due early in the next year, so both parts of the payment move into Year 1.\n\n**$800,000.** This is the answer: the July 15 interest of $150,000 plus the January 15 payment of $500,000 + $150,000 = $650,000. The debt service fund also reports a $650,000 fund liability at December 31, Year 1.\n\nWithout resources provided in Year 1, or with a payment due more than one month after year-end, the answer would be $150,000.",
       "followups": [
         "What if the payment were due March 1 instead?",
         "What is government-wide interest expense for Year 1?",
         "Is the option required, or may Bear skip it?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01808.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01808.mcq-explain-choices": 2,
+    "MCQ-BAR-01808.mcq-explain-choices": 3,
     "MCQ-BAR-01808.mcq-concept": 1,
     "MCQ-BAR-01808.mcq-steps": 1
   }

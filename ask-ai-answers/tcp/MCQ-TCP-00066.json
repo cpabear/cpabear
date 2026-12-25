@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00066.mcq-concept.v2",
+      "id": "MCQ-TCP-00066.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When a seller gets at least one payment after the year of sale, the installment method applies unless the seller elects out. Gain is reported as cash arrives.\n\nEach principal payment is split using the **gross profit percentage**: gross profit (price minus basis) divided by the contract price.\n\nThis puts most of Charlie's gain in 2027, when the rate should be lower. The method does not apply to losses, inventory, or publicly traded stock, and depreciation recapture is taxed at sale. The seller bears the buyer's credit risk.\n\nSee [Deferring a Gain with an Installment Sale](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deferring-a-gain-with-an-installment-sale).",
+      "text": "This question tests the installment method as a year-end deferral tool. When a seller receives at least one payment after the year of sale, the installment method applies automatically, unless the seller elects out. Instead of reporting the whole gain at closing, the seller reports it as the cash arrives.\n\nEach payment of principal is split between basis and gain using the **gross profit percentage**: gross profit (selling price less adjusted basis) divided by the contract price.\n\n| Charlie's sale | Amount |\n|---|---:|\n| Selling price | $600,000 |\n| Adjusted basis | (240,000) |\n| Gross profit | $360,000 |\n| Gross profit percentage ($360,000 ÷ $600,000) | 60% |\n| 2026 gain (60% × $120,000) | $72,000 |\n| 2027 gain (60% × $480,000) | $288,000 |\n\nThe planning point is timing. A December closing with most of the price due in January moves most of the gain into the next year, which helps Charlie because 2027's rate is expected to be lower. The method has limits: it does not apply to a sale at a loss, to inventory, or to publicly traded stock, and depreciation recapture is taxed in the year of sale. The seller also carries the buyer's credit risk until paid. See [Deferring a Gain with an Installment Sale](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deferring-a-gain-with-an-installment-sale).",
       "followups": [
         "Can publicly traded stock be sold on the installment method?",
         "How does the method help near the NIIT threshold?",
         "Does the method apply to a sale at a loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00066.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00066.mcq-explain-choices": 1,
-    "MCQ-TCP-00066.mcq-concept": 2,
+    "MCQ-TCP-00066.mcq-concept": 3,
     "MCQ-TCP-00066.mcq-steps": 1
   }
 }

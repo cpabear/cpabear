@@ -3,33 +3,33 @@
   "hash": "b845aacc4dc7",
   "answers": [
     {
-      "id": "MCQ-ISC-00122.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00122.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the quantity sold on each sales line. A star schema puts measurements in the fact table and descriptions in dimension tables.\n\n**The quantity sold on each sales line.** This is the answer. Quantity is a number analysts total and average, so it sits in the fact row beside the sale amount and the dimension keys.\n\n**The region where each customer is located.** Region describes the customer, so it belongs in the customer dimension.\n\n**The category each product is assigned to.** Category describes the product, so it belongs in the product dimension. A snowflake schema would give it its own table.\n\n**The fiscal quarter of each sale's date.** Quarter describes the date, so it belongs in the date dimension. The fact table holds only the date's ID.",
+      "text": "The answer is the quantity sold on each sales line. A star schema puts measurements in the fact table and descriptions in dimension tables, and quantity is a measurement of the sale, a number analysts total and average.\n\n**The quantity sold on each sales line.** This is the answer. Like the sale amount, quantity is a fact about each sales line that gets summed, so it sits in the fact table's row for that line, beside the foreign keys date_id, customer_id, product_id, and store_id.\n\n**The region where each customer is located.** Region describes the customer, not the sale. It belongs in the customer dimension, and a query reaches it by joining the fact table to that dimension on customer_id. Storing it on every sales line would repeat it for every sale to the same customer.\n\n**The category each product is assigned to.** Category describes the product, so it belongs in the product dimension. In a snowflake schema it would sit one table further out, in a category table of its own.\n\n**The fiscal quarter of each sale's date.** The quarter describes the date, so it belongs in the date dimension, where each date row carries its year, quarter, and month. The fact table holds only the date_id.\n\nA quick test: if analysts would sum it or average it, it is a fact; if they would group or filter by it, it is a dimension attribute.",
       "followups": [
         "What foreign keys does the sales fact table hold?",
         "Where would the category go in a snowflake schema?",
         "What does one row of this fact table represent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00122.mcq-concept.v2",
+      "id": "MCQ-ISC-00122.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A warehouse stores two kinds of data. **Facts** are measurements of an event that get added up, such as quantity and sale amount. **Dimensions** describe them: when, who, what, and where.\n\nIn a star schema, the fact table has one row per event, here a sales line, with the measurements and a foreign key (a link) to each dimension. Each dimension table holds the descriptions of its subject.\n\nA quick test: if analysts would sum or average it, it is a fact. If they would group or filter by it, it is a dimension attribute. Quantity is summed. See [Database Schemas](/isc/data-management/#database-schemas).",
+      "text": "This question tests how a star schema divides data between the fact table and the dimension tables.\n\nThe idea: a warehouse stores two kinds of data. **Facts** are the measurements of an event, the numbers that get added up, such as the quantity sold and the sale amount. **Dimensions** are the descriptions used to slice those numbers: when it happened, who bought, what was sold, and where.\n\nThe rule in a star schema: the fact table holds one row per event, here one row per sales line, with the measurements and a foreign key to each dimension. Each dimension table holds the attributes that describe its subject.\n\n| Table | Holds |\n|---|---|\n| Sales fact table | date_id, customer_id, product_id, store_id, quantity, amount |\n| Date dimension | Year, quarter, month |\n| Customer dimension | Name, region |\n| Product dimension | Name, category |\n| Store dimension | Name, city |\n\nIn Polar's design, the region describes the customer, the category describes the product, and the fiscal quarter describes the date, so each lives in its dimension and is reached through a join. The quantity sold is a measurement of each sales line, summed and averaged in analysis, so it belongs in the fact table with the sale amount. That is why it is the answer. See [Database Schemas](/isc/data-management/#database-schemas).",
       "followups": [
         "Why are dimension attributes kept out of the fact table?",
         "What is the grain of Polar's fact table?",
         "How would a query total sales by region here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00122.mcq-explain-choices": 2,
-    "MCQ-ISC-00122.mcq-concept": 2,
+    "MCQ-ISC-00122.mcq-explain-choices": 3,
+    "MCQ-ISC-00122.mcq-concept": 3,
     "MCQ-ISC-00122.mcq-remember": 1
   }
 }

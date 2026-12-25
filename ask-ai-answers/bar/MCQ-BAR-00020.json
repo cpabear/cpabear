@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00020.mcq-concept.v2",
+      "id": "MCQ-BAR-00020.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A scatter plot shows **correlation**: whether two variables tend to move together. It does not show **causation**: that changing one changes the other.\n\nTo claim cause, an analyst must rule out other explanations and find more evidence. More months of data make a correlation more believable, but never prove cause. Here, Polar might simply advertise more in months when demand is already high.\n\nSee [Analytical Outputs](/bar/business-analysis-historical/financial-statement-analysis#analytical-outputs).",
+      "text": "This question tests what the outputs of data analytics can and cannot tell an analyst.\n\nThe idea: analytic tools find patterns, but a pattern is not an explanation. As the chapter puts it, analytics supports judgment; it does not replace it. A trend chart can show that revenue spikes every December, but the analyst still has to decide whether that is normal seasonality, channel stuffing, or a one-time event.\n\nThe rule for this question: a scatter plot of two variables shows **correlation**, how closely they move together, and the correlation coefficient measures how closely. Neither shows **causation**, that a change in one produces a change in the other. Concluding that takes more: a check for other explanations and further evidence.\n\n| Output | Examples | What it helps you see |\n|---|---|---|\n| Reports | Variance reports, aging schedules | Departures from plan; receivables at risk |\n| Visualizations | Trend line charts, scatter plots | Trends over time; correlations |\n| Statistical models | Regression analysis, anomaly detection | How a cost or revenue responds to a driver; unusual transactions |\n\nPolar's plot shows months with more advertising tending to have higher sales. That supports one conclusion: the two tend to move together, which is the answer. The causal claims in either direction, and the prediction about cutting advertising, all go beyond what the plot shows. A seasonal pattern could produce the same picture if Polar advertises more in months when demand is already high. See [Analytical Outputs](/bar/business-analysis-historical/financial-statement-analysis#analytical-outputs).",
       "followups": [
         "How would regression analysis add to the scatter plot?",
         "What is channel stuffing, and how might a chart reveal it?",
         "Which output helps spot unusual transactions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00020.mcq-explain-choices": 1,
-    "MCQ-BAR-00020.mcq-concept": 2,
+    "MCQ-BAR-00020.mcq-concept": 3,
     "MCQ-BAR-00020.mcq-remember": 1
   }
 }

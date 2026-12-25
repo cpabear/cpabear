@@ -3,16 +3,16 @@
   "hash": "73a99982fa84",
   "answers": [
     {
-      "id": "MCQ-REG-01245.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01245.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $5,760. Organizational and start-up costs are tested separately: each gets up to $5,000 at once, reduced dollar for dollar above $50,000, with the rest spread over 180 months. Syndication costs are never deductible.\n\n**$1,360.** This pools $61,200 and takes only four months of amortization on all of it. The organizational costs alone qualify for the deduction.\n\n**$5,760.** This is the answer. All $4,500 of organizational costs, plus $56,700 ÷ 180 × 4 = $1,260, since the excess over $50,000 erases the start-up deduction.\n\n**$6,460.** This adds the $9,500 of commissions. They are syndication costs.\n\n**$8,280.** This amortizes 12 months. Business began in September, so 2026 has four.",
+      "text": "The answer is $5,760. Organizational costs and start-up costs are two separate categories, each with its own $5,000 first-year deduction that shrinks dollar for dollar above $50,000, and syndication costs are never deductible.\n\n**$1,360.** This lumps the $4,500 of organizational costs with the $56,700 of start-up costs into one $61,200 pool. That pool is above $55,000, so it gets no first-year deduction, and all of it is amortized: $61,200 ÷ 180 × 4 = $1,360. Each category is tested on its own, and the organizational costs alone qualify for the deduction.\n\n**$5,760.** This is the answer. The $4,500 of organizational costs is under $5,000, so all of it is deducted. The start-up costs exceed $50,000 by $6,700, which wipes out their $5,000 deduction, so all $56,700 is amortized for the four months from September: $56,700 ÷ 180 × 4 = $1,260. Total: $4,500 + $1,260 = $5,760.\n\n**$6,460.** This adds the $9,500 of broker commissions to the organizational costs, making $14,000: $5,000 deducted plus $9,000 ÷ 180 × 4 = $200, or $5,200, plus the $1,260 of start-up amortization. Commissions for selling partnership interests are syndication costs, which are capitalized and never deducted or amortized.\n\n**$8,280.** This takes twelve months of amortization on the start-up costs: $56,700 ÷ 180 × 12 = $3,780, plus the $4,500. Amortization begins in the month business begins, September, so 2026 has four months.\n\n| Cost | Amount | 2026 deduction |\n|---|---|---|\n| Organizational | $4,500 | $4,500 |\n| Start-up | $56,700 | $1,260 |\n| Syndication | $9,500 | $0 |",
       "followups": [
         "What if start-up costs had been $52,000?",
         "Are market research costs start-up or organizational costs?",
         "Which costs count as organizational costs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01245.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01245.mcq-explain-choices": 2,
+    "MCQ-REG-01245.mcq-explain-choices": 3,
     "MCQ-REG-01245.mcq-concept": 1,
     "MCQ-REG-01245.mcq-steps": 1
   }

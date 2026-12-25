@@ -3,16 +3,16 @@
   "hash": "67cbbfa5217a",
   "answers": [
     {
-      "id": "MCQ-FAR-01365.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01365.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $30,000: $120,000 of restricted gifts, less the $15,000 loss and $75,000 of releases.\n\n**$30,000.** This is the answer. The releases are $55,000 of clinic costs plus the $20,000 pledge that came due.\n\n**$45,000.** This omits the loss: $120,000 - $75,000. A loss on a donor-restricted endowment belongs in this class.\n\n**$50,000.** This omits the pledge release: $120,000 - $55,000 - $15,000. The pledge had an implied time restriction that expired when due.\n\n**$85,000.** This omits the clinic release: $120,000 - $20,000 - $15,000. Spending for the purpose releases the $55,000.",
+      "text": "The answer is $30,000. The with donor restrictions column grows with restricted contributions and restricted investment return, and it shrinks with losses on restricted investments and with net assets released from restrictions.\n\n**$30,000.** This is the answer: $120,000 of restricted contributions, less the $15,000 endowment loss, less $75,000 of releases ($55,000 spent on the clinic plus the $20,000 pledge whose time restriction expired).\n\n**$45,000.** This leaves out the $15,000 endowment loss: $120,000 - $75,000. The loss belongs to a donor-restricted endowment, so it is reported in net assets with donor restrictions. The endowment is still above its original gift, but even an underwater endowment's losses stay in that class.\n\n**$50,000.** This leaves out the release of the pledge: $120,000 - $55,000 - $15,000. Because the Year 1 pledge was due in Year 2, it carried an implied time restriction and was reported with donor restrictions in Year 1. When it came due in Year 2, the restriction expired and $20,000 was released.\n\n**$85,000.** This leaves out the release for the clinic: $120,000 - $20,000 - $15,000. When Bear Haven spent $55,000 of restricted gifts on the clinic, the purpose restriction was satisfied. The expense is reported in the without donor restrictions column, so the $55,000 is released there.\n\nThe $250,000 of unrestricted contributions and the $310,000 of program services expense belong to the without donor restrictions column and do not affect the answer.",
       "followups": [
         "What is the change in net assets without donor restrictions here?",
         "When is a time restriction on a pledge released?",
         "Can a same-year restricted gift skip the restricted column?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01365.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01365.mcq-explain-choices": 2,
+    "MCQ-FAR-01365.mcq-explain-choices": 3,
     "MCQ-FAR-01365.mcq-concept": 1,
     "MCQ-FAR-01365.mcq-steps": 1
   }

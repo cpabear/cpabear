@@ -3,16 +3,16 @@
   "hash": "70acaac08bbf",
   "answers": [
     {
-      "id": "MCQ-FAR-01421.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01421.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $4.96. Subtract the current year's cumulative dividend, declared or not, and the noncumulative dividend declared.\n\n**$4.56.** This subtracts all $130,000 paid in Year 2. The $50,000 for Year 1 already reduced Year 1's EPS.\n\n**$4.96.** This is the answer. Only this year's $50,000 cumulative and $30,000 noncumulative dividends come out: ($700,000 - $50,000 - $30,000) ÷ 125,000 = $4.96.\n\n**$5.20.** This leaves out the $30,000 noncumulative dividend. It was declared, so it must be subtracted.\n\n**$5.60.** This divides net income by shares without subtracting any preferred dividends, which belong to preferred shareholders.",
+      "text": "The answer is $4.96. Basic EPS subtracts the preferred dividends that belong to the current year: the current year's dividend on cumulative preferred stock, declared or not, and the dividends declared on noncumulative preferred stock.\n\n**$4.56.** This subtracts all $130,000 of dividends paid in Year 2: ($700,000 - $130,000) ÷ 125,000. But $50,000 of that was the Year 1 dividend in arrears. Because the stock is cumulative, that dividend already reduced income available to common shareholders in Year 1, even though it was not declared then, so it is not subtracted again.\n\n**$4.96.** This is the answer: ($700,000 - $50,000 - $30,000) ÷ 125,000 = $620,000 ÷ 125,000. It subtracts the current year's cumulative dividend and the noncumulative dividend declared in Year 2.\n\n**$5.20.** This subtracts the $50,000 cumulative dividend but not the noncumulative one: $650,000 ÷ 125,000. A noncumulative dividend is subtracted only if declared, and the board declared the full $30,000 in Year 2, so it is subtracted.\n\n**$5.60.** This divides net income by the shares, $700,000 ÷ 125,000, without subtracting any preferred dividends. The numerator of basic EPS is income available to common shareholders, so the dividends that belong to preferred shareholders for the year come out first.\n\n| Dividend | Subtract in Year 2? | Amount |\n|---|---|---:|\n| Cumulative, Year 2 | Yes, declared or not | $50,000 |\n| Cumulative, Year 1 arrears | No, it belongs to Year 1 | $0 |\n| Noncumulative, declared in Year 2 | Yes | $30,000 |",
       "followups": [
         "What if the noncumulative dividend had not been declared?",
         "How did the undeclared Year 1 dividend affect Year 1 EPS?",
         "How do preferred dividends affect a net loss per share?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01421.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01421.mcq-explain-choices": 2,
+    "MCQ-FAR-01421.mcq-explain-choices": 3,
     "MCQ-FAR-01421.mcq-concept": 1,
     "MCQ-FAR-01421.mcq-steps": 1
   }

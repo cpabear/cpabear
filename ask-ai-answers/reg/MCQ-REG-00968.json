@@ -3,16 +3,16 @@
   "hash": "33bcbee7d16e",
   "answers": [
     {
-      "id": "MCQ-REG-00968.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00968.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to ask a court to order Kodiak to pay the debt. This is exoneration, the one surety right available before the surety pays anything.\n\n**Ask a court to order Kodiak to pay the debt.** This is the answer. The loan came due on March 1 and Kodiak has $90,000, so Grizzly need not wait to pay and then chase Kodiak.\n\n**Recover $60,000 from Kodiak as reimbursement.** Reimbursement returns what a surety has paid. Grizzly has paid nothing.\n\n**Take over Polar Bank's rights against Kodiak.** This is subrogation, stepping into the creditor's shoes. It also comes only after the surety pays.\n\n**Collect Panda's share of the debt as contribution.** Contribution recovers what a co-surety paid beyond its share. Grizzly has paid nothing.",
+      "text": "The answer is to ask a court to order Kodiak to pay the debt. That is exoneration, the one surety right available before the surety pays anything.\n\n**Ask a court to order Kodiak to pay the debt.** This is the answer. Exoneration lets a surety, before paying, ask a court to compel the debtor to pay a debt that is due. Kodiak's loan came due on March 1, and Kodiak has $90,000 in the bank, so Grizzly need not wait to be called on and then chase Kodiak.\n\n**Recover $60,000 from Kodiak as reimbursement.** Reimbursement lets a surety recover from the debtor the amount it paid. It arises only after payment, and Grizzly has paid nothing, so there is nothing yet to reimburse.\n\n**Take over Polar Bank's rights against Kodiak.** This is subrogation: a surety that pays the debt steps into the creditor's shoes, including its rights in any collateral. Like reimbursement, it comes only after the surety pays.\n\n**Collect Panda's share of the debt as contribution.** Contribution lets a co-surety that has paid more than its share recover the excess from the other co-sureties. Grizzly has paid nothing, so it has not paid more than its share.\n\n| Right | When | Runs against |\n|---|---|---|\n| Exoneration | Before paying | The debtor |\n| Reimbursement | After paying | The debtor |\n| Subrogation | After paying | The debtor, using the creditor's rights |\n| Contribution | After paying more than its share | Co-sureties |",
       "followups": [
         "If Grizzly pays, can it use both reimbursement and subrogation?",
         "Why would a surety ask for exoneration instead of paying?",
         "How is Panda's contribution share calculated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00968.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00968.mcq-explain-choices": 2,
+    "MCQ-REG-00968.mcq-explain-choices": 3,
     "MCQ-REG-00968.mcq-concept": 1
   }
 }

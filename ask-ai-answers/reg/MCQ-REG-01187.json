@@ -3,28 +3,28 @@
   "hash": "09eea67193e1",
   "answers": [
     {
-      "id": "MCQ-REG-01187.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01187.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $33,000. Farmer rules need at least two-thirds of gross income from farming in the current or prior year. Rhea misses in both, so the general rules apply, including the 110% rule.\n\n**$27,000.** This is 90% × $30,000. The 90% test uses the current year's tax. The prior-year test is 100%, or 110% after a high-income year.\n\n**$28,000.** This is the farmer's safe harbor, two-thirds × $42,000. Rhea does not qualify: farming was only 60% of 2026 and 64% of 2025 gross income.\n\n**$30,000.** This is 100% of last year's tax. Her 2025 AGI of $190,000 exceeded $150,000, so she needs 110%.\n\n**$33,000.** This is the answer. It is the lesser of 90% × $42,000 = $37,800 or 110% × $30,000 = $33,000, paid as $8,250 on each due date.",
+      "text": "The answer is $33,000. The simpler rules for farmers apply only if at least two-thirds of gross income for the current year or the prior year comes from farming, and Rhea misses that test in both years, so she follows the general rules, including the 110% rule.\n\n**$27,000.** This applies the 90% figure to last year's tax: 90% × $30,000. The 90% safe harbor is based on the current year's tax. The prior-year safe harbor is 100% of last year's tax, or 110% after a high-income year.\n\n**$28,000.** This applies the farmer's two-thirds safe harbor: two-thirds × $42,000 = $28,000. Rhea does not qualify. Farming produced 60% of her gross income for 2026 and 64% for 2025, both below two-thirds (about 66.7%).\n\n**$30,000.** This is 100% of the prior year's tax. That is the prior-year safe harbor for most taxpayers, and for farmers it stays at 100% whatever their AGI. Rhea is not a qualifying farmer, and her 2025 AGI of $190,000 exceeded $150,000, so she needs 110%.\n\n**$33,000.** This is the answer. The required annual payment is the lesser of 90% × $42,000 = $37,800 or 110% × $30,000 = $33,000. She pays $8,250 by each of the four due dates.\n\n| Rule | Qualifying farmer | Rhea (general rules) |\n|---|---|---|\n| Current-year safe harbor | Two-thirds | 90% |\n| Prior-year safe harbor | 100% | 110% (AGI over $150,000) |\n| Installments | One, January 15 | Four |\n\nRhea will owe $9,000 more with her return, but no penalty.",
       "followups": [
         "What if farming were 70% of her 2025 gross income?",
         "Could Rhea avoid the penalty by filing by March 1?",
         "What if her 2025 AGI had been $140,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01187.mcq-concept.v2",
+      "id": "MCQ-REG-01187.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Farmers and fishermen often receive income all at once, so they get simpler estimated tax rules. They qualify only if at least two-thirds of gross income for the current or prior year comes from farming or fishing.\n\nQualifiers make one payment by January 15. It is the lesser of two-thirds of this year's tax or 100% of last year's, with no 110% rule. Filing and paying by March 1 also avoids the penalty.\n\nEveryone else pays four installments, totaling the lesser of 90% of this year's tax or 100% of last year's (110% if last year's AGI exceeded $150,000). Rhea, at 60% and 64%, falls here. See [Farmers and Fishermen](/reg/taxation-of-individuals/other-individual-taxes#farmers-and-fishermen).",
+      "text": "The question tests who qualifies for the estimated tax rules for farmers and fishermen. The idea: farmers and commercial fishermen often receive their income all at once, so the law gives them simpler rules, but only if farming or fishing is the main source of their income.\n\nThe rule: a taxpayer qualifies if at least two-thirds of his or her gross income for the current year or the prior year comes from farming or fishing. A qualifying taxpayer makes one installment, due January 15 of the next year; the current-year safe harbor drops to two-thirds of the year's tax; the prior-year safe harbor stays at 100%, with no 110% rule; and no penalty applies if the return is filed and the tax paid by March 1.\n\nA taxpayer who misses the two-thirds test in both years uses the general rules: four installments and the lesser of 90% of the current year's tax or 100% of last year's tax (110% if last year's AGI exceeded $150,000).\n\nRhea's farming share was 60% in 2026 and 64% in 2025, so she does not qualify. Under the general rules, her choices are 90% × $42,000 = $37,800 and 110% × $30,000 = $33,000, because her 2025 AGI was $190,000. She needs $33,000, or $8,250 by each due date.\n\nSee [Farmers and Fishermen](/reg/taxation-of-individuals/other-individual-taxes#farmers-and-fishermen).",
       "followups": [
         "What if Rhea qualified as a farmer?",
         "When are the four installments due?",
         "Is one year at two-thirds enough to qualify?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01187.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01187.mcq-explain-choices": 2,
-    "MCQ-REG-01187.mcq-concept": 2,
+    "MCQ-REG-01187.mcq-explain-choices": 3,
+    "MCQ-REG-01187.mcq-concept": 3,
     "MCQ-REG-01187.mcq-steps": 1
   }
 }

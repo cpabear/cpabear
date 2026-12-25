@@ -3,33 +3,33 @@
   "hash": "aa7b5201d6e5",
   "answers": [
     {
-      "id": "MCQ-AUD-00464.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00464.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Ineffective, since tracing from shipments cannot reveal fictitious sales.\" Fictitious sales are an occurrence risk, but tracing from shipments to the journal tests completeness.\n\n**Effective, since doubling the selection makes the evidence sufficient.** More of the wrong test cannot show whether recorded sales occurred.\n\n**Effective, since shipping documents show the goods actually left Polar.** They support occurrence only if the auditor starts from recorded sales. A fictitious sale has no shipping document, so it can never be picked.\n\n**Ineffective, since tracing from shipments cannot reveal fictitious sales.** This is the answer. The auditor should vouch recorded sales to shipping documents and customer orders.\n\n**Ineffective, since only customer confirmations can show that sales occurred.** The conclusion is right, but other evidence, such as vouching, also works.",
+      "text": "The answer is \"Ineffective, since tracing from shipments cannot reveal fictitious sales.\" The risk is fictitious sales, an occurrence risk, and tracing from shipping documents to the sales journal tests completeness. The plan tests the wrong assertion, at any size.\n\n**Effective, since doubling the selection makes the evidence sufficient.** Sufficiency cannot rescue relevance. Tracing 80 shipping documents instead of 40 gives more evidence about completeness, but no evidence about whether recorded sales occurred. More of the wrong test is still the wrong test.\n\n**Effective, since shipping documents show the goods actually left Polar.** Shipping documents do support occurrence, but only when the auditor starts from the recorded sales and vouches back to them. A fictitious sale has no shipping document, so selecting from the shipping log can never land on one.\n\n**Ineffective, since tracing from shipments cannot reveal fictitious sales.** This is the answer. To test occurrence, the auditor selects from the sales recorded in the last two weeks and vouches them to shipping documents and customer orders. A recorded sale with no shipment behind it is exactly what that test finds.\n\n**Ineffective, since only customer confirmations can show that sales occurred.** The conclusion is right, but the reason is not. Confirmations can help, but they are not the only evidence of occurrence. Vouching recorded sales to shipping documents and customer orders addresses the risk directly.\n\nThe bonuses on recorded sales explain why the risk is fictitious sales: they give staff an incentive to record sales that did not happen. That is what makes occurrence, not completeness, the assertion to test.",
       "followups": [
         "How should the auditor select sales to vouch here?",
         "Would confirming year-end receivables help with this risk?",
         "What does tracing shipping documents actually prove?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00464.mcq-concept.v2",
+      "id": "MCQ-AUD-00464.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The **direction of testing** decides the assertion. Vouching goes from recorded entries to support and tests existence or occurrence. Tracing goes from source documents to the records and tests completeness. A larger sample cannot fix the wrong direction, because **sufficiency cannot make up for a lack of relevance**.\n\nPolar's sales staff earn bonuses on sales, so the fear is recorded sales that never happened. The test must start from the sales journal. Starting from shipping documents, even 80 of them, cannot find them. See [Direction of Testing: Vouching and Tracing](/aud/audit-evidence-and-procedures/audit-evidence#direction-of-testing-vouching-and-tracing).",
+      "text": "This question combines two rules from the chapter: the **direction of testing** decides which assertion a test addresses, and **sufficiency cannot make up for a lack of relevance**.\n\n**Direction of testing.** Vouching starts from recorded entries and goes back to support; it asks, \"Is this recorded item real?\" and tests existence or occurrence. Tracing starts from source documents and goes forward to the records; it asks, \"Was this real event recorded?\" and tests completeness. The sample must be drawn from the right population: to find items that should not be in the records, start in the records.\n\n**Sufficiency and relevance.** Sufficiency is the quantity of evidence. Relevance, part of appropriateness, is whether the evidence bears on the assertion being tested. A larger sample of irrelevant evidence is still irrelevant.\n\n| Plan | Starting point | Assertion tested | Finds fictitious sales? |\n|---|---|---|---|\n| Senior's: trace 40 shipping documents to the journal | Shipping log | Completeness | No |\n| Manager's: trace 80 shipping documents | Shipping log | Completeness | No |\n| Needed: vouch recorded sales to shipping documents and orders | Sales journal | Occurrence | Yes |\n\nPolar's sales staff earn bonuses on recorded sales, so the concern is sales recorded that never happened. Those sales have no shipping documents, so a test that starts from shipping documents cannot find them, and doubling it does not help.\n\nSo the plan is ineffective. See [Direction of Testing: Vouching and Tracing](/aud/audit-evidence-and-procedures/audit-evidence#direction-of-testing-vouching-and-tracing).",
       "followups": [
         "What risk would the senior's plan address well?",
         "Why is relevance part of appropriateness, not sufficiency?",
         "Can one test cover both occurrence and completeness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00464.mcq-explain-choices": 2,
-    "MCQ-AUD-00464.mcq-concept": 2,
+    "MCQ-AUD-00464.mcq-explain-choices": 3,
+    "MCQ-AUD-00464.mcq-concept": 3,
     "MCQ-AUD-00464.mcq-remember": 1
   }
 }

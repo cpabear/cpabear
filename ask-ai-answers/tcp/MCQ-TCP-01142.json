@@ -3,28 +3,28 @@
   "hash": "fb497109d7fc",
   "answers": [
     {
-      "id": "MCQ-TCP-01142.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01142.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $210,000. Equipment takes a basis equal to its value, and the two houses share one total basis in proportion to their values.\n\n**$150,000.** This takes 60% of $250,000, which is the $350,000 old basis less $100,000 of boot. It leaves out the $100,000 of gain recognized, which is added back.\n\n**$175,000.** This splits $350,000 over all three properties: $350,000 × ($300,000 ÷ $600,000). The equipment is not like kind, so it stays out of the split.\n\n**$210,000.** This is the answer. The houses' total basis is $350,000 - $100,000 boot received + $100,000 gain recognized = $350,000. House A is $300,000 of their $500,000 value, or 60%, so it takes $210,000.\n\n**$300,000.** This is House A's value. That would apply only in a fully taxable exchange, but Panda deferred $150,000 of gain.",
+      "text": "The answer is $210,000. Non-like-kind property received takes a basis equal to its fair market value, and the total basis of the like-kind property is split among the like-kind properties in proportion to their values.\n\n**$150,000.** This splits $250,000, the old $350,000 basis less the $100,000 of boot, and stops there. The basis formula also adds the $100,000 of gain recognized, so the houses' total basis is $350,000, not $250,000. Sixty percent of $250,000 is $150,000.\n\n**$175,000.** This splits the $350,000 over all three properties by value: $350,000 × ($300,000 ÷ $600,000). The equipment is not like-kind property. It takes a basis equal to its $100,000 FMV on its own and stays out of the split, so the houses share $350,000 over their $500,000 of value.\n\n**$210,000.** This is the answer. House A is $300,000 ÷ $500,000 = 60% of the like-kind value, so it takes 60% of $350,000, or $210,000. House B takes the other $140,000.\n\n**$300,000.** This is House A's fair market value. It would be the basis only if the whole exchange were taxable. Panda deferred $150,000 of gain, which reduces the houses' combined basis from $500,000 to $350,000.\n\n| Property | FMV | Basis |\n|---|--:|--:|\n| House A | $300,000 | $210,000 |\n| House B | $200,000 | $140,000 |\n| Equipment (boot) | $100,000 | $100,000 |\n| **Total** | **$600,000** | **$450,000** |\n\nThe total basis of $450,000 is the old $350,000 basis plus the $100,000 of gain recognized, as it should be.",
       "followups": [
         "Why does the split between land and building matter?",
         "What if Polar had also paid Panda cash?",
         "When does Panda's holding period for the equipment begin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01142.mcq-concept.v2",
+      "id": "MCQ-TCP-01142.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The basis formula gives one total for all the like-kind property received together. Each property then needs its own basis, for depreciation and a later sale.\n\n- Total like-kind basis = old basis - boot received + boot given + gain recognized.\n- Divide that total among the like-kind properties by their fair market values.\n- Property that is not like kind stays out of the split and takes a basis equal to its FMV.\n\nHere the equipment is boot with a $100,000 basis, and the two houses share $350,000 by value, 60% to House A. See [Allocating Basis Among Properties Received](/tcp/property-transactions/nontaxable-disposition-of-assets#allocating-basis-among-properties-received).",
+      "text": "The question tests how basis is divided when an exchange brings in more than one property. The idea: the basis formula gives one number for all the like-kind property received together. When there are several like-kind properties, each needs its own basis, for depreciation and for a later sale, so the total is split by value. Boot is handled separately.\n\nThe rules from the chapter:\n\n- Total basis of the like-kind property = old basis - boot received + boot given + gain recognized.\n- That total is divided among the like-kind properties in proportion to their fair market values.\n- Non-like-kind property received stays out of the split; it takes a basis equal to its FMV.\n\nPanda gives an apartment building with a $350,000 basis and receives two houses worth $500,000 and equipment worth $100,000. Its realized gain is $600,000 - $350,000 = $250,000. The equipment is boot, so Panda recognizes $100,000, and the equipment's basis is $100,000. The houses' total basis is $350,000 - $100,000 + $0 + $100,000 = $350,000, their $500,000 value less the $150,000 deferred gain. House A, worth 60% of the houses' value, takes $210,000, and House B takes $140,000.\n\nThe split matters most when one of the properties is land, which is not depreciable. See [Allocating Basis Among Properties Received](/tcp/property-transactions/nontaxable-disposition-of-assets#allocating-basis-among-properties-received).",
       "followups": [
         "How is basis split between a building and its land?",
         "Does the equipment take Panda's old holding period?",
         "What if no equipment had been received?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01142.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01142.mcq-explain-choices": 2,
-    "MCQ-TCP-01142.mcq-concept": 2,
+    "MCQ-TCP-01142.mcq-explain-choices": 3,
+    "MCQ-TCP-01142.mcq-concept": 3,
     "MCQ-TCP-01142.mcq-steps": 1
   }
 }

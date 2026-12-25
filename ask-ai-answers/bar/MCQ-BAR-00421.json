@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00421.mcq-concept.v2",
+      "id": "MCQ-BAR-00421.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "To compare just-in-time with a loan, find its cost per dollar: annual cost ÷ cash provided.\n\nIts cost is the net expense of running with less inventory: higher prices, extra deliveries, and more stockouts, less the storage, insurance, and shrinkage saved.\n\nLeave out the **cost of the money** tied up in inventory. The loan's 8% is itself a cost of money, so just-in-time's figure must hold only the other costs. At 4.20%, it beats the loan, and it is a permanent source for a permanent need. See [Integrated Case: Funding Panda's New Product Line](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#integrated-case-funding-pandas-new-product-line).",
+      "text": "This question tests how to put an internal source of cash, such as just-in-time inventory, on the same footing as a loan.\n\nA loan's cost is its interest. Just-in-time provides cash by cutting inventory, and its cost is what running that way costs: higher prices, more frequent deliveries, and more stockouts, less the storage, insurance, and shrinkage it no longer pays. The one saving left out is the cost of the money tied up in the inventory. That saving is the cost of capital itself, which is what the comparison measures: the loan's 8% is a cost of money, so just-in-time's figure must be the cost of everything else. Cost per dollar is the annual cost of the source itself divided by the cash it provides.\n\n| Item | Annual amount |\n|---|---:|\n| Higher prices (0.3% × $20,000,000) | $60,000 |\n| More frequent deliveries | 25,000 |\n| Added stockouts | 30,000 |\n| Storage, insurance, and shrinkage saved (5% × $1,250,000) | (62,500) |\n| Annual cost | $52,500 |\n| Cash provided | $1,250,000 |\n| Cost per dollar | 4.20% |\n\nAt 4.20%, just-in-time is cheaper than the 8% term loan, and it is a permanent source for a permanent need, as the matching principle asks. The chapter's integrated case measures Panda's just-in-time the same way, at $77,750 ÷ $2,100,000 = 3.70%. See [Integrated Case: Funding Panda's New Product Line](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#integrated-case-funding-pandas-new-product-line).",
       "followups": [
         "How does the matching principle treat just-in-time?",
         "Should Kodiak keep the term loan as a fallback?",
         "How far could just-in-time's costs rise before the loan wins?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00421.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00421.mcq-explain-choices": 1,
-    "MCQ-BAR-00421.mcq-concept": 2,
+    "MCQ-BAR-00421.mcq-concept": 3,
     "MCQ-BAR-00421.mcq-steps": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "407abe15c3a1",
   "answers": [
     {
-      "id": "MCQ-TCP-00601.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00601.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $70,000; $50,000. The AE&P-first election makes the first $30,000 a dividend, which reduces neither stock basis nor AAA. The other $30,000 comes from AAA and reduces both.\n\n**$40,000; $20,000.** This reduces both by the whole $60,000. The $30,000 AE&P dividend is taxed, so it reduces neither one.\n\n**$40,000; $50,000.** AAA is right, but basis is reduced by the dividend too. Only the $30,000 from AAA reduces basis.\n\n**$70,000; $20,000.** Basis is right, but AAA is reduced by the dividend too. Only distributions from AAA reduce AAA.\n\n**$70,000; $50,000.** This is the answer. All $30,000 of AE&P comes out first, and the other $60,000 - $30,000 = $30,000 comes from AAA, tax-free. Basis is $100,000 - $30,000 = $70,000, and AAA is $80,000 - $30,000 = $50,000.",
+      "text": "The answer is $70,000; $50,000. With the AE&P-first election, the first $30,000 is a dividend out of AE&P, which reduces neither stock basis nor AAA. The other $30,000 comes from AAA, tax-free, and reduces both.\n\n**$40,000; $20,000.** This reduces both stock basis and AAA by the whole $60,000: $100,000 - $60,000 and $80,000 - $60,000. The $30,000 that comes from AE&P is a taxable dividend. A dividend is taxed when received, so it does not reduce stock basis, and since it is not paid out of AAA, it does not reduce AAA either.\n\n**$40,000; $50,000.** This gets AAA right but reduces stock basis by the dividend as well. A distribution out of AE&P is taxed as a dividend, so it does not reduce stock basis; only the $30,000 from AAA does.\n\n**$70,000; $20,000.** This gets stock basis right but reduces AAA by the dividend as well. Only the part of the distribution that comes out of AAA reduces it: $80,000 - $30,000 = $50,000.\n\n**$70,000; $50,000.** This is the answer. The election sends the distribution through AE&P first: $30,000, all of Grizzly's AE&P, is a dividend. The remaining $60,000 - $30,000 = $30,000 comes from AAA, tax-free because Sam's basis covers it. Stock basis: $100,000 - $30,000 = $70,000. AAA: $80,000 - $30,000 = $50,000.\n\nGrizzly's AE&P is now zero, and the $50,000 of AAA it keeps can still be distributed tax-free later. The dividend cost Sam $30,000 of taxable income now, the price of getting rid of AE&P.",
       "followups": [
         "When is the AE&P-first election worth making?",
         "Why doesn't a dividend reduce stock basis?",
         "What can Grizzly do with its remaining $50,000 of AAA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00601.mcq-concept.v3",
+      "id": "MCQ-TCP-00601.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "AAA tracks S corporation income already taxed to shareholders. Stock basis tracks their after-tax investment. Each layer of a distribution affects them differently.\n\n| Layer | Taxed to shareholder? | Reduces stock basis? | Reduces AAA? |\n|---|---|---|---|\n| From AAA | No, up to basis | Yes | Yes |\n| From AE&P | Yes, as a dividend | No | No |\n\nThe §1368(e)(3) election, with the consent of every shareholder receiving a distribution that year, takes AE&P first. So Sam gets $30,000 of dividend from AE&P, and only the other $30,000 reduces basis and AAA. See [Distributions From AAA and AE&P](/tcp/entity-tax-planning/tax-planning-for-s-corporations#distributions-from-aaa-and-aep).",
+      "text": "This question tests how each layer of a distribution moves the shareholder's stock basis and the corporation's AAA when an S corporation has accumulated E&P.\n\nIn plain English, AAA tracks S corporation income that has already been taxed to the shareholders, and stock basis tracks their after-tax investment. A tax-free distribution out of AAA is a return of that already-taxed income, so it reduces both. A dividend out of AE&P is different: it is taxed when received, as income from the C years, so it leaves stock basis and AAA alone.\n\n| Layer | Taxed to Sam? | Reduces stock basis? | Reduces AAA? |\n|---|---|---|---|\n| From AAA | No (to extent of basis) | Yes | Yes |\n| From AE&P | Yes, as a dividend | No | No |\n\nThe §1368(e)(3) election, made with the consent of every shareholder receiving a distribution during the year, puts the AE&P layer first.\n\nGrizzly's $60,000 distribution splits into $30,000 from AE&P and $30,000 from AAA:\n\n| | Stock basis | AAA |\n|---|---:|---:|\n| Before the distribution | $100,000 | $80,000 |\n| Dividend from AE&P | 0 | 0 |\n| From AAA | (30,000) | (30,000) |\n| After | $70,000 | $50,000 |\n\nWithout the election, the full $60,000 would have come from AAA, tax-free, leaving basis at $40,000, AAA at $20,000, and AE&P untouched. See [Distributions From AAA and AE&P](/tcp/entity-tax-planning/tax-planning-for-s-corporations#distributions-from-aaa-and-aep).",
       "followups": [
         "Why would Sam give up a tax-free distribution?",
         "What if Grizzly's AE&P had been $80,000?",
         "Does the deemed dividend election change AAA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00601.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00601.mcq-explain-choices": 3,
-    "MCQ-TCP-00601.mcq-concept": 3,
+    "MCQ-TCP-00601.mcq-explain-choices": 4,
+    "MCQ-TCP-00601.mcq-concept": 4,
     "MCQ-TCP-00601.mcq-steps": 2
   }
 }

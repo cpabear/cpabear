@@ -3,33 +3,33 @@
   "hash": "0477698f170d",
   "answers": [
     {
-      "id": "MCQ-AUD-00191.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00191.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is completeness. The auditor is searching outside the notes for guarantees and commitments that the notes leave out.\n\n**Occurrence.** This starts from what the notes say and checks it happened. This search looks for what is not there.\n\n**Completeness.** This is the answer. Minutes, lawyers' responses, and contracts can reveal missing disclosures.\n\n**Presentation.** This is about how disclosed items are shown and described, not whether some are missing.\n\n**Accuracy, valuation, and allocation.** This is about measuring disclosed amounts correctly. A missing guarantee is not disclosed at all.",
+      "text": "The answer is completeness. Applied to disclosures, completeness means every disclosure the financial reporting framework requires has been included, and the auditor is searching outside the notes for guarantees and commitments the notes leave out.\n\n**Occurrence.** Occurrence asks whether the events and transactions that are disclosed actually happened and pertain to Sloth. It is tested by starting from what the notes say and checking it. This procedure works the other way, looking for items that are not in the notes at all.\n\n**Completeness.** This is the answer. An omitted disclosure leaves nothing in the records or the notes to vouch, so the auditor looks for what should be there in sources that would reveal it: board minutes, which may record a guarantee or commitment the board approved; the lawyers' responses to the auditor's inquiries; and Sloth's significant contracts. Anything found there and missing from the notes is a completeness problem.\n\n**Presentation.** Presentation concerns whether disclosures are relevant, understandable, and clearly described, with items suitably aggregated or disaggregated. It asks how disclosed items are shown, not whether some are missing.\n\n**Accuracy, valuation, and allocation.** This assertion concerns whether disclosed amounts and other information are appropriately measured and described. A guarantee missing from the notes is not mismeasured; it is not disclosed at all.\n\nThe key word in the stem is \"do not mention.\" A procedure that hunts for what the notes leave out is a completeness procedure, whichever documents it reads.",
       "followups": [
         "How would the auditor test the accuracy of a disclosure?",
         "What makes a disclosure fail the presentation assertion?",
         "How did the Kodiak example find a completeness problem?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00191.mcq-concept.v2",
+      "id": "MCQ-AUD-00191.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Notes have assertions too (SAS 145):\n\n- **Occurrence** (and rights and obligations): disclosed events happened and pertain to the entity.\n- **Completeness:** every required disclosure is included.\n- **Accuracy:** disclosed information is appropriately measured and described.\n- **Presentation:** disclosures are relevant, understandable, and suitably grouped.\n\nAn omission leaves nothing to vouch, so the auditor looks for what should be there in minutes, contracts, and lawyers' responses. See [Assertions About Disclosures](/aud/audit-planning-and-risk-assessment/planning-the-audit#assertions-about-disclosures).",
+      "text": "This question tests the assertions about disclosures. Disclosures carry assertions too, and a misstatement in a note can matter as much as one in a balance. Under SAS 145, each assertion covers the related disclosures, and the auditor can adapt the assertions for disclosures that do not tie to a recorded amount, such as the description of a pending lawsuit.\n\nApplied to disclosures, the main assertions mean:\n\n| Assertion | For a disclosure |\n|---|---|\n| Occurrence (and rights and obligations) | The events and transactions disclosed actually happened and pertain to the entity |\n| Completeness | Every disclosure the framework requires has been included |\n| Accuracy | The amounts and other information disclosed are appropriately measured and described |\n| Presentation | Disclosures are relevant and understandable, with items suitably aggregated or disaggregated and clearly described |\n\nCompleteness needs particular care, because an omitted disclosure leaves nothing to vouch. The auditor has to look for what should be there, by reading the minutes of board meetings, significant contracts, and the lawyers' responses to its inquiries. The book's Kodiak example shows the pattern: reading the minutes turns up a large purchase commitment the notes do not mention, a completeness problem.\n\nSloth's auditor reads the same three sources looking for guarantees and commitments the notes omit. Occurrence, accuracy, and presentation all concern disclosures that were made, while this procedure searches for ones that were not. So it primarily addresses completeness. See [Assertions About Disclosures](/aud/audit-planning-and-risk-assessment/planning-the-audit#assertions-about-disclosures).",
       "followups": [
         "How do assertions apply to a disclosure with no amount?",
         "What was the presentation problem in the Kodiak example?",
         "Does SAS 145 apply to issuer audits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00191.mcq-explain-choices": 2,
-    "MCQ-AUD-00191.mcq-concept": 2,
+    "MCQ-AUD-00191.mcq-explain-choices": 3,
+    "MCQ-AUD-00191.mcq-concept": 3,
     "MCQ-AUD-00191.mcq-remember": 1
   }
 }

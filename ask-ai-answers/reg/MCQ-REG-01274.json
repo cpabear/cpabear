@@ -3,28 +3,28 @@
   "hash": "ee251fc51f72",
   "answers": [
     {
-      "id": "MCQ-REG-01274.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01274.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $30,000. Under the alternative simplified credit, a corporation with no qualified research expenses in any one of the three preceding years uses 6% of current expenses, with no base.\n\n**$30,000.** This is the answer. Kodiak had none in 2023, so the credit is 6% × $500,000 = $30,000.\n\n**$49,000.** This drops the empty year: ($240,000 + $360,000) ÷ 2 = $300,000, half of which is a $150,000 base, and 14% × ($500,000 - $150,000) = $49,000. A year with none switches to the 6% method.\n\n**$56,000.** This counts 2023 as zero in a three-year average of $200,000, a base of $100,000: 14% × ($500,000 - $100,000) = $56,000. The 14% formula requires expenses in all three years.\n\n**$70,000.** This applies 14% to all $500,000. With a year missing, the rate falls to 6% instead.",
+      "text": "The answer is $30,000. Under the alternative simplified credit, a corporation with no qualified research expenses in any one of the three preceding years computes the credit as 6% of the current year's expenses, with no base.\n\n**$30,000.** This is the answer. Kodiak had no qualified research expenses in 2023, one of the three years before 2026, so the credit is 6% × $500,000 = $30,000.\n\n**$49,000.** This averages only 2024 and 2025, the years with expenses: ($240,000 + $360,000) ÷ 2 = $300,000, a base of $150,000, and 14% × ($500,000 - $150,000) = $49,000. The rule does not let a corporation drop the empty year; a year with no expenses switches the computation to the 6% method.\n\n**$56,000.** This runs the regular 14% formula with 2023 counted as zero: an average of $600,000 ÷ 3 = $200,000, a base of $100,000, and 14% × $400,000 = $56,000. That formula applies only when there were expenses in all three preceding years.\n\n**$70,000.** This applies 14% to all $500,000, treating the empty year as making the base zero. Without three years of history, the rate falls to 6% rather than the base disappearing.\n\n| Approach | Base | Rate | Credit |\n|---|---:|---:|---:|\n| 6% rule (applies here) | None | 6% | $30,000 |\n| Two-year average | $150,000 | 14% | 49,000 |\n| Three-year average with a zero | 100,000 | 14% | 56,000 |\n| No base | 0 | 14% | 70,000 |\n\nThe $150,000 regular tax matters only for the general business credit limit, which the question sets aside.",
       "followups": [
         "What will Kodiak's 2027 credit base be?",
         "How does the general business credit limit apply here?",
         "What counts as a qualified research expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01274.mcq-concept.v2",
+      "id": "MCQ-REG-01274.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The alternative simplified research credit rewards growth, so it normally credits only spending above a recent base:\n\n- With expenses in all three prior years, it is **14%** of current expenses above 50% of their average.\n- With none in any one of those years, it is **6%** of current expenses.\n\nThe general business credit limit applies afterward.\n\nKodiak had nothing in 2023, so it gets the 6% method. In 2027 it will have three years and move to 14%. See [The alternative simplified credit](/reg/taxation-of-entities/c-corporation#the-alternative-simplified-credit).",
+      "text": "The question tests the alternative simplified credit (ASC), the usual way to compute the research credit, and its rule for a corporation without three years of research history.\n\nThe idea: the research credit rewards growth in research spending, so it normally credits only spending above a base drawn from recent years. A corporation that has not been doing research long enough to have a full base gets a smaller, simpler credit on all its current spending instead.\n\nThe rules, from the chapter:\n\n- The ASC is **14%** of the current year's qualified research expenses above a base of **50%** of the average for the three preceding tax years.\n- If the corporation had **no** qualified research expenses in any one of those three years, the credit is **6%** of the current year's expenses.\n- The research credit is part of the general business credit, so the result is then subject to that credit's annual limit.\n\nApplied to Kodiak: the three years before 2026 are 2023, 2024, and 2025, and Kodiak had no expenses in 2023. The 14% formula therefore does not apply, and the credit is 6% × $500,000 = $30,000. In 2027, with expenses in all three preceding years, Kodiak will move to the 14% formula. The $150,000 regular tax would allow $150,000 - 25% × ($150,000 - $25,000) = $118,750 of general business credits, far more than $30,000.\n\nSee [The alternative simplified credit](/reg/taxation-of-entities/c-corporation#the-alternative-simplified-credit) for the formula and an example.",
       "followups": [
         "How is the general business credit limit computed?",
         "What happens to research credits above the limit?",
         "Why does the research credit use a base amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01274.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01274.mcq-explain-choices": 2,
-    "MCQ-REG-01274.mcq-concept": 2,
+    "MCQ-REG-01274.mcq-explain-choices": 3,
+    "MCQ-REG-01274.mcq-concept": 3,
     "MCQ-REG-01274.mcq-steps": 1
   }
 }

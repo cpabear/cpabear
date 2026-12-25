@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00766.mcq-concept.v2",
+      "id": "MCQ-AUD-00766.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Some estimates need expertise the auditor lacks. A pension obligation rests on actuarial assumptions such as mortality and discount rates, so Polar uses an actuary. Such a person is management's specialist, engaged by the company. An auditor's specialist is engaged by the auditor to help evaluate an estimate.\n\nTo use management's specialist's work as evidence, the auditor evaluates competence, capabilities, and objectivity, understands the work, and evaluates whether it is appropriate evidence for the assertion. A license does not replace this, the auditor's report does not share responsibility, and the work need not be redone. See [Contradictory Evidence and Specialists](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#contradictory-evidence-and-specialists).",
+      "text": "This question tests how the auditor uses the work of a specialist on a complex estimate.\n\nSome estimates need expertise an auditor does not have. A pension obligation depends on actuarial assumptions about mortality, turnover, and discount rates, so companies like Polar hire an actuary. The actuary's report then becomes evidence the auditor wants to use. But evidence is only as good as its source, so the auditor has to judge the source.\n\nThe chapter distinguishes two kinds of specialist:\n\n| | Management's specialist | Auditor's specialist |\n|---|---|---|\n| Engaged by | The company, to help make the estimate | The auditor, to help evaluate it |\n| Example | An actuary for pension obligations, an appraiser for real estate | A valuation expert who develops an independent value |\n| What the auditor does | Evaluates the specialist's competence, capabilities, and objectivity; understands the work; evaluates whether it is appropriate evidence for the assertion | Engages one when it needs specialized skill, and remains responsible for the conclusion |\n\nPolar's actuary is management's specialist, so the required step is the evaluation in the left column. Nothing in the standards lets a credential replace that evaluation, lets the auditor's report share responsibility with the actuary, or requires the auditor to redo the actuary's work.\n\nSo the auditor must evaluate the actuary's competence, capabilities, and objectivity. See [Contradictory Evidence and Specialists](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#contradictory-evidence-and-specialists).",
       "followups": [
         "Is the auditor responsible for an auditor's specialist's conclusions?",
         "What makes the actuary's work appropriate evidence?",
         "Which estimates commonly involve specialists?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00766.mcq-explain-choices": 1,
-    "MCQ-AUD-00766.mcq-concept": 2,
+    "MCQ-AUD-00766.mcq-concept": 3,
     "MCQ-AUD-00766.mcq-remember": 1
   }
 }

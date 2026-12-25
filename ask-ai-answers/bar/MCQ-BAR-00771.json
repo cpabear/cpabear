@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00771.mcq-concept.v2",
+      "id": "MCQ-BAR-00771.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A contract may include a lease and a service. The lessee separates the **lease component** (use of the asset) from **nonlease components** (such as maintenance).\n\nIt splits the payment by relative standalone price. As a practical expedient, it may instead elect, by class of asset, to treat the two as one lease component.\n\nGrizzly made no election. The lease share is $30,000 of $40,000, or 75%. Only that share goes into the liability, and maintenance is expensed as received.\n\nSee [Interpreting a Lease Agreement (Lessee)](/bar/technical-accounting-combinations-and-reporting/leases#interpreting-a-lease-agreement-lessee).",
+      "text": "This question tests how a lessee separates a lease component from a nonlease component.\n\nThe idea: Grizzly's $36,000 buys two things, the use of the forklift and Polar's maintenance service. Only the first is a lease. The maintenance is an ordinary service, expensed as it is received. So the payment has to be split, and since the contract bundles them at a discount, the split uses each part's standalone price as the yardstick.\n\nThe rule: the lessee separates lease components (the right to use the asset) from nonlease components (services such as maintenance) and allocates the consideration on a relative standalone price basis. As a practical expedient, a lessee may instead elect, by class of asset, to treat each lease and its related services as a single lease component.\n\n| Component | Standalone price | Share | Allocated payment |\n|---|--:|--:|--:|\n| Use of the forklift | $30,000 | 75% | $27,000 |\n| Maintenance | 10,000 | 25% | 9,000 |\n| Total | $40,000 | 100% | $36,000 |\n\nThe lease liability is the present value of the lease component at the 8% incremental borrowing rate, because the implicit rate is not readily determinable: $27,000 × 2.577097 = $69,582. See [Interpreting a Lease Agreement (Lessee)](/bar/technical-accounting-combinations-and-reporting/leases#interpreting-a-lease-agreement-lessee).",
       "followups": [
         "What counts as a nonlease component?",
         "What if the contract also had a sales-based fee?",
         "What right-of-use asset does Grizzly record?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00771.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00771.mcq-explain-choices": 1,
-    "MCQ-BAR-00771.mcq-concept": 2,
+    "MCQ-BAR-00771.mcq-concept": 3,
     "MCQ-BAR-00771.mcq-steps": 1
   }
 }

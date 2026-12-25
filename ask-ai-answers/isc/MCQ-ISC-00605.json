@@ -3,33 +3,33 @@
   "hash": "1a825acf3cc7",
   "answers": [
     {
-      "id": "MCQ-ISC-00605.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00605.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the plan revision history and SIEM rule changes dated after the review. Only dated records of changes show that the lessons were acted on.\n\n**The incident ticket showing containment within the plan's target time.** The ticket shows how the response went during the incident. It says nothing about what changed afterward.\n\n**An interview in which the response team lead describes the review.** Inquiry alone is weak evidence. The CPA needs records showing the changes were made.\n\n**The lessons-learned report, dated March 28, listing needed changes.** This shows the review was held within 30 days of the March 10 close and what it recommended. But a list of needed changes does not show anyone made them.\n\n**Plan revision history and SIEM rule changes dated after the review.** This is the answer. The CPA traces each recommendation to a matching dated change to the plan or detection rules.",
+      "text": "The answer is the plan revision history and SIEM rule changes dated after the review. Grizzly's plan requires the review's changes to be made to the plan and the detection rules, and only dated records of those changes show that the lessons were acted on, not just identified.\n\n**The incident ticket showing containment within the plan's target time.** The ticket shows how the response went during the incident, which is a different requirement. Post-incident activity begins after the incident closes on March 10, so the ticket cannot show anything about it.\n\n**An interview in which the response team lead describes the review.** Inquiry is a useful start, but on its own it is weak evidence. The CPA needs records that show the changes were actually made.\n\n**The lessons-learned report, dated March 28, listing needed changes.** This is good evidence for half of the requirement: March 28 is within 30 days after the March 10 close, so the review was held on time, and the report shows what it recommended. But a list of needed changes does not show that the plan or the rules were changed. This is the closest wrong choice.\n\n**Plan revision history and SIEM rule changes dated after the review.** This is the answer. Dated changes to the plan and the detection rules that match the report's recommendations show that the lessons were carried out. The CPA traces each recommendation in the report to a matching change. A recommendation with no matching change would be an operating deviation, and the weakness it addressed could be exploited again.",
       "followups": [
         "How should the CPA confirm the review met the 30-day deadline?",
         "What if one recommended change was never made?",
         "Which NIST phase covers lessons-learned reviews?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00605.mcq-concept.v2",
+      "id": "MCQ-ISC-00605.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Post-incident activity has two parts: identifying lessons and acting on them. Each needs its own evidence.\n\n| Requirement | Evidence | Shows |\n|---|---|---|\n| Hold a lessons-learned review within 30 days | The lessons-learned report, with its date | The review happened on time, and what it recommended |\n| Make the changes the review calls for | The plan's revision history and the SIEM's change records, dated after the review | The recommendations were carried out |\n\nIf no one follows through, the same weakness can be exploited again. So the CPA traces each recommendation in the report to a change made afterward. A recommendation with no matching change is an operating deviation. See [Testing Whether the Entity Followed Its Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan).",
+      "text": "This question tests how a CPA gathers evidence that an entity followed the post-incident part of its plan.\n\nPost-incident activity has two parts: identifying lessons and acting on them. A plan can require both, and each needs its own evidence:\n\n| Requirement | Evidence | Shows |\n|---|---|---|\n| Hold a lessons-learned review within 30 days | The lessons-learned report, with its date | The review happened on time, and what it recommended |\n| Make the changes the review calls for | The plan's revision history and the SIEM's change records, dated after the review | The recommendations were carried out |\n\nThe chapter's table of procedures puts it the same way: to confirm that lessons learned were identified and the plan updated, inspect lessons-learned reports, plan revision history, and updated detection rules. And its list of common findings explains why it matters: with no real post-incident follow-through, the same weakness can be exploited again.\n\nGrizzly's phishing incident closed March 10. The CPA first inspects the lessons-learned report, dated March 28, which shows the review was held within 30 days. Then, to test whether the lessons were acted on, the CPA traces each recommendation to a dated change in the plan's revision history or the SIEM's rules. An interview can explain the review but cannot substitute for records, and the incident ticket speaks to the response, not to what came after. So the plan revision history and the SIEM rule changes are the best evidence. See [Testing Whether the Entity Followed Its Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan).",
       "followups": [
         "How does a CPA test the plan's response timing?",
         "What does the incident ticket provide evidence of?",
         "Why is inquiry alone weak evidence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00605.mcq-explain-choices": 2,
-    "MCQ-ISC-00605.mcq-concept": 2,
+    "MCQ-ISC-00605.mcq-explain-choices": 3,
+    "MCQ-ISC-00605.mcq-concept": 3,
     "MCQ-ISC-00605.mcq-remember": 1
   }
 }

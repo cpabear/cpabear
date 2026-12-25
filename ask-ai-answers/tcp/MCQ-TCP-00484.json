@@ -15,21 +15,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00484.mcq-concept.v3",
+      "id": "MCQ-TCP-00484.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Unrelated business income needs a trade or business, regularly carried on, not substantially related to the exempt purpose. Even then, exclusions apply, such as for work done substantially all by volunteers and for real property rent.\n\nSo, among the four:\n\n- **Volunteers:** excluded.\n- **One weekend a year:** not regularly carried on.\n- **Parking lot lease:** excluded rent.\n- **Weekly car wash with paid staff:** taxable.\n\nSpending the profits on scholarships does not make the activity related. See [Income Excluded From UBTI](/tcp/entity-tax-compliance/tax-exempt-organizations#income-excluded-from-ubti).",
+      "text": "This question tests the full test for unrelated business income: the three elements, and then the exclusions.\n\nIncome is unrelated business income only if it comes from a trade or business, regularly carried on, that is not substantially related to the exempt purpose, and no exclusion applies. The point is to tax an exempt organization only where it competes with taxable businesses on their own terms. Even then, the Code excludes certain activities entirely, such as a business in which substantially all the work is done by volunteers, and most passive income, such as rent from real property.\n\n| Activity | What decides it | Unrelated business income? |\n|---|---|---|\n| Weekly car wash, paid staff | A business, regular, unrelated, with no exclusion | Yes |\n| Weekly car wash, volunteers | The volunteer exclusion | No |\n| Paid car wash one weekend a year | Not regularly carried on | No |\n| Parking lot lease | Excluded rent from real property | No |\n\nThe stem says none of the activities is related to education, and spending the profits on scholarships does not change that. So the question turns on regularity and the exclusions, and the paid weekly car wash is the only activity that clears every hurdle. See [Income Excluded From UBTI](/tcp/entity-tax-compliance/tax-exempt-organizations#income-excluded-from-ubti).",
       "followups": [
         "What other activities are excluded entirely?",
         "What tax rate applies to the car wash's UBTI?",
         "Would a thrift shop selling donated goods be taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00484.mcq-explain-choices": 2,
-    "MCQ-TCP-00484.mcq-concept": 3,
+    "MCQ-TCP-00484.mcq-concept": 4,
     "MCQ-TCP-00484.mcq-remember": 1
   }
 }

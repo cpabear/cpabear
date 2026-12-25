@@ -3,33 +3,33 @@
   "hash": "2caf8ad6f2eb",
   "answers": [
     {
-      "id": "MCQ-BAR-00910.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00910.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"In the internal service funds column; in business-type activities.\" Fund statements group internal service funds together. Government-wide, each goes with its main customers.\n\n**In its own major fund column; in business-type activities.** Internal service funds are never major and never get their own column.\n\n**In the nonmajor enterprise funds column; in business-type activities.** An internal service fund is not an enterprise fund, even when its customers are. It has its own combined column.\n\n**In the internal service funds column; in governmental activities.** This fund mainly bills enterprise funds, so it goes with them in business-type activities.\n\n**In the internal service funds column; in business-type activities.** This is the answer: combined column in the fund statements, business-type activities government-wide.",
+      "text": "The answer is \"In the internal service funds column; in business-type activities.\" The two parts follow two different rules: the fund statements group internal service funds by fund type, while the government-wide statements place each one with the customers it mainly serves.\n\n**In its own major fund column; in business-type activities.** The government-wide half is right, but internal service funds are never major funds. They never get a column of their own in the proprietary fund statements.\n\n**In the nonmajor enterprise funds column; in business-type activities.** An internal service fund is not an enterprise fund, even when its customers are enterprise funds. Its customers are other departments and funds billed on a cost-reimbursement basis, not the public, and internal service funds have their own combined column, separate from the enterprise funds.\n\n**In the internal service funds column; in governmental activities.** The fund statement half is right, and governmental activities is the usual home for an internal service fund, because most serve governmental departments. But this one bills the water and electric enterprise funds for most of its services, so it goes with them, in business-type activities.\n\n**In the internal service funds column; in business-type activities.** This is the answer. In the proprietary fund statements, all internal service funds are combined in one column. In the government-wide statements, an internal service fund that mainly serves enterprise funds is reported in business-type activities.",
       "followups": [
         "Why are internal service funds never major?",
         "Why does government-wide placement depend on the main customers?",
         "Is an internal service fund ever required?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00910.mcq-concept.v2",
+      "id": "MCQ-BAR-00910.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An internal service fund gathers the cost of a shared service, such as IT, and bills it back to the departments that use it.\n\n| Level | Rule | Bear City's IT fund |\n|---|---|---|\n| Proprietary fund statements | All internal service funds combined in one column; never major | Internal service funds column |\n| Government-wide statements | Usually governmental activities; business-type activities if it mainly serves enterprise funds | Business-type activities |\n\nThe IT fund mainly bills the water and electric enterprise funds, so it goes to business-type activities government-wide. See [Enterprise Funds and Internal Service Funds](/bar/governmental-financial-statements/proprietary-funds-financial-statements#enterprise-funds-and-internal-service-funds).",
+      "text": "This question tests how internal service funds are reported at two levels: in the proprietary fund statements and in the government-wide statements.\n\nThe idea: an internal service fund is a cost-accumulation device. It gathers the cost of a shared service, such as IT, and bills it back to the departments that use it. In the fund statements it is reported as what it is, a proprietary fund of its own type. In the government-wide statements, which show governmental and business-type activities, it is folded in with whichever side mostly consumes its services.\n\nThe rule:\n\n| Level | Rule | Bear City's IT fund |\n|---|---|---|\n| Proprietary fund statements | All internal service funds combined in one column; never major | Internal service funds column |\n| Government-wide statements | Usually governmental activities; business-type activities if it mainly serves enterprise funds | Business-type activities |\n\nThe IT fund bills the water and electric enterprise funds for most of its services and general government for the rest. Its main customers are enterprise funds, so its assets and liabilities go to business-type activities. The fund statements do not change: it stays in the internal service funds column, separate from the enterprise funds, whatever its customers. See [Enterprise Funds and Internal Service Funds](/bar/governmental-financial-statements/proprietary-funds-financial-statements#enterprise-funds-and-internal-service-funds).",
       "followups": [
         "How are enterprise funds reported in the government-wide statements?",
         "What kinds of services do internal service funds usually provide?",
         "How does a self-insurance internal service fund set its charges?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00910.mcq-explain-choices": 2,
-    "MCQ-BAR-00910.mcq-concept": 2,
+    "MCQ-BAR-00910.mcq-explain-choices": 3,
+    "MCQ-BAR-00910.mcq-concept": 3,
     "MCQ-BAR-00910.mcq-remember": 1
   }
 }

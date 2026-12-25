@@ -3,33 +3,33 @@
   "hash": "70ee4605dd93",
   "answers": [
     {
-      "id": "MCQ-AUD-00635.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00635.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to assess control risk at the maximum and not test it. The auditor expects about 6% deviations against a 5% tolerable rate. When the expected rate is at or above the tolerable rate, no sample can support reliance.\n\n**Test a larger sample.** A larger sample cannot help. The sample rate should still be near 6%, and the upper deviation rate, which adds an allowance for sampling risk, would be higher still.\n\n**Raise the tolerable rate to 7%.** The tolerable rate comes from the planned reliance, not from the expected results.\n\n**Use discovery sampling.** That is for deviations expected to be near zero.\n\n**Assess control risk at the maximum and not test it.** This is the answer. Testing a control expected to fail wastes effort. The auditor relies on substantive procedures and may look for other controls.",
+      "text": "The answer is to assess control risk at the maximum and not test it. When the expected deviation rate is at or above the tolerable rate, no sample can support reliance, because the upper deviation rate would be expected to exceed the tolerable rate. Honey expects about 6% deviations against a 5% tolerable rate.\n\n**Test a larger sample.** Sample size grows as the expected rate approaches the tolerable rate, but once the expected rate reaches or passes it, more items cannot help. If the true rate is about 6%, the sample rate should come out near 6%, and the upper deviation rate, which adds an allowance for sampling risk, higher still: above 5% however many items are tested.\n\n**Raise the tolerable rate to 7%.** The tolerable rate follows from the planned reliance, not from the results the auditor expects. Raising it just so the test can pass would leave the auditor relying on the control more than the evidence supports.\n\n**Use discovery sampling.** Discovery sampling is for deviations expected to be near zero, where even one would be significant. A control expected to fail 6% of the time is the opposite case.\n\n**Assess control risk at the maximum and not test it.** This is the answer. Testing a control the auditor already expects to fail wastes the effort. The auditor assesses control risk at the maximum for the related assertions, designs substantive procedures that do not depend on the review, and may look for other controls that address the same risk.",
       "followups": [
         "How do substantive procedures change without the review?",
         "Why can't the tolerable rate be raised to fit?",
         "What if Honey had improved the review this year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00635.mcq-concept.v2",
+      "id": "MCQ-AUD-00635.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The higher the expected deviation rate, the larger the sample needed to show the true rate is below the tolerable rate. The sample grows quickly as the two rates get close.\n\nOnce the expected rate reaches the tolerable rate, the test cannot work. The upper deviation rate is the sample rate plus an allowance for sampling risk, so it would exceed the tolerable rate at any sample size. The auditor then assesses control risk at the maximum and does not test.\n\nHoney's unchanged review is expected to fail more often than the auditor can tolerate. So the auditor skips the test and relies on substantive procedures. See [Factors That Drive Sample Size](/aud/audit-sampling/sampling-for-tests-of-controls#factors-that-drive-sample-size).",
+      "text": "This review question combines the factors that drive sample size with the decision whether to test a control at all.\n\n**The expected deviation rate drives sample size.** The higher the rate the auditor expects, the larger the sample needed to show that the true rate is below the tolerable rate. In the chapter's figures, at 95% confidence and a 5% tolerable rate, expecting no deviations requires 59 items, expecting 1% requires 93, and expecting 2% requires 181. As the expected rate closes in on the tolerable rate, the sample grows quickly.\n\n**At or above the tolerable rate, the test cannot work.** The upper deviation rate is the sample rate plus an allowance for sampling risk, so it always sits above the sample rate. If the auditor expects the sample rate itself to be at or above the tolerable rate, the upper rate will exceed it, and no sample size changes that. So the auditor assesses control risk at the maximum and does not perform the test.\n\nHoney's review of expense reports has not changed, last year's test found a 6% deviation rate, and the auditor expects a similar rate this year. Against a 5% tolerable rate, a test could only confirm that the review cannot be relied on. The auditor assesses control risk at the maximum for the related assertions, skips the test, and relies on substantive procedures, after perhaps looking for other controls that address the same risk. See [Factors That Drive Sample Size](/aud/audit-sampling/sampling-for-tests-of-controls#factors-that-drive-sample-size).",
       "followups": [
         "Why does the sample grow so fast near the tolerable rate?",
         "What if the auditor expected a 3% rate instead?",
         "How does maximum control risk affect detection risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00635.mcq-explain-choices": 2,
-    "MCQ-AUD-00635.mcq-concept": 2,
+    "MCQ-AUD-00635.mcq-explain-choices": 3,
+    "MCQ-AUD-00635.mcq-concept": 3,
     "MCQ-AUD-00635.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "41df5a9e5822",
   "answers": [
     {
-      "id": "MCQ-ISC-00703.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00703.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a theft of confidential files that the law required Grizzly to report. No control failed, so only DC4's second ground applies: a significant failure to achieve a commitment or requirement.\n\n**A denial-of-service attack that its traffic filtering absorbed in full.** The filtering worked, with no downtime, so no commitment was missed.\n\n**A theft of confidential files that the law required Grizzly to report.** This is the answer. Losing confidential files is a significant failure of a confidentiality commitment. Theft of sensitive information and disclosure required by law also point toward disclosure.\n\n**A phishing email that an employee reported before anyone clicked on it.** The report is a control working, and nothing was compromised.\n\n**A two-minute slowdown during a system upgrade announced to customers.** It caused no significant failure, and availability is not in scope.",
+      "text": "The answer is a theft of confidential files that the law required Grizzly to report. The stem says no control failed, so only DC4's second ground can apply, a significant failure to achieve a commitment or requirement, and the theft is the one event that caused one.\n\n**A denial-of-service attack that its traffic filtering absorbed in full.** The filtering handled the attack as designed, with no downtime. It is a system event the controls dealt with, not an incident DC4 requires the description to disclose.\n\n**A theft of confidential files that the law required Grizzly to report.** This is the answer. Grizzly's examination covers confidentiality, and losing customers' confidential files is a significant failure to meet its confidentiality commitments, even with no control failure behind it. The event also shows several of the signs DC4 treats as pointing toward disclosure: theft of sensitive information and public disclosure required by law. The description gives its nature, timing, and extent (or effect) and disposition.\n\n**A phishing email that an employee reported before anyone clicked on it.** The employee's report is a control working. Nothing was compromised and no commitment was missed.\n\n**A two-minute slowdown during a system upgrade announced to customers.** A brief slowdown during an announced upgrade caused no significant failure to meet any commitment. And the examination does not cover availability.\n\nThe words \"none resulted from a control that was not suitably designed or not operating effectively\" do real work in the stem: they remove DC4's first ground and leave the question of which event caused a significant failure.",
       "followups": [
         "What other signs point toward disclosing an incident?",
         "Is an absorbed denial-of-service attack ever disclosed?",
         "How much detail should the theft disclosure give?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00703.mcq-concept.v2",
+      "id": "MCQ-ISC-00703.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Controls can work and still be overcome. Users need to know when the organization falls significantly short of its promises.\n\nDC4 requires disclosing system incidents that resulted from controls not suitably designed or operating effectively, or that otherwise caused a significant failure to achieve a commitment or requirement. Signs pointing toward disclosure include:\n\n- public disclosure required by law,\n- fines,\n- theft of sensitive information, and\n- public knowledge of the incident.\n\nOnly the theft of confidential files is a significant failure here, so it needs disclosure.\n\nSee [DC4: System Incidents](/isc/soc-engagements/the-system-description#dc4-system-incidents).",
+      "text": "This question tests DC4's second ground for disclosure: an incident that caused a significant failure to achieve a commitment or requirement, even when no control failed.\n\nThe idea: controls can be well designed and working and still be overcome. When that happens and the service organization falls significantly short of what it promised, users need to know, because the failure affects them whatever its cause. So DC4 does not stop at control failures.\n\nThe rule: DC4 requires disclosure of system incidents that (a) resulted from controls that were not suitably designed or operating effectively, or (b) otherwise caused a significant failure to achieve a commitment or requirement. Signs that point toward disclosure include:\n\n- public disclosure required by law,\n- fines,\n- theft of sensitive information, and\n- public knowledge of the incident.\n\n| Grizzly event | Significant failure of a commitment? | Signs toward disclosure? |\n|---|---|---|\n| Denial-of-service attack absorbed | No, no downtime | None |\n| Theft of confidential files, reportable by law | Yes, confidentiality | Theft of sensitive information, disclosure required by law |\n| Phishing email reported | No, nothing compromised | None |\n| Two-minute slowdown in announced upgrade | No | None |\n\nOnly the theft of confidential files meets ground (b), so it is the event that most likely requires disclosure as a system incident. See [DC4: System Incidents](/isc/soc-engagements/the-system-description#dc4-system-incidents).",
       "followups": [
         "What is the difference between a system event and incident?",
         "What three things must each incident disclosure give?",
         "Does disclosure cure the failure behind the incident?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00703.mcq-explain-choices": 2,
-    "MCQ-ISC-00703.mcq-concept": 2,
+    "MCQ-ISC-00703.mcq-explain-choices": 3,
+    "MCQ-ISC-00703.mcq-concept": 3,
     "MCQ-ISC-00703.mcq-remember": 1
   }
 }

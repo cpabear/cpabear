@@ -3,16 +3,16 @@
   "hash": "f271355564fc",
   "answers": [
     {
-      "id": "MCQ-TCP-00262.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00262.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $105,000. Only the Canadian services income is foreign-source, so the credit is limited to $420,000 × $500,000 / $2,000,000 = $105,000.\n\n**$0.** This sources services by the customer's location. Services are sourced where they are performed, here Canada.\n\n**$105,000.** This is the answer. The limit is below the $140,000 of Canadian tax. The other $35,000 carries back 1 year or forward 10.\n\n**$126,000.** This treats the royalties as foreign because the payer is Mexican. Foreign income would be $500,000 + $100,000 = $600,000, and the limit $420,000 × $600,000 / $2,000,000. Royalties are sourced where the property is used, here the United States.\n\n**$140,000.** This credits all the Canadian tax. The credit cannot exceed the $105,000 limit.",
+      "text": "The answer is $105,000. Sourcing comes first. Services income is sourced where the work is done, so the $500,000 earned in Canada is foreign-source. Royalties are sourced where the property is used, so the $100,000 from the Mexican payer is U.S.-source. The limitation is $420,000 × $500,000 / $2,000,000 = $105,000, less than the $140,000 of Canadian tax paid.\n\n**$0.** This sources the services income by the customer's location. The customer is in the United States, but services income is sourced where the services are performed, here Canada. Sourced that way, Bear Co. would have no foreign-source income and so no credit at all.\n\n**$105,000.** This is the answer. Only the $500,000 of Canadian services income is foreign-source, and the limitation on it is below the $140,000 paid, so Bear Co. credits $105,000 and carries the other $35,000 back 1 year or forward 10.\n\n**$126,000.** This treats the royalties as foreign-source because the payer is Mexican: $420,000 × $600,000 / $2,000,000. Royalties are sourced where the property is used, and the patent is used only in the United States, so the royalties add nothing to the fraction.\n\n**$140,000.** This credits all of the Canadian tax. The credit cannot exceed the U.S. tax on foreign-source income, which is $105,000 here.\n\nThe facts are built to mislead in two directions: a U.S. customer for foreign work, and a foreign payer for U.S. use. In each case the rule looks past who pays to the one fact that sources the income.",
       "followups": [
         "What if the engineers did the work in the United States?",
         "Where would interest from a Mexican company be sourced?",
         "What happens to the $35,000 excess credit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00262.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00262.mcq-explain-choices": 2,
+    "MCQ-TCP-00262.mcq-explain-choices": 3,
     "MCQ-TCP-00262.mcq-concept": 1,
     "MCQ-TCP-00262.mcq-steps": 1
   }

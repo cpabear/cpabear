@@ -3,33 +3,33 @@
   "hash": "a39c82347f07",
   "answers": [
     {
-      "id": "MCQ-AUD-01177.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01177.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A review includes primarily applying analytical procedures ... and making inquiries of company management.\" Only a review report describes the work that way.\n\n**\"Management is responsible for the preparation and fair presentation of these financial statements ...\"** Both reports say this in nearly the same words.\n\n**\"A review includes primarily applying analytical procedures ... and making inquiries of company management.\"** This is the answer. An audit report describes procedures to obtain audit evidence instead.\n\n**\"We are required to be independent of Polar Inc. and to meet our other ethical responsibilities ...\"** Both reviews and audits require independence, and both reports say so.\n\n**\"We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our audit opinion.\"** This is only in the auditor's report. The review report speaks of the results of its procedures as a reasonable basis for its conclusion.",
+      "text": "The answer is \"A review includes primarily applying analytical procedures ... and making inquiries of company management.\" Only a review report describes the work that way. The question asks for a sentence in the review report that is **not** in the auditor's report, so each choice has to pass both tests.\n\n**\"Management is responsible for the preparation and fair presentation of these financial statements ...\"** Both reports have it. The auditor's report under AU-C 700 and the review report under AR-C 90 describe management's responsibility for the statements and for internal control in nearly the same words, so this sentence cannot tell them apart.\n\n**\"A review includes primarily applying analytical procedures ... and making inquiries of company management.\"** This is the answer. It describes the review's work, and the review report follows it by saying that a review is substantially less in scope than an audit and that the accountant does not express an opinion. An auditor's report describes procedures to obtain audit evidence instead.\n\n**\"We are required to be independent of Polar Inc. and to meet our other ethical responsibilities ...\"** Both reports have it. A review and an audit both require independence, and both reports say so.\n\n**\"We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our audit opinion.\"** This sentence runs the wrong way. It appears in the auditor's report and not in the review report. The review report's version reads \"We believe that the results of our procedures provide a reasonable basis for our conclusion.\"",
       "followups": [
         "Why does the review report put its conclusion last?",
         "What wording shows a review gives only limited assurance?",
         "Does an attestation review report compare itself to an audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01177.mcq-concept.v2",
+      "id": "MCQ-AUD-01177.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A review report looks like a shortened audit report. Management's responsibility, independence, and the signature, city, and date appear in both. The differences are the work described and the assurance.\n\n| | Review (AR-C 90) | Audit (AU-C 700) |\n|---|---|---|\n| Work | Primarily analytical procedures and inquiries | Procedures to obtain audit evidence |\n| Scope | Substantially less than an audit | An audit |\n| Assurance | Limited: not aware of material modifications | Reasonable: opinion |\n| Conclusion or opinion | Last | First |\n\nSo the analytical-procedures sentence belongs only to the review report. See [Review Report](/aud/attestation-and-review-engagements/sample-accountant-reports#review-report).",
+      "text": "This question tests how a review report differs from an auditor's report. A review report looks like a shortened audit report: both describe management's responsibility, the CPA's responsibility, and the independence requirement, and both are signed with the city, state, and date. The differences lie in the work described and the assurance given.\n\n| Element | Review report (AR-C 90) | Auditor's report (AU-C 700) |\n|---|---|---|\n| Management's responsibility | Yes | Yes |\n| Independence and other ethical requirements | Yes | Yes |\n| Work described | \"Primarily applying analytical procedures ... and making inquiries\" | Procedures to obtain audit evidence |\n| Scope | \"Substantially less in scope than an audit\" | An audit |\n| Assurance | Limited: \"we are not aware of any material modifications\" | Reasonable: an opinion |\n| Position of the conclusion or opinion | Last | First |\n\nSo the sentences that belong only to a review report are the ones about inquiry and analytical procedures, the comparison with an audit, and the negative-form conclusion. The sentences about management and independence are shared, and anything that mentions audit evidence or an audit opinion belongs to the auditor's report.\n\nThe loan officer would find the sentence about analytical procedures and inquiries only in Birch & Burrow's review report. See [Review Report](/aud/attestation-and-review-engagements/sample-accountant-reports#review-report).",
       "followups": [
         "What does \"limited assurance\" mean in a review?",
         "How is the review report dated?",
         "What is the review report's title?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01177.mcq-explain-choices": 2,
-    "MCQ-AUD-01177.mcq-concept": 2,
+    "MCQ-AUD-01177.mcq-explain-choices": 3,
+    "MCQ-AUD-01177.mcq-concept": 3,
     "MCQ-AUD-01177.mcq-remember": 1
   }
 }

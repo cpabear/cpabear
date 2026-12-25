@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00133.mcq-concept.v2",
+      "id": "MCQ-BAR-00133.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Standard cost allowed** is what the actual output should have cost. It applies the flexible budget idea to inputs:\n\n- **Output:** actual units made.\n- **Quantity per unit:** the standard.\n- **Price:** the standard.\n\nActual inputs and prices are not used. They matter only for variances: actual cost against actual inputs at standard price gives the price and rate variances. Actual inputs at standard price against standard cost allowed gives the quantity and efficiency variances. So Cub uses 3,600 units, not the 4,000 planned.\n\nSee [The Standard Cost Card: Panda Industries](/bar/business-analysis-historical/variance-analysis#the-standard-cost-card-panda-industries).",
+      "text": "This question tests the **standard cost allowed for the actual output**, the anchor every quantity and efficiency variance is measured against.\n\nThe idea is the flexible budget applied to inputs: a department is judged against what the units it actually made should have used, not what it planned to make. So the standard cost allowed has three parts, each from a different place:\n\n- **Output:** the actual units made, 3,600.\n- **Quantity per unit:** the standard, 2 pounds and 1.5 hours.\n- **Price:** the standard, $6.00 a pound and $20.00 an hour.\n\nThat gives 7,200 pounds × $6.00 = $43,200 and 5,400 hours × $20.00 = $108,000, or $151,200.\n\nThe three amounts used to compute variances keep each figure in its place:\n\n| Input | Actual cost | Actual input at standard price | Standard cost allowed |\n|---|---:|---:|---:|\n| Materials | $46,500 | $45,000 | $43,200 |\n| Labor | $117,600 | $112,000 | $108,000 |\n| Total | $164,100 | $157,000 | $151,200 |\n\nThe step from the first column to the second is the price or rate variance ($1,500 U and $5,600 U), and from the second to the third the quantity or efficiency variance ($1,800 U and $4,000 U), $12,900 U in all. See [The Standard Cost Card: Panda Industries](/bar/business-analysis-historical/variance-analysis#the-standard-cost-card-panda-industries).",
       "followups": [
         "Why are actual inputs priced at standard in the middle column?",
         "What would change if Cub had made 4,000 units?",
         "How does Work in Process use the standard cost allowed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00133.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00133.mcq-explain-choices": 1,
-    "MCQ-BAR-00133.mcq-concept": 2,
+    "MCQ-BAR-00133.mcq-concept": 3,
     "MCQ-BAR-00133.mcq-steps": 1
   }
 }

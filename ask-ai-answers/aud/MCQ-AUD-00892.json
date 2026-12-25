@@ -3,33 +3,33 @@
   "hash": "837b78e28bb4",
   "answers": [
     {
-      "id": "MCQ-AUD-00892.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00892.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the three matters that relate to material accounts. Under AS 3101, each matter communicated or required to be communicated to the audit committee that relates to material accounts is a CAM candidate, and needs a documented determination.\n\n**Only the matter reported as a CAM.** The auditor must also document why the other candidates are not CAMs.\n\n**Only the two material matters not reported as CAMs.** The matter reported as a CAM also needs its determination and basis documented.\n\n**The three matters that relate to material accounts.** This is the answer. The auditor records for each whether it is a CAM and why.\n\n**All five matters communicated to the audit committee.** The two immaterial-account matters cannot be CAMs, so no determination is needed.",
+      "text": "The answer is the three matters that relate to material accounts. Every matter communicated or required to be communicated to the audit committee that relates to accounts or disclosures material to the financial statements is a CAM candidate. For each candidate, AS 3101 requires the auditor to document whether or not it determined the matter to be a CAM and the basis for that determination.\n\n**Only the matter reported as a CAM.** This documents the yes but not the no. The requirement covers every candidate, whatever the outcome, so the file must also show why the two other material matters are not CAMs.\n\n**Only the two material matters not reported as CAMs.** This is the reverse mistake. The matter reported as a CAM needs its determination and basis documented too.\n\n**The three matters that relate to material accounts.** This is the answer. All three pass the first test, a material account or disclosure, so for each the auditor records whether it involved especially challenging, subjective, or complex judgment, and why. One did and is reported as a CAM; two did not.\n\n**All five matters communicated to the audit committee.** This stretches the requirement too far. The two matters that relate to immaterial accounts fail the first test and cannot be CAMs, so there is no determination to document.\n\nCount it: 5 matters communicated, less 2 that relate to immaterial accounts, leaves 3 candidates to document.",
       "followups": [
         "Is a matter only required to be communicated a candidate too?",
         "Which factors show that judgment was especially challenging?",
         "Why can't a matter about an immaterial account be a CAM?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00892.mcq-concept.v2",
+      "id": "MCQ-AUD-00892.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The auditor shows its reasoning for every matter that could have been a CAM, not only those reported. Under AS 3101, for each matter communicated or required to be communicated to the audit committee that relates to material accounts or disclosures, the auditor documents whether it is a CAM and why. The judgment test, especially challenging, subjective, or complex judgment, decides the outcome.\n\nMatters relating only to immaterial accounts cannot be CAMs. So Polar documents three matters, including two not reported. See [CAM Wording and Documentation](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#cam-wording-and-documentation).",
+      "text": "This question tests the CAM documentation rule. The idea: the auditor should be able to show its reasoning for every matter that could have been a CAM, not only for the ones it reported. That keeps the CAM decision honest in both directions.\n\nThe rule under AS 3101: for each matter that (a) was communicated or required to be communicated to the audit committee and (b) relates to accounts or disclosures that are material to the financial statements, the auditor documents whether or not it determined the matter to be a CAM, that is, whether it involved especially challenging, subjective, or complex auditor judgment, and the basis for the determination.\n\nSorting Polar's five matters:\n\n| Matter | Communicated? | Material account? | Documentation required? | CAM? |\n|---|---|---|---|---|\n| The especially subjective matter | Yes | Yes | Yes | Yes |\n| The two other material matters | Yes | Yes | Yes | No |\n| The two immaterial matters | Yes | No | No | No |\n\nMateriality comes first, so it decides which matters need documentation. The judgment test decides the outcome, and the auditor records that outcome, yes or no, with its basis. Matters that relate only to immaterial accounts cannot be CAMs, so they need no such documentation.\n\nThat leaves three matters: the three that relate to material accounts. See [CAM Wording and Documentation](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#cam-wording-and-documentation).",
       "followups": [
         "Why document the matters that are not CAMs?",
         "Does this documentation appear in the audit report?",
         "What must the report say about the one CAM?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00892.mcq-explain-choices": 2,
-    "MCQ-AUD-00892.mcq-concept": 2,
+    "MCQ-AUD-00892.mcq-explain-choices": 3,
+    "MCQ-AUD-00892.mcq-concept": 3,
     "MCQ-AUD-00892.mcq-remember": 1
   }
 }

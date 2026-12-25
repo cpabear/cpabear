@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00835.mcq-concept.v2",
+      "id": "MCQ-BAR-00835.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Net position is restricted when the limit comes from outside (a grantor, creditor, contributor, or another government's laws) or from the constitution or enabling legislation. Enabling legislation creates a revenue and legally requires its use for a purpose.\n\nA limit the governing board places on itself does not count, even by ordinance, because the board can lift it. In the general fund the park money is committed fund balance, but government-wide it is unrestricted.\n\nSee [Components of Net Position](/bar/governmental-financial-statements/government-wide-financial-statements#components-of-net-position).",
+      "text": "This question tests what makes net position restricted. The answer turns on who imposed the limit.\n\nThe idea: net position is restricted when a limit on its use comes from outside the government (a grantor, a creditor, a contributor, or another government's laws) or from the government's own constitution or enabling legislation, a law that creates a revenue and legally requires its use for a stated purpose. A limit the governing board places on its own resources does not count, even when set by ordinance, because the board can lift it.\n\n| Resource | Who imposed the limit | Component |\n|---|---|---|\n| Housing grant, $1,200,000 | Grantor (federal government) | Restricted |\n| Debt service reserve, $900,000 | Creditors (bond indenture) | Restricted |\n| Vehicle fees, $600,000 | Enabling legislation | Restricted |\n| Park money, $400,000 | County board's own ordinance | Unrestricted |\n\nRestricted net position is $1,200,000 + $900,000 + $600,000 = $2,700,000. The resources have no related liabilities, so nothing reduces that total.\n\nThe park money shows where net position and fund balance part ways. In the general fund it is committed fund balance, a category for limits the government sets on itself. Government-wide there is no such category: internal limits leave the money in unrestricted net position. See [Components of Net Position](/bar/governmental-financial-statements/government-wide-financial-statements#components-of-net-position).",
       "followups": [
         "How are liabilities related to restricted assets handled?",
         "What exactly is enabling legislation?",
         "Can unspent bond proceeds be restricted net position?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00835.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00835.mcq-explain-choices": 1,
-    "MCQ-BAR-00835.mcq-concept": 2,
+    "MCQ-BAR-00835.mcq-concept": 3,
     "MCQ-BAR-00835.mcq-steps": 1
   }
 }

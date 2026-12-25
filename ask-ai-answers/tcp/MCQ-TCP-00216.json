@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00216.mcq-concept.v2",
+      "id": "MCQ-TCP-00216.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Insurance premiums are usually personal costs. The exception here is insurance that pays for medical care. Qualified long-term care insurance covers care such as nursing homes and home health, so its premiums count as medical expenses, up to an age-based limit.\n\nEven then, Pat deducts something only if total medical expenses, including the capped premiums, exceed 7.5% of AGI, and only by itemizing.\n\nDisability, term life, and umbrella policies pay for lost earnings, a death, or a lawsuit. None of that is medical care. See [Long-Term Care Insurance](/tcp/personal-financial-planning/#long-term-care-insurance).",
+      "text": "This question tests the tax treatment of insurance premiums, and why only one of these four can be deducted.\n\nIn plain English, the tax law treats insurance premiums as personal costs unless the insurance pays for medical care. Long-term care insurance pays for nursing home, assisted living, and home health care, so qualified premiums count as medical expenses. Disability, life, and umbrella coverage pay for lost earnings, a death, or a lawsuit, none of which is medical care.\n\nThe rules from the chapter:\n\n| Premiums | Deductible? | Where the tax break is instead |\n|---|---|---|\n| Qualified long-term care | Yes, as medical expenses up to an age-based limit, above 7.5% of AGI | Benefits are also generally tax-free |\n| Disability income | No | Benefits are tax-free if the premiums were paid with after-tax dollars |\n| Term life | No | The death benefit is generally income tax-free |\n| Umbrella liability | No | None |\n\nSo the long-term care premiums are the only ones that can count toward an itemized deduction. Even then, Pat's total medical expenses, including the capped premiums, must exceed 7.5% of AGI before any of it is deductible. See [Long-Term Care Insurance](/tcp/personal-financial-planning/#long-term-care-insurance).",
       "followups": [
         "What does long-term care insurance pay for?",
         "How much do disability policies usually replace?",
         "Why do disability benefits depend on who paid the premiums?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00216.mcq-explain-choices": 1,
-    "MCQ-TCP-00216.mcq-concept": 2,
+    "MCQ-TCP-00216.mcq-concept": 3,
     "MCQ-TCP-00216.mcq-remember": 1
   }
 }

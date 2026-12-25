@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00071.mcq-concept.v2",
+      "id": "MCQ-BAR-00071.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a special-order decision, only costs that change if the order is accepted are relevant. With idle capacity, and no effect on regular sales or fixed costs, those are the order's own variable costs.\n\nHere that means materials, labor, and variable overhead. The commission is not paid. The fixed overhead is the classic trap: it is part of full cost only because the fixed total is spread over normal volume.\n\nSo $22 is the floor, and each dollar above it adds $2,000 to operating income.",
+      "text": "This question tests relevant costs in a special-order decision. The test is the same one the chapter applies to every decision: a cost is relevant only if it differs between the alternatives, here accepting and rejecting the order.\n\n| Cost per table | Changes if Grizzly accepts? | Relevant? |\n|---|---|---|\n| Direct materials, $10 | Yes | Yes |\n| Direct labor, $8 | Yes | Yes |\n| Variable overhead, $4 | Yes | Yes |\n| Fixed overhead, $10 | No: total fixed costs unchanged | No |\n| Sales commission, $3 | No: none paid on this order | No |\n\nTwo facts in the stem keep the list this short. Grizzly has idle capacity, and the order would not affect its regular sales or fixed costs, so the order brings no new fixed costs and costs Grizzly no lost sales.\n\nThe $10 of fixed overhead is the classic trap. It is part of the full cost per table only because the cost system spreads the fixed total over normal volume. Making 2,000 more tables does not raise that total, so it costs Grizzly nothing. The lowest acceptable price is the incremental cost, $22, and each dollar of price above that adds $2,000 to operating income.",
       "followups": [
         "How is this like a make-or-buy decision?",
         "What if the order needed a $6,000 special mold?",
         "Why would a full-cost price mislead Grizzly here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00071.mcq-steps.v2",
+      "id": "MCQ-BAR-00071.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Drop the commission.** None would be paid on this order.\n2. **Drop fixed overhead.** Total fixed costs do not change, so the order adds no fixed overhead.\n3. **Add the variable manufacturing costs.** Materials, labor, and variable overhead: $10 + $8 + $4 = **$22 a table**.",
+      "text": "1. **List the cost per table.** Direct materials $10, direct labor $8, variable overhead $4, fixed overhead $10, commission $3.\n2. **Drop the commission.** None would be paid on this order.\n3. **Drop the fixed overhead.** Total fixed costs would not change, and the idle capacity means the order needs no more of them.\n4. **Add what remains.** $10 + $8 + $4 = $22 a table.\n5. **Set the floor.** At $22 the order adds 2,000 × ($22 - $22) = $0 to operating income; any price above $22 increases it.\n\nThe answer is $22.\n\nOn the exam, \"idle capacity\" and \"would not affect regular sales or fixed costs\" tell you the floor is the variable cost of the order itself. Check each variable cost, too: a selling cost such as a commission counts only if this order would actually incur it.",
       "followups": [
         "What profit would a $28 price earn on the order?",
         "What if Grizzly had to pay the commission?",
         "What would the order add at the $35 full cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00071.mcq-explain-choices": 1,
-    "MCQ-BAR-00071.mcq-concept": 2,
-    "MCQ-BAR-00071.mcq-steps": 2
+    "MCQ-BAR-00071.mcq-concept": 3,
+    "MCQ-BAR-00071.mcq-steps": 3
   }
 }

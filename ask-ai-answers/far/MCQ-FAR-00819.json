@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00819.mcq-concept.v2",
+      "id": "MCQ-FAR-00819.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A smaller reporting company files a lighter 10-K, not one with its core missing.\n\n| 10-K item | Smaller reporting company |\n|---|---|\n| Item 7, MD&A | Required, though it may be scaled down |\n| Item 7A, market risk | May be omitted |\n| Item 8, audited financial statements | Required, with two years of each statement (other companies present three years of all but the balance sheet) |\n| Management's report on internal control | Required in every 10-K after the first |\n| Auditor's attestation on internal control | Not required of a non-accelerated filer |\n\nSmaller reporting company status decides the scaled disclosures. Filer category, here non-accelerated, decides the filing deadline and whether the auditor attests to internal control.\n\nSo the only item on the list that Cub may omit is Item 7A. See [Form 10-K (Annual Report)](/far/specialized-reporting/public-company-reporting#form-10-k-annual-report).",
+      "text": "This question tests what \"scaled disclosure\" means for a smaller reporting company. The idea is that a small company gets a lighter version of the 10-K, not a 10-K with its core missing. Almost every item is still there, sometimes in a shorter form, and only a few may be dropped.\n\nFor the items FAR focuses on, here is how a smaller reporting company like Cub is treated:\n\n| 10-K item | Smaller reporting company |\n|---|---|\n| Item 7, MD&A | Required, though it may be scaled down |\n| Item 7A, market risk | May be omitted |\n| Item 8, audited financial statements | Required, with two years of each statement (other companies present three years of all but the balance sheet) |\n| Management's report on internal control | Required in every 10-K after the first |\n| Auditor's attestation on internal control | Not required of a non-accelerated filer |\n\nTwo separate labels are at work. Smaller reporting company status decides the scaled disclosures, such as dropping Item 7A. Filer category (here, non-accelerated) decides the filing deadline and whether the auditor attests to internal control.\n\nSo Cub keeps MD&A, its audited statements (including the statement of cash flows), and management's report on internal control. The one item it may omit is the market risk disclosure in Item 7A. See [Form 10-K (Annual Report)](/far/specialized-reporting/public-company-reporting#form-10-k-annual-report).",
       "followups": [
         "What does MD&A cover in Item 7?",
         "Is a newly public company's first 10-K different?",
         "Why do larger filers get shorter 10-K deadlines?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00819.mcq-explain-choices": 1,
-    "MCQ-FAR-00819.mcq-concept": 2,
+    "MCQ-FAR-00819.mcq-concept": 3,
     "MCQ-FAR-00819.mcq-remember": 1
   }
 }

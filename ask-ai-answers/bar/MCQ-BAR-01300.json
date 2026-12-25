@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01300.mcq-concept.v2",
+      "id": "MCQ-BAR-01300.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Both methods inventory direct materials, direct labor, and variable overhead, and both expense all selling and administrative costs. They differ only in fixed manufacturing overhead:\n\n- **Absorption costing** treats it as a product cost, spread over the units produced. GAAP requires this for external reports.\n- **Variable costing** expenses it as incurred. It is used internally.\n\nSo the difference between the two ending inventories is the fixed overhead sitting in the unsold units.\n\nSee [Absorption Costing and Variable Costing](/bar/business-analysis-historical/activity-based-and-variable-costing#absorption-costing-and-variable-costing).",
+      "text": "The question tests the one difference between absorption costing and variable costing: the treatment of fixed manufacturing overhead.\n\nThe idea: both methods put direct materials, direct labor, and variable manufacturing overhead into inventory, and both expense all selling and administrative costs. Absorption costing also treats fixed manufacturing overhead as a product cost, spread over the units produced, so part of it sits in ending inventory until the goods are sold. Variable costing treats fixed overhead as a period cost and expenses all of it in the year incurred.\n\nThe rule: variable product cost = direct materials + direct labor + variable overhead. Absorption product cost = variable product cost + fixed overhead per unit. GAAP requires absorption costing for external reports; variable costing is for internal use.\n\nApplied to Sun Bear: the variable product cost is $10 + $6 + $4 = $20. Fixed overhead is $160,000 ÷ 20,000 = $8 a unit, so the absorption cost is $28. The 3,000 units left at year-end are carried at $60,000 under variable costing and $84,000 under absorption costing. The $24,000 difference is fixed overhead that absorption costing defers to Year 2. The $2 variable selling cost and the $100,000 of fixed selling and administrative cost stay out of inventory under both.\n\nThe chapter's section [Absorption Costing and Variable Costing](/bar/business-analysis-historical/activity-based-and-variable-costing#absorption-costing-and-variable-costing) compares the two methods.",
       "followups": [
         "What happens to the deferred $24,000 when the units sell?",
         "Is variable overhead ever a period cost?",
         "Which method do managers use for CVP analysis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01300.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01300.mcq-explain-choices": 1,
-    "MCQ-BAR-01300.mcq-concept": 2,
+    "MCQ-BAR-01300.mcq-concept": 3,
     "MCQ-BAR-01300.mcq-steps": 1
   }
 }

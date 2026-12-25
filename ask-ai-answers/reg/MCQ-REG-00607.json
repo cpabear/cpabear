@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00607.mcq-concept.v2",
+      "id": "MCQ-REG-00607.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Form SSA-1099 reports benefits before anything is taken out. Box 3 is total benefits, including Medicare premiums and tax withheld. Box 4 is repayments. Box 5, the net benefits, is box 3 less box 4, and it goes into the taxable benefits computation.\n\nSo a draft that uses bank deposits understates benefits, and also misses two items: the Medicare premiums, deductible as medical expenses if she itemizes, and the withholding, a tax payment.\n\nEdna repaid nothing, so her box 5 is the deposits plus everything withheld. See [Medicare Premiums and Tax Withheld From Benefits](/reg/taxation-of-individuals/how-to-review-form-1040#medicare-premiums-and-tax-withheld-from-benefits).",
+      "text": "This question tests the difference between Social Security benefits and what reaches the retiree's bank. Form SSA-1099 reports benefits before anything is withheld from them:\n\n| Box | What it shows |\n|---|---|\n| Box 3 | Total benefits paid, including Medicare premiums deducted and any federal income tax withheld |\n| Box 4 | Benefits the retiree repaid |\n| Box 5 | Net benefits, the amount that enters the taxable benefits computation |\n| Box 6 | Federal income tax withheld at the retiree's request |\n\nA draft built from bank deposits goes wrong in three places at once:\n\n1. It understates the benefits, and with them provisional income and the taxable part.\n2. It leaves out the Medicare premiums, which are medical insurance premiums. A retiree who itemizes adds them to medical expenses on Schedule A, subject to the 7.5%-of-AGI floor.\n3. It leaves out the tax withheld, which is a payment credited against the year's tax, just like withholding from wages.\n\nFor Edna, box 3 is $21,000 + $4,200 + $1,800 = $27,000. She repaid nothing, so box 5 is also $27,000, and that is the amount that goes into provisional income along with her $30,000 of pension income. See [Medicare Premiums and Tax Withheld From Benefits](/reg/taxation-of-individuals/how-to-review-form-1040#medicare-premiums-and-tax-withheld-from-benefits).",
       "followups": [
         "What would Edna's provisional income be?",
         "Do the premiums help Edna if she takes the standard deduction?",
         "What does box 4 of Form SSA-1099 show?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00607.mcq-steps.v2",
+      "id": "MCQ-REG-00607.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with the deposits.** $21,000 reached Edna's account.\n2. **Add back Medicare premiums.** $21,000 + $4,200 = $25,200.\n3. **Add back tax withheld.** $25,200 + $1,800 = $27,000. This is box 3.\n4. **Subtract repayments.** None, so net benefits (box 5) are **$27,000**.\n\nAlso claim the $4,200 as a medical expense if she itemizes, and the $1,800 as a payment.",
+      "text": "1. **Start with the bank deposits.** $21,000 reached Edna's account.\n2. **Add back the Medicare premiums.** Social Security deducted $4,200 from her payments: $21,000 + $4,200 = $25,200.\n3. **Add back the tax withheld.** Box 6 shows $1,800 of voluntary withholding: $25,200 + $1,800 = $27,000. That is box 3, the total paid.\n4. **Subtract repayments.** Edna repaid nothing, so box 4 is zero and box 5, the net benefits, is $27,000.\n5. **Use box 5 in the computation.** The $27,000 enters provisional income along with her $30,000 of pension income.\n\nTwo more corrections come from the same form: the $4,200 is a medical expense if Edna itemizes, and the $1,800 goes on the return as a payment.\n\nOn the exam, when a question gives the deposits and the amounts Social Security kept, rebuild box 3 by adding back every amount withheld, not just one of them.",
       "followups": [
         "How much of Edna's $27,000 is taxable?",
         "What if Edna had repaid $2,000 of benefits?",
         "Is the $1,800 withheld refundable if she owes less tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00607.mcq-explain-choices": 1,
-    "MCQ-REG-00607.mcq-concept": 2,
-    "MCQ-REG-00607.mcq-steps": 2
+    "MCQ-REG-00607.mcq-concept": 3,
+    "MCQ-REG-00607.mcq-steps": 3
   }
 }

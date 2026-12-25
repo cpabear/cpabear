@@ -3,33 +3,33 @@
   "hash": "8b4ce05935d9",
   "answers": [
     {
-      "id": "MCQ-BAR-00568.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00568.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a higher risk-free interest rate. The holder pays the exercise price later, and a higher rate makes that later payment worth less today.\n\n**A higher risk-free interest rate.** This is the answer: it shrinks the present value of the exercise price.\n\n**A higher exercise price.** The holder pays more, so there is less gain. Value falls.\n\n**A higher expected dividend yield.** Dividends lower the share price, and option holders do not receive them. Value falls.\n\n**A shorter expected term.** The price has less time to rise. Value falls.",
+      "text": "The answer is a higher risk-free interest rate. The option holder pays the exercise price later, not now, and a higher interest rate lowers the present value of that later payment. Paying less in today's terms makes the option worth more.\n\n**A higher risk-free interest rate.** This is the answer. In an option pricing model, a higher risk-free rate increases an option's value, because it shrinks the present value of the exercise price the holder will pay at exercise.\n\n**A higher exercise price.** The holder pays the exercise price to buy the share, so a higher exercise price leaves less gain for every possible share price. It lowers the option's value.\n\n**A higher expected dividend yield.** Dividends go to shareholders, not option holders, and paying them lowers the share price. Higher expected dividends therefore lower the option's value.\n\n**A shorter expected term.** Less time until exercise gives the share price less room to rise above the exercise price. Because the holder keeps the upside but not the downside, a narrower range of outcomes lowers the option's value.\n\nOf the six Black-Scholes-Merton inputs, an increase in the share price, expected term, expected volatility, or risk-free rate raises an option's value, and an increase in the exercise price or expected dividends lowers it. Only one of the listed changes is an increase in a value-raising input.",
       "followups": [
         "Why does higher volatility increase an option's value?",
         "Which model handles early exercise better?",
         "How would a nonpublic entity estimate volatility?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00568.mcq-concept.v2",
+      "id": "MCQ-BAR-00568.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An option is a right to buy a share later at a fixed price. The holder gains if the price rises and can walk away if it falls. So a wider range of prices adds value, and so does paying less in today's terms.\n\n| Increase in this input | Option value |\n|---|---|\n| Current share price | Increases |\n| Exercise price | Decreases |\n| Expected term | Increases |\n| Risk-free interest rate | Increases |\n| Expected volatility | Increases |\n| Expected dividends | Decreases |\n\nOf the four changes listed, only the higher interest rate raises value. See [Valuation Inputs](/bar/technical-accounting-assets-and-revenue/stock-compensation#valuation-inputs).",
+      "text": "This question tests the directional effect of each input to an option pricing model.\n\nThe idea: an option is the right to buy a share later at a fixed price. Its value comes from two things: the chance the share price ends well above the exercise price, and the fact that the holder pays the exercise price only at the end. Inputs that widen the range of share prices add value, because the holder keeps the upside and walks away from the downside. Inputs that lower the expected share price, or raise what the holder pays in today's terms, take value away.\n\n| Input | Effect of an increase | Why |\n|---|---|---|\n| Current share price | Increases | The share is worth more relative to the exercise price |\n| Exercise price | Decreases | The holder pays more |\n| Expected term | Increases | More time for the price to rise |\n| Risk-free interest rate | Increases | The later payment of the exercise price is worth less today |\n| Expected volatility | Increases | A wider range of outcomes, with limited downside |\n| Expected dividends | Decreases | Value goes to shareholders, not option holders |\n\nPolar's four candidates: a higher exercise price, higher dividends, and a shorter term all lower the value. Only a higher risk-free interest rate raises it. See [Valuation Inputs](/bar/technical-accounting-assets-and-revenue/stock-compensation#valuation-inputs).",
       "followups": [
         "Why don't option holders receive dividends?",
         "Does the option's value change after the grant date?",
         "When is a Monte Carlo simulation used instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00568.mcq-explain-choices": 2,
-    "MCQ-BAR-00568.mcq-concept": 2,
+    "MCQ-BAR-00568.mcq-explain-choices": 3,
+    "MCQ-BAR-00568.mcq-concept": 3,
     "MCQ-BAR-00568.mcq-remember": 1
   }
 }

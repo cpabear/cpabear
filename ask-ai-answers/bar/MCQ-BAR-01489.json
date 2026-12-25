@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01489.mcq-concept.v2",
+      "id": "MCQ-BAR-01489.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A change in expected revenue is handled going forward. Earlier amortization is not restated.\n\nEach year's ratio is current revenue ÷ (current plus expected future revenue) under the latest estimate, applied to unamortized cost at the start of the year. The straight-line floor still applies, over the remaining economic life.\n\nA higher estimate shrinks the ratio and a lower one raises it. But a better outlook cannot push amortization below the floor. That is what decides Polar's Year 2.\n\nSee [When the Revenue Estimate Changes](/bar/technical-accounting-assets-and-revenue/internally-developed-software#when-the-revenue-estimate-changes).",
+      "text": "The question tests how ASC 985-20 handles a change in expected revenue. Estimates of future revenue move, and the standard absorbs the change going forward rather than reworking the past.\n\nThe rule: each year's revenue-based ratio is current gross revenue divided by current gross revenue plus anticipated future gross revenue under the latest estimate, applied to the unamortized cost at the start of the year. The straight-line floor still applies, using the remaining estimated economic life. Amortization recorded in earlier years is not restated.\n\nA raised estimate makes the denominator bigger and the ratio smaller, so revenue-based amortization slows down. A lowered estimate does the reverse and speeds it up.\n\nApplying it to Polar: after Year 1 amortization of $320,000, $480,000 remains. At the end of Year 2, Polar raises expected revenue for Years 3 and 4 to $1,200,000. The Year 2 ratio is $240,000 ÷ ($240,000 + $1,200,000) = 1/6, so the revenue-based amount is $80,000. The straight-line amount over the 3 remaining years is $160,000. Amortization is the greater, $160,000, and $320,000 is left for Years 3 and 4. Here the floor does the work: a brighter revenue outlook cannot slow amortization below an even spread over the remaining life.\n\nSee [When the Revenue Estimate Changes](/bar/technical-accounting-assets-and-revenue/internally-developed-software#when-the-revenue-estimate-changes).",
       "followups": [
         "How does a lowered estimate change amortization?",
         "Could the product still need a net realizable value write-down?",
         "When would the revenue-based amount win in Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01489.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01489.mcq-explain-choices": 1,
-    "MCQ-BAR-01489.mcq-concept": 2,
+    "MCQ-BAR-01489.mcq-concept": 3,
     "MCQ-BAR-01489.mcq-steps": 1
   }
 }

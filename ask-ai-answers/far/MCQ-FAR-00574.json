@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00574.mcq-concept.v2",
+      "id": "MCQ-FAR-00574.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Tax is reported in the same place as the item that causes it. This is intraperiod tax allocation.\n\nIncome tax expense is the tax on continuing operations. An unrealized gain on available-for-sale debt securities goes to OCI, not net income. It is taxed only when the securities are sold, so it creates a deferred tax liability. That deferred tax is charged to OCI too, and OCI shows the gain net of tax (or shows the tax separately within OCI).\n\nSo Bear's $105,000 expense covers its $500,000 of income, and OCI carries the gain less $12,600. See [Intraperiod Tax Allocation](/far/special-topics-and-transactions/accounting-for-income-taxes#intraperiod-tax-allocation).",
+      "text": "This question tests intraperiod tax allocation for other comprehensive income: the tax on an item is reported with the item.\n\nIncome tax expense on the income statement is the tax on continuing operations. Items reported elsewhere carry their own tax. An unrealized gain on available-for-sale debt securities goes to OCI, not net income. It is recognized in the books now but taxed only when the securities are sold, so it is a taxable temporary difference that creates a deferred tax liability. Because the gain lives in OCI, the deferred tax on it is charged to OCI as well, and OCI shows the gain net of tax (or with its tax shown separately within OCI).\n\nBear's two pieces:\n\n| Item | Pretax | Tax at 21% | Where it goes |\n|---|--:|--:|---|\n| Income from continuing operations | $500,000 | $105,000 | Income tax expense |\n| Unrealized gain on AFS debt securities | 60,000 | 12,600 | OCI, as a deferred tax liability |\n\nSo income tax expense is $105,000, and OCI is $60,000 - $12,600 = $47,400:\n\n```journal\nDr. Fair value adjustment, AFS securities[a] 60,000\nCr. Deferred tax liability[l] 12,600\nCr. Unrealized holding gain, net of tax (OCI)[oci] 47,400\n```\n\nCharging the $12,600 to income tax expense would put the tax on net income while the gain sits outside it, which distorts the effective rate. See [Intraperiod Tax Allocation](/far/special-topics-and-transactions/accounting-for-income-taxes#intraperiod-tax-allocation).",
       "followups": [
         "Is the deferred tax liability here current or noncurrent?",
         "How is the tax on discontinued operations allocated?",
         "Which other items go straight to equity with their tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00574.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00574.mcq-explain-choices": 1,
-    "MCQ-FAR-00574.mcq-concept": 2,
+    "MCQ-FAR-00574.mcq-concept": 3,
     "MCQ-FAR-00574.mcq-steps": 1
   }
 }

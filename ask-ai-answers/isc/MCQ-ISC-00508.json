@@ -3,33 +3,33 @@
   "hash": "3b0141cb6a74",
   "answers": [
     {
-      "id": "MCQ-ISC-00508.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00508.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is no role-specific content for staff who make payments. The loss came from payment fraud aimed at accounts payable, which one course for everyone does not cover well.\n\n**No role-specific content for staff who make payments.** This is the answer. The clerks were asked to change payment details, not to click a link. Targeted training would teach them to call the supplier back at a number already on file.\n\n**Not all personnel complete the required training.** Every employee finished the course this year, so missed training cannot explain the loss.\n\n**Phishing simulation results are not tracked over time.** Grizzly tracks them: the click rate fell from 18% to 4%.\n\n**Repeat clickers in simulations get no follow-up.** Nothing suggests the clerks failed simulations, and the fraud used no link.",
+      "text": "The answer is no role-specific content for staff who make payments. Grizzly's general program is working for staff overall, but the loss came from payment fraud aimed at accounts payable, a risk the same course for everyone does not address.\n\n**No role-specific content for staff who make payments.** This is the answer. Every employee takes the same annual course, which is one-size-fits-all content. Finance staff who can change vendor bank details or send payments face business email compromise and fake invoice schemes that a general course covers only briefly. The clerks were not tricked into clicking a link; they were asked to change payment details, and the defense against that is role-specific training, such as calling the vendor back at a number already on file before changing bank details.\n\n**Not all personnel complete the required training.** Every employee finished the course this year, so incomplete training does not explain the loss.\n\n**Phishing simulation results are not tracked over time.** Grizzly can report its click rate for each quarter, and it fell from 18% to 4%. Results are tracked, and the trend is improving.\n\n**Repeat clickers in simulations get no follow-up.** Nothing suggests the clerks clicked on simulations, and the fraud did not rely on a link or attachment at all.\n\nThe falling click rate is worth reading carefully. It is real evidence that the general course works against ordinary phishing, which is why the problem must lie in a risk that course does not reach.",
       "followups": [
         "What should role-specific training for accounts payable cover?",
         "Would an annual refresher alone have prevented this loss?",
         "Which other roles might need role-specific content?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00508.mcq-concept.v2",
+      "id": "MCQ-ISC-00508.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A program's overall numbers describe the average employee. They can look healthy while some roles stay exposed. Staff who change vendor bank details or send payments face business email compromise and fake invoices, which a general course covers only briefly.\n\nThat is **one-size-fits-all content**. Grizzly's click rate fell and everyone finished, yet payment staff were fooled by a payment scheme that needed no click. Role-specific training would include calling the vendor back at a number already on file. See [Common Deficiencies](/isc/security/security-testing#common-deficiencies).",
+      "text": "This question tests one of the common deficiencies in a security awareness program: one-size-fits-all content.\n\nThe idea: overall metrics describe the average employee. A program can look healthy on those metrics and still leave particular roles exposed, because the attacks aimed at those roles look different from ordinary phishing. Finance staff who can change vendor bank details or send payments are the classic case. They face business email compromise and fake invoice schemes, and a general course covers those only briefly.\n\nThe chapter's common deficiencies, tested against Grizzly's facts:\n\n| Deficiency | Grizzly's facts | Fits? |\n|---|---|---|\n| Not all personnel complete training | Every employee finished | No |\n| Content is not updated | Nothing suggests stale content; the click rate fell | No |\n| One-size-fits-all content | Everyone takes the same course; payment staff were fooled by a payment scheme | Yes |\n| No follow-up on repeated simulation failures | Nothing suggests the clerks clicked on simulations | No |\n| No tracking of completion or results | Quarterly click rates are known | No |\n\nThe fraud did not need a click. The emails, which appeared to come from a long-time supplier, asked the clerks to pay to new bank details. Effective programs add role-specific training for higher-risk roles, including the step of calling the vendor back at a number already on file before changing payment details.\n\nSo the facts point to no role-specific content for staff who make payments. See [Common Deficiencies](/isc/security/security-testing#common-deficiencies).",
       "followups": [
         "Why do overall click rates hide role-specific risks?",
         "What should the CPA recommend Grizzly add to its program?",
         "How would a CPA test for role-specific content?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00508.mcq-explain-choices": 2,
-    "MCQ-ISC-00508.mcq-concept": 2,
+    "MCQ-ISC-00508.mcq-explain-choices": 3,
+    "MCQ-ISC-00508.mcq-concept": 3,
     "MCQ-ISC-00508.mcq-remember": 1
   }
 }

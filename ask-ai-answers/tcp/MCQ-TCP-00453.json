@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00453.mcq-concept.v3",
+      "id": "MCQ-TCP-00453.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "When a trust distributes property instead of cash, the §643(e)(3) election decides the result.\n\n| Item | Default rule | §643(e)(3) election |\n|---|---|---|\n| Trust's gain or loss | None | Recognized, as if sold at fair market value |\n| Amount distributed | Lesser of basis or fair market value | Fair market value |\n| Beneficiary's basis | Trust's basis | Fair market value |\n\nBy default the trust recognizes no gain, so the distribution counts at the lower figure, and the beneficiary takes over the trust's basis. The election covers every in-kind distribution that year.\n\nNo election was made. The stock counts at its $18,000 basis, not its $30,000 value. That carries out $18,000 of DNI, all interest, and Pat's basis is $18,000. See [Distributions of Property in Kind](/tcp/entity-tax-compliance/trusts#distributions-of-property-in-kind).",
+      "text": "This question tests distributions of property in kind under §643(e). A trustee can distribute stock instead of cash, and the rules decide three things: whether the trust recognizes gain, how much the distribution counts for, and the beneficiary's basis.\n\n| Item | Default rule | §643(e)(3) election |\n|---|---|---|\n| Trust's gain or loss | None | Recognized, as if sold at fair market value |\n| Amount distributed | Lesser of basis or fair market value | Fair market value |\n| Beneficiary's basis | Trust's basis | Fair market value |\n\nThe default rule keeps the pieces consistent. Because the trust recognizes no gain, the distribution counts only at basis, and the beneficiary carries over the basis along with the built-in gain. The election moves the gain to the trust now, in exchange for a larger distribution and a fair market value basis for the beneficiary. It is made on the trust's return and covers every in-kind distribution that year.\n\nFor the Cub Family Trust, the stock's basis is $18,000 and its value $30,000. Without the election, the distribution counts at $18,000, which carries out $18,000 of DNI, all taxable interest, and Pat takes an $18,000 basis. The $12,000 of appreciation waits until she sells.\n\nPat reports $18,000 of interest, and her basis is $18,000. See [Distributions of Property in Kind](/tcp/entity-tax-compliance/trusts#distributions-of-property-in-kind).",
       "followups": [
         "Does a gift of specific property carry out DNI?",
         "What if Pat had received $18,000 of cash instead?",
         "How much does the trust deduct for the stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00453.mcq-steps.v3",
+      "id": "MCQ-TCP-00453.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Check for the election.** The trustee did not make the §643(e)(3) election, so the trust recognizes no gain.\n2. **Find the amount distributed.** It is the lesser of the $18,000 basis or the $30,000 fair market value: $18,000.\n3. **Compare with DNI.** $18,000 is less than $60,000, so all of it carries out DNI.\n4. **Find the character.** DNI is all taxable interest, so Pat reports **$18,000** of interest.\n5. **Find Pat's basis.** Pat takes the trust's basis: **$18,000**.",
+      "text": "1. **Check for the election.** The trustee did not make the §643(e)(3) election, so the default rule applies: the trust recognizes no gain.\n2. **Find the amount distributed.** The lesser of basis or fair market value: $18,000 against $30,000, so $18,000.\n3. **Compare with DNI.** $18,000 is less than the $60,000 of DNI, so the whole amount carries out DNI.\n4. **Determine the character.** DNI is all taxable interest, so Pat reports $18,000 of interest. The trust deducts $18,000.\n5. **Find Pat's basis.** Without the election she takes the trust's basis: $18,000.\n6. **Answer in the order asked.** Interest, then basis: $18,000; $18,000.\n\nFor appreciated property, the amount distributed and the beneficiary's basis are the same number under either rule: basis without the election, fair market value with it. A choice that splits them mixes the two rules.",
       "followups": [
         "How would the election change Pat's interest and basis?",
         "What if DNI were only $10,000?",
         "What if the stock were worth $15,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00453.mcq-explain-choices": 2,
-    "MCQ-TCP-00453.mcq-concept": 3,
-    "MCQ-TCP-00453.mcq-steps": 3
+    "MCQ-TCP-00453.mcq-concept": 4,
+    "MCQ-TCP-00453.mcq-steps": 4
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00328.mcq-concept.v2",
+      "id": "MCQ-REG-00328.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Listed property**, such as vehicles, is easy to use personally, so the fast write-offs need mainly business use.\n\n- **Only the business portion is depreciated,** whatever the business use.\n- **Business use of 50% or less** requires ADS straight-line depreciation, and Section 179 and bonus depreciation are not allowed.\n- **Business use of more than 50%** allows regular MACRS, bonus depreciation, and Section 179.\n\n| Business use | Method | Bonus and Section 179 |\n|---|---|---|\n| More than 50% | Regular MACRS | Allowed |\n| 50% or less | ADS straight-line | Not allowed |\n\nAn SUV over 6,000 pounds is not a passenger automobile, so the annual dollar caps do not apply. It is still listed property. Marcus's 40% use forces ADS straight-line on the business portion.\n\nSee [Listed Property and Vehicles](/reg/property-transactions/cost-recovery-depreciation-and-amortization#listed-property-and-vehicles).",
+      "text": "This question tests the rules for listed property, property that lends itself to personal use, mainly passenger automobiles and other vehicles. Because such property is easy to use personally, the tax law gives the generous write-offs only when business use is the main use.\n\nThe rules:\n\n- **Only the business portion is depreciated,** whatever the business use.\n- **Business use of 50% or less** requires ADS straight-line depreciation, and Section 179 and bonus depreciation are not allowed.\n- **Business use of more than 50%** allows regular MACRS, bonus depreciation, and Section 179.\n\n| Business use | Method | Bonus and Section 179 |\n|---|---|---|\n| More than 50% | Regular MACRS | Allowed |\n| 50% or less | ADS straight-line | Not allowed |\n\nAn SUV with a gross vehicle weight rating over 6,000 pounds is not a passenger automobile, so the annual dollar caps do not apply to it. But it is still listed property, because it is used for transportation.\n\nMarcus uses his SUV 40% for business. The business portion is $60,000 × 40% = $24,000, and ADS straight-line over 5 years, with half a year in 2026, gives the 10% first-year rate: $24,000 × 10% = $2,400. See [Listed Property and Vehicles](/reg/property-transactions/cost-recovery-depreciation-and-amortization#listed-property-and-vehicles).",
       "followups": [
         "What are the luxury auto limits?",
         "Why is a heavy SUV not a passenger automobile?",
         "What is the ADS recovery period for automobiles?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00328.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00328.mcq-explain-choices": 1,
-    "MCQ-REG-00328.mcq-concept": 2,
+    "MCQ-REG-00328.mcq-concept": 3,
     "MCQ-REG-00328.mcq-steps": 1
   }
 }

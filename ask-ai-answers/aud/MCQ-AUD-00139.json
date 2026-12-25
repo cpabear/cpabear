@@ -3,33 +3,33 @@
   "hash": "373b010c881f",
   "answers": [
     {
-      "id": "MCQ-AUD-00139.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00139.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a material weakness, because the risk is more than remote. A material weakness creates a reasonable possibility of material misstatement, meaning more than remote.\n\n**Not a deficiency, because the reconciliations are prepared.** Preparing them is only part of the control. With no review, the control's design is deficient.\n\n**A deficiency that merits only management's attention.** This is the lowest level. A material misstatement is reasonably possible here.\n\n**A significant deficiency, because a misstatement is not probable.** Probable is not required. More than remote is enough.\n\n**A material weakness, because the risk is more than remote.** This is the answer. No compensating control reduces it, and it is communicated in writing.",
+      "text": "The answer is a material weakness, because the risk is more than remote. A material weakness is a deficiency that creates a reasonable possibility that a material misstatement will not be prevented, or detected and corrected, on a timely basis, and \"reasonable possibility\" means more than remote. The auditor's judgment, more than remote but not probable, meets that test.\n\n**Not a deficiency, because the reconciliations are prepared.** Preparing the reconciliations is only part of the control. With no review, and the same clerk handling cash and preparing the reconciliations, the control's design does not allow misstatements to be prevented, or detected and corrected, on a timely basis. That is a deficiency at the least.\n\n**A deficiency that merits only management's attention.** This treats the problem as minor. A deficiency that merits only management's attention is the least severe level, and the auditor has already judged that a material misstatement of cash is reasonably possible. That judgment puts it at the most severe level.\n\n**A significant deficiency, because a misstatement is not probable.** This reads \"reasonable possibility\" as \"probable.\" The definition does not require a material misstatement to be probable; more than remote is enough. A significant deficiency is one that falls short of a material weakness yet merits the attention of those charged with governance, and this one does not fall short.\n\n**A material weakness, because the risk is more than remote.** This is the answer. The chance of a material misstatement of cash is more than remote, and no compensating control reduces it. Ursa's auditor communicates the material weakness in writing to those charged with governance and to management.\n\nThe stem's phrase \"although it is not probable\" is the bait. It sounds like a reason to step down a level, but it does not change the classification.",
       "followups": [
         "How would a compensating control change the classification?",
         "What factors affect the likelihood of a misstatement?",
         "What does a significant deficiency require instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00139.mcq-concept.v2",
+      "id": "MCQ-AUD-00139.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **material weakness** is a deficiency, or combination, with a **reasonable possibility** that a material misstatement will not be prevented, or detected and corrected, on time. \"Reasonable possibility\" means **more than remote**.\n\n| Likelihood of a material misstatement | Reasonably possible? |\n|---|---|\n| Remote | No |\n| More than remote, not probable | Yes |\n| Probable | Yes |\n\nMagnitude and **compensating controls** are also weighed. A significant deficiency is less severe but still merits governance's attention.\n\nUrsa's unreviewed reconciliations fall in the middle row.\n\nSee [Internal Control Deficiencies](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#internal-control-deficiencies).",
+      "text": "This question tests the likelihood threshold in the definition of a material weakness. In plain English, a material weakness does not require that a big error is likely; it is enough that a big error is a real possibility, not a far-fetched one.\n\nThe rule: a **material weakness** is a deficiency, or combination of deficiencies, such that there is a **reasonable possibility** that a material misstatement of the financial statements will not be prevented, or detected and corrected, on a timely basis. \"Reasonable possibility\" means **more than remote**.\n\nThink of likelihood as a scale:\n\n| Likelihood of a material misstatement | Meets \"reasonable possibility\"? |\n|---|---|\n| Remote | No |\n| More than remote, but not probable | Yes |\n| Probable | Yes |\n\nClassification also weighs magnitude and any **compensating controls** that reduce the risk. A deficiency below that line may still be a significant deficiency, if it is important enough to merit the attention of those charged with governance, or a deficiency that merits only management's attention.\n\nAt Ursa Security, the cash clerk prepares the bank reconciliations and no one reviews them, so the control does not work as designed. The auditor finds no compensating control and judges that the chance of a material misstatement of cash going uncaught is more than remote, though not probable. The middle row of the table applies, so the deficiency is a material weakness. See [Internal Control Deficiencies](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#internal-control-deficiencies).",
       "followups": [
         "How does the auditor judge the magnitude of a deficiency?",
         "Can a material weakness exist without any misstatement found?",
         "What are the indicators of a material weakness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00139.mcq-explain-choices": 2,
-    "MCQ-AUD-00139.mcq-concept": 2,
+    "MCQ-AUD-00139.mcq-explain-choices": 3,
+    "MCQ-AUD-00139.mcq-concept": 3,
     "MCQ-AUD-00139.mcq-remember": 1
   }
 }

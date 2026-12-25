@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00280.mcq-concept.v2",
+      "id": "MCQ-FAR-00280.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Significant influence** (without control) calls for the equity method. Owning 20% to 50% presumes it, but the presumption can be rebutted, and influence can exist below 20%. Signs include:\n\n- board representation\n- participation in policy-making\n- material intercompany transactions\n- interchange of managers\n- technological dependency\n\nGrizzly has two of these, and no larger holder blocks it. Under the equity method, income is recorded as earned, so dividends reduce the investment. See [Equity Method Investments](/far/assets/investments#equity-method-investments).",
+      "text": "This question tests how significant influence is judged, and what changes once the equity method applies.\n\n**Significant influence.** An investor with significant influence over an investee's operating and financial policies, but not control, uses the equity method under ASC 323. Ownership of 20% to 50% of the voting stock creates a rebuttable presumption of significant influence, but the percentage is only a starting point, and significant influence can exist below 20%. The indicators include:\n\n- Representation on the board of directors\n- Participation in policy-making\n- Material transactions between the two companies\n- Interchange of managerial personnel\n- Technological dependency\n\nGrizzly has two of seven board seats and supplies the technology Kodiak's main product depends on, and no other shareholder owns more than 5% to counter it. So Grizzly has significant influence at 15%.\n\n**Dividends.** Under the equity method, Grizzly recognizes its share of Kodiak's income as Kodiak earns it. A dividend is part of that income coming back in cash, so it reduces the investment instead of being income again:\n\n```journal\nDec 31, Year 2\nDr. Investment in Kodiak[a] 60,000\nCr. Equity in earnings of investee[r] 60,000\n```\n\n```journal\nDr. Cash[a] 15,000\nCr. Investment in Kodiak[a] 15,000\n```\n\nThat is why the answer is the equity method, with dividends reducing the investment. See [Equity Method Investments](/far/assets/investments#equity-method-investments).",
       "followups": [
         "Can an investor owning 30% lack significant influence?",
         "Could Grizzly elect the fair value option instead?",
         "How would an excess of cost affect Grizzly's income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00280.mcq-explain-choices": 1,
-    "MCQ-FAR-00280.mcq-concept": 2,
+    "MCQ-FAR-00280.mcq-concept": 3,
     "MCQ-FAR-00280.mcq-remember": 1
   }
 }

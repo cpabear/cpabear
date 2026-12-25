@@ -3,33 +3,33 @@
   "hash": "1121c19fef1e",
   "answers": [
     {
-      "id": "MCQ-ISC-00155.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00155.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is CurrencyCode and RateDate together. Polar wants one rate per currency per business day, so that pair must never repeat.\n\n**CurrencyCode alone.** Each currency has a rate every business day, so this key would refuse the second day's rate for that currency.\n\n**RateDate alone.** Many currencies have a rate on the same day, so this key would allow only one currency's rate per day.\n\n**CurrencyCode, RateDate, and Rate together.** This key is too big. Two different rates for the euro on one day would have different keys, so both would be accepted.\n\n**CurrencyCode and RateDate together.** This is the answer. Neither field is unique alone, but the pair is. It refuses a second rate for the same currency and day.",
+      "text": "The answer is CurrencyCode and RateDate together. Polar's rule is one rate per currency per business day, and that pair is exactly the combination that may not repeat.\n\n**CurrencyCode alone.** Each currency has a rate every business day, so CurrencyCode repeats, once a day for each currency. As the primary key, it would allow only one rate per currency, ever, and the second day's rate for the euro would be refused.\n\n**RateDate alone.** Every currency has a rate on the same day, so RateDate repeats too, once per currency each day. As the key, it would allow only one currency's rate per day.\n\n**CurrencyCode, RateDate, and Rate together.** This key is unique, but it is too big. With Rate in the key, two rows for the euro on the same day with different rates would have different keys, so the database would accept both. The rule is broken and the key stays unique, which is why a key should hold no field it does not need.\n\n**CurrencyCode and RateDate together.** This is the answer. Neither field is unique alone, but each currency appears only once on each day, so the pair identifies each row. It allows many rates for each currency (one a day) and many currencies on each day, and it refuses a second rate for the same currency and day.\n\nWith the right key, a currency conversion cannot pick up the wrong one of two rates for the same day, because the second rate is never saved.",
       "followups": [
         "Why does adding Rate to the key weaken it?",
         "Can a primary key field like RateDate be NULL?",
         "Is this table's key natural or surrogate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00155.mcq-concept.v2",
+      "id": "MCQ-ISC-00155.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The database refuses any row that repeats the primary key, so choosing the key chooses the business rule it enforces. When no single field identifies a row, use a **composite key**, two or more fields together.\n\nThe key must be unique for every row the rule allows. It should also hold no extra field, because each extra field lets forbidden rows through.\n\nPolar's rule is one rate per currency per business day. CurrencyCode or RateDate alone is too narrow. Adding Rate is too broad, since two conflicting rates would both get in. CurrencyCode and RateDate together match the rule exactly.",
+      "text": "This question tests how to choose a composite key, and why it should be minimal.\n\nThe idea: a primary key states what makes a row unique, and the database refuses any row that repeats it. So choosing the key is choosing the business rule the database will enforce. When no single field identifies a row, the key is a **composite key**, two or more fields that identify a record only together.\n\nThe rule has two halves:\n\n1. The key must be unique for every row the business rule allows.\n2. It should hold no field it does not need, because each extra field lets through rows that the rule forbids.\n\nPolar's rule is \"one rate per currency per business day.\" Testing the candidates:\n\n| Key | Allows | Refuses |\n|---|---|---|\n| CurrencyCode | One rate per currency, ever | The second day's rate |\n| RateDate | One rate per day, for one currency | The second currency's rate |\n| CurrencyCode, RateDate, Rate | Two different rates for one currency and day | Only an exact repeat |\n| CurrencyCode, RateDate | One rate per currency per day | A second rate for the same currency and day |\n\nOnly the last matches the rule. The first two are too narrow and refuse legitimate rows; the three-field key is too broad and accepts conflicting rates.\n\nSo the primary key is CurrencyCode and RateDate together. Bear Co.'s InvoiceLines key works the same way: (InvoiceID, ProductID) allows each product once per invoice, which is a business rule too.",
       "followups": [
         "How does InvoiceLines' key compare with this one?",
         "Is \"minimal\" part of the candidate key definition?",
         "What would a surrogate key do to this rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00155.mcq-explain-choices": 2,
-    "MCQ-ISC-00155.mcq-concept": 2,
+    "MCQ-ISC-00155.mcq-explain-choices": 3,
+    "MCQ-ISC-00155.mcq-concept": 3,
     "MCQ-ISC-00155.mcq-remember": 1
   }
 }

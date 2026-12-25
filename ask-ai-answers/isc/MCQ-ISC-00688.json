@@ -3,33 +3,33 @@
   "hash": "ae69a219e3e4",
   "answers": [
     {
-      "id": "MCQ-ISC-00688.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00688.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the statement is a misstatement, since A1.3 is relevant to Panda's system. Panda backs up data and keeps a recovery plan, so testing them is part of its system.\n\n**As a misstatement, since A1.3 is relevant to Panda's system.** This is the answer. Lack of testing means A1.3 is likely not met, not irrelevant. Calling it not relevant would hide a possible deficiency.\n\n**As acceptable, since the statement about Panda's testing is accurate.** An accurate account of a gap does not make a criterion irrelevant.\n\n**As acceptable, since the draft gives the reason that DC8 requires.** The reason must be valid. \"We perform no such testing\" describes a missing control.\n\n**As a misstatement, since A1.3 must be met through CSOCs at a vendor.** No vendor is involved. Panda performs this activity, or should.",
+      "text": "The answer is that the statement is a misstatement, since A1.3 is relevant to Panda's system. Panda backs up data and keeps a recovery plan, so testing them is part of its system. That Panda does no testing makes A1.3 likely not met, not irrelevant.\n\n**As a misstatement, since A1.3 is relevant to Panda's system.** This is the answer. A criterion is not relevant only when the activity or risk it addresses is not part of the system. Panda keeps backups and a recovery plan to meet its availability commitments, and a recovery plan is meant to be tested. The missing testing is a possible design deficiency for the service auditor to evaluate for the opinions on the controls, and calling A1.3 not relevant would hide it.\n\n**As acceptable, since the statement about Panda's testing is accurate.** An accurate description of a gap does not make a criterion irrelevant. Relevance depends on whether the activity is part of the system, not on whether controls exist. Panda is truthfully describing why A1.3 is not met.\n\n**As acceptable, since the draft gives the reason that DC8 requires.** DC8 does ask for a reason, but the reason must be a valid one. \"We perform no such testing\" turns the test around: it describes a missing control, not an activity outside the system.\n\n**As a misstatement, since A1.3 must be met through CSOCs at a vendor.** The conclusion is right, but nothing in the facts involves a vendor. CSOCs apply when a subservice organization performs part of the activity. Here Panda performs it, or should.\n\nIf management refused to treat A1.3 as relevant, an applicable criterion would be omitted, leading to a disclaimer of opinion or withdrawal. Panda's 900 customers do not affect the answer.",
       "followups": [
         "What opinion might the missing testing lead to?",
         "When could an availability criterion truly be not relevant?",
         "Is untested recovery a design or an operating deficiency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00688.mcq-concept.v2",
+      "id": "MCQ-ISC-00688.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Not relevant** means the activity or risk a criterion addresses is not part of the system. **Not met** means it is part of the system but controls are missing or do not work. Having no controls does not make a criterion irrelevant.\n\nA not met criterion is evaluated as a possible deficiency, which may modify the opinions on controls. Calling it not relevant hides that, so the statement is a description misstatement. If management refuses to treat it as relevant, the result is a disclaimer or withdrawal.\n\nPanda keeps backups and a recovery plan, which is meant to be tested.\n\nSee [Not Relevant Versus Not Met](/isc/soc-engagements/the-system-description#not-relevant-versus-not-met).",
+      "text": "This question tests the difference between a criterion that is **not relevant** and one that is **not met**.\n\nThe idea: when a service organization has no controls for a criterion, it is tempting to label the criterion \"not relevant\" and move on. That turns the test around. Relevance asks whether the system does what the criterion is about. Whether controls exist is a different question, about whether the criterion is met.\n\nThe rule:\n\n| | Not relevant | Not met |\n|---|---|---|\n| When | The activity or risk the criterion addresses is not part of the system | The activity is part of the system, but the controls are missing or do not work |\n| Where it shows | A DC8 statement in the description, with the reason | A finding about the controls, evaluated as a possible deficiency |\n| Effect | The criterion is set aside | Possible modified opinions on the controls |\n\nCalling a criterion not relevant when it is really not met hides the deficiency, so the DC8 statement is itself a description misstatement. If management refuses to treat the criterion as relevant, an applicable criterion has been omitted, which leads to a disclaimer of opinion or withdrawal. The chapter's test: if the system keeps backups and a recovery plan, the plan is meant to be tested.\n\nPanda backs up customer data nightly and has a written recovery plan, so recovery plan testing is part of its system, and A1.3 is relevant. Panda's lack of testing means the service auditor evaluates whether A1.3 is met, and most likely it is not. The statement is a misstatement. See [Not Relevant Versus Not Met](/isc/soc-engagements/the-system-description#not-relevant-versus-not-met).",
       "followups": [
         "How did Grizzly's C1.2 example show the same mistake?",
         "Who evaluates whether a missing control is a deficiency?",
         "What valid reasons does DC8 accept for not relevant?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00688.mcq-explain-choices": 2,
-    "MCQ-ISC-00688.mcq-concept": 2,
+    "MCQ-ISC-00688.mcq-explain-choices": 3,
+    "MCQ-ISC-00688.mcq-concept": 3,
     "MCQ-ISC-00688.mcq-remember": 1
   }
 }

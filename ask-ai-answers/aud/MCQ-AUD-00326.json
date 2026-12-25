@@ -3,33 +3,33 @@
   "hash": "5a8b035573ef",
   "answers": [
     {
-      "id": "MCQ-AUD-00326.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00326.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a round-dollar entry by the CFO, who rarely posts entries, after closing. It shows three signs of possible fraud: a round amount, an unusual preparer, and posting after closing.\n\n**Monthly depreciation posted automatically by the fixed asset system.** Recurring system entries are the least likely to involve override.\n\n**A month-end payroll accrual posted by the payroll accountant.** The usual preparer made a routine entry. Month-end alone is not suspicious.\n\n**A reversing entry posted on the first day of the year for a prior-year accrual.** Accruals are normally reversed at the start of a period. It is an expected entry made through the usual process.\n\n**A round-dollar entry by the CFO, who rarely posts entries, after closing.** This is the answer. A senior officer posting after the books close fits the profile of override.",
+      "text": "The answer is a round-dollar entry by the CFO, who rarely posts entries, after closing. It shows three characteristics associated with fraudulent entries at once: a round number, a person who does not normally make entries, and timing after the close.\n\n**Monthly depreciation posted automatically by the fixed asset system.** Recurring, system-generated entries from a subledger follow the normal process. They are the least likely to be used for override.\n\n**A month-end payroll accrual posted by the payroll accountant.** A routine accrual made by the person who normally makes it, through the normal process, has none of the warning signs. Falling at month-end does not by itself make it suspicious.\n\n**A reversing entry posted on the first day of the year for a prior-year accrual.** Reversals of routine accruals are expected at the start of a period and are made through the normal process.\n\n**A round-dollar entry by the CFO, who rarely posts entries, after closing.** This is the answer. The chapter's list of characteristics includes entries made by people who do not normally make them, entries recorded at the end of the period or after closing with little or no explanation, and entries with round numbers or consistent ending digits. A senior officer reaching into the ledger after the books close, in a round amount, is the profile override produces.\n\nThe other characteristics on the list are entries to unusual or seldom-used accounts and entries with no account number. The auditor follows up a flagged entry by tracing it to support and asking the person who made it to explain its purpose.",
       "followups": [
         "Why are round-dollar amounts a warning sign?",
         "Should the auditor also test entries from earlier in the year?",
         "How does unpredictability apply to journal entry selection?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00326.mcq-concept.v2",
+      "id": "MCQ-AUD-00326.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Override usually leaves a trace in the ledger, often outside normal channels. So the auditor tests journal entries, especially at period-end, and looks for:\n\n- entries to unusual or seldom-used accounts;\n- entries made by people who do not normally make them;\n- entries recorded at the end of the period or after closing, with little or no explanation;\n- round numbers or consistent ending digits;\n- entries with no account number.\n\nThe CFO's entry shows three of these. See [1. Test the Appropriateness of Journal Entries and Other Adjustments](/aud/internal-control/limitations-of-controls-and-management-override#1-test-the-appropriateness-of-journal-entries-and-other-adjustments).",
+      "text": "This question tests the first of the three procedures that respond to management override: testing the appropriateness of journal entries and other adjustments.\n\nThe idea: override usually leaves a trace in the ledger, because a false number has to be booked somewhere. Ordinary entries come through ordinary channels: systems, subledgers, and the people whose job it is to post them. Override entries tend to come from outside those channels.\n\nThe rule: the auditor understands the financial reporting process and the controls over entries, asks people involved about inappropriate or unusual activity, selects entries and adjustments made at the end of the period, and considers testing entries made throughout the period. In choosing what to test, it looks for the characteristics associated with fraudulent entries:\n\n- entries to unusual or seldom-used accounts;\n- entries made by people who do not normally make them;\n- entries recorded at the end of the period or after closing, with little or no explanation;\n- round numbers or consistent ending digits;\n- entries with no account number.\n\n| Grizzly's flagged entry | Characteristics |\n|---|---|\n| Automatic monthly depreciation | None: system-generated and recurring |\n| Payroll accrual by the payroll accountant | None: routine, by the usual preparer |\n| First-day reversal of a prior-year accrual | None: expected, through the normal process |\n| Round-dollar entry by the CFO after closing | Three: round amount, unusual preparer, after closing |\n\nSo the CFO's entry has the most characteristics associated with fraudulent entries. See [1. Test the Appropriateness of Journal Entries and Other Adjustments](/aud/internal-control/limitations-of-controls-and-management-override#1-test-the-appropriateness-of-journal-entries-and-other-adjustments).",
       "followups": [
         "Why does the auditor select end-of-period entries?",
         "What happens after an entry is flagged for follow-up?",
         "Why are system-generated entries lower risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00326.mcq-explain-choices": 2,
-    "MCQ-AUD-00326.mcq-concept": 2,
+    "MCQ-AUD-00326.mcq-explain-choices": 3,
+    "MCQ-AUD-00326.mcq-concept": 3,
     "MCQ-AUD-00326.mcq-remember": 1
   }
 }

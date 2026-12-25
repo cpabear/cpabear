@@ -3,16 +3,16 @@
   "hash": "16cd7ec1a1bb",
   "answers": [
     {
-      "id": "MCQ-REG-01098.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01098.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $6,500; ($800). Digital assets are property: ordinary income at fair market value when earned, then capital gain or loss measured from that value.\n\n**$500; $5,200.** This misses the client's payment. It is $6,000 of income, which becomes basis.\n\n**$6,000; ($800).** This leaves out the $500 of mining rewards, which are ordinary income.\n\n**$6,500; ($800).** This is the answer: $6,000 + $500, and $5,200 - $6,000 = ($800), a short-term loss.\n\n**$6,500; $0.** Token-for-token exchanges are taxable. §1031 covers only real property.\n\nHolding bitcoin bought with cash is not taxable, so its $400 rise does not count.",
+      "text": "The answer is $6,500; ($800). Digital assets are property: they are ordinary income at fair market value when received for services or as rewards, and a later disposition produces capital gain or loss measured from that value.\n\n**$500; $5,200.** This leaves the client's payment untaxed until Nia gives up the units and then treats them as having no basis. Units received for services are self-employment income at their $6,000 value when received, and that value becomes their basis.\n\n**$6,000; ($800).** This gets the client's payment and the exchange right but leaves out the $500 of mining rewards. Mining rewards are ordinary income at their fair market value when the taxpayer gains control of them.\n\n**$6,500; ($800).** This is the answer. Ordinary income is $6,000 + $500 = $6,500. Exchanging units with a $6,000 basis for a token worth $5,200 is a $5,200 - $6,000 = ($800) capital loss, short-term because she held the units for about seven months.\n\n**$6,500; $0.** This treats the exchange of one digital asset for another as nontaxable, like a like-kind exchange. Exchanging a digital asset for a different one is a taxable disposition, and §1031 applies only to real property.\n\nThe bitcoin plays no part: buying a digital asset with cash and holding it is not a taxable event, so its $400 increase in value is not reported until Nia sells, exchanges, or spends it.",
       "followups": [
         "What is Nia's basis in the new token?",
         "Would spending the units on a laptop be taxable?",
         "Is the client's payment subject to self-employment tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01098.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01098.mcq-explain-choices": 2,
+    "MCQ-REG-01098.mcq-explain-choices": 3,
     "MCQ-REG-01098.mcq-concept": 1,
     "MCQ-REG-01098.mcq-steps": 1
   }

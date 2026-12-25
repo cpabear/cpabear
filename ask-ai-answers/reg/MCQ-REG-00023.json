@@ -3,33 +3,33 @@
   "hash": "d9c26d377b0d",
   "answers": [
     {
-      "id": "MCQ-REG-00023.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00023.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to provide them promptly, because she has no good-faith belief they are privileged. A practitioner must promptly submit records on a proper and lawful IRS request, and privilege is the only exception.\n\n**Wait for a summons, because Bear has asked her not to provide the journals.** The duty does not depend on the client's wishes, and a lawful request is enough without a summons.\n\n**Provide the journals only after Bear consents in writing within 30 days.** Written consent within 30 days is the rule for a conflict of interest. No consent is needed here.\n\n**Provide them promptly, because she has no good-faith belief they are privileged.** This is the answer. The request is proper, and nothing suggests the sales journals are privileged.\n\n**Tell the agent to ask Bear, because a practitioner may not furnish client records.** The rule is the opposite: she must furnish them.",
+      "text": "The answer is to provide them promptly, because she has no good-faith belief they are privileged. Circular 230 requires a practitioner, on a proper and lawful IRS request, to promptly submit records or information in a matter before the IRS, unless she believes in good faith that they are privileged.\n\n**Wait for a summons, because Bear has asked her not to provide the journals.** The duty to furnish information does not depend on the client's wishes. The agent's request is already proper and lawful, so the CPA has no reason to wait for a summons.\n\n**Provide the journals only after Bear consents in writing within 30 days.** This borrows the cure for a conflict of interest, where each affected client gives informed consent, confirmed in writing within 30 days. Nothing in the furnishing-information duty requires the client's consent.\n\n**Provide them promptly, because she has no good-faith belief they are privileged.** This is the answer. The only exception is a good-faith belief that the records are privileged, and the CPA has no reason to think the sales journals are. So she must provide them promptly.\n\n**Tell the agent to ask Bear, because a practitioner may not furnish client records.** Circular 230 imposes the opposite duty. A practitioner must furnish records the IRS lawfully requests, unless she believes in good faith that they are privileged, and sending the agent back to Bear would be a refusal in all but name.",
       "followups": [
         "What if the CPA believed the journals were privileged?",
         "Must the CPA tell the IRS about errors it finds?",
         "What does \"prompt disposition\" require of a practitioner?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00023.mcq-concept.v2",
+      "id": "MCQ-REG-00023.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When the IRS makes a proper and lawful request for records or information, a practitioner must provide them promptly. The only exception is a good-faith belief that they are privileged. The client's preference is not an exception.\n\nThis duty is easy to confuse with the one that arises when a practitioner finds a client's error:\n\n| Situation | What the practitioner does |\n|---|---|\n| The IRS lawfully requests records | Provide them promptly, unless privileged |\n| The practitioner discovers a client's error, and the IRS has not asked | Advise the client; no duty to tell the IRS |\n\nHere the revenue agent asked, and the CPA has no reason to think the sales journals are privileged. See [Duties of Every Practitioner](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#duties-of-every-practitioner).",
+      "text": "This question tests the duty to furnish information to the IRS, one of the affirmative duties Circular 230 places on every practitioner.\n\nIn plain English, a practitioner representing a client before the IRS may not stonewall. When the IRS properly asks for records, the practitioner hands them over promptly, unless there is a genuine privilege to protect.\n\nThe rule: a practitioner must promptly provide records or information the IRS lawfully requests, unless the practitioner believes in good faith that the information is privileged. It sits beside the other duties every practitioner owes: advising a client of an error or omission, using due diligence, not unreasonably delaying a matter, and being competent.\n\nThis duty is easy to confuse with the duty on discovering a client's error, which runs the other way:\n\n| Situation | What the practitioner does |\n|---|---|\n| The IRS lawfully requests records | Provide them promptly, unless privileged |\n| The practitioner discovers a client's error, and the IRS has not asked | Advise the client; no duty to tell the IRS |\n\nHere the revenue agent made a proper and lawful request during an examination. Bear's preference for a summons is not an exception, and the CPA has no reason to think the sales journals are privileged. She must provide them promptly. See [Duties of Every Practitioner](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#duties-of-every-practitioner).",
       "followups": [
         "Who decides whether to correct a client's error?",
         "Can a practitioner rely on client data without checking it?",
         "Could stalling the agent lead to Circular 230 sanctions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00023.mcq-explain-choices": 2,
-    "MCQ-REG-00023.mcq-concept": 2,
+    "MCQ-REG-00023.mcq-explain-choices": 3,
+    "MCQ-REG-00023.mcq-concept": 3,
     "MCQ-REG-00023.mcq-remember": 1
   }
 }

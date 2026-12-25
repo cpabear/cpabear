@@ -3,16 +3,16 @@
   "hash": "64ea4d5c8dd2",
   "answers": [
     {
-      "id": "MCQ-REG-00930.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00930.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $6,000. Casey claimed $270,000 ÷ $150,000 = 180% of the correct value. That is a substantial misstatement, so the rate is 20% of the $30,000 underpayment.\n\n**$0.** This asks for the claim to be 150% more than the correct value, or $375,000. The test is 150% **of** the correct value.\n\n**$6,000.** This is the answer: 20% × $30,000 = $6,000.\n\n**$12,000.** This is the 40% rate for a gross misstatement, which needs 200% or more (here $300,000).\n\n**$24,000.** This takes 20% of the $120,000 overvaluation. The penalty is figured on the underpaid tax.",
+      "text": "The answer is $6,000. Casey claimed 180% of the land's correct value, which is a substantial valuation misstatement (150% or more) but not a gross one (200% or more), so the penalty is 20% of the $30,000 underpayment.\n\n**$0.** This reads the test as requiring the value claimed to exceed the correct value by 150%, which would take a claim of $375,000 or more. The test is whether the value claimed is 150% or more of the correct value. $270,000 ÷ $150,000 = 180%, so the test is met.\n\n**$6,000.** This is the answer: 20% × $30,000. The misstatement is substantial, and the penalty applies to the underpayment of tax it caused.\n\n**$12,000.** This applies the 40% rate. The rate doubles only for a gross valuation misstatement, where the value claimed is 200% or more of the correct value. Casey would have had to claim $300,000 or more.\n\n**$24,000.** This takes 20% of the $120,000 by which Casey overstated the value. The accuracy-related penalty is a percentage of the underpayment of tax, not of the overstatement of value. The overstatement produced a $30,000 underpayment, and the penalty is 20% of that.\n\n| Value claimed as a share of the correct value | Penalty rate |\n|---|---|\n| Under 150% | No valuation misstatement penalty |\n| 150% to under 200% | 20% |\n| 200% or more | 40% |",
       "followups": [
         "Would the answer change if Casey had claimed $310,000?",
         "What if Casey had reasonable cause and acted in good faith?",
         "What records does a noncash gift over $5,000 need?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00930.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00930.mcq-explain-choices": 2,
+    "MCQ-REG-00930.mcq-explain-choices": 3,
     "MCQ-REG-00930.mcq-concept": 1,
     "MCQ-REG-00930.mcq-steps": 1
   }

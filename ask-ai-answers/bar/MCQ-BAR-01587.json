@@ -3,16 +3,16 @@
   "hash": "e38e3a2c0d4d",
   "answers": [
     {
-      "id": "MCQ-BAR-01587.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01587.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $10,125. Yearly depreciation is HK$90,000. Remeasure it into yen at the equipment's historical rate, then translate the yen at the average rate.\n\n**$10,125.** This is the answer. HK$90,000 × ¥15.0 = ¥1,350,000, and ¥1,350,000 × $0.0075 = $10,125.\n\n**$11,475.** This remeasures at the ¥17.0 average rate. Depreciation follows the equipment's historical rate.\n\n**$11,880.** This translates at the $0.0088 historical rate. In the translation step, expenses take the average rate.\n\n**$12,150.** This remeasures at the ¥18.0 year-end rate. That rate is for monetary items such as cash.",
+      "text": "The answer is $10,125. In the two-step case, the expense is remeasured into yen at the equipment's historical rate, then the yen expense is translated into dollars at the average rate, like every other income statement item under the current rate method.\n\n**$10,125.** This is the answer. Yearly depreciation is HK$900,000 ÷ 10 = HK$90,000. Remeasured at the ¥15.0 historical rate, it is ¥1,350,000. Translated at the $0.0075 Year 2 average rate, it is $10,125.\n\n**$11,475.** This remeasures the depreciation at the ¥17.0 average rate: HK$90,000 × ¥17.0 = ¥1,530,000, and ¥1,530,000 × $0.0075 = $11,475. Under the temporal method, depreciation follows the historical rate of the equipment, not the average rate.\n\n**$11,880.** This keeps the historical rate in the translation step too: ¥1,350,000 × $0.0088 = $11,880. Once the books are in yen, the yen statements are translated under the current rate method, where expenses take the average rate. The historical rate belongs only to the remeasurement step.\n\n**$12,150.** This remeasures the depreciation at the ¥18.0 year-end rate: HK$90,000 × ¥18.0 = ¥1,620,000, and ¥1,620,000 × $0.0075 = $12,150. The year-end rate is for monetary items such as cash, not for equipment or the depreciation that uses it up.\n\n| Step | Method | Rate for depreciation | Result |\n|---|---|---|---:|\n| HK$ to yen | Remeasure (temporal) | ¥15.0 historical | ¥1,350,000 |\n| Yen to U.S. dollars | Translate (current rate) | $0.0075 average | $10,125 |",
       "followups": [
         "What is Panda Pacific's equipment, net, in dollars at year-end?",
         "Where does each step's exchange adjustment go?",
         "How is a remeasurement gain translated into dollars?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01587.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01587.mcq-explain-choices": 2,
+    "MCQ-BAR-01587.mcq-explain-choices": 3,
     "MCQ-BAR-01587.mcq-concept": 1,
     "MCQ-BAR-01587.mcq-steps": 1
   }

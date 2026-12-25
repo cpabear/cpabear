@@ -3,33 +3,33 @@
   "hash": "8f7bbbfd6cde",
   "answers": [
     {
-      "id": "MCQ-TCP-00143.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00143.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the restaurant and the bakery, but not the car wash. Under test 4, activities with over 100 hours each count together. If their total tops 500 hours, the owner materially participates in each.\n\n**None of them, because Corey works 500 hours or less in each.** This applies only the 500-hour test. Test 4 adds hours across businesses.\n\n**Only the restaurant, where Corey works the most hours.** Having the most hours is not a test. The restaurant passes only with the bakery's hours, so the bakery passes too.\n\n**All three, because Corey's hours total more than 500.** The car wash has only 90 hours, so it does not count and stays passive.\n\n**The restaurant and the bakery, but not the car wash.** This is the answer: 300 + 220 = 520 hours, over 500.",
+      "text": "The answer is the restaurant and the bakery, but not the car wash. Under test 4, businesses with more than 100 hours each are significant participation activities, and if their hours total more than 500, the taxpayer materially participates in each.\n\n**None of them, because Corey works 500 hours or less in each.** This applies only the 500-hour test to each business. The significant participation test adds together the hours in businesses where Corey works more than 100 hours.\n\n**Only the restaurant, where Corey works the most hours.** Working 300 hours, fewer than the employees, meets no test by itself, and having the most hours among Corey's businesses is not a test. The restaurant qualifies only by adding the bakery's hours under test 4, and then the bakery qualifies too.\n\n**All three, because Corey's hours total more than 500.** Only businesses with more than 100 hours count toward the significant participation test. The car wash, at 90 hours, is not one, so it neither adds to the total nor shares in the result. It stays passive.\n\n**The restaurant and the bakery, but not the car wash.** This is the answer. The restaurant (300 hours) and the bakery (220 hours) are significant participation activities, and 300 + 220 = 520 hours, which exceeds 500, so Corey materially participates in both.\n\nCorey has not grouped the businesses, so each is tested as its own activity. Test 4 is what links them.",
       "followups": [
         "How would grouping the restaurant and bakery change things?",
         "What if the bakery had only 180 hours?",
         "Could earlier years make the car wash nonpassive?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00143.mcq-concept.v2",
+      "id": "MCQ-TCP-00143.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Someone working a few hundred hours in several businesses may not reach 500 in any one, yet is more than an investor. Test 4 covers that case.\n\nA significant participation activity is a business where the taxpayer works more than 100 hours but does not otherwise materially participate. If those hours together exceed 500, the taxpayer materially participates in each.\n\nHere the restaurant and bakery qualify. The car wash, under 100 hours, gets no help. See [Material Participation Tests](/tcp/passive-activity-and-at-risk-loss-limitations/#material-participation-tests).",
+      "text": "This question tests the significant participation test, test 4, which lets an owner spread time across several businesses and still materially participate.\n\nIn plain English, an owner who works a few hundred hours in each of several businesses may not reach 500 hours in any of them, yet is clearly more than an investor. Test 4 adds those businesses' hours together, but only for businesses where the owner puts in real time.\n\nThe rule: a significant participation activity is a trade or business in which the taxpayer participates more than 100 hours but does not otherwise materially participate. If the taxpayer's hours in all significant participation activities exceed 500, the taxpayer materially participates in each of them.\n\n| Business | Corey's hours | Significant participation activity? | Result |\n|---|---:|---|---|\n| Restaurant | 300 | Yes, more than 100 | Nonpassive |\n| Bakery | 220 | Yes, more than 100 | Nonpassive |\n| Car wash | 90 | No | Passive |\n| Qualifying total | 520 | More than 500 | |\n\nThe car wash's 90 hours neither count toward the 520 nor let it share in the result, and no other test reaches it, since the employees work more. So Corey materially participates in the restaurant and the bakery only. See [Material Participation Tests](/tcp/passive-activity-and-at-risk-loss-limitations/#material-participation-tests).",
       "followups": [
         "Could a limited partner use the significant participation test?",
         "How does test 4 differ from grouping?",
         "What if Corey worked 101 hours in the car wash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00143.mcq-explain-choices": 2,
-    "MCQ-TCP-00143.mcq-concept": 2,
+    "MCQ-TCP-00143.mcq-explain-choices": 3,
+    "MCQ-TCP-00143.mcq-concept": 3,
     "MCQ-TCP-00143.mcq-remember": 1
   }
 }

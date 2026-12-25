@@ -3,33 +3,33 @@
   "hash": "65c319fe7651",
   "answers": [
     {
-      "id": "MCQ-FAR-00429.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00429.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the February 20 waiver that runs to April 1, Year 3. A waiver must come before issuance and last more than a year past year-end.\n\n**A waiver, signed February 20, Year 2, of the lender's right to demand repayment until December 1, Year 2.** The waiver ends only 11 months after year-end, but it must run more than a year.\n\n**A waiver, signed April 10, Year 2, of the lender's right to demand repayment until April 1, Year 3.** This waiver came after the March 15 issue date.\n\n**A 60-day grace period to cure the violation, which Bear does not expect to be able to cure in time.** A grace period helps only if a cure is probable, and Bear expects none.\n\n**A waiver, signed February 20, Year 2, of the lender's right to demand repayment until April 1, Year 3.** This is the answer. It came before issuance and covers 15 months.",
+      "text": "The answer is \"A waiver, signed February 20, Year 2, of the lender's right to demand repayment until April 1, Year 3.\" Debt that is callable at the balance sheet date because of a covenant violation is a current liability unless, before the statements are issued, the lender waives or loses its right to demand repayment for more than one year from the balance sheet date, or a grace period makes a cure probable.\n\n**A waiver, signed February 20, Year 2, of the lender's right to demand repayment until December 1, Year 2.** The timing is right, but the length is not. December 1, Year 2, is only 11 months after December 31, Year 1, not more than one year, so the note is still a current liability.\n\n**A waiver, signed April 10, Year 2, of the lender's right to demand repayment until April 1, Year 3.** This waiver runs long enough, but Bear obtained it after it issued its statements on March 15, Year 2. Only a waiver obtained before the statements are issued can keep the note noncurrent.\n\n**A 60-day grace period to cure the violation, which Bear does not expect to be able to cure in time.** A grace period keeps the debt noncurrent only if it is probable that the borrower will cure the violation within it. Bear does not expect to, so the exception fails.\n\n**A waiver, signed February 20, Year 2, of the lender's right to demand repayment until April 1, Year 3.** This is the answer. Bear obtained it before March 15, Year 2, and it covers 15 months from December 31, Year 1, more than one year.",
       "followups": [
         "What if the statements were issued on February 10, Year 2?",
         "Is the whole $2,000,000 reclassified, or only part?",
         "Can a borrower be in default with every payment made?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00429.mcq-concept.v2",
+      "id": "MCQ-FAR-00429.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A covenant violation that makes debt callable turns the whole debt current. There are two exceptions:\n\n1. **Waiver.** Before the statements are issued (or available to be issued), the lender waives or loses the right to demand repayment for **more than one year from the balance sheet date**.\n2. **Grace period.** The agreement allows time to cure, and a cure is **probable** within it.\n\nA waiver must pass both tests: timing and length. Only the February 20 waiver to April 1, Year 3, does.\n\nSee [Debt Covenants](/far/liabilities/long-term-liabilities-and-bonds#debt-covenants).",
+      "text": "This question tests the classification of long-term debt after a covenant violation. A covenant breach is a technical default, even if every payment has been made on time. If the breach makes the debt callable, the lender can demand repayment now, so the entire debt is reclassified as a current liability.\n\nThere are two exceptions:\n\n1. **Waiver.** Before the financial statements are issued (or available to be issued), the lender waives or loses its right to demand repayment for **more than one year from the balance sheet date**.\n2. **Grace period.** The agreement gives the borrower a grace period to cure the violation, and it is **probable** that the borrower will cure it within that period.\n\nA waiver therefore has two tests: when it is obtained, and how long it lasts.\n\n| Waiver | Obtained before March 15, Year 2? | Runs more than a year past December 31, Year 1? |\n|---|---|---|\n| February 20, Year 2, to December 1, Year 2 | Yes | No (11 months) |\n| April 10, Year 2, to April 1, Year 3 | No | Yes |\n| February 20, Year 2, to April 1, Year 3 | Yes | Yes (15 months) |\n\nThe grace period fails because a cure is not probable. Only the waiver signed February 20, Year 2, and running to April 1, Year 3, passes both tests, so it lets Bear keep the note noncurrent. See [Debt Covenants](/far/liabilities/long-term-liabilities-and-bonds#debt-covenants).",
       "followups": [
         "How do I check a covenant like times interest earned?",
         "What if a cure within the grace period were probable?",
         "Why must the waiver be obtained before issuance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00429.mcq-explain-choices": 2,
-    "MCQ-FAR-00429.mcq-concept": 2,
+    "MCQ-FAR-00429.mcq-explain-choices": 3,
+    "MCQ-FAR-00429.mcq-concept": 3,
     "MCQ-FAR-00429.mcq-remember": 1
   }
 }

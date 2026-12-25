@@ -3,33 +3,33 @@
   "hash": "95aedca4af29",
   "answers": [
     {
-      "id": "MCQ-REG-00163.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00163.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the June 1 repayment of an unsecured loan from Polar's president. A preference is a payment on an old debt while insolvent, within 90 days before filing (1 year for an insider), giving more than Chapter 7 would.\n\n**A March 1 repayment of an unsecured loan from an unrelated bank.** A bank is not an insider, so only 90 days count. March is 9 months before filing.\n\n**A November 1 loan payment to a lender fully secured by equipment.** The lender would be paid in full from its collateral anyway, so it gained nothing extra.\n\n**A November 15 purchase of supplies, paid in cash on delivery.** Cash for goods at once is not payment of an old debt.\n\n**A June 1 repayment of an unsecured loan from Polar's president.** This is the answer. An officer is an insider, and June 1 is 6 months before filing. The president got more than in a liquidation.",
+      "text": "The answer is the June 1 repayment of an unsecured loan from Polar's president. A preference is a transfer to a creditor on an existing debt, made while the debtor was insolvent, within 90 days before filing (1 year for an insider), that gives the creditor more than it would receive in a Chapter 7 liquidation. Only this payment meets every element.\n\n**A March 1 repayment of an unsecured loan from an unrelated bank.** The bank is not an insider, so the look-back period is 90 days. March 1 is 9 months before the December 1 filing, far outside it.\n\n**A November 1 loan payment to a lender fully secured by equipment.** The timing fits, 30 days before filing, but a fully secured creditor would be paid in full from its collateral in a Chapter 7 case. The payment gives it nothing more than it would receive anyway, so it is not a preference.\n\n**A November 15 purchase of supplies, paid in cash on delivery.** This is a contemporaneous exchange. Polar paid for the supplies as they arrived, not on an existing debt, and received value in return, so no creditor was preferred.\n\n**A June 1 repayment of an unsecured loan from Polar's president.** This is the answer. An officer is an insider, so the look-back period is 1 year, and June 1 is 6 months before filing. The loan was an existing unsecured debt, Polar was insolvent, and repaying it in full gave the president more than unsecured creditors will receive in the liquidation. The trustee can recover it.\n\nPolar was insolvent all year, so the insolvency element is met for every choice. Timing, security, and the kind of payment decide the question.",
       "followups": [
         "Who else counts as an insider besides an officer?",
         "What if the bank payment had been made November 10?",
         "How is a fraudulent transfer different from a preference?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00163.mcq-concept.v2",
+      "id": "MCQ-REG-00163.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The trustee can undo a **preference**, a payment that lets one creditor get ahead of the others shortly before bankruptcy. A transfer is one if it is:\n\n1. To a creditor on an **existing debt**\n2. Made while the debtor was **insolvent** (presumed for the last 90 days)\n3. Within **90 days** before filing, or **1 year** for an **insider**, such as a relative, officer, or affiliate\n4. One that gives the creditor **more than a Chapter 7 liquidation would**\n\nSo paying a fully secured lender is not a preference, and neither is a contemporaneous exchange such as cash on delivery. Polar's president is an insider, so the June 1 repayment falls inside the 1-year window. See [Preferences and Fraudulent Transfers](/reg/business-law/debtor-creditor-relationships#preferences-and-fraudulent-transfers).",
+      "text": "This question tests the trustee's power to recover preferences, payments that let one creditor get ahead of the others just before bankruptcy.\n\nIn plain English, an insolvent debtor that pays some creditors in full on the eve of bankruptcy leaves less for everyone else. The trustee can undo those payments and bring the money back into the estate, so all creditors share by the rules.\n\nA transfer is a preference if it is:\n\n1. To a creditor on an **existing debt**\n2. Made while the debtor was **insolvent** (presumed during the 90 days)\n3. Within **90 days** before filing, or **1 year** if the creditor is an **insider** (such as a relative, officer, or affiliate)\n4. One that gives the creditor **more than it would receive in a Chapter 7 liquidation**\n\nTwo kinds of payments inside the window fail the test. A payment to a fully secured creditor fails the fourth element, because the creditor would be paid in full from its collateral anyway. A contemporaneous exchange, such as cash on delivery, fails the first, because it is not a payment on an existing debt.\n\nPolar's president is an officer, so the 1-year window applies, and the June 1 repayment came 6 months before the December 1 filing, on an existing unsecured loan, while Polar was insolvent. It meets all four elements. The March 1 bank payment falls outside the 90 days for a creditor that is not an insider, and the other two are the exceptions. See [Preferences and Fraudulent Transfers](/reg/business-law/debtor-creditor-relationships#preferences-and-fraudulent-transfers).",
       "followups": [
         "What if the president's loan had been fully secured?",
         "Is a gift to a relative a preference?",
         "What does the trustee do with the money recovered?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00163.mcq-explain-choices": 2,
-    "MCQ-REG-00163.mcq-concept": 2,
+    "MCQ-REG-00163.mcq-explain-choices": 3,
+    "MCQ-REG-00163.mcq-concept": 3,
     "MCQ-REG-00163.mcq-remember": 1
   }
 }

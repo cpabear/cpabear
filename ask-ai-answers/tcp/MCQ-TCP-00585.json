@@ -3,28 +3,28 @@
   "hash": "7d7453c127a9",
   "answers": [
     {
-      "id": "MCQ-TCP-00585.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00585.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $50,000. The land's gain raises Jordan's basis, the equipment's loss is not recognized, and the property's FMV then reduces basis.\n\n**$0.** This omits the $60,000 land gain, which raises basis before the distribution.\n\n**$20,000.** This nets the equipment's $30,000 loss. A corporation never recognizes loss on distributed property.\n\n**$50,000.** This is the answer. The land gain is $90,000 - $30,000 = $60,000. The property's FMV is $90,000 + $20,000 = $110,000, and $100,000 + $60,000 - $110,000 = $50,000.\n\n**$80,000.** This subtracts Polar's $80,000 basis in the property. A distribution reduces stock basis by FMV.",
+      "text": "The answer is $50,000. Polar recognizes the $60,000 gain on the land but not the loss on the equipment. The gain raises Jordan's basis to $160,000 before the distribution, and the property's $110,000 FMV then reduces it to $50,000.\n\n**$0.** This leaves out the $60,000 gain on the land. Starting from $100,000 and subtracting the $110,000 distribution would take basis to zero, with $10,000 more distributed than basis. But Polar is treated as selling the land for its $90,000 FMV, so the $60,000 gain passes through and increases Jordan's basis first.\n\n**$20,000.** This nets the equipment's $30,000 loss ($50,000 basis - $20,000 FMV) against the land's gain: $100,000 + $60,000 - $30,000 - $110,000. A corporation recognizes gain on distributed appreciated property but never loss on property worth less than its basis.\n\n**$50,000.** This is the answer. Land: $90,000 - $30,000 = $60,000 of gain, which passes through. Equipment: no loss recognized. Basis is increased for the year's income before it is reduced for distributions: $100,000 + $60,000 - $110,000 = $50,000.\n\n**$80,000.** This reduces basis by Polar's $80,000 basis in the property ($30,000 + $50,000): $100,000 + $60,000 - $80,000. A property distribution reduces stock basis by the property's FMV, here $90,000 + $20,000 = $110,000.\n\nJordan takes FMV bases of $90,000 in the land and $20,000 in the equipment, so the equipment's $30,000 loss is gone for good. Selling the equipment and distributing the cash would have passed that loss through to Jordan.",
       "followups": [
         "How would selling the equipment first change Jordan's basis?",
         "What basis does Jordan take in the land?",
         "Why can't Polar recognize the equipment loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00585.mcq-concept.v2",
+      "id": "MCQ-TCP-00585.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Distributing property is treated as selling it at FMV, but only for gains:\n\n1. Gain on appreciated property is recognized and passes through.\n2. Loss on depreciated property is never recognized.\n3. Basis is increased for income before being reduced for distributions.\n4. The distribution reduces basis by the property's FMV.\n\nJordan takes FMV bases, so the equipment's $30,000 loss disappears. Selling it and distributing cash would have passed that loss through. See [Distributing Property](/tcp/entity-tax-planning/tax-planning-for-s-corporations#distributing-property).",
+      "text": "This question tests how a distribution of property by an S corporation is taxed and how it moves the shareholder's stock basis.\n\nIn plain English, handing property to a shareholder is treated as if the corporation sold it for its FMV and handed over the proceeds. Appreciated property produces gain, which passes through to the shareholders. Property worth less than its basis produces no loss: the rule is one-sided, and the shareholder takes an FMV basis, so the loss simply disappears.\n\nThe rules:\n\n1. Gain on distributed appreciated property is recognized and passes through.\n2. Loss on distributed depreciated property is never recognized.\n3. Stock basis is increased for the year's income before it is reduced for distributions.\n4. The distribution reduces stock basis by the property's FMV.\n\n| Jordan's stock basis | Amount |\n|---|---:|\n| Beginning | $100,000 |\n| Plus: gain on the land passed through | 60,000 |\n| Less: FMV of land and equipment distributed | (110,000) |\n| Ending | $50,000 |\n\nThe planning lesson is in the equipment. Distributing it threw away a $30,000 loss. Selling it to an unrelated buyer and distributing the cash would have passed the loss through to Jordan, reducing both his income and his basis. See [Distributing Property](/tcp/entity-tax-planning/tax-planning-for-s-corporations#distributing-property).",
       "followups": [
         "What if Polar had been a C corporation until recently?",
         "Does the land gain keep its character when passed through?",
         "What if Jordan's starting basis had been $20,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00585.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00585.mcq-explain-choices": 2,
-    "MCQ-TCP-00585.mcq-concept": 2,
+    "MCQ-TCP-00585.mcq-explain-choices": 3,
+    "MCQ-TCP-00585.mcq-concept": 3,
     "MCQ-TCP-00585.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00214.mcq-concept.v2",
+      "id": "MCQ-TCP-00214.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "One dollar of education expense can earn only one tax benefit. Tuition used to figure a credit cannot also make a 529 distribution tax-free. So subtract the expenses behind the credit, not the credit.\n\n| Feature | AOTC | Lifetime learning credit |\n|---|---|---|\n| Maximum credit | $2,500 per student | $2,000 per return |\n| Expenses behind the maximum | $4,000 | $10,000 (20% of up to $10,000) |\n| Eligible students | First 4 years, at least half-time | Any postsecondary course |\n\nThe 529 distribution can cover the student's qualified expenses, including room and board for a student enrolled at least half-time, less tax-free scholarships and less those credit expenses. A graduate student can claim only the lifetime learning credit. See [Coordinating 529 Plans with Education Credits](/tcp/personal-financial-planning/#coordinating-529-plans-with-education-credits).",
+      "text": "This question tests how a 529 plan coordinates with the lifetime learning credit, and why the AOTC does not apply.\n\nIn plain English, the same dollar of education expense can earn only one tax benefit. If Ari uses tuition to figure an education credit, those dollars cannot also justify a tax-free 529 distribution. The amount to set aside is the expenses the credit is based on, not the credit itself. And a graduate student is past the first 4 years of postsecondary education, so the only credit available is the lifetime learning credit.\n\nThe rules from the chapter:\n\n| Feature | AOTC | Lifetime learning credit |\n|---|---|---|\n| Maximum credit | $2,500 per student | $2,000 per return |\n| Expenses behind the maximum | $4,000 | $10,000 (20% of up to $10,000) |\n| Eligible students | First 4 years, at least half-time | Any postsecondary course |\n\nExpenses that support a tax-free 529 distribution are the student's qualified expenses (including room and board for a student enrolled at least half-time), less tax-free scholarships and less expenses used to figure an education credit.\n\n| Ari's daughter, 2026 | Amount |\n|---|---:|\n| Tuition and required fees | $14,000 |\n| Room and board | 8,000 |\n| Qualified expenses | $22,000 |\n| Less scholarships | 0 |\n| Less tuition used for the largest LLC | (10,000) |\n| Largest tax-free 529 distribution | $12,000 |\n\nSee [Coordinating 529 Plans with Education Credits](/tcp/personal-financial-planning/#coordinating-529-plans-with-education-credits).",
       "followups": [
         "Is the lifetime learning credit refundable?",
         "What MAGI range phases out the education credits?",
         "Do job-skills courses qualify for the lifetime learning credit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00214.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00214.mcq-explain-choices": 1,
-    "MCQ-TCP-00214.mcq-concept": 2,
+    "MCQ-TCP-00214.mcq-concept": 3,
     "MCQ-TCP-00214.mcq-steps": 1
   }
 }

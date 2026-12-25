@@ -3,33 +3,33 @@
   "hash": "013ca87fdac2",
   "answers": [
     {
-      "id": "MCQ-FAR-00048.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00048.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As a separate line within income from continuing operations, before tax.\" An item that is unusual, infrequent, or both stays in continuing operations.\n\n**As a separate line within income from continuing operations, before tax.** This is the answer. Grizzly may give the material loss its own line or describe it in the notes.\n\n**As an extraordinary item below income from continuing operations, net of tax.** This is old treatment. GAAP no longer has an extraordinary items category.\n\n**As a separate line after income from continuing operations, net of tax.** Only discontinued operations are placed there. Losing a warehouse to a storm is not disposing of a component.\n\n**As a component of other comprehensive income, net of tax.** OCI holds only certain listed items, such as unrealized gains and losses on AFS debt securities. A casualty loss goes through net income.",
+      "text": "The answer is \"As a separate line within income from continuing operations, before tax.\" An item that is unusual in nature, infrequent in occurrence, or both stays inside income from continuing operations.\n\n**As a separate line within income from continuing operations, before tax.** This is the answer. A material unusual or infrequent item may be shown as its own line within income from continuing operations or described in the notes. Either way it is measured before tax, and its tax effect is part of income tax expense. The $300,000 loss reduces income before income taxes like any other loss.\n\n**As an extraordinary item below income from continuing operations, net of tax.** This applies a category GAAP has eliminated. A loss that was both unusual and infrequent once qualified as extraordinary; today it stays in continuing operations.\n\n**As a separate line after income from continuing operations, net of tax.** Only discontinued operations are reported below income from continuing operations, net of tax. A tornado loss is not the disposal of a component of Grizzly, and the stem says Grizzly has no discontinued operations.\n\n**As a component of other comprehensive income, net of tax.** Other comprehensive income is a short list of specific items, such as unrealized gains and losses on available-for-sale debt securities. A casualty loss is not on it, so it goes through net income.",
       "followups": [
         "How is the tax effect of the tornado loss reported?",
         "Could Grizzly just disclose the loss in the notes?",
         "How would the loss appear in a multiple-step statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00048.mcq-concept.v2",
+      "id": "MCQ-FAR-00048.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "GAAP no longer has extraordinary items.\n\nA material item that is unusual in nature, infrequent, or both is reported as a separate line within income from continuing operations, or described in the notes. It is measured **before tax**, with its tax effect in income tax expense.\n\nOnly discontinued operations are shown net of tax.\n\nSo Grizzly's $300,000 tornado loss stays in continuing operations.\n\nSee [Income from Continuing Operations](/far/financial-statement-presentation/income-statement#income-from-continuing-operations).",
+      "text": "This question tests where unusual or infrequent items go now that GAAP has no extraordinary items category.\n\nIncome from continuing operations is the result of the entity's ongoing activities after income tax but before any discontinued operations. It includes operating items, nonoperating items such as interest, and the income tax on all of them. A tornado, an earthquake, or a large lawsuit is rare, but it still happens to the business that continues, so its effect stays inside this subtotal.\n\nThe rule has three parts:\n\n- A material item that is unusual in nature, infrequent in occurrence, or both is reported as a separate line within income from continuing operations, or described in the notes.\n- It is reported **before tax**. Its tax effect is included in income tax expense with everything else.\n- Discontinued operations are the only income statement section reported net of tax.\n\nSo Grizzly shows the $300,000 tornado loss as its own line above income before income taxes (or discloses it in the notes), and the tax benefit of the loss reduces income tax expense. Net income would be the same under the old extraordinary item treatment; what changes is that income from continuing operations now absorbs the loss. See [Income from Continuing Operations](/far/financial-statement-presentation/income-statement#income-from-continuing-operations).",
       "followups": [
         "What items are reported in other comprehensive income?",
         "Why are discontinued operations reported net of tax?",
         "Is income from continuing operations also net income here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00048.mcq-explain-choices": 2,
-    "MCQ-FAR-00048.mcq-concept": 2,
+    "MCQ-FAR-00048.mcq-explain-choices": 3,
+    "MCQ-FAR-00048.mcq-concept": 3,
     "MCQ-FAR-00048.mcq-remember": 1
   }
 }

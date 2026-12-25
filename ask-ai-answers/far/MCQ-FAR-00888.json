@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00888.mcq-concept.v2",
+      "id": "MCQ-FAR-00888.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each asset is reported net of its contra-asset, a credit-balance account that records the reduction separately, such as accumulated depreciation or the allowance for credit losses.\n\nA debit balance does not make an account an asset. Contra-liabilities (bond discount) and contra-equity accounts (treasury stock) also have debit balances. They reduce liabilities and equity, so they stay out of total assets.\n\nSee [Contra-Assets](/far/accounting-basics/types-of-accounts#contra-assets).",
+      "text": "This question tests how contra accounts shape the totals on the balance sheet.\n\nAssets are resources a company controls that will bring it future economic benefits. On the balance sheet, each asset is reported net of its contra-asset, an account with a credit balance that records a reduction separately: accumulated depreciation for equipment, and the allowance for credit losses for receivables. That way the records keep both the original amount and the reduction.\n\nA debit balance, though, is not proof of an asset. Two other kinds of accounts carry debits: contra-liabilities, such as a discount on bonds payable, which reduce liabilities, and contra-equity accounts, such as treasury stock, which reduce equity. Neither is a resource Grizzly controls.\n\n| Account | Type | In total assets |\n|---|---|---:|\n| Cash | Asset | $25,000 |\n| Accounts receivable, less allowance: $80,000 - $4,000 | Asset, net of contra-asset | 76,000 |\n| Inventory | Asset | 45,000 |\n| Equipment, less accumulated depreciation: $150,000 - $60,000 | Asset, net of contra-asset | 90,000 |\n| Discount on bonds payable | Contra-liability | - |\n| Treasury stock | Contra-equity | - |\n| Total assets | | $236,000 |\n\nSo Grizzly reports total assets of $236,000. See [Contra-Assets](/far/accounting-basics/types-of-accounts#contra-assets).",
       "followups": [
         "Why is accumulated depreciation kept in its own account?",
         "Is the discount subtracted from bonds payable on the balance sheet?",
         "What does the allowance for credit losses estimate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00888.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00888.mcq-explain-choices": 1,
-    "MCQ-FAR-00888.mcq-concept": 2,
+    "MCQ-FAR-00888.mcq-concept": 3,
     "MCQ-FAR-00888.mcq-steps": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "3951cff9e859",
   "answers": [
     {
-      "id": "MCQ-REG-01197.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01197.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $23,000; $4,300. Form SSA-1099 reports benefits before anything is withheld, so work from its boxes, not the bank deposits.\n\n**$19,800; $2,500.** This is the draft. Deposits are what is left after Medicare premiums and tax withheld, and it also misses that withholding.\n\n**$23,000; $2,500.** This omits the $1,800 withheld from benefits in box 6, which is a tax payment.\n\n**$23,000; $4,300.** This is the answer. Box 3, $24,000, less $1,000 repaid gives $23,000. Withholding is $2,500 + $1,800 = $4,300.\n\n**$24,000; $4,300.** This uses box 3 and ignores the repayment. Net benefits are box 5.",
+      "text": "The answer is $23,000; $4,300. Form SSA-1099 reports Social Security benefits before anything is withheld, and the reviewer works from its boxes, not from the bank deposits.\n\n**$19,800; $2,500.** This is the draft's treatment. The bank deposits are what is left after the Medicare premiums and the tax withheld, so they understate the benefits paid by $4,200. The draft also misses the tax withheld from benefits.\n\n**$23,000; $2,500.** This gets the net benefits right but leaves out the $1,800 in box 6. Federal income tax withheld from Social Security at the retiree's request is a payment credited against the year's tax, just like withholding from wages or a pension.\n\n**$23,000; $4,300.** This is the answer. Box 3, $24,000, less the $1,000 Abe repaid in box 4, gives net benefits of $23,000 in box 5. Withholding is $2,500 from the pension plus $1,800 from the benefits, $4,300.\n\n**$24,000; $4,300.** This uses box 3, the total paid, and gets the withholding right. Benefits repaid during the year come off in box 4, and box 5, the net benefits, is the amount that enters the taxable benefits computation.\n\n| Item | Amount |\n|---|---:|\n| Bank deposits | $19,800 |\n| Medicare premiums | $2,400 |\n| Federal income tax withheld (box 6) | $1,800 |\n| Box 3, benefits paid | $24,000 |\n| Box 4, benefits repaid | -$1,000 |\n| Box 5, net benefits | $23,000 |\n\nIf Abe itemizes, the $2,400 of Medicare premiums is also a medical expense on Schedule A, subject to the 7.5%-of-AGI floor.",
       "followups": [
         "How do the Medicare premiums affect Abe's itemized deductions?",
         "How is the taxable part of net benefits computed?",
         "Where does the box 6 withholding go on Form 1040?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01197.mcq-concept.v2",
+      "id": "MCQ-REG-01197.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Form SSA-1099 shows gross benefits in box 3, including Medicare premiums deducted and tax withheld (also shown in box 6). Box 4 is benefits repaid, and box 5, the net, goes into the taxable benefits computation.\n\nA draft using bank deposits understates benefits. It also misses the premiums, a medical expense if itemizing, and the withholding, a tax payment.\n\nSo Abe's figure is box 3 less box 4, and his withholding includes both the pension and the benefits. See [Medicare Premiums and Tax Withheld From Benefits](/reg/taxation-of-individuals/how-to-review-form-1040#medicare-premiums-and-tax-withheld-from-benefits).",
+      "text": "The question tests how Form SSA-1099 reports Social Security benefits, and what a draft built from bank deposits misses.\n\nBox 3 of Form SSA-1099 is the total paid during the year, before anything is taken out: it includes the Medicare premiums deducted from the monthly payments and any federal income tax withheld at the retiree's request, which box 6 also shows. Box 4 subtracts benefits the retiree repaid during the year, and box 5, the net benefits, is the amount that enters the taxable benefits computation.\n\nA draft that uses the retiree's bank deposits goes wrong in three places. It understates the benefits, and with them provisional income and the taxable part. It leaves out the Medicare premiums, which are a medical expense for a retiree who itemizes. And it leaves out the tax withheld, which is a payment credited against the year's tax.\n\nApplied to Abe: the deposits of $19,800 plus $2,400 of premiums and $1,800 of tax withheld equal box 3, $24,000. His $1,000 repayment comes off in box 4, so net benefits are $23,000. Total withholding is the $2,500 from the pension plus the $1,800 in box 6, or $4,300.\n\nSee [Medicare Premiums and Tax Withheld From Benefits](/reg/taxation-of-individuals/how-to-review-form-1040#medicare-premiums-and-tax-withheld-from-benefits).",
       "followups": [
         "Are Medicare premiums deductible if Abe takes the standard deduction?",
         "How does provisional income use the net benefits?",
         "Why do bank deposits understate taxable benefits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01197.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01197.mcq-explain-choices": 2,
-    "MCQ-REG-01197.mcq-concept": 2,
+    "MCQ-REG-01197.mcq-explain-choices": 3,
+    "MCQ-REG-01197.mcq-concept": 3,
     "MCQ-REG-01197.mcq-steps": 2
   }
 }

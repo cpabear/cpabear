@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01028.mcq-concept.v2",
+      "id": "MCQ-REG-01028.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A stock split cuts the same company into more shares. Nothing new is invested and nothing is income, so no new basis arises.\n\nThe old basis is spread over old and new shares. For the same class, divide total basis by total shares. For a different class, such as preferred on common, split by relative fair market value. The new shares' holding period includes the old.\n\nHere 400 shares become 600, so the sale in November 2026 produces a long-term gain. See [Stock Dividends and Stock Splits](/reg/property-transactions/determination-of-basis#stock-dividends-and-stock-splits).",
+      "text": "The question tests the basis of shares received in a **stock split**. A split cuts the same company into more pieces. Morgan owns the same share of Kodiak before and after; he just holds more shares. Because he invested nothing new and received nothing he did not already own, the split is not income, and it creates no new basis.\n\nThe rule: the basis of the shares already owned is spread over the old and new shares together. When the new shares are the same class as the old, divide total basis by the total number of shares. When they are a different class, such as preferred paid on common, the old basis is allocated by relative fair market value instead. Either way, the new shares' holding period includes the time the old shares were held.\n\nApplied to Morgan: a 3-for-2 split turns 400 shares into 600. His $30,000 basis now covers 600 shares, $50 each. The 100 new shares he sells have a basis of $5,000, so selling them for $7,000 gives a $2,000 gain. It is long-term because his holding period reaches back to 2021, even though he received these particular shares only eight months before the sale. The $45 price just after the split does not matter.\n\nSee [Stock Dividends and Stock Splits](/reg/property-transactions/determination-of-basis#stock-dividends-and-stock-splits).",
       "followups": [
         "How is basis split between preferred and common shares?",
         "Does a split restart the holding period?",
         "What basis does a taxable stock dividend take?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01028.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-01028.mcq-explain-choices": 1,
-    "MCQ-REG-01028.mcq-concept": 2,
+    "MCQ-REG-01028.mcq-concept": 3,
     "MCQ-REG-01028.mcq-steps": 1
   }
 }

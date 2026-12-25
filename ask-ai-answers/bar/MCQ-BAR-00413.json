@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00413.mcq-concept.v2",
+      "id": "MCQ-BAR-00413.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The current ratio is current assets ÷ current liabilities. New current assets raise the top number either way. The difference is the bottom one:\n\n- A **bank line** is short-term, so it adds to current liabilities.\n- A **term loan** with nothing due within a year does not.\n\nWhen the same amount is added to both parts of a ratio above 1.0, the ratio falls, even though working capital is unchanged. That is why the line lowers Polar's ratio and the loan raises it.\n\nThe matching principle agrees: a permanent need calls for a permanent source. See [Integrated Case: Funding Panda's New Product Line](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#integrated-case-funding-pandas-new-product-line).",
+      "text": "This question tests how the choice of financing for new current assets changes the current ratio, and why the matching principle points the same way.\n\nThe current ratio is current assets ÷ current liabilities. Financing new current assets adds to the numerator either way. What differs is the denominator: short-term borrowing, such as a bank line, is a current liability, while a term loan with nothing due within a year is not. And when equal amounts are added to both parts of a ratio above 1.0, the ratio falls toward 1.0, even though working capital (current assets - current liabilities) does not change.\n\n| | Current assets | Current liabilities | Current ratio | Working capital |\n|---|---:|---:|---:|---:|\n| Today | $8,000,000 | $5,000,000 | 1.60 | $3,000,000 |\n| Bank line | 9,000,000 | 6,000,000 | 1.50 | 3,000,000 |\n| Term loan | 9,000,000 | 5,000,000 | 1.80 | 4,000,000 |\n\nSo the ratio is 1.50 with the line and 1.80 with the term loan. The matching principle gives the same advice: the need is permanent, so it calls for a permanent source, and the line would finance it with short-term money that would not be paid down after the season. The chapter's integrated case shows the same effect for Panda, whose current ratio would fall from 2.00 to 1.73 with the line and rise to 2.33 with the term loan. See [Integrated Case: Funding Panda's New Product Line](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#integrated-case-funding-pandas-new-product-line).",
       "followups": [
         "What if Polar's current ratio started below 1.0?",
         "Which option is the aggressive strategy?",
         "Does the term loan cost more than the line?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00413.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00413.mcq-explain-choices": 1,
-    "MCQ-BAR-00413.mcq-concept": 2,
+    "MCQ-BAR-00413.mcq-concept": 3,
     "MCQ-BAR-00413.mcq-steps": 1
   }
 }

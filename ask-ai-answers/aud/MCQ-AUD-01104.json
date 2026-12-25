@@ -3,16 +3,16 @@
   "hash": "b7213d0ad378",
   "answers": [
     {
-      "id": "MCQ-AUD-01104.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01104.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is when the 10-Q states that the auditor reviewed the statements. The SEC requires interim statements to be reviewed before each 10-Q is filed, but the report is filed only when the company says they were reviewed.\n\n**In every 10-Q, because the interim statements must be reviewed.** The review is always required. Filing the report is not.\n\n**Never, because the interim statements in a 10-Q are labeled unaudited.** The label does not keep the report out. Mentioning the review triggers filing it.\n\n**Only when the review report contains an exception to the conclusion.** What matters is what the filing says about the review, not the report's conclusion.\n\n**When the 10-Q states that the auditor reviewed the statements.** This is the answer. Readers told of a review should see what the accountant actually concluded.",
+      "text": "The answer is when the 10-Q states that the auditor reviewed the statements. The SEC requires an issuer's interim statements in each Form 10-Q to be reviewed by its independent accountant before filing, but the review report itself must be filed only when the company states in the filing that the statements were reviewed.\n\n**In every 10-Q, because the interim statements must be reviewed.** This merges two separate requirements. The review is required before every filing; filing the report is not.\n\n**Never, because the interim statements in a 10-Q are labeled unaudited.** The interim statements are condensed and labeled unaudited either way, but that label does not keep the report out. If Grizzly tells readers its auditor reviewed the statements, the report must be filed.\n\n**Only when the review report contains an exception to the conclusion.** Whether the report must be filed depends on what the filing says about the review, not on what the report concludes. Grizzly's report has no exceptions, and it would still have to be filed if the 10-Q mentions the review.\n\n**When the 10-Q states that the auditor reviewed the statements.** This is the answer. A statement that an independent accountant reviewed the interim statements tells readers someone has looked at them, so the rule makes sure those readers can see what the accountant actually concluded.",
       "followups": [
         "Which standard governs the review of a 10-Q?",
         "What does the auditor do with the 10-Q's MD&A?",
         "Does a 10-Q review require an engagement quality review?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01104.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01104.mcq-explain-choices": 2,
+    "MCQ-AUD-01104.mcq-explain-choices": 3,
     "MCQ-AUD-01104.mcq-concept": 1,
     "MCQ-AUD-01104.mcq-remember": 1
   }

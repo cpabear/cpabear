@@ -3,33 +3,33 @@
   "hash": "687e9aaa0643",
   "answers": [
     {
-      "id": "MCQ-AUD-00073.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00073.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is by whether a reasonable investor knowing all the facts would doubt its objectivity. The SEC's list of banned relationships and services is not complete, so a general standard covers the rest.\n\n**By whether the rule lists it, since unlisted arrangements are allowed.** An unlisted arrangement must still pass the general standard.\n\n**By whether Kodiak's audit committee approved the arrangement in advance.** Committee approval cannot cure an arrangement that impairs independence under the general standard.\n\n**By whether a reasonable investor knowing all the facts would doubt its objectivity.** This is the answer. The standard is also failed if the auditor is in fact not objective and impartial.\n\n**By whether the safeguards the firm applies reduce the threat it creates to an acceptable level.** That is the AICPA's framework for nonissuers, not the SEC's approach.",
+      "text": "The answer is by whether a reasonable investor knowing all the facts would doubt its objectivity. The SEC's rule lists specific relationships and services, but the list is not exhaustive. For anything else, the general standard applies: the auditor is not independent if it is not, or a reasonable investor with knowledge of all relevant facts and circumstances would conclude that it is not, capable of exercising objective and impartial judgment on all issues in the engagement.\n\n**By whether the rule lists it, since unlisted arrangements are allowed.** The specific provisions are not a complete list. An arrangement the rule does not name still has to pass the general standard.\n\n**By whether Kodiak's audit committee approved the arrangement in advance.** Audit committee approval cannot make acceptable an arrangement that impairs independence under the general standard, just as it cannot permit a prohibited service. Preapproval is a condition for permitted services, not a test of independence.\n\n**By whether a reasonable investor knowing all the facts would doubt its objectivity.** This is the answer. The SEC asks how the relationship looks, in fact and to a reasonable investor with knowledge of all the relevant facts. Its four principles guide that judgment: no mutual or conflicting interest, no auditing one's own work, no functioning as management or an employee, and no acting as an advocate for the client.\n\n**By whether the safeguards the firm applies reduce the threat it creates to an acceptable level.** That is the AICPA Code's conceptual framework for nonissuers. The SEC's approach is specific prohibitions supplemented by the general standard, not a weighing of threats and safeguards.",
       "followups": [
         "What are the SEC's four principles of independence?",
         "How does the AICPA conceptual framework differ from the SEC's?",
         "Which services are prohibited outright for issuers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00073.mcq-concept.v2",
+      "id": "MCQ-AUD-00073.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The SEC's rule has two layers: specific prohibited relationships and services, and a general standard for everything else.\n\nThe standard: an auditor is not independent if it is not capable of objective and impartial judgment on all issues in the engagement, or if a reasonable investor knowing all relevant facts and circumstances would conclude it is not.\n\nFour principles guide it. An auditor should not:\n\n1. have a mutual or conflicting interest with the audit client;\n2. audit its own work;\n3. function as management or as an employee of the audit client; or\n4. act as an advocate for the audit client.\n\nThe AICPA instead uses a conceptual framework, supplemented by specific rules.\n\nSee [SEC Independence Rules](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#sec-independence-rules).",
+      "text": "This question tests how the SEC handles a relationship its specific rules do not mention.\n\nThe SEC's independence rule has two layers. The first is a list of specific relationships and services that impair independence, such as the prohibited nonaudit services, the investment rules for covered persons, partner rotation, and the cooling-off period. The second is a general standard that covers everything else, because no list can anticipate every arrangement.\n\nThe general standard: an auditor is not independent if it is not capable of exercising objective and impartial judgment on all issues in the engagement, or if a reasonable investor with knowledge of all relevant facts and circumstances would conclude that it is not capable of doing so. Four principles guide the judgment. An auditor should not:\n\n1. have a mutual or conflicting interest with the audit client;\n2. audit its own work;\n3. function as management or as an employee of the audit client; or\n4. act as an advocate for the audit client.\n\nThe contrast with the AICPA is in the chapter's comparison table:\n\n| | AICPA (nonissuers) | SEC and PCAOB (issuers) |\n|---|---|---|\n| Approach | Conceptual framework supplemented by specific rules | Specific prohibitions supplemented by the general standard |\n\nSo when Kodiak proposes an arrangement no provision addresses, the SEC asks whether a reasonable investor who knew all the facts would conclude the firm cannot be objective and impartial, guided by the four principles. See [SEC Independence Rules](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#sec-independence-rules).",
       "followups": [
         "Which principle does internal audit outsourcing violate?",
         "Can safeguards ever cure an SEC prohibited service?",
         "Does the SEC's general standard apply to nonissuer audits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00073.mcq-explain-choices": 2,
-    "MCQ-AUD-00073.mcq-concept": 2,
+    "MCQ-AUD-00073.mcq-explain-choices": 3,
+    "MCQ-AUD-00073.mcq-concept": 3,
     "MCQ-AUD-00073.mcq-remember": 1
   }
 }

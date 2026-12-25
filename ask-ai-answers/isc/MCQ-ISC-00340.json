@@ -3,33 +3,33 @@
   "hash": "62cea86c71ab",
   "answers": [
     {
-      "id": "MCQ-ISC-00340.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00340.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the billing service that converts physicians' nonstandard claim data into standard formats. That makes it a health care clearinghouse, a HIPAA covered entity.\n\n**A billing service that converts nonstandard claim data into standard formats.** This is the answer. Covered entities are health plans, clearinghouses, and providers that transmit health information electronically in standard transactions. Converting data to standard formats is a clearinghouse's job.\n\n**A cloud company that stores a hospital's patient records under a business associate agreement.** It serves a covered entity with PHI, so it is a business associate, a separate category.\n\n**A fitness app maker that stores heart rates and sleep data for its own service.** HIPAA turns on who holds the data. The maker is not a plan, clearinghouse, or provider, nor working for one.\n\n**A physician practice that is paid only in cash and bills no one electronically.** A provider is covered only if it transmits health information electronically in standard transactions.",
+      "text": "The answer is the billing service that converts physicians' nonstandard claim data into standard formats. That is a health care clearinghouse, one of HIPAA's three kinds of covered entities.\n\n**A billing service that converts nonstandard claim data into standard formats.** This is the answer. HIPAA's covered entities are health plans, health care clearinghouses, and health care providers that transmit health information electronically in standard transactions. A clearinghouse is an entity that converts nonstandard health information into standard formats, or the reverse, which is exactly this service's job. The chapter lists billing services and repricing companies as examples.\n\n**A cloud company that stores a hospital's patient records under a business associate agreement.** The agreement gives it away. The cloud company performs a service for a covered entity that involves PHI, which makes it a business associate. Business associates are directly subject to parts of the HIPAA rules, but they are a separate category, not covered entities.\n\n**A fitness app maker that stores heart rates and sleep data for its own service.** The data is about health, but HIPAA turns on who holds it, not on what it describes. The app maker is not a health plan, a clearinghouse, or a provider that bills electronically, and it is not working for one, so it is neither a covered entity nor a business associate.\n\n**A physician practice that is paid only in cash and bills no one electronically.** A health care provider is a covered entity only if it transmits health information electronically in a standard transaction, such as a claim. A practice that never does stays outside HIPAA, even though it treats patients and keeps medical records.",
       "followups": [
         "Is an employer group health plan a covered entity?",
         "What parts of HIPAA apply directly to a business associate?",
         "Would the cash-only practice become covered if it billed electronically?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00340.mcq-concept.v2",
+      "id": "MCQ-ISC-00340.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "HIPAA binds **covered entities** and, through them, their vendors. There are three kinds:\n\n| Covered entity | What it does | Examples |\n|---|---|---|\n| Health plans | Provide or pay the cost of medical care | Health insurers, HMOs, employer group health plans, Medicare, Medicaid |\n| Health care clearinghouses | Convert nonstandard health information into standard formats, or the reverse | Billing services, repricing companies |\n| Health care providers | Treat patients **and** transmit health information electronically in standard transactions, such as claims | Hospitals, physicians, dentists, pharmacies |\n\nA **business associate** performs services involving PHI for a covered entity, such as a cloud host. It signs an agreement and is directly subject to parts of the rules, but it is not a covered entity.\n\nOnly the billing service is a covered entity here, as a clearinghouse.\n\nSee [Who HIPAA Covers](/isc/regulations-standards-and-frameworks/#who-hipaa-covers).",
+      "text": "This question tests who HIPAA reaches. HIPAA does not protect all health data wherever it sits. It binds particular organizations, the **covered entities**, and through them the vendors that handle their patients' information.\n\nThere are three kinds of covered entities:\n\n| Covered entity | What it does | Examples |\n|---|---|---|\n| Health plans | Provide or pay the cost of medical care | Health insurers, HMOs, employer group health plans, Medicare, Medicaid |\n| Health care clearinghouses | Convert nonstandard health information into standard formats, or the reverse | Billing services, repricing companies |\n| Health care providers | Treat patients **and** transmit health information electronically in standard transactions, such as claims | Hospitals, physicians, dentists, pharmacies |\n\nA **business associate** is a separate category: a person or organization that performs services for a covered entity involving PHI, such as a cloud host or an IT consultant. It signs a business associate agreement and is directly subject to parts of the rules, but it is not a covered entity.\n\nApplied here, only the billing service fits one of the three rows: it turns physicians' nonstandard claim data into standard formats, so it is a clearinghouse. The cloud company is a business associate. The fitness app maker holds health data for its own consumer service, so HIPAA does not reach it at all. The cash-only practice is a provider, but it fails the electronic-transaction test. See [Who HIPAA Covers](/isc/regulations-standards-and-frameworks/#who-hipaa-covers).",
       "followups": [
         "Why does a provider need electronic transactions to be covered?",
         "Can other laws still protect the fitness app's data?",
         "Does a business associate need its own agreements with vendors?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00340.mcq-explain-choices": 2,
-    "MCQ-ISC-00340.mcq-concept": 2,
+    "MCQ-ISC-00340.mcq-explain-choices": 3,
+    "MCQ-ISC-00340.mcq-concept": 3,
     "MCQ-ISC-00340.mcq-remember": 1
   }
 }

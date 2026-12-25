@@ -3,16 +3,16 @@
   "hash": "744c8c634d31",
   "answers": [
     {
-      "id": "MCQ-TCP-01049.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01049.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the simple trust with $650 of taxable interest. A trust must file with any taxable income, gross income of $600 or more, or a nonresident alien beneficiary.\n\n**Simple trust with $2,000 of tax-exempt interest.** Tax-exempt interest is not gross income, so there is no gross or taxable income, however much the trust receives.\n\n**Complex trust with $550, all distributed.** The distribution deduction leaves no taxable income, and $550 is under $600.\n\n**Complex trust with $580 that keeps $80.** The $100 exemption covers the $80 kept, so there is no taxable income. Gross income is under $600.\n\n**Simple trust with $650, all distributed.** This is the answer. It has no taxable income after the distribution, but $650 of gross income meets the $600 test on its own.",
+      "text": "The answer is the simple trust with $650 of taxable interest, all distributed. A trust must file Form 1041 if it has any taxable income, gross income of $600 or more, or a beneficiary who is a nonresident alien, and gross income alone can require a return.\n\n**Simple trust with $2,000 of tax-exempt interest.** Tax-exempt interest is not gross income. The trust has no gross income, and its distribution leaves no taxable income, so it does not have to file, however much it receives.\n\n**Complex trust with $550, all distributed.** Its $550 distribution deduction leaves no taxable income, and its $550 of gross income is under $600. No return is required.\n\n**Complex trust with $580 that keeps $80.** It distributes $500 and keeps $80, which its $100 exemption covers, so it has no taxable income. Its gross income is under $600, so it does not have to file.\n\n**Simple trust with $650, all distributed.** This is the answer. Its distribution deduction leaves no taxable income, but its gross income is $650, which meets the $600 test on its own. It must file Form 1041 and give its beneficiary a Schedule K-1.\n\n| Trust | Gross income | Taxable income | Must file? |\n|---|---:|---:|---|\n| Simple, $2,000 of tax-exempt interest | $0 | $0 | No |\n| Complex, $550 distributed | $550 | $0 | No |\n| Complex, $580, keeps $80 | $580 | $0 | No |\n| Simple, $650 distributed | $650 | $0 | Yes |",
       "followups": [
         "When is a calendar-year trust's Form 1041 due?",
         "Must a trust pay estimated tax?",
         "Can a trust choose a fiscal year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01049.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01049.mcq-explain-choices": 2,
+    "MCQ-TCP-01049.mcq-explain-choices": 3,
     "MCQ-TCP-01049.mcq-concept": 1
   }
 }

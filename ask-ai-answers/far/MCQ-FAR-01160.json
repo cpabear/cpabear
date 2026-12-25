@@ -3,16 +3,16 @@
   "hash": "568f11558267",
   "answers": [
     {
-      "id": "MCQ-FAR-01160.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01160.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $8,000; $5,000. Record the franchise at present value, amortize it over 10 years, and accrue interest on the note.\n\n**$8,000; $5,000.** This is the answer. The note's present value is $50,000, so cost is $80,000. Amortization is $8,000, and interest is $50,000 × 10% = $5,000.\n\n**$8,000; $6,655.** This is $66,550 × 10%, interest on face. Use the $50,000 carrying amount.\n\n**$9,655; $0.** This records $96,550 of total payments with no interest. A non-interest-bearing note still carries interest.\n\n**$26,667; $5,000.** This is $80,000 ÷ 3, the note's term. The franchise lasts 10 years.",
+      "text": "The answer is $8,000; $5,000. A franchisee records the initial franchise fee at the present value of the payments, amortizes it over the period of expected benefit, and recognizes the note's discount as interest over the note's term.\n\n**$8,000; $5,000.** This is the answer. The note is a single payment due in three years, so its present value is $66,550 × 0.751315 = $50,000. The franchise costs $30,000 + $50,000 = $80,000, amortized over 10 years: $8,000. Interest for Year 1 is $50,000 × 10% = $5,000.\n\n**$8,000; $6,655.** This gets the franchise right but computes interest on the note's $66,550 face amount. Interest is the effective rate times the note's carrying amount, which at the start of Year 1 is its $50,000 present value.\n\n**$9,655; $0.** This records the franchise at the $96,550 total of the payments and amortizes that over 10 years, with no interest. A non-interest-bearing note still carries interest implicitly: the $16,550 difference between its face and its present value is interest, recognized over three years.\n\n**$26,667; $5,000.** This amortizes the $80,000 over three years, the note's term. The franchise benefits Kodiak for its 10-year term; the payment schedule affects only the interest.\n\nTwo facts are distractors. The ordinary annuity factor would fit equal installments, but this note is one payment, so the present value of $1 applies. The continuing fee of 5% of sales, $20,000, is an operating expense as sales occur, part of neither amount asked.\n\n```journal\nJan 1, Year 1\nDr. Franchise[a] 80,000\nDr. Discount on note payable[cl] 16,550\nCr. Cash[a] 30,000\nCr. Note payable[l] 66,550\n```",
       "followups": [
         "What is the note's carrying amount at December 31, Year 1?",
         "How much interest will Kodiak recognize in Year 2?",
         "What if the note were paid in three annual installments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01160.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01160.mcq-explain-choices": 2,
+    "MCQ-FAR-01160.mcq-explain-choices": 3,
     "MCQ-FAR-01160.mcq-concept": 1,
     "MCQ-FAR-01160.mcq-steps": 1
   }

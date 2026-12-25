@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00182.mcq-concept.v2",
+      "id": "MCQ-ISC-00182.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Data is what the database stores, such as one customer's limit. **Metadata** describes the fields themselves. A data dictionary holds metadata.\n\nAn entry typically records the field's description, type and size, allowed values, key status, source, and owner. It reads the same whether there are five customers or five thousand. A nonnegative credit limit is an allowed value, and Bear's schema applies it with `CHECK (CreditLimit >= 0)`. The auditor then uses the entry as the standard to check the schema and the data against. See [What a Data Dictionary Records](/isc/data-management/relational-databases#what-a-data-dictionary-records).",
+      "text": "This question tests what a data dictionary holds: metadata, not data.\n\nData is what the database stores about customers, invoices, and payments. Metadata is what is written down about the fields themselves: what each one means and how it behaves. A dictionary entry reads the same whether Bear has five customers or five thousand.\n\nThe chapter lists the elements of an entry. For Customers.CreditLimit, an entry might read:\n\n| Element | Customers.CreditLimit |\n|---|---|\n| Description | The most the customer may owe Bear |\n| Type and size | Decimal |\n| Allowed values | Zero or more |\n| Source | Set by the credit department |\n| Owner | The credit manager |\n\nKey status is another element (CreditLimit is not a key), and many dictionaries also record a default value, a sensitivity classification, a retention period, and the data steward.\n\nNow sort the choices. Polar Inc.'s limit of $50,000 is a value in one row: data. The total credit extended is a query result: data. A history of changes with who made them is a log of activity against the data. The rule that a credit limit may not be negative is an allowed value, so it belongs in the entry.\n\nThe auditor then uses the entry as the standard for the schema, which here shows the rule as `CHECK (CreditLimit >= 0)`. See [What a Data Dictionary Records](/isc/data-management/relational-databases#what-a-data-dictionary-records).",
       "followups": [
         "Why is the dictionary the examiner's standard?",
         "What does \"required\" in an entry become in the schema?",
         "How does Sun Bear Sporting's NULL limit fit the rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00182.mcq-explain-choices": 1,
-    "MCQ-ISC-00182.mcq-concept": 2,
+    "MCQ-ISC-00182.mcq-concept": 3,
     "MCQ-ISC-00182.mcq-remember": 1
   }
 }

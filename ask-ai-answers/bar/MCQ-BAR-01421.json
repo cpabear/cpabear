@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01421.mcq-concept.v2",
+      "id": "MCQ-BAR-01421.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Strategies differ in how much current assets they hold and how they finance them. That changes interest, net income, and returns.\n\n- Interest = long-term debt × rate + average short-term borrowing × rate, less any Treasury bill income.\n- Net income = (EBIT - net interest) × (1 - tax rate).\n- ROE = net income ÷ equity. ROA = net income ÷ total assets.\n\nAn aggressive plan usually earns more but adds risk, such as renewing the $1,000,000 still owed at the seasonal low. See [Comparing the Three Strategies at Panda Industries](/bar/business-analysis-prospective/working-capital-management#comparing-the-three-strategies-at-panda-industries).",
+      "text": "The question tests how a working capital strategy flows through to return on equity, the way the chapter compares conservative, matching, and aggressive plans at Panda.\n\nThe idea: the three strategies keep the same sales and operating income but differ in how much they hold in current assets and how they finance them. Those choices change total assets and the mix of debt, and so they change interest, net income, and the returns. The aggressive plan holds the fewest current assets and uses the most short-term debt, which normally costs less than long-term debt.\n\nThe rule, using annual averages:\n\n- Net interest cost = long-term debt × its rate + average short-term borrowing × its rate, less anything earned on Treasury bills.\n- Net income = (EBIT - net interest cost) × (1 - tax rate).\n- Return on equity = net income ÷ equity; return on assets = net income ÷ total assets.\n\nApplied to Grizzly: interest is $2,000,000 × 8% + $4,000,000 × 6% = $160,000 + $240,000 = $400,000. Net income is ($2,400,000 - $400,000) × 75% = $1,500,000, so return on equity is $1,500,000 ÷ $9,000,000 = 16.7% and return on assets is 8.8%. The higher return comes with the risks the chapter lists, starting with the $1,000,000 Grizzly would still owe at its seasonal low.\n\nSee [Comparing the Three Strategies at Panda Industries](/bar/business-analysis-prospective/working-capital-management#comparing-the-three-strategies-at-panda-industries).",
       "followups": [
         "What risks come with the aggressive strategy's higher return?",
         "How is net interest cost computed under the conservative strategy?",
         "Why use average borrowing rather than peak borrowing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01421.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01421.mcq-explain-choices": 1,
-    "MCQ-BAR-01421.mcq-concept": 2,
+    "MCQ-BAR-01421.mcq-concept": 3,
     "MCQ-BAR-01421.mcq-steps": 1
   }
 }

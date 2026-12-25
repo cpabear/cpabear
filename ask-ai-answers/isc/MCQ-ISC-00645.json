@@ -3,33 +3,33 @@
   "hash": "d56528dab168",
   "answers": [
     {
-      "id": "MCQ-ISC-00645.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00645.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is user entity. Roles belong to an examination, and in Kingfisher's examination, Bear Co. is one of its customers.\n\n**Service organization.** In Kingfisher's examination, the system examined is Kingfisher's hosting, so Kingfisher holds this role.\n\n**Subservice organization.** This is a vendor whose controls the service organization needs. That fits Kingfisher in Bear Co.'s examination, not Bear Co. here.\n\n**User entity.** This is the answer. Bear Co. buys hosting from Kingfisher and uses its SOC 2® report.\n\n**User auditor.** A user auditor audits a user entity's financial statements. Bear Co. reads the report to monitor its vendor.",
+      "text": "The answer is user entity. Roles belong to an examination, not to a company, and in Kingfisher's examination of its hosting services, Bear Co. is one of Kingfisher's customers.\n\n**Service organization.** Bear Co. is the service organization in the examination of its own payroll system. In Kingfisher's examination, the system being examined is Kingfisher's hosting service, so Kingfisher is the service organization.\n\n**Subservice organization.** A subservice organization is a vendor of the service organization whose controls are needed, together with the service organization's, to achieve the objectives. That describes Kingfisher in Bear Co.'s examination. In Kingfisher's examination, Bear Co. is the customer, not the vendor, so the label runs the wrong way.\n\n**User entity.** This is the answer. A user entity is a customer of the service organization. Bear Co. buys hosting from Kingfisher, so in Kingfisher's examination it is a user entity and one of the users of Kingfisher's SOC 2® report.\n\n**User auditor.** A user auditor audits a user entity's financial statements and uses a SOC 1® report as audit evidence. Bear Co. reads Kingfisher's report to monitor its own vendor, not as anyone's auditor.\n\nBear Co.'s yearly review of Kingfisher's report also plays a part in Bear Co.'s own examination: it is one of Bear Co.'s controls for monitoring Kingfisher, which Bear Co.'s service auditor tests under the carve-out method.",
       "followups": [
         "Why does Bear Co. need Kingfisher's report under the carve-out method?",
         "Who would be a user auditor in Bear Co.'s examination?",
         "When is a vendor not a subservice organization?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00645.mcq-concept.v2",
+      "id": "MCQ-ISC-00645.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A SOC report is about one system. Its provider is the service organization, its customers are user entities, and needed vendors are subservice organizations. The same company can hold different roles in different examinations.\n\n| Examination | Bear Co. | Kingfisher |\n|---|---|---|\n| Bear Co.'s payroll system | Service organization | Subservice organization, carved out |\n| Kingfisher's hosting services | User entity | Service organization |\n\nSo in Kingfisher's examination, Bear Co. is a customer. In Bear Co.'s own report, Kingfisher is carved out, so Kingfisher's report supplies the assurance about its controls. See [The Parties](/isc/soc-engagements/planning-and-performing-soc-engagements#the-parties).",
+      "text": "This question tests the parties to a SOC engagement, and the point that a company's role depends on which examination is in view.\n\nThe idea: a SOC report is about one system. Whoever provides that system is the service organization, its customers are user entities, and the vendors whose controls it needs are subservice organizations. The same company can hold different roles in different examinations.\n\nThe rule, from the chapter's table of parties:\n\n| Party | Role |\n|---|---|\n| Service organization | Provides services to other entities; its system and controls are the subject of the report |\n| User entity | A customer of the service organization |\n| User auditor | The auditor of a user entity's financial statements, who uses a SOC 1® report as audit evidence |\n| Service auditor | The CPA who examines and reports on the service organization's system and controls |\n| Subservice organization | A vendor of the service organization whose controls, together with the service organization's, are needed to achieve the objectives |\n\nHere the same two companies appear in two examinations:\n\n| Examination | Bear Co. | Kingfisher |\n|---|---|---|\n| Bear Co.'s payroll system | Service organization | Subservice organization, carved out |\n| Kingfisher's hosting services | User entity | Service organization |\n\nIn Kingfisher's examination, Bear Co. is a customer that buys hosting, so it is a user entity. And because Bear Co. carves Kingfisher out of its own report, Kingfisher's report is where assurance about Kingfisher's controls comes from. See [The Parties](/isc/soc-engagements/planning-and-performing-soc-engagements#the-parties).",
       "followups": [
         "Who may use Kingfisher's SOC 2® report?",
         "Must Bear Co.'s service auditor be independent of Kingfisher?",
         "What would change if Bear Co. used the inclusive method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00645.mcq-explain-choices": 2,
-    "MCQ-ISC-00645.mcq-concept": 2,
+    "MCQ-ISC-00645.mcq-explain-choices": 3,
+    "MCQ-ISC-00645.mcq-concept": 3,
     "MCQ-ISC-00645.mcq-remember": 1
   }
 }

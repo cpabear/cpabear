@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00495.mcq-concept.v2",
+      "id": "MCQ-FAR-00495.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under the goodwill method, who gets the goodwill depends on the price.\n\n| New partner pays | Value of the business | Goodwill credited to |\n|---|---|---|\n| More than its share | Its contribution ÷ its share | Old partners |\n| Less than its share | Old partners' capital ÷ their share | New partner |\n\nHere 20% of the $280,000 recorded capital is $56,000, but Sloth pays only $40,000. So the client base is Sloth's goodwill. The old partners' capital does not change.\n\nSee [Goodwill Method](/far/equity/partnerships#goodwill-method).",
+      "text": "This question tests the goodwill method when the goodwill belongs to the new partner.\n\nThe goodwill method records goodwill so that each partner's capital reflects the implied value of the business. Which side's numbers imply that value depends on whether the new partner pays more or less than its share of recorded capital:\n\n| Situation | Value of the business | Goodwill credited to |\n|---|---|---|\n| New partner pays more than its share | New partner's contribution ÷ its share | Existing partners |\n| New partner pays less than its share | Existing partners' capital ÷ their share | New partner |\n\nSloth's 20% of recorded capital after its contribution would be 20% × $280,000 = $56,000, more than the $40,000 it pays, and the partners agree Sloth brings an established client base. So the goodwill is Sloth's, and the existing partners' capital is the basis for valuing the business. Their $240,000 is the remaining 80%:\n\n- Implied total capital: $240,000 ÷ 80% = $300,000\n- Sloth's 20%: $60,000\n- Goodwill brought in by Sloth: $60,000 - $40,000 = $20,000\n\nBear's and Polar's capital do not change. Capital is then $150,000 + $90,000 + $60,000 = $300,000, of which Sloth holds 20%. See [Goodwill Method](/far/equity/partnerships#goodwill-method).",
       "followups": [
         "What if Sloth contributed $80,000 for 20%?",
         "What entry records Sloth's admission?",
         "How would the bonus method treat Sloth's client base?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00495.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00495.mcq-explain-choices": 1,
-    "MCQ-FAR-00495.mcq-concept": 2,
+    "MCQ-FAR-00495.mcq-concept": 3,
     "MCQ-FAR-00495.mcq-steps": 1
   }
 }

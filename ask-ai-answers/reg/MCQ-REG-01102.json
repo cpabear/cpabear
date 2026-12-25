@@ -3,16 +3,16 @@
   "hash": "883685e54155",
   "answers": [
     {
-      "id": "MCQ-REG-01102.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01102.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Dee. A state tax refund is income only up to the lesser of the refund or last year's itemized deductions above the standard deduction.\n\n**Ana, standard deduction.** The state tax was never deducted, so none is income.\n\n**Ben, itemized $16,600.** The excess is $16,600 - $16,100 = $500, so only $500 is income.\n\n**Cal, itemized $16,900.** The excess is $800, so only $800 is income.\n\n**Dee, itemized $17,300.** This is the answer. The excess is $1,200, more than the $1,000 refund, so all of it is income.",
+      "text": "The answer is Dee. Under the tax benefit rule, a state income tax refund is income only to the extent the deduction reduced tax: the lesser of the refund or the excess of the prior year's itemized deductions over the standard deduction.\n\n**Ana, standard deduction.** Ana never deducted the state income tax, because she took the standard deduction. The refund reverses no deduction, so none of it is income. The mistake is assuming every refund is taxable.\n\n**Ben, itemized $16,600.** Ben's itemized deductions beat the standard deduction by only $16,600 - $16,100 = $500. Without the $1,000 later refunded, he would have taken the standard deduction and lost only $500 of deductions, so only $500 of the refund is income.\n\n**Cal, itemized $16,900.** Cal's excess is $16,900 - $16,100 = $800, so the lesser of $1,000 or $800, which is $800, is income. The mistake is including the whole refund whenever the taxpayer itemized.\n\n**Dee, itemized $17,300.** This is the answer. Dee's excess is $17,300 - $16,100 = $1,200, more than the refund. The lesser of $1,000 or $1,200 is $1,000, so the entire refund is income.\n\n| Taxpayer | Excess over standard deduction | Refund included |\n|---|---:|---:|\n| Ana | None (standard deduction) | $0 |\n| Ben | $500 | $500 |\n| Cal | $800 | $800 |\n| Dee | $1,200 | $1,000 |\n\nThe SALT cap plays no part, because each taxpayer's state and local taxes were well under it.",
       "followups": [
         "How does the SALT cap change the computation?",
         "What if Dee had itemized exactly $17,100?",
         "Is a refunded property tax treated the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01102.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01102.mcq-explain-choices": 2,
+    "MCQ-REG-01102.mcq-explain-choices": 3,
     "MCQ-REG-01102.mcq-concept": 1
   }
 }

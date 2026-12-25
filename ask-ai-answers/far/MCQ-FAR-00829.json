@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00829.mcq-concept.v2",
+      "id": "MCQ-FAR-00829.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Basic EPS uses **income available to common shareholders**, so take out what belongs to preferred shareholders for the period.\n\n| Preferred stock type | Subtract from net income |\n|---|---|\n| Cumulative | The current year's dividend, whether or not declared |\n| Noncumulative | Only dividends declared |\n\nA skipped cumulative dividend is still owed before common shareholders get anything. Earlier arrears are not subtracted again. A skipped noncumulative dividend is gone for good.\n\nSo Panda subtracts only the current year's $60,000. See [Numerator: Income Available to Common Shareholders](/far/specialized-reporting/public-company-reporting#numerator-income-available-to-common-shareholders).",
+      "text": "This question tests the numerator of basic EPS: **income available to common shareholders**.\n\n**The idea.** EPS measures earnings per share of common stock, so the numerator must leave out whatever belongs to preferred shareholders for the period. The question is which preferred dividends \"belong\" to the period.\n\n**The rule:**\n\n| Preferred stock type | Subtract from net income |\n|---|---|\n| Cumulative | The current year's dividend, whether or not declared |\n| Noncumulative | Only dividends declared |\n\nA skipped cumulative dividend is still owed before common shareholders get anything, so it reduces this year's income available to common shareholders. Prior-year arrears are not subtracted again, because each year's dividend already reduced that year's EPS. A skipped noncumulative dividend is simply gone, so nothing is subtracted unless the board declares it.\n\n**Applied to Panda:**\n\n| Item | Amount |\n|---|---:|\n| Net income | $500,000 |\n| Less current-year cumulative dividend (6% preferred) | (60,000) |\n| Less noncumulative dividend (not declared) | 0 |\n| Income available to common shareholders | $440,000 |\n\n$440,000 ÷ 100,000 shares = $4.40. Of the $120,000 in arrears at year-end, only the current year's $60,000 is subtracted. See [Numerator: Income Available to Common Shareholders](/far/specialized-reporting/public-company-reporting#numerator-income-available-to-common-shareholders).",
       "followups": [
         "How is the weighted average share count computed?",
         "How are paid-in-kind preferred dividends handled in EPS?",
         "Does convertible preferred stock change the numerator?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00829.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00829.mcq-explain-choices": 1,
-    "MCQ-FAR-00829.mcq-concept": 2,
+    "MCQ-FAR-00829.mcq-concept": 3,
     "MCQ-FAR-00829.mcq-steps": 1
   }
 }

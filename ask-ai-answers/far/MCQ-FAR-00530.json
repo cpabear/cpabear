@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00530.mcq-steps.v2",
+      "id": "MCQ-FAR-00530.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Count units sold to end customers.** Polar sold 60.\n2. **Compute revenue at full price.** 60 × $500 = **$30,000**.\n3. **Record the commission separately.** 10% × $30,000 = $3,000 of selling expense.\n\nThe $18,000 of cash remitted does not decide revenue.",
+      "text": "1. **Identify the arrangement.** Polar may return unsold units and pays only for what it sells, so this is a consignment. The shipment to Polar is not a sale.\n2. **Find the units sold to end customers.** 60 by December 31, Year 1.\n3. **Compute revenue at the full price.** 60 × $500 = $30,000.\n4. **Separate the commission.** 10% × $30,000 = $3,000, a selling expense, not a reduction of revenue.\n5. **Ignore the cash for revenue.** Polar remitted $18,000 for 40 units (40 × $500 × 90%). The $27,000 - $18,000 = $9,000 owed for the other 20 units is a receivable.\n6. **Finish the related amounts.** Cost of goods sold: 60 × $300 = $18,000. Inventory on consignment: 40 × $300 = $12,000.\n\nOn the exam, consignment revenue counts the units the consignee has sold, at the end customer's price.",
       "followups": [
         "What is Bear's gross profit on the consignment?",
         "What if Polar had sold all 100 units?",
         "What entry does Bear record when shipping to Polar?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00530.mcq-explain-choices": 1,
     "MCQ-FAR-00530.mcq-concept": 1,
-    "MCQ-FAR-00530.mcq-steps": 2
+    "MCQ-FAR-00530.mcq-steps": 3
   }
 }

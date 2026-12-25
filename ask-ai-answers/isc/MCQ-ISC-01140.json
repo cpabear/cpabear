@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-01140.mcq-concept.v2",
+      "id": "MCQ-ISC-01140.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A deviation is a case where a control did not operate as designed. It does not always mean the control failed, but it is always reported.\n\nThe service auditor investigates the nature and cause of each deviation. It then decides whether the deviations are acceptable, whether more testing is needed, or whether the control did not operate effectively. Whatever it concludes, the description of tests shows the number of items tested and the number and nature of deviations.\n\nHere the extension added 20 days to the first 40, with no new deviations. So the rate is 2 out of 60 days, or 3.3%, and both deviations are still reported although the control passed.\n\nSee [Testing Operating Effectiveness](/isc/soc-engagements/planning-and-performing-soc-engagements#testing-operating-effectiveness).",
+      "text": "The question tests how a service auditor evaluates and reports deviations found in testing operating effectiveness in a Type 2 engagement.\n\nThe idea: a deviation is an instance in which a control did not operate as designed. Finding one does not automatically mean the control failed, but it never disappears from the report either.\n\nThe rule: the service auditor investigates the nature and cause of every deviation, then decides whether the deviations are within the expected rate and acceptable, whether more testing of that control or other controls is needed, or whether the control did not operate effectively. Whatever the conclusion, every deviation is reported in the description of tests, with the number of items tested and the number and nature of the deviations.\n\nApplied here: the first sample of 40 days showed 2 days with no evidence of review, a rate of 5.0%. The cause was a reviewer on leave with no backup named. The service auditor extended the test by 20 days and found nothing more, so the rate over all 60 days tested is 2 / 60 = 3.3%, and the service auditor concluded that the control operated effectively. The description of tests still reports both deviations: \"For 2 of the 60 days sampled, there was no evidence of review.\"\n\nThis mirrors the chapter's own example of Polar's backup reviews, where 1 of 25 became 1 of 40 after an extension. See [Testing Operating Effectiveness](/isc/soc-engagements/planning-and-performing-soc-engagements#testing-operating-effectiveness).",
       "followups": [
         "Why is inquiry alone never enough to test a control?",
         "When can one instance test an automated control?",
         "What if Polar replaced the review partway through the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-01140.mcq-steps.v2",
+      "id": "MCQ-ISC-01140.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Count the days tested.** 40 + 20 = 60 days.\n2. **Count the deviations.** The first 40 days had 2, and the extra 20 had none, so 2.\n3. **Compute the rate over everything tested.** 2 ÷ 60 = 3.3%. The 250 business days are the population, not the base.\n4. **Decide what is reported.** Every deviation is reported, even though the control was judged effective: 2.\n\nThe answer is **3.3%; 2**. Using only the first 40 days would wrongly give 2 ÷ 40 = 5.0%.",
+      "text": "1. **Count the days tested.** The first sample was 40 days, and the extension added 20: 40 + 20 = 60 days.\n2. **Count the deviations.** The first sample found 2 days with no evidence of review; the extension found none. Total: 2.\n3. **Compute the rate over everything tested.** 2 / 60 = 0.0333, or 3.3%. The 250 business days are the population, not the base.\n4. **Check the wrong bases.** The first sample alone gives 2 / 40 = 5.0%, and the extension alone gives 2 / 20 = 10.0%. Neither reflects all the testing.\n5. **Decide what is reported.** The control was judged effective, but every deviation is still reported with the number of items tested: \"For 2 of the 60 days sampled, there was no evidence of review.\" That is 2 deviations.\n\nThe answer is 3.3%; 2. On the exam, keep the conclusion about the control separate from what the report discloses: a control that passes still shows its deviations.",
       "followups": [
         "Would 3 deviations in 60 days change the conclusion?",
         "How is a deviation's cause investigated?",
         "What does the description of tests include besides deviations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-01140.mcq-explain-choices": 1,
-    "MCQ-ISC-01140.mcq-concept": 2,
-    "MCQ-ISC-01140.mcq-steps": 2
+    "MCQ-ISC-01140.mcq-concept": 3,
+    "MCQ-ISC-01140.mcq-steps": 3
   }
 }

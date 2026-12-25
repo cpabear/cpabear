@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00039.mcq-concept.v2",
+      "id": "MCQ-TCP-00039.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The prior-year safe harbor gives a fixed target: last year's tax is already known, even if income is rising. Pay it through withholding and estimates, and no penalty applies, whatever is owed with the return.\n\nThe required annual payment is the lesser of:\n\n- 90% of this year's tax, or\n- 100% of last year's tax, or 110% if last year's AGI exceeded $150,000 ($75,000 married filing separately).\n\nOnly last year's AGI picks the rate. Blake's 2027 AGI of $165,000 matters for 2028.\n\nSee [Estimated Tax Payments](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#estimated-tax-payments).",
+      "text": "This question tests the prior-year safe harbor, and which year's AGI picks between 100% and 110%.\n\nThe idea: a taxpayer whose income is rising may not know this year's tax until it ends, so the law offers a fixed target based on last year's tax, which is already known. Pay that much through withholding and estimates, and no penalty applies, even if a large balance is due with the return.\n\nThe rule: the required annual payment is the lesser of\n\n- 90% of the current year's tax, or\n- 100% of the prior year's tax, or 110% if the prior year's AGI exceeded $150,000 ($75,000 for married filing separately).\n\n| Blake | Amount |\n|---|---:|\n| 90% of 2027 tax of $36,000 | $32,400 |\n| 100% of 2026 tax (2026 AGI $120,000) | 24,000 |\n| Required annual payment, the lesser | $24,000 |\n| Withholding, treated as paid evenly | 26,000 |\n\nWithholding exceeds the required annual payment, so Blake needs no estimated payments and will owe $36,000 - $26,000 = $10,000 with the 2027 return, without a penalty. The higher 2027 AGI matters only for next year: it will put Blake on the 110% test for 2028. See [Estimated Tax Payments](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#estimated-tax-payments).",
       "followups": [
         "What will Blake need to pay during 2028?",
         "When is the prior-year safe harbor not available?",
         "What if Blake were self-employed with no withholding?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00039.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00039.mcq-explain-choices": 1,
-    "MCQ-TCP-00039.mcq-concept": 2,
+    "MCQ-TCP-00039.mcq-concept": 3,
     "MCQ-TCP-00039.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "d676bfce9845",
   "answers": [
     {
-      "id": "MCQ-AUD-00684.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00684.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the finished units set aside for the customer. A bill-and-hold sale is revenue only when the customer has control. That requires a substantive reason, goods identified as the customer's and ready to transfer, and no ability for the seller to use or redirect them.\n\n**Units awaiting final assembly.** The customer asked for the hold, but the goods are not yet ready for physical transfer, so revenue must wait until they are finished.\n\n**Units held at the request of Panda's sales manager to meet a quota.** The reason is not substantive. It pulls next year's sales into this year.\n\n**Units used to fill other orders as needed.** Panda can redirect them, so they are not identified as this customer's or out of its control.\n\n**Units finished and set aside for the customer.** This is the answer. All the criteria are met.",
+      "text": "The answer is units the customer asked Panda to hold, finished and set aside for it. Under ASC 606, revenue on a bill-and-hold arrangement is recognized only when the customer obtains control, which requires all four criteria: a substantive reason, goods identified as the customer's, goods ready for physical transfer, and no ability for the seller to use them or send them to another customer.\n\n**Units awaiting final assembly.** The customer asked for the hold, so the reason is substantive, but the goods are not ready for physical transfer. Revenue waits until the units are finished and the other criteria are met.\n\n**Units held at the request of Panda's sales manager to meet a quota.** The reason is not substantive. A hold arranged by Panda's own sales staff to hit a target is the classic way to pull next year's sales into this year, the kind of scheme the fraud presumption addresses.\n\n**Units used to fill other orders as needed.** Goods that Panda can ship to other customers are neither identified as this customer's nor out of Panda's control. The customer has not obtained control, so there is no revenue yet.\n\n**Units finished and set aside for the customer.** This is the answer. The customer requested the hold, and the units are finished and set apart as the customer's, so they are ready for transfer and not available for other orders. All four criteria are met.",
       "followups": [
         "How would the auditor confirm the bill-and-hold terms?",
         "What evidence shows the goods are set aside?",
         "Why are bill-and-hold sales a revenue fraud risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00684.mcq-concept.v2",
+      "id": "MCQ-AUD-00684.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a bill-and-hold sale, the seller bills the customer but keeps the goods until asked to deliver. It can be legitimate, such as when the customer has no storage space. It can also pull next year's sales into this year.\n\nUnder ASC 606, revenue requires all four:\n\n1. A substantive reason, such as the customer's request.\n2. Goods identified separately as the customer's.\n3. Goods ready for physical transfer.\n4. No ability for the seller to use them or send them to someone else.\n\nThe auditor checks the written request, inspects the goods, confirms terms with the customer, and looks at later delivery and payment. Only Panda's finished, set-aside units pass all four. See [Bill-and-Hold Arrangements](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#bill-and-hold-arrangements).",
+      "text": "In a bill-and-hold arrangement, the seller bills the customer but keeps the goods in its own warehouse until the customer asks for delivery. There are real reasons for it, such as a customer that has bought ahead but has nowhere to store the goods yet. It is also a classic way to pull next year's sales into this year, because the goods never leave the building.\n\nUnder ASC 606, the seller recognizes revenue only when the customer has obtained control, which requires all four of these:\n\n1. The reason for the arrangement is substantive, for example because the customer requested it.\n2. The goods are identified separately as belonging to the customer.\n3. The goods are ready for physical transfer to the customer.\n4. The seller cannot use the goods or direct them to another customer.\n\nThe auditor tests each with evidence from outside the sales records: the customer's written request and the contract, an inspection showing the goods are finished, set apart, and tagged with the customer's name, a confirmation of the terms with the customer, and later delivery and payment.\n\nThree of Panda's four arrangements fail at least one criterion. Units still awaiting assembly fail the third, a hold arranged by the sales manager fails the first, and units used to fill other orders fail the second and fourth. Only the finished units set aside for the customer at its request meet all four, so Panda may recognize revenue for them in Year 1. See [Bill-and-Hold Arrangements](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#bill-and-hold-arrangements).",
       "followups": [
         "What did the auditor find in the Cub Entertainment example?",
         "When does revenue on unfinished units get recognized?",
         "Does inspecting the goods prove the customer has control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00684.mcq-explain-choices": 2,
-    "MCQ-AUD-00684.mcq-concept": 2,
+    "MCQ-AUD-00684.mcq-explain-choices": 3,
+    "MCQ-AUD-00684.mcq-concept": 3,
     "MCQ-AUD-00684.mcq-remember": 1
   }
 }

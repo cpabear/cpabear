@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00350.mcq-concept.v2",
+      "id": "MCQ-BAR-00350.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Review and Revision asks whether the approach to risk still works. It has three principles:\n\n| Principle | What it asks | Grizzly's committee |\n|---|---|---|\n| 15. Assessing substantial change | Has something changed that could affect strategy or objectives? | Considers whether the acquisition affects its strategy and risk management |\n| 16. Reviewing risk and performance | How did ERM perform? | Reviews how well ERM worked during the year |\n| 17. Pursuing improvement in ERM | How can it get better? | Recommends improvements |\n\nA doubling in size through an acquisition is a substantial change. See [Five Components and Twenty Principles](/bar/business-analysis-prospective/risk-management#five-components-and-twenty-principles).",
+      "text": "This question tests the Review and Revision component of COSO's ERM framework, whose question is simple: is the entity's approach to risk still working?\n\nThe idea: ERM is not set up once and left alone. Businesses change, sometimes all at once, as when a company doubles in size through an acquisition. The framework asks the entity to notice such changes, check how its risk practices performed, and improve them.\n\nThe rule: Review and Revision has three principles.\n\n| Principle | What it asks | Grizzly's committee |\n|---|---|---|\n| 15. Assessing substantial change | Has something changed that could affect strategy or objectives? | Considers whether the acquisition affects its strategy and risk management |\n| 16. Reviewing risk and performance | How did ERM perform? | Reviews how well ERM worked during the year |\n| 17. Pursuing improvement in ERM | How can it get better? | Recommends improvements |\n\nEach part of the committee's work lines up with a principle. The other components do their work at different points: Strategy and Objective-Setting when the strategy is chosen, Performance as specific risks are handled, and Information, Communication, and Reporting as risk information flows. So the work belongs to Review and Revision. See [Five Components and Twenty Principles](/bar/business-analysis-prospective/risk-management#five-components-and-twenty-principles).",
       "followups": [
         "What does the Information, Communication, and Reporting component cover?",
         "How does Review and Revision apply to ESG risks?",
         "Which component covers board risk oversight?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00350.mcq-explain-choices": 1,
-    "MCQ-BAR-00350.mcq-concept": 2,
+    "MCQ-BAR-00350.mcq-concept": 3,
     "MCQ-BAR-00350.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "54cef9df92c8",
   "answers": [
     {
-      "id": "MCQ-REG-00125.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00125.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Cub may recover nothing, because the license protects the public. An exam and a bond make the license regulatory, not just a way to raise money.\n\n**Cub may recover nothing, because the license protects the public.** This is the answer. A contract made without a regulatory license is unenforceable, even if the work is good.\n\n**Cub may recover the $75,000 reasonable value of its work, to prevent unjust enrichment.** Courts generally refuse quasi-contract too, since it would undercut the statute.\n\n**Cub may recover the $80,000 contract price, because its work met the building code.** Good work does not cure the missing license, because the statute bars unlicensed contractors from enforcing contracts at all.\n\n**Cub may recover the $80,000 contract price but must pay a fine.** That is the result for a revenue-raising license, which anyone paying the fee can get.",
+      "text": "The answer is that Cub may recover nothing, because the license protects the public. Whether an unlicensed party can enforce its contract depends on the license's purpose, and a license that requires an exam on the building code and a bond is regulatory.\n\n**Cub may recover nothing, because the license protects the public.** This is the answer. A regulatory license protects the public by requiring proof of skill or character. A contract made without one is unenforceable, and the unlicensed party cannot recover for the work, even work done well.\n\n**Cub may recover the $75,000 reasonable value of its work, to prevent unjust enrichment.** This reaches for quasi-contract to get around the missing license. Courts generally refuse that too, because letting an unlicensed contractor collect the value of its work would undercut the statute's protection of the public.\n\n**Cub may recover the $80,000 contract price, because its work met the building code.** The quality of the work does not cure the missing license. The statute protects the public by keeping unlicensed contractors from enforcing their contracts at all, not by checking each job after the fact.\n\n**Cub may recover the $80,000 contract price but must pay a fine.** This is the rule for a revenue-raising license, one that anyone who pays the fee can get. There the contract is enforceable, though the person may owe the fee and a penalty. A license that requires an exam and a bond is more than a fee.\n\nThe code-compliant work and the $75,000 reasonable value are there to make Polar's refusal look unfair. They do not change the rule.",
       "followups": [
         "What if the license only required paying a fee?",
         "Does the same rule apply to unlicensed accountants?",
         "What is quasi-contract recovery normally used for?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00125.mcq-concept.v2",
+      "id": "MCQ-REG-00125.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The effect of a missing license depends on its purpose.\n\n| License | Purpose | How to spot it | Contract made without it |\n|---|---|---|---|\n| Regulatory | Protect the public | An exam, experience, or a bond | Unenforceable; no recovery for the work, even work done well |\n| Revenue-raising | Collect money | Anyone who pays the fee can get it | Enforceable; the person may owe the fee and a penalty |\n\nA regulatory statute works only if unlicensed parties cannot collect when their work happens to turn out well. So courts deny recovery on the contract and generally deny quasi-contract too.\n\nThe building license requires an exam and a bond to protect the public, so Cub recovers nothing.\n\nSee [Licensing Statutes and Noncompete Agreements](/reg/business-law/contracts#licensing-statutes-and-noncompete-agreements).",
+      "text": "This question tests how a licensing statute affects a contract made by someone who lacks the license. Building an addition is lawful work; the problem is who did it.\n\nCourts decide by asking what the license is for:\n\n| License | Purpose | How to spot it | Contract made without it |\n|---|---|---|---|\n| Regulatory | Protect the public | An exam, experience, or a bond | Unenforceable; no recovery for the work, even work done well |\n| Revenue-raising | Collect money | Anyone who pays the fee can get it | Enforceable; the person may owe the fee and a penalty |\n\nA regulatory statute works only if it has teeth. If an unlicensed contractor could collect whenever its work turned out fine, there would be little reason to pass the exam or post the bond first. So courts deny recovery on the contract, and generally deny a quasi-contract recovery of the work's reasonable value as well.\n\nHere, the state requires contractors to pass an exam on the building code and post a bond, and says why: to protect the public from unsafe work. That makes the license regulatory. Cub never obtained it, so its contract with Polar is unenforceable, and Cub recovers nothing, neither the $80,000 price nor the $75,000 reasonable value. See [Licensing Statutes and Noncompete Agreements](/reg/business-law/contracts#licensing-statutes-and-noncompete-agreements).",
       "followups": [
         "How can I tell a regulatory license from a revenue one?",
         "How is this different from a contract with an illegal purpose?",
         "What does a person lacking a revenue license owe?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00125.mcq-explain-choices": 2,
-    "MCQ-REG-00125.mcq-concept": 2,
+    "MCQ-REG-00125.mcq-explain-choices": 3,
+    "MCQ-REG-00125.mcq-concept": 3,
     "MCQ-REG-00125.mcq-remember": 1
   }
 }

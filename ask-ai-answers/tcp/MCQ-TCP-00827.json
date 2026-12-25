@@ -3,28 +3,28 @@
   "hash": "ad8b662a3762",
   "answers": [
     {
-      "id": "MCQ-TCP-00827.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00827.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $13,000. Only AMT from deferral items becomes a minimum tax credit. Recompute the AMT with the exclusion items only, and subtract it from the actual AMT.\n\n**$974.** This recomputes with only the ISO exercise, which is the wrong direction. The recomputation keeps the exclusion items, not the deferral item.\n\n**$3,574.** This is the AMT from the exclusion items alone, the part never recovered.\n\n**$13,000.** This is the answer. Exclusion items alone give $3,574 of AMT, and $16,574 - $3,574 = $13,000.\n\n**$16,574.** This treats all the AMT as a credit. State and local taxes and private activity bond interest never reverse.",
+      "text": "The answer is $13,000. Only AMT caused by deferral items becomes a minimum tax credit. To find it, recompute the AMT counting only the exclusion items and subtract that amount from the actual AMT.\n\n**$974.** This recomputes the AMT counting only the ISO exercise: AMTI of $250,000, less $90,100, times 26% is $41,574, which is $974 more than the regular tax. That is the AMT the deferral item would cause on its own, but the method works the other way: figure the AMT from the exclusion items alone, and the credit is everything above it. On top of the exclusion items, the ISO exercise adds far more AMT than it would alone.\n\n**$3,574.** This is the AMT counting only the exclusion items: AMTI of $260,000, less $90,100, is $169,900, and 26% of that is $44,174, which exceeds the $40,600 regular tax by $3,574. That amount is the permanent cost, the part never recovered, not the credit.\n\n**$13,000.** This is the answer: $16,574 - $3,574.\n\n**$16,574.** This treats all of the AMT as a credit. The state and local tax add-back and the private activity bond interest are exclusion items that never reverse, so the AMT they cause is never recovered.\n\n| Item | Kind |\n|---|---|\n| State and local taxes ($40,000) | Exclusion |\n| Private activity bond interest ($20,000) | Exclusion |\n| ISO bargain element ($50,000) | Deferral |",
       "followups": [
         "How does Jules use the $13,000 credit in 2027?",
         "Is the charitable deduction an exclusion item?",
         "What happens to the credit when Jules sells the shares?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00827.mcq-concept.v2",
+      "id": "MCQ-TCP-00827.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Some AMT is only timing. The ISO bargain element is taxed by AMT now and reverses when the shares are sold, so that tax comes back as a credit. Other items never reverse.\n\n- **Deferral items** (ISO bargain element, depreciation adjustment) create a credit.\n- **Exclusion items** (standard deduction and state tax add-backs, private activity bond interest) do not.\n\nThe credit is the actual AMT minus the AMT figured with exclusion items only. It carries forward indefinitely against regular tax, down to the tentative minimum tax.\n\nSee [The Minimum Tax Credit](/tcp/individual-compliance-and-tax-planning#the-minimum-tax-credit).",
+      "text": "The question tests how much AMT comes back as a minimum tax credit.\n\nThe idea: some AMT is only a timing difference. The ISO bargain element, for example, is taxed by the AMT now and reverses later, when the shares are sold. Tax paid on items like that is really a prepayment, so the Code gives it back as a credit. Other items never reverse, so AMT caused by them is a permanent cost.\n\nThe rule: deferral items (the ISO bargain element, the depreciation adjustment) create a credit. Exclusion items (the add-backs for the standard deduction and for state and local taxes, and private activity bond interest) do not. To measure the credit, recompute the AMT counting only the exclusion items; the credit is the actual AMT minus that amount. It carries forward indefinitely and reduces regular tax in a later year only to the extent regular tax exceeds that year's tentative minimum tax.\n\nApplied to Jules: with only the $40,000 tax add-back and the $20,000 of bond interest, AMTI is $260,000, and the AMT would be $44,174 - $40,600 = $3,574. The actual AMT is $16,574, so $13,000 becomes a credit. That equals 26% of the $50,000 ISO bargain element, since all of it is taxed at 26%.\n\nSee [The Minimum Tax Credit](/tcp/individual-compliance-and-tax-planning#the-minimum-tax-credit).",
       "followups": [
         "Can the credit be carried back to earlier years?",
         "Why is private activity bond interest an exclusion item?",
         "Can using the credit ever create AMT?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00827.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00827.mcq-explain-choices": 2,
-    "MCQ-TCP-00827.mcq-concept": 2,
+    "MCQ-TCP-00827.mcq-explain-choices": 3,
+    "MCQ-TCP-00827.mcq-concept": 3,
     "MCQ-TCP-00827.mcq-steps": 1
   }
 }

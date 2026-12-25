@@ -3,16 +3,16 @@
   "hash": "c893733727e7",
   "answers": [
     {
-      "id": "MCQ-BAR-01248.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01248.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 0.20. Debt-to-assets is liabilities over total assets. A debt-to-equity ratio of 0.25 means assets are 1.25 times equity.\n\n**0.20.** This is the answer. Equity is $2,000,000 ÷ 1.25 = $1,600,000, so liabilities are $400,000. Then $400,000 ÷ $2,000,000 = 0.20.\n\n**0.25.** This repeats the debt-to-equity ratio. Debt-to-assets divides by total assets, which are larger than equity, so it is lower.\n\n**0.80.** This is equity over assets, $1,600,000 ÷ $2,000,000. It shows the owners' share, not the creditors'.\n\n**1.25.** This is assets over equity, the equity multiplier. The ratio asked for puts liabilities on top instead.",
+      "text": "The answer is 0.20. Debt-to-assets is total liabilities ÷ total assets, and because assets equal liabilities plus equity, it can be worked out from debt-to-equity.\n\n**0.20.** This is the answer. A debt-to-equity ratio of 0.25 means liabilities are 0.25 of equity, so total assets are 1.25 of equity. Equity is $2,000,000 ÷ 1.25 = $1,600,000, liabilities are $400,000, and $400,000 ÷ $2,000,000 = 0.20.\n\n**0.25.** This is the debt-to-equity ratio itself. The two ratios share a numerator but not a denominator: total assets are larger than equity, so debt-to-assets is always lower than debt-to-equity when a company has any liabilities.\n\n**0.80.** This is equity ÷ total assets, $1,600,000 ÷ $2,000,000, the share of assets financed by the owners. Debt-to-assets is the rest, the share financed by creditors: 1 - 0.80 = 0.20.\n\n**1.25.** This is total assets ÷ equity, the equity multiplier from the DuPont model, which equals 1 + debt-to-equity. It puts assets, not liabilities, in the numerator.\n\n| Ratio | Computation | Bear |\n|---|---|---:|\n| Debt-to-equity | $400,000 ÷ $1,600,000 | 0.25 |\n| Debt-to-assets | $400,000 ÷ $2,000,000 | 0.20 |\n| Equity to assets | $1,600,000 ÷ $2,000,000 | 0.80 |\n| Equity multiplier | $2,000,000 ÷ $1,600,000 | 1.25 |\n\nEarnings before interest and taxes and interest expense give times interest earned of 8.0x, a separate solvency measure that the question does not ask for.",
       "followups": [
         "What would debt-to-assets be if debt-to-equity were 1.0?",
         "How does times interest earned differ from these ratios?",
         "Why do lenders put coverage ratios in loan covenants?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01248.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01248.mcq-explain-choices": 2,
+    "MCQ-BAR-01248.mcq-explain-choices": 3,
     "MCQ-BAR-01248.mcq-concept": 1,
     "MCQ-BAR-01248.mcq-steps": 1
   }

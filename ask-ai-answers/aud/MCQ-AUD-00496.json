@@ -3,33 +3,33 @@
   "hash": "8dd58e9ddd26",
   "answers": [
     {
-      "id": "MCQ-AUD-00496.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00496.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The controller's review of each bill-and-hold sale before it is recorded.\" A control over a significant risk must be tested in the current period, even if unchanged.\n\n**The approval of purchase orders over $5,000.** It is unchanged, was tested last year, and addresses no significant risk. Year 2 evidence may be used.\n\n**The monthly reconciliation of the payables subledger to the general ledger.** The same applies. It does not address the bill-and-hold risk.\n\n**The ERP's automated three-way match.** Automation does not change the rule. It is unchanged and tied to no significant risk.\n\n**The controller's review of each bill-and-hold sale.** This is the answer. It addresses the only significant risk, so prior-year evidence cannot support relying on it.",
+      "text": "The answer is the controller's review of each bill-and-hold sale before it is recorded. Under AU-C 330, a control that addresses a significant risk must be tested in the current period, even if it has not changed and was tested last year.\n\n**The approval of purchase orders over $5,000.** This control has not changed, as inquiry combined with inspection showed, it was tested in Year 2, and it does not address a significant risk. So Honeycomb may use the Year 2 evidence of its operating effectiveness in the Year 3 audit.\n\n**The monthly reconciliation of the payables subledger to the general ledger.** The same reasoning applies. It is unchanged, it was tested last year, and it does not address the bill-and-hold risk, so the Year 2 evidence may be used.\n\n**The ERP's automated three-way match.** This control is also unchanged and was tested last year, and it does not address a significant risk. Being automated does not change the rule: the Year 2 evidence may be used, as for any other unchanged control outside a significant risk.\n\n**The controller's review of each bill-and-hold sale.** This is the answer. Improper recognition of revenue on bill-and-hold sales is the only significant risk in Year 3, and this review is the control that addresses it. AU-C 330 does not allow reliance on prior-audit evidence for such a control, so Honeycomb must test it in the current audit, whatever the Year 2 results were.\n\nHoneycomb may choose to test the other three controls this year too, and it should test some controls in each audit. The question asks which one it must test.",
       "followups": [
         "How long can Honeycomb keep using the Year 2 evidence?",
         "What if the three-way match had changed in Year 3?",
         "Would Honeycomb test all four controls if Bear were an issuer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00496.mcq-concept.v2",
+      "id": "MCQ-AUD-00496.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A nonissuer's auditor may use prior-audit evidence about a control after confirming it has not changed, through inquiry combined with observation or inspection. Such a control must still be tested at least once every third audit, with some controls tested each year.\n\nThe exception is a control that addresses a **significant risk**. It must be tested in the current period. PCAOB audits of issuers allow no rotation at all.\n\nSo of Bear's four unchanged controls, only the bill-and-hold review must be tested in Year 3.\n\nSee [Using Evidence From Prior Audits](/aud/audit-evidence-and-procedures/tests-of-controls#using-evidence-from-prior-audits).",
+      "text": "This question tests when an auditor may use evidence about controls from a prior audit.\n\nThe idea is that a control tested last year and unchanged since is probably still working, so a nonissuer's auditor need not retest everything every year. But that shortcut has limits, and the AICPA and PCAOB draw them differently.\n\n| Rule | AICPA (AU-C 330, nonissuers) | PCAOB (issuers) |\n|---|---|---|\n| Use prior-audit evidence? | Yes, after confirming the control has not changed, through inquiry combined with observation or inspection | No rotation: evidence each year about each control relied on |\n| How long? | Test at least once every third audit, and test some controls in each audit | Every year, though prior knowledge can reduce the testing |\n| Controls over a significant risk | Tested in the current period | Tested every year like the rest |\n\nBear Co. is a nonissuer, so AU-C 330 applies. All four controls were tested in Year 2 and are unchanged, so each would qualify for the shortcut, except that the controller's review of bill-and-hold sales addresses the only significant risk in Year 3. Prior-audit evidence cannot support reliance on that control. Honeycomb must test it in Year 3, and it may carry the Year 2 evidence forward for the other three. See [Using Evidence From Prior Audits](/aud/audit-evidence-and-procedures/tests-of-controls#using-evidence-from-prior-audits).",
       "followups": [
         "Why does a significant risk rule out prior-year evidence?",
         "How is benchmarking different from the every-third-audit rule?",
         "Is inquiry alone enough to show a control is unchanged?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00496.mcq-explain-choices": 2,
-    "MCQ-AUD-00496.mcq-concept": 2,
+    "MCQ-AUD-00496.mcq-explain-choices": 3,
+    "MCQ-AUD-00496.mcq-concept": 3,
     "MCQ-AUD-00496.mcq-remember": 1
   }
 }

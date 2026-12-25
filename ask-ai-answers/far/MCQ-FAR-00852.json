@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00852.mcq-concept.v2",
+      "id": "MCQ-FAR-00852.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Fixed asset turnover shows the sales produced per dollar invested in property, plant, and equipment. It is especially useful for capital-intensive businesses such as manufacturers and utilities.\n\nFixed asset turnover = net sales ÷ average net fixed assets\n\n- **Net:** after accumulated depreciation, not at cost.\n- **Average:** sales cover the whole year, so average the beginning and ending balances.\n\nA higher number means more sales from the same plant. Total assets belong in a different ratio, total asset turnover. See [Fixed Asset Turnover](/far/specialized-reporting/financial-ratio-analysis#fixed-asset-turnover).",
+      "text": "Fixed asset turnover measures how many dollars of sales a company produces from each dollar invested in property, plant, and equipment. It is an activity ratio, and the chapter notes it is especially useful for capital-intensive businesses such as manufacturers and utilities, where plant is the main investment.\n\nFixed asset turnover = net sales ÷ average net fixed assets\n\nTwo parts of the denominator matter:\n\n- **Net, not cost.** Fixed assets are measured after accumulated depreciation, at their carrying amount on the balance sheet.\n- **Average, not one date.** Sales are a flow earned over the whole year, so they are compared with the average of the beginning and ending balances, the plant actually in use during the year.\n\nFor Panda:\n\n| | January 1 | December 31 |\n|---|---:|---:|\n| PP&E at cost | $2,000,000 | $2,400,000 |\n| Accumulated depreciation | (800,000) | (1,000,000) |\n| Net PP&E | $1,200,000 | $1,400,000 |\n\nAverage net PP&E is ($1,200,000 + $1,400,000) ÷ 2 = $1,300,000, so turnover is $3,900,000 ÷ $1,300,000 = 3.00 times. A higher number means more sales from the same plant; a low one may indicate over-investment or unused capacity. Total asset turnover, by contrast, divides by all assets: $3,900,000 ÷ $2,600,000 = 1.50 times. See [Fixed Asset Turnover](/far/specialized-reporting/financial-ratio-analysis#fixed-asset-turnover).",
       "followups": [
         "Does DuPont analysis use fixed or total asset turnover?",
         "Which industries rely most on fixed asset turnover?",
         "Why is a higher fixed asset turnover better?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00852.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00852.mcq-explain-choices": 1,
-    "MCQ-FAR-00852.mcq-concept": 2,
+    "MCQ-FAR-00852.mcq-concept": 3,
     "MCQ-FAR-00852.mcq-steps": 1
   }
 }

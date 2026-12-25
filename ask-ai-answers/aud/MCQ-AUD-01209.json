@@ -3,33 +3,33 @@
   "hash": "dfa36e86a1f5",
   "answers": [
     {
-      "id": "MCQ-AUD-01209.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01209.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is pass with deficiencies. The team found a deficiency that is not significant, so the system is suitably designed and complied with except for what the report describes.\n\n**Pass.** A pass means no deficiencies were found. The team found one: independence evaluations were not documented on 2 of 12 engagements.\n\n**Fail.** A fail requires significant deficiencies, meaning the system as a whole does not provide reasonable assurance. The team concluded it still does.\n\n**Pass with deficiencies.** This is the answer. The deficiency is real but does not undermine the system as a whole, and the report itself describes it.\n\n**Pass, with the deficiencies in a separate letter.** A separate letter of findings and recommendations may be issued, but it cannot keep a deficiency out of the rating.\n\nFollowing the AICPA's quality management standards does not change the rating.",
+      "text": "The answer is pass with deficiencies. The team found a deficiency that is not significant, and pass with deficiencies means the system of quality management is suitably designed and complied with except for the deficiencies the report describes.\n\n**Pass.** A pass rating means the review team found no deficiencies. It found one: the missing documentation of independence evaluations on 2 of the 12 engagements reviewed. So the rating must reflect it.\n\n**Fail.** A fail rating requires significant deficiencies, meaning the system as a whole does not provide reasonable assurance of performing and reporting in conformity with professional standards. The team concluded the opposite: the system as a whole still provides that assurance.\n\n**Pass with deficiencies.** This is the answer. The deficiency is real but does not undermine the system as a whole, so the report gives a rating of pass with deficiencies and describes the deficiency in the report itself.\n\n**Pass, with the deficiencies in a separate letter.** This blends two ideas. A peer review team may issue a separate letter detailing findings and recommendations, but a deficiency still affects the rating: under pass with deficiencies, the deficiencies are described in the report. A pass rating is only for a review that identifies no deficiencies.\n\nFollowing the AICPA's quality management standards is there to distract. It spares Honeycomb & Hollow a second, GAGAS-only system of quality management, but it does not exempt the firm from the GAGAS peer review or change the rating.",
       "followups": [
         "Must the firm post this report on its website?",
         "What would make the deficiency a significant deficiency?",
         "How often must the firm undergo a peer review?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01209.mcq-concept.v2",
+      "id": "MCQ-AUD-01209.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A peer review asks whether an audit organization's quality management system gives reasonable assurance of performing and reporting in conformity with professional standards. The rating gives the answer.\n\n| Rating | What the team found |\n|---|---|\n| Pass | No deficiencies |\n| Pass with deficiencies | Deficiencies, none significant |\n| Fail | Significant deficiencies: the system as a whole does not provide reasonable assurance |\n\nThe team weighs the nature, causes, patterns, and pervasiveness of its findings. Here the missing documentation is a deficiency but not a significant one, so the rating is pass with deficiencies. See [Peer Review Ratings and Reports](/aud/attestation-and-review-engagements/governmental-auditing#peer-review-ratings-and-reports).",
+      "text": "This question tests the three GAGAS peer review ratings. A peer review asks whether an audit organization's system of quality management gives reasonable assurance that it performs and reports in conformity with professional standards. The rating tells readers how close the answer came to yes.\n\n| Rating | What the team found | Meaning |\n|---|---|---|\n| Pass | No deficiencies | The system works |\n| Pass with deficiencies | Deficiencies, none significant | The system is suitably designed and complied with, except for the deficiencies the report describes |\n| Fail | Significant deficiencies | The system as a whole does not provide reasonable assurance |\n\nThe team chooses the rating by weighing the nature, causes, patterns, and pervasiveness of what it found, alone and together.\n\nEvery GAGAS audit organization must obtain an external peer review at least once every three years. A CPA firm that already follows the quality management standards of the AICPA, the IAASB, or the PCAOB does not need a second system, but it still needs the peer review.\n\nHoneycomb & Hollow's team found that independence evaluations were not documented on 2 of 12 engagements and concluded that this is a deficiency but not a significant one, since the system as a whole still provides reasonable assurance. That fits the middle row: pass with deficiencies. See [Peer Review Ratings and Reports](/aud/attestation-and-review-engagements/governmental-auditing#peer-review-ratings-and-reports).",
       "followups": [
         "Who must see the peer review report?",
         "What did the 2024 revision change about quality management?",
         "Does the separate letter have to be made public?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01209.mcq-explain-choices": 2,
-    "MCQ-AUD-01209.mcq-concept": 2,
+    "MCQ-AUD-01209.mcq-explain-choices": 3,
+    "MCQ-AUD-01209.mcq-concept": 3,
     "MCQ-AUD-01209.mcq-remember": 1
   }
 }

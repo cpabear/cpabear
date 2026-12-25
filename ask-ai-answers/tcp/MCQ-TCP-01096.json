@@ -3,16 +3,16 @@
   "hash": "90bb7a918483",
   "answers": [
     {
-      "id": "MCQ-TCP-01096.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01096.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $150,000. A large corporation can use last year's tax only for the first installment, so by the third it must have paid 75% of its 2026 tax.\n\n**$47,250.** This treats Grizzly as not large: three payments of 25% × $63,000 = $15,750. Taxable income of $1,100,000 in 2023 makes it large.\n\n**$115,750.** This is $15,750 plus two payments of 25% × $200,000 = $50,000. The second must also make up the $34,250 by which the first fell short.\n\n**$150,000.** This is the answer: 75% × $200,000. The second payment is $50,000 plus the $34,250 shortfall, $84,250.\n\n**$200,000.** This is the full year's payment. The last $50,000 is not due until December 15.",
+      "text": "The answer is $150,000. A large corporation may base only its first installment on last year's tax; everything due after that is measured against the current year, so by the third installment it must have paid 75% of its 2026 tax.\n\n**$47,250.** This treats Grizzly as not large and pays 25% × $63,000 = $15,750 a quarter, three times. A corporation is large if its taxable income was $1,000,000 or more in any of the 3 preceding years. Grizzly's 2023 income of $1,100,000 makes it large for 2026, even though 2024 and 2025 were lower.\n\n**$115,750.** This uses last year's tax for the first installment ($15,750) and the current year's for the next two ($50,000 each). It misses that the second installment must also make up the $34,250 by which the first fell short of $50,000.\n\n**$150,000.** This is the answer: $15,750 + $84,250 + $50,000, which is 75% × $200,000. The smaller first installment only delays part of the payment by one quarter.\n\n**$200,000.** This is the whole year's required annual payment. The fourth installment, $50,000, is not due until December 15, so only $150,000 is due by September 15.\n\n| Installment | Amount | Basis |\n|---|---|---|\n| April 15 | $15,750 | 25% of 2025's $63,000 |\n| June 15 | $84,250 | $50,000 plus the $34,250 shortfall |\n| September 15 | $50,000 | 25% of $200,000 |",
       "followups": [
         "What if Grizzly's 2023 income had been $900,000?",
         "How would the annualized method change these installments?",
         "How is the underpayment penalty computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01096.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01096.mcq-explain-choices": 2,
+    "MCQ-TCP-01096.mcq-explain-choices": 3,
     "MCQ-TCP-01096.mcq-concept": 1,
     "MCQ-TCP-01096.mcq-steps": 1
   }

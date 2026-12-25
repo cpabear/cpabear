@@ -3,28 +3,28 @@
   "hash": "222b0fef7d7a",
   "answers": [
     {
-      "id": "MCQ-BAR-01324.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01324.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $180,000 unfavorable. The mix variance uses budgeted contribution margin, and sales moved toward the kayak with the lower margin.\n\n**$180,000 unfavorable.** This is the answer. Of 12,000 kayaks sold, Touring fell from 40% to 25%, losing $540,000. Fishing rose from 60% to 75%, gaining $360,000.\n\n**$300,000 favorable.** This is the whole sales volume variance. It also includes the effect of selling more kayaks in total.\n\n**$480,000 favorable.** This is the quantity variance, 2,000 extra kayaks at the $240 average margin. It holds the mix at budget.\n\n**$540,000 favorable.** This uses prices instead of margins. Fishing sells for more but earns $100 less per kayak.",
+      "text": "The answer is $180,000 unfavorable. The sales mix variance is measured with budgeted contribution margin per unit, so a shift toward a higher-priced product hurts when that product earns less margin.\n\n**$180,000 unfavorable.** This is the answer. The mix moved from 40% Touring and 60% Fishing to 3,000 ÷ 12,000 = 25% and 9,000 ÷ 12,000 = 75%. Touring: (25% - 40%) × 12,000 × $300 = $540,000 U. Fishing: (75% - 60%) × 12,000 × $200 = $360,000 F. Net $180,000 U.\n\n**$300,000 favorable.** This is the whole sales volume variance: (3,000 - 4,000) × $300 = $300,000 U for Touring and (9,000 - 6,000) × $200 = $600,000 F for Fishing. It is the sum of the mix variance and the quantity variance, not the mix variance alone.\n\n**$480,000 favorable.** This is the sales quantity variance: 2,000 extra kayaks × the budgeted average contribution margin of $240 (40% × $300 + 60% × $200). It holds the budgeted mix, so it cannot show the shift.\n\n**$540,000 favorable.** This applies the mix shift to budgeted prices: (25% - 40%) × 12,000 × $900 + (75% - 60%) × 12,000 × $1,200. It reads the shift toward Fishing as good news because Fishing has the higher price. But Fishing earns $200 of contribution margin against $300 for Touring, so the shift lowers profit.\n\nThe sales manager's note is the trap. A favorable mix variance means a shift toward products with higher contribution margins per unit, not higher prices.",
       "followups": [
         "What if Polar had sold 10,000 kayaks in total?",
         "Would actual prices change the mix variance?",
         "What if both kayaks had the same contribution margin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01324.mcq-concept.v2",
+      "id": "MCQ-BAR-01324.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Selling more of one product and less of another changes profit, even with the same total units. The sales mix variance shows that effect:\n\n(actual mix % - budgeted mix %) × total actual units × budgeted CM per unit\n\nA favorable result means a shift toward higher contribution margins, not higher prices.\n\nHere sales moved toward the Fishing kayak. It costs more to buy but earns $100 less margin than Touring, so the mix variance is unfavorable. Extra volume still left total sales volume favorable.\n\nSee [Worked Example: Bear Co. Multi-Product Sales](/bar/business-analysis-historical/mix-yield-and-sales-variances#worked-example-bear-co-multi-product-sales).",
+      "text": "The question tests the sales mix variance, and why it is measured in budgeted contribution margin per unit rather than price.\n\nThe idea: when a company sells several products, selling more of one and less of another changes profit even if total units are unchanged, because the products earn different margins. The mix variance isolates that effect: it asks what the change in proportions did, at the actual total units, with each product's budgeted margin.\n\nThe rule:\n\nSales mix variance = (actual mix % - budgeted mix %) × total actual units × budgeted CM per unit\n\nA favorable mix variance means the mix shifted toward products with higher contribution margins per unit, not higher prices.\n\nApplied to Polar: the budget was 40% Touring and 60% Fishing, and actual sales were 25% and 75% of 12,000 kayaks. Touring loses 15 points × 12,000 × $300 = $540,000, and Fishing gains 15 points × 12,000 × $200 = $360,000, a net $180,000 unfavorable. Fishing sells for more, $1,200 against $900, but it earns $100 less margin per kayak, so trading Touring sales for Fishing sales cost profit. The extra 2,000 kayaks, a $480,000 favorable quantity variance, more than made up for it, and the volume variance was $300,000 favorable.\n\nThe chapter's [Worked Example: Bear Co. Multi-Product Sales](/bar/business-analysis-historical/mix-yield-and-sales-variances#worked-example-bear-co-multi-product-sales) and its exam tip make the same point.",
       "followups": [
         "How should Polar set its sales team's targets?",
         "Why is the mix variance based on actual total units?",
         "What would the mix variance be in revenue terms?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01324.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01324.mcq-explain-choices": 2,
-    "MCQ-BAR-01324.mcq-concept": 2,
+    "MCQ-BAR-01324.mcq-explain-choices": 3,
+    "MCQ-BAR-01324.mcq-concept": 3,
     "MCQ-BAR-01324.mcq-steps": 1
   }
 }

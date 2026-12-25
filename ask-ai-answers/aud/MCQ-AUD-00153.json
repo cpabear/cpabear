@@ -3,33 +3,33 @@
   "hash": "c778128885e3",
   "answers": [
     {
-      "id": "MCQ-AUD-00153.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00153.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is only in the written communication, whose use is restricted. Kodiak is a nonissuer that did not engage its auditor to report on internal control, so the weakness stays out of the auditor's report.\n\n**In an adverse opinion on internal control in the auditor's report.** An opinion on internal control requires an integrated audit, which Kodiak did not engage (AU-C 940).\n\n**In an emphasis-of-matter paragraph in the auditor's report.** That paragraph is for matters properly presented or disclosed in the statements. A control weakness is not one.\n\n**In a qualified opinion on the financial statements.** With the adjustments recorded, the statements are fairly presented. A control weakness alone does not modify the opinion.\n\n**Only in the written communication, whose use is restricted.** This is the answer. Its use is limited to management, governance, others within the organization, and required governmental authorities. The bank is not an intended user.",
+      "text": "The answer is only in the written communication, whose use is restricted. For a nonissuer that has not engaged its auditor to report on internal control, a material weakness is communicated privately, in writing, to those charged with governance and management, under an alert that restricts its use. It does not appear in the auditor's report.\n\n**In an adverse opinion on internal control in the auditor's report.** An opinion on internal control comes from an integrated audit, which a nonissuer has only if it engages its auditor for one under AU-C 940. Kodiak has not, so there is no opinion on internal control to make adverse.\n\n**In an emphasis-of-matter paragraph in the auditor's report.** An emphasis-of-matter paragraph draws attention to a matter appropriately presented or disclosed in the financial statements. A control weakness is not such a matter.\n\n**In a qualified opinion on the financial statements.** The opinion on the financial statements depends on whether they are fairly presented, and after Kodiak recorded the proposed adjustments, they are. A control weakness does not by itself modify that opinion, so the opinion is unmodified.\n\n**Only in the written communication, whose use is restricted.** This is the answer. The communication carries an alert restricting its use to management, those charged with governance, others within the organization, and any governmental authority to which the auditor must report. Kodiak's bank is not in that group, so it is not an intended user, and the report it receives says nothing about the weakness.\n\nThe bank's question is the stem's twist. It invites the idea that a material weakness must be reported somewhere public, but for a nonissuer without an integrated audit, there is no public place for it.",
       "followups": [
         "Who may use the written communication of deficiencies?",
         "How would an integrated audit change the reporting?",
         "Why doesn't the weakness modify the financial statement opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00153.mcq-concept.v2",
+      "id": "MCQ-AUD-00153.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A nonissuer's control problems stay in a private letter unless it hires the auditor to report on internal control.\n\n- Significant deficiencies and material weaknesses go **in writing** to governance and management, with an **alert restricting use** to them, others within the organization, and required governmental authorities.\n- The financial statement opinion depends on **fair presentation**. A control weakness alone does not modify it.\n- A material weakness appears publicly only in an **integrated audit**: required for accelerated and large accelerated filers, **optional for nonissuers** (AU-C 940).\n\nSo Kodiak's bank cannot read about the weakness in the report. See [AICPA and PCAOB Differences](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#aicpa-and-pcaob-differences).",
+      "text": "This question tests where a nonissuer's material weakness is reported. In plain English, unless the company has hired its auditor to give an opinion on internal control, control problems stay in a private letter, and the public report covers only the financial statements.\n\nThe rules from the chapter:\n\n- Under AU-C 265, significant deficiencies and material weaknesses are communicated **in writing** to those charged with governance and to management.\n- The written communication includes an **alert restricting its use** to management, those charged with governance, others within the organization, and any governmental authority to which the auditor must report.\n- The opinion on the financial statements depends on whether they are **fairly presented**. A control weakness does not by itself modify it.\n- A material weakness appears in a public report only in an **integrated audit**, which is required for accelerated and large accelerated filers and **optional for nonissuers** under AU-C 940.\n\n| Situation | Where the material weakness appears |\n|---|---|\n| Issuer in an integrated audit | Written communication to the audit committee, plus an adverse opinion on internal control in the public report |\n| Nonissuer, no engagement under AU-C 940 | The restricted-use written communication only |\n\nKodiak is a nonissuer and has not engaged its auditor to report on internal control. It recorded every proposed adjustment, so the statements are presented fairly and the opinion on them is unmodified. The material weakness goes only into the written communication, and the bank, outside the restricted-use group, cannot read about it there. See [AICPA and PCAOB Differences](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#aicpa-and-pcaob-differences).",
       "followups": [
         "Could Kodiak engage its auditor for an integrated audit?",
         "When is the written communication due for Kodiak?",
         "Does Kodiak's management get the letter too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00153.mcq-explain-choices": 2,
-    "MCQ-AUD-00153.mcq-concept": 2,
+    "MCQ-AUD-00153.mcq-explain-choices": 3,
+    "MCQ-AUD-00153.mcq-concept": 3,
     "MCQ-AUD-00153.mcq-remember": 1
   }
 }

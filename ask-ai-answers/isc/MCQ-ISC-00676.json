@@ -3,33 +3,33 @@
   "hash": "475c53dc0840",
   "answers": [
     {
-      "id": "MCQ-ISC-00676.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00676.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the boundaries are too narrow, since they must cover the data's whole life cycle. With confidentiality in scope, backups and deletion handle the same confidential data.\n\n**Appropriate, since customers use only the application and production databases.** Boundaries follow what is needed to provide the services and meet commitments, not where customers work.\n\n**Appropriate, if the description says clearly that backups are outside.** That suits functions not needed for the service, such as invoicing. Backups and deletion are needed to meet confidentiality commitments.\n\n**Too narrow, since they must cover the data's whole life cycle.** This is the answer. Backup storage and the data operations team's deletion script belong inside.\n\n**Too narrow, since every system Polar operates must be inside.** The reason overshoots. Billing or HR systems can lie outside if not needed.",
+      "text": "The answer is that the boundaries are too narrow, since they must cover the data's whole life cycle. With confidentiality in scope, the nightly backups and the deletion script handle the same confidential data as the application, so they belong inside.\n\n**Appropriate, since customers use only the application and production databases.** The boundaries are not set by where customers work. They are the specific aspects of the infrastructure, software, people, procedures, and data needed to provide the services and meet the commitments. Polar copies customer data to backup storage every night and destroys it when a contract ends, and both handle the confidential data the examination covers.\n\n**Appropriate, if the description says clearly that backups are outside.** Stating clearly that a function is outside suits functions not needed to provide the services, such as invoicing user entities. Backups and the deletion of confidential data are needed to meet the confidentiality commitments, so they cannot be declared outside just by saying so.\n\n**Too narrow, since they must cover the data's whole life cycle.** This is the answer. When confidentiality or privacy is in scope, the boundaries cover the information's whole life cycle, including where copies are kept and how the data is disposed of. The backup storage and the data operations team's deletion script belong inside, along with the application and production databases.\n\n**Too narrow, since every system Polar operates must be inside.** The conclusion is right, but the reason overshoots. Not every system belongs inside: billing, marketing, and Polar's own HR records can lie outside. The test is whether a component is needed to provide the services and meet the commitments, not whether Polar runs it.",
       "followups": [
         "Which confidentiality criterion covers disposing of customer data?",
         "Would the boundaries change if only security were in scope?",
         "Are the data operations team's people inside the boundaries too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00676.mcq-concept.v2",
+      "id": "MCQ-ISC-00676.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Boundaries are the infrastructure, software, people, procedures, and data needed to provide the services. When confidentiality or privacy is in scope, they cover the information's **whole life cycle**, including copies and disposal.\n\nSo a copy on backup storage is still confidential data, and deleting it at contract end is how the commitment ends. Polar's backup storage and deletion script, with the team that runs it, belong inside. Stopping at the application and production databases is too narrow.\n\nSee [DC3: System Components and Boundaries](/isc/soc-engagements/the-system-description#dc3-system-components-and-boundaries).",
+      "text": "This question tests how the scope of a SOC 2® examination changes where the system's boundaries lie.\n\nThe idea: the boundaries of a system follow what the service needs. When the examination covers confidentiality, one of the things Polar promises is to protect customers' confidential information wherever it goes, so the system includes every place the information travels and every process that handles it, from the moment it enters to the moment it is destroyed. A copy on backup storage is still confidential data, and deleting it is how the confidentiality commitment ends.\n\nThe rule: under DC3, the boundaries are the specific aspects of the infrastructure, software, people, procedures, and data necessary to provide the services. When confidentiality or privacy is in scope, the boundaries cover the information's whole life cycle.\n\n| Stage of Polar's customer data | Component | Inside? |\n|---|---|---|\n| Use and storage | Polar Ledger and its production databases | Yes |\n| Nightly copies | Backup storage | Yes |\n| Disposal at contract end | The deletion script and the data operations team that runs it | Yes |\n\nA description that stops at the application and production databases would let the report appear to cover Polar's confidentiality commitments while omitting where copies of the data are kept and how they are destroyed. So the service auditor should view the boundaries as too narrow. See [DC3: System Components and Boundaries](/isc/soc-engagements/the-system-description#dc3-system-components-and-boundaries).",
       "followups": [
         "What are the five components of a system under DC3?",
         "Which functions may legitimately lie outside the boundaries?",
         "Can a criterion on disposal ever be called not relevant?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00676.mcq-explain-choices": 2,
-    "MCQ-ISC-00676.mcq-concept": 2,
+    "MCQ-ISC-00676.mcq-explain-choices": 3,
+    "MCQ-ISC-00676.mcq-concept": 3,
     "MCQ-ISC-00676.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "5ef30d2d7775",
   "answers": [
     {
-      "id": "MCQ-ISC-00363.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00363.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is all of the devices, because the network is not segmented. Any one of them could be used to reach the card data.\n\n**Only the payment terminals, because they read the cards.** The terminals are in scope, but so is the point-of-sale server and anything connected.\n\n**All of the devices, because the network is not segmented.** This is the answer. PCI DSS reaches any system connected to the card data or able to affect its security. A compromised time clock or office computer could give a way into the payment systems.\n\n**The payment terminals and the point-of-sale server only.** These two handle card data. They would be the whole scope only if Kodiak isolated them from the rest of the network.\n\n**Only the devices that store card data after authorization.** Systems that process or transmit card data are in scope too. A terminal that passes a card number on is in scope even if it keeps nothing.",
+      "text": "The answer is all of the devices, because the network is not segmented. On a flat network, every device could be used to reach the systems that handle card data, so every device is in scope, including the office computers and the time clock.\n\n**Only the payment terminals, because they read the cards.** The terminals are in scope, but so is every system that stores, processes, or transmits card data, starting with the point-of-sale server. And beyond those, any system connected to them is in scope too.\n\n**All of the devices, because the network is not segmented.** This is the answer. The payment terminals and the point-of-sale server make up the cardholder data environment. PCI DSS also reaches any system that could affect the security of that data, which means any system connected to it. With no firewall or other control between devices, an attacker who compromises the time clock or an office computer can reach the payment systems from there.\n\n**The payment terminals and the point-of-sale server only.** These two handle card data, so they form the cardholder data environment. That would be the scope if Kodiak isolated them from the rest of the network. Without segmentation, the office computers and time clock sit on the same network and could affect its security.\n\n**Only the devices that store card data after authorization.** Scope covers systems that process or transmit card data, not only those that store it, and any system connected to them. A terminal that reads a card and passes the number on is in scope even if it keeps nothing.\n\nThe detail that the office computers and the time clock never store, process, or transmit card data is the tempting one. It would take them out of scope only if something separated them from the systems that do.",
       "followups": [
         "Does PCI DSS require network segmentation?",
         "How would Kodiak take the time clock out of scope?",
         "What is the cardholder data environment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00363.mcq-concept.v2",
+      "id": "MCQ-ISC-00363.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Card data is only as safe as the weakest system that can reach it. So PCI DSS covers the **cardholder data environment** (the systems that store, process, or transmit account data) and any system that could affect the security of that data, which includes any system connected to it.\n\n**Network segmentation** means isolating that environment with firewalls or similar controls. PCI DSS does not require it, but it is how an entity shrinks its scope. On a flat, unsegmented network, every system is in scope.\n\nKodiak's office computers and time clock never touch card data, but they are connected to the systems that do. So they are in scope too. See [Scope](/isc/regulations-standards-and-frameworks/#scope-1).",
+      "text": "This question tests how far PCI DSS scope reaches, and the role network segmentation plays in shrinking it.\n\nThe idea: card data is only as safe as the weakest system that can reach it. So PCI DSS does not stop at the machines that handle card numbers. It covers the **cardholder data environment** (the systems that store, process, or transmit account data) and any system that could affect the security of that data, which includes any system connected to it.\n\nPCI DSS does not require **network segmentation**, isolating the cardholder data environment from the rest of the network with firewalls or similar controls. But segmentation is how an entity shrinks its scope. On a flat, unsegmented network, every system is in scope.\n\n| Device | Handles card data? | In scope on Kodiak's flat network? | In scope if segmented? |\n|---|---|---|---|\n| Payment terminals | Yes | Yes | Yes |\n| Point-of-sale server | Yes | Yes | Yes |\n| Office computers | No | Yes | No |\n| Time clock | No | Yes | No |\n\nKodiak's network has no firewall or other control between any of its devices. The office computers and the time clock never touch card data, but they are connected to the systems that do, and an attacker could use them as a way in. So every device on the network is within the scope of PCI DSS. See [Scope](/isc/regulations-standards-and-frameworks/#scope-1).",
       "followups": [
         "Which PCI DSS requirement covers network security controls?",
         "Is segmentation a requirement or a choice?",
         "Would a separate guest Wi-Fi network be in scope?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00363.mcq-explain-choices": 2,
-    "MCQ-ISC-00363.mcq-concept": 2,
+    "MCQ-ISC-00363.mcq-explain-choices": 3,
+    "MCQ-ISC-00363.mcq-concept": 3,
     "MCQ-ISC-00363.mcq-remember": 1
   }
 }

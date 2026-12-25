@@ -3,33 +3,33 @@
   "hash": "8d7502a26e37",
   "answers": [
     {
-      "id": "MCQ-AUD-01044.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-01044.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an adverse opinion. Panda has a misstatement problem, not a lack of evidence, and it is pervasive, reaching most of the statements.\n\n**An adverse opinion.** This is the answer. The $1,400,000 is well above the $300,000 materiality, and the errors run through revenue, receivables, inventory, property, and accrued liabilities. Material and pervasive misstatements that management will not correct call for an adverse opinion.\n\n**A disclaimer of opinion.** A disclaimer is for a lack of sufficient appropriate evidence. The auditor has the evidence.\n\n**A qualified opinion.** This fits material misstatements confined to a few accounts.\n\n**An unmodified opinion with an emphasis-of-matter paragraph.** Such a paragraph points to a matter that is properly presented. It cannot replace a modified opinion.\n\nTurning a loss into income shows materiality; the spread across accounts is what makes the errors pervasive.",
+      "text": "The answer is an adverse opinion. Two questions decide the opinion. What is the problem: a misstatement, or a lack of evidence? And how far does it reach: confined to a few accounts, or pervasive? Panda's problem is misstatement, and it reaches most of the statements.\n\n**An adverse opinion.** This is the answer. The uncorrected misstatements total $1,400,000 against materiality of $300,000, more than four times materiality ($1,400,000 ÷ $300,000 ≈ 4.7), so they are material. They are also pervasive, because they are not confined to specific accounts: they run through revenue, receivables, inventory, property, and accrued liabilities. Material and pervasive misstatements that management will not correct call for an adverse opinion.\n\n**A disclaimer of opinion.** A disclaimer answers an inability to obtain sufficient appropriate evidence. The auditor has the evidence; the problem is that the statements are misstated.\n\n**A qualified opinion.** A qualified opinion fits misstatements that are material but whose effect is confined to a few accounts. Panda's reach most of the statements.\n\n**An unmodified opinion with an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph points to a matter that is properly presented or disclosed. It cannot stand in for a modified opinion when the statements are materially misstated.\n\nOne fact needs care: the misstatements turn a net loss into reported net income. That shows how material they are, since turning a loss into a profit is one of the qualitative factors. But it is their spread across the accounts that makes them pervasive. A misstatement of net income confined to one item can be material without being pervasive.",
       "followups": [
         "What if the misstatements affected only revenue and receivables?",
         "What must the auditor tell those charged with governance here?",
         "How is a classification misstatement judged for materiality?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01044.mcq-concept.v3",
+      "id": "MCQ-AUD-01044.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "When material misstatements are not corrected, the auditor modifies the opinion. The form depends on the problem and how far it reaches:\n\n| Problem | Material, confined to a few accounts | Material and pervasive |\n|---|---|---|\n| Misstatement (the statements are wrong) | Qualified opinion | Adverse opinion |\n| Lack of evidence (the auditor cannot tell) | Qualified opinion | Disclaimer of opinion |\n\nMateriality asks whether the misstatement could influence users. Pervasiveness asks how far it reaches: an effect not confined to specific accounts or items is pervasive.\n\nPanda's $1,400,000 is well above $300,000 and turns a loss into income, so it is material. It reaches most of the statements, so it is pervasive. The auditor has its evidence, so the opinion is adverse. See [The Effect on the Opinion](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#the-effect-on-the-opinion).",
+      "text": "This question tests how uncorrected misstatements turn into an opinion.\n\nIf uncorrected misstatements are material, individually or in the aggregate, and management will not correct them, the financial statements are materially misstated and the auditor modifies the opinion. Which modification depends on what kind of problem it is and how far it reaches:\n\n| Problem | Material, confined to a few accounts | Material and pervasive |\n|---|---|---|\n| Misstatement (the statements are wrong) | Qualified opinion | Adverse opinion |\n| Lack of evidence (the auditor cannot tell) | Qualified opinion | Disclaimer of opinion |\n\nMateriality and pervasiveness are different judgments. Materiality asks whether the misstatements are large enough, in size or nature, to influence users. Pervasiveness asks how far they reach: an effect that is not confined to specific accounts or items, but runs through the statements, is pervasive.\n\nApplied to Panda, the misstatements total $1,400,000 against materiality of $300,000, and they turn a net loss into reported net income, a change in trend that is itself a qualitative sign of materiality. They are clearly material. They are pervasive because they reach revenue, receivables, inventory, property, and accrued liabilities, most of the statements, not because of the swing from loss to income; a net income misstatement confined to one item can be material but not pervasive. The auditor has sufficient appropriate evidence, so this is a misstatement problem, not an evidence problem.\n\nMaterial and pervasive misstatement means an adverse opinion. See [The Effect on the Opinion](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#the-effect-on-the-opinion).",
       "followups": [
         "Does the auditor reassess materiality before this evaluation?",
         "Can other errors offset a misstatement that is material alone?",
         "Do prior-period uncorrected misstatements count in the aggregate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01044.mcq-explain-choices": 3,
-    "MCQ-AUD-01044.mcq-concept": 3,
+    "MCQ-AUD-01044.mcq-explain-choices": 4,
+    "MCQ-AUD-01044.mcq-concept": 4,
     "MCQ-AUD-01044.mcq-remember": 2
   }
 }

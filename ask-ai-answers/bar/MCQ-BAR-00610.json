@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00610.mcq-concept.v2",
+      "id": "MCQ-BAR-00610.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Part of Kodiak's options was earned before the deal, so replacing that part is consideration. What is still to be earned, and anything extra Polar adds, is compensation.\n\n$$\\text{Acquiree award's fair-value-based measure} \\times \\frac{\\text{Precombination service completed}}{\\text{Greater of total and original service periods}}$$\n\nThe rest of the replacement award's value, including any excess over the acquiree award's, is compensation cost after the combination.\n\nHere the total period (3 years plus 1) equals the original 4, so the fraction is 3/4. A longer new vesting period would push more into compensation.\n\nSee [Transactions Separate from the Business Combination](/bar/technical-accounting-combinations-and-reporting/business-combinations#transactions-separate-from-the-business-combination).",
+      "text": "This question tests how an acquirer splits replacement share-based awards between the price of the business and pay for future work.\n\nThe idea: Kodiak's employees earned part of their options before the deal, by working for Kodiak. Replacing that earned part is something Polar owes as part of buying Kodiak, so it is consideration. The part still to be earned, and anything extra Polar adds, pays for work after the deal, so it is compensation.\n\nThe rule: the part included in the consideration transferred is\n\n$$\\text{Acquiree award's fair-value-based measure} \\times \\frac{\\text{Precombination service completed}}{\\text{Greater of total and original service periods}}$$\n\nThe rest of the replacement award's value, including any excess of its value over the acquiree award's value, is compensation cost after the combination.\n\n| Piece | Computation | Treatment |\n|---|---|---|\n| Earned part of Kodiak's award | $400,000 × 3/4 = $300,000 | Consideration transferred |\n| Unearned part of Kodiak's award | $400,000 × 1/4 = $100,000 | Postcombination compensation |\n| Excess of Polar's award | $440,000 - $400,000 = $40,000 | Postcombination compensation |\n\nUsing the greater of the two periods means that if the acquirer lengthens the vesting period, a larger share of the value goes to compensation. Here the total period, 3 years before plus 1 after, equals the original 4, so the fraction is 3/4. See [Transactions Separate from the Business Combination](/bar/technical-accounting-combinations-and-reporting/business-combinations#transactions-separate-from-the-business-combination).",
       "followups": [
         "How does the $300,000 affect goodwill?",
         "What if the original vesting period were five years?",
         "Are payments to sellers who stay on handled similarly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00610.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00610.mcq-explain-choices": 1,
-    "MCQ-BAR-00610.mcq-concept": 2,
+    "MCQ-BAR-00610.mcq-concept": 3,
     "MCQ-BAR-00610.mcq-steps": 1
   }
 }

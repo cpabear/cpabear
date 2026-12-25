@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00272.mcq-concept.v2",
+      "id": "MCQ-FAR-00272.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The **measurement alternative** is for equity securities without a readily determinable fair value, such as private company shares. An entity may elect it, investment by investment:\n\nCarrying amount = cost ± observable price changes - impairment\n\n- A price change counts only if it comes from an orderly transaction in the identical or a similar security of the same issuer. It goes to net income.\n- Impairment is assessed qualitatively at each reporting date.\n\nSo Kodiak uses the $46 price. See [The Measurement Alternative](/far/assets/investments#the-measurement-alternative).",
+      "text": "This question tests the measurement alternative for equity securities that do not have a readily determinable fair value, such as shares of a private company.\n\nEquity securities without significant influence are normally measured at fair value through net income. A private company's shares, though, have no market price to remeasure to. So an entity may elect, investment by investment, to carry such shares at:\n\nCarrying amount = cost ± observable price changes - impairment\n\nAn observable price change comes from an orderly transaction in the identical or a similar security of the same issuer, and it moves the carrying amount up or down through net income. At each reporting date, the entity also makes a qualitative assessment of impairment and, if the shares are impaired, writes them down to fair value, with the loss in net income.\n\nFor Kodiak:\n\n| Item | Amount |\n|---|---:|\n| Cost | $400,000 |\n| June sale of identical shares at $46 (10,000 × $46 = $460,000) | 60,000 |\n| Impairment (none indicated) | 0 |\n| Carrying amount, December 31, Year 2 | $460,000 |\n\n```journal\nDr. Investment in Cub[a] 60,000\nCr. Unrealized holding gain (net income)[g] 60,000\n```\n\nThe $5,000 dividend is dividend income, and the $480,000 from Kodiak's own model is not an observable price. That is why the answer is $460,000. See [The Measurement Alternative](/far/assets/investments#the-measurement-alternative).",
       "followups": [
         "Which investments can use the measurement alternative?",
         "How would the shares be measured without the election?",
         "What happens if the shares become impaired?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00272.mcq-steps.v2",
+      "id": "MCQ-FAR-00272.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start at cost,** $400,000.\n2. **Apply the observable price.** 10,000 shares × $46 = **$460,000**, a $60,000 gain in net income.\n3. **Check impairment.** The assessment found none.\n\nThe $5,000 dividend is income, and the internal $480,000 valuation is ignored.",
+      "text": "1. **Start at the carrying amount.** Cost, $400,000, carried unchanged at December 31, Year 1.\n2. **Look for observable price changes.** Cub's June sale of 50,000 identical shares at $46 in an orderly transaction qualifies.\n3. **Remeasure.** 10,000 shares × $46 = $460,000, an increase of $460,000 - $400,000 = $60,000, recognized in net income.\n4. **Check for impairment.** The qualitative assessment found no indication of impairment, so there is no write-down.\n5. **Set aside the rest.** The $5,000 dividend is dividend income and leaves the carrying amount alone. The $480,000 internal valuation is not an observable price.\n\nThe investment is reported at $460,000.\n\nOn the exam, a security under the measurement alternative moves for only two reasons: an observable transaction in the same issuer's securities, or impairment. Anything else in the stem is noise.",
       "followups": [
         "Where does the $5,000 dividend appear?",
         "What if Kodiak had significant influence over Cub?",
         "How often must Kodiak assess impairment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00272.mcq-explain-choices": 1,
-    "MCQ-FAR-00272.mcq-concept": 2,
-    "MCQ-FAR-00272.mcq-steps": 2
+    "MCQ-FAR-00272.mcq-concept": 3,
+    "MCQ-FAR-00272.mcq-steps": 3
   }
 }

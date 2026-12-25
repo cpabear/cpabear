@@ -3,28 +3,28 @@
   "hash": "95dd66185940",
   "answers": [
     {
-      "id": "MCQ-BAR-01371.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01371.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 60.0%; 70.0%. Precision is the share of flagged members who canceled. Recall is the share of canceling members who were flagged.\n\n**60.0%; 70.0%.** This is the answer. Precision is 42 ÷ 70 = 60%, from the flagged row. Recall is 42 ÷ 60 = 70%, from the canceled column.\n\n**60.0%; 94.3%.** The second figure is accuracy, (42 + 712) ÷ 800. Recall ignores the members who renewed.\n\n**70.0%; 60.0%.** This swaps the two. Precision divides by all flags, and recall by all who canceled.\n\n**97.5%; 70.0%.** The first figure is 712 ÷ 730, the share of unflagged members who renewed. Precision uses the flagged row.",
+      "text": "The answer is 60.0%; 70.0%. Precision and recall both start from the 42 members the model flagged who did cancel, but they divide by different totals.\n\n**60.0%; 70.0%.** Precision is the share of flagged members who actually canceled: 42 ÷ 70 = 60%. Recall is the share of members who canceled that the model caught: 42 ÷ 60 = 70%.\n\n**60.0%; 94.3%.** Precision is right, but 94.3% is accuracy, the share of all 800 predictions that were right: (42 + 712) ÷ 800. Recall ignores the 740 members who renewed and asks only how many of the 60 who canceled were flagged.\n\n**70.0%; 60.0%.** This swaps the two. Precision looks across the flagged row: of 70 flags, 42 were right. Recall looks down the canceled column: of 60 cancellations, 42 were caught.\n\n**97.5%; 70.0%.** Recall is right, but 97.5% is 712 ÷ 730, the share of members not flagged who renewed. That measures how reliable a clean result is, not how reliable a flag is. Precision is computed from the flagged row.\n\n| Measure | Formula | Result |\n|---|---|---:|\n| Precision | 42 ÷ 70 | 60.0% |\n| Recall | 42 ÷ 60 | 70.0% |\n| Accuracy | (42 + 712) ÷ 800 | 94.3% |\n| Accuracy of predicting no cancellations | 740 ÷ 800 | 92.5% |\n\nAccuracy flatters the model because most members renew: predicting that no one cancels is right 92.5% of the time and catches no one.",
       "followups": [
         "How would a lower cutoff change precision and recall?",
         "When should a company favor recall over precision?",
         "Why is accuracy misleading when the event is rare?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01371.mcq-concept.v2",
+      "id": "MCQ-BAR-01371.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A classification model can be right or wrong in two ways each, and one accuracy figure hides which mistakes it makes.\n\n- **Accuracy:** correct predictions ÷ all predictions.\n- **Precision:** real flags ÷ all flags. How often is a flag right?\n- **Recall:** real flags ÷ all real cases. How many real cases are caught?\n\nFew members cancel, so predicting that no one does is already 92.5% accurate. Precision and recall show what the model is worth. See [Classification Models](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#classification-models).",
+      "text": "The question tests how to judge a classification model from its results table.\n\nThe idea: a classification model predicts a category, here whether each member will cancel. It can be right in two ways and wrong in two ways, and a single accuracy figure hides which mistakes it makes. When the event is rare, accuracy is especially misleading, because predicting that it never happens is right most of the time.\n\nThe rules:\n\n- **Accuracy** is correct predictions divided by all predictions.\n- **Precision** is flagged cases that were real divided by all flagged cases. It says how often a flag is right.\n- **Recall** is flagged cases that were real divided by all real cases. It says how many of the real cases the model catches.\n\nFor Moon Bear, 42 of the 70 flagged members canceled, so precision is 60%, and the model caught 42 of the 60 who canceled, so recall is 70%. Accuracy is 94.3%, but a rule that predicts no cancellations scores 92.5% and catches no one, so accuracy says little. Precision and recall say what the model is worth: if Moon Bear contacts the 70 flagged members, 60% of the contacts reach members truly at risk, and the contacts reach 7 of every 10 members who would cancel.\n\nSee [Classification Models](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#classification-models).",
       "followups": [
         "How do I choose a cutoff for flagging members?",
         "What does a false negative cost Moon Bear here?",
         "Could a model with lower accuracy be the better one?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01371.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01371.mcq-explain-choices": 2,
-    "MCQ-BAR-01371.mcq-concept": 2,
+    "MCQ-BAR-01371.mcq-explain-choices": 3,
+    "MCQ-BAR-01371.mcq-concept": 3,
     "MCQ-BAR-01371.mcq-steps": 1
   }
 }

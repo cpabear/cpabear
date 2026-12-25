@@ -3,33 +3,33 @@
   "hash": "180003a49b11",
   "answers": [
     {
-      "id": "MCQ-AUD-01047.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01047.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Design; operation.\" A needed control that is missing is a design deficiency. A sound control performed by someone without authority is an operating deficiency.\n\n**Design; design.** The second is wrong. The purchase order policy is sound; the problem is who actually signed.\n\n**Design; operation.** This is the answer. Kodiak has no credit memo approval procedure, and an unauthorized clerk performed the purchase order approval.\n\n**Operation; design.** This reverses them. There is no credit memo control to operate.\n\n**Operation; operation.** The first is wrong. A control that does not exist cannot fail in operation.",
+      "text": "The answer is \"Design; operation.\" A needed control that is missing is a deficiency in design. A well-designed control performed by someone without the authority to perform it is a deficiency in operation.\n\n**Design; design.** The first is right, but the second is not. Kodiak's purchase order control is well designed: the policy calls for a purchasing manager to approve orders over $10,000. The problem is who actually signed them while the manager was on leave, which is a matter of operation.\n\n**Design; operation.** This is the answer. Kodiak has no procedure for approving credit memos, so a control that is needed does not exist: a design deficiency. The purchase order policy is sound, but a clerk with no authority to approve purchases performed it: an operating deficiency.\n\n**Operation; design.** This reverses the two. There is no credit memo control to operate, so the first cannot be an operating failure. And nothing is wrong with the purchase order policy itself, so the second is not a design failure.\n\n**Operation; operation.** The second is right, but the first is not. A control that does not exist cannot fail in operation. A needed control that is missing is a deficiency in design.\n\nClassifying a deficiency as design or operation says what went wrong, not how serious it is. Whether either one is a significant deficiency or a material weakness is a separate judgment.",
       "followups": [
         "How severe are these two deficiencies likely to be?",
         "What if the clerk had authority but lacked competence?",
         "Is a control that wouldn't work as designed a design deficiency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01047.mcq-concept.v2",
+      "id": "MCQ-AUD-01047.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **deficiency** exists when a control's design or operation does not allow people, in their normal work, to prevent, or detect and correct, misstatements on time.\n\n| Kind | When it exists |\n|---|---|\n| Deficiency in **design** | A needed control is missing, or it would not work even if operated as designed |\n| Deficiency in **operation** | A well-designed control does not operate as designed, or is performed by someone without the authority or competence to do it |\n\nCheck the control on paper first: missing or unable to catch the error is design; sound but poorly performed is operation.\n\nKodiak has no credit memo approval, a design deficiency. Its purchase order policy is sound but was performed by a clerk without authority, an operating deficiency. Severity is a separate judgment. See [Definitions](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#definitions).",
+      "text": "This question tests the two ways a control can be deficient: in design or in operation.\n\nA **deficiency** exists when the design or operation of a control does not allow management or employees, in the normal course of their work, to prevent, or detect and correct, misstatements on a timely basis. The chapter splits it in two:\n\n| Kind | When it exists |\n|---|---|\n| Deficiency in **design** | A needed control is missing, or it would not work even if operated as designed |\n| Deficiency in **operation** | A well-designed control does not operate as designed, or is performed by someone without the authority or competence to do it |\n\nThe way to tell them apart is to look at the control on paper first. If the control is absent, or the procedure as written could not catch the misstatement, the problem is design. If the written control is sound but what happened in practice fell short, the problem is operation.\n\nKodiak's two findings land on opposite sides:\n\n- **Credit memos.** There is no approval procedure at all. A needed control is missing, so this is a design deficiency.\n- **Purchase orders over $10,000.** The policy is sound: a purchasing manager approves. But while the manager was on leave, a clerk with no authority signed instead. A well-designed control performed by someone without the authority to perform it is an operating deficiency.\n\nSo the classification is design for the first and operation for the second. How severe each is, a deficiency, a significant deficiency, or a material weakness, is a separate judgment. See [Definitions](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#definitions).",
       "followups": [
         "What makes a deficiency a significant deficiency?",
         "Could a compensating control reduce the purchase order risk?",
         "Must the auditor communicate ordinary deficiencies to management?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01047.mcq-explain-choices": 2,
-    "MCQ-AUD-01047.mcq-concept": 2,
+    "MCQ-AUD-01047.mcq-explain-choices": 3,
+    "MCQ-AUD-01047.mcq-concept": 3,
     "MCQ-AUD-01047.mcq-remember": 1
   }
 }

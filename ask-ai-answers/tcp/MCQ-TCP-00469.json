@@ -15,21 +15,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00469.mcq-concept.v3",
+      "id": "MCQ-TCP-00469.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Section 501(c)(3) is for organizations that serve the public in specific ways, not their own members or a candidate. Its listed purposes are religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, and preventing cruelty to children or animals.\n\nThe amateur sports group fits. A trade association may qualify under §501(c)(6) and a social club under §501(c)(7). Campaigning for candidates is prohibited for a §501(c)(3) organization. The budget plays no part. See [Exempt Purposes](/tcp/entity-tax-compliance/tax-exempt-organizations#exempt-purposes).",
+      "text": "This question tests the list of exempt purposes in §501(c)(3). The exemption, and the donor's deduction that goes with it, is for organizations that serve the public in specific ways. An organization that serves its own members, or one built around a political campaign, may have a home elsewhere in §501(c), or none at all, but not in (c)(3).\n\nThe listed purposes are religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, and preventing cruelty to children or animals. \"Charitable\" is broad: it includes relieving the poor, advancing education or religion, and lessening the burdens of government.\n\n| Group | Whom it serves | Listed purpose? |\n|---|---|---|\n| Trade association | Its members' industry | No (a business league under §501(c)(6)) |\n| Social club | Its members | No (exempt, if at all, under §501(c)(7)) |\n| Civic group campaigning for candidates | A political campaign | No; campaign activity is prohibited outright |\n| Amateur sports group | The public, through national competition | Yes |\n\nOnly the amateur sports group is organized for a purpose the Code names, so it is the answer. The budget plays no part. See [Exempt Purposes](/tcp/entity-tax-compliance/tax-exempt-organizations#exempt-purposes).",
       "followups": [
         "Does lessening the burdens of government count as charitable?",
         "What if the civic group lobbied on bills instead?",
         "Must the sports group also pass the operational test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00469.mcq-explain-choices": 2,
-    "MCQ-TCP-00469.mcq-concept": 3,
+    "MCQ-TCP-00469.mcq-concept": 4,
     "MCQ-TCP-00469.mcq-remember": 1
   }
 }

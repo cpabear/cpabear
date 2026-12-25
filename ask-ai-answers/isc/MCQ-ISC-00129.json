@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00129.mcq-concept.v2",
+      "id": "MCQ-ISC-00129.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A query that totals data works in stages. It picks rows, groups and totals them, and then chooses which groups to keep. A condition on a total can be tested only after grouping.\n\n| Clause | What it does |\n|---|---|\n| `WHERE` | Keeps rows, here Year 2 payments |\n| `GROUP BY VendorID` | Forms one group per vendor |\n| `HAVING SUM(Amount) > 100000` | Keeps vendors whose total exceeds $100,000 |\n| `ORDER BY` | Sorts the result |\n\nThe rule of thumb: `WHERE` filters rows, and `HAVING` filters totals. See [Structured Query Language (SQL)](/isc/data-management/#structured-query-language-sql).",
+      "text": "This question tests the difference between filtering rows and filtering groups in SQL.\n\nThe idea: a query that totals data works in stages. First it decides which rows to use, then it groups them and computes totals, and then it can decide which groups to keep. A condition about a total can be tested only at that last stage, because before grouping there is no total to test.\n\nThe chapter lays out the clauses: `SELECT` names the columns to return, `FROM` the tables to read, `WHERE` the rows to keep, `GROUP BY` and `HAVING` how to group and total them (with aggregate functions such as `SUM` and `COUNT`), and `ORDER BY` how to sort the result. In the auditor's query:\n\n| Clause | What it does |\n|---|---|\n| `WHERE` | Keeps the Year 2 payments, row by row |\n| `GROUP BY VendorID` | Forms one group per vendor |\n| `HAVING SUM(Amount) > 100000` | Keeps the vendors whose total exceeds $100,000 |\n| `ORDER BY` (optional) | Sorts the vendors that remain |\n\nThe condition \"a vendor's total exceeds $100,000\" is about a group, not a payment. Put in `WHERE`, it would test single payments and miss a vendor paid in many smaller amounts. In `HAVING`, it tests each vendor's total after grouping, which is what the auditor wants. The rule of thumb: `WHERE` filters rows, and `HAVING` filters totals. See [Structured Query Language (SQL)](/isc/data-management/#structured-query-language-sql).",
       "followups": [
         "Which clause keeps only the Year 2 payments?",
         "What does COUNT do in a grouped query?",
         "Why can't the total test go in WHERE?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00129.mcq-explain-choices": 1,
-    "MCQ-ISC-00129.mcq-concept": 2,
+    "MCQ-ISC-00129.mcq-concept": 3,
     "MCQ-ISC-00129.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00225.mcq-concept.v2",
+      "id": "MCQ-BAR-00225.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "CVP draws revenue and total cost as straight lines. It assumes, within the relevant range:\n\n- price and variable cost per unit do not change with volume;\n- costs split cleanly into fixed and variable, and fixed costs stay fixed;\n- the sales mix is constant;\n- volume is the only cost driver;\n- production equals sales.\n\nWhen the facts break one of these, recompute. Sun Bear's report breaks the first: above 9,000 units, the price falls, so contribution margin per unit falls too.\n\nSee [The Assumptions Behind Breakeven](/bar/business-analysis-prospective/planning-techniques#the-assumptions-behind-breakeven).",
+      "text": "This question tests the linearity assumption behind cost-volume-profit analysis.\n\nThe idea: CVP draws revenue and total cost as straight lines. That works only if every unit sells for the same price and costs the same variable amount, whatever the volume. When a company has to cut its price to sell more, each unit no longer adds the same contribution margin, and the straight-line formulas stop describing what happens.\n\nThe rule: the chapter lists CVP's assumptions.\n\n- Revenue and costs are linear within the relevant range: the price does not fall to move more units, and variable cost per unit does not change with volume.\n- Costs split cleanly into fixed and variable, and fixed costs stay fixed.\n- The sales mix is constant.\n- Volume is the only cost driver.\n- Production equals sales.\n\nWhen a fact pattern breaks one, recompute rather than adjust the old answer.\n\nSun Bear's report breaks the first assumption on the revenue side: above 9,000 units, the price of every unit falls 5%, so contribution margin per unit drops. The fixed cost assumption still holds, because the plant can make 12,000 units without new staff or equipment, and a single product has no mix to shift. The 7,500-unit breakeven is safe because it lies below 9,000, but any result computed above 9,000 units with the old price would be overstated. See [The Assumptions Behind Breakeven](/bar/business-analysis-prospective/planning-techniques#the-assumptions-behind-breakeven).",
       "followups": [
         "Which assumption does a second shift break?",
         "Why does a cut on every unit matter, not just extra units?",
         "What does recomputing look like above 9,000 units?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00225.mcq-explain-choices": 1,
-    "MCQ-BAR-00225.mcq-concept": 2,
+    "MCQ-BAR-00225.mcq-concept": 3,
     "MCQ-BAR-00225.mcq-remember": 1
   }
 }

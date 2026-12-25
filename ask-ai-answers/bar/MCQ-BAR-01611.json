@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01611.mcq-concept.v2",
+      "id": "MCQ-BAR-01611.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A sales-type lease is a sale on credit. The lessor earns two things:\n\n- a **selling profit** at commencement: revenue (fair value or, if lower, the lease receivable) less cost of goods sold\n- **interest** on the net investment, by the effective interest method\n\nOver the whole lease, total interest is total cash collected less the initial net investment. So total income is simply the cash collected less what the asset cost.\n\nSee [Example: Bear Co. Sales-Type Lease](/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-sales-type-lease).",
+      "text": "The question tests how a sales-type lease's income is spread over time.\n\nThe idea: a sales-type lease is a sale on credit. The lessor earns two things: a profit on the sale itself, recognized when the asset is handed over, and interest for letting the customer pay over time, earned as the payments come in. Add them up and you get everything the lessor collects less what the asset cost it.\n\nThe rule: at commencement, the lessor recognizes a selling profit equal to revenue (the fair value, or the lease receivable if lower) less cost of goods sold. Afterward, it earns interest on the net investment with the effective interest method: each payment covers that year's interest, and the rest reduces the net investment. Over the lease, total interest equals the total cash collected less the initial net investment.\n\nApplied to Panda: the term equals the economic life, so the lease is sales-type. The selling profit is $101,616 - $85,000 = $16,616. Total interest is 4 × $30,000 - $101,616 = $18,384. Together they are $35,000, the same as the $120,000 collected less the $85,000 cost. The chapter's Bear Co. example shows the same split: $14,590 of selling profit plus $13,410 of interest.\n\nSee [Example: Bear Co. Sales-Type Lease](/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-sales-type-lease).",
       "followups": [
         "Why does interest income fall each year?",
         "What entry records Polar's first payment?",
         "How would an unguaranteed residual change total income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01611.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01611.mcq-explain-choices": 1,
-    "MCQ-BAR-01611.mcq-concept": 2,
+    "MCQ-BAR-01611.mcq-concept": 3,
     "MCQ-BAR-01611.mcq-steps": 1
   }
 }

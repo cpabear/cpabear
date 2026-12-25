@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00807.mcq-concept.v2",
+      "id": "MCQ-TCP-00807.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A bargain sale to family is part sale and part gift.\n\n- The gift is the property's value above the price.\n- The seller subtracts their **entire** basis from the price. There is a gain only if the price exceeds it, and never a loss.\n- The buyer's basis is the greater of the price paid or the seller's basis, plus any gift tax on the appreciation.\n\nSo Harper's gain is $180,000 - $140,000 = $40,000, and the gift is $220,000. A bargain sale to charity instead divides basis between sale and gift, but that rule does not apply to family. See [Bargain Sales to Family Members](/tcp/property-transactions/related-party-transactions#bargain-sales-to-family-members).",
+      "text": "This question tests a bargain sale to a family member: a transaction that is part sale and part gift.\n\nIn plain English, when Harper sells her daughter a $400,000 house for $180,000, she is doing two things: selling for $180,000 and giving away the other $220,000. The rules treat the sale part generously. Harper recovers her whole basis against the price before she has any gain.\n\nThe rules:\n\n- The gift is the excess of the property's value over the price.\n- The seller compares the price with her **entire** basis. She has a gain only if the price exceeds that basis, and never a loss.\n- The buyer's basis is the greater of the price paid or the seller's adjusted basis, increased by any gift tax paid on the appreciation.\n\n| Item | Amount |\n|---|---:|\n| Price | $180,000 |\n| Harper's entire basis | (140,000) |\n| Gain recognized | $40,000 |\n| Gift: $400,000 - $180,000 | $220,000 |\n\nA bargain sale to a charity works differently. There the basis is divided between the sale and the gift in proportion to the price and the value, which here would allocate only $63,000 of basis to the sale and produce a $117,000 gain. That rule does not apply between family members.\n\nSo Harper recognizes $40,000. See [Bargain Sales to Family Members](/tcp/property-transactions/related-party-transactions#bargain-sales-to-family-members).",
       "followups": [
         "What if the price had been $130,000?",
         "What is Reese's basis for figuring a later loss?",
         "Why doesn't §267 apply to this sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00807.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00807.mcq-explain-choices": 1,
-    "MCQ-TCP-00807.mcq-concept": 2,
+    "MCQ-TCP-00807.mcq-concept": 3,
     "MCQ-TCP-00807.mcq-steps": 1
   }
 }

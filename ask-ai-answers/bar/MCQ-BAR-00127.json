@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00127.mcq-concept.v2",
+      "id": "MCQ-BAR-00127.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Making more units costs more, and that is not overspending. So judge cost control against a budget restated for actual volume.\n\n- A **static budget** is set for the planned volume.\n- A **flexible budget** uses the same variable cost per unit and total fixed costs, at the actual volume.\n\nActual less flexible budget measures cost control. Flexible less static budget measures the effect of volume. Cub's static comparison mixes the two, so it looks over budget though it spent less than 12,000 units should cost.\n\nSee [The Variance Framework](/bar/business-analysis-historical/variance-analysis#the-variance-framework).",
+      "text": "This question tests the choice of benchmark, the first step in every variance. A plant that makes more units than planned will spend more than planned, and that is not overspending. To judge cost control, the budget has to be restated for the volume actually achieved.\n\nA **static budget** is set for the volume planned at the start of the period. A **flexible budget** uses the same budgeted cost behavior, a variable cost per unit and fixed costs in total, but for the actual volume. Together they split the gap in two:\n\n| Comparison | Cub's amounts | What it shows |\n|---|---|---|\n| Actual - flexible budget | $280,000 - $290,000 = $10,000 F | Flexible budget variance: cost control |\n| Flexible budget - static budget | $290,000 - $250,000 = $40,000 U | Cost of the 2,000 extra units |\n| Actual - static budget | $280,000 - $250,000 = $30,000 U | Static budget variance: both mixed |\n\nThe plant manager's report blends a favorable $10,000 with $40,000 of cost that the extra volume should have caused. Judged against what 12,000 units should cost, the plant spent less than it should have, so the flexible budget variance is $10,000 favorable. See [The Variance Framework](/bar/business-analysis-historical/variance-analysis#the-variance-framework).",
       "followups": [
         "Who answers for the $40,000 volume effect?",
         "How would revenue fit into this comparison?",
         "What if the plant had made only 8,000 units?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00127.mcq-steps.v2",
+      "id": "MCQ-BAR-00127.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Flex the variable costs to actual output.** 12,000 units × $20 = $240,000.\n2. **Keep fixed costs at the budget.** $50,000.\n3. **Add them to get the flexible budget.** $240,000 + $50,000 = $290,000.\n4. **Compare with actual cost.** $290,000 - $280,000 = **$10,000 favorable**, because the plant spent less than budgeted for that output.",
+      "text": "1. **Identify the benchmark.** A flexible budget variance compares actual costs with the budget restated for actual output, 12,000 units.\n2. **Flex the variable costs.** 12,000 × $20 = $240,000.\n3. **Keep fixed costs at the budget.** $50,000, whatever the volume.\n4. **Total the flexible budget.** $240,000 + $50,000 = $290,000.\n5. **Compare with actual.** $280,000 - $290,000 = -$10,000. Costs below the flexible budget raise operating income, so the variance is favorable.\n6. **Check against the report.** The static budget is 10,000 × $20 + $50,000 = $250,000, so the $30,000 unfavorable static variance is the $10,000 favorable flexible budget variance plus $40,000 of cost from the extra volume.\n\nThe answer is $10,000 favorable.\n\nOn the exam, when a stem quotes a manager's \"over budget\" figure, ask which budget. The static budget is rarely the right benchmark for a question about cost control.",
       "followups": [
         "What would actual costs need to be for zero variance?",
         "Which standard cost variances would explain the $10,000?",
         "What if fixed costs had come in at $55,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00127.mcq-explain-choices": 1,
-    "MCQ-BAR-00127.mcq-concept": 2,
-    "MCQ-BAR-00127.mcq-steps": 2
+    "MCQ-BAR-00127.mcq-concept": 3,
+    "MCQ-BAR-00127.mcq-steps": 3
   }
 }

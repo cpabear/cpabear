@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00453.mcq-concept.v2",
+      "id": "MCQ-FAR-00453.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a subscription, investors agree now to pay later. The company debits a subscriptions receivable for the full price, credits Common Stock Subscribed for par, and credits APIC for the rest.\n\nThe receivable is generally a **deduction from equity**. It can be an asset only with substantial evidence of payment within a reasonably short period, and SEC registrants generally must show it as contra-equity.\n\nSo Panda's equity rises by the $64,000 collected. See [Stock Rights and Subscriptions](/far/equity/stockholders-equity#stock-rights-and-subscriptions).",
+      "text": "This question tests stock subscriptions: an investor agrees to buy shares now and pay for them later. The company records the commitment right away, but a promise to pay from an owner is not the same as capital in hand.\n\nThe rule has two parts:\n\n- **When the subscription is received,** debit Stock Subscriptions Receivable for the full price, credit Common Stock Subscribed for par, and credit APIC for the excess. The shares are issued only once they are fully paid.\n- **Until it is paid,** the receivable is generally reported as a **deduction from stockholders' equity**, not as an asset. It may be an asset only when there is substantial evidence the subscriber will pay within a reasonably short period, and SEC registrants generally must show it as contra-equity.\n\nPanda's entries:\n\n```journal\nNov 1, Year 2\nDr. Stock Subscriptions Receivable[ce] 160,000\nCr. Common Stock Subscribed[e] 50,000\nCr. APIC (Common)[e] 110,000\n```\n\n```journal\nNov 1, Year 2\nDr. Cash[a] 64,000\nCr. Stock Subscriptions Receivable[ce] 64,000\n```\n\nContributed capital rose by $160,000, and the $96,000 receivable offsets it, so equity is up by $64,000, the cash collected. Each later payment adds to equity as it comes in. See [Stock Rights and Subscriptions](/far/equity/stockholders-equity#stock-rights-and-subscriptions).",
       "followups": [
         "Why isn't the subscription receivable usually an asset?",
         "How are stock rights different from subscriptions?",
         "Is Common Stock Subscribed part of capital stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00453.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00453.mcq-explain-choices": 1,
-    "MCQ-FAR-00453.mcq-concept": 2,
+    "MCQ-FAR-00453.mcq-concept": 3,
     "MCQ-FAR-00453.mcq-steps": 1
   }
 }

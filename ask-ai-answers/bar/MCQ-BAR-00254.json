@@ -3,33 +3,33 @@
   "hash": "a64ae618d51e",
   "answers": [
     {
-      "id": "MCQ-BAR-00254.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00254.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Model 1 is better, because adjusted R Square penalizes the six added drivers. Adjusted R Square is 0.76 for Model 1 and 0.69 for Model 2.\n\n**Model 2 explains more of the variation in past sales.** Its R Square is higher, but R Square rises whenever a driver is added, even a useless one.\n\n**Model 1 is better because adjusted R Square penalizes the added drivers.** This is the answer. None of the six is significant, so Model 2 is fitting noise.\n\n**Each added driver makes Model 2's forecasts more precise.** Drivers that are not significant add noise. Fitting them to 24 months is likely to hurt new forecasts.\n\n**The models are equally good because their R Square values are nearly equal.** R Square is unfair across models with different numbers of drivers.",
+      "text": "The answer is that Model 1 is better, because adjusted R Square penalizes the six added drivers. When models have different numbers of variables, compare them on adjusted R Square, and here Model 1 leads, 0.76 to 0.69.\n\n**Model 2 explains more of the variation in past sales.** True, but it proves nothing: R Square always rises when a variable is added, even one that is pure noise, because the model bends to fit the quirks of the sample. A gain from 0.78 to 0.80 for six drivers, none of them significant, does not show that they help.\n\n**Model 1 is better because adjusted R Square penalizes the added drivers.** This is the answer. Adjusted R Square charges a penalty for each variable, and it falls from 0.76 to 0.69 when the six are added. None of them is significant at the 5% level, so Model 2 is fitting noise.\n\n**Each added driver makes Model 2's forecasts more precise.** Variables that are not significant add noise, not precision. With eight drivers and only 24 monthly observations, Model 2 is overfitted: it matches the past slightly better and is likely to predict the future worse.\n\n**The models are equally good because their R Square values are nearly equal.** R Square is the wrong measure for comparing models of different sizes. On adjusted R Square, Model 1 is clearly ahead.\n\nTesting both models on months they were not fitted on, a holdout sample, would confirm which one predicts better.",
       "followups": [
         "What is a holdout sample, and why use one?",
         "Why does R Square rise even with useless variables?",
         "Could one of the six drivers still be worth keeping?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00254.mcq-concept.v2",
+      "id": "MCQ-BAR-00254.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each added variable lets a regression bend closer to its sample, so R Square always rises, even for noise. An overfitted model matches the past but predicts badly. The risk is high with many variables and few observations.\n\nTo compare models with different numbers of variables, use adjusted R Square, which penalizes each one, and check significance.\n\nModel 2's adjusted R Square falls, so its extra drivers do not earn their place. Testing on fresh data would confirm it.\n\nSee [Limits: Extrapolation, Causation, and Overfitting](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#limits-extrapolation-causation-and-overfitting).",
+      "text": "This question tests overfitting, and how adjusted R Square guards against it.\n\nThe idea: a regression bends to fit its sample. Each added variable gives it more room to bend, so R Square always rises, even when the new variable is noise. The model then matches the quirks of the past and predicts the future badly. The danger is greatest with many variables and few observations, and Model 2 fits eight drivers to only 24 months.\n\nThe rule: to compare models with different numbers of variables, use adjusted R Square, which charges a penalty for each added variable, and check whether each variable is significant.\n\n| Measure | Model 1 | Model 2 | What it shows |\n|---|---:|---:|---|\n| Drivers | 2 | 8 | Six added |\n| R Square | 0.78 | 0.80 | Rises with any added variable |\n| Adjusted R Square | 0.76 | 0.69 | Falls: the six do not earn their place |\n\nNone of the six added drivers is significant at the 5% level either. The chapter's defenses against overfitting all point the same way: prefer the simpler model when adjusted R Square supports it, drop variables that are not significant, and test the model on data it was not fitted on. That is why the answer is that Model 1 is better, because adjusted R Square penalizes the six added drivers. See [Limits: Extrapolation, Causation, and Overfitting](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#limits-extrapolation-causation-and-overfitting).",
       "followups": [
         "How did dropping rep experience help Bear Co.'s model?",
         "Would Model 2 forecast next year's sales better?",
         "Is overfitting the same as multicollinearity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00254.mcq-explain-choices": 2,
-    "MCQ-BAR-00254.mcq-concept": 2,
+    "MCQ-BAR-00254.mcq-explain-choices": 3,
+    "MCQ-BAR-00254.mcq-concept": 3,
     "MCQ-BAR-00254.mcq-remember": 1
   }
 }

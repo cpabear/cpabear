@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01169.mcq-concept.v2",
+      "id": "MCQ-BAR-01169.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The government-wide statements have governmental and business-type columns. A balance between funds in the same column is eliminated. A balance between the two columns is netted and reported by each as **internal balances**, which offset in the total column.\n\nPut each fund in its column first. Governmental funds, and internal service funds serving mainly governmental departments, are governmental activities. Enterprise funds are business-type activities.\n\nSo only the two balances with the water utility count.\n\nSee [Eliminations in the Government-Wide Statements](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#eliminations-in-the-government-wide-statements).",
+      "text": "This question tests how interfund receivables and payables carry into the government-wide statement of net position.\n\nThe idea: each fund records what other funds owe it, but the government-wide statements look at the government as a whole, with two columns for the primary government. A balance between two funds in the same column is that column owing itself, so it is eliminated. A balance between the two columns is real for each column but zero for the government, so each column reports it as **internal balances**, which offset in the total column.\n\nThe first step is to put each fund in its column. Governmental funds, and internal service funds that serve mainly governmental departments, go in governmental activities; enterprise funds go in business-type activities.\n\n| Balance | Columns | Effect on governmental activities |\n|---|---|---|\n| General fund due from water utility, $150,000 | Governmental and business-type | +$150,000 |\n| Water utility due from general fund, $60,000 | Business-type and governmental | -$60,000 |\n| General fund due from special revenue fund, $40,000 | Both governmental | Eliminated |\n| Internal service fund due from general fund, $25,000 | Both governmental | Eliminated |\n\nThe net internal balance for governmental activities is $150,000 - $60,000 = $90,000, and ($90,000) for business-type activities. The chapter's comprehensive example nets a $100,000 loan against a $75,000 water bill the same way. See [Eliminations in the Government-Wide Statements](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#eliminations-in-the-government-wide-statements).",
       "followups": [
         "Why do internal balances net to zero in the total column?",
         "How are transfers between the columns reported?",
         "What if the special revenue fund were an enterprise fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01169.mcq-steps.v2",
+      "id": "MCQ-BAR-01169.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Place the funds.** The general fund, special revenue fund, and internal service fund are governmental activities. The water utility is business-type.\n2. **Eliminate balances within one column.** The $40,000 and the $25,000 are both within governmental activities.\n3. **Net what crosses columns.** The water utility owes governmental activities $150,000, and they owe it $60,000: $150,000 - $60,000 = **$90,000**.\n\nBusiness-type activities report ($90,000), so the total column is zero.",
+      "text": "1. **Assign each fund to a column.** The general fund, the special revenue fund, and the internal service fund (it serves mainly governmental departments) go in governmental activities. The water utility, an enterprise fund, goes in business-type activities.\n2. **Eliminate balances within a column.** The general fund and special revenue fund balance ($40,000) and the internal service fund and general fund balance ($25,000) are both inside governmental activities. Drop them.\n3. **List what crosses.** Governmental activities are owed $150,000 by the water utility (the loan) and owe it $60,000 (the water bill).\n4. **Net them.** $150,000 - $60,000 = $90,000.\n\nThe answer is $90,000, a net receivable for governmental activities, with ($90,000) for business-type activities.\n\nOn the exam, track the direction of each balance. A receivable from the other column adds to governmental activities' internal balances, and a payable to it subtracts.",
       "followups": [
         "What if the water utility owed nothing for water?",
         "Would an advance be netted into internal balances too?",
         "Where do internal balances appear on the statement of net position?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01169.mcq-explain-choices": 1,
-    "MCQ-BAR-01169.mcq-concept": 2,
-    "MCQ-BAR-01169.mcq-steps": 2
+    "MCQ-BAR-01169.mcq-concept": 3,
+    "MCQ-BAR-01169.mcq-steps": 3
   }
 }

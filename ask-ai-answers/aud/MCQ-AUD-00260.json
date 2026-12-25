@@ -3,33 +3,33 @@
   "hash": "276fbf74c431",
   "answers": [
     {
-      "id": "MCQ-AUD-00260.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00260.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is observing counts, without advance notice, at warehouses not visited before. Fraudsters often know what auditors usually do, and new, unannounced visits defeat that.\n\n**Assigning staff with more inventory experience to the four large warehouses.** This is a sound response, but the same sites and notice stay predictable.\n\n**Doubling the number of test counts made at each of the four large warehouses.** This does more of a familiar procedure. The other eight warehouses go unvisited.\n\n**Scheduling the observations at the four large warehouses on the usual dates.** Repeating locations and dates is the opposite of unpredictability.\n\n**Observing counts, without advance notice, at warehouses not visited before.** This is the answer. It changes both the locations and the notice.",
+      "text": "The answer is observing counts, without advance notice, at warehouses not visited before. AU-C 240 requires an element of unpredictability because people who commit fraud often know what auditors usually do. New locations and no notice both take that knowledge away.\n\n**Assigning staff with more inventory experience to the four large warehouses.** More experienced staff is an appropriate overall response to fraud risk, but it changes nothing management could anticipate. The auditor still goes to the same four sites with the same notice.\n\n**Doubling the number of test counts made at each of the four large warehouses.** This increases the extent of a familiar procedure at familiar locations. Management would still know exactly where the auditor will be and when, and the other eight warehouses would still go unvisited.\n\n**Scheduling the observations at the four large warehouses on the usual dates.** Repeating last year's locations and timing is the opposite of unpredictability. Anyone planning to conceal a shortage would know where to move inventory.\n\n**Observing counts, without advance notice, at warehouses not visited before.** This is the answer. Testing locations not normally tested and performing procedures without advance notice are the chapter's examples of unpredictability. With twelve warehouses and a history of visiting the same four with weeks of notice, Panda's management could plan around the audit; observing new sites unannounced takes that away.",
       "followups": [
         "What other ways can the auditor add unpredictability?",
         "Is unpredictability an overall or an assertion-level response?",
         "Should the four large warehouses still be observed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00260.mcq-concept.v2",
+      "id": "MCQ-AUD-00260.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "People who commit fraud often know what auditors test, where, and when. So AU-C 240 requires unpredictability in choosing the nature, timing, and extent of procedures. Examples:\n\n- Testing accounts or locations not normally tested\n- Changing the timing of procedures\n- Using different sampling methods\n- Performing procedures without advance notice, such as counting inventory at locations chosen without notice\n\nOther responses, such as experienced staff and closer supervision, improve the work. Unpredictability makes it harder to anticipate.\n\nPanda's auditor always visited the same four warehouses with notice, so unannounced visits elsewhere break the pattern.\n\nSee [5. Respond to the Assessed Risks](/aud/audit-planning-and-risk-assessment/fraud-risk#5-respond-to-the-assessed-risks).",
+      "text": "This question tests unpredictability, one of the auditor's overall responses to fraud risk.\n\nPeople who commit fraud often know what auditors usually do: which accounts they test, which locations they visit, and when. A fraud designed around that pattern can be hidden where the auditor never looks. So AU-C 240 requires the auditor to build an element of unpredictability into the selection of the nature, timing, and extent of procedures. The chapter's examples:\n\n- Testing accounts or locations not normally tested\n- Changing the timing of procedures\n- Using different sampling methods\n- Performing procedures without advance notice, such as counting inventory at locations chosen without notice\n\nUnpredictability sits with the other overall responses, such as assigning more experienced staff, closer supervision, and evaluating management's choice of accounting policies, but it does a different job. The others make the auditor's work better. Unpredictability makes it harder to anticipate.\n\nPanda has twelve warehouses, and the auditor has always observed the same four largest with several weeks' notice, so anyone hiding a shortage knows where to put it. More experienced staff or more test counts at those four sites would make the familiar work more thorough, but no less predictable. Observing counts, without advance notice, at warehouses not visited before is the response that builds in unpredictability. See [5. Respond to the Assessed Risks](/aud/audit-planning-and-risk-assessment/fraud-risk#5-respond-to-the-assessed-risks).",
       "followups": [
         "How does using different sampling methods add unpredictability?",
         "What assertion-level responses fit an inventory fraud risk?",
         "Why do people who commit fraud know the audit plan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00260.mcq-explain-choices": 2,
-    "MCQ-AUD-00260.mcq-concept": 2,
+    "MCQ-AUD-00260.mcq-explain-choices": 3,
+    "MCQ-AUD-00260.mcq-concept": 3,
     "MCQ-AUD-00260.mcq-remember": 1
   }
 }

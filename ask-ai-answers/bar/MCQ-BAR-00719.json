@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00719.mcq-concept.v2",
+      "id": "MCQ-BAR-00719.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Where a derivative's change in fair value goes depends on its designation.\n\n| Designation | Goes to |\n|---|---|\n| None | Earnings |\n| Fair value hedge | Earnings, along with the hedged item's change |\n| Cash flow hedge | OCI, reclassified when the hedged transaction affects earnings |\n| Net investment hedge | OCI, in the translation adjustment |\n\nSo only the cash flow and net investment hedges feed OCI. See [Where Gains and Losses Go](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#where-gains-and-losses-go).",
+      "text": "This question tests where a derivative's gains and losses are presented, which depends on how it is designated, not on what kind of instrument it is.\n\n| Situation | Where the change in fair value goes |\n|---|---|\n| No hedge designation | Earnings, as it occurs |\n| Fair value hedge | Earnings, in the same line as the offsetting change in the hedged item |\n| Cash flow hedge | OCI, then reclassified to earnings when the hedged transaction affects earnings |\n| Net investment hedge | OCI, in the cumulative translation adjustment, until the foreign operation is sold or liquidated |\n\nThe logic is matching. A fair value hedge protects an item whose hedged change is recorded in earnings, so the derivative goes to earnings too. A cash flow hedge protects a transaction that has not yet reached earnings, so the derivative waits in OCI. A net investment hedge offsets translation adjustments, which are themselves in OCI. An undesignated derivative has nothing to match, so it goes straight to earnings.\n\nApplied to Bear's four derivatives:\n\n| Derivative | Gain | OCI | Earnings |\n|---|--:|--:|--:|\n| Undesignated forward | $8,000 | | $8,000 |\n| Cash flow hedge swap | 15,000 | $15,000 | |\n| Net investment hedge forward | 10,000 | 10,000 | |\n| Fair value hedge swap | 20,000 | | 20,000 |\n| Total | $53,000 | $25,000 | $28,000 |\n\nThe fair value hedge's $20,000 gain is offset in earnings by the $20,000 loss on the hedged debt. OCI is $25,000. See [Where Gains and Losses Go](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#where-gains-and-losses-go).",
       "followups": [
         "Why does a net investment hedge use the translation adjustment?",
         "What happens to an option's excluded time value?",
         "Where would the cash flow hedge's gain go without designation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00719.mcq-steps.v2",
+      "id": "MCQ-BAR-00719.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Set aside the earnings items.** The undesignated forward and the fair value hedge swap go to earnings.\n2. **Pick out the OCI items.** The cash flow hedge and the net investment hedge go to OCI.\n3. **Add the OCI gains.** $15,000 + $10,000 = **$25,000**.",
+      "text": "1. **Sort each derivative by designation.**\n   - Foreign currency forward, not designated: earnings.\n   - Pay-fixed swap, cash flow hedge: OCI.\n   - Forward, net investment hedge: OCI, in the cumulative translation adjustment.\n   - Receive-fixed swap, fair value hedge: earnings.\n2. **Check for excluded components and reclassifications.** The stem says there are none, so nothing moves between OCI and earnings.\n3. **Add the OCI items.** $15,000 + $10,000 = $25,000.\n4. **Check the rest.** Earnings: $8,000 + $20,000 - $20,000 loss on the hedged debt = $8,000 net. All four gains are accounted for: $25,000 + $8,000 + $20,000 = $53,000 = $8,000 + $15,000 + $10,000 + $20,000.\n\nThe answer is $25,000.\n\nOn the exam, two designations send a derivative's gains to OCI: cash flow hedges and net investment hedges. Undesignated derivatives and fair value hedges go to earnings.",
       "followups": [
         "What does Year 1 net income include from these derivatives?",
         "What if the fair value hedge swap gained only $18,000?",
         "Where is the hedged debt's $20,000 loss presented?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00719.mcq-explain-choices": 1,
-    "MCQ-BAR-00719.mcq-concept": 2,
-    "MCQ-BAR-00719.mcq-steps": 2
+    "MCQ-BAR-00719.mcq-concept": 3,
+    "MCQ-BAR-00719.mcq-steps": 3
   }
 }

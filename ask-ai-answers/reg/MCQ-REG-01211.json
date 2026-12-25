@@ -3,28 +3,28 @@
   "hash": "589f5ddfb3dd",
   "answers": [
     {
-      "id": "MCQ-REG-01211.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01211.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $15,456. A general partner's Schedule SE starts from box 14, code A, which includes guaranteed payments, not from box 1.\n\n**$12,717.** This is the draft's figure from box 1 alone: $180,000 × 92.35% × 15.3% = $25,433, halved.\n\n**$15,456.** This is the answer. $300,000 × 92.35% = $277,050. Social Security is capped: $184,500 × 12.4% = $22,878. Medicare is $277,050 × 2.9% = $8,034. Half of $30,912 is $15,456.\n\n**$15,789.** This skips the 92.35% factor. Medicare becomes $8,700 and the tax $31,578, halved.\n\n**$30,912.** This is the whole tax. Only half is deductible.",
+      "text": "The answer is $15,456. For a general partner, Schedule SE starts from box 14, code A, not box 1, because guaranteed payments for services are self-employment income too.\n\n**$12,717.** This is the draft's deduction, figured from box 1 alone. $180,000 × 92.35% = $166,230, which is below the $184,500 wage base, so the full 15.3% applies: $166,230 × 15.3% = $25,433, and half is $12,717. It misses the $120,000 of guaranteed payments that box 14, code A includes.\n\n**$15,456.** This is the answer. Net earnings are $300,000 × 92.35% = $277,050. The 12.4% Social Security part is capped at $184,500 × 12.4% = $22,878, and the 2.9% Medicare part applies to all of it: $277,050 × 2.9% = $8,034. Self-employment tax is $30,912, and half is $15,456.\n\n**$15,789.** This applies the rates to the full $300,000 instead of 92.35% of it. The Social Security part is the same, because it is capped either way, but the Medicare part becomes $8,700 and the tax $31,578, half of which is $15,789. The 92.35% factor stands in for the deduction an employer gets for its half of payroll tax, and it is never skipped.\n\n**$30,912.** This is the whole self-employment tax, not the deductible part. Only half of self-employment tax is an adjustment to income on Schedule 1, line 15.\n\nTwo amounts on the facts play no part. The $50,000 of distributions reduces Vic's basis and is not income. The 0.9% additional Medicare tax on earnings over $200,000 is figured separately on Form 8959 and is not part of the deduction.",
       "followups": [
         "Why does only the Medicare part grow past the wage base?",
         "How would W-2 wages change the Social Security part?",
         "Does the additional Medicare tax apply to Vic?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01211.mcq-concept.v2",
+      "id": "MCQ-REG-01211.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A partner's guaranteed payments for services are self-employment income. A draft that omits them understates both the tax and the deduction.\n\nSchedule SE starts from K-1 box 14, code A, which for a general partner is box 1 plus guaranteed payments. Apply 92.35%, then 12.4% up to the wage base ($184,500 for 2026) and 2.9% on all of it. Half is an adjustment to income.\n\nAbove the base, each added dollar adds only Medicare tax. So Vic's deduction rises much less than his income, as Nina's did in Exercise 1's [Solution](/reg/taxation-of-individuals/reviewing-form-1040#solution).",
+      "text": "The question tests how fixing an income error ripples into the deduction for half of self-employment tax. A partner's guaranteed payments for services are self-employment income, so when a draft leaves them out of Schedule SE, both the tax and the deduction are understated.\n\nThe rule: Schedule SE starts from the K-1's box 14, code A amount, which for a general partner is box 1 plus guaranteed payments. It takes 92.35% of that amount, applies 12.4% up to the Social Security wage base ($184,500 for 2026) and 2.9% to all of it, and half of the result is an adjustment to income.\n\nApplied to Vic: box 14, code A is $180,000 + $120,000 = $300,000, and net earnings are $277,050. The Social Security part is capped at $22,878, and the Medicare part is $277,050 × 2.9% = $8,034, for a tax of $30,912 and a deduction of $15,456. The draft's $166,230 of net earnings was below the wage base, so its tax was a flat 15.3%. Past the base, each extra dollar adds only 2.9%, which is why the deduction rose by only $2,739 while income rose by $120,000.\n\nNina's correction in the [Solution](/reg/taxation-of-individuals/reviewing-form-1040#solution) to Exercise 1 works the same way: her guaranteed payments raised only the Medicare part, and her deduction grew from $14,921 to $17,063.",
       "followups": [
         "Why does Schedule SE use 92.35% of the earnings?",
         "Do Vic's distributions affect his self-employment tax?",
         "How does this correction change Vic's AGI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01211.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01211.mcq-explain-choices": 2,
-    "MCQ-REG-01211.mcq-concept": 2,
+    "MCQ-REG-01211.mcq-explain-choices": 3,
+    "MCQ-REG-01211.mcq-concept": 3,
     "MCQ-REG-01211.mcq-steps": 1
   }
 }

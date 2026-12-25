@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01563.mcq-concept.v2",
+      "id": "MCQ-BAR-01563.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The NCI is the outside owners' piece of a subsidiary. It is equity, so it rises and falls with their share of the subsidiary's net income and other comprehensive income. Losses are attributed to it even if that drives its balance below zero.\n\nIt shows as a separate line in equity. The income statement and statement of comprehensive income show the amounts attributable to the NCI and to the parent.\n\nBear's own income is not shared, because the outsiders hold shares of Polar only. See [Noncontrolling Interest](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#noncontrolling-interest).",
+      "text": "The question tests how the noncontrolling interest is presented and how its balance changes.\n\nThe idea: the NCI is the outside owners' piece of a subsidiary that the parent consolidates in full. Because those outsiders are owners, their piece is equity, and it rises and falls with their share of the subsidiary's results, just as the parent's equity does with its own.\n\nThe rule:\n\n| Statement | NCI presentation |\n|---|---|\n| Balance sheet | A separate line in equity, apart from the parent's equity |\n| Income statement | Consolidated net income, then the amounts attributable to the NCI and to the parent |\n| Statement of comprehensive income | Comprehensive income attributable to the NCI and to the parent |\n\nLosses are attributed to the NCI even if that drives its balance below zero.\n\nApplied to Polar: the NCI's 25% share of Polar's net income is $80,000, and its share of the $40,000 other comprehensive loss is $10,000. Its balance moves from $600,000 to $600,000 + $80,000 - $10,000 = $670,000, reported in equity. Bear's own $900,000 of income is not shared with the NCI at all, because the outside owners hold shares of Polar, not of Bear.\n\nSee [Noncontrolling Interest](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#noncontrolling-interest).",
       "followups": [
         "Can the NCI balance ever be negative?",
         "What is consolidated comprehensive income for Year 2?",
         "Why isn't the NCI reported as a liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01563.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01563.mcq-explain-choices": 1,
-    "MCQ-BAR-01563.mcq-concept": 2,
+    "MCQ-BAR-01563.mcq-concept": 3,
     "MCQ-BAR-01563.mcq-steps": 1
   }
 }

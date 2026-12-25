@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00242.mcq-concept.v2",
+      "id": "MCQ-ISC-00242.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A clause can use only what exists when it runs. A column alias such as `Total` is created by `SELECT`.\n\n| Step | Clause | Can it use `Total`? |\n|---:|---|---|\n| 2 | `WHERE` | No, and it cannot test totals |\n| 4 | `HAVING` | No, repeat `SUM(Amount)` |\n| 7 | `ORDER BY` | Yes, it runs last |\n\n`ORDER BY` also sorts ascending unless you write `DESC`, and it never adds or removes rows. See [The Order a Query Runs In](/isc/data-management/sql-queries#the-order-a-query-runs-in).",
+      "text": "This question tests where `ORDER BY` sits in the processing order, and what that lets it see.\n\nThe idea: each clause can use only what exists by the time it runs. A column alias, such as `Total` for `SUM(Amount)`, is created when `SELECT` computes the output columns. Clauses that run before `SELECT` cannot use it; `ORDER BY`, which runs after, can.\n\n| Step | Clause | Refers to the total as |\n|---:|---|---|\n| 2 | `WHERE` | Cannot test a total at all |\n| 4 | `HAVING` | `SUM(Amount)`, the aggregate itself |\n| 5 | `SELECT` | Computes the total and names it `Total` |\n| 7 | `ORDER BY` | `Total`, the alias, since it runs last |\n\nIn this query, `GROUP BY CustomerID` gives five groups, `SELECT` names each sum `Total`, and `ORDER BY Total DESC` sorts them from largest to smallest: 102 ($75,000), 101 ($30,000), 103 ($15,500), 104 ($7,000), and 199 ($4,000). So the first row is customer 102, with $75,000.\n\nTwo more rules from the chapter settle the other choices. `ORDER BY` sorts ascending unless `DESC` is stated, so without `DESC` the first row would be customer 199. And a sort never adds or removes rows, so all five customers appear, including the orphan 199, only in a different order. See [The Order a Query Runs In](/isc/data-management/sql-queries#the-order-a-query-runs-in).",
       "followups": [
         "Where does the orphan customer 199 appear in this result?",
         "How would I keep only totals over $20,000?",
         "Why does WHERE run before GROUP BY?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00242.mcq-explain-choices": 1,
-    "MCQ-ISC-00242.mcq-concept": 2,
+    "MCQ-ISC-00242.mcq-concept": 3,
     "MCQ-ISC-00242.mcq-remember": 1
   }
 }

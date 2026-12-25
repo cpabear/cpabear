@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00763.mcq-concept.v2",
+      "id": "MCQ-FAR-00763.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "If a donor requires a long-lived asset to be used for a stated period, the gift is donor-restricted, and the restriction expires over that period.\n\nWithout a stated period, it would expire when the asset is placed in service.\n\nHere the period equals the useful life, so each year's $15,000 release equals the depreciation. After two years, $60,000 remains restricted.\n\nSee [When the Donor Says How Long](/far/specialized-reporting/nfp-statement-of-financial-position#when-the-donor-says-how-long).",
+      "text": "This question tests the exception to the placed-in-service rule: what happens when the donor says how long an asset must be used.\n\nIn plain English, if a donor gives a van and says nothing more, the donor's wish is met once the van is in use. But if the donor says \"use it in the mobile library for six years,\" the wish is met only bit by bit, one year at a time.\n\nThe rules:\n\n- A gift of a long-lived asset that the donor requires to be used for a stated period is a contribution with donor restrictions.\n- The restriction expires over that period, so the NFP releases part of it each year.\n- When the period matches the asset's useful life, each year's release equals the year's depreciation, so the depreciation, an expense of the without donor restrictions class, is matched by an equal release.\n\nFor Bruin, the van's $90,000 fair value is restricted for six years. Each year:\n\n```journal\nDec 31, Year 1\nDr. Depreciation expense[x] 15,000\nCr. Accumulated depreciation[ca] 15,000\n```\n\n```journal\nDec 31, Year 1\nDr. Net assets with donor restrictions[e] 15,000\nCr. Net assets without donor restrictions[e] 15,000\n```\n\nAfter Year 1 and Year 2, $30,000 has been released, leaving $60,000 with donor restrictions. See [When the Donor Says How Long](/far/specialized-reporting/nfp-statement-of-financial-position#when-the-donor-says-how-long).",
       "followups": [
         "Why is depreciation an expense of the unrestricted class?",
         "What if the required period were shorter than the useful life?",
         "How would Grizzly's X-ray release change under this rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00763.mcq-steps.v2",
+      "id": "MCQ-FAR-00763.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with the gift.** The van is donor-restricted at its $90,000 fair value.\n2. **Yearly release.** Kodiak requires six years of use: $90,000 ÷ 6 = $15,000.\n3. **Two years released.** Year 1 and Year 2 have passed: 2 × $15,000 = $30,000.\n4. **Remaining restricted.** $90,000 - $30,000 = **$60,000**.",
+      "text": "1. **Find the restricted amount.** The van's fair value on the date of the gift, $90,000, is a contribution with donor restrictions.\n2. **Check whether the donor named a period.** Kodiak required six years of use, so the restriction expires over six years instead of when the van is placed in service.\n3. **Find the yearly release.** $90,000 ÷ 6 = $15,000, the same as the straight-line depreciation with no salvage value.\n4. **Count the years passed.** Year 1 and Year 2: 2 × $15,000 = $30,000 released.\n5. **Find the balance.** $90,000 - $30,000 = $60,000.\n\nNet assets with donor restrictions for the van are $60,000 at December 31, Year 2.\n\nOn the exam, look for the words \"required to use\" or \"for its useful life.\" Without them, the release happens all at once when the asset goes into service.",
       "followups": [
         "What would the balance be at December 31, Year 6?",
         "How is the van gift measured when received?",
         "Where is the yearly release shown in the statement of activities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00763.mcq-explain-choices": 1,
-    "MCQ-FAR-00763.mcq-concept": 2,
-    "MCQ-FAR-00763.mcq-steps": 2
+    "MCQ-FAR-00763.mcq-concept": 3,
+    "MCQ-FAR-00763.mcq-steps": 3
   }
 }

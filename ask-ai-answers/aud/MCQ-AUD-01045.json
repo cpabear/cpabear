@@ -3,33 +3,33 @@
   "hash": "fa13943d90c5",
   "answers": [
     {
-      "id": "MCQ-AUD-01045.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01045.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Immaterial; material.\" A classification misstatement is weighed by its effect on covenants, line items and subtotals, and key ratios, not by size alone.\n\n**Material; immaterial.** This compares each item with the $300,000 materiality. A classification error does not change the total the two lines share, so size alone does not decide it.\n\n**Material; material.** The first is not material. It moves $450,000 between two current liability lines of several million dollars and touches no covenant, subtotal, or ratio.\n\n**Immaterial; immaterial.** The second changes a ratio the lender relies on. Reported, the current ratio is $2,600,000 ÷ $2,000,000 = 1.30. Corrected, current liabilities are $2,000,000 + $180,000 = $2,180,000, and the ratio is $2,600,000 ÷ $2,180,000 = 1.19, below 1.25.\n\n**Immaterial; material.** This is the answer. The first changes nothing users rely on. The second, though below materiality, hides a covenant violation.",
+      "text": "The answer is \"Immaterial; material.\" A classification misstatement is weighed by its effect on covenants, line items and subtotals, and key ratios, not by its size alone. The first changes nothing users rely on; the second hides a covenant violation.\n\n**Material; immaterial.** This judges each item by comparing its size with the $300,000 materiality: $450,000 is above it and $180,000 below. That gets both wrong. A classification misstatement does not change the total the two lines share, so size alone does not decide it.\n\n**Material; material.** The second is material, but the first is not. Moving $450,000 of accrued wages into accounts payable keeps it within current liabilities, between two lines of several million dollars, and it touches no covenant, subtotal, or key ratio. It can be immaterial even though it exceeds materiality.\n\n**Immaterial; immaterial.** This treats classification misstatements as harmless because they do not change income. The second one changes a ratio Kodiak's lender relies on. Reported, the current ratio is $2,600,000 ÷ $2,000,000 = 1.30. Classified correctly, current liabilities are $2,000,000 + $180,000 = $2,180,000, and the ratio is $2,600,000 ÷ $2,180,000 ≈ 1.19, below the 1.25 the loan agreement requires.\n\n**Immaterial; material.** This is the answer. The first is small relative to the lines it affects and changes nothing that matters. The second, though smaller than materiality, hides a covenant violation, so it is material. If Kodiak will not correct it, the auditor modifies the opinion.",
       "followups": [
         "Would the first be material if it moved wages to long-term?",
         "What opinion follows if Kodiak won't reclassify the note?",
         "How do classification errors differ from income misstatements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01045.mcq-concept.v2",
+      "id": "MCQ-AUD-01045.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A classification misstatement puts an amount on the wrong line without changing the total the two lines share. So instead of relying on overall materiality, the auditor weighs:\n\n- the effect on debt covenants and other contractual requirements,\n- the effect on individual line items and subtotals, and\n- the effect on key ratios.\n\nIt can be immaterial even above materiality, or material below it.\n\nHere the accrued wages stay within current liabilities and change no ratio. The note's error understates current liabilities, and correcting it cuts the current ratio from 1.30 to $2,600,000 ÷ ($2,000,000 + $180,000) = 1.19, breaking the 1.25 covenant. See [Classification Misstatements](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#classification-misstatements).",
+      "text": "This question tests how the auditor evaluates a classification misstatement.\n\nA classification misstatement puts an amount on the wrong line: a current liability reported as noncurrent, or a selling expense reported in cost of sales. It does not change the total the two lines share, so comparing its size with overall materiality does not tell the auditor much. Instead, the auditor weighs qualitative considerations:\n\n- the effect on debt covenants and other contractual requirements,\n- the effect on individual line items and subtotals, and\n- the effect on key ratios.\n\nThat judgment can go either way. A classification misstatement can be immaterial even though it exceeds materiality, if it is small relative to the lines it affects and changes no key figure. A smaller one can be material if it changes a subtotal or ratio users rely on.\n\n| | Accrued wages in accounts payable | Current note reported as long-term |\n|---|---|---|\n| Amount vs. $300,000 materiality | $450,000, above | $180,000, below |\n| Subtotal affected | None: both lines are current liabilities | Current liabilities understated |\n| Key ratio | Unchanged | 1.30 reported; about 1.19 corrected |\n| Covenant (current ratio of at least 1.25) | Unaffected | Violated once corrected |\n| Conclusion | Immaterial | Material |\n\nThe corrected ratio is $2,600,000 ÷ ($2,000,000 + $180,000) = $2,600,000 ÷ $2,180,000 ≈ 1.19. So the first is immaterial and the second material. See [Classification Misstatements](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#classification-misstatements).",
       "followups": [
         "Is a misclassification added to income misstatements in the aggregate?",
         "What if the corrected ratio stayed above 1.25?",
         "Which other qualitative factors apply to classification errors?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01045.mcq-explain-choices": 2,
-    "MCQ-AUD-01045.mcq-concept": 2,
+    "MCQ-AUD-01045.mcq-explain-choices": 3,
+    "MCQ-AUD-01045.mcq-concept": 3,
     "MCQ-AUD-01045.mcq-remember": 1
   }
 }

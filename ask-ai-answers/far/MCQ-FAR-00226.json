@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00226.mcq-concept.v2",
+      "id": "MCQ-FAR-00226.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a **consignment**, the consignor ships goods to a consignee who sells them. The consignor keeps title until a third party buys them. So unsold tents stay in Panda's inventory, not Grizzly's.\n\nInventory cost includes the costs of getting goods to where they will be sold. So the freight to Grizzly is part of cost: $900 ÷ 100 = $9 a tent. The commission is a selling expense, not a cost of the tents. See [Ownership of Goods](/far/assets/inventory#ownership-of-goods).",
+      "text": "This review question combines two rules from the chapter: who owns consigned goods, and what goes into the cost of inventory.\n\n**Ownership.** In a consignment, the consignor ships goods to a consignee, who sells them on the consignor's behalf. The consignor keeps title until the consignee sells the goods to a third party. So Panda records no sale when it ships the tents and keeps the unsold ones in its inventory, even though they are on Grizzly's shelves. Grizzly never includes them in its own inventory.\n\n**Cost.** Inventory cost includes the cost of the goods plus the costs of bringing them to a saleable condition and location. Shipping consigned goods to the consignee moves them to where they will be sold, so that freight is part of their cost, spread over the tents shipped: $900 ÷ 100 = $9 a tent.\n\n| Tents | Units | Cost per tent | Amount | Where reported |\n|---|---:|---:|---:|---|\n| Sold by Grizzly | 40 | $189 | $7,560 | Cost of goods sold |\n| Unsold at Grizzly | 60 | 189 | 11,340 | Inventory on consignment |\n| Total shipped | 100 | | $18,900 | |\n\nThe commission Grizzly keeps is Panda's selling expense when the tents sell, not a cost of the tents. See [Ownership of Goods](/far/assets/inventory#ownership-of-goods).",
       "followups": [
         "When does Panda recognize revenue on consigned goods?",
         "Why is freight to the consignee an inventory cost?",
         "How is the 15% commission recorded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00226.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00226.mcq-explain-choices": 1,
-    "MCQ-FAR-00226.mcq-concept": 2,
+    "MCQ-FAR-00226.mcq-concept": 3,
     "MCQ-FAR-00226.mcq-steps": 1
   }
 }

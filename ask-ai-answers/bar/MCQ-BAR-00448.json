@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00448.mcq-concept.v2",
+      "id": "MCQ-BAR-00448.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Porter's **threat of new entrants** asks how easily new competitors can get into a business. When entry is easy, newcomers arrive and compete the profits away.\n\n**Barriers to entry** keep them out. Examples are large capital needs, proprietary technology, licenses, and brand loyalty. Alarm installation has very little of this: a few vans and trained installers are enough, and new firms appear every year.\n\nSloth's several distributors point the other way. Their competition means supplier power is low. See [Porter's Five Forces](/bar/business-analysis-prospective/economic-and-market-influences#porters-five-forces).",
+      "text": "This question tests the threat of new entrants, one of Porter's five forces.\n\nThe idea: when an industry earns good profits and it is easy to get in, newcomers arrive and compete those profits away. Barriers to entry are what keep them out. The higher the barriers, the safer the profits of the firms already inside.\n\nThe rule: the threat of new entrants asks how easily new competitors can enter. Barriers include large capital requirements, proprietary technology, licenses, and brand loyalty. The chapter's contrast: industries with high barriers to entry and weak buyer power, such as pharmaceuticals, tend to earn higher margins than industries with low barriers and intense rivalry, such as general retail.\n\nMatching Sloth's facts to the forces:\n\n| Fact | Force it speaks to | Pressure on Sloth |\n|---|---|---|\n| A few vans, little capital, no technology or licenses needed | Threat of new entrants | High |\n| Several new installers open each year | Threat of new entrants | High |\n| Several competing equipment distributors | Bargaining power of suppliers | Low |\n\nThe facts point to one force, and the evidence is direct: entry costs little and newcomers keep arriving. That is why the answer is the threat of new entrants. New competitors fighting for the same customers limit how much Sloth can charge. See [Porter's Five Forces](/bar/business-analysis-prospective/economic-and-market-influences#porters-five-forces).",
       "followups": [
         "Which force do substitutes like self-installed cameras represent?",
         "How does supplier power differ from buyer power?",
         "When is buyers' bargaining power high?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00448.mcq-explain-choices": 1,
-    "MCQ-BAR-00448.mcq-concept": 2,
+    "MCQ-BAR-00448.mcq-concept": 3,
     "MCQ-BAR-00448.mcq-remember": 1
   }
 }

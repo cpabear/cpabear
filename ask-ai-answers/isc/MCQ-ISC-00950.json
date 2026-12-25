@@ -3,28 +3,28 @@
   "hash": "fdc276ab49dc",
   "answers": [
     {
-      "id": "MCQ-ISC-00950.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00950.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 8; 4. `DELETE` removes rows only from the table it names, and nothing here stops it from leaving invoices with no customer.\n\n**5; 1.** This assumes the delete also removed the invoices. It touches only Customers, so Invoices keeps all 8 rows.\n\n**8; 1.** This assumes the database refuses the delete. That takes a `REFERENCES` constraint, which this database lacks.\n\n**8; 3.** This counts the three new orphans, 5001, 5003, and 5006, and forgets 5007, which was already orphaned.\n\n**8; 4.** This is the answer. Invoices keeps 8 rows, and the test returns 5001, 5003, 5006, and 5007.",
+      "text": "The answer is 8 rows in Invoices and 4 invoices returned by the test. `DELETE` removes rows only from the table it names, and without referential integrity nothing stops it from leaving invoices that point to customers who no longer exist.\n\n**5; 1.** This assumes the `DELETE` took the deleted customers' invoices with it. It acts only on Customers. Invoices keeps all eight rows, so the three invoices of Polar and Kodiak lose their customer rather than disappear.\n\n**8; 1.** This assumes the database refuses to delete a customer that still has invoices, so only the old orphan, 5007, is found. That protection comes from a `REFERENCES` constraint, which enforces referential integrity, and this database has none. The delete goes through.\n\n**8; 3.** This counts the three invoices orphaned by the delete, 5001, 5003, and 5006, but forgets invoice 5007, which had no customer before the clerk did anything.\n\n**8; 4.** This is the answer. Invoices still has eight rows, and the left join test returns 5001, 5003, 5006, and 5007, $41,000 of receivables with no customer record.\n\n| Invoices | Customer | Customer exists after the delete? |\n|---|---|---|\n| 5001, 5003 | Polar Inc. (IL) | No |\n| 5006 | Kodiak Partners (IL) | No |\n| 5007 | 199 | No, and never did |\n| The other four | Grizzly Inc. and Panda Industries | Yes |\n\nThe control points: `DELETE` acts on every row its `WHERE` clause selects, so the `WHERE` clause is the whole control, and direct changes to production data should be restricted, approved, and logged.",
       "followups": [
         "Which constraint would have blocked this delete?",
         "Which SQL category do DELETE and UPDATE belong to?",
         "Who should be allowed to run DELETE in production?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00950.mcq-concept.v2",
+      "id": "MCQ-ISC-00950.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "`DELETE` removes the rows its `WHERE` clause selects, from **one** table. It does not reach into other tables.\n\nA `REFERENCES` constraint enforces referential integrity: every CustomerID in Invoices must exist in Customers. It would refuse this delete. Without it, the delete runs and leaves invoices pointing nowhere. So 5001, 5003, and 5006 join 5007 as orphans.\n\nDirect production changes should be restricted, approved, and logged, and constraints should enforce the rules. See [Commands That Change Data or Structure](/isc/data-management/sql-joins-and-query-review#commands-that-change-data-or-structure).",
+      "text": "The question tests the data manipulation commands, specifically `DELETE`, and how they interact with the integrity rules that `CREATE TABLE` can switch on.\n\n`DELETE` removes every row its `WHERE` clause selects, from the one table it names. It does not reach into other tables. Whether deleting a parent row is allowed depends on the database's constraints. A column defined with `REFERENCES Customers (CustomerID)` enforces referential integrity: every CustomerID in Invoices must exist in Customers, so the database refuses a delete that would leave an invoice pointing nowhere. Without that constraint, as in Bear's sample database, the delete simply runs.\n\nHere, `DELETE FROM Customers WHERE State = 'IL'` removes Polar Inc. and Kodiak Partners. Invoices is untouched and still holds 8 rows, but Polar's invoices 5001 and 5003 and Kodiak's invoice 5006 now point to customers who do not exist. The left join test returns them along with 5007, which was already an orphan: 4 invoices.\n\nThe control lesson is the chapter's: direct changes to production data bypass the application's edit checks and approvals, so they should be restricted to administrators working under change control, approved, and logged, and the constraints should be defined so that the database enforces the rules itself. See [Commands That Change Data or Structure](/isc/data-management/sql-joins-and-query-review#commands-that-change-data-or-structure).",
       "followups": [
         "How does REVOKE limit who can delete rows?",
         "What does a CHECK constraint enforce?",
         "What happens with UPDATE and no WHERE clause?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-ISC-00950.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00950.mcq-explain-choices": 2,
-    "MCQ-ISC-00950.mcq-concept": 2,
+    "MCQ-ISC-00950.mcq-explain-choices": 3,
+    "MCQ-ISC-00950.mcq-concept": 3,
     "MCQ-ISC-00950.mcq-steps": 1
   }
 }

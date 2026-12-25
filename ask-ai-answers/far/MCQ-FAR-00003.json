@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00003.mcq-steps.v2",
+      "id": "MCQ-FAR-00003.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the monthly revenue.** $36,000 ÷ 12 = $3,000.\n2. **Count the months earned in Year 1.** November and December: 2 months.\n3. **Compute Year 1 revenue.** 2 × $3,000 = $6,000.\n4. **Find the cash inflow.** All $36,000 was collected in Year 1, as an operating inflow.\n5. **Answer in the order asked.** Revenue, then cash: **$6,000; $36,000**.",
+      "text": "1. **Find the monthly revenue.** The contract covers 12 months for $36,000: $36,000 / 12 = $3,000 a month.\n2. **Count the months earned in Year 1.** Monitoring began November 1, so November and December are earned: 2 months.\n3. **Compute Year 1 revenue.** 2 × $3,000 = $6,000.\n4. **Find the cash inflow.** The statement of cash flows reports cash when it is collected. All $36,000 came in on November 1, Year 1, as an operating inflow.\n5. **Check the rest.** $36,000 - $6,000 = $30,000 is unearned revenue at December 31, Year 1, a liability for the 10 months of Year 2.\n6. **Answer in the order asked.** The question says \"respectively,\" so revenue comes first, then cash: $6,000; $36,000.\n\nOn two-part questions, match each amount to the item the question names first and second before you look at the choices.",
       "followups": [
         "What if the contract had started on October 1?",
         "What adjusting entry does Sloth record at year-end?",
         "Would the cash basis report different revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00003.mcq-explain-choices": 1,
     "MCQ-FAR-00003.mcq-concept": 1,
-    "MCQ-FAR-00003.mcq-steps": 2
+    "MCQ-FAR-00003.mcq-steps": 3
   }
 }

@@ -3,16 +3,16 @@
   "hash": "c61b8c55944b",
   "answers": [
     {
-      "id": "MCQ-BAR-01791.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01791.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is bonds payable that mature over the next ten years. Only net position includes long-term liabilities, because the two measures use different measurement focuses.\n\n**Bonds payable that mature over the next ten years.** This is the answer. Governmental funds count only current financial resources, so they leave long-term debt off. The government-wide statements report the bonds as a liability, which reduces net position.\n\n**Supplies inventory under the consumption method.** It is in both. The general fund shows it as an asset with nonspendable fund balance, and the government-wide statements include it in unrestricted net position.\n\n**Unspent state grant cash restricted to road repairs.** Cash is a current resource, so it is in both: restricted fund balance and restricted net position.\n\n**Amounts the board committed to parks by ordinance.** These are in both too. They are committed fund balance in the funds. Net position has no committed category, so there they are unrestricted.",
+      "text": "The answer is bonds payable that mature over the next ten years. Fund balance and net position use different measurement focuses, and only net position includes long-term liabilities.\n\n**Bonds payable that mature over the next ten years.** This is the answer. Governmental funds measure current financial resources on the modified accrual basis, so they report no capital assets or long-term liabilities. The government-wide statements measure economic resources on the accrual basis, so the bonds are a liability of governmental activities and reduce net position. They never touch governmental fund balances.\n\n**Supplies inventory under the consumption method.** Under the consumption method, the general fund reports the inventory as an asset with an equal amount of nonspendable fund balance. The government-wide statements report it too, within unrestricted net position, because only its form, not an outside party, limits it.\n\n**Unspent state grant cash restricted to road repairs.** Cash is a current financial resource, so it is in both measures: restricted fund balance in the general fund and restricted net position in the government-wide statements.\n\n**Amounts the board committed to parks by ordinance.** Committed amounts are part of fund balance. Net position has no committed component, so in the government-wide statements they are part of unrestricted net position, but they are still in both measures.\n\n| Item | In fund balance? | In net position? |\n|---|---|---|\n| Long-term bonds payable | No | Yes |\n| Supplies inventory | Yes (nonspendable) | Yes (unrestricted) |\n| Restricted grant cash | Yes (restricted) | Yes (restricted) |\n| Committed amounts | Yes (committed) | Yes (unrestricted) |",
       "followups": [
         "How is permanent fund principal reported in net position?",
         "Are capital assets also left out of fund balance?",
         "Why is committed fund balance unrestricted net position?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01791.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01791.mcq-explain-choices": 2,
+    "MCQ-BAR-01791.mcq-explain-choices": 3,
     "MCQ-BAR-01791.mcq-concept": 1
   }
 }

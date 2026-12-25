@@ -3,33 +3,33 @@
   "hash": "74f769145dda",
   "answers": [
     {
-      "id": "MCQ-REG-00201.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00201.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Dana's liability is limited to partnership property, including her $40,000 contribution. A partner admitted later is not personally liable for debts incurred before joining. But the contribution now belongs to the partnership, so its creditors can reach it.\n\n**Limited to partnership property, including her $40,000 contribution.** This is the answer. Her personal assets are safe from this earlier loan, but the money she put in is not.\n\n**None, because she was not yet a partner when Grizzly took out the loan.** Timing protects only what she still owns. The $40,000 became partnership property.\n\n**Unlimited, because all partners are jointly and severally liable for it.** That liability covers debts incurred while a person is a partner. This loan came before Dana joined.\n\n**Unlimited, but only after the partnership's assets have been used up.** Using partnership assets first is the rule for partners who are personally liable. Dana is not liable personally for this loan at all.",
+      "text": "The answer is that Dana's liability is limited to partnership property, including her $40,000 contribution. Under RUPA, a person admitted to an existing partnership is not personally liable for obligations incurred before admission. But what she contributed is now partnership property, and it is exposed to all of the partnership's creditors.\n\n**Limited to partnership property, including her $40,000 contribution.** This is the answer. Grizzly borrowed the $150,000 before Dana joined, so her personal assets are safe from the loan. Her $40,000 is no longer hers, though. It belongs to Grizzly, and the bank reaches it along with Grizzly's other assets.\n\n**None, because she was not yet a partner when Grizzly took out the loan.** This protects the contribution along with her personal assets. The timing protects only what she still owns personally. The $40,000 became partnership property when she contributed it, so she can lose it to the bank.\n\n**Unlimited, because all partners are jointly and severally liable for it.** Joint and several liability covers obligations incurred while a person is a partner. The loan was made before Dana was admitted, and RUPA exempts an incoming partner's personal assets from those debts.\n\n**Unlimited, but only after the partnership's assets have been used up.** This borrows the rule that a creditor generally must pursue partnership assets before a partner's personal assets. That rule governs how a creditor collects from a partner who is personally liable. Dana is not personally liable for this debt at all, so the bank cannot reach her personal assets even after Grizzly's are gone.\n\nAva, Ben, and Cal, who were partners when the loan was made, remain personally liable for any shortfall.",
       "followups": [
         "What if Grizzly borrowed the money after Dana joined?",
         "Can the bank collect the shortfall from Ava alone?",
         "Does Dana need every partner's consent to join?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00201.mcq-concept.v2",
+      "id": "MCQ-REG-00201.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "General partners are jointly and severally liable for partnership debts, with no limit. A creditor generally must pursue partnership assets before a partner's own.\n\nAn incoming partner gets a special rule:\n\n| Debt incurred | New partner's personal assets | New partner's contribution |\n|---|---|---|\n| Before joining | Not reachable | Reachable, as partnership property |\n| After joining | Reachable, generally after partnership assets | Reachable, as partnership property |\n\nThe bank lent before Dana joined, so it cannot claim Dana's personal wealth. Ava, Ben, and Cal remain personally liable for any shortfall. See [Liability](/reg/business-law/business-structures#liability).",
+      "text": "This question tests the liability of a partner who joins an existing general partnership.\n\nThe starting point is that general partners are jointly and severally liable for partnership obligations, with unlimited personal liability. Under RUPA, a creditor generally must first pursue the partnership's assets before going after a partner's personal assets.\n\nAn incoming partner gets a special rule for old debts:\n\n| Debt incurred | New partner's personal assets | New partner's contribution |\n|---|---|---|\n| Before she joined | Not reachable | Reachable, as partnership property |\n| After she joined | Reachable, once partnership assets are used up | Reachable, as partnership property |\n\nThe logic is fair to both sides. The bank lent to Grizzly when Ava, Ben, and Cal were its partners, not Dana, so it has no claim on Dana's personal wealth. But a contribution becomes partnership property when it is made, and partnership property answers for every partnership debt, old or new.\n\nGrizzly's $150,000 loan came before Dana was admitted. Her $40,000 contribution is part of Grizzly's assets and goes to the bank with the rest. Because those assets fall short, the bank can collect the remainder from Ava, Ben, and Cal personally, but not from Dana. Her liability is limited to partnership property, including her $40,000 contribution. See [Liability](/reg/business-law/business-structures#liability).",
       "followups": [
         "Why must creditors usually pursue partnership assets first?",
         "Does joint and several liability apply to a lease too?",
         "What happens to Dana's liability if she later leaves?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00201.mcq-explain-choices": 2,
-    "MCQ-REG-00201.mcq-concept": 2,
+    "MCQ-REG-00201.mcq-explain-choices": 3,
+    "MCQ-REG-00201.mcq-concept": 3,
     "MCQ-REG-00201.mcq-remember": 1
   }
 }

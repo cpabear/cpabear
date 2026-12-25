@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00136.mcq-concept.v2",
+      "id": "MCQ-BAR-00136.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The **materials price variance**, AQ × (AP - SP), shows paying more or less than standard. The **materials quantity variance**, (AQ used - SQ allowed) × SP, shows using more or less material than the output needs. It is priced at standard so price changes stay out.\n\nFor the price variance, AQ depends on timing. **At purchase**, it is the quantity bought. **At use**, it is the quantity used. Measuring at purchase is more common, because it reports a price problem when the buying happens.\n\nSee [Direct Materials Variances](/bar/business-analysis-historical/variance-analysis#direct-materials-variances).",
+      "text": "This question tests the two materials variances and the one choice that changes the price variance: when it is measured.\n\nThe rules:\n\n- **Materials price variance** = AQ × (AP - SP). It measures paying more or less than standard per pound.\n- **Materials quantity variance** = (AQ used - SQ allowed) × SP. It measures using more or less material than the output should need, priced at standard so that market prices cannot leak into it.\n\nThe AQ in the price formula depends on timing. **At purchase**, AQ is the quantity bought, and Raw Materials is carried at standard. **At use**, AQ is the quantity used. Measuring at purchase is the more common method and the better control, because it reports the variance when the purchasing manager acts.\n\nFor Bear:\n\n| Variance | Computation | Amount |\n|---|---|---:|\n| Price, at purchase | 50,000 × ($6.30 - $6.00) | $15,000 U |\n| Quantity | (46,000 - 44,000) × $6.00 | $12,000 U |\n| Price, at use (for contrast) | 46,000 × $0.30 | $13,800 U |\n\nThe $1,200 difference between the two price variances belongs to the 4,000 pounds still on hand (4,000 × $0.30). Bear records the variance at purchase, so the answer is $15,000 U; $12,000 U. See [Direct Materials Variances](/bar/business-analysis-historical/variance-analysis#direct-materials-variances).",
       "followups": [
         "Which manager usually answers for the price variance?",
         "How do the purchase and use entries look?",
         "What if Bear had bought exactly 46,000 pounds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00136.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00136.mcq-explain-choices": 1,
-    "MCQ-BAR-00136.mcq-concept": 2,
+    "MCQ-BAR-00136.mcq-concept": 3,
     "MCQ-BAR-00136.mcq-steps": 1
   }
 }

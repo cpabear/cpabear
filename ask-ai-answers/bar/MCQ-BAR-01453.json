@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01453.mcq-concept.v2",
+      "id": "MCQ-BAR-01453.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Price elasticity of demand** measures how strongly buyers react to a price change. It is the percentage change in quantity divided by the percentage change in price. To forecast, multiply the elasticity by the percentage change in price.\n\nWhen its absolute value is below 1, demand is **inelastic**. Quantity falls by a smaller percentage than price rises, so revenue goes up. Above 1, demand is elastic, and a price increase lowers revenue.\n\nPolar's -0.4 is inelastic. The $9 variable cost affects profit, not revenue. See [Price Elasticity of Demand](/bar/business-analysis-prospective/economic-and-market-influences#price-elasticity-of-demand).",
+      "text": "The question tests how to use price elasticity of demand to forecast the result of a price change.\n\nIn plain English, elasticity measures how sensitive buyers are to price. An elasticity of -0.4 means that for every 1% the price rises, the quantity demanded falls 0.4%. Buyers respond, but not much.\n\nThe rule:\n\nPED = % change in quantity demanded ÷ % change in price\n\nRearranged for a forecast, the % change in quantity = PED × % change in price. When the absolute value of PED is below 1, demand is inelastic, and a price increase raises total revenue because quantity falls by a smaller percentage than the price rises. Above 1, demand is elastic, and a price increase lowers revenue.\n\nApplied to Polar: the price rises from $20 to $22, a 10% increase measured from the current price. Quantity changes by -0.4 × 10% = -4%, so sales fall from 50,000 to 48,000 pairs. Total revenue moves from 50,000 × $20 = $1,000,000 to 48,000 × $22 = $1,056,000, the increase that inelastic demand predicts. The $9 variable cost does not affect revenue, though it shows that the contribution margin rises too, from $550,000 (50,000 × $11) to $624,000 (48,000 × $13).\n\nSee [Price Elasticity of Demand](/bar/business-analysis-prospective/economic-and-market-influences#price-elasticity-of-demand).",
       "followups": [
         "What makes demand for a product inelastic?",
         "What happens to revenue with unit elastic demand?",
         "How do I classify demand with an elasticity of -1.5?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01453.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01453.mcq-explain-choices": 1,
-    "MCQ-BAR-01453.mcq-concept": 2,
+    "MCQ-BAR-01453.mcq-concept": 3,
     "MCQ-BAR-01453.mcq-steps": 1
   }
 }

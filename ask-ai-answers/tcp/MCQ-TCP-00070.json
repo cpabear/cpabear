@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00070.mcq-concept.v2",
+      "id": "MCQ-TCP-00070.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Medical expenses are deductible only by itemizers, and only above **7.5% of AGI**. A client already past that floor should pay for care before year end.\n\n| Payment | Counts this year? |\n|---|---|\n| Paid by check or cash | Yes |\n| Charged to a credit card, bill paid in January | Yes, when charged |\n| Paid ahead for next year's care | Generally no |\n| Reimbursed, or paid from an HSA or FSA | Never |\n\nHere the hearing aid charge counts, but the surgery prepayment does not.\n\nSee [Bunching Medical Expenses](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#bunching-medical-expenses).",
+      "text": "This question tests how the medical expense floor shapes year-end timing. Medical expenses are deductible only by an itemizer and only above **7.5% of AGI**. The floor works like a hurdle each year: costs below it give nothing, and every dollar above it is deductible. So a client already past the floor should pay for care before December 31, while a client far below it may do better to push costs into a bigger year.\n\nTiming follows the cash method:\n\n| Payment | Counts this year? |\n|---|---|\n| Paid by check or cash this year | Yes |\n| Charged to a credit card this year, bill paid in January | Yes, paid when charged |\n| Paid in advance for care received next year | Generally no |\n| Reimbursed by insurance, or paid from an HSA or FSA | Never deductible |\n\nFor Emerson, the floor is 7.5% × $80,000 = $6,000. The $4,000 paid through November and the $5,000 of hearing aids charged in December count, for $9,000. The $2,000 paid for a February 2027 procedure is for future care and does not count for 2026. The deduction is $9,000 - $6,000 = $3,000. See [Bunching Medical Expenses](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#bunching-medical-expenses).",
       "followups": [
         "How is bunching medical costs like bunching gifts?",
         "What if Emerson's AGI were $120,000?",
         "Does a check mailed December 31 count this year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00070.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00070.mcq-explain-choices": 1,
-    "MCQ-TCP-00070.mcq-concept": 2,
+    "MCQ-TCP-00070.mcq-concept": 3,
     "MCQ-TCP-00070.mcq-steps": 1
   }
 }

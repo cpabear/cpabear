@@ -3,33 +3,33 @@
   "hash": "866a456cd8b8",
   "answers": [
     {
-      "id": "MCQ-AUD-00556.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00556.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that cutoff is not tested, because the match ignores the dates. Cutoff is about the period, and matching by order number never compares the invoice date with the shipment date.\n\n**Cutoff is supported, because every invoice matched a shipment.** A December invoice for a January shipment still matches, so no exceptions proves nothing here.\n\n**Cutoff is supported, because the shipping data were tested.** Reliable data are not enough. The technique must be able to detect the error.\n\n**Cutoff is not tested, because the match ignores the dates.** This is the answer. The auditor compares invoice and shipment dates near year-end, or performs other cutoff procedures.\n\n**Cutoff is not tested, because a full-population ADA is not evidence.** A full-population ADA can be direct evidence. The problem is this design.",
+      "text": "The answer is that cutoff is not tested, because the match ignores the dates. Cutoff concerns the period in which sales are recorded, and a match by order number never compares when an invoice was recorded with when the goods shipped.\n\n**Cutoff is supported, because every invoice matched a shipment.** An ADA that finds no exceptions does not prove an assertion. A December invoice for a January shipment still matches by order number, so this design could not have detected a cutoff error even if one existed.\n\n**Cutoff is supported, because the shipping data were tested.** Reliable data are necessary but not enough. The technique must also be able to detect the misstatement at issue, and this one cannot.\n\n**Cutoff is not tested, because the match ignores the dates.** This is the answer. To test cutoff, the ADA would compare each invoice date with its shipment date for sales near year-end, so that a December invoice for a January shipment shows up. The auditor reruns the ADA with a date comparison or performs other cutoff procedures.\n\n**Cutoff is not tested, because a full-population ADA is not evidence.** A full-population ADA can provide direct evidence about assertions. The problem is this ADA's design, not the use of analytics.\n\nWhat the match does speak to is occurrence: every recorded invoice has a shipment behind it.",
       "followups": [
         "How would the ADA need to change to test cutoff?",
         "Does the clean match give any evidence about occurrence?",
         "What other procedures could test revenue cutoff?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00556.mcq-concept.v2",
+      "id": "MCQ-AUD-00556.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A test can only find what it is built to find. An ADA with no exceptions does not prove the assertion is free of misstatement. The auditor considers three things:\n\n| Question | Panda's ADA |\n|---|---|\n| Was the analysis designed well for the assertion? | No: it matches by order number, which ignores dates |\n| Were the data reliable? | Yes: extracted directly from Panda's system and tested |\n| Could the technique have detected the misstatements that might exist? | No: a December invoice for a January shipment still matches |\n\nThe cutoff risk is a December invoice for goods shipped in January. It has a perfectly good shipment, just in the wrong year. So the match supports occurrence, but not cutoff. The auditor reruns the ADA with dates or does other procedures.\n\nSee [Evaluating Exceptions](/aud/audit-evidence-and-procedures/audit-data-analytics#evaluating-exceptions).",
+      "text": "This question tests what a result of zero exceptions means. The idea: a test can only find what it is built to find. If an analysis could not have detected a misstatement, finding none says nothing about whether it exists.\n\nThe chapter's rule is that an ADA that finds no exceptions does not prove the assertion is free of misstatement. Before concluding, the auditor considers three things:\n\n| Question | Panda's ADA |\n|---|---|\n| Was the analysis designed well for the assertion? | No: it matches by order number, which ignores dates |\n| Were the data reliable? | Yes: extracted directly from Panda's system and tested |\n| Could the technique have detected the misstatements that might exist? | No: a December invoice for a January shipment still matches |\n\nCutoff asks whether sales were recorded in the right period. The misstatement it worries about is a sale invoiced in December for goods shipped in January. That sale has a perfectly good shipment, just in the wrong year, so a match by order number passes it. Only a comparison of invoice dates with shipment dates for sales near year-end would catch it.\n\nSo the most appropriate conclusion is that cutoff has not been tested. The match supports occurrence, since every invoice has a shipment, but for cutoff the auditor reruns the ADA with a date comparison or performs other cutoff procedures. See [Evaluating Exceptions](/aud/audit-evidence-and-procedures/audit-data-analytics#evaluating-exceptions).",
       "followups": [
         "What should the auditor do when an ADA does flag items?",
         "Why does reliable data not make the test sufficient?",
         "How did the Grizzly revenue example test cutoff?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00556.mcq-explain-choices": 2,
-    "MCQ-AUD-00556.mcq-concept": 2,
+    "MCQ-AUD-00556.mcq-explain-choices": 3,
+    "MCQ-AUD-00556.mcq-concept": 3,
     "MCQ-AUD-00556.mcq-remember": 1
   }
 }

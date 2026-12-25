@@ -3,33 +3,33 @@
   "hash": "56522ce79cb3",
   "answers": [
     {
-      "id": "MCQ-FAR-00014.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00014.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A bank deciding whether to renew Panda's line of credit.\" Primary users are existing and potential investors, lenders, and other creditors deciding whether to provide resources.\n\n**Panda's chief financial officer, who prepares the annual budget.** A CFO uses financial data, but management can get it internally and does not rely on these reports.\n\n**A state agency that regulates Panda's factory emissions.** Regulators may find the reports useful, but the reports are not primarily directed to them.\n\n**A bank deciding whether to renew Panda's line of credit.** This is the answer. A bank is a lender deciding whether to provide resources.\n\n**A local newspaper writing about Panda's hiring plans.** The public may read the reports, but it provides Panda no capital.",
+      "text": "The answer is \"A bank deciding whether to renew Panda's line of credit.\" General purpose financial reports are directed at capital providers: existing and potential investors, lenders, and other creditors deciding whether to provide resources to the entity.\n\n**Panda's chief financial officer, who prepares the annual budget.** Management uses financial information all the time, but it can get what it needs internally. General purpose reports are not directed to it, so it is not a primary user.\n\n**A state agency that regulates Panda's factory emissions.** Regulators may find the reports useful, but the reports are not primarily directed to them. An agency regulating emissions is not deciding whether to provide resources to Panda.\n\n**A bank deciding whether to renew Panda's line of credit.** This is the answer. A bank is a lender, one of the three groups the objective names, and renewing a line of credit is exactly the kind of decision about providing resources that the reports are meant to support. The bank will look at whether Panda's assets cover its obligations, whether its revenue trends suggest it can repay, and whether its operating cash flow is positive and stable.\n\n**A local newspaper writing about Panda's hiring plans.** Members of the public may read the reports, but the framework does not direct them to the general public.\n\nEach wrong choice names someone who really does read financial statements, which is what makes it tempting. Reading the reports is not enough: the primary users are the ones deciding whether to provide capital.",
       "followups": [
         "Why isn't management a primary user?",
         "Does a potential investor count as a primary user?",
         "What will the bank look for in Panda's statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00014.mcq-concept.v2",
+      "id": "MCQ-FAR-00014.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "General purpose financial reports give information useful to existing and potential investors, lenders, and other creditors in deciding whether to provide resources to the entity.\n\nTo decide, they assess future net cash inflows and how well management has looked after the resources (stewardship).\n\nManagers, regulators, and the public may read the reports, but the reports are not directed at them. Of the four parties, only the bank is deciding whether to provide resources to Panda.\n\nSee [Objective of General Purpose Financial Reporting](/far/introduction-and-conceptual-framework/conceptual-framework#objective-of-general-purpose-financial-reporting).",
+      "text": "This question tests the objective of general purpose financial reporting. Chapter 1 of the framework states it as providing financial information about the reporting entity that is useful to existing and potential investors, lenders, and other creditors in making decisions about providing resources to the entity.\n\nTwo ideas carry it:\n\n- **Decision-usefulness.** The reports exist to help with decisions about providing resources. To make them, users assess the entity's prospects for future net cash inflows and how well management has discharged its stewardship of the entity's resources. That takes information about financial position (the entity's economic resources and the claims against them) and financial performance (changes in those resources and claims).\n- **Capital providers.** The audience is investors and creditors, not managers, regulators, or the general public. Others may read the reports and find them useful, but the reports are not directed at them. Management in particular can get the information it needs internally.\n\nOf the four parties, only the bank is deciding whether to provide resources to Panda: whether to keep its credit available. That puts it squarely among the lenders the objective names. The CFO, the emissions regulator, and the newspaper are the kinds of readers the exam offers as distractors, so the answer is the bank. See [Objective of General Purpose Financial Reporting](/far/introduction-and-conceptual-framework/conceptual-framework#objective-of-general-purpose-financial-reporting).",
       "followups": [
         "What does stewardship mean in the objective?",
         "What information do capital providers need about an entity?",
         "What can general purpose reports not do?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00014.mcq-explain-choices": 2,
-    "MCQ-FAR-00014.mcq-concept": 2,
+    "MCQ-FAR-00014.mcq-explain-choices": 3,
+    "MCQ-FAR-00014.mcq-concept": 3,
     "MCQ-FAR-00014.mcq-remember": 1
   }
 }

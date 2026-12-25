@@ -3,33 +3,33 @@
   "hash": "0ae51aef5de8",
   "answers": [
     {
-      "id": "MCQ-AUD-01178.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01178.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to issue no review report, because the review is incomplete. A review has no qualification or disclaimer for a scope limitation.\n\n**Express a qualified conclusion, describing the inquiries management refused.** A qualified conclusion answers a known departure from GAAP, not a limit on the work.\n\n**Disclaim a conclusion, because the review evidence is insufficient.** That is the auditor's response to a pervasive limitation. A review has no disclaimer.\n\n**Issue no review report, because the review is incomplete.** This is the answer. Related party and subsequent event inquiries are required, so there is no adequate basis for a report.\n\n**Express an adverse conclusion, because the refusal affects the whole review.** Adverse is for a material, pervasive GAAP departure, and none was found.",
+      "text": "The answer is to issue no review report, because the review is incomplete. A review has no qualification or disclaimer for a scope limitation. When the accountant cannot perform the inquiries the review needs, there is no adequate basis for a review report at all.\n\n**Express a qualified conclusion, describing the inquiries management refused.** In a review, a qualified conclusion answers a known departure from GAAP that is material but not pervasive. Management's refusal to answer is a limit on the work, not a misstatement in the statements, and a review has no qualified conclusion for a scope limitation.\n\n**Disclaim a conclusion, because the review evidence is insufficient.** This borrows the auditor's response. In an audit, a pervasive scope limitation can lead to a disclaimer of opinion, but a review has no disclaimer. When the accountant cannot obtain the evidence a review needs, no review report is issued.\n\n**Issue no review report, because the review is incomplete.** This is the answer. Inquiries about related parties and subsequent events are part of the procedures the review requires, and without them Birch & Burrow cannot complete it. An incomplete review does not provide an adequate basis for issuing a review report.\n\n**Express an adverse conclusion, because the refusal affects the whole review.** An adverse conclusion is for a departure from GAAP that is both material and pervasive, and it states that the statements are not in accordance with GAAP. Birch & Burrow has found no such departure; it simply cannot finish its work.\n\nThe bank's March 31 deadline is there to add pressure. It does not create a basis for a report the review cannot support.",
       "followups": [
         "What if management refused to sign the representation letter?",
         "When would the review report carry an adverse conclusion?",
         "How do qualified and adverse review conclusions differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01178.mcq-concept.v2",
+      "id": "MCQ-AUD-01178.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An auditor who cannot get enough evidence may still report, with a qualified opinion or disclaimer. A review rests on inquiry and analytical procedures, and without them there is no assurance to give.\n\nA review report gives an unmodified conclusion or, for a known departure, a qualified or adverse one. It has no modification for a scope limitation. If inquiries or analytical procedures cannot be performed, or management will not give the representation letter, no report is issued.\n\nPolar's management refuses key inquiries, so Birch & Burrow issues no report, deadline or not.",
+      "text": "This question tests the one way a review report differs most sharply from an audit report: what happens when the work cannot be done. An auditor who cannot obtain enough evidence still reports, with a qualified opinion or a disclaimer. A review gives limited assurance resting on inquiry and analytical procedures, and without them there is no assurance to give, so there is no report.\n\nThe rule, as the chapter states it: a review report gives an unmodified conclusion or, for a known departure from the framework, a qualified or adverse conclusion. It has no modification for a scope limitation. If the accountant cannot perform the inquiries and analytical procedures the review needs, or management does not provide the representation letter, the review is incomplete, and an incomplete review does not provide an adequate basis for issuing a review report.\n\n| Problem | Audit | Review |\n|---|---|---|\n| Material departure, not pervasive | Qualified opinion | Qualified conclusion |\n| Material and pervasive departure | Adverse opinion | Adverse conclusion |\n| Cannot obtain the evidence needed | Qualified opinion or disclaimer | No report: the review is incomplete |\n\nThe AICPA's sample engagement letter warns clients of this in advance: \"If, for any reason, we are unable to complete the review of your financial statements, we will not issue a report on such statements as a result of this engagement.\"\n\nPolar's management refuses inquiries about related parties and subsequent events, so Birch & Burrow cannot complete the review and issues no review report, deadline or not.",
       "followups": [
         "Why does a review have no disclaimer?",
         "What evidence must the accountant have before dating the report?",
         "How does the engagement letter prepare clients for this outcome?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01178.mcq-explain-choices": 2,
-    "MCQ-AUD-01178.mcq-concept": 2,
+    "MCQ-AUD-01178.mcq-explain-choices": 3,
+    "MCQ-AUD-01178.mcq-concept": 3,
     "MCQ-AUD-01178.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00876.mcq-concept.v2",
+      "id": "MCQ-TCP-00876.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A 2026 HSA contribution can be made until April 15, 2027, by anyone who had HDHP coverage and no disqualifying coverage in 2026.\n\nThe 2026 limit is $4,400 for self-only or $8,750 for family coverage, plus $1,000 at 55 or older. Employer contributions, including salary reductions, count against it. Medicare ends eligibility from the month it begins.\n\nSo Taylor's 2027 enrollment leaves all of 2026 open. See [Refining the Plan](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#refining-the-plan).",
+      "text": "The question tests the HSA contribution room in a client's last year of eligibility, one of the smaller items that completes the Bruins' plan.\n\n**The idea.** An HSA gives a deduction going in and tax-free withdrawals for medical costs, so unused room is a lost deduction. Room for a year can still be used after the year ends, which makes the HSA one of the few moves a client can make after December 31.\n\n**The rule.** Anyone who had HDHP coverage and no disqualifying coverage can contribute for 2026 until April 15, 2027. The 2026 limit is $4,400 for self-only coverage or $8,750 for family coverage, plus a $1,000 catch-up at 55 or older. Employer contributions, including salary reductions through a cafeteria plan, count toward the same limit, so the room left is the limit minus everything already contributed. Eligibility ends when Medicare begins, so the year before a client enrolls is the last full year to contribute.\n\n**Applied here.** Taylor had self-only HDHP coverage all of 2026 and enrolls in Medicare only in 2027, so 2026 is a full year of eligibility with a $5,400 limit. With $2,500 already in, Taylor can add $2,900 by April 15, 2027. The Bruins' plan does the same for Drew: $8,750 plus $1,000, less $6,000 through payroll, leaves $3,750.\n\nSee [Refining the Plan](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#refining-the-plan).",
       "followups": [
         "How much would the $2,900 contribution save Taylor?",
         "Can Taylor contribute anything for 2027?",
         "Why does Drew's limit use the family amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00876.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00876.mcq-explain-choices": 1,
-    "MCQ-TCP-00876.mcq-concept": 2,
+    "MCQ-TCP-00876.mcq-concept": 3,
     "MCQ-TCP-00876.mcq-steps": 1
   }
 }

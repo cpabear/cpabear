@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00159.mcq-concept.v2",
+      "id": "MCQ-TCP-00159.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Gift splitting** lets spouses treat every gift either makes to someone else during the year as made half by each. Each spouse then uses their own exclusion for each recipient, which doubles it to $40,000 per recipient in 2027.\n\nBoth spouses must consent on Form 709, and it covers all such gifts that year. Both must be U.S. citizens or residents and married when the gift is made.\n\n**Tuition paid directly** to a school is not a gift, so leave it out before splitting.\n\nSee [Taxable Gifts](/tcp/gift-taxation/#taxable-gifts).",
+      "text": "This question tests gift splitting together with the tuition exclusion.\n\n**Gift splitting** lets a married couple treat every gift either spouse makes to a third party during the year as made half by each. Each spouse then applies his or her own annual exclusion to each donee, which in effect doubles the exclusion per donee: $40,000 for 2027. The election is made on Form 709, both spouses must consent, it covers all of their gifts to third parties that year, and both must be U.S. citizens or residents married to each other when the gift is made.\n\n**Tuition paid directly** to an educational institution is not a gift at all, so it comes out before any splitting or exclusions.\n\n| Donee | Total gift | Sam's half | Exclusion used | Sam's taxable gift |\n|---|---:|---:|---:|---:|\n| Daughter | $70,000 | $35,000 | ($20,000) | $15,000 |\n| Nephew | 30,000 | 15,000 | (15,000) | 0 |\n| Granddaughter (tuition) | Not a gift | | | 0 |\n| Total | | | | $15,000 |\n\nThe nephew's half uses only $15,000 of his exclusion, and the rest cannot spill over to the daughter's gift. Sam reports $15,000 of taxable gifts, and so does Pat. See [Taxable Gifts](/tcp/gift-taxation/#taxable-gifts).",
       "followups": [
         "How much could the couple give the daughter tax-free?",
         "Does gift splitting apply to gifts between the spouses?",
         "Why isn't the tuition split between Sam and Pat?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00159.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00159.mcq-explain-choices": 1,
-    "MCQ-TCP-00159.mcq-concept": 2,
+    "MCQ-TCP-00159.mcq-concept": 3,
     "MCQ-TCP-00159.mcq-steps": 1
   }
 }

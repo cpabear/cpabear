@@ -3,16 +3,16 @@
   "hash": "ecde359bd603",
   "answers": [
     {
-      "id": "MCQ-BAR-01825.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01825.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is ($350,000). Rentals to the city count as operating revenue. Transfers go below operating income.\n\n**($400,000).** This omits the $50,000 billed to the general fund. It is an interfund service, so revenue is $1,550,000.\n\n**($350,000).** This is the answer: $1,550,000 - $1,900,000.\n\n**$50,000.** This counts the $400,000 subsidy as operating. Under GASB 103, it is a noncapital subsidy, reported just after operating income. $50,000 is the subtotal that includes it.\n\n**$650,000.** This counts both transfers as operating revenue. The $600,000 for the exhibit hall is other nonoperating revenue.",
+      "text": "The answer is ($350,000). In a proprietary fund, interfund services are operating revenue of the seller, while transfers in go below operating income under GASB 103: as noncapital subsidies, or with the other nonoperating revenues when they are restricted for capital assets.\n\n**($400,000).** This leaves out the $50,000 of rentals billed to the general fund. Renting the hall to the city at standard rates is an interfund service provided and used, so it is operating revenue of the convention center, like a rental to any outside organizer. Operating revenues are $1,550,000, not $1,500,000.\n\n**($350,000).** This is the answer: $1,500,000 + $50,000 = $1,550,000 of operating revenues, less $1,900,000 of operating expenses.\n\n**$50,000.** This counts the $400,000 operating subsidy as operating revenue. The general fund gave it with nothing in return and no repayment required, so it is a transfer. Under GASB 103, a transfer not restricted for capital assets is a noncapital subsidy, reported right after operating income, not within it. The $50,000 is the next GASB 103 subtotal, operating income (loss) and noncapital subsidies, not operating income itself.\n\n**$650,000.** This counts both transfers as operating revenue. Neither is: the operating subsidy is a noncapital subsidy, and the $600,000 restricted to renovating the exhibit hall is reported with the other nonoperating revenues.\n\n| Line | Amount |\n|---|--:|\n| Operating revenues | $1,550,000 |\n| Operating expenses | (1,900,000) |\n| Operating income (loss) | (350,000) |\n| Noncapital subsidies: transfer in | 400,000 |\n| Other nonoperating revenues: transfer in for the renovation | 600,000 |",
       "followups": [
         "How does the general fund record these two transfers?",
         "Why is the renovation transfer not a noncapital subsidy?",
         "How are these transfers shown in the government-wide statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01825.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01825.mcq-explain-choices": 2,
+    "MCQ-BAR-01825.mcq-explain-choices": 3,
     "MCQ-BAR-01825.mcq-concept": 1,
     "MCQ-BAR-01825.mcq-steps": 1
   }

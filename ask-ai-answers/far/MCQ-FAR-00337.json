@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00337.mcq-concept.v2",
+      "id": "MCQ-FAR-00337.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A decision to close a plant is only a plan. Under ASC 420, each exit cost becomes a liability on its own trigger:\n\n| Cost type | Recognized |\n|---|---|\n| One-time termination benefits, no service required beyond the minimum retention period | In full when the plan is communicated to employees |\n| One-time termination benefits that require future service beyond that period | Measured at the communication date, recognized ratably over the service period |\n| Contract termination costs | When the contract is terminated (or at the cease-use date) |\n| Other associated costs, such as relocation | When incurred |\n\nThe minimum retention period cannot exceed the legal notification period, or 60 days if there is none.\n\nBear's employees must work six months after notice, the contract is terminated, and relocation is not yet incurred.\n\nSee [Exit or Disposal Activities (ASC 420)](/far/liabilities/current-liabilities-and-contingencies#exit-or-disposal-activities-asc-420).",
+      "text": "This question tests ASC 420, which governs the costs of exiting an activity, such as closing a plant.\n\nIn plain English: management's decision to close a plant is only a plan, and a plan is not an obligation. Each exit cost becomes a liability when it is actually incurred, and each kind of cost has its own trigger.\n\n| Cost type | Recognized |\n|---|---|\n| One-time termination benefits, no service required beyond the minimum retention period | In full when the plan is communicated to employees |\n| One-time termination benefits that require future service beyond that period | Measured at the communication date, recognized ratably over the service period |\n| Contract termination costs | When the contract is terminated (or at the cease-use date) |\n| Other associated costs, such as relocation | When incurred |\n\nThe minimum retention period cannot exceed the legal notification period, or 60 days if there is none.\n\nApplied to Bear at December 31, Year 1:\n\n- **Termination benefits.** Employees must stay until April 30, Year 2, six months after the November 1 communication. That exceeds the 60-day minimum, so the $600,000 is spread over six months: $100,000 a month, $200,000 for November and December.\n- **Supply contract.** Terminated by written notice on December 20: $40,000 now.\n- **Relocation.** Not incurred until May, Year 2: nothing now.\n\nThe exit cost liability is $200,000 + $40,000 = $240,000. See [Exit or Disposal Activities (ASC 420)](/far/liabilities/current-liabilities-and-contingencies#exit-or-disposal-activities-asc-420).",
       "followups": [
         "How is severance under an established practice handled?",
         "Why doesn't board approval of the plan create a liability?",
         "What if Bear had only decided to cancel the contract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00337.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00337.mcq-explain-choices": 1,
-    "MCQ-FAR-00337.mcq-concept": 2,
+    "MCQ-FAR-00337.mcq-concept": 3,
     "MCQ-FAR-00337.mcq-steps": 1
   }
 }

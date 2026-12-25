@@ -3,33 +3,33 @@
   "hash": "8a62f27b4ec6",
   "answers": [
     {
-      "id": "MCQ-ISC-00364.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00364.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Requirement 4, protect cardholder data in transmission. It calls for strong cryptography when cardholder data travels over open, public networks, and the checkout page sends card numbers over the internet unencrypted.\n\n**Requirement 1, install and maintain network security controls.** Controls such as firewalls decide which traffic may pass between networks. They do not make a card number unreadable while it crosses the internet.\n\n**Requirement 3, protect stored account data.** This covers data at rest, such as Kodiak's customer database. Kodiak already meets it with strong cryptography and secure key management.\n\n**Requirement 4, protect cardholder data in transmission.** This is the answer. Sending card numbers to the payment processor in plain text over the public internet is exactly what this requirement forbids.\n\n**Requirement 6, develop and maintain secure systems and software.** This covers secure development and patching. The page may reflect weak development, but the specific failure is unencrypted transmission.",
+      "text": "The answer is Requirement 4, protect cardholder data in transmission. Requirement 4 calls for strong cryptography whenever cardholder data travels over open, public networks such as the internet, and Kodiak's checkout page sends card numbers to its processor in plain text.\n\n**Requirement 1, install and maintain network security controls.** Network security controls, such as firewalls, decide which traffic may pass between networks. They do not make a card number unreadable while it travels across the internet, so they are not the control that is missing here.\n\n**Requirement 3, protect stored account data.** Requirement 3 covers card data at rest, such as the numbers in Kodiak's customer database. Kodiak already encrypts those with strong cryptography and manages the keys securely, so Requirement 3 is the one thing in the stem that is working.\n\n**Requirement 4, protect cardholder data in transmission.** This is the answer. The checkout page sends each card number to the payment processor over the public internet without encryption. That is cardholder data in transit over an open, public network, with no strong cryptography, which is exactly what Requirement 4 forbids.\n\n**Requirement 6, develop and maintain secure systems and software.** Requirement 6 covers secure development and patching of systems and software. A badly built checkout page might reflect weak development practices, but sending card data unencrypted over the internet is the specific failure Requirement 4 addresses, and the question asks for the requirement the page fails.\n\nThe well-protected database is there to tempt. It shows Kodiak meets Requirement 3, which says nothing about data on the move.",
       "followups": [
         "What goal do Requirements 3 and 4 share?",
         "Does Requirement 4 apply on Kodiak's internal network?",
         "What does Requirement 3 require for stored card numbers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00364.mcq-concept.v2",
+      "id": "MCQ-ISC-00364.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A card number is exposed in two places: where it is kept and where it travels. PCI DSS has a separate requirement for each, and meeting one does not satisfy the other.\n\n| Requirement | Protects | Example control |\n|---|---|---|\n| 3. Protect stored account data | Data at rest | Making stored card numbers unreadable, for example with strong cryptography |\n| 4. Protect cardholder data with strong cryptography during transmission over open, public networks | Data in transit | Encrypting card numbers sent over the internet |\n\nKodiak's encrypted database meets Requirement 3. Its checkout page sends card numbers unencrypted over the internet, so it fails Requirement 4. See [The 12 Requirements, Grouped by Six Goals](/isc/regulations-standards-and-frameworks/#the-12-requirements-grouped-by-six-goals).",
+      "text": "This question tests how PCI DSS protects account data at rest and in transit, under two separate requirements.\n\nThe 12 requirements are grouped under six goals. The goal \"Protect account data\" has two:\n\n| Requirement | Protects | Example control |\n|---|---|---|\n| 3. Protect stored account data | Data at rest | Rendering stored card numbers unreadable, for example with strong cryptography |\n| 4. Protect cardholder data with strong cryptography during transmission over open, public networks | Data in transit | Encrypting card numbers sent over the internet |\n\nThe idea is that a card number is exposed in two places: where it is kept and where it travels. Locking the database does nothing for a number crossing the internet in plain text, where anyone positioned along the way could read it. So each state gets its own requirement, and meeting one does not satisfy the other.\n\nKodiak's database encrypts stored card numbers with strong cryptography and well-managed keys, so Requirement 3 is met. But its checkout page sends each card number to the payment processor over the public internet without encryption. That is cardholder data in transit over an open, public network, and Requirement 4 requires strong cryptography there.\n\nSo the checkout page fails Requirement 4. See [The 12 Requirements, Grouped by Six Goals](/isc/regulations-standards-and-frameworks/#the-12-requirements-grouped-by-six-goals).",
       "followups": [
         "What are the six goals of PCI DSS?",
         "Which requirement covers firewalls?",
         "Which requirement covers scripts on payment pages?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00364.mcq-explain-choices": 2,
-    "MCQ-ISC-00364.mcq-concept": 2,
+    "MCQ-ISC-00364.mcq-explain-choices": 3,
+    "MCQ-ISC-00364.mcq-concept": 3,
     "MCQ-ISC-00364.mcq-remember": 1
   }
 }

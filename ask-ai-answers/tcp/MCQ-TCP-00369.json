@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00369.mcq-concept.v2",
+      "id": "MCQ-TCP-00369.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A nonliquidating distribution is the partner taking back part of the investment, not a sale. The partnership's basis in the property carries over, the partner's outside basis falls by that amount, and appreciation waits in the property.\n\n| Item | Rule |\n|---|---|\n| Gain or loss | None, unless cash exceeds outside basis |\n| Partner's basis in the property | **Lesser of** the partnership's inside basis or the partner's outside basis after any cash |\n| Partner's outside basis after | Reduced by the basis the property takes |\n\nSarah's basis easily covers the land's $30,000, so it carries over and FMV is irrelevant. See [Nonliquidating Distributions](/tcp/entity-tax-compliance/partnerships#nonliquidating-distributions).",
+      "text": "This question tests the basis a partner takes in property received in a nonliquidating distribution.\n\nA partnership distribution is treated as the partner taking back part of her investment, not as a sale. So neither side recognizes gain or loss, and the partnership's basis in the property carries over to the partner. The partner's outside basis then falls by that carried-over basis, so the total basis between the property and the interest stays the same. Any appreciation simply waits in the property.\n\nThe rule for property in a nonliquidating distribution:\n\n| Item | Rule |\n|---|---|\n| Gain or loss | None, unless cash exceeds outside basis |\n| Partner's basis in the property | **Lesser of** the partnership's inside basis or the partner's outside basis after any cash |\n| Partner's outside basis after | Reduced by the basis the property takes |\n\nApplied to Sarah:\n\n| | Amount |\n|---|---:|\n| Outside basis before | $60,000 |\n| Land's basis: lesser of $30,000 inside or $60,000 outside | (30,000) |\n| Outside basis after | $30,000 |\n\nThe land keeps its $20,000 of built-in gain ($50,000 FMV - $30,000 basis), taxed if Sarah sells it later. So the answer is $30,000; $30,000. See [Nonliquidating Distributions](/tcp/entity-tax-compliance/partnerships#nonliquidating-distributions).",
       "followups": [
         "What if the land's FMV were below its basis?",
         "What if Grizzly had also distributed $40,000 of cash?",
         "Does Sarah's holding period in the land include Grizzly's?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00369.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00369.mcq-explain-choices": 1,
-    "MCQ-TCP-00369.mcq-concept": 2,
+    "MCQ-TCP-00369.mcq-concept": 3,
     "MCQ-TCP-00369.mcq-steps": 1
   }
 }

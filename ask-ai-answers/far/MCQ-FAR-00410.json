@@ -3,33 +3,33 @@
   "hash": "0b152260352a",
   "answers": [
     {
-      "id": "MCQ-FAR-00410.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00410.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Understated by $200,000; no effect.\" The liability should be $300,000, the range minimum, with a $200,000 receivable. The draft netted them.\n\n**No effect; no effect.** This accepts netting. Netting leaves liabilities and assets $200,000 short.\n\n**Understated by $200,000; overstated by $200,000.** Income is not overstated. The recovery may reduce the loss, so the net loss is still $100,000.\n\n**Understated by $600,000; no effect.** This uses the top of the range, $700,000. With no best estimate, accrue the minimum.\n\n**Understated by $200,000; no effect.** This is the answer: $300,000 - $100,000 = $200,000, and net loss is $100,000 either way.",
+      "text": "The answer is \"Understated by $200,000; no effect.\" The draft netted the probable insurance recovery against the liability, which leaves income right but the balance sheet short on both sides.\n\nCorrect accounting first. Counsel names no best estimate, so Polar accrues the $300,000 minimum of the range. The insurer's written acceptance makes a recovery probable, and it is recognized as a separate asset, up to the loss recognized less the deductible: $300,000 - $100,000 = $200,000. The net loss in the income statement is $300,000 - $200,000 = $100,000.\n\n**No effect; no effect.** This accepts the netting. The liability is measured on its own, so it should be $300,000, not $100,000. Netting leaves both liabilities and assets short by $200,000.\n\n**Understated by $200,000; overstated by $200,000.** This gets the liability right but treats the whole $300,000 as Polar's expense, with no offset for the recovery. In the income statement the probable recovery may reduce the related loss, so the correct net loss is $100,000, the same as the draft's.\n\n**Understated by $600,000; no effect.** This measures the liability at the top of the range: $700,000 - $100,000 = $600,000. With no best estimate in the range, Polar accrues the $300,000 minimum, so the draft is short by only $200,000.\n\n**Understated by $200,000; no effect.** This is the answer. The liability should be $300,000, not $100,000, and pretax income is right because the net loss is $100,000 either way. The correcting entry grosses up both sides:\n\n```journal\nDec 31, Year 1\nDr. Insurance receivable[a] 200,000\nCr. Litigation liability[l] 200,000\n```",
       "followups": [
         "What does Polar disclose about the rest of the range?",
         "What if counsel named $500,000 as the best estimate?",
         "Why can't the recovery be netted on the balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00410.mcq-concept.v2",
+      "id": "MCQ-FAR-00410.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Insurance does not shrink a debt. Polar owes the plaintiff, and the insurer separately owes Polar. These are different parties, so no offsetting.\n\n- **Liability:** the best estimate, or else the minimum, here $300,000.\n- **Recovery:** a separate asset when probable, up to the loss. Written acceptance makes it probable: $300,000 - $100,000 = $200,000.\n- **Income statement:** the recovery may reduce the loss, so the net loss is $100,000.\n\nThat is why netting hides the error from income but not from total liabilities.\n\nSee [Solution](/far/liabilities/commitments-and-warranties#solution).",
+      "text": "This question tests the rule that a liability and its insurance recovery are reported **gross**, and how each is measured.\n\nThe idea: insurance can make a loss less painful, but it does not make the debt smaller. Polar still owes the plaintiff, and separately, the insurer owes Polar. Offsetting requires amounts owed between the same two parties, which these are not, so the liability and the receivable each go on the balance sheet in full.\n\nThe rules:\n\n- **Liability.** A probable, estimable loss is accrued at the best estimate, or at the minimum of the range if no amount is better: here, $300,000.\n- **Recovery.** A separate asset, recognized only when probable and only up to the loss recognized. The insurer's written acceptance makes it probable: $300,000 - $100,000 deductible = $200,000.\n- **Income statement.** The recovery may reduce the related loss, so the net loss is $100,000.\n\n| Item | Correct | Draft | Effect of the draft |\n|---|---:|---:|---|\n| Litigation liability | $300,000 | $100,000 | Understated by $200,000 |\n| Insurance receivable | 200,000 | 0 | Understated by $200,000 |\n| Net litigation loss | 100,000 | 100,000 | None |\n\nNetting hides the error from the income statement, which is why it can survive a glance at the bottom line. The answer is \"Understated by $200,000; no effect.\" See [Solution](/far/liabilities/commitments-and-warranties#solution).",
       "followups": [
         "How much additional loss does Polar disclose?",
         "When is an insurance recovery not recognized?",
         "Why does counsel's range lead to the minimum here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00410.mcq-explain-choices": 2,
-    "MCQ-FAR-00410.mcq-concept": 2,
+    "MCQ-FAR-00410.mcq-explain-choices": 3,
+    "MCQ-FAR-00410.mcq-concept": 3,
     "MCQ-FAR-00410.mcq-remember": 1
   }
 }

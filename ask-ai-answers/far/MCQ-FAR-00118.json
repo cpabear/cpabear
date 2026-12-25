@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00118.mcq-concept.v2",
+      "id": "MCQ-FAR-00118.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Cost of goods sold is the inventory sold, not the cash paid for it. Two changes bridge the gap:\n\n- **Inventory:** an increase means purchases exceeded cost of goods sold.\n- **Accounts payable:** an increase means some purchases are unpaid. A decrease means you paid more than you bought.\n\n$$\\text{Cash paid} = \\text{COGS} + \\Delta\\text{Inventory} - \\Delta\\text{Accounts payable}$$\n\nSales and receivables belong to cash received from customers, not here.\n\nSee [The Direct Method](/far/financial-statement-presentation/statement-of-cash-flows#the-direct-method).",
+      "text": "This question tests how the direct method turns an income statement amount into cash. Cost of goods sold measures the inventory sold, not the cash paid for inventory, so two balance sheet changes bridge the gap:\n\n- **Inventory.** If inventory grew, Panda bought more than it sold, so purchases exceed cost of goods sold. If it shrank, purchases were smaller.\n- **Accounts payable.** If payables grew, part of the purchases is still unpaid. If they shrank, Panda paid for all of the year's purchases and some of last year's too.\n\nThe chapter's formula, with each change as an increase (a decrease enters as a negative number):\n\n$$\\text{Cash paid to suppliers} = \\text{Cost of goods sold} + \\Delta\\text{Inventory} - \\Delta\\text{Accounts payable}$$\n\nIt is easiest to work in two steps:\n\n| Step | Computation | Amount |\n|---|---|---:|\n| Purchases | $900,000 + $40,000 increase in inventory | $940,000 |\n| Cash paid | $940,000 + $15,000 decrease in payables | $955,000 |\n\nSales and the change in accounts receivable belong to a different line, cash received from customers. An entity using the direct method still reports the same net cash from operations as the indirect method, and it presents a reconciliation of net income to that amount in a separate schedule. See [The Direct Method](/far/financial-statement-presentation/statement-of-cash-flows#the-direct-method).",
       "followups": [
         "How is cash paid for operating expenses computed?",
         "How would cash paid to employees be computed?",
         "What if inventory had decreased by $40,000 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00118.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00118.mcq-explain-choices": 1,
-    "MCQ-FAR-00118.mcq-concept": 2,
+    "MCQ-FAR-00118.mcq-concept": 3,
     "MCQ-FAR-00118.mcq-steps": 1
   }
 }

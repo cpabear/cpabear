@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00404.mcq-concept.v2",
+      "id": "MCQ-AUD-00404.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The evidence a control leaves decides how to confirm it is implemented. The auditor goes beyond inquiry with a procedure on a current transaction:\n\n| What the control leaves | Usual procedure |\n|---|---|\n| Signature, initials, or log | Inspection |\n| No record | Observation |\n\nThe dock comparison leaves no record, so the auditor watches it. Observation shows that the control exists and is in use, not that it operated all year.\n\nSee [Has It Been Placed in Operation?](/aud/internal-control/controls-in-business-processes#has-it-been-placed-in-operation).",
+      "text": "This question tests how the evidence a control leaves shapes the procedure used to confirm that it is implemented.\n\nA control is implemented, or placed in operation, if it exists and the entity is using it. The auditor corroborates inquiry with at least one other procedure applied to a current transaction: inspecting evidence of performance, observing the control, or reperforming it. Which one fits depends on what the control leaves behind.\n\n| What the control leaves | Natural procedure |\n|---|---|\n| A signature, initials, an approval record, or a log | Inspection |\n| No record at all | Observation |\n\nPanda's dock supervisor compares each outgoing load with its bill of lading before the truck leaves, but the comparison leaves no signature or other record. Inspecting bills of lading would find nothing, and nothing would prove nothing. A job description shows only that the control was designed, and asking her to describe the comparison is inquiry. So the auditor watches her compare a current load with its bill of lading.\n\nThat establishes implementation: the control exists and is being used. It does not show that she compared every load all year, which would take a test of operating effectiveness. See [Has It Been Placed in Operation?](/aud/internal-control/controls-in-business-processes#has-it-been-placed-in-operation).",
       "followups": [
         "Why doesn't a job description show implementation?",
         "What does a walkthrough usually include for each control?",
         "What risk does the dock comparison address?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00404.mcq-explain-choices": 1,
-    "MCQ-AUD-00404.mcq-concept": 2,
+    "MCQ-AUD-00404.mcq-concept": 3,
     "MCQ-AUD-00404.mcq-remember": 1
   }
 }

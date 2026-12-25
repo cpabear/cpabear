@@ -3,33 +3,33 @@
   "hash": "e232c1797cc0",
   "answers": [
     {
-      "id": "MCQ-AUD-01090.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01090.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is notifying Grizzly in writing of its views and consulting its own legal counsel. A statement that contradicts audit knowledge, without conflicting with the financial statements, is a material misstatement of fact under AS 2710. These are steps to consider when it remains.\n\n**Expressing a qualified opinion on the financial statements.** The statements are not misstated, so the opinion is not modified.\n\n**Notifying Grizzly in writing of its views and consulting its own legal counsel.** This is the answer. About 40% of production is abroad, so \"all made in the United States\" is wrong, and management will not revise it.\n\n**Describing the misstatement in a required Other Information section.** That section comes from AU-C 720, for nonissuers. AS 2710 does not require one.\n\n**Taking no action, since the statement is not inconsistent with the financial statements.** AS 2710 covers material misstatements of fact too, not only inconsistencies.",
+      "text": "The answer is notifying Grizzly in writing of its views and consulting its own legal counsel. Under PCAOB AS 2710, a statement that contradicts what the auditor learned in the audit, without conflicting with the financial statements, is a material misstatement of fact. When one remains after the auditor has discussed it with the company, the auditor considers steps such as these.\n\n**Expressing a qualified opinion on the financial statements.** The financial statements are not misstated, so there is no basis for modifying the opinion on them.\n\n**Notifying Grizzly in writing of its views and consulting its own legal counsel.** This is the answer. The auditor knows that about 40% of Grizzly's production comes from a plant in another country, so \"all of its products are made in the United States\" is a material misstatement of fact. The auditor has already discussed it and suggested that Grizzly consult its legal counsel, and management will not revise it, so these are the next steps AS 2710 has the auditor consider.\n\n**Describing the misstatement in a required Other Information section.** A required Other Information section comes from AU-C 720, for nonissuers. AS 2710 does not call for one.\n\n**Taking no action, since the statement is not inconsistent with the financial statements.** AS 2710 covers material misstatements of fact as well as material inconsistencies with the statements. The auditor responds even though the statements say nothing about where products are made.",
       "followups": [
         "How would the response differ for a material inconsistency?",
         "Does AS 2710 require a written notice in every case?",
         "Would a nonissuer's auditor handle this the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01090.mcq-concept.v2",
+      "id": "MCQ-AUD-01090.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "AS 2710 has two kinds of problem in other information, each with its own response.\n\n| Term | Meaning | If it remains after the auditor raises it |\n|---|---|---|\n| Material inconsistency | Conflicts with the financial statements | Consider an explanatory paragraph, withholding the report, or withdrawing |\n| Material misstatement of fact | Wrong in another way, such as contradicting audit knowledge | Consider notifying the company in writing and consulting the auditor's own legal counsel |\n\nBefore those further steps for a misstatement of fact, the auditor discusses it with the company and may suggest it consult counsel. The opinion is not modified when the statements are right.\n\nThe auditor knows the claim is wrong, but the financial statements do not discuss production location, so this is a misstatement of fact. See [Issuers](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#issuers).",
+      "text": "This question tests the PCAOB's two categories of problem in other information, and the different response each gets.\n\nAS 2710 uses two terms:\n\n| Term | What it means | If it remains after the auditor raises it |\n|---|---|---|\n| Material inconsistency | The other information conflicts with the financial statements | Consider an explanatory paragraph in the report, withholding the report, or withdrawing |\n| Material misstatement of fact | The other information is wrong in some other way, such as contradicting what the auditor learned in the audit | Consider notifying the company in writing of its views and consulting the auditor's own legal counsel |\n\nFor a misstatement of fact, the auditor first discusses the matter with the company and may suggest that it consult a qualified party, such as legal counsel. Only if the misstatement remains does the auditor consider the further steps. Under either category, the opinion on the statements is not modified when the statements are right.\n\nGrizzly's business section says all its products are made in the United States. The financial statements do not discuss where products are made, so there is no inconsistency with them. But the auditor knows from its audit work that about 40% of production comes from a plant abroad, so the statement is a material misstatement of fact. The auditor has discussed it and suggested Grizzly consult counsel, and management still will not revise it. So the auditor considers notifying Grizzly in writing of its views and consulting its own legal counsel. See [Issuers](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#issuers).",
       "followups": [
         "Does AU-C 720 still use these two terms?",
         "Does a Form 10-K's business section count as other information?",
         "What is the first step with a misstatement of fact?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01090.mcq-explain-choices": 2,
-    "MCQ-AUD-01090.mcq-concept": 2,
+    "MCQ-AUD-01090.mcq-explain-choices": 3,
+    "MCQ-AUD-01090.mcq-concept": 3,
     "MCQ-AUD-01090.mcq-remember": 1
   }
 }

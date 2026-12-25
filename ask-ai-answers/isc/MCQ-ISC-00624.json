@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00624.mcq-concept.v2",
+      "id": "MCQ-ISC-00624.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a SOC engagement, materiality relates to the description and controls. Much of that cannot be measured in dollars, so qualitative factors carry great weight.\n\nIn SOC 2®, the qualitative factors include the nature of the criterion, data sensitivity, effect on users, intent, and misleading omissions. The only quantitative factor is the tolerable rate of deviation in tests of controls. SOC 1® adds the volume and dollar value of transactions affected, because it concerns financial reporting.\n\nSo a single administrator account left active after its owner left might be material with no dollars involved.",
+      "text": "This question tests the quantitative and qualitative factors in materiality for a SOC 2® engagement.\n\nIn a SOC engagement, materiality relates to the description and the controls, not to financial statements. Much of that subject matter cannot be measured in dollars, especially for categories like security and confidentiality, so qualitative factors carry great weight. The chapter splits the factors this way:\n\n| Factor | SOC 1® | SOC 2® |\n|---|---|---|\n| Qualitative | The nature of the control objective, the importance of the transactions to user entities' financial reporting, whether a deviation was intentional | The nature of the criterion, the sensitivity of the data, the effect on users, whether a deviation was intentional, whether an omitted item (such as a system incident) would mislead |\n| Quantitative | Tolerable rates of deviation; the volume and dollar value of transactions affected | Tolerable rates of deviation |\n\nThe one quantitative factor in SOC 2® is the tolerable rate of deviation in tests of operating effectiveness. SOC 1® adds the volume and dollar value of the transactions affected, because its subject is controls relevant to financial reporting.\n\nQualitative judgment can make a small number decisive: a single administrator account left active after its owner left might be material in a SOC 2® engagement even though no dollar amount is involved.\n\nFor Polar's security and confidentiality examination, the sensitivity of the data and whether a deviation was intentional are qualitative, and dollar volume belongs to SOC 1®. Tolerable rates of deviation are the quantitative factor.",
       "followups": [
         "What does materiality relate to in a SOC 2® engagement?",
         "Why do dollar amounts matter in SOC 1® but not SOC 2®?",
         "When would an omitted system incident be material?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00624.mcq-explain-choices": 1,
-    "MCQ-ISC-00624.mcq-concept": 2,
+    "MCQ-ISC-00624.mcq-concept": 3,
     "MCQ-ISC-00624.mcq-remember": 1
   }
 }

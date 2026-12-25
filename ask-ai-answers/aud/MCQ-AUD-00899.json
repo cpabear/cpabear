@@ -3,33 +3,33 @@
   "hash": "ffaa4ec70541",
   "answers": [
     {
-      "id": "MCQ-AUD-00899.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00899.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a description of the misstatement and its effects on the statements. Under AU-C 705, a misstatement of specific amounts must be described and quantified, unless impracticable.\n\n**A statement that the auditor could not obtain evidence about the costs.** That fits a scope limitation. Here the auditor has evidence.\n\n**A reference to Panda's note on the costs, with no amounts stated.** The effects can be readily measured, so they must be quantified.\n\n**A description of the misstatement and its effects on the statements.** This is the answer. It states that $800,000 was capitalized instead of expensed and shows the effects.\n\n**Corrected financial statements prepared by the auditor for comparison.** The auditor quantifies effects in the basis section. Preparing corrected statements remains management's job.",
+      "text": "The answer is a description of the misstatement and its effects on the statements. Under AU-C 705, when a material misstatement relates to specific amounts, the basis for modification section describes the misstatement and quantifies its financial effects, unless that is impracticable, in which case it says so.\n\n**A statement that the auditor could not obtain evidence about the costs.** That is the basis for a scope limitation, where the section gives the reasons for the inability. Here the auditor obtained the evidence and found a misstatement.\n\n**A reference to Panda's note on the costs, with no amounts stated.** For a misstatement of specific amounts, the section must quantify the financial effects unless that is impracticable. The stem says the effects can be readily measured, so pointing to a note without amounts falls short.\n\n**A description of the misstatement and its effects on the statements.** This is the answer. The section would state that $800,000 of research costs were capitalized rather than expensed, and show the effects on assets, expenses, income taxes, net income, and equity.\n\n**Corrected financial statements prepared by the auditor for comparison.** The auditor quantifies the effects in the basis section. It does not prepare corrected statements, which remain management's responsibility.\n\nThe phrase \"readily measured\" is the key fact: it rules out the impracticable exception, so the effects must be quantified.",
       "followups": [
         "What if the effects could not practicably be measured?",
         "What if Panda had omitted a required disclosure instead?",
         "What heading does the opinion section get here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00899.mcq-concept.v2",
+      "id": "MCQ-AUD-00899.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The basis section must let readers see the size of the exception. Under AU-C 705:\n\n| Problem | What the section includes |\n|---|---|\n| Misstated amounts | Description and quantified effects, or a statement that this is impracticable |\n| Misstated narrative disclosures | How they are misstated |\n| Omitted information | Its nature, and the information when practicable and supported by evidence |\n| Lack of evidence | Reasons for it |\n\nPanda's $800,000 of research costs is a measurable misstatement, so the effects on assets, expenses, taxes, net income, and equity are quantified. See [Describing the Matter in the Basis Section](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#describing-the-matter-in-the-basis-section).",
+      "text": "This question tests what the basis for modification section must say. An \"except for\" opinion helps readers only if they can tell what the exception is and how much it matters. So the section does more than name the problem: it gives readers enough to see its effect on the statements.\n\nUnder AU-C 705, what the section includes depends on the kind of problem:\n\n| Problem | What the basis section includes |\n|---|---|\n| Misstatement of specific amounts | A description of the misstatement and a quantification of its financial effects, unless that is impracticable, in which case the section says so |\n| Misstated narrative disclosures | An explanation of how the disclosures are misstated |\n| Omitted information | The nature of the omitted information and, when practicable and the auditor has sufficient appropriate evidence about it, the information itself |\n| Inability to obtain evidence | The reasons for the inability |\n\nThe section's Grizzly example shows the pattern for amounts: inventory overstated by $500,000, so cost of sales would increase by $500,000, and with a 25% tax rate, income tax expense would decrease by $500,000 × 25% = $125,000 and net income and equity by $500,000 - $125,000 = $375,000.\n\nPanda capitalized $800,000 of research costs that GAAP requires it to expense, a misstatement of specific amounts whose effects can be readily measured. So its Basis for Qualified Opinion section describes the misstatement and quantifies the effects on assets, expenses, income taxes, net income, and equity. See [Describing the Matter in the Basis Section](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#describing-the-matter-in-the-basis-section).",
       "followups": [
         "Does an adverse opinion's basis section quantify effects too?",
         "What does the qualified opinion paragraph say here?",
         "Must the basis section mention other known problems?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00899.mcq-explain-choices": 2,
-    "MCQ-AUD-00899.mcq-concept": 2,
+    "MCQ-AUD-00899.mcq-explain-choices": 3,
+    "MCQ-AUD-00899.mcq-concept": 3,
     "MCQ-AUD-00899.mcq-remember": 1
   }
 }

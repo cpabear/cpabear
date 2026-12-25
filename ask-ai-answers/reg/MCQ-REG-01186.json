@@ -3,16 +3,16 @@
   "hash": "46f08f8d4e61",
   "answers": [
     {
-      "id": "MCQ-REG-01186.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01186.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0. A U.S. citizen or resident with no tax liability for a full 12-month prior year owes no underpayment penalty, so Ula needs no estimated payments.\n\n**$0.** This is the answer. Ula is a citizen, and her 2025 return covered 12 months and showed no tax. That holds however much she owes for 2026.\n\n**$18,600.** This takes 90% of the current year's tax, $21,600, less the $3,000 withheld. That safe harbor matters only when a penalty can apply, and here none can.\n\n**$21,000.** This pays all the tax not withheld: $24,000 - $3,000. No rule requires more than 90% of the current year's tax, and Ula needs no payments at all.\n\n**$21,600.** This is 90% × $24,000, with no credit for withholding. It misses both the credit and the no-liability exception.\n\nShe will still owe $21,000 with her return, just no penalty. For 2027, her 2026 tax becomes the prior-year figure, so she will need estimates or more withholding.",
+      "text": "The answer is $0. A U.S. citizen or resident who had no tax liability for a full 12-month prior year owes no underpayment penalty at all, so Ula needs no estimated payments for 2026.\n\n**$0.** This is the answer. Ula's 2025 return covered a full 12-month year and showed no tax, and she is a U.S. citizen. The exception removes the penalty entirely, however much tax she owes for 2026. The prior-year safe harbor points the same way: 100% of $0 is $0.\n\n**$18,600.** This applies the 90% current-year safe harbor, 90% × $24,000 = $21,600, and subtracts the $3,000 withheld. That would be the right approach for a taxpayer whose prior-year tax was higher, but Ula needs no safe harbor.\n\n**$21,000.** This pays all of the 2026 tax not covered by withholding, $24,000 - $3,000. Even a taxpayer who needs a safe harbor never has to pay more than 90% of the current year's tax, and Ula needs none.\n\n**$21,600.** This is 90% of the 2026 tax, with no credit for the $3,000 withheld. It makes two mistakes: withholding counts toward any safe harbor, and Ula had no 2025 liability, so no penalty applies in any case.\n\nUla will owe $21,000 with her 2026 return, but no penalty. The exception lasts only as long as the prior year shows no tax: for 2027, her 2026 tax becomes the prior-year figure, and she will need estimates or more withholding.",
       "followups": [
         "What if Ula's 2025 return had shown $500 of tax?",
         "Does the $1,000 rule also protect Ula here?",
         "What safe harbors apply to Ula for 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01186.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01186.mcq-explain-choices": 2,
+    "MCQ-REG-01186.mcq-explain-choices": 3,
     "MCQ-REG-01186.mcq-concept": 1,
     "MCQ-REG-01186.mcq-steps": 1
   }

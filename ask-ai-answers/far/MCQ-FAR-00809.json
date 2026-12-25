@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00809.mcq-concept.v2",
+      "id": "MCQ-FAR-00809.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Income tax basis statements use the same methods as the entity's federal tax return. Where GAAP and tax differ in method or timing, the tax amount replaces the GAAP amount.\n\nThe income tax basis is not the same as taxable income. Items the return leaves out, such as tax-exempt interest and nondeductible fines, still appear, because the statements report all transactions.\n\nSo only Polar's depreciation and warranty cost change. And since the statements follow the tax methods, there are no deferred taxes. See [Income Tax Basis](/far/specialized-reporting/modified-cash-basis#income-tax-basis).",
+      "text": "This question tests how income tax basis statements differ from GAAP. The idea: the statements use the same methods the entity uses on its federal tax return. Where GAAP and tax use different methods or timing, the tax amount replaces the GAAP amount. But items the tax law simply leaves off the return still appear, because the statements must reflect all transactions.\n\n| Item | GAAP | Income tax basis | Adjustment to GAAP income |\n|---|---|---|---:|\n| Depreciation | $60,000 | $75,000, the tax method | -$15,000 |\n| Warranty cost | $25,000, accrued at sale | $15,000, deducted when paid | +$10,000 |\n| Municipal bond interest | Revenue | Still reported | None |\n| Nondeductible fine | Expense | Still reported | None |\n\nSo the income tax basis amount is $400,000 - $15,000 + $10,000 = $395,000.\n\nThe tempting mistake is to treat the income tax basis as taxable income. It is not: taxable income would also leave out the $8,000 of tax-exempt interest and the $4,000 fine. Income tax basis statements keep those items, often on separate lines or in the notes. And because the statements use the tax methods, there are no book-tax differences, so there are no deferred taxes. See [Income Tax Basis](/far/specialized-reporting/modified-cash-basis#income-tax-basis).",
       "followups": [
         "How are credit losses handled on the income tax basis?",
         "What title goes on Polar's income statement equivalent?",
         "How does advance rent differ between the two bases?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00809.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00809.mcq-explain-choices": 1,
-    "MCQ-FAR-00809.mcq-concept": 2,
+    "MCQ-FAR-00809.mcq-concept": 3,
     "MCQ-FAR-00809.mcq-steps": 1
   }
 }

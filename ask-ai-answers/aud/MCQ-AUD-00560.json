@@ -3,33 +3,33 @@
   "hash": "c7bb1fcb3e27",
   "answers": [
     {
-      "id": "MCQ-AUD-00560.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00560.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a heat map of entry counts by user and hour of posting. You want concentrations of activity across two things, who and when.\n\n**A line chart of the number of entries posted each month.** A line chart shows a trend over time. Monthly totals hide who posted and at what hour.\n\n**A histogram of entry amounts across all users and hours.** It shows only the spread of amounts, not who posted or when.\n\n**A scatter plot of each entry's amount against its user ID.** A user ID is just a label, and the plot leaves out posting time.\n\n**A heat map of entry counts by user and hour of posting.** This is the answer. Each cell shades by count, so one user posting late at night stands out for testing.",
+      "text": "The answer is a heat map of entry counts by user and hour of posting. The objective is a concentration of activity across two categories, who posted and at what hour, and a heat map shows concentrations of activity at a glance.\n\n**A line chart of the number of entries posted each month.** Line charts show trends over time. Monthly totals hide both the users and the hours of posting, so a late-night pattern by one person would disappear.\n\n**A histogram of entry amounts across all users and hours.** A histogram shows how one variable is distributed, here the amounts. It says nothing about who posted the entries or when.\n\n**A scatter plot of each entry's amount against its user ID.** A scatter plot shows the relationship between two measured variables. A user ID is only a label, a nominal field, so plotting amounts against it shows no real relationship. And the plot leaves out the time of posting altogether.\n\n**A heat map of entry counts by user and hour of posting.** This is the answer. With the 25 staff down one side and the hours across the other, each cell shades by how many entries that user posted in that hour. A user with many entries late at night stands out at once as a hot spot.\n\nEntries posted at odd hours or by unusual users are two signs of possible management override that ADAs look for in risk assessment. The auditor would then select the late-night entries for testing. The amount field is not needed for this objective.",
       "followups": [
         "What other journal entry features point to management override?",
         "Which chart would best show trends in monthly entry volume?",
         "What must the auditor check before relying on the entry file?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00560.mcq-concept.v2",
+      "id": "MCQ-AUD-00560.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Start from the question, then pick the chart built to answer it:\n\n| Visualization | Best used for |\n|---|---|\n| Bar or column chart | Comparing categories |\n| Line chart | Trends over time |\n| Scatter plot | Relationships and outliers between two measured variables |\n| Heat map | Concentrations of activity |\n| Histogram | Frequency distributions of one variable |\n\nKodiak's auditor wants unusual late-night posting by any user. That needs user, hour, and a count for each pairing, which a heat map shows. The other charts lose a dimension. Odd-hour entries or unusual users are signs of possible management override.\n\nSee [Visualizations](/aud/audit-evidence-and-procedures/audit-data-analytics#visualizations).",
+      "text": "This question tests choosing a visualization for an objective, here in journal entry risk assessment.\n\nThe idea: start from the question, then pick the chart built to answer it.\n\n| Visualization | Best used for |\n|---|---|\n| Bar or column chart | Comparing categories |\n| Line chart | Trends over time |\n| Scatter plot | Relationships and outliers between two measured variables |\n| Heat map | Concentrations of activity |\n| Histogram | Frequency distributions of one variable |\n\nKodiak Partners' auditor wants to see whether any staff member posted unusual numbers of entries late at night. That objective has two dimensions, user and hour, and the thing being measured is a count of entries in each combination. A heat map lays the users against the hours and shades each cell by its count, so a concentration of late-night activity by one user shows up as a bright patch. The chapter's own heat map example is the same idea: journal entry volume by user and hour at Sloth Security.\n\nEach of the other charts loses a dimension. A line chart of monthly totals drops user and hour, a histogram of amounts drops both, and a scatter plot against user ID treats a label as a measurement and leaves out the hour.\n\nThis matters because entries posted at odd hours or by unusual users are signs of possible management override, and the heat map tells the auditor which entries to select for testing. See [Visualizations](/aud/audit-evidence-and-procedures/audit-data-analytics#visualizations).",
       "followups": [
         "How would a scatter plot be useful for receivables instead?",
         "Are late-night entries always a sign of override?",
         "Does a heat map provide substantive evidence on its own?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00560.mcq-explain-choices": 2,
-    "MCQ-AUD-00560.mcq-concept": 2,
+    "MCQ-AUD-00560.mcq-explain-choices": 3,
+    "MCQ-AUD-00560.mcq-concept": 3,
     "MCQ-AUD-00560.mcq-remember": 1
   }
 }

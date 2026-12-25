@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00034.mcq-concept.v2",
+      "id": "MCQ-FAR-00034.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Matching puts expenses in the same period as the revenue they help earn, in one of three ways:\n\n| Approach | When used | Examples |\n|---|---|---|\n| Direct association | A direct link to revenue | Cost of goods sold, commissions |\n| Systematic and rational allocation | Benefits several periods | Depreciation, prepaid insurance |\n| Immediate recognition | No future benefit, or cannot be allocated | Advertising, administrative salaries |\n\nNo sale causes Bear's premium, but it covers two years. So it is allocated, one twenty-fourth each month.\n\nSee [Expense Recognition (Matching)](/far/introduction-and-conceptual-framework/conceptual-framework#expense-recognition-matching).",
+      "text": "This question tests the three ways expenses are recognized under the matching principle.\n\nThe idea is that expenses belong in the same period as the revenues they help generate, so the income statement shows the cost of earning each period's revenue. How that is done depends on the link between the cost and revenue:\n\n| Approach | When used | Examples |\n|---|---|---|\n| Direct association (cause and effect) | A direct link exists between the cost and revenue | Cost of goods sold, sales commissions |\n| Systematic and rational allocation | The cost benefits multiple periods | Depreciation, prepaid insurance, prepaid rent |\n| Immediate recognition | The cost has no future benefit or cannot be reasonably allocated | Advertising, administrative salaries |\n\nBear's two-year premium benefits both years, but no particular sale causes it, so Bear records prepaid insurance and expenses it evenly over the coverage period. Each month of coverage takes one twenty-fourth of the premium as insurance expense, and the unexpired part stays on the balance sheet as an asset.\n\nThe other three costs fit the other rows. Commissions rise and fall with sales, so they are matched by direct association. Accounting salaries and advertising have no future benefit that can be reasonably allocated, so they are expensed immediately. That is why the answer is the insurance premium. See [Expense Recognition (Matching)](/far/introduction-and-conceptual-framework/conceptual-framework#expense-recognition-matching).",
       "followups": [
         "How does matching relate to the accrual basis?",
         "Where does a trade show booth cost fit?",
         "Why is a CEO's salary expensed immediately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00034.mcq-explain-choices": 1,
-    "MCQ-FAR-00034.mcq-concept": 2,
+    "MCQ-FAR-00034.mcq-concept": 3,
     "MCQ-FAR-00034.mcq-remember": 1
   }
 }

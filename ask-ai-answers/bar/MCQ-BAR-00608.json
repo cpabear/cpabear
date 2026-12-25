@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00608.mcq-concept.v2",
+      "id": "MCQ-BAR-00608.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each thing handed over counts at its acquisition-date fair value, not at what it cost or might eventually cost.\n\n| Component | Measured at | Polar |\n|---|---|---:|\n| Cash | Amount paid | $600,000 |\n| Shares issued | Fair value: 30,000 × $25 | 750,000 |\n| Land transferred | Fair value | 260,000 |\n| Earn-out | Fair value | 90,000 |\n| Consideration transferred | | $1,700,000 |\n\nThe land's $60,000 gain goes to earnings. The $20,000 share costs reduce additional paid-in capital. The $70,000 of fees is expensed.\n\nSee [Example: Bear Co. Acquires Cub Entertainment](/bar/technical-accounting-combinations-and-reporting/business-combinations#example-bear-co-acquires-cub-entertainment).",
+      "text": "This question tests the consideration transferred when an acquirer pays with several kinds of consideration at once.\n\nThe idea: the consideration is the price of the business, so each thing Polar hands over counts at what it is worth on the acquisition date, not at what it cost Polar or what it might eventually cost.\n\n| Component | Measured at | Polar |\n|---|---|---:|\n| Cash | Amount paid | $600,000 |\n| Shares issued | Fair value: 30,000 × $25 | 750,000 |\n| Land transferred | Fair value | 260,000 |\n| Earn-out | Acquisition-date fair value | 90,000 |\n| Consideration transferred | | $1,700,000 |\n\nThree amounts sit outside the consideration:\n\n- **The gain on the land.** Transferring an asset at fair value is like selling it, so Polar recognizes a gain of $260,000 - $200,000 = $60,000 in earnings.\n- **Share registration and issuance costs.** The $20,000 reduces additional paid-in capital. The shares are recorded as $30,000 of common stock and $750,000 - $30,000 - $20,000 = $700,000 of net APIC.\n- **Legal and advisory fees.** The $70,000 is expensed as incurred.\n\nNone of them changes the $1,700,000 that goodwill is measured from. See [Example: Bear Co. Acquires Cub Entertainment](/bar/technical-accounting-combinations-and-reporting/business-combinations#example-bear-co-acquires-cub-entertainment).",
       "followups": [
         "Why is the land transfer treated like a sale?",
         "How would a note to the sellers be measured?",
         "What goodwill results if Kodiak's net assets are $1,500,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00608.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00608.mcq-explain-choices": 1,
-    "MCQ-BAR-00608.mcq-concept": 2,
+    "MCQ-BAR-00608.mcq-concept": 3,
     "MCQ-BAR-00608.mcq-steps": 1
   }
 }

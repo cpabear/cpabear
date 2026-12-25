@@ -3,33 +3,33 @@
   "hash": "329ad2c488fd",
   "answers": [
     {
-      "id": "MCQ-ISC-00512.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00512.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is allow rule changes only through a workflow that requires prior approval. The cause is that engineers can change rules directly, so approval depends on memory.\n\n**Have the security manager review and approve the six changes after the fact.** This fixes the six cases found, not the cause. Engineers could still skip approval next time.\n\n**Send the network engineers a reminder of the approval requirement.** Approval would still depend on memory, so nothing stops the next unapproved change.\n\n**Allow rule changes only through a workflow that requires prior approval.** This is the answer. The system enforces approval. Ideally, direct access to change rules is removed too.\n\n**Raise the finding's risk rating from high to critical.** A rating shows urgency. It does not change why changes go unapproved.",
+      "text": "The answer is allow rule changes only through a workflow that requires prior approval. The cause of the finding is that engineers can change firewall rules directly, with nothing to check that approval was obtained, so approval depends on memory. Only the workflow removes that cause.\n\n**Have the security manager review and approve the six changes after the fact.** This deals with the condition, the six unapproved changes already made. It clears the finding for now, but engineers could still skip approval on the next change, and the same finding would turn up at the next test.\n\n**Send the network engineers a reminder of the approval requirement.** A reminder still leaves approval to memory, which is the cause. It may help for a while, but nothing would stop the next unapproved change.\n\n**Allow rule changes only through a workflow that requires prior approval.** This is the answer. A workflow that will not apply a change until it is approved turns a step people must remember into one the system enforces. Ideally the engineers' direct access to change rules is removed as well, so the workflow is the only path.\n\n**Raise the finding's risk rating from high to critical.** The rating tells management how urgent the finding is. Changing it does nothing about why changes go unapproved, and the rating should follow the finding's likelihood and impact, not be used as a remedy.",
       "followups": [
         "Who should own the new approval workflow?",
         "How would the CPA retest this finding after the fix?",
         "Should the six unapproved changes still be reviewed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00512.mcq-concept.v2",
+      "id": "MCQ-ISC-00512.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A good recommendation fixes the cause of a finding, not just the instances found. Otherwise the same finding returns at the next test. It also names an action, suggests an owner, and fits the risk rating. Where possible, it replaces a step people must remember with one the system enforces.\n\nPanda's cause is that engineers can change rules directly, and approval is not connected to the firewall. A workflow that requires prior approval fixes that. A reminder or higher rating does not. See [Writing Recommendations](/isc/security/security-testing#writing-recommendations).",
+      "text": "This question tests what makes a recommendation in a security assessment report useful: it fixes the cause of a finding, not just its condition.\n\nThe idea: correcting the instances found clears the condition for now. But if the reason those instances happened is left in place, the same problem comes back, and the same finding appears at the next test.\n\nThe chapter's guidance for a recommendation:\n\n- It addresses the cause, not just the condition.\n- It names a specific action and suggests who should own it.\n- It fits the risk rating.\n- Where possible, it replaces a step that depends on someone remembering with one the system enforces or monitors.\n\nThe chapter's Polar Inc. example shows the difference: \"update the signatures\" fixes the condition, while \"assign the task to a role and automate updates with alerts on failure\" fixes the cause.\n\nApplied to Panda:\n\n| Element | Panda's facts |\n|---|---|\n| Condition | 6 of 25 sampled rule changes lacked the security manager's approval |\n| Cause | Engineers can change rules directly; the approval ticketing system is not connected to the firewall |\n| Fix for the condition only | Approve the six changes after the fact |\n| Fix for the cause | Allow changes only through a workflow that requires prior approval |\n\nA reminder and a higher rating leave the cause untouched. So the recommendation that best addresses the cause is the approval workflow. See [Writing Recommendations](/isc/security/security-testing#writing-recommendations).",
       "followups": [
         "Who decides whether Panda adopts the recommendation?",
         "What risk rating would fit this finding?",
         "What if management accepts the risk instead of fixing it?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00512.mcq-explain-choices": 2,
-    "MCQ-ISC-00512.mcq-concept": 2,
+    "MCQ-ISC-00512.mcq-explain-choices": 3,
+    "MCQ-ISC-00512.mcq-concept": 3,
     "MCQ-ISC-00512.mcq-remember": 1
   }
 }

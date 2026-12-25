@@ -3,33 +3,33 @@
   "hash": "e1b10d7fbd74",
   "answers": [
     {
-      "id": "MCQ-ISC-00085.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00085.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to trace changes in the production change log back to approved tickets. A change that skipped the ticketing system has no ticket, but it still appears in the server's log.\n\n**Trace changes in the production change log back to approved tickets.** This is the answer. The log lists every change deployed, so any change without an approved ticket stands out. Version control history could also be a starting point.\n\n**Trace a sample of approved tickets forward to changes in production.** This starts from ticketed changes. A change with no ticket can never be picked, however large the sample.\n\n**Inspect the rollback procedures documented for each ticketed change.** Rollback plans show how to reverse a change. They say nothing about changes without tickets.\n\n**Ask the developers whether any change has been deployed without a ticket.** Inquiry alone is weak evidence. Someone who bypassed the process may not say so.",
+      "text": "The answer is to trace changes in the production change log back to approved tickets. A change that skipped the ticketing system has no ticket, but it still shows up in the production server's own log, so the log is the only population here that can contain it.\n\n**Trace changes in the production change log back to approved tickets.** This is the answer. The production log lists every change actually deployed. Selecting changes from it and looking for a matching approved ticket tests completeness: any change with no approved ticket is an exception, and that is exactly what the auditor suspects. Kodiak's version control history would work as a starting point for the same reason.\n\n**Trace a sample of approved tickets forward to changes in production.** This runs the test in the wrong direction for this purpose. Starting from tickets shows whether ticketed changes were approved, tested, and deployed as approved. But a change with no ticket can never be selected, so this test cannot find one, however large the sample.\n\n**Inspect the rollback procedures documented for each ticketed change.** Rollback procedures matter when a change fails and has to be reversed. Reviewing them tells the auditor nothing about changes that never had a ticket, and it also starts from the ticketed population.\n\n**Ask the developers whether any change has been deployed without a ticket.** Inquiry alone is weak evidence. A developer who bypassed the process has little reason to admit it, and the others may not know. Inquiry can support other procedures, but it cannot detect the changes by itself.\n\nThe general point: the population a test starts from decides what it can find.",
       "followups": [
         "What does tracing tickets to production actually test?",
         "Could version control history replace the production log here?",
         "What should the auditor do with a change that has no ticket?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00085.mcq-concept.v2",
+      "id": "MCQ-ISC-00085.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A test can only find problems among the items it starts from. To find something missing from the ticketing system, you cannot start from its tickets.\n\n| Start from | Trace to | What it tests |\n|---|---|---|\n| Approved tickets | Production | Whether ticketed changes were deployed as approved |\n| Production log or version control history | Approved tickets | Whether every change went through the process |\n\nTicketing records show what was asked for. System logs show what actually changed. Only the second direction can find unticketed changes.\n\nSee [Tools and Documentation](/isc/information-systems/change-management#tools-and-documentation).",
+      "text": "This question tests the direction of a test: whether the auditor starts from the tickets or from the system's record of changes.\n\nThe idea in plain English: a sample can only find problems inside the population it is drawn from. If you want to know whether something is missing from a list, you cannot start from that list.\n\nThe chapter's rule distinguishes two records. Ticketing records show the changes someone asked for. Version control history and the production system's own change logs show the changes that were actually made. Each direction answers a different question:\n\n| Start from | Trace to | What it tests | Can it find a change with no ticket? |\n|---|---|---|---|\n| Approved tickets | Production | Whether ticketed changes were authorized, tested, and deployed as approved | No |\n| Production change log or version control history | Approved tickets | Whether every change made went through the process (completeness) | Yes |\n\nApplied to Kodiak, the auditor suspects that some changes to the general ledger application reached production without a ticket. Those changes are, by definition, missing from the ticketing system, so no sample of tickets can reach them. They are in the production server's log, which records every change deployed. Starting from that log and looking for an approved ticket for each change turns any bypass into a visible exception. That is why tracing the production change log back to approved tickets is the best procedure. See [Tools and Documentation](/isc/information-systems/change-management#tools-and-documentation).",
       "followups": [
         "Why is inquiry alone weak evidence here?",
         "Which documents count as change management records?",
         "How does a walkthrough differ from this completeness test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00085.mcq-explain-choices": 2,
-    "MCQ-ISC-00085.mcq-concept": 2,
+    "MCQ-ISC-00085.mcq-explain-choices": 3,
+    "MCQ-ISC-00085.mcq-concept": 3,
     "MCQ-ISC-00085.mcq-remember": 1
   }
 }

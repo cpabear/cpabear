@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00895.mcq-concept.v2",
+      "id": "MCQ-AUD-00895.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Ask two questions. Is the problem a misstatement (a departure from the framework) or an inability to get evidence? Is it material but not pervasive, or material and pervasive?\n\n| | Not pervasive | Pervasive |\n|---|---|---|\n| Misstatement | Qualified | Adverse |\n| Lack of evidence | Qualified | Disclaimer |\n\nPolar's auditor has the evidence, so this is a misstatement. The errors affect most major captions, so it is pervasive: adverse. An emphasis-of-matter paragraph cannot fix an uncorrected misstatement. See [When the Statements Are Misstated](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#when-the-statements-are-misstated).",
+      "text": "This question tests the choice of opinion when the statements are wrong. Two questions place any problem in the grid:\n\n1. **What is the problem?** A misstatement (a departure from the framework), or an inability to obtain sufficient appropriate evidence (a scope limitation).\n2. **How big is it?** Material but not pervasive, or material and pervasive.\n\n| | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| Misstatement | Qualified (\"except for\") | Adverse |\n| Unable to obtain evidence | Qualified (\"except for\") | Disclaimer |\n\nA qualified opinion says the statements are fairly presented except for the effects of the matter described. An adverse opinion says they do not present fairly. It is reserved for misstatements so material and widespread that the statements as a whole are misleading.\n\nPolar's auditor obtained sufficient appropriate evidence, and Polar refuses to correct what it found, so the problem is a misstatement: the top row. The three misstatements together affect most of the major captions, so the effect is not confined to specific items: the right column. A material and pervasive misstatement gives an adverse opinion. An emphasis-of-matter paragraph is never a fix for an uncorrected misstatement, since it can point only to a matter that is properly presented. See [When the Statements Are Misstated](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#when-the-statements-are-misstated).",
       "followups": [
         "Why can't an emphasis paragraph fix a misstatement?",
         "Must the auditor warn the audit committee before issuing it?",
         "When would facts like these lead to a disclaimer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00895.mcq-explain-choices": 1,
-    "MCQ-AUD-00895.mcq-concept": 2,
+    "MCQ-AUD-00895.mcq-concept": 3,
     "MCQ-AUD-00895.mcq-remember": 1
   }
 }

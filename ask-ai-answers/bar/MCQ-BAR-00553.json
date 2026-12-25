@@ -3,28 +3,28 @@
   "hash": "9b2cf505cf03",
   "answers": [
     {
-      "id": "MCQ-BAR-00553.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00553.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $12,000. Cash-settled SARs are a liability, remeasured each reporting date. Kodiak is nonpublic and elected intrinsic value: ($26 - $20) × 4,000 = $24,000. Half the service is done: $24,000 × 1/2 = $12,000.\n\n**$12,000.** This is the answer: $6 per SAR × 4,000 × 1/2.\n\n**$14,000.** This uses the $7 grant-date fair value: $7 × 4,000 × 1/2 = $14,000. A liability award is remeasured, never frozen.\n\n**$18,000.** This uses the $9 year-end fair value: $9 × 4,000 × 1/2 = $18,000. That fits a public entity, or a nonpublic one without the election.\n\n**$24,000.** This is the full intrinsic value. Only one of two years of service is complete.",
+      "text": "The answer is $12,000. Cash-settled SARs are liability-classified, so they are remeasured at each reporting date, and Kodiak, a nonpublic entity, has elected to remeasure at intrinsic value. At December 31, Year 1, the intrinsic value is ($26 - $20) × 4,000 = $24,000, and half of the 2-year service period is complete: $24,000 × 1/2 = $12,000.\n\n**$12,000.** This is the answer: $6 of intrinsic value per SAR × 4,000 SARs × 1/2.\n\n**$14,000.** This uses the $7 grant-date fair value, as for an equity-classified award: $7 × 4,000 × 1/2 = $14,000. A liability award is never frozen at the grant date; it is remeasured at each reporting date, here at intrinsic value under Kodiak's election.\n\n**$18,000.** This uses the $9 fair value at year-end: $9 × 4,000 × 1/2 = $18,000. That would be right for a public entity, or for a nonpublic entity without the election. Kodiak elected intrinsic value for all of its liability-classified awards, so the $9 does not apply.\n\n**$24,000.** This recognizes the full intrinsic value of $24,000. Only one of the two years of service is complete, so only half of it is recognized by December 31, Year 1.\n\nThe two fair values, $7 and $9, are there to distract once the intrinsic value election is in play. The Year 1 entry:\n\n```journal\nDec 31, Year 1\nDr. Compensation Expense[x] 12,000\nCr. SAR Liability[l] 12,000\n```",
       "followups": [
         "What if the appraisal valued a share at $18?",
         "Can Kodiak use intrinsic value for equity-classified awards?",
         "What would a public company report here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00553.mcq-concept.v2",
+      "id": "MCQ-BAR-00553.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A liability award pays cash, so the amount owed moves with the share value. It is remeasured at each reporting date until settled, not fixed at the grant date. The liability is value per award × number of awards × share of service completed.\n\nA public entity uses fair value. A nonpublic entity may elect intrinsic value, for all its liability-classified awards. For a SAR, intrinsic value is share value minus base price.\n\nKodiak elected it, so $6 per SAR applies, not the $7 or $9 fair values. See [Liability-Classified Awards](/bar/technical-accounting-assets-and-revenue/stock-compensation#liability-classified-awards).",
+      "text": "This question tests how a liability-classified award is measured, and the shortcut a nonpublic entity may elect.\n\nThe idea: Kodiak will pay cash equal to the rise in its share value, so the amount it owes moves with the share value. A liability that changes like that cannot be frozen at the grant date. It is remeasured at each reporting date until it is settled, and each period's expense is whatever brings the liability to its new balance:\n\n$$\\text{Cumulative cost} = \\text{Value per award} \\times \\text{Number of awards} \\times \\frac{\\text{Service completed}}{\\text{Total service period}}$$\n\nThe measurement basis depends on the entity:\n\n| Entity | Measure for liability awards |\n|---|---|\n| Public | Fair value, remeasured each reporting date |\n| Nonpublic, with the election | Intrinsic value, remeasured each reporting date |\n\nThe election covers all of a nonpublic entity's liability-classified awards, not one award at a time. Intrinsic value for a SAR is the share value minus the base price.\n\nFor Kodiak at December 31, Year 1: intrinsic value is $26 - $20 = $6 per SAR, × 4,000 = $24,000, × 1/2 of the service period = $12,000. That is both the liability and the Year 1 expense, since nothing was recognized before. See [Liability-Classified Awards](/bar/technical-accounting-assets-and-revenue/stock-compensation#liability-classified-awards).",
       "followups": [
         "What other expedients can a nonpublic entity elect?",
         "How is the Year 2 expense computed?",
         "What makes an award a liability instead of equity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00553.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00553.mcq-explain-choices": 2,
-    "MCQ-BAR-00553.mcq-concept": 2,
+    "MCQ-BAR-00553.mcq-explain-choices": 3,
+    "MCQ-BAR-00553.mcq-concept": 3,
     "MCQ-BAR-00553.mcq-steps": 1
   }
 }

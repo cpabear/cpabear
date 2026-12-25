@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00467.mcq-concept.v2",
+      "id": "MCQ-FAR-00467.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A stock dividend hands out shares, not assets. Total equity does not change. Retained earnings just moves into contributed capital, and the amount depends on size:\n\n| Size of the dividend | Recorded at | Reason |\n|---|---|---|\n| Small: less than 20% to 25% of shares outstanding | Fair value of the new shares on the declaration date | Small enough not to affect the market price |\n| Large: more than 20% to 25% | Par value of the new shares | Likely to reduce the price per share, much like a split |\n\nCommon Stock Dividend Distributable gets par, and for a small dividend APIC gets the rest. It is equity, not a liability.\n\nCub's 15% dividend is small, so retained earnings is debited $540,000. See [Stock Dividends](/far/equity/stockholders-equity#stock-dividends).",
+      "text": "This question tests how to record a stock dividend, which depends on its size.\n\nThe idea: a stock dividend sends stockholders more shares and no assets. Each holder's percentage of the company stays the same, so total equity does not change. The dividend just moves an amount out of retained earnings and into contributed capital. The question is how much to move.\n\nThe rule:\n\n| Size of the dividend | Recorded at | Reason |\n|---|---|---|\n| Small: less than 20% to 25% of shares outstanding | Fair value of the new shares on the declaration date | Small enough not to affect the market price |\n| Large: more than 20% to 25% | Par value of the new shares | Likely to reduce the price per share, much like a split |\n\nIn each case, retained earnings is debited, Common Stock Dividend Distributable is credited for par, and for a small dividend APIC is credited for the excess. Common Stock Dividend Distributable is equity, not a liability, because it will be settled in shares.\n\nCub's 15% dividend is small. It distributes 200,000 × 15% = 30,000 shares at $18 on the declaration date, so retained earnings is debited for $540,000: $60,000 to Common Stock Dividend Distributable and $480,000 to APIC. See [Stock Dividends](/far/equity/stockholders-equity#stock-dividends).",
       "followups": [
         "What would a 30% stock dividend debit to retained earnings?",
         "Does a stock dividend change total stockholders' equity?",
         "How is a stock split different from a stock dividend?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00467.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00467.mcq-explain-choices": 1,
-    "MCQ-FAR-00467.mcq-concept": 2,
+    "MCQ-FAR-00467.mcq-concept": 3,
     "MCQ-FAR-00467.mcq-steps": 1
   }
 }

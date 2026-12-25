@@ -3,16 +3,16 @@
   "hash": "a35c98135b9a",
   "answers": [
     {
-      "id": "MCQ-BAR-01628.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01628.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Item 404, related-person transactions. It covers transactions with directors, officers, and major shareholders.\n\n**Item 303, management's discussion and analysis.** MD&A explains financial condition, liquidity, and results, not dealings with directors.\n\n**Item 402, executive compensation.** This covers pay. The $3,000,000 was a business deal with the director's company, not pay.\n\n**Item 404, related-person transactions.** This is the answer. The contract is with a company that a director owns.\n\n**Item 407, corporate governance.** This covers director independence and board committees. The deal may affect independence, but the transaction itself goes under Item 404.",
+      "text": "The answer is Item 404, related-person transactions. Regulation S-K assigns each disclosure around the financial statements to an item, and transactions with directors, officers, and major shareholders belong to Item 404.\n\n**Item 303, management's discussion and analysis.** MD&A explains the company's financial condition, liquidity, and results of operations through the eyes of management. It is not where a company reports its dealings with its own directors; those have an item of their own.\n\n**Item 402, executive compensation.** Item 402 covers the pay of the named executive officers and directors. The $3,000,000 went to the director's construction company for building a distribution center. That is a business transaction with a company the director owns, not pay for serving on the board.\n\n**Item 404, related-person transactions.** This is the answer. Item 404 requires disclosure of transactions with directors, officers, and major shareholders. A contract with a company that one of Grizzly's directors owns is such a transaction, so Grizzly discloses it.\n\n**Item 407, corporate governance.** Item 407 covers director independence, board committees, and the audit committee financial expert. A large contract with a director's company may well bear on whether the board considers that director independent, but the transaction itself is reported under Item 404.\n\nThe director's six years on the board and the fact that the contract was negotiated directly do not change which item applies.",
       "followups": [
         "What does Item 407 require about the audit committee?",
         "Which Regulation S-K item covers risk factors?",
         "Where in Regulation S-K is cybersecurity disclosed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01628.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01628.mcq-explain-choices": 2,
+    "MCQ-BAR-01628.mcq-explain-choices": 3,
     "MCQ-BAR-01628.mcq-concept": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00626.mcq-concept.v2",
+      "id": "MCQ-REG-00626.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Form 1099-SA reports total HSA distributions, not what they paid for. The taxpayer sorts them on Form 8889:\n\n- **Qualified medical expenses** of the holder, spouse, or dependents: excluded.\n- **Anything else:** included in income on Schedule 1, plus a 20% additional tax, unless the holder is 65 or older, disabled, or has died.\n\nRosa's son is her dependent, so his bills count. The vacation does not, and at 50 she has no exception. The 20% is twice the IRA's 10%. See [HSA Distributions on Form 1099-SA](/reg/taxation-of-individuals/how-to-review-form-1040#hsa-distributions-on-form-1099-sa).",
+      "text": "This question tests how an HSA distribution is taxed. Form 1099-SA reports the total distributed from an HSA without saying what it paid for, so the taxpayer sorts it on Form 8889:\n\n| Part of the distribution | Treatment |\n|---|---|\n| Used for qualified medical expenses of the account holder, spouse, or dependents | Excluded |\n| Used for anything else | Included in gross income on Schedule 1, plus a 20% additional tax unless the account holder is 65 or older, disabled, or has died |\n\nThe reviewer's job is to match the receipts to the distribution.\n\nRosa's $5,000 splits into $3,200 that paid medical bills for her and her dependent son, which is excluded, and $1,800 that paid for a vacation, which is income. She is 50 and not disabled, so no exception to the additional tax applies, and she owes 20% × $1,800 = $360, reported on Schedule 2.\n\nThe 20% rate is the HSA's own. It is twice the 10% additional tax on early distributions from an IRA, which is why $180 is a tempting wrong answer. Once Rosa turns 65, a nonmedical distribution will still be income, but without the additional tax. See [HSA Distributions on Form 1099-SA](/reg/taxation-of-individuals/how-to-review-form-1040#hsa-distributions-on-form-1099-sa).",
       "followups": [
         "Whose medical bills can an HSA pay tax free?",
         "What if Rosa were disabled?",
         "How are HSA contributions Rosa makes deducted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00626.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00626.mcq-explain-choices": 1,
-    "MCQ-REG-00626.mcq-concept": 2,
+    "MCQ-REG-00626.mcq-concept": 3,
     "MCQ-REG-00626.mcq-steps": 1
   }
 }

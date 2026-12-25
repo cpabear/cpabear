@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00244.mcq-concept.v2",
+      "id": "MCQ-BAR-00244.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A large project naturally swings more in dollars than a small one. So comparing standard deviations alone misleads.\n\nCV = standard deviation ÷ expected NPV. The lower the CV, the less risk per dollar of expected NPV.\n\nNorth's CV is 0.80 and South's 1.20. South's spread is larger than its whole expected NPV. North is less risky per dollar and also has the higher expected NPV.\n\nSee [Measuring Dispersion: Standard Deviation and the Coefficient of Variation](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#measuring-dispersion-standard-deviation-and-the-coefficient-of-variation).",
+      "text": "This question tests the coefficient of variation, the chapter's tool for comparing the risk of projects of different sizes.\n\nThe idea: a standard deviation measures spread in dollars, and a large project naturally swings more in dollars than a small one. Comparing standard deviations alone would make almost every large project look riskier. The CV scales the spread by the size of the expected payoff, so it measures the risk carried for each dollar of expected NPV.\n\nThe rule: CV = standard deviation ÷ expected NPV. The lower the CV, the less risk per dollar.\n\n| Project | Expected NPV | Standard deviation | CV |\n|---|---:|---:|---:|\n| North | $200,000 | $160,000 | 0.80 |\n| South | $80,000 | $96,000 | 1.20 |\n\nSouth looks safer on standard deviation alone, $96,000 against $160,000. But South's spread is larger than its whole expected NPV, while North's is 80% of its expected NPV. Per dollar, North is less risky, and it also offers the higher expected NPV. That is why the answer is North; 0.80.\n\nThe chapter's Bear Co. example makes the same comparison: automation's CV is 1.68, while a smaller project with an expected NPV of $40,000 and a standard deviation of $50,000 swings less in dollars and also has the lower CV, 1.25. See [Measuring Dispersion: Standard Deviation and the Coefficient of Variation](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#measuring-dispersion-standard-deviation-and-the-coefficient-of-variation).",
       "followups": [
         "How is the standard deviation itself computed?",
         "Does a lower CV always mean the better project?",
         "What standard deviation would give South a CV of 0.80?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00244.mcq-explain-choices": 1,
-    "MCQ-BAR-00244.mcq-concept": 2,
+    "MCQ-BAR-00244.mcq-concept": 3,
     "MCQ-BAR-00244.mcq-remember": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "a56264a71736",
   "answers": [
     {
-      "id": "MCQ-TCP-00367.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00367.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $70,000 of ordinary income. §704(c) decides how much gain goes to Alex, and §724 decides its character.\n\n**$40,000 of ordinary income.** This splits the $80,000 gain equally. The $60,000 built in at contribution goes to Alex first, and only the later $20,000 is shared.\n\n**$70,000 of capital gain.** The amount is right, but the lots were Alex's inventory. Under §724, gain on contributed inventory sold within 5 years is ordinary, whatever Kodiak's purpose.\n\n**$70,000 of ordinary income.** This is the answer: the $60,000 built-in gain plus half of the later $20,000, all ordinary because the sale came after three years, within the 5-year window.\n\n**$80,000 of ordinary income.** This gives Alex the whole gain. Blake shares the $20,000 that arose while Kodiak held the lots.",
+      "text": "The answer is $70,000 of ordinary income. Two rules work together: §704(c) decides how much of the gain goes to Alex, and §724 decides its character.\n\n**$40,000 of ordinary income.** This splits Kodiak's whole gain equally: ($120,000 - $40,000) / 2 = $40,000. Under §704(c), the $100,000 - $40,000 = $60,000 of gain built in when Alex contributed the lots goes to him first. Only the $20,000 of appreciation while Kodiak held them is shared equally.\n\n**$70,000 of capital gain.** This gets the amount right but takes the character from Kodiak's purpose. Kodiak holds the lots as an investment, but they were inventory in Alex's hands, since he is a real estate dealer who held them for sale to customers. Under §724, gain on contributed inventory sold within 5 years of the contribution is ordinary.\n\n**$70,000 of ordinary income.** This is the answer. Alex is allocated the $60,000 built-in gain plus half of the later $20,000, $10,000, for $70,000. The sale came three years after the contribution, within the 5-year window, so all of it is ordinary income.\n\n**$80,000 of ordinary income.** This gives Alex the whole gain. Section 704(c) assigns him only the gain that existed at contribution. The $20,000 that arose while Kodiak held the lots belongs to both partners, so Blake is allocated $10,000 of it.\n\nBlake's $10,000 is ordinary too. Section 724 fixes the character of the property's gain for the partnership, so it reaches every partner's share, not only the contributor's.",
       "followups": [
         "What if Kodiak sold the lots six years later?",
         "Why is Blake's $10,000 share ordinary as well?",
         "What if Alex had held the lots as an investment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00367.mcq-concept.v3",
+      "id": "MCQ-TCP-00367.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A partner should not shift pre-contribution gain to others, or turn ordinary income into capital gain, by contributing property. Two rules prevent this:\n\n- **§704(c):** the gain built in at contribution goes to the contributing partner when the partnership sells.\n- **§724:** contributed inventory stays ordinary income property for 5 years.\n\nLater gain is shared under the agreement, here equally. Alex, a dealer, held the lots as inventory and Kodiak sold after three years. So Alex gets the built-in gain plus half the later gain, all ordinary. See [Built-In Gain on Contributed Property](/tcp/entity-tax-compliance/partnerships#built-in-gain-on-contributed-property).",
+      "text": "This question tests the rules that keep a contributed property's built-in gain, and its character, with the contributing partner.\n\nA partner who contributes appreciated property should not be able to shift the gain that arose before the contribution to the other partners, or turn ordinary income into capital gain by moving the property into a partnership that holds it differently. Two rules prevent both:\n\n| Rule | What it does | Alex's lots |\n|---|---|---|\n| **§704(c)** | Allocates the built-in gain at contribution to the contributing partner when the partnership sells | $60,000 to Alex |\n| **§724** | Contributed inventory stays ordinary income property for 5 years | Sold after 3 years, so ordinary |\n\nGain arising after the contribution is shared under the partnership agreement, here equally.\n\n| Kodiak's gain on the lots | Alex | Blake | Total |\n|---|---:|---:|---:|\n| Built-in gain at contribution ($100,000 - $40,000) | $60,000 | $0 | $60,000 |\n| Appreciation while Kodiak held them ($120,000 - $100,000) | 10,000 | 10,000 | 20,000 |\n| Total | $70,000 | $10,000 | $80,000 |\n\nBecause the lots were inventory in Alex's hands and Kodiak sold them within 5 years, all $80,000 is ordinary income, so Alex reports $70,000 of ordinary income. See [Built-In Gain on Contributed Property](/tcp/entity-tax-compliance/partnerships#built-in-gain-on-contributed-property).",
       "followups": [
         "How does §724 treat contributed unrealized receivables?",
         "Does depreciation recapture carry over on contributed equipment?",
         "What if the contributed property had a built-in loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00367.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00367.mcq-explain-choices": 3,
-    "MCQ-TCP-00367.mcq-concept": 3,
+    "MCQ-TCP-00367.mcq-explain-choices": 4,
+    "MCQ-TCP-00367.mcq-concept": 4,
     "MCQ-TCP-00367.mcq-steps": 2
   }
 }

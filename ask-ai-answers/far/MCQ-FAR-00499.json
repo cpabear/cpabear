@@ -3,16 +3,16 @@
   "hash": "7ec42148dfb3",
   "answers": [
     {
-      "id": "MCQ-FAR-00499.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00499.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $32,500. After the loss, Panda owes $4,000 and cannot pay it. Bear and Polar absorb it in their 50:30 ratio.\n\n**$18,000.** This pays Polar 30% of the $60,000 of cash. After losses are allocated, cash follows capital balances.\n\n**$32,000.** This splits Panda's $4,000 equally. It is split 50:30, so Polar takes 3/8.\n\n**$32,500.** This is the answer. Polar's $70,000 less its 30% of the $120,000 loss is $34,000. Polar then absorbs 3/8 of $4,000.\n\n**$34,000.** This ignores Panda's deficiency. The cash is not enough to pay Bear and Polar in full, so they must absorb it.",
+      "text": "The answer is $32,500. After the loss is allocated, Panda has a $4,000 debit balance it cannot pay, so Bear and Polar absorb it in their relative profit-and-loss ratio, 50:30, or 5:3.\n\n**$18,000.** This distributes the cash in Polar's 30% profit-and-loss ratio: 30% × $60,000 = $18,000. After gains and losses are allocated, cash is distributed according to the capital balances.\n\n**$32,000.** This splits Panda's $4,000 deficiency equally, $2,000 each: $34,000 - $2,000 = $32,000. The remaining partners absorb a deficiency in their relative profit-and-loss ratio, 5:3, not equally.\n\n**$32,500.** This is the answer. The $120,000 loss ($200,000 - $80,000) is allocated 50:30:20, and Polar's 30% is $36,000, leaving Polar $70,000 - $36,000 = $34,000. Polar then absorbs three-eighths of Panda's $4,000 deficiency, $1,500: $34,000 - $1,500 = $32,500.\n\n**$34,000.** This ignores Panda's deficiency and pays Polar its balance after the loss. Panda cannot pay its $4,000 debit balance, and the $60,000 of cash is not enough to pay Bear's $30,000 and Polar's $34,000 in full, so Bear and Polar must absorb the shortfall.\n\n| Partner | Capital before | Loss | Balance | Panda's deficiency | Cash received |\n|---|---:|---:|---:|---:|---:|\n| Bear | $90,000 | ($60,000) | $30,000 | ($2,500) | $27,500 |\n| Polar | 70,000 | (36,000) | 34,000 | (1,500) | 32,500 |\n| Panda | 20,000 | (24,000) | (4,000) | 4,000 | 0 |\n| Total | $180,000 | ($120,000) | $60,000 | $0 | $60,000 |",
       "followups": [
         "What if Panda could pay its $4,000 deficiency?",
         "What entry records Bear and Polar absorbing the deficiency?",
         "Why use 5:3 instead of the 50:30:20 ratio?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00499.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00499.mcq-steps.v2",
+      "id": "MCQ-FAR-00499.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Compute the loss.** $200,000 - $80,000 = $120,000.\n2. **Update the balances (50:30:20).** Bear $30,000, Polar $34,000, Panda -$4,000.\n3. **Absorb Panda's $4,000 5:3.** Bear $2,500, Polar $1,500.\n4. **Pay Polar.** $34,000 - $1,500 = **$32,500**.\n5. **Check.** Bear gets $30,000 - $2,500 = $27,500. With Polar's $32,500, that is the $60,000 of cash.",
+      "text": "1. **Compute the loss on realization.** $200,000 - $80,000 = $120,000.\n2. **Allocate it 50:30:20.** Bear $60,000, Polar $36,000, Panda $24,000.\n3. **Update the balances.** Bear $90,000 - $60,000 = $30,000. Polar $70,000 - $36,000 = $34,000. Panda $20,000 - $24,000 = -$4,000, a deficiency.\n4. **Find the cash available.** $20,000 + $80,000 - $40,000 of liabilities = $60,000.\n5. **Absorb Panda's deficiency in the relative ratio, 5:3.** Bear $4,000 × 5/8 = $2,500. Polar $4,000 × 3/8 = $1,500.\n6. **Compute the final balances.** Bear $30,000 - $2,500 = $27,500. Polar $34,000 - $1,500 = $32,500. Panda $0.\n7. **Check.** $27,500 + $32,500 = $60,000, the cash available.\n\nPolar receives $32,500.\n\nOn the exam, when one partner drops out of the sharing, rebuild the ratio from the remaining partners' numbers: 50 and 30 become 5/8 and 3/8.",
       "followups": [
         "What would Bear receive if Panda paid in full?",
         "What if the assets sold for only $50,000?",
         "What happens to Panda's capital account afterward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00499.mcq-explain-choices": 2,
+    "MCQ-FAR-00499.mcq-explain-choices": 3,
     "MCQ-FAR-00499.mcq-concept": 1,
-    "MCQ-FAR-00499.mcq-steps": 2
+    "MCQ-FAR-00499.mcq-steps": 3
   }
 }

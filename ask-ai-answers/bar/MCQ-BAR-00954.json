@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00954.mcq-concept.v2",
+      "id": "MCQ-BAR-00954.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **tax abatement** is an agreement in which a government forgoes taxes and the recipient promises an action that benefits the government or citizens. It leaves no line in the statements, so **GASB 77** requires notes that include:\n\n- the tax, authority, eligibility, how taxes are reduced, recapture provisions, and recipients' commitments\n- the **gross dollar amount**, accrual basis, of tax revenue reduced in the period\n- amounts received or receivable from other governments for it\n- the government's other commitments, such as infrastructure\n\nSo disclose the full $400,000. The $100,000 reimbursement and the road are shown separately.\n\nSee [Tax Abatements](/bar/governmental-financial-statements/notes-to-financial-statements#tax-abatements).",
+      "text": "This question tests the GASB 77 disclosure of **tax abatements**.\n\nThe idea: an abatement leaves no line of its own in the statements. The government simply reports less tax revenue, so a reader cannot see what it gave up to attract jobs or investment. The notes fill that gap, and they show the full amount given up, before any help from other governments.\n\nThe rule: a tax abatement is a reduction in tax revenues from an agreement in which a government promises to forgo taxes it would otherwise be entitled to, and an individual or entity promises to take a specific action that benefits the government or its citizens. For its abatement agreements, a government discloses:\n\n- the tax, the authority for the abatements, the eligibility criteria, how the tax is reduced, any recapture provisions, and the types of commitments recipients make,\n- the **gross dollar amount**, on an accrual basis, by which its tax revenues were reduced during the period,\n- any amounts received or receivable from other governments in association with the forgone taxes, and\n- other commitments it made as part of the agreements, such as building infrastructure.\n\n| Item | Amount | How it is disclosed |\n|---|--:|---|\n| Gross reduction in Year 2 tax revenues: $1,000,000 × 40% | $400,000 | As the gross reduction |\n| State reimbursement: $400,000 × 25% | 100,000 | Separately, as received or receivable from another government |\n| Access road | 1,500,000 | Separately, as another commitment |\n\nThe Polar agreement fits the definition: Bear City forgoes taxes, and Polar promises to create 400 jobs. See [Tax Abatements](/bar/governmental-financial-statements/notes-to-financial-statements#tax-abatements).",
       "followups": [
         "What if Polar failed to create the 400 jobs?",
         "Does Bear City disclose abatements other governments grant?",
         "How would Year 3's gross reduction be computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00954.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00954.mcq-explain-choices": 1,
-    "MCQ-BAR-00954.mcq-concept": 2,
+    "MCQ-BAR-00954.mcq-concept": 3,
     "MCQ-BAR-00954.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "f70362e3c492",
   "answers": [
     {
-      "id": "MCQ-ISC-00760.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00760.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as a description misstatement and a design deficiency. A described control that was never put in place leaves the description wrong and CC6.7 unprotected.\n\n**As a description misstatement and a design deficiency.** This is the answer. The description claims a tool that was never installed. With no other control, CC6.7 lacks a suitably designed one, which also affects operating effectiveness in a Type 2 report.\n\n**As an operating deviation in the tool for the period.** A deviation is an instance in which a control in place did not operate as designed. This control never existed.\n\n**As neither, since the tool was purchased as described.** Buying a tool does not put a control in place.\n\n**As a matter for management's response only.** A never-implemented control affects the description and design, which the service auditor must evaluate and report.",
+      "text": "The answer is as a description misstatement and a design deficiency. A described control that was never put in place is not a deviation: the description is wrong about the system, and CC6.7 is left without a suitably designed control.\n\n**As a description misstatement and a design deficiency.** This is the answer. The description says a data loss prevention tool blocks emails containing customers' bank account numbers, but the tool was never installed, so the description does not present the system as it was actually designed and implemented. And with no other control addressing the risk, nothing is in place to meet CC6.7, which is a design deficiency. In this Type 2 examination, that reaches the opinion on operating effectiveness too.\n\n**As an operating deviation in the tool for the period.** A deviation is an instance in which a control in place did not operate as designed. This control never existed, so there was nothing to operate. Calling it a deviation would understate the problem.\n\n**As neither, since the tool was purchased as described.** Buying a tool does not put a control in place. The description says the tool blocks emails, and it never blocked any.\n\n**As a matter for management's response only.** Management's response holds management's own explanations and fixes. A control that was never implemented goes to the description and to the design of controls, which are the service auditor's to evaluate and report on.\n\nSo the matter reaches the opinion on the description, the opinion on suitability of design, and, in this Type 2 report, the opinion on operating effectiveness.",
       "followups": [
         "What if another control blocked account numbers in email?",
         "How would a Type 1 report treat the missing tool?",
         "What if the tool was installed partway through the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00760.mcq-concept.v2",
+      "id": "MCQ-ISC-00760.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A deviation is a slip by something that exists. When a described control never existed, two other things are wrong: the description tells users about a safeguard they lack, and nothing controls the risk.\n\nThe description then does not present the system as designed and implemented, affecting the opinion on the description. A criterion left without a suitably designed control is a design deficiency, which in a Type 2 report modifies the design and operating effectiveness opinions.\n\nPolar's data loss tool was bought but never installed, and no other control covers CC6.7.\n\nSee [Common Traps](/isc/soc-engagements/evaluating-soc-2-controls#common-traps).",
+      "text": "This question tests a trap at the edge of the design and operation framework: a control that appears in the description but was never put in place.\n\nThe idea: a deviation is a slip by something that exists. When a described control never existed at all, there was nothing to slip. Instead, two other things are wrong. The description tells users about a safeguard they do not have, and the risk the safeguard was meant to address has no control over it.\n\nThe rule: a described control that was never put in place is not a deviation. The description does not present the system as it was actually designed and implemented, which affects the opinion on the description, and the criterion may be left without a suitably designed control. A design deficiency exists when a control needed to meet a criterion is missing, and in a Type 2 report a design deficiency that leaves a criterion unmet modifies the opinions on design and operating effectiveness.\n\nApplied to Polar:\n\n| Question | Answer |\n|---|---|\n| Does the description present the system as implemented? | No: it describes a data loss prevention tool that was never installed |\n| Is any control in place for the risk of bank account numbers leaving by email? | No other control addresses it |\n| Effect on CC6.7 | Left without a suitably designed control: a design deficiency |\n\nBuying the tool does not change any of this; only a control that is in place and running counts.\n\nSo the service auditor views the matter as a description misstatement and a design deficiency. See [Common Traps](/isc/soc-engagements/evaluating-soc-2-controls#common-traps).",
       "followups": [
         "How does a system incident also affect the description?",
         "Could a manual email review have met CC6.7?",
         "Would the opinions be qualified or adverse here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00760.mcq-explain-choices": 2,
-    "MCQ-ISC-00760.mcq-concept": 2,
+    "MCQ-ISC-00760.mcq-explain-choices": 3,
+    "MCQ-ISC-00760.mcq-concept": 3,
     "MCQ-ISC-00760.mcq-remember": 1
   }
 }

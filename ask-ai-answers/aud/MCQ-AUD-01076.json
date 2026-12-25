@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01076.mcq-concept.v2",
+      "id": "MCQ-AUD-01076.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The answer is the operating statistics. Other information is financial or nonfinancial information in the entity's annual report, other than the financial statements and the auditor's report. It also excludes what the auditor audits or reports on under another standard.\n\nThe press release fails because it is issued separately, outside the annual report. The notes are part of the audited statements. The supplementary schedules are reported on under AU-C 725. The operating statistics are inside the annual report and not otherwise audited or reported on.\n\nThe auditor reads other information and considers whether it is materially inconsistent with the statements or with the auditor's knowledge from the audit. It does not audit it and gives no assurance on it. See [What Counts as Other Information](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#what-counts-as-other-information).",
+      "text": "This question tests where other information begins and ends. Under AU-C 720, other information is financial or nonfinancial information, other than the financial statements and the auditor's report, that is included in the entity's annual report. So an item has to pass two tests: it must be inside the annual report, and it must not be something the auditor audits or reports on under another standard.\n\n| Item | Other information? | Why |\n|---|---|---|\n| Operating statistics in the annual report | Yes | In the annual report, and not the statements or the auditor's report |\n| Notes to the financial statements | No | Part of the audited statements |\n| Supplementary schedules the auditor reports on | No | Covered by AU-C 725 |\n| Standalone press release | No | Outside the annual report |\n\nFor other information, the auditor's job is narrow. It reads it and considers whether it is materially inconsistent with the statements or with the auditor's knowledge from the audit. It does not audit it and gives no assurance on it.\n\nKodiak's press release fails the first test because it is issued separately. The notes and the supplementary schedules fail the second, because the auditor audits the notes and reports on the schedules. Only the operating statistics pass both, so they are the other information the auditor must read and consider. See [What Counts as Other Information](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#what-counts-as-other-information).",
       "followups": [
         "Is the letter to shareholders always other information?",
         "What does the auditor do with required supplementary information instead?",
         "Does reading other information give users any assurance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01076.mcq-explain-choices": 1,
-    "MCQ-AUD-01076.mcq-concept": 2,
+    "MCQ-AUD-01076.mcq-concept": 3,
     "MCQ-AUD-01076.mcq-remember": 1
   }
 }

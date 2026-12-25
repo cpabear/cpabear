@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00343.mcq-concept.v2",
+      "id": "MCQ-TCP-00343.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An S corporation spreads each item evenly over the days of the year and the shares outstanding each day. The seller is treated as owning the stock on the day of sale.\n\nIf a shareholder's whole interest ends, the corporation and affected shareholders may instead elect to close the books. No one did, so the daily method applies.\n\nHere income is $730,000 ÷ 365 = $2,000 a day. Sam's half is $1,000 a day for 100 days, or $100,000.\n\nSee [Allocating Income After a Shareholder Sells](/tcp/entity-tax-compliance/s-corporations#allocating-income-after-a-shareholder-sells).",
+      "text": "This question tests how an S corporation allocates a year's income when a shareholder sells stock partway through the year.\n\nIn plain English, each share earns an equal slice of each day's income, and whoever owns the share that day gets the slice. The seller keeps the slice for the day of the sale.\n\nThe rules:\n\n- **Default: per share, per day.** Each item is spread evenly over the days of the year and over the shares outstanding each day.\n- **The sale day.** The selling shareholder is treated as owning the stock on the day of the sale.\n- **Election to close the books.** If the seller's entire interest ends, the corporation and all affected shareholders may elect to allocate actual results to the periods before and after the sale.\n\n| Item | Amount |\n|---|---:|\n| Kodiak's income per day ($730,000 / 365) | $2,000 |\n| Sam's share per day (500 of 1,000 shares) | $1,000 |\n| Sam's days (January 1 through April 10) | 100 |\n| Allocated to Sam | $100,000 |\n| Allocated to Pat (265 days) | $265,000 |\n\nSam's entire interest ended, so the books could have been closed, which would have given him half of the $150,000 actually earned through April 10, or $75,000. No one elected it, so the answer is $100,000. See [Allocating Income After a Shareholder Sells](/tcp/entity-tax-compliance/s-corporations#allocating-income-after-a-shareholder-sells).",
       "followups": [
         "Why would Sam prefer to close the books here?",
         "Does the per-day rule apply to losses too?",
         "How does the allocation affect Pat's basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00343.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00343.mcq-explain-choices": 1,
-    "MCQ-TCP-00343.mcq-concept": 2,
+    "MCQ-TCP-00343.mcq-concept": 3,
     "MCQ-TCP-00343.mcq-steps": 1
   }
 }

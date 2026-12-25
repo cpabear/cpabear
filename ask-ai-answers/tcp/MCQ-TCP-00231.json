@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00231.mcq-concept.v2",
+      "id": "MCQ-TCP-00231.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **constructive dividend** is a payment that is a dividend in substance, though none was declared. It happens when value serves the shareholder rather than the business. It is taxed like any distribution, and the corporation cannot deduct it.\n\nEach kind of transaction has its own measure:\n\n| Transaction | Constructive dividend | Riley |\n|---|---|---:|\n| Sale of property below FMV | FMV minus the price paid | $15,000 |\n| Personal use of corporate property | Fair rental value | 9,000 |\n| Payment of personal expenses | The amount paid | 8,000 |\n| Salary above reasonable compensation | The excess | 0 |\n| Total | | $32,000 |\n\nEach measure is what Riley would have paid an outsider. The car's is the price gap, $40,000 - $25,000. The corporation's own cost, such as cabin depreciation, does not set the amount. A reasonable salary is not a dividend. See [Constructive Dividends](/tcp/entity-tax-compliance/c-corporations#constructive-dividends).",
+      "text": "This question tests **constructive dividends**: payments that are dividends in substance though no dividend was declared.\n\nThe idea: in a closely held corporation, owners can take value out in many forms besides a declared dividend. When a payment serves the shareholder rather than the business, the IRS treats it as a dividend. It is taxed under the usual layers (a dividend to the extent of E&P, then a return of capital, then capital gain), and the corporation cannot deduct it, whatever it called the payment.\n\nEach kind of transaction has its own measure:\n\n| Transaction | Constructive dividend | Riley |\n|---|---|---:|\n| Sale of property below FMV | FMV minus the price paid | $15,000 |\n| Personal use of corporate property | Fair rental value | 9,000 |\n| Payment of personal expenses | The amount paid | 8,000 |\n| Salary above reasonable compensation | The excess | 0 |\n| Total | | $32,000 |\n\nEach measure is what Riley would have paid an outsider: the price gap on the car ($40,000 - $25,000), the rent on the cabin, and the bills themselves. Polar's own cost, such as its $6,000 of depreciation on the cabin, does not set the amount. The salary is reasonable for full-time work, so none of it is recharacterized. Polar has ample E&P, so the full $32,000 is a dividend. See [Constructive Dividends](/tcp/entity-tax-compliance/c-corporations#constructive-dividends).",
       "followups": [
         "What if Polar charged Riley $5,000 for the cabin?",
         "Does Polar have to declare anything for these to count?",
         "How would excess rent paid to Riley be treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00231.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00231.mcq-explain-choices": 1,
-    "MCQ-TCP-00231.mcq-concept": 2,
+    "MCQ-TCP-00231.mcq-concept": 3,
     "MCQ-TCP-00231.mcq-steps": 1
   }
 }

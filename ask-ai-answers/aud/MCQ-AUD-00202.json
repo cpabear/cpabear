@@ -3,33 +3,33 @@
   "hash": "c8fa75b207f2",
   "answers": [
     {
-      "id": "MCQ-AUD-00202.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00202.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a decrease of about 8%, because the products are complements. The printer's price changed, so use the cross-price elasticity: -0.8 × 10% = -8%.\n\n**A decrease of about 8%, because the products are complements.** This is the answer. The negative sign means the two are used together, so costlier printers mean fewer cartridges sold.\n\n**A decrease of about 12%, because demand for cartridges is elastic.** This uses the cartridges' own price elasticity: 1.2 × 10% = 12%. It applies only if Polar changes its own price.\n\n**A decrease of about 12.5%, because the products are complements.** The complement reasoning is right, but this divides the price change by the elasticity: 10% ÷ 0.8 = 12.5%. The two should be multiplied.\n\n**An increase of about 8%, because the products are substitutes.** This ignores the minus sign. Substitutes have a positive cross-price elasticity.",
+      "text": "The answer is a decrease of about 8%, because the products are complements. The printer's price changed, not Polar's, so the right measure is the cross-price elasticity: -0.8 × 10% = -8%.\n\n**A decrease of about 8%, because the products are complements.** This is the answer. Cross-price elasticity measures how demand for one product responds to a change in the price of another. The negative sign shows the products are complements, used together: when printers cost more, fewer are sold, and fewer cartridges are needed.\n\n**A decrease of about 12%, because demand for cartridges is elastic.** This uses the cartridges' own price elasticity: 1.2 × 10% = 12%. Own price elasticity measures the response to a change in Polar's price, and Polar's price did not change. The printer's price did, which calls for the cross-price elasticity.\n\n**A decrease of about 12.5%, because the products are complements.** The reasoning about complements is right, but the arithmetic divides the price change by the elasticity: 10% ÷ 0.8 = 12.5%. The quantity change is the price change times the elasticity.\n\n**An increase of about 8%, because the products are substitutes.** This ignores the negative sign. Substitutes have a positive cross-price elasticity: when a rival's product gets more expensive, buyers switch to the entity's product. A negative elasticity means complements, so a higher printer price reduces cartridge demand.\n\nThe 1.2 price elasticity is there to distract. It is a real measure for Polar's cartridges, but it answers a different question: what happens if Polar changes its own price.",
       "followups": [
         "What if a rival's cartridge got 10% cheaper instead?",
         "How could falling cartridge demand affect Polar's inventory?",
         "Is cartridge demand elastic with respect to its own price?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00202.mcq-concept.v2",
+      "id": "MCQ-AUD-00202.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Cross-price elasticity measures how demand for one product responds to another product's price:\n\n$$\\text{Cross-price elasticity of demand} = \\frac{\\%\\ \\text{change in quantity demanded of product A}}{\\%\\ \\text{change in price of product B}}$$\n\n| Relationship | Sign | Other product's price rises |\n|---|---|---|\n| Substitutes | Positive | Demand for the entity's product rises |\n| Complements | Negative | Demand for the entity's product falls |\n\nPrinters and cartridges are complements, so a 10% printer price rise times -0.8 lowers cartridge demand about 8%. That matters for Polar's forecasts and inventory. See [Income and Cross-Price Elasticity](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#income-and-cross-price-elasticity).",
+      "text": "This question tests cross-price elasticity of demand. Sales depend not only on an entity's own prices but also on the prices of related products, and cross-price elasticity measures that link:\n\n$$\\text{Cross-price elasticity of demand} = \\frac{\\%\\ \\text{change in quantity demanded of product A}}{\\%\\ \\text{change in price of product B}}$$\n\nThe sign shows how the products are related:\n\n| Relationship | Sign | Example | Price of the other product rises |\n|---|---|---|---|\n| Substitutes | Positive | A rival's competing product | Buyers switch to the entity's product; its demand rises |\n| Complements | Negative | Printers and ink cartridges | Buyers buy fewer of both; the entity's demand falls |\n\nRearranging the formula, the percentage change in the quantity demanded of product A equals the cross-price elasticity times the percentage change in the price of product B.\n\nPolar's cartridges fit only one brand of printer, a textbook pair of complements, and the cross-price elasticity of -0.8 confirms it. The printer maker raises its prices 10%, so cartridge demand should change by about -0.8 × 10% = -8%. The cartridges' own price elasticity of 1.2 does not apply, because Polar did not change its price.\n\nFor the auditor, an expected 8% drop in demand bears on Polar's forecasts and on whether its cartridge inventory will sell at its carrying amount. See [Income and Cross-Price Elasticity](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#income-and-cross-price-elasticity).",
       "followups": [
         "How would a positive cross-price elasticity change the answer?",
         "When does an auditor use own price elasticity instead?",
         "What is income elasticity, and how is it different?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00202.mcq-explain-choices": 2,
-    "MCQ-AUD-00202.mcq-concept": 2,
+    "MCQ-AUD-00202.mcq-explain-choices": 3,
+    "MCQ-AUD-00202.mcq-concept": 3,
     "MCQ-AUD-00202.mcq-remember": 1
   }
 }

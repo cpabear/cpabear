@@ -3,33 +3,33 @@
   "hash": "0a1b82fd88d6",
   "answers": [
     {
-      "id": "MCQ-BAR-00365.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00365.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Paying suppliers on day 10 instead of day 30.\" CCC = 70 + 40 - 30 = 80 days. Only DPO is subtracted, so paying sooner lengthens the cycle.\n\n**Collecting from customers in 35 days instead of 40.** DSO is added in the formula, so collecting faster shortens the cycle, to 70 + 35 - 30 = 75 days.\n\n**Holding 60 days of inventory instead of 70.** Inventory days are added too, so holding less inventory shortens the cycle to 60 + 40 - 30 = 70 days.\n\n**Getting 45-day terms from suppliers instead of 30.** Higher DPO shortens it: 70 + 40 - 45 = 65 days.\n\n**Paying suppliers on day 10 instead of day 30.** This is the answer. DPO drops to 10, so the cycle is 70 + 40 - 10 = 100 days.",
+      "text": "The answer is \"Paying suppliers on day 10 instead of day 30.\" The cash conversion cycle is DIO + DSO - DPO = 70 + 40 - 30 = 80 days. Payables are the only term subtracted, so paying sooner, which lowers DPO, is the only change here that lengthens the cycle.\n\n**Collecting from customers in 35 days instead of 40.** Faster collection lowers DSO, which is added, so the cycle shortens: 70 + 35 - 30 = 75 days.\n\n**Holding 60 days of inventory instead of 70.** Less inventory lowers DIO, which is also added, so the cycle shortens: 60 + 40 - 30 = 70 days.\n\n**Getting 45-day terms from suppliers instead of 30.** Longer terms raise DPO. Because DPO is subtracted, a larger DPO shortens the cycle: 70 + 40 - 45 = 65 days. Supplier credit finances part of the operating cycle, so more of it means less of Sun Bear's own money tied up.\n\n**Paying suppliers on day 10 instead of day 30.** This is the answer. DPO falls from 30 to 10, so the cycle lengthens from 80 days to 70 + 40 - 10 = 100 days. Sun Bear gives up 20 days of supplier financing, and its own money is tied up 20 days longer.\n\nPaying early is not always a mistake. If Sun Bear pays on day 10 to take a cash discount, the longer cycle can be worth it when the discount is worth more than the cost of financing those extra 20 days.",
       "followups": [
         "What is Sun Bear's operating cycle?",
         "Which of these changes shortens the cycle the most?",
         "When is a cash discount worth paying early for?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00365.mcq-concept.v2",
+      "id": "MCQ-BAR-00365.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The cash conversion cycle runs from paying the supplier to collecting from the customer.\n\n$$\\text{CCC} = \\text{DIO} + \\text{DSO} - \\text{DPO}$$\n\nMore days of inventory or receivables lengthen it. More days of payables shorten it, because suppliers are financing the inventory.\n\nSo paying on day 10 lengthens Sun Bear's cycle from 80 to 100 days. That can still make sense to take a cash discount, if the discount is worth more than financing the extra days. See [The Cash Conversion Cycle](/bar/business-analysis-prospective/working-capital-management#the-cash-conversion-cycle).",
+      "text": "This question tests how each part of the cash conversion cycle moves it.\n\nThe cycle measures how long a company's own money is tied up: from the day it pays its supplier to the day its customer pays it.\n\n$$\\text{CCC} = \\text{DIO} + \\text{DSO} - \\text{DPO}$$\n\nInventory and receivables are money waiting to come back, so more days of either lengthen the cycle. Payables work the other way: supplier credit pays for the inventory while it waits, so more days of payables shorten the cycle.\n\n| Change, made alone | New figure | Cycle |\n|---|---|---:|\n| None | | 80 days |\n| Collect in 35 days | DSO 35 | 75 days |\n| Hold 60 days of inventory | DIO 60 | 70 days |\n| 45-day supplier terms | DPO 45 | 65 days |\n| Pay suppliers on day 10 | DPO 10 | 100 days |\n\nOnly paying suppliers sooner lengthens the cycle, because it lowers the one figure that is subtracted. Sun Bear's cash leaves 20 days earlier, while its inventory and receivables take as long as before to turn back into cash.\n\nA longer cycle has a cost, because Sun Bear must finance its operations for longer, but it can be worth paying. A company that pays early to take a cash discount accepts a longer cycle in exchange for the discount, which pays off when the discount is worth more than financing the extra days. That is why the answer is paying suppliers on day 10 instead of day 30. See [The Cash Conversion Cycle](/bar/business-analysis-prospective/working-capital-management#the-cash-conversion-cycle).",
       "followups": [
         "How is the operating cycle different from the cash cycle?",
         "What does a longer cycle cost in interest?",
         "How do the days figures turn into dollars?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00365.mcq-explain-choices": 2,
-    "MCQ-BAR-00365.mcq-concept": 2,
+    "MCQ-BAR-00365.mcq-explain-choices": 3,
+    "MCQ-BAR-00365.mcq-concept": 3,
     "MCQ-BAR-00365.mcq-remember": 1
   }
 }

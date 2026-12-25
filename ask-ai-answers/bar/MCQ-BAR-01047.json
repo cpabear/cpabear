@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01047.mcq-concept.v2",
+      "id": "MCQ-BAR-01047.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a governmental fund, the face amount of bonds is an other financing source, and issuance costs are expenditures. Government-wide, GASB 65 expenses issuance costs when incurred too, so most need no adjustment.\n\nThe exception is **prepaid bond insurance**. It protects the bonds over their whole life, so it is an asset, expensed over that life. Add it back the year it is paid, and subtract its amortization later.\n\nSo subtract the $2,000,000 of proceeds, add back the $15,000 of insurance, and leave the $40,000 of fees alone.\n\nSee [Premiums, Discounts, and Issuance Costs](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#premiums-discounts-and-issuance-costs).",
+      "text": "This question tests how bond issuance costs are reported in each view, and the one cost that is treated differently.\n\nIn a governmental fund, everything about a bond issue is a flow. The face amount is an other financing source, and issuance costs (underwriting fees, legal fees, bond insurance) are debt service expenditures. Government-wide, GASB 65 requires issuance costs to be expensed when incurred too, so for most of them the two views agree, and they are not a reconciling item.\n\nThe exception is **prepaid bond insurance**. It protects the bonds over their whole life, so government-wide it is an asset, expensed over the life of the bonds. The funds' expenditure for it is added back in the year it is paid, and its amortization is subtracted in later years.\n\n| Item | Governmental funds | Government-wide | Reconciliation |\n|---|---|---|---|\n| Bond proceeds, $2,000,000 | Other financing source | Liability | Subtract |\n| Underwriting and legal fees, $40,000 | Expenditure | Expense | None |\n| Bond insurance, $15,000 | Expenditure | Asset | Add back |\n\nSo the change in net position is $2,600,000 - $2,000,000 + $15,000 = $615,000. The bonds were issued on June 30, the last day of the fiscal year, so no interest or insurance expense arises in the year. Government-wide, the bond issue itself lowered net position by only the $40,000 of fees. See [Premiums, Discounts, and Issuance Costs](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#premiums-discounts-and-issuance-costs).",
       "followups": [
         "What worksheet entry capitalizes the bond insurance?",
         "How much insurance is expensed each year here?",
         "Does the fund ever report these bonds as a liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01047.mcq-steps.v2",
+      "id": "MCQ-BAR-01047.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Subtract the bond proceeds,** which are a liability government-wide: $2,600,000 - $2,000,000 = $600,000.\n2. **Sort the issuance costs.** The $40,000 of fees is expensed on both bases, so leave it. The $15,000 of bond insurance is an asset government-wide.\n3. **Add back the insurance:** $600,000 + $15,000 = **$615,000**.\n\nThe bonds were issued on the last day of the year, so there is no interest or amortization yet.",
+      "text": "1. **Start with the funds.** Net change in fund balances: $2,600,000, which includes the $2,000,000 of proceeds and the $55,000 of issuance costs.\n2. **Subtract the bond proceeds.** Government-wide they are a liability, not an increase in net position: $2,600,000 - $2,000,000 = $600,000.\n3. **Sort the issuance costs.** Underwriting and legal fees of $40,000 are expensed on both bases, so they need no adjustment. Bond insurance of $15,000 is an asset government-wide, so the funds' expenditure for it is added back.\n4. **Add back the insurance.** $600,000 + $15,000 = $615,000.\n5. **Check for interest and amortization.** The bonds were issued on the last day of the fiscal year, so neither arises in the year.\n\nThe answer is $615,000.\n\nOn the exam, split issuance costs into two piles: bond insurance, which is capitalized government-wide, and everything else, which both views charge in the same year.",
       "followups": [
         "What will next year's reconciliation show for this issue?",
         "How would a premium on these bonds change the answer?",
         "Where does the bond insurance appear in the statement of net position?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01047.mcq-explain-choices": 1,
-    "MCQ-BAR-01047.mcq-concept": 2,
-    "MCQ-BAR-01047.mcq-steps": 2
+    "MCQ-BAR-01047.mcq-concept": 3,
+    "MCQ-BAR-01047.mcq-steps": 3
   }
 }

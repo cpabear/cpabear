@@ -3,33 +3,33 @@
   "hash": "03e0921b838e",
   "answers": [
     {
-      "id": "MCQ-FAR-00377.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00377.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Debit guarantee expense and credit guarantee liability for $12,000.\" A free, stand-alone guarantee for an unrelated party is recorded at estimated fair value.\n\n**No entry; disclose only the $500,000 maximum potential payment.** A remote default does not excuse recording the liability.\n\n**Debit a receivable and credit guarantee liability for $12,000.** Polar owes no fee, so there is no receivable.\n\n**Debit guarantee expense and credit guarantee liability for $500,000.** The liability is the fair value of standing ready, not the maximum payment. The $500,000 is disclosed.\n\n**Debit guarantee expense and credit guarantee liability for $12,000.** This is the answer. Grizzly got nothing back, so the debit is an expense.",
+      "text": "The answer is \"Debit guarantee expense and credit guarantee liability for $12,000.\" A guarantee issued on its own to an unrelated party for no consideration is recorded at its estimated fair value, with the debit to expense.\n\n**No entry; disclose only the $500,000 maximum potential payment.** A remote chance of default excuses neither recognition nor disclosure. Grizzly recognizes the fair value of its stand-ready obligation and also discloses the $500,000 maximum.\n\n**Debit a receivable and credit guarantee liability for $12,000.** This treats the $12,000 as a fee Polar owes. Polar pays nothing, so there is no receivable. The cost of a guarantee given away falls on Grizzly.\n\n**Debit guarantee expense and credit guarantee liability for $500,000.** This records the maximum potential payment. The liability is the fair value of the stand-ready obligation, not the amount Grizzly would pay on default. The $500,000 is disclosed, not recorded.\n\n**Debit guarantee expense and credit guarantee liability for $12,000.** This is the answer. With no fee to use, Grizzly estimates the fair value as the $12,000 premium it would charge in a standalone, arm's-length transaction. Nothing came in return, and the guarantee was not part of another transaction, so the debit is to expense:\n\n```journal\nYear 1\nDr. Guarantee expense[x] 12,000\nCr. Guarantee liability[l] 12,000\n```\n\nGrizzly then reduces the liability as it is released from risk and discloses the guarantee, including the $500,000 maximum.",
       "followups": [
         "How is the $12,000 liability reduced over the loan term?",
         "What if the guarantee helped close a sale to Polar?",
         "What else must the guarantee disclosure include?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00377.mcq-concept.v2",
+      "id": "MCQ-FAR-00377.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A guarantor records its obligation to stand ready at fair value at inception, even with no fee and a remote default. Without a fee, it estimates the price it would charge for the guarantee on its own. The credit is to guarantee liability. The debit depends on how the guarantee arose:\n\n| How the guarantee arose | Debit |\n|---|---|\n| Standalone, for a fee | Cash or a receivable for the fee |\n| As part of a sale of assets, a product line, or a business | Part of the sale proceeds, reducing the gain |\n| Standalone, to an unrelated party, for no consideration | Expense |\n\nGrizzly's is the last case, so it expenses the $12,000, not the $500,000, which is only disclosed. See [Guarantees Issued Without a Separate Fee](/far/liabilities/contingencies-and-commitments#guarantees-issued-without-a-separate-fee).",
+      "text": "A guarantor recognizes a liability at inception for the fair value of its obligation to stand ready to perform, even when default is remote and even when it charges nothing. When there is no fee to use as fair value, the guarantor estimates it, for example as the premium it would charge to issue the same guarantee in a standalone, arm's-length transaction with an unrelated party.\n\nThe credit is always to the guarantee liability. The debit follows how the guarantee arose:\n\n| How the guarantee arose | Debit |\n|---|---|\n| Standalone, for a fee | Cash or a receivable for the fee |\n| As part of a sale of assets, a product line, or a business | Part of the sale proceeds, reducing the gain |\n| Standalone, to an unrelated party, for no consideration | Expense |\n\nGrizzly's guarantee is in the last row: issued on its own, to an unrelated supplier, for nothing in return. Grizzly gave up something of value, so the cost is an expense. The amount is the $12,000 estimated fair value, not the $500,000 Grizzly might pay if Polar defaulted; that figure is disclosed as the maximum potential amount of future payments.\n\nSo the entry debits guarantee expense and credits guarantee liability for $12,000. See [Guarantees Issued Without a Separate Fee](/far/liabilities/contingencies-and-commitments#guarantees-issued-without-a-separate-fee).",
       "followups": [
         "Why does a free guarantee create an expense?",
         "When is the guarantee's contingent part recognized?",
         "What if Polar were Grizzly's subsidiary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00377.mcq-explain-choices": 2,
-    "MCQ-FAR-00377.mcq-concept": 2,
+    "MCQ-FAR-00377.mcq-explain-choices": 3,
+    "MCQ-FAR-00377.mcq-concept": 3,
     "MCQ-FAR-00377.mcq-remember": 1
   }
 }

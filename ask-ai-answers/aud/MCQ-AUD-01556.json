@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01556.mcq-concept.v2",
+      "id": "MCQ-AUD-01556.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Making reference divides responsibility, so readers need to know how big the other auditor's part is. The report says another auditor audited part of the group and gives its size, in dollars or percentages.\n\nThe referred-to auditor is named only with its permission and when its report is presented with the group report.\n\nPanda's report states the subsidiary's share of consolidated assets and revenues. See [Two Ways to Work With Another Auditor](/aud/audit-evidence-and-procedures/using-the-work-of-others#two-ways-to-work-with-another-auditor).",
+      "text": "The question tests what an auditor's report says when the group auditor makes reference to a referred-to auditor.\n\nThe idea: making reference is the one way an auditor's report divides responsibility. Because the opinion on part of the group rests on another auditor's report, readers need to know how big that part is.\n\nThe rule: when the group auditor makes reference, the report says that part of the group was audited by another auditor and gives the size of that part, in dollar amounts or percentages. The referred-to auditor is named only with its permission and when its report is presented with the group auditor's report. Making reference is a choice, available only when conditions are met, such as an audit under GAAS or PCAOB standards with a report that is not restricted.\n\nApplied to Panda: the subsidiary's statements reflect $6,000,000 of the $50,000,000 consolidated total assets, or 12%, and $12,000,000 of the $80,000,000 consolidated total revenues, or 15%. The report states those percentages. Net income is not part of the measure here. Contrast a component auditor on the engagement team: the report would not mention it at all, and the group engagement partner would take full responsibility.\n\nSee [Two Ways to Work With Another Auditor](/aud/audit-evidence-and-procedures/using-the-work-of-others#two-ways-to-work-with-another-auditor).",
       "followups": [
         "Does making reference modify the opinion?",
         "Must the group auditor evaluate Birch & Burrow's independence?",
         "How would a component auditor be treated instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01556.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-01556.mcq-explain-choices": 1,
-    "MCQ-AUD-01556.mcq-concept": 2,
+    "MCQ-AUD-01556.mcq-concept": 3,
     "MCQ-AUD-01556.mcq-steps": 1
   }
 }

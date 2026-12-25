@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01546.mcq-concept.v2",
+      "id": "MCQ-BAR-01546.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Consideration is what the acquirer gives up, at fair value. Giving up an asset worth less than its book value is like selling it, so the loss is recorded.\n\n- **Transferred assets** are at acquisition-date fair value; the difference from carrying amount is a gain or loss.\n- **Transaction costs** are never consideration. They are expensed, except costs to issue shares (reduce APIC) and debt (reduce the debt's carrying amount).\n\nSo Polar's earnings take $100,000, while the $15,000 reduces APIC. Consideration is $1,500,000.\n\nSee [Measuring the Consideration Transferred](/bar/technical-accounting-combinations-and-reporting/business-combinations#measuring-the-consideration-transferred).",
+      "text": "The question tests which effects of an acquisition reach the acquirer's earnings, and which belong elsewhere.\n\nThe idea: the consideration transferred is what the acquirer gives up for the business, all at acquisition-date fair value. Giving up an asset worth less than its book value is like selling it, so the acquirer records the loss. The costs of doing the deal are not part of the price at all.\n\nThe rules:\n\n- **Assets transferred** are measured at acquisition-date fair value, and any difference from carrying amount is a gain or loss in earnings.\n- **Transaction costs** are never part of the consideration. They are expensed, with one exception: costs to issue shares reduce additional paid-in capital, and costs to issue debt reduce the carrying amount of the debt.\n\nApplied to Polar: the equipment goes into the consideration at $200,000, so Polar recognizes a $260,000 - $200,000 = $60,000 loss. The $40,000 of legal fees is expensed. The $15,000 to register and issue the shares reduces additional paid-in capital and stays out of earnings. Earnings bear $60,000 + $40,000 = $100,000, and the consideration transferred is $900,000 + $400,000 + $200,000 = $1,500,000.\n\nThe chapter's table of components and the cost exception are in [Measuring the Consideration Transferred](/bar/technical-accounting-combinations-and-reporting/business-combinations#measuring-the-consideration-transferred).",
       "followups": [
         "How is contingent consideration measured in the consideration transferred?",
         "How are shares issued as consideration measured?",
         "What entry records the legal fees?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01546.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01546.mcq-explain-choices": 1,
-    "MCQ-BAR-01546.mcq-concept": 2,
+    "MCQ-BAR-01546.mcq-concept": 3,
     "MCQ-BAR-01546.mcq-steps": 1
   }
 }

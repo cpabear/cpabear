@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01141.mcq-concept.v2",
+      "id": "MCQ-BAR-01141.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The net pension liability is the total pension liability minus the plan's fiduciary net position. Each balance moves for its own reasons.\n\n| Total pension liability | Plan fiduciary net position |\n|---|---|\n| Increased by service cost and interest | Increased by employer and employee contributions |\n| Increased or decreased by benefit changes, experience differences, and assumption changes | Increased by actual investment earnings |\n| Decreased by benefit payments | Decreased by benefit payments and administrative expense |\n\nBenefit payments reduce both sides equally, so they never change the net figure. Every other item changes it in full at once, even items that reach pension expense over several years. Projected earnings are used only for expense.\n\nSee [Changes in the Net Pension Liability](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#changes-in-the-net-pension-liability).",
+      "text": "This question tests how the net pension liability changes during a year. It is the difference between two balances, and each balance moves for its own reasons.\n\n| Total pension liability | Plan fiduciary net position |\n|---|---|\n| Increased by service cost and interest | Increased by employer and employee contributions |\n| Increased or decreased by benefit changes, experience differences, and assumption changes | Increased by actual investment earnings |\n| Decreased by benefit payments | Decreased by benefit payments and administrative expense |\n\nTwo points do the work. Benefit payments reduce both sides equally, so they never change the net pension liability. And every other item changes the net pension liability by its full amount at once, even the items that reach pension expense only over several years. The unrecognized part of those items is what sits in deferred outflows and deferred inflows.\n\n| Item | Total pension liability | Fiduciary net position |\n|---|--:|--:|\n| January 1 | $80,000,000 | $65,000,000 |\n| Service cost | 2,500,000 | |\n| Interest | 5,600,000 | |\n| Experience gain | (1,000,000) | |\n| Employer contributions | | 3,000,000 |\n| Employee contributions | | 1,000,000 |\n| Actual investment earnings | | 5,500,000 |\n| Benefit payments | (4,000,000) | (4,000,000) |\n| Administrative expense | | (200,000) |\n| **December 31** | **$83,100,000** | **$70,300,000** |\n\nThe net pension liability falls from $15,000,000 to $12,800,000. Projected earnings of $6,000,000 are used only in pension expense. See [Changes in the Net Pension Liability](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#changes-in-the-net-pension-liability).",
       "followups": [
         "How does the $500,000 earnings shortfall reach pension expense?",
         "What deferred outflows does Polar report at year-end?",
         "Would an assumption change affect the liability right away?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01141.mcq-steps.v2",
+      "id": "MCQ-BAR-01141.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Roll forward the total pension liability.** $80,000,000 + $2,500,000 + $5,600,000 - $1,000,000 - $4,000,000 = $83,100,000.\n2. **Roll forward the plan's assets.** $65,000,000 + $3,000,000 + $1,000,000 + $5,500,000 - $4,000,000 - $200,000 = $70,300,000.\n3. **Subtract.** $83,100,000 - $70,300,000 = $12,800,000.\n\nThe answer is $12,800,000. Use actual earnings, not the projected $6,000,000.",
+      "text": "1. **Roll forward the total pension liability.** $80,000,000 + $2,500,000 service cost + $5,600,000 interest - $1,000,000 experience gain - $4,000,000 benefits = $83,100,000.\n2. **Roll forward the fiduciary net position.** $65,000,000 + $3,000,000 employer contributions + $1,000,000 employee contributions + $5,500,000 actual earnings - $4,000,000 benefits - $200,000 administrative expense = $70,300,000.\n3. **Subtract.** $83,100,000 - $70,300,000 = $12,800,000.\n4. **Set aside the projected earnings.** The $6,000,000 is used for pension expense, not for the plan's assets.\n5. **Check against January 1.** The net pension liability started at $80,000,000 - $65,000,000 = $15,000,000, so it fell by $2,200,000 during the year.\n\nThe answer is $12,800,000.\n\nOn the exam, build the two balances in separate columns. Benefit payments go in both, and actual earnings, not projected, go in the fiduciary net position.",
       "followups": [
         "What was the net pension liability at January 1?",
         "How would a change of benefit terms affect these balances?",
         "Where are employer contributions reported in the general fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01141.mcq-explain-choices": 1,
-    "MCQ-BAR-01141.mcq-concept": 2,
-    "MCQ-BAR-01141.mcq-steps": 2
+    "MCQ-BAR-01141.mcq-concept": 3,
+    "MCQ-BAR-01141.mcq-steps": 3
   }
 }

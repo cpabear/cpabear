@@ -3,33 +3,33 @@
   "hash": "a0e5200d5f43",
   "answers": [
     {
-      "id": "MCQ-ISC-00154.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00154.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the database refuses it, because the pair 5006 and 202 already exists. A composite key must be unique as a whole.\n\n**The database accepts it, because ProductID alone need not be unique.** That is true, but the key is the pair. A second line with InvoiceID 5006 and ProductID 202 repeats the pair.\n\n**The database accepts it, because its UnitPrice differs from the first line's.** UnitPrice is not part of the key, so $120 instead of $150 does not make it a different record.\n\n**The database refuses it, because the pair 5006 and 202 already exists.** This is the answer. Invoice 5006 already has a line for product 202, so the new line would break entity integrity.\n\n**The database refuses it, because product 202 is already on other invoices.** Right outcome, wrong reason. The key allows a product on many invoices, but only once on each.",
+      "text": "The answer is that the database refuses it, because the pair 5006 and 202 already exists. A composite key must be unique as a whole, and the new line would repeat the whole key.\n\n**The database accepts it, because ProductID alone need not be unique.** The premise is true: ProductID on its own may repeat in InvoiceLines, and product 202 already appears on invoices 5002, 5003, and 5006. But the key is the pair, and a second line with InvoiceID 5006 and ProductID 202 repeats the pair.\n\n**The database accepts it, because its UnitPrice differs from the first line's.** UnitPrice is not part of the key. As far as the key is concerned, a line is identified by its invoice and product alone, so a different price, $120 instead of $150, does not make it a different record.\n\n**The database refuses it, because the pair 5006 and 202 already exists.** This is the answer. Invoice 5006 already has a line for 20 sleeping bags, product 202, at $150. The new line has the same key, (5006, 202), so it would break entity integrity, and the database rejects it.\n\n**The database refuses it, because product 202 is already on other invoices.** The outcome is right but the reason is wrong. A product on many invoices is exactly what the key allows: it permits each product once per invoice, not once in the table.\n\nThe key builds a business rule into the table, one line per product per invoice, and here that rule blocks a legitimate sale of one product at two prices. If Bear needs to record such sales, it must change the key: number the lines and key the table on (InvoiceID, LineNumber).",
       "followups": [
         "How would a LineNumber key change what is allowed?",
         "Which data integrity rule does this key enforce?",
         "What message does the database give for a duplicate key?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00154.mcq-concept.v2",
+      "id": "MCQ-ISC-00154.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A composite key is a primary key of two or more fields that identify a record only together. No single field needs to be unique. The database refuses any row whose combination of key values already exists, whatever its other fields hold.\n\nSo (InvoiceID, ProductID) allows many products on an invoice and a product on many invoices, but each product only once per invoice. Choosing a key is choosing a business rule. To sell one product at two prices on one invoice, Bear would key the table on (InvoiceID, LineNumber). See [Composite Keys](/isc/data-management/relational-databases#composite-keys).",
+      "text": "This question tests how a composite key works, and the business rule it builds into a table.\n\nA composite key is a primary key made of two or more fields that identify a record only together. No single field has to be unique; the combination does. In InvoiceLines, invoice 5001 has two lines and product 201 appears on three invoices, but the pair (InvoiceID, ProductID) never repeats, so it is the key.\n\nThe rule: the database checks the whole key. A new row is refused if its combination of key values already exists, whatever its other fields hold. The key (InvoiceID, ProductID) therefore allows:\n\n- many products on one invoice,\n- one product on many invoices,\n- but each product only once on each invoice.\n\nApplied here, invoice 5006 already has a line with the pair (5006, 202). The salesperson's new line, 10 sleeping bags at $120, has the same pair. Its quantity and price differ, but neither is part of the key, so the database sees a duplicate key and refuses the line under entity integrity.\n\nSo the database refuses it, because the pair 5006 and 202 already exists. The result shows that choosing a key is also choosing a business rule. To allow one product at two prices on one invoice, Bear would number the lines and key the table on (InvoiceID, LineNumber). See [Composite Keys](/isc/data-management/relational-databases#composite-keys).",
       "followups": [
         "Would InvoiceID still be a foreign key with LineNumber?",
         "How does a junction table use a composite key?",
         "Can a composite key include more fields than it needs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00154.mcq-explain-choices": 2,
-    "MCQ-ISC-00154.mcq-concept": 2,
+    "MCQ-ISC-00154.mcq-explain-choices": 3,
+    "MCQ-ISC-00154.mcq-concept": 3,
     "MCQ-ISC-00154.mcq-remember": 1
   }
 }

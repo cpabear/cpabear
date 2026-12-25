@@ -3,45 +3,45 @@
   "hash": "668e2025f0ca",
   "answers": [
     {
-      "id": "MCQ-TCP-00531.mcq-explain-choices.v4",
+      "id": "MCQ-TCP-00531.mcq-explain-choices.v5",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $130,000. Grizzly recognizes gain and loss as if it sold each asset, except the loss on Pat's land. That leaves the building's gain less the equipment's loss.\n\n**$0.** This treats the liquidation as tax-free to the corporation, as a partnership's would be. Under §336, a C corporation recognizes gain and loss.\n\n**$80,000.** This allows both losses, taking $50,000 on the land and $20,000 on the equipment from the $150,000 building gain. The land loss is disallowed. Pat owns more than 50%, and the distribution is not pro rata. The land also came in through §351 within 5 years.\n\n**$130,000.** This is the answer. The building's gain is $400,000 - $250,000 = $150,000. The land's $50,000 loss is disallowed. The equipment's $200,000 - $180,000 = $20,000 loss is allowed, because Jordan owns only 30%. Cash creates no gain or loss.\n\n**$150,000.** This disallows both losses. The related-shareholder limits do not reach Jordan's equipment.",
+      "text": "The answer is $130,000. Grizzly recognizes gain and loss on each asset as if it sold it at FMV, except the loss on the land distributed to Pat: $150,000 - $20,000 = $130,000.\n\n**$0.** This treats the liquidation as tax-free to the corporation, as a partnership's would be. A C corporation's liquidation triggers two levels of tax: under §336, Grizzly recognizes gain and loss as if it sold each asset, and the shareholders then recognize their own gain or loss under §331.\n\n**$80,000.** This allows both losses: $150,000 - $50,000 - $20,000 = $80,000. The $50,000 loss on the land is disallowed. Pat owns 70%, more than 50%, the land goes to Pat alone, so its distribution is not pro rata, and Grizzly acquired it in a §351 exchange within the previous 5 years. Either fact is enough.\n\n**$130,000.** This is the answer. The building produces a $400,000 - $250,000 = $150,000 gain. The land's $160,000 - $210,000 = $50,000 loss is disallowed. The equipment's $180,000 - $200,000 = $20,000 loss is allowed, because Jordan owns only 30% and is not related to Pat. The cash produces no gain or loss. Net: $150,000 - $20,000 = $130,000.\n\n**$150,000.** This disallows both losses, as if no loss could ever be recognized, which is the rule in a §351 formation, not a liquidation. In a liquidation, a loss is allowed unless a limit applies. The equipment goes to Jordan, and the related-shareholder limits reach only a shareholder who owns more than 50%, so it does not matter that Jordan alone receives it.\n\nThe note that the land was worth more than its basis when Pat contributed it is there to distract. It means there was no built-in loss at contribution, but the related-shareholder rule still disallows the whole loss on the land, including the decline after Grizzly acquired it.",
       "followups": [
         "How does Pat figure gain on the Grizzly stock?",
         "What if Pat had received the equipment too?",
         "Would the land's loss be allowed if contributed six years ago?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00531.mcq-concept.v4",
+      "id": "MCQ-TCP-00531.mcq-concept.v5",
       "preset": "mcq-concept",
-      "text": "A liquidating C corporation is treated as selling everything at FMV, so it recognizes gains and losses (§336). The shareholders then pay a second tax (§331).\n\nA loss is **disallowed** on property distributed to a shareholder who owns **more than 50%** if either:\n\n- the distribution is **not pro rata** (shareholders do not get proportionate shares of the property), or\n- the property came in through a **§351 transfer or capital contribution within the previous 5 years**.\n\nPat's land fails both tests. Jordan owns only 30%, so the equipment's loss stands even though Jordan alone receives it. See [C Corporation](/tcp/entity-tax-planning/formation-and-liquidation#c-corporation).",
+      "text": "This question tests how a C corporation is taxed on a complete liquidation and when it loses a loss deduction.\n\nIn plain English, liquidating a C corporation is treated as a sale of everything at FMV. The corporation recognizes gain and loss on each asset (§336), and the shareholders then pay a second tax on what they receive for their stock (§331). The loss side has a guard: a corporation cannot pass losses to its controlling shareholder on favorable terms.\n\nThe rule: no loss is allowed on property distributed to a shareholder who owns **more than 50%** if the distribution is **not pro rata** (the shareholders do not each receive their proportionate share of the property) or the property was acquired in a **§351 transfer or capital contribution within the previous 5 years**. Losses on property distributed to other shareholders are allowed.\n\n| Asset | To | Gain or (loss) | Recognized |\n|---|---|---:|---:|\n| Building | Pat (70%) | $150,000 | $150,000 |\n| Land | Pat (70%) | (50,000) | 0 |\n| Equipment | Jordan (30%) | (20,000) | (20,000) |\n| Cash | Jordan | 0 | 0 |\n| Net | | | $130,000 |\n\nThe land fails both tests: it goes to Pat alone, and it came in through a §351 exchange three years ago. The equipment's loss is allowed even though Jordan alone receives it, because those two limits apply only to a related shareholder, and Jordan's 30% does not make him one. Grizzly's net recognized gain is $130,000. See [C Corporation](/tcp/entity-tax-planning/formation-and-liquidation#c-corporation).",
       "followups": [
         "How would an S corporation's liquidation differ here?",
         "What basis does Pat take in the building?",
         "How does §332 change a liquidation for an 80% parent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00531.mcq-steps.v4",
+      "id": "MCQ-TCP-00531.mcq-steps.v5",
       "preset": "mcq-steps",
-      "text": "1. **Find each asset's result.** Building: $400,000 - $250,000 = $150,000 gain. Land: $210,000 - $160,000 = $50,000 loss. Equipment: $200,000 - $180,000 = $20,000 loss.\n2. **Find the related shareholder.** Pat owns more than 50%; Jordan does not.\n3. **Test Pat's land.** It is not pro rata, and it came in through §351 three years ago. The $50,000 loss is disallowed.\n4. **Keep Jordan's loss.** The equipment's $20,000 loss is allowed.\n5. **Net the results.** $150,000 - $20,000 = **$130,000**.",
+      "text": "1. **Apply §336.** Grizzly recognizes gain or loss on each asset as if it sold it at FMV.\n2. **Compute each asset's result.** Building: $400,000 - $250,000 = $150,000 gain. Land: $160,000 - $210,000 = $50,000 loss. Equipment: $180,000 - $200,000 = $20,000 loss. Cash: none.\n3. **Find the related shareholder.** Pat owns 70%, more than 50%. Jordan owns 30% and is not related to Pat.\n4. **Test the losses on Pat's property.** The land goes to Pat alone, so it is not pro rata, and it came in through a §351 exchange three years ago, within 5 years. Its $50,000 loss is disallowed.\n5. **Keep the other losses.** The equipment goes to Jordan, so its $20,000 loss is allowed, even though Grizzly distributes it to him alone.\n6. **Net the results.** $150,000 - $20,000 = $130,000.\n\nAnswer: $130,000.\n\nOn the exam, the pro rata test and the 5-year test matter only for losses on property going to a shareholder who owns more than 50%. Check who receives each loss asset first.",
       "followups": [
         "What if Pat and Jordan shared the land in proportion?",
         "What if the land had gone to Jordan instead?",
         "What tax would Grizzly owe at 21%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00531.mcq-explain-choices": 4,
-    "MCQ-TCP-00531.mcq-concept": 4,
-    "MCQ-TCP-00531.mcq-steps": 4
+    "MCQ-TCP-00531.mcq-explain-choices": 5,
+    "MCQ-TCP-00531.mcq-concept": 5,
+    "MCQ-TCP-00531.mcq-steps": 5
   }
 }

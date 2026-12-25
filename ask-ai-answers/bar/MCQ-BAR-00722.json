@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00722.mcq-concept.v2",
+      "id": "MCQ-BAR-00722.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Hedge accounting stops prospectively if the derivative expires or is sold, the hedge stops being highly effective, or the entity removes the designation. The amount already in AOCI **stays** there until the forecasted transaction affects earnings.\n\nThe exception: if it becomes **probable that the transaction will not occur** by the end of the originally specified period or within two months after, the amount goes to earnings **immediately**.\n\nOnly the canceled sale meets that test. See [Discontinuing Hedge Accounting](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#discontinuing-hedge-accounting).",
+      "text": "This question tests what happens to amounts in AOCI when a cash flow hedge ends or its hedged transaction changes.\n\nHedge accounting stops prospectively when the derivative expires or is sold or terminated, when the hedge is no longer highly effective, or when the entity removes the designation. For a cash flow hedge, stopping does not undo the past. The gain or loss already in AOCI was deferred to match a transaction that is still coming, so it **stays in AOCI** and is reclassified when that transaction affects earnings.\n\nThe exception: if it becomes **probable that the forecasted transaction will not occur** by the end of the originally specified period or within two months after, there is nothing left to match, so the AOCI amount is reclassified into earnings **immediately**.\n\n| Hedge | What happened | Probable not to occur? | Year 2 reclassification |\n|---|---|---|--:|\n| Natural gas | Delayed one month past the documented period | No: still expected within the two months after | $0 |\n| Copper | Designation removed | No: still probable | 0 |\n| Equipment sale | Order canceled | Yes | 30,000 |\n| Total | | | $30,000 |\n\nTwo of the hedges set traps: a delay sounds like a failure, and a removed designation sounds like the end of the story. Neither releases AOCI while the transaction is still expected. See [Discontinuing Hedge Accounting](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#discontinuing-hedge-accounting).",
       "followups": [
         "How does discontinuing a fair value hedge differ?",
         "What happens to the derivative after the designation is removed?",
         "Why does a delay alone not release AOCI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00722.mcq-steps.v2",
+      "id": "MCQ-BAR-00722.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Ask of each hedge:** is it probable the transaction will not occur, even within two months after the specified period?\n2. **Gas and copper.** No, so both stay in AOCI.\n3. **Equipment sale.** Yes, so reclassify **$30,000** into earnings.",
+      "text": "1. **Ask one question of each hedge.** Is it probable that the forecasted transaction will not occur, by the end of the documented period or within two months after?\n2. **Natural gas.** Delayed one month past the documented period, but still expected within the two months after. Not probable not to occur, so the $12,000 stays in AOCI.\n3. **Copper.** Panda removed the designation, but the purchase is still probable. The $18,000 stays in AOCI.\n4. **Equipment sale.** The order was canceled, and the sale is probable not to occur. The $30,000 is reclassified into earnings now.\n5. **Add the reclassifications.** $0 + $0 + $30,000 = $30,000.\n\nThe answer is $30,000.\n\nOn the exam, ignore why hedge accounting stopped. The only fact that releases AOCI early is that the hedged transaction is probable not to occur.",
       "followups": [
         "What if the canceled sale were only less likely?",
         "How is the copper gain reclassified once the copper is bought?",
         "What entry reclassifies the $30,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00722.mcq-explain-choices": 1,
-    "MCQ-BAR-00722.mcq-concept": 2,
-    "MCQ-BAR-00722.mcq-steps": 2
+    "MCQ-BAR-00722.mcq-concept": 3,
+    "MCQ-BAR-00722.mcq-steps": 3
   }
 }

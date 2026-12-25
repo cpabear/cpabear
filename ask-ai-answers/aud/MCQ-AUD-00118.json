@@ -3,33 +3,33 @@
   "hash": "60553cdb1ce1",
   "answers": [
     {
-      "id": "MCQ-AUD-00118.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00118.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that her file must still let an experienced outside auditor understand her judgments. The standard applies to every audit, whatever its size or team.\n\n**Her reasoning is sound, because documentation exists mainly to support team review.** The file mainly supports the report and must withstand outside review. The standard also requires that significant judgments be understandable from it.\n\n**Her file must still let an experienced outside auditor understand her judgments.** This is the answer. Outsiders cannot ask her what she remembers.\n\n**Her file must include a record of an engagement team discussion.** With no team, there is no discussion to record.\n\n**Her file must be as extensive as one for a larger, more complex audit.** The standard is the same, but a smaller, simpler audit generally needs less documentation to meet it.",
+      "text": "The answer is that her file must still let an experienced outside auditor understand her judgments. The experienced auditor standard applies to every audit, whatever its size and however many people work on it.\n\n**Her reasoning is sound, because documentation exists mainly to support team review.** Supporting review is one purpose of documentation, but not the main one. The file is the main support for the auditor's report, and it must stand up to outside review, such as peer review and regulators, whether or not there was a team. Recording only final conclusions would also leave out something the standard names directly: the significant professional judgments made in reaching them.\n\n**Her file must still let an experienced outside auditor understand her judgments.** This is the answer. Even when the engagement partner does all the work herself, the documentation must enable an experienced auditor with no previous connection to the engagement to understand the procedures, the evidence, and the significant findings, conclusions, and judgments. Outsiders who examine the file cannot ask her what she remembers.\n\n**Her file must include a record of an engagement team discussion.** With no other team members, there is no team discussion to record. Matters documented only to inform or instruct a team, or to show review by others, do not arise in a one-person audit.\n\n**Her file must be as extensive as one for a larger, more complex audit.** The standard is the same, but less is needed to meet it. Documentation for a smaller, less complex entity is generally less extensive, and she may combine several aspects, such as her understanding of the entity, risk assessment, and planned responses, in one document with cross-references.\n\nSo her reasoning gets the size of the file right in spirit but the content wrong: the judgments must be there.",
       "followups": [
         "Who reviews a sole practitioner's audit file?",
         "Can planning, materiality, and risks share one memo?",
         "What exactly drops out of a one-person audit file?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00118.mcq-concept.v2",
+      "id": "MCQ-AUD-00118.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The yardstick stays the same for a small audit, but a smaller job needs less paper to meet it.\n\nThe file must let an experienced auditor with no connection to the engagement understand the procedures, results, evidence, and significant judgments. For a smaller, less complex entity, documentation is generally less extensive, and several matters may go in one document with cross-references.\n\nA sole practitioner can drop team discussions, staff instructions, and team review evidence. She cannot drop items tested, results, or significant judgments, because outsiders may examine the file.\n\nSee [Documentation in a Smaller Audit](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#documentation-in-a-smaller-audit).",
+      "text": "This question tests how the experienced auditor standard applies to a small audit run by one person. The idea in plain English: the yardstick stays the same, but a smaller job needs less paper to measure up to it.\n\nThe rule has two parts:\n\n- **The standard does not change.** Documentation must enable an experienced auditor with no previous connection to the engagement to understand the procedures, the results and evidence, and the significant findings, conclusions, and professional judgments.\n- **The amount of documentation does.** For a smaller, less complex entity it is generally less extensive, and the auditor may record several aspects of the audit in a single document, with cross-references to the supporting workpapers.\n\nWhen the engagement partner performs all the work alone, some documentation has no purpose:\n\n| Drops out | Stays |\n|---|---|\n| Record of an engagement team discussion | Identification of the items tested |\n| Instructions to staff | Results and conclusions |\n| Evidence of review by other team members | Significant professional judgments |\n\nThe reason the right column stays is that the file may be examined by outsiders, such as peer reviewers and regulators, who cannot ask the partner what she did.\n\nApplied to Grizzly, the sole practitioner is right that her file can be leaner, but wrong that it can omit her significant judgments. So her file must still let an experienced outside auditor understand them. See [Documentation in a Smaller Audit](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#documentation-in-a-smaller-audit).",
       "followups": [
         "Why does a smaller audit need less documentation?",
         "What counts as a significant finding or issue?",
         "Does a sole practitioner still sign off as reviewer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00118.mcq-explain-choices": 2,
-    "MCQ-AUD-00118.mcq-concept": 2,
+    "MCQ-AUD-00118.mcq-explain-choices": 3,
+    "MCQ-AUD-00118.mcq-concept": 3,
     "MCQ-AUD-00118.mcq-remember": 1
   }
 }

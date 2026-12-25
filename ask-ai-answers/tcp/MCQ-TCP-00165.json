@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00165.mcq-concept.v2",
+      "id": "MCQ-TCP-00165.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A gift is valued as **what was actually transferred**, not as the donor's share of the whole business.\n\nA small block cannot control salaries, distributions, or a sale, and it is hard to sell. So an appraiser applies a **discount for lack of control** and a **discount for lack of marketability**. Each gift is valued separately, even if the family together keeps control.\n\nA qualified appraisal must support the discount, and the IRS often challenges large ones.\n\nSee [Gifts of Minority Interests in a Family Business](/tcp/gift-taxation/#gifts-of-minority-interests-in-a-family-business).",
+      "text": "This question tests how a gift of a minority interest in a family business is valued.\n\nA gift is valued at what a willing buyer would pay a willing seller for the interest actually given, not at the donor's share of the whole business. A minority holder cannot set salaries or distributions or force a sale, and there is no ready market for the interest, so an appraiser applies a **discount for lack of control** and a **discount for lack of marketability**. Each gift is valued on its own: a minority block given to each child is valued as a minority block, even though the family as a whole keeps control (Rev. Rul. 93-12).\n\n| Step | Amount |\n|---|---:|\n| Pro rata value of 150 shares (15% × $6,000,000) | $900,000 |\n| Less 20% combined discount | (180,000) |\n| Value of each gift | $720,000 |\n| Less annual exclusion | (19,000) |\n| Taxable gift per child | $701,000 |\n| Three children | $2,103,000 |\n\nThat is why such gifts are an efficient way to shrink an estate: more of the business passes for each dollar of exclusion used, and the shares' future growth leaves the estate with them. The discount must be supported by a qualified appraisal, and the IRS often challenges large ones. See [Gifts of Minority Interests in a Family Business](/tcp/gift-taxation/#gifts-of-minority-interests-in-a-family-business).",
       "followups": [
         "What is the difference between the two discounts?",
         "Does the same discount apply to an LLC interest?",
         "How do these gifts shrink Jordan's future estate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00165.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00165.mcq-explain-choices": 1,
-    "MCQ-TCP-00165.mcq-concept": 2,
+    "MCQ-TCP-00165.mcq-concept": 3,
     "MCQ-TCP-00165.mcq-steps": 1
   }
 }

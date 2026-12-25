@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00664.mcq-concept.v2",
+      "id": "MCQ-REG-00664.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "For warranties, the books and the return differ only in timing. The books expense warranty costs when products are sold. The return deducts them when claims are paid.\n\nIf you have the liability instead of the expense, work backward: expense = ending balance - beginning balance + claims paid. Grizzly's expense is $45,000 - $30,000 + $25,000 = $40,000.\n\nThe return deducts only the $25,000 paid, so Grizzly adds back $15,000, the growth in the liability. It will be deductible when paid, so the difference is temporary and creates a deferred tax asset. See [Reviewing a Trial Balance for Book-Tax Differences](/reg/taxation-of-entities/book-tax-differences#reviewing-a-trial-balance-for-book-tax-differences).",
+      "text": "This question tests how to find a book-tax difference from an adjusted trial balance, where the book expense is not always given directly.\n\nThe idea: for warranties, the books and the return differ only in timing. The books accrue warranty costs when products are sold; the return deducts them when the costs are paid. So the difference each year is the book expense minus the claims paid, and it reverses when the remaining claims are paid.\n\nWhen the trial balance shows the liability rather than the expense, rebuild the expense from the liability's activity:\n\n| Warranty liability | Amount |\n|---|---:|\n| Balance, January 1 | $30,000 |\n| Add: Expense accrued (the unknown) | 40,000 |\n| Less: Claims paid | (25,000) |\n| Balance, December 31 | $45,000 |\n\nThe expense is $45,000 - $30,000 + $25,000 = $40,000. The return deducts the $25,000 paid, so Grizzly adds back $15,000 on Schedule M-1, exactly the growth in the liability. Because the claims will be deductible once paid, the difference is temporary, and it gives rise to a deferred tax asset. The chapter's Salmon Entertainment example works the same way with the allowance for doubtful accounts. See [Reviewing a Trial Balance for Book-Tax Differences](/reg/taxation-of-entities/book-tax-differences#reviewing-a-trial-balance-for-book-tax-differences).",
       "followups": [
         "How is bad debt expense rebuilt from the allowance?",
         "What if Grizzly had paid $50,000 of claims?",
         "Which trial balance accounts point to permanent differences?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00664.mcq-explain-choices": 1,
-    "MCQ-REG-00664.mcq-concept": 2,
+    "MCQ-REG-00664.mcq-concept": 3,
     "MCQ-REG-00664.mcq-remember": 1
   }
 }

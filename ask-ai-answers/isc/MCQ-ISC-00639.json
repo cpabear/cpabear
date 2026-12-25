@@ -3,33 +3,33 @@
   "hash": "2dc65a340c37",
   "answers": [
     {
-      "id": "MCQ-ISC-00639.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00639.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to test each control for the months it was in operation. A Type 2 opinion covers the whole period, and two different controls approved changes during Year 2.\n\n**Test only the pipeline, since it was the control in place at the end of the period.** A year-end control cannot speak for earlier months, so January through June would have no evidence.\n\n**Test each control for the months it was in operation.** This is the answer. Test the board's approvals for January to June and the pipeline for July to December.\n\n**Test only the board's approvals, since manual controls carry more risk.** Risk affects how much to test, not whether a described control can go untested.\n\n**Test the pipeline once and extend the conclusion back to January 1.** The pipeline did not exist before July 1, so a test of it says nothing about the board.",
+      "text": "The answer is to test each control for the months it was in operation. A Type 2 opinion covers operating effectiveness throughout the period, and two different controls did the approval job during Year 2: the change advisory board from January through June, and the automated pipeline from July through December.\n\n**Test only the pipeline, since it was the control in place at the end of the period.** This would leave January through June without evidence. A Type 2 report is not a snapshot at year-end; its opinion speaks to the whole year.\n\n**Test each control for the months it was in operation.** This is the answer. When a control is replaced during the period, the service auditor tests the superseded control for the time it was in place, as well as the new one, because both matter to meeting the criterion for the period. Here that means the board's weekly approvals from January to June and the pipeline from July to December.\n\n**Test only the board's approvals, since manual controls carry more risk.** Whatever the relative risk of a manual control, risk decides how much testing a control needs, not whether a control in the description can go untested. Without testing the pipeline, the service auditor would have no evidence about the second half of the year.\n\n**Test the pipeline once and extend the conclusion back to January 1.** A single test of an automated control can support its operation for the time it existed, provided the general IT controls over changes to it operated effectively. The pipeline did not exist before July 1, so a test of it says nothing about how the board approved changes from January to June.\n\nPolar's description presents both controls, as it should: it has to show how approval worked before and after the change, and when the change was made.",
       "followups": [
         "Why can the pipeline be tested with a single instance?",
         "Does replacing the board count as a significant change for risk?",
         "Which criteria cover change management?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00639.mcq-concept.v2",
+      "id": "MCQ-ISC-00639.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A Type 2 opinion covers the whole period, so the evidence must too. When a control is replaced during the period, the service auditor also tests the superseded control, where it matters to the objectives.\n\n| Months | Control in operation | What the service auditor tests |\n|---|---|---|\n| January to June | The change advisory board approves each change at a weekly meeting | A sample of the board's weekly approvals |\n| July to December | The pipeline blocks any change without a second engineer's approval | The pipeline, with the general IT controls over changes to it |\n\nAn automated control can often be tested with a single instance, but only for the time it existed, and only if the general IT controls over changes to it worked. See [Testing Operating Effectiveness](/isc/soc-engagements/planning-and-performing-soc-engagements#testing-operating-effectiveness).",
+      "text": "This question tests what \"throughout the period\" demands when a control changes partway through the period.\n\nThe idea: a Type 2 opinion covers the whole period, so the evidence has to cover the whole period too. If one control did a job for six months and another did it for the next six, each one is the evidence for its own months. Testing only one leaves half the year blank.\n\nThe rule: in a Type 2 engagement, the service auditor has to show that each control in the description operated as designed throughout the period. Testing covers the whole period, and if a control was replaced during the period, the service auditor also tests the old, superseded control where it matters to the objectives. An automated control can often be tested with a single instance, but that supports it only for the time it existed, and only if the general IT controls over changes to it operated effectively.\n\nApplied to Polar:\n\n| Months | Control in operation | What the service auditor tests |\n|---|---|---|\n| January to June | The change advisory board approves each change at a weekly meeting | A sample of the board's weekly approvals |\n| July to December | The pipeline blocks any change without a second engineer's approval | The pipeline, with the general IT controls over changes to it |\n\nBoth controls did the same job, approving production changes, so both matter to meeting the change management criterion (CC8) for Year 2. Testing each for the months it operated is the appropriate approach. See [Testing Operating Effectiveness](/isc/soc-engagements/planning-and-performing-soc-engagements#testing-operating-effectiveness).",
       "followups": [
         "What makes a single-instance test of an automated control valid?",
         "Would a Type 1 report need the board's approvals tested?",
         "How are deviations in a superseded control reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00639.mcq-explain-choices": 2,
-    "MCQ-ISC-00639.mcq-concept": 2,
+    "MCQ-ISC-00639.mcq-explain-choices": 3,
+    "MCQ-ISC-00639.mcq-concept": 3,
     "MCQ-ISC-00639.mcq-remember": 1
   }
 }

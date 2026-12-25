@@ -3,32 +3,32 @@
   "hash": "a9efac0fd5bc",
   "answers": [
     {
-      "id": "MCQ-BAR-01642.mcq-explain-choices.v3",
+      "id": "MCQ-BAR-01642.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is not required, because the exemption covers this plan too. ASC 230 exempts defined benefit pension plans under ASC 960 from a cash flow statement. It also exempts other benefit plans, including defined contribution plans, that present similar information.\n\n**Required, because the exemption names only defined benefit plans.** This reads the exemption too narrowly. Polar's plan reports investments at fair value and presents the two net asset statements, so it qualifies.\n\n**Required, because the plan has no benefit obligation to report.** Having no benefit obligation creates no requirement. It only means there is less to report.\n\n**Not permitted, because the net asset statements replace it.** A plan may always add a cash flow statement.\n\n**Not required, because the exemption covers this plan too.** This is the answer. Adding the statement is only encouraged when it helps show the plan's ability to pay, as with illiquid assets or borrowing. Polar holds daily-priced mutual funds and has not borrowed.",
+      "text": "The answer is not required, because the exemption covers this plan too. ASC 230 exempts a defined benefit pension plan that reports under ASC 960 from presenting a statement of cash flows, and it extends the same exemption to other employee benefit plans, including defined contribution plans, that present similar information.\n\n**Required, because the exemption names only defined benefit plans.** This reads the exemption too narrowly. Defined benefit plans are named first, but other employee benefit plans that present information similar to an ASC 960 plan's, with investments at fair value, are exempt as well. The Polar plan reports its investments at fair value and presents the two net asset statements, so it qualifies.\n\n**Required, because the plan has no benefit obligation to report.** Having no benefit obligation does not create a requirement. A defined contribution plan simply has less to report: each participant's benefit is whatever is in the account, so the two net asset statements already answer the participant's question.\n\n**Not permitted, because the net asset statements replace it.** A plan may always add a statement of cash flows. The standard even encourages one when it would give relevant information about the plan's ability to pay benefits.\n\n**Not required, because the exemption covers this plan too.** This is the answer. The exemption applies, and nothing about the plan calls for adding a statement voluntarily. The standard's examples of when one is encouraged are a plan that holds assets that are not highly liquid, such as real estate, and a plan that borrows to finance its investments. Polar's plan holds daily-priced mutual funds and has no borrowings, so its complete set is the two net asset statements and the notes.",
       "followups": [
         "When is a plan encouraged to present a cash flow statement?",
         "Why do the net asset statements matter more here?",
         "What statements must a defined benefit plan present?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01642.mcq-concept.v3",
+      "id": "MCQ-BAR-01642.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A plan's readers mainly want to know whether its resources cover the benefits. The statement of net assets available for benefits and the statement of changes in net assets answer that.\n\nSo ASC 230 does not require a cash flow statement from a defined benefit pension plan under ASC 960. The same goes for other employee benefit plans, including defined contribution plans, that present similar information. A plan may add one. It is encouraged to when the statement would give relevant information about its ability to pay benefits, as with illiquid assets or borrowing.\n\nPolar's 401(k) plan qualifies for the exemption. See [The Statement of Cash Flows](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#the-statement-of-cash-flows).",
+      "text": "The question tests whether an employee benefit plan must present a statement of cash flows.\n\nThe idea: a full set of financial statements usually includes a statement of cash flows, but a plan's readers ask a different question. A participant wants to know whether the plan's resources cover the benefits. The statement of net assets available for benefits and the statement of changes in net assets answer that directly, with the benefit information in a defined benefit plan. Where the cash came from matters less.\n\nThe rule: ASC 230 does not require a statement of cash flows from a defined benefit pension plan that reports under ASC 960, or from other employee benefit plans, including defined contribution plans, that present similar information. A plan may add one, and it is encouraged to when the statement would give relevant information about its ability to pay benefits, as when it invests in assets that are not highly liquid or borrows to finance investments.\n\nApplied here: the Polar 401(k) plan reports its investments at fair value and presents the two net asset statements, so the exemption covers it even though it is not a defined benefit plan. Its mutual funds have published daily prices and it has no borrowings, so neither of the standard's examples applies. The plan presents its two net asset statements and the notes.\n\nThe chapter covers the exemption in [The Statement of Cash Flows](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#the-statement-of-cash-flows).",
       "followups": [
         "What if the plan held real estate partnerships instead?",
         "Could the plan choose to add a cash flow statement?",
         "Does borrowing to buy investments change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01642.mcq-explain-choices": 3,
-    "MCQ-BAR-01642.mcq-concept": 3
+    "MCQ-BAR-01642.mcq-explain-choices": 4,
+    "MCQ-BAR-01642.mcq-concept": 4
   }
 }

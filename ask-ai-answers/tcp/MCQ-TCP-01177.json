@@ -3,28 +3,28 @@
   "hash": "56fccbb3a6ba",
   "answers": [
     {
-      "id": "MCQ-TCP-01177.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01177.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $108,000. Canceling an installment note triggers the deferred gain. For a related debtor, the note is valued at no less than face.\n\n**$0.** This keeps the deferral, as after a transfer at death or to a spouse. Forgiveness is a disposition.\n\n**$78,000.** This subtracts the note's $72,000 basis from its $150,000 market value. Her son is related, so the $180,000 face amount applies.\n\n**$90,000.** This applies 60% to $150,000. Gain is value less the note's basis, not value times the percentage.\n\n**$108,000.** This is the answer. The unpaid balance is $180,000, and the note's basis is $180,000 - 60% × $180,000 = $72,000. So the gain is $180,000 - $72,000 = $108,000.",
+      "text": "The answer is $108,000. Canceling an installment note is a disposition that triggers the deferred gain. The gain is the note's value less its basis, and when the obligor is related to the holder, the canceled note's value is treated as no less than its face amount.\n\n**$0.** This treats forgiving the note as if the deferral carried over, as it does for a note that passes at death or goes to a spouse. Canceling a note is a disposition, so Parker recognizes the gain still deferred in it.\n\n**$78,000.** This measures the gain by the note's $150,000 fair market value: $150,000 - $72,000. Fair market value is the usual measure for a disposition other than a sale, but when a canceled note is owed by a related person, as Parker's son is, the value used is at least the $180,000 face amount.\n\n**$90,000.** This applies the 60% gross profit percentage to the $150,000 fair market value. The gain is the note's value less its basis, not the value times the percentage, and the value here is the $180,000 face amount anyway.\n\n**$108,000.** This is the answer. The note's basis is the unpaid balance less the gain still deferred: $180,000 - 60% × $180,000 = $72,000. The canceled note is valued at its $180,000 face amount, so the gain is $180,000 - $72,000 = $108,000, all of the gain Parker had not yet reported.\n\nThe gain is long-term capital gain, the same character as the gain on the land Parker held for 8 years.",
       "followups": [
         "What if Parker had sold the note to a bank instead?",
         "What if the note passed to Parker's heir at her death?",
         "How is the note's basis computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01177.mcq-concept.v2",
+      "id": "MCQ-TCP-01177.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The deferred gain rides on the buyer's note, so parting with the note usually ends the deferral. The gain is the note's basis subtracted from the amount realized (a sale) or its fair market value (a gift or other disposition). Basis is the unpaid balance less the gain still deferred.\n\nCanceling a note is a disposition, and between related parties its value is at least face. Transfers at death or to a spouse carry the deferral over.\n\nParker's forgiveness therefore triggers all $108,000 still deferred, as long-term capital gain. See [Selling or Giving Away an Installment Note](/tcp/property-transactions/gains-and-losses-on-asset-disposition#selling-or-giving-away-an-installment-note).",
+      "text": "The question tests what happens to the deferred gain when the holder of an installment note parts with it. The gain an installment sale defers rides on the buyer's note, so a seller who sells, gives away, or cancels the note gives up the deferral.\n\nThe rule: when the holder disposes of an installment obligation, the deferred gain is recognized at once. The gain is the difference between the note's basis and either the amount realized, for a sale or exchange, or the note's fair market value, for a gift or other disposition. The note's basis is its unpaid balance less the gain that would be reported if it were paid in full. Canceling a note is a disposition too, and when the buyer is related to the seller, the note's value is treated as no less than its face amount, so forgiving a child's note triggers all of the deferred gain. Only a transfer at death, or to a spouse, carries the deferral over.\n\nApplied to Parker: her gross profit percentage is ($300,000 - $120,000) ÷ $300,000 = 60%. After the 2026 installment, $180,000 is unpaid, and the note's basis is $180,000 - $108,000 = $72,000. Because her son owes the note, the canceled note is valued at its $180,000 face amount, not its $150,000 market value. Parker recognizes $180,000 - $72,000 = $108,000, all of the gain still deferred, as long-term capital gain.\n\nSee [Selling or Giving Away an Installment Note](/tcp/property-transactions/gains-and-losses-on-asset-disposition#selling-or-giving-away-an-installment-note).",
       "followups": [
         "What if Parker sold the note to a bank for $150,000?",
         "Does an heir get a stepped-up basis in an installment note?",
         "What if Parker transferred the note to her spouse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01177.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01177.mcq-explain-choices": 2,
-    "MCQ-TCP-01177.mcq-concept": 2,
+    "MCQ-TCP-01177.mcq-explain-choices": 3,
+    "MCQ-TCP-01177.mcq-concept": 3,
     "MCQ-TCP-01177.mcq-steps": 1
   }
 }

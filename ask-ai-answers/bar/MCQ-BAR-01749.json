@@ -3,16 +3,16 @@
   "hash": "594b52cf7950",
   "answers": [
     {
-      "id": "MCQ-BAR-01749.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01749.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 70.0%. The ratio divides the total OPEB liability at the end of the year by covered-employee payroll.\n\n**66.7%.** This uses the beginning liability, $12,000,000 ÷ $18,000,000. The ratio describes the liability at year-end, after the year's changes.\n\n**68.9%.** This subtracts the $100,000 experience difference, giving an ending liability of $12,400,000. The $100,000 is shown without parentheses, so it increases the liability.\n\n**70.0%.** This is the answer. The ending liability is $12,000,000 + $750,000 + $550,000 + $100,000 - $800,000 = $12,600,000. Then $12,600,000 ÷ $18,000,000 = 70.0%.\n\n**74.4%.** This leaves out the $800,000 of benefit payments, giving $13,400,000. Payments reduce the liability even when the general fund pays them.",
+      "text": "The answer is 70.0%. A pay-as-you-go plan reports a total OPEB liability, and the related ratio divides the ending liability by covered-employee payroll.\n\n**66.7%.** This divides the beginning liability: $12,000,000 ÷ $18,000,000. The ratio describes the liability at the end of the year, after service cost, interest, the experience difference, and benefit payments.\n\n**68.9%.** This subtracts the $100,000 experience difference, giving an ending liability of $12,400,000. The amount is shown without parentheses, which means actual experience was worse than expected and increased the liability, so it is added.\n\n**70.0%.** This is the answer. The ending liability is $12,000,000 + $750,000 + $550,000 + $100,000 - $800,000 = $12,600,000, and $12,600,000 ÷ $18,000,000 = 70.0%.\n\n**74.4%.** This leaves out the $800,000 of benefit payments, giving $13,400,000. Paying benefits settles part of the obligation, so the payments reduce the total OPEB liability even though the general fund, not a trust, pays them.\n\n| Item | Amount |\n|---|---|\n| Beginning total OPEB liability | $12,000,000 |\n| Service cost | 750,000 |\n| Interest | 550,000 |\n| Experience difference | 100,000 |\n| Benefit payments | (800,000) |\n| Ending total OPEB liability | $12,600,000 |\n\nThe 4.0% discount rate is an input to measuring the liability. The liability at rates 1 percentage point higher and lower is a note disclosure, not part of this schedule.",
       "followups": [
         "What note accompanies a non-trust OPEB schedule?",
         "How would a qualifying trust change this schedule?",
         "What if the experience difference had been a gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01749.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01749.mcq-explain-choices": 2,
+    "MCQ-BAR-01749.mcq-explain-choices": 3,
     "MCQ-BAR-01749.mcq-concept": 1,
     "MCQ-BAR-01749.mcq-steps": 1
   }

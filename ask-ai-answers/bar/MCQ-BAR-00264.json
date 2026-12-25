@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00264.mcq-concept.v2",
+      "id": "MCQ-BAR-00264.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each stage of analytics answers its own question.\n\n| Stage | Question it answers | Cub example |\n|---|---|---|\n| Descriptive | What happened? | Ticket sales fell 12% |\n| Diagnostic | Why did it happen? | Most of the drop came from the venue closed for repairs |\n| Predictive | What will happen? | A forecast of next quarter's sales |\n| Prescriptive | What should we do about it? | A recommendation on the venue's events |\n\nThe first two look back and the last two look ahead. Cub's analyst started with the 12% decline and dug until the cause appeared. That is diagnostic work. See [Predictive Analytics](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#predictive-analytics).",
+      "text": "This question tests the four stages of analytics and how to tell them apart by the question each one answers.\n\n| Stage | Question it answers | Cub example |\n|---|---|---|\n| Descriptive | What happened? | Ticket sales fell 12% |\n| Diagnostic | Why did it happen? | Most of the drop came from the venue closed for repairs |\n| Predictive | What will happen? | A forecast of next quarter's sales |\n| Prescriptive | What should we do about it? | A recommendation on the venue's events |\n\nThe idea: the stages build on one another. A company needs to know what happened, then why, before it can forecast what will happen and decide what to do. The first two look back at results that already exist; the last two look ahead.\n\nThe analyst here started from a descriptive fact, the 12% decline, and broke it down by venue, event type, and sales channel until the cause appeared. That is diagnosis: explaining a result that has already happened. Nothing in the work forecasts the next quarter or recommends an action, so it has not reached the predictive or prescriptive stage. The answer is diagnostic analytics. See [Predictive Analytics](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#predictive-analytics).",
       "followups": [
         "What models does predictive analytics usually use?",
         "What would make this analysis prescriptive?",
         "Where does a classification model fit among the stages?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00264.mcq-explain-choices": 1,
-    "MCQ-BAR-00264.mcq-concept": 2,
+    "MCQ-BAR-00264.mcq-concept": 3,
     "MCQ-BAR-00264.mcq-remember": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00658.mcq-concept.v2",
+      "id": "MCQ-BAR-00658.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under the current rate method:\n\n| Item | Rate |\n|---|---|\n| All assets and liabilities | Current rate at the balance sheet date |\n| Common stock and APIC | Historical rate when issued |\n| Retained earnings | Beginning dollar balance, plus translated net income, minus translated dividends |\n| Revenues and expenses | Rates when recognized; a weighted average in practice |\n| Dividends | Rate on the declaration date |\n\nSo retained earnings are never one pound balance times one rate. The gap this leaves in the balance sheet is the translation adjustment, in OCI. See [Translation: The Current Rate Method](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#translation-the-current-rate-method).",
+      "text": "This question tests how equity is translated under the current rate method.\n\nThe current rate method keeps the subsidiary's financial relationships intact, so most items take current or average rates:\n\n| Item | Rate |\n|---|---|\n| All assets and liabilities | Current rate at the balance sheet date |\n| Common stock and APIC | Historical rate when issued |\n| Retained earnings | Carried forward: beginning balance in dollars, plus translated net income, minus translated dividends |\n| Revenues and expenses | Rates when recognized; a weighted-average rate in practice |\n| Dividends | Rate on the declaration date |\n\nRetained earnings are the line candidates most often get wrong. They are not a pound balance waiting for a rate. They are the sum, in dollars, of every year's translated income less every year's translated dividends. Each year adds to the dollar balance carried from the year before.\n\nFor Polar, that gives $520,000 + £150,000 × $1.30 - £40,000 × $1.28 = $520,000 + $195,000 - $51,200 = $663,800.\n\nBecause assets and liabilities move to the $1.25 year-end rate while equity is carried at these historical amounts, the translated balance sheet does not balance on its own. The difference is the translation adjustment, reported in OCI and accumulated in AOCI. It never passes through retained earnings. See [Translation: The Current Rate Method](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#translation-the-current-rate-method).",
       "followups": [
         "Why does the translated balance sheet need a plug?",
         "What happens if all of equity uses the current rate?",
         "Does a weaker pound reduce translated retained earnings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00658.mcq-steps.v2",
+      "id": "MCQ-BAR-00658.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start in dollars.** Opening retained earnings are $520,000.\n2. **Translate net income at the average rate.** £150,000 × $1.30 = $195,000.\n3. **Translate dividends at the declaration rate.** £40,000 × $1.28 = $51,200.\n4. **Roll forward.** $520,000 + $195,000 - $51,200 = **$663,800**.\n\nDo not use the $1.34 or $1.25 rates here.",
+      "text": "1. **Start with the dollar balance.** Opening retained earnings are $520,000 from last year's translated statements. Do not translate the £400,000 again.\n2. **Translate net income at the average rate.** Polar earned it evenly, so: £150,000 × $1.30 = $195,000.\n3. **Translate dividends at the declaration-date rate.** £40,000 × $1.28 = $51,200.\n4. **Roll forward.** $520,000 + $195,000 - $51,200 = $663,800.\n5. **Set aside the other rates.** The $1.34 January 1 rate and the $1.25 year-end rate do not enter retained earnings. The year-end rate is for assets and liabilities, and the gap it creates goes to the translation adjustment.\n\nThe answer is $663,800.\n\nOn the exam, if you find yourself multiplying a retained earnings balance in pounds by a single rate, stop: retained earnings are always a dollar roll-forward.",
       "followups": [
         "Where does the $1.25 year-end rate show up?",
         "How would $663,800 change if income were seasonal?",
         "Would retained earnings change if the pound strengthened instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00658.mcq-explain-choices": 1,
-    "MCQ-BAR-00658.mcq-concept": 2,
-    "MCQ-BAR-00658.mcq-steps": 2
+    "MCQ-BAR-00658.mcq-concept": 3,
+    "MCQ-BAR-00658.mcq-steps": 3
   }
 }

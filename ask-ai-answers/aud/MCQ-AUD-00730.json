@@ -3,33 +3,33 @@
   "hash": "ae7f25bbf5bf",
   "answers": [
     {
-      "id": "MCQ-AUD-00730.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00730.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is canceling the supporting documents. It marks them as used at payment, so they cannot support a second payment.\n\n**Accounting for the sequence of prenumbered purchase orders.** This checks that all orders were recorded, not whether an invoice was paid.\n\n**Matching each invoice to a purchase order and a receiving report.** A second copy of a paid invoice matches just as well as the first.\n\n**Approving all additions to the vendor master file.** This guards against fictitious vendors. Bear's vendors are real and already approved.\n\n**Canceling the supporting documents when the payment is signed.** This is the answer. Stamping them \"paid\" leaves nothing unused for a duplicate to match.",
+      "text": "The answer is canceling the supporting documents when the payment is signed. The risk is a second payment of an invoice that is real and already paid, so the control has to mark the documents as used at the moment of payment.\n\n**Accounting for the sequence of prenumbered purchase orders.** This shows that every purchase order issued was recorded and none went missing. It is a check on orders, and it says nothing about whether an invoice has already been paid.\n\n**Matching each invoice to a purchase order and a receiving report.** The three-way match is the central control in the cycle: it confirms that the goods were ordered and received at the billed price. But a second copy of an invoice that was already paid matches the same purchase order and receiving report just as well as the first copy did, so the match alone lets it through.\n\n**Approving all additions to the vendor master file.** This guards against payments to fictitious vendors. Bear's vendors are real and already approved; they are simply sending a second copy of a real invoice.\n\n**Canceling the supporting documents when the payment is signed.** This is the answer. When the treasurer signs or releases the payment, the invoice, purchase order, and receiving report are stamped or perforated \"paid.\" A second copy of the invoice then has no unused documents to match, so it cannot be approved for payment again.\n\nAs a detective backup, the auditor can use data analytics to scan the year's disbursements for payments with the same vendor, amount, and invoice number.",
       "followups": [
         "Who should cancel the documents, and why the treasurer?",
         "How would the auditor detect duplicates that already happened?",
         "What does the three-way match actually prevent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00730.mcq-concept.v2",
+      "id": "MCQ-AUD-00730.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The expenditure cycle separates authorizing, receiving, recording, and paying, with a control at each step:\n\n| Control | Risk it addresses |\n|---|---|\n| Prenumbered purchase orders, accounted for in sequence | Orders issued but not recorded |\n| Three-way match of purchase order, receiving report, and invoice | Paying for goods not ordered, not received, or at the wrong price |\n| Approval of additions to the vendor master file | Payments to fictitious vendors |\n| Treasurer cancels the supporting documents when signing the payment | Paying the same invoice twice |\n\nThe three-way match checks agreement, not history, so a duplicate copy passes it again. The treasurer reviews the voucher package, signs or releases payment, and cancels the documents.\n\nSince Bear's vendors send second copies of real invoices, cancellation is the control. See [Controls in the Expenditure Cycle](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#controls-in-the-expenditure-cycle).",
+      "text": "This question tests which control in the expenditure cycle answers which risk. The cycle's basic design separates the people who authorize purchases, receive the goods, record the liability, and pay the bill, and each step carries its own control.\n\n| Control | Risk it addresses |\n|---|---|\n| Prenumbered purchase orders, accounted for in sequence | Orders issued but not recorded |\n| Three-way match of purchase order, receiving report, and invoice | Paying for goods not ordered, not received, or at the wrong price |\n| Approval of additions to the vendor master file | Payments to fictitious vendors |\n| Treasurer cancels the supporting documents when signing the payment | Paying the same invoice twice |\n\nThe three-way match is the central control, but it checks agreement, not history. Accounts payable compares what was authorized, what arrived, and what the vendor bills, and all three must agree. A duplicate copy of an invoice that was already paid agrees with the same purchase order and receiving report, so the match would approve it again.\n\nTo stop a duplicate, something has to show that the documents were already used. That is the treasurer's job: the treasurer reviews the approved voucher package, signs or releases the payment, and cancels the supporting documents so they cannot be paid twice.\n\nBear's vendors send second copies of real invoices when payment is slow, so the risk is a duplicate payment of a valid invoice, and canceling the supporting documents when the payment is signed is the control most likely to prevent it. See [Controls in the Expenditure Cycle](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#controls-in-the-expenditure-cycle).",
       "followups": [
         "Why must purchasing and receiving be separate functions?",
         "What does the treasurer review before signing a payment?",
         "What does accounting for prenumbered purchase orders prove?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00730.mcq-explain-choices": 2,
-    "MCQ-AUD-00730.mcq-concept": 2,
+    "MCQ-AUD-00730.mcq-explain-choices": 3,
+    "MCQ-AUD-00730.mcq-concept": 3,
     "MCQ-AUD-00730.mcq-remember": 1
   }
 }

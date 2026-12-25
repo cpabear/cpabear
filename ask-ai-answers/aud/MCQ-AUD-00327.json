@@ -3,33 +3,33 @@
   "hash": "aad509b1d171",
   "answers": [
     {
-      "id": "MCQ-AUD-00327.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00327.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is rolling opening balances forward with the listing to the trial balance. The trial balance gives a total from outside the listing that the listing must agree with.\n\n**Asking the IT manager to confirm the export in writing.** A written statement is only a representation. It does not test the listing, and whoever controls the export could omit entries.\n\n**Vouching a sample of entries to supporting documents.** Vouching starts from listed entries, so it cannot find omitted ones.\n\n**Rolling opening balances forward to the trial balance.** This is the answer. Opening balance plus activity should equal the closing balance. A difference shows missing or unposted entries.\n\n**Comparing the number of entries with the prior year.** A similar count proves little. A missing batch could easily hide inside normal year-to-year variation.",
+      "text": "The answer is rolling opening balances forward with the listing to the trial balance. To test whether a listing is complete, the auditor needs a total from outside the listing that the listing must reconcile to, and the trial balance gives one for every account.\n\n**Asking the IT manager to confirm the export in writing.** A written statement from the entity is a representation, not a test of the listing. Management that wanted to hide entries would also control the export, so its word adds little.\n\n**Vouching a sample of entries to supporting documents.** Vouching starts from entries in the listing and checks that they are supported. That tests whether listed entries are real, but it cannot find entries that were left out, because it never looks beyond the listing.\n\n**Rolling opening balances forward to the trial balance.** This is the answer. For each account, the opening balance plus the activity in the listing should equal the closing balance in the trial balance. If it does, the listing accounts for all of the account's net activity. If it does not, entries are missing from the listing, or the listing contains entries that never posted, and the auditor obtains what is missing before running its selection criteria. One limit: omitted entries that exactly offset each other, such as an entry and its reversal, would leave no difference.\n\n**Comparing the number of entries with the prior year.** A similar count in both years says little. A missing batch could easily hide in normal year-to-year variation.\n\nThe roll-forward covers the general ledger. Adjustments made outside it, such as consolidating entries and top-side adjustments kept in a spreadsheet, must be gathered for the population as well.",
       "followups": [
         "Why are top-side adjustments a concern for management override?",
         "Which entry characteristics does the auditor flag as possible fraud?",
         "Must the auditor test entries made throughout the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00327.mcq-concept.v3",
+      "id": "MCQ-AUD-00327.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Testing finds an improper entry only if it is in the population. A manager hiding one has reason to leave it off the listing, so the auditor must test completeness.\n\nThe common test, account by account:\n\nOpening balance + activity in the listing = closing balance in the trial balance\n\nA difference means missing or unposted entries. To find omissions, start from an independent total, not from the listing. Omitted entries that exactly offset each other would leave no difference. Adjustments outside the ledger, such as spreadsheet entries, must also be gathered. See [Finding Every Entry and Adjustment](/aud/internal-control/limitations-of-controls-and-management-override#finding-every-entry-and-adjustment).",
+      "text": "This question tests why, and how, the auditor checks that the journal entry population is complete before testing it.\n\nJournal entry testing can find an inappropriate entry only if the entry is in the population the auditor selects from. Management that wants to hide an entry has every reason to keep it out of the listing the auditor receives. The listing is information produced by the entity, so the auditor obtains evidence that it is complete rather than taking it on faith.\n\nThe common test is a roll-forward, account by account:\n\nOpening balance + activity in the listing = closing balance in the trial balance\n\nWhen an account does not roll forward, entries are missing from the listing, or the listing contains entries that never posted. In the chapter's example, the activity in Polar's revenue account fell $410,000 short of the change in its balance because one batch of manual entries was left out of the export; the auditor obtained the batch and added it before selecting entries.\n\nCompleteness has a direction. To find what is missing, the auditor starts from an independent total and works back to the listing. Procedures that start inside the listing, such as vouching, can only test entries already there.\n\nThe population is also wider than the ledger: AU-C 240 requires testing other adjustments made in preparing the financial statements, such as consolidating entries posted only to a spreadsheet.\n\nApplied here, the roll-forward to Grizzly's trial balance is the procedure that would reveal entries left out of the IT department's export. See [Finding Every Entry and Adjustment](/aud/internal-control/limitations-of-controls-and-management-override#finding-every-entry-and-adjustment).",
       "followups": [
         "What does the auditor do with a batch missing from the export?",
         "Is journal entry testing required on every audit?",
         "Why vary the selection criteria from year to year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00327.mcq-explain-choices": 3,
-    "MCQ-AUD-00327.mcq-concept": 3,
+    "MCQ-AUD-00327.mcq-explain-choices": 4,
+    "MCQ-AUD-00327.mcq-concept": 4,
     "MCQ-AUD-00327.mcq-remember": 2
   }
 }

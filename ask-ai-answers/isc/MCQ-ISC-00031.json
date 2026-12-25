@@ -3,33 +3,33 @@
   "hash": "e01c7318279a",
   "answers": [
     {
-      "id": "MCQ-ISC-00031.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00031.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is production. Releasing materials against a material requisition that cites a work order is a material issue, a key production activity.\n\n**Purchasing.** Purchasing buys from vendors. A purchase requisition asks for outside goods; a material requisition asks for goods Panda already owns.\n\n**Production.** This is the answer. Production covers work orders, material issues, labor tracking, and cost allocation.\n\n**Sales.** Sales covers orders, credit, shipping, and billing to customers. These materials go to Panda's own factory.\n\n**Human resources and payroll.** Payroll covers timesheets and pay. Labor hours charged to the job are not the release of materials.",
+      "text": "The answer is production. Releasing materials from the warehouse to the factory floor against a material requisition that cites a work order is a material issue, one of the production process's key activities.\n\n**Purchasing.** Purchasing covers buying from vendors: purchase requisitions, purchase orders, and receiving. The word \"requisition\" is the lure. A purchase requisition asks for goods from outside the company; a material requisition asks the warehouse for goods Panda already owns. The buying department in the facts is part of purchasing, but it plays no part in moving materials to the factory.\n\n**Production.** This is the answer. The chapter lists production's activities as work orders, material issues, labor tracking, and cost allocation, and its documents as work orders, material requisitions, and production reports. A material requisition that cites an open work order moves materials from the warehouse into work in process, which is exactly a production activity.\n\n**Sales.** Sales covers order entry, credit approval, shipping, and billing to customers. The materials leave the warehouse, but they go to Panda's own factory, not to a customer, so nothing is shipped or billed.\n\n**Human resources and payroll.** Payroll covers timesheets and paying employees. The labor hours charged to the work order are a cost-tracking fact about the job, and they are not what the question asks about. The question asks about the release of materials.\n\nThe labor hours and the buying department are there to distract: one points toward payroll and the other toward purchasing, while the activity in question involves neither employees' pay nor a vendor.",
       "followups": [
         "What documents does the production process use?",
         "Where are factory workers' paychecks processed?",
         "When does Panda's buying department issue purchase orders?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00031.mcq-concept.v2",
+      "id": "MCQ-ISC-00031.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An AIS groups work into business processes. To classify an activity, ask what document drives it and who is on the other end.\n\n| Document | Who is on the other end | Process |\n|---|---|---|\n| Purchase requisition and purchase order | A vendor, outside the company | Purchasing |\n| Material requisition citing a work order | The company's own warehouse and factory | Production |\n| Sales order and shipping document | A customer | Sales |\n| Timesheet | Employees, for their pay | Human resources and payroll |\n\nA material requisition is an internal request. It moves raw materials Panda owns into work in process (goods partly made), charged to a work order so the job's cost can be tracked. No vendor or customer is involved, so it is production.",
+      "text": "This question tests matching an activity to the AIS business process it belongs to, using the activities and documents the chapter lists for each.\n\nThe idea: an AIS organizes its work into business processes such as sales, purchasing, disbursements, payroll, and production. Each has its own activities and documents, so a quick way to classify an activity is to ask what document drives it and who is on the other end.\n\n| Document | Who is on the other end | Process |\n|---|---|---|\n| Purchase requisition and purchase order | A vendor, outside the company | Purchasing |\n| Material requisition citing a work order | The company's own warehouse and factory | Production |\n| Sales order and shipping document | A customer | Sales |\n| Timesheet | Employees, for their pay | Human resources and payroll |\n\nProduction covers work orders, material issues, labor tracking, and cost allocation. A material requisition is an internal request: it moves raw materials Panda already owns from the warehouse into work in process, charged to a work order so the cost of the job can be tracked.\n\nAt Panda, the warehouse releases materials only against a material requisition that cites an open work order. No vendor is involved, so it is not purchasing, and no customer is involved, so it is not sales. The hours charged to the same work order are labor tracking for the job's cost; paying the workers is payroll's job, but the question asks only about the materials. That is why the release of materials takes place in production.",
       "followups": [
         "What is a work order used for?",
         "Which process allocates costs to products?",
         "What does the fixed assets process cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00031.mcq-explain-choices": 2,
-    "MCQ-ISC-00031.mcq-concept": 2,
+    "MCQ-ISC-00031.mcq-explain-choices": 3,
+    "MCQ-ISC-00031.mcq-concept": 3,
     "MCQ-ISC-00031.mcq-remember": 1
   }
 }

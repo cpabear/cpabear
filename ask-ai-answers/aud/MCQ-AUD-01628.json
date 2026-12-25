@@ -3,16 +3,16 @@
   "hash": "566852b8ae07",
   "answers": [
     {
-      "id": "MCQ-AUD-01628.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01628.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $407,000. Under FOB destination, Bear owns goods when they arrive, so the receipt date, not the recording date, decides the year.\n\n**$400,000.** This accepts the recorded balance and leaves both cutoff errors: an $18,000 December receipt recorded in January and an $11,000 January receipt recorded in December.\n\n**$407,000.** This is the answer. Add the unrecorded December 29 goods and remove the January 3 goods: $400,000 + $18,000 - $11,000 = $407,000.\n\n**$414,000.** This also adds the $7,000 received December 31: $407,000 + $7,000 = $414,000. It is already recorded in the $400,000.\n\n**$418,000.** This adds the December 29 goods, $400,000 + $18,000 = $418,000, but leaves the January 3 goods in Year 1. Cutoff errors run both ways.",
+      "text": "The answer is $407,000. Bear buys FOB destination, so it owns goods when they arrive. The receiving report date, not the date Bear recorded the invoice, decides whether a purchase and its payable belong in Year 1.\n\n**$400,000.** This accepts the recorded balance. It goes by the date Bear recorded each invoice instead of the date the goods arrived, so it leaves both cutoff errors in place: an $18,000 December receipt recorded in January and an $11,000 January receipt recorded in December.\n\n**$407,000.** This is the answer. The goods received December 29 were Bear's at year-end but not recorded until January 6, so payables are understated by $18,000. The goods received January 3 were not Bear's at year-end but were recorded December 30, so payables are overstated by $11,000. $400,000 + $18,000 - $11,000 = $407,000.\n\n**$414,000.** This also adds the $7,000 of goods received on December 31. Bear recorded that invoice on December 31, so it is already in the $400,000, and adding it again counts it twice. The mistake is adding every December receipt rather than only the unrecorded ones.\n\n**$418,000.** This adds the unrecorded December receipt but leaves the January receipt in Year 1 payables. Cutoff errors run both ways: goods received after year-end should not be recorded as Year 1 purchases and payables. The mistake is looking only for understatement.\n\n| Received | Recorded | Correct period | Adjustment |\n|---|---|---|---|\n| December 29 | January 6 | Year 1 | +$18,000 |\n| December 31 | December 31 | Year 1 | None |\n| January 3 | December 30 | Year 2 | -$11,000 |",
       "followups": [
         "What if Bear bought these goods FOB shipping point?",
         "Which assertion does a purchases cutoff test address?",
         "How does the auditor choose which receiving reports to examine?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01628.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01628.mcq-explain-choices": 2,
+    "MCQ-AUD-01628.mcq-explain-choices": 3,
     "MCQ-AUD-01628.mcq-concept": 1,
     "MCQ-AUD-01628.mcq-steps": 1
   }

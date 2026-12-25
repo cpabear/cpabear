@@ -3,33 +3,33 @@
   "hash": "93a25c4bec60",
   "answers": [
     {
-      "id": "MCQ-ISC-00011.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00011.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is multi-cloud. Kodiak uses cloud services from three providers, and multi-cloud means using two or more.\n\n**Multi-cloud.** This is the answer. The ledger, the document archive, and payroll each come from a different provider, whatever service model Kodiak uses with each.\n\n**Hybrid cloud.** A hybrid cloud combines public and private clouds. Kodiak has no private cloud: its mix is of providers, not of deployment models.\n\n**Community cloud.** A community cloud is limited to organizations with common requirements, such as government agencies with the same compliance needs. Kodiak uses public clouds open to many unrelated customers.\n\n**Private cloud.** A private cloud is dedicated to one organization. All three providers run public services.",
+      "text": "The answer is multi-cloud. Kodiak uses cloud services from three different providers, and using two or more providers is what multi-cloud means.\n\n**Multi-cloud.** This is the answer. Kodiak's general ledger runs on one public provider's virtual servers, its document archive is with a second public provider, and its payroll is a third provider's SaaS application. Three providers make Kodiak multi-cloud, whatever service model it uses with each.\n\n**Hybrid cloud.** Hybrid is the term most often confused with multi-cloud. A hybrid cloud combines public and private clouds, so it describes a mix of deployment models. Kodiak has no private cloud, so all three of its providers sit on the same side of that line. Its mix is of providers, not of deployment models.\n\n**Community cloud.** A community cloud is shared by organizations with common requirements, such as government agencies with the same compliance needs, and is closed to others. Kodiak uses public clouds open to many unrelated customers.\n\n**Private cloud.** A private cloud is dedicated to one organization. All three of Kodiak's providers run public services, and Kodiak has no data center of its own.\n\nThe mix of service models in the stem, virtual servers from one provider and a SaaS application from another, is a distraction. The service model describes how much of the stack each provider runs; it has nothing to do with whether the environment is multi-cloud or hybrid.",
       "followups": [
         "What would make Kodiak both hybrid and multi-cloud?",
         "Which SOC reports would Kodiak need to review?",
         "Does multi-cloud reduce Kodiak's dependence on one provider?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00011.mcq-concept.v2",
+      "id": "MCQ-ISC-00011.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Two terms sound alike but answer different questions. A **hybrid cloud** mixes deployment models: public and private clouds used together. **Multi-cloud** mixes providers: services from two or more.\n\nAn organization can be one, the other, or both. Kodiak has three providers, all public, and no private cloud, so it is multi-cloud but not hybrid.\n\nThis matters for controls. Each provider has its own split of responsibilities, security settings, contract, and SOC reports, so oversight work multiplies. See [Multi-Cloud](/isc/information-systems/it-infrastructure#multi-cloud).",
+      "text": "This question tests the difference between hybrid cloud and multi-cloud, two terms that sound alike but answer different questions.\n\n| Term | What it describes | The question it answers | Kodiak |\n|---|---|---|---|\n| Hybrid cloud | A mix of deployment models: public and private clouds used together | What kinds of cloud? | No: it has no private cloud |\n| Multi-cloud | A mix of providers: services from two or more | How many providers? | Yes: it uses three |\n\nBecause the two terms describe different things, an organization can be one, the other, or both. Kodiak uses three providers, all public, and has no private cloud and no data center of its own. So it is multi-cloud but not hybrid. If Kodiak added a private cloud to the same arrangement, it would be both.\n\nThe chapter's examples line up the same way. Panda Industries, with its ERP system on one public provider and its customer analytics on another, is multi-cloud but not hybrid. Bear Co., with its CRM system in the public cloud and its financial reporting database in a private cloud, is the chapter's hybrid example.\n\nThe label matters for controls. Multi-cloud multiplies the oversight work, since each provider has its own shared responsibility split, security settings, contract, and SOC reports, whether or not a private cloud is involved. See [Multi-Cloud](/isc/information-systems/it-infrastructure#multi-cloud).",
       "followups": [
         "How does Panda handle oversight of its two providers?",
         "Can a company be hybrid with only one provider?",
         "Why is Bear Co.'s setup in the chapter hybrid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00011.mcq-explain-choices": 2,
-    "MCQ-ISC-00011.mcq-concept": 2,
+    "MCQ-ISC-00011.mcq-explain-choices": 3,
+    "MCQ-ISC-00011.mcq-concept": 3,
     "MCQ-ISC-00011.mcq-remember": 1
   }
 }

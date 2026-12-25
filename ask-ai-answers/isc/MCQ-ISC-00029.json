@@ -3,33 +3,33 @@
   "hash": "1905ce7477b6",
   "answers": [
     {
-      "id": "MCQ-ISC-00029.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00029.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is calling Panda at a phone number already in the vendor file. The email may be from a fraudster, so the check must reach the real Panda using details Polar already had.\n\n**Calling the phone number in the email to confirm the request.** The number came with the request. If the email is fake, the fraudster answers and confirms it.\n\n**Comparing the letterhead and signature with Panda's earlier letters.** Both are easy to copy, so a match proves little.\n\n**Reviewing a monthly report of vendor master file changes.** This is detective and late. Payments may reach the new account before the review.\n\n**Calling Panda at a phone number already in the vendor file.** This is the answer. The real Panda can deny the request before the record changes.",
+      "text": "The answer is calling Panda at a phone number already in the vendor file. The request may come from a fraudster, so the only safe check is one that reaches the real Panda through contact details Polar had before the email arrived.\n\n**Calling the phone number in the email to confirm the request.** This feels like verification, but it is not independent. The number came with the request, so if the email is fake, the call reaches the fraudster, who will gladly confirm it. Verification has to use contact details Polar already has.\n\n**Comparing the letterhead and signature with Panda's earlier letters.** Anyone imitating Panda would copy its letterhead and a signature from a past letter or invoice, and both are easy to copy. A match proves only that the sender did their homework.\n\n**Reviewing a monthly report of vendor master file changes.** This is a good control, but it is detective and it comes late. If the change is made today and reviewed at month-end, payments may already have gone to the new account. It supports verification before the change; it cannot replace it.\n\n**Calling Panda at a phone number already in the vendor file.** This is the answer. The call reaches the real Panda, which can confirm or deny the request before the master record changes. Polar changes the bank account only if Panda confirms, so a fake request never redirects a payment.\n\nThe fact that Polar's master data clerk has authority to change vendor records does not make the request any safer. It means the clerk can make the change, which is exactly why the change needs verification first.",
       "followups": [
         "Why are bank account changes a favorite fraud request?",
         "What should the change report reviewer trace each change to?",
         "Who else should be kept from changing vendor records?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00029.mcq-concept.v2",
+      "id": "MCQ-ISC-00029.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A vendor's bank account is stored once and used for every payment to that vendor. Change it, and every later payment goes to the new account, which makes it a favorite target for fraud.\n\nSo changes that invite fraud are verified independently before they are made, meaning the requester cannot control the check. Call the vendor at a number already on file, never one in the request. Afterward, someone independent reviews the system's change report. That review is detective: it finds a bad change, possibly after money is gone. See [Master Data Controls](/isc/information-systems/enterprise-and-accounting-information-systems#master-data-controls).",
+      "text": "This question tests independent verification of changes to master data, the control that stops a classic payment fraud.\n\nIn plain English: a vendor's bank account is entered once in the vendor master file and used for every payment to that vendor. Change it, and every later payment goes to the new account. That makes \"please send future payments to our new bank account\" one of a fraudster's favorite requests, because one successful change pays off again and again.\n\nThe chapter's rule is that changes that invite fraud are verified independently before they are made. A request to change a vendor's bank account is confirmed by calling the vendor at a phone number already on file, never one given in the request. Independent means the check cannot be controlled by whoever sent the request. Afterward, someone independent reviews the system's report of master data changes and traces each change to its approval.\n\n| Control | Timing | Effect on a fake request |\n|---|---|---|\n| Call back at the number on file | Before the change | Stops it: the real Panda denies the request |\n| Review of the change report | After the change | Finds it, possibly after payments are lost |\n\nAt Polar, the email's phone number and letterhead both come from the requester, so checking them only checks the requester's own work. The change report is useful but detective. Calling Panda at a number already in the vendor file reaches the real supplier before any payment moves, which is why it is the best preventive control here. See [Master Data Controls](/isc/information-systems/enterprise-and-accounting-information-systems#master-data-controls).",
       "followups": [
         "Is the change report review still worth doing?",
         "Why does one vendor record affect so many payments?",
         "What makes a verification truly independent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00029.mcq-explain-choices": 2,
-    "MCQ-ISC-00029.mcq-concept": 2,
+    "MCQ-ISC-00029.mcq-explain-choices": 3,
+    "MCQ-ISC-00029.mcq-concept": 3,
     "MCQ-ISC-00029.mcq-remember": 1
   }
 }

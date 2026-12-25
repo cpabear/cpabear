@@ -3,16 +3,16 @@
   "hash": "25f92809206b",
   "answers": [
     {
-      "id": "MCQ-AUD-01784.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01784.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a qualified opinion. The bonus target makes the misstatements material, management will not correct them, and they affect only a few accounts.\n\n**A qualified opinion.** This is the answer. The $210,000 is 70% of the $300,000 materiality, but it lets the CEO reach the bonus target, which makes it material. It affects installation revenue, receivables, and pretax income, so it is not pervasive.\n\n**An adverse opinion.** This is for material misstatements that reach most of the statements. These are confined.\n\n**An unmodified opinion.** This judges by size alone. The bonus effect makes the items material.\n\n**A disclaimer of opinion.** A disclaimer is for a lack of sufficient appropriate evidence, and the auditor has it.",
+      "text": "The answer is A qualified opinion. The misstatements are material because of the bonus target, management will not correct them, and their effect is confined to a few accounts rather than pervasive.\n\n**A qualified opinion.** This is the answer. The $210,000 is 70% of the $300,000 materiality, but it lets Panda's CEO reach her bonus target, a management compensation factor that makes it material. The misstatements affect installation revenue, the related receivables, and the pretax income they flow into, so they are material but not pervasive.\n\n**An adverse opinion.** This treats the misstatements as pervasive. An adverse opinion is for material misstatements that reach most of the statements. Panda's are confined to one class of transactions and its receivables.\n\n**An unmodified opinion.** This judges the misstatements by size alone, since $210,000 is below materiality. The bonus target makes them material by their nature, and management will not correct them, so the opinion must be modified.\n\n**A disclaimer of opinion.** A disclaimer is for an inability to obtain sufficient appropriate evidence. The auditor here has the evidence; the problem is that the statements are misstated.\n\n| Situation | Opinion |\n|---|---|\n| Uncorrected misstatements immaterial | Unmodified |\n| Material, confined to a few accounts | Qualified |\n| Material and pervasive | Adverse |\n| Evidence cannot be obtained, possible effects pervasive | Disclaimer |",
       "followups": [
         "What would make these misstatements pervasive?",
         "How should these misstatements be communicated to governance?",
         "What if management corrects the misstatements before the report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01784.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01784.mcq-explain-choices": 2,
+    "MCQ-AUD-01784.mcq-explain-choices": 3,
     "MCQ-AUD-01784.mcq-concept": 1
   }
 }

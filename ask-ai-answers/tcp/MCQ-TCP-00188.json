@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00188.mcq-concept.v2",
+      "id": "MCQ-TCP-00188.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A change in market rates can hurt a bond investor in two ways. If rates **rise**, existing bonds lose value, which hurts someone who may sell. That is interest rate risk. If rates **fall**, money coming back must be invested again at lower rates. That is reinvestment risk.\n\nOther risks differ:\n\n- **Credit risk:** the issuer fails to pay.\n- **Liquidity risk:** the investment cannot be sold quickly at a fair price.\n- **Inflation risk:** returns do not keep pace with inflation.\n\nJordan will hold to maturity and fears falling rates, so it is reinvestment risk.\n\nSee [Types of Investment Risk](/tcp/personal-financial-planning/#types-of-investment-risk).",
+      "text": "This question tests the types of investment risk, in particular the difference between interest rate risk and reinvestment risk, which both come from changes in market rates.\n\nIn plain English, a change in rates can hurt a bond investor in one of two ways, depending on which way rates move and what the investor plans to do. If rates rise, existing bonds lose value, which hurts someone who may sell. If rates fall, money that comes back from maturing bonds or interest payments must be invested again at the lower rates, which hurts someone who will reinvest.\n\nThe chapter's definitions:\n\n| Risk | Description |\n|---|---|\n| Market risk | Value falls with the overall market |\n| Interest rate risk | Rising rates lower the value of fixed-income investments |\n| Credit (default) risk | The issuer fails to pay interest or principal |\n| Inflation (purchasing power) risk | Returns do not keep pace with inflation |\n| Liquidity risk | The investment cannot be sold quickly at a fair price |\n| Reinvestment risk | Cash flows must be reinvested at lower rates |\n\nJordan holds Treasury notes, which carry minimal credit risk, to maturity, so market value and the ability to sell do not matter. Jordan's fear is that rates will fall before the principal comes back and has to be invested again. That is reinvestment risk. See [Types of Investment Risk](/tcp/personal-financial-planning/#types-of-investment-risk).",
       "followups": [
         "Which risk would worry Jordan if rates might rise?",
         "What is purchasing power risk?",
         "What are the main risks of municipal bonds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00188.mcq-explain-choices": 1,
-    "MCQ-TCP-00188.mcq-concept": 2,
+    "MCQ-TCP-00188.mcq-concept": 3,
     "MCQ-TCP-00188.mcq-remember": 1
   }
 }

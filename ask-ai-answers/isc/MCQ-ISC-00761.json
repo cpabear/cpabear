@@ -3,33 +3,33 @@
   "hash": "069bef52af9e",
   "answers": [
     {
-      "id": "MCQ-ISC-00761.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00761.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as deviations to evaluate and report, like Bear's own. Under the inclusive method, Kingfisher's controls are part of the examination.\n\n**As deviations to evaluate and report, like Bear's own.** This is the answer. The auditor investigates cause, decides whether it is isolated or systematic, evaluates CC6.4 with all controls addressing it, and reports the deviations.\n\n**As failures of CSOCs, which the examination does not test.** CSOCs (complementary subservice organization controls) belong to the carve-out method, where controls are assumed.\n\n**As evidence only for testing Bear's monitoring of Kingfisher.** That is the carve-out approach. Bear's monitoring is tested too, but Kingfisher's control is evaluated directly.\n\n**As matters for Kingfisher's own SOC report rather than Bear's.** That ignores the inclusive method: Bear's own report and opinion cover these controls.",
+      "text": "The answer is as deviations to evaluate and report, like Bear's own. Under the inclusive method, Kingfisher's controls are part of the examination, so its deviations are investigated, evaluated against CC6.4, and reported like any other.\n\n**As deviations to evaluate and report, like Bear's own.** This is the answer. Bear presents Kingfisher by the inclusive method, Kingfisher's management provides its own written assertion, and Kingfisher's badge removal control is in Bear's description. Four badges removed 2 to 3 weeks late, against a last-day requirement, are deviations within the examination. The service auditor investigates their nature and cause, decides whether the cause is isolated or systematic, evaluates whether CC6.4 was met considering all controls that address it, wherever they are performed, and reports them in the results.\n\n**As failures of CSOCs, which the examination does not test.** Complementary subservice organization controls are the carve-out method's assumed controls. Under the inclusive method, Kingfisher's controls are described and tested, not assumed.\n\n**As evidence only for testing Bear's monitoring of Kingfisher.** That is the approach under the carve-out method. Bear's annual review of Kingfisher is in the description and is tested too, but here Kingfisher's control is itself in the examination, so its deviations are evaluated directly.\n\n**As matters for Kingfisher's own SOC report rather than Bear's.** Under the inclusive method, Bear's report covers Kingfisher's controls, and the service auditor's opinion covers them too.\n\nIf the late removals leave CC6.4 unmet, the opinion is modified just as it would be for a failure at Bear itself. Four deviations in a sample of 25 are well beyond what a sample built on expecting none can absorb.",
       "followups": [
         "Could another control at Bear still meet CC6.4?",
         "How would the treatment differ under the carve-out method?",
         "Is the cause of the late removals isolated or systematic?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00761.mcq-concept.v2",
+      "id": "MCQ-ISC-00761.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under the inclusive method, the service organization brings the vendor inside its report. The vendor's relevant controls are described, its management signs its own assertion, and the service auditor tests them. So their failures are the examination's failures.\n\nA deviation at the vendor is investigated, classified as isolated or systematic, evaluated with all controls addressing the criterion wherever performed, and reported. If the criterion is unmet, the opinion is modified as for Bear's own failure.\n\nUnder carve-out, the vendor's controls are only assumed. Here, under the inclusive method, 4 of 25 Kingfisher departures had late badge removal.\n\nSee [Deviations at an Included Subservice Organization](/isc/soc-engagements/evaluating-soc-2-controls#deviations-at-an-included-subservice-organization).",
+      "text": "This question tests how a failure at a vendor is treated when the vendor is presented by the inclusive method.\n\nThe idea: the service organization chooses how to present a subservice organization. Under the inclusive method it brings the vendor inside the report: the vendor's relevant controls are described, the vendor's management signs its own assertion, and the service auditor tests them. Once a control is inside the examination, its failures are the examination's failures.\n\nThe rule: under the inclusive method, the subservice organization's relevant controls are part of the description, its management provides its own written assertion, and the service auditor tests its controls along with the service organization's. A failure there is a deviation within the examination. The service auditor investigates its nature and cause, decides whether it is isolated or systematic, evaluates it with all the other controls that address the criterion, wherever they are performed, and reports it in the results like any other deviation. If the criterion is not met because of it, the opinion is modified as it would be for a failure at the service organization itself.\n\n| | Carve-out | Inclusive |\n|---|---|---|\n| Vendor's controls in the description? | No: assumed as CSOCs | Yes |\n| Vendor's own assertion? | No | Yes |\n| A failure at the vendor | Evidence for testing the service organization's monitoring | A deviation to evaluate and report |\n\nApplied to Bear: Kingfisher is included, its badge control is described and tested, and 4 of 25 departures had badges removed 2 to 3 weeks late. Those are deviations within Bear's examination.\n\nSo the service auditor treats them as deviations to evaluate and report, like Bear's own. See [Deviations at an Included Subservice Organization](/isc/soc-engagements/evaluating-soc-2-controls#deviations-at-an-included-subservice-organization).",
       "followups": [
         "Why does the inclusive method need the vendor's own assertion?",
         "What if Kingfisher's quarterly badge review missed a quarter?",
         "Does Bear's monitoring of Kingfisher still get tested?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00761.mcq-explain-choices": 2,
-    "MCQ-ISC-00761.mcq-concept": 2,
+    "MCQ-ISC-00761.mcq-explain-choices": 3,
+    "MCQ-ISC-00761.mcq-concept": 3,
     "MCQ-ISC-00761.mcq-remember": 1
   }
 }

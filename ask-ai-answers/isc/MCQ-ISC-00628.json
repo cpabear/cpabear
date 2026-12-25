@@ -3,33 +3,33 @@
   "hash": "0722da912258",
   "answers": [
     {
-      "id": "MCQ-ISC-00628.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00628.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the subservice organization is Bear Co.'s affiliate and agrees to be tested. The inclusive method needs the vendor's cooperation.\n\n**A large cloud host with its own SOC 2® report.** Such hosts rarely agree to be tested, and they have separate assurance. This points to carve-out.\n\n**The subservice organization's management declines to provide a written assertion.** The inclusive method requires that assertion, so Bear Co. must carve out.\n\n**Bear Co.'s affiliate, which agrees to be tested.** This is the answer. A related company that cooperates is the typical case.\n\n**Its controls are not necessary to meet the commitments.** Such a vendor is not a subservice organization at all.",
+      "text": "The answer is that the subservice organization is Bear Co.'s affiliate and agrees to be tested. The inclusive method depends on the subservice organization's cooperation, and a related company that agrees to take part is the typical case.\n\n**A large cloud host with its own SOC 2® report.** Large cloud hosts rarely agree to be tested in a customer's examination, and the host's own SOC 2® report gives users separate assurance about it. Both point to the carve-out method, which is far more common in practice.\n\n**The subservice organization's management declines to provide a written assertion.** The inclusive method requires a written assertion from subservice organization management. Without one, Bear Co. cannot use the inclusive method and must use the carve-out method.\n\n**Bear Co.'s affiliate, which agrees to be tested.** This is the answer. Under the inclusive method, the subservice organization's controls are described and tested, its management provides a written assertion and representations, and the service auditor must be independent of it. That works best with a closely related company, such as another member of the same corporate group, that agrees to take part.\n\n**Its controls are not necessary to meet the commitments.** A vendor whose controls are not necessary is not a subservice organization at all, so neither method applies to it.\n\nManagement chooses the method for each subservice organization, so Bear Co. could include an affiliate that cooperates and carve out other vendors in the same report.",
       "followups": [
         "What does the inclusive method add to the system description?",
         "Why is the carve-out method more common in practice?",
         "Could Bear Co. switch the affiliate to carve-out midway?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00628.mcq-concept.v2",
+      "id": "MCQ-ISC-00628.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Management presents each subservice organization by one of two methods:\n\n| | Inclusive | Carve-out |\n|---|---|---|\n| Vendor's controls | Described and tested | Excluded; CSOCs listed |\n| Vendor assertion | Required | Not required |\n| Independence from vendor | Required | Not required |\n\nInclusive needs the vendor's cooperation, which large providers rarely give. So carve-out is far more common. Inclusive suits a related company that agrees to take part. See [Inclusive and Carve-Out Methods](/isc/soc-engagements/planning-and-performing-soc-engagements#inclusive-and-carve-out-methods).",
+      "text": "This question tests what the inclusive method requires and when a service organization is likely to choose it.\n\nManagement presents each subservice organization by one of two methods:\n\n| Feature | Inclusive method | Carve-out method |\n|---|---|---|\n| Scope | The subservice organization's relevant controls are included | Its controls are excluded |\n| System description | Describes its relevant services, system components, and controls | Describes the nature of its services and lists the CSOCs |\n| Testing | The service auditor tests its controls | The service auditor tests only the service organization's controls for monitoring it |\n| Assertions | Subservice organization management also asserts | Only service organization management asserts |\n| Independence | Required from the subservice organization | Not required |\n\nThe inclusive method gives users one report that covers the whole chain, but it asks a lot of the subservice organization: allowing testing, providing an assertion and representations, and accepting the service auditor's access. Large providers such as major cloud hosts rarely agree, which is why the carve-out method is far more common. The inclusive method is most practical when the subservice organization is closely related to the service organization, such as another member of the same corporate group, and agrees to take part.\n\nSo the circumstance that points to the inclusive method is an affiliate that agrees to be tested. A cloud host with its own SOC 2® report, or a vendor whose management will not assert, points to carve-out, and a vendor whose controls are not necessary is not a subservice organization at all. See [Inclusive and Carve-Out Methods](/isc/soc-engagements/planning-and-performing-soc-engagements#inclusive-and-carve-out-methods).",
       "followups": [
         "What are complementary subservice organization controls?",
         "How do users get assurance about a carved-out vendor?",
         "Who gives written representations under the inclusive method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00628.mcq-explain-choices": 2,
-    "MCQ-ISC-00628.mcq-concept": 2,
+    "MCQ-ISC-00628.mcq-explain-choices": 3,
+    "MCQ-ISC-00628.mcq-concept": 3,
     "MCQ-ISC-00628.mcq-remember": 1
   }
 }

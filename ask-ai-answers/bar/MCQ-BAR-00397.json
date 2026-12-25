@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00397.mcq-concept.v2",
+      "id": "MCQ-BAR-00397.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Just-in-time holds very little inventory. That frees cash and cuts holding costs: return on the money, storage, insurance, and shrinkage. Shrinkage is inventory lost to theft, damage, or errors. Just-in-time can also bring higher prices, more orders, and more stockouts.\n\nNet benefit = holding costs saved - added price, ordering, and stockout costs.\n\nThe savings apply to the $1,500,000 drop in inventory. The price increase applies to all purchases. The margin is thin, so supplier reliability matters. See [Just-in-Time](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#just-in-time).",
+      "text": "This question tests how to weigh a just-in-time system: lower holding costs against higher prices, ordering costs, and supply risk.\n\nJust-in-time receives goods only as they are needed, so the company holds very little inventory. That frees cash and cuts the cost of holding: the return the money could earn, plus storage, insurance, and shrinkage. In exchange, suppliers often charge more for frequent small deliveries, the company places and receives more orders, and with almost no buffer it runs short more often.\n\nThe rule: net annual benefit = holding costs saved on the inventory removed - higher prices, added ordering costs, and added stockout costs.\n\n| Item | Annual amount |\n|---|---:|\n| Cost of money tied up, saved (8% × $1,500,000) | $120,000 |\n| Storage, insurance, and shrinkage saved (6% × $1,500,000) | 90,000 |\n| Higher prices (0.4% × $20,000,000) | (80,000) |\n| More frequent orders and deliveries | (40,000) |\n| Expected cost of added stockouts | (50,000) |\n| Net annual benefit | $40,000 |\n\nNote the two bases: the holding savings apply to the $1,500,000 drop in average inventory, while the price increase applies to all annual purchases. Just-in-time pays here and frees $1,500,000 of cash, but the margin is thin: stockouts $40,000 above the estimate would erase the benefit. That is why the decision turns on how reliable the suppliers are. See [Just-in-Time](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#just-in-time).",
       "followups": [
         "What conditions does just-in-time need to work?",
         "How would just-in-time change Polar's days inventory outstanding?",
         "Why is the stockout estimate the riskiest figure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00397.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00397.mcq-explain-choices": 1,
-    "MCQ-BAR-00397.mcq-concept": 2,
+    "MCQ-BAR-00397.mcq-concept": 3,
     "MCQ-BAR-00397.mcq-steps": 1
   }
 }

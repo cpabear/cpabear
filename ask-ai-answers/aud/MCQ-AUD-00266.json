@@ -3,33 +3,33 @@
   "hash": "da44940c5368",
   "answers": [
     {
-      "id": "MCQ-AUD-00266.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00266.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the CFO's travel expenses are reimbursed without anyone reviewing them. Weak oversight of senior management's spending gives an opportunity to steal.\n\n**A cashier at one of Bear's stores is known to have large gambling debts.** Debts create pressure, a reason to steal, not a way to do it.\n\n**The CFO's travel expenses are reimbursed without anyone reviewing them.** This is the answer. Personal costs could be charged to Bear unnoticed.\n\n**A warehouse clerk often complains that Bear underpays its hourly staff.** Feeling underpaid can help someone justify theft. That is rationalization, not a chance to steal.\n\n**Customers mail their payments to a bank lockbox rather than to Bear's office.** A lockbox keeps payments away from employees, so it reduces opportunity.",
+      "text": "The answer is that the CFO's travel expenses are reimbursed without anyone reviewing them. Inadequate oversight of senior management's expenditures, such as travel and other reimbursements, is one of the control weaknesses that give an opportunity to misappropriate assets.\n\n**A cashier at one of Bear's stores is known to have large gambling debts.** Personal debts create a pressure, a reason to steal. They do not give the cashier a way to do it.\n\n**The CFO's travel expenses are reimbursed without anyone reviewing them.** This is the answer. With no review, the CFO could charge personal costs to Bear and be reimbursed without anyone noticing. That is weak control over assets, the second source of opportunity for misappropriation after the assets themselves.\n\n**A warehouse clerk often complains that Bear underpays its hourly staff.** A belief that the company underpays its staff is a rationalization, the attitude side of the fraud triangle, not an opportunity.\n\n**Customers mail their payments to a bank lockbox rather than to Bear's office.** A bank lockbox keeps customer payments away from employees. It is a control that reduces the opportunity to steal receipts rather than creating one.\n\nThe choices cover the whole fraud triangle: a pressure (the gambling debts), a rationalization (the complaints about pay), an opportunity (the unreviewed reimbursements), and a control that removes an opportunity (the lockbox).",
       "followups": [
         "What procedure responds to unreviewed executive expenses?",
         "What other control weaknesses create an opportunity for theft?",
         "Why does a lockbox reduce the risk of theft?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00266.mcq-concept.v2",
+      "id": "MCQ-AUD-00266.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Opportunity is the means to commit a fraud, not the motive or the mindset. For theft, it comes from assets that are easy to take and from weak control over them. Weak controls include:\n\n- Poor segregation of duties or independent checks\n- Little oversight of senior management's expenses\n- Poor supervision, screening, recordkeeping, or physical safeguards\n- Late or incomplete reconciliations\n- No mandatory vacations for key control roles\n\nAmong Bear's conditions, only the unreviewed CFO reimbursements give a way to steal.\n\nSee [Opportunities for Misappropriation](/aud/audit-planning-and-risk-assessment/fraud-risk#opportunities-for-misappropriation).",
+      "text": "This question tests the second kind of opportunity for misappropriation: weak control over the entity's assets. In the fraud triangle, opportunity is the set of circumstances that allows a fraud to be committed. For misappropriation, AU-C 240 describes two sources: assets that are easy to take and sell, and weak control over the assets. The control weaknesses it lists include:\n\n- Inadequate segregation of duties or independent checks\n- Inadequate oversight of senior management's expenditures, such as travel and other reimbursements\n- Inadequate supervision of employees responsible for assets, for example at remote locations\n- Inadequate screening of job applicants who will have access to assets\n- Inadequate recordkeeping and physical safeguards\n- Reconciliations that are incomplete or late\n- No mandatory vacations for employees who perform key control functions\n\nOpportunity is about the means, not the motive or the mindset. Bear's four conditions sort onto the triangle:\n\n| Condition | Side of the triangle |\n|---|---|\n| The cashier's gambling debts | Incentive or pressure |\n| The CFO's unreviewed travel reimbursements | Opportunity |\n| The clerk's complaints about pay | Attitude or rationalization |\n| Customer payments to a bank lockbox | A control that reduces opportunity |\n\nThe CFO's travel expenses being reimbursed without anyone reviewing them is the condition that most directly gives someone an opportunity to misappropriate Bear's assets. See [Opportunities for Misappropriation](/aud/audit-planning-and-risk-assessment/fraud-risk#opportunities-for-misappropriation).",
       "followups": [
         "How does a remote location weaken control over assets?",
         "What would the auditor review in senior management's expenses?",
         "Why are mandatory vacations a control against theft?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00266.mcq-explain-choices": 2,
-    "MCQ-AUD-00266.mcq-concept": 2,
+    "MCQ-AUD-00266.mcq-explain-choices": 3,
+    "MCQ-AUD-00266.mcq-concept": 3,
     "MCQ-AUD-00266.mcq-remember": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "7c616b8805ee",
   "answers": [
     {
-      "id": "MCQ-FAR-01087.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01087.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $4.00. Basic earnings per share divides net income by the weighted-average shares outstanding. That average is 325,000 shares, and $1,300,000 ÷ 325,000 = $4.00.\n\n**$4.00.** This is the answer. New shares count for 9 months and repurchased shares come out for 3: 300,000 + 40,000 × 9/12 - 20,000 × 3/12.\n\n**$4.06.** This divides by the 320,000 shares outstanding at year-end. Shares must be weighted by how long they were outstanding.\n\n**$4.13.** This takes the repurchased shares out for 9 months, giving 315,000 shares. They were bought October 1, so they are out for only 3 months.\n\n**$4.33.** This divides by the 300,000 shares at the start of the year. It ignores both the issue and the repurchase.",
+      "text": "The answer is $4.00. Basic earnings per share divides net income by the weighted average of the common shares outstanding during the year, with each change in shares weighted by the part of the year it was in effect.\n\n**$4.00.** This is the answer. The weighted average is 300,000 + 40,000 × 9/12 - 20,000 × 3/12 = 300,000 + 30,000 - 5,000 = 325,000 shares, and $1,300,000 ÷ 325,000 = $4.00.\n\n**$4.06.** This divides by the 320,000 shares outstanding at year-end (300,000 + 40,000 - 20,000). The new shares were outstanding for only 9 months, and the treasury shares were outstanding for 9 months before Polar bought them, so the year-end count misstates the year's average.\n\n**$4.13.** This weights the treasury shares by the 9 months before the purchase, subtracting 20,000 × 9/12 = 15,000 and getting 315,000 shares. Treasury shares come out of the count only for the time they are held, October 1 to December 31, which is 3 months.\n\n**$4.33.** This divides by the 300,000 shares at the beginning of the year, ignoring both the April issue and the October purchase.\n\nThe $0.50 dividend does not enter the computation. Dividends on common stock are not subtracted from net income in computing EPS; only preferred dividends are. Polar has no potentially dilutive securities, so diluted EPS is also $4.00.",
       "followups": [
         "Why are treasury shares left out of the denominator?",
         "Why does Bear report EPS on its income statement?",
         "When would diluted EPS differ from basic EPS?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01087.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01087.mcq-explain-choices": 2,
+    "MCQ-FAR-01087.mcq-explain-choices": 3,
     "MCQ-FAR-01087.mcq-concept": 1,
     "MCQ-FAR-01087.mcq-steps": 1
   }

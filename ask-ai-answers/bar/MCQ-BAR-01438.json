@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01438.mcq-concept.v2",
+      "id": "MCQ-BAR-01438.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The EOQ formula is the square root of (2DS ÷ H):\n\n- **Demand (D)** and **cost per order (S)** are on top. Raising them raises the EOQ.\n- **Holding cost (H)** is on the bottom. Raising it lowers the EOQ.\n\nBecause of the square root, the EOQ moves less than its inputs. Doubling D or S raises it about 41%. Doubling H cuts it about 29%.\n\nHere H goes from $4 to $9, a factor of 2.25, so the EOQ is divided by 1.5. See [How the EOQ Responds to Change](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#how-the-eoq-responds-to-change).",
+      "text": "The question tests how the EOQ responds to a change in its inputs. Because the EOQ is a square root, it moves less than its inputs: doubling annual demand or the cost per order raises it by only about 41%, and doubling the holding cost cuts it by about 29%. To double the EOQ, demand or the cost per order must quadruple.\n\nThe rule follows from the formula, EOQ = the square root of (2DS ÷ H). Demand and the cost per order are in the numerator, so the EOQ rises with the square root of an increase in either. The holding cost is in the denominator, so the EOQ falls with the square root of an increase in it.\n\nHere the holding cost rises from $4 to $9, a factor of 2.25. The square root of 2.25 is 1.5, so the EOQ falls from 1,500 to 1,500 ÷ 1.5 = 1,000 units. Computing it fresh gives the same answer: the square root of (2 × 90,000 × $50 ÷ $9) = 1,000. With holding more costly, Kodiak orders smaller amounts more often, 90 orders a year instead of 60, and holds 500 units on average instead of 750.\n\nSee [How the EOQ Responds to Change](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#how-the-eoq-responds-to-change).",
       "followups": [
         "What happens to the EOQ if demand quadruples?",
         "Why can inventory grow more slowly than sales?",
         "What makes up the holding cost of a unit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01438.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01438.mcq-explain-choices": 1,
-    "MCQ-BAR-01438.mcq-concept": 2,
+    "MCQ-BAR-01438.mcq-concept": 3,
     "MCQ-BAR-01438.mcq-steps": 1
   }
 }

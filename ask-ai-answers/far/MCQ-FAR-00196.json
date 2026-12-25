@@ -3,33 +3,33 @@
   "hash": "3c6508121438",
   "answers": [
     {
-      "id": "MCQ-FAR-00196.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00196.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Bear is both entitled and obligated to buy the receivables back before maturity.\" That keeps effective control with Bear.\n\n**The finance company takes the credit risk and may resell the receivables.** This is clearly a sale: Bear has given up control.\n\n**Bear is both entitled and obligated to buy the receivables back before maturity.** This is the answer. The receivables stay on Bear's books, and the cash is a liability.\n\n**Bear guarantees collection of the receivables, and all three control conditions are met.** Recourse alone does not make it a borrowing. It is a sale with a recourse liability.\n\n**The finance company holds back 5% of the price to cover sales returns.** A holdback is common in a sale and says nothing about control.",
+      "text": "The answer is \"Bear is both entitled and obligated to buy the receivables back before maturity.\" A transfer is a sale only if Bear gives up control, and an agreement to repurchase keeps effective control with Bear.\n\n**The finance company takes the credit risk and may resell the receivables.** This is the clearest case of a sale. The receivables are legally isolated, the finance company can pledge or exchange them, and Bear keeps no hold on them. All three conditions are met.\n\n**Bear is both entitled and obligated to buy the receivables back before maturity.** This is the answer. An agreement that both entitles and obligates Bear to repurchase the receivables means Bear keeps effective control, so the transfer fails the third condition. Bear leaves the receivables on its balance sheet, records the cash received as a liability, and treats the finance company's charges as interest.\n\n**Bear guarantees collection of the receivables, and all three control conditions are met.** This is a transfer with recourse, and recourse alone does not make a transfer a borrowing. Since the control conditions are met, it is a sale. Bear records its recourse obligation as a liability at fair value, which increases the loss on the sale.\n\n**The finance company holds back 5% of the price to cover sales returns.** A holdback for returns and allowances is common in a sale, and Bear records it as an amount due from the factor. It has nothing to do with whether control has passed.\n\nThe common thread: credit risk, recourse, and holdbacks change how a sale is measured, but only a loss of control decides whether it is a sale at all.",
       "followups": [
         "How would Bear record the secured borrowing?",
         "What does legal isolation of the receivables mean?",
         "How does a recourse liability change the loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00196.mcq-concept.v2",
+      "id": "MCQ-FAR-00196.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under ASC 860, the test is **control**. A transfer is a sale only if all three are met:\n\n1. The receivables are **legally isolated** from the transferor and its creditors.\n2. The transferee may **pledge or exchange** them.\n3. The transferor keeps **no effective control**, such as an agreement to repurchase.\n\nOtherwise it is a **secured borrowing**: the receivables stay on the balance sheet, the cash is a liability, and the charges are interest.\n\nBear's repurchase agreement fails the third test. Recourse and holdbacks only change how a sale is measured. See [Transfers of Receivables](/far/assets/cash-and-receivables#transfers-of-receivables).",
+      "text": "This question tests the line between selling receivables and borrowing against them.\n\nThe idea in plain English: a company that hands its receivables to a finance company for cash has either sold them or used them as collateral for a loan. The test under ASC 860 is **control**. If Bear has truly given the receivables up, it sold them. If it still has a hold on them, it borrowed.\n\nA transfer is a **sale** only if all three conditions are met:\n\n1. The receivables are **legally isolated** from Bear, beyond the reach of its creditors, even in bankruptcy.\n2. The transferee has the **right to pledge or exchange** them.\n3. Bear does **not keep effective control**, for example through an agreement to repurchase them.\n\nIf any condition fails, the transfer is a **secured borrowing**: the receivables stay on Bear's balance sheet, the cash received is a liability, and the finance company's charges are interest expense.\n\nBear's receivables are legally isolated, so the question turns on the other two conditions:\n\n| Case | Control passed? | Result |\n|---|---|---|\n| Finance company takes credit risk, may resell | Yes | Sale |\n| Bear entitled and obligated to repurchase | No | Secured borrowing |\n| Bear guarantees collection, conditions met | Yes | Sale, with a recourse liability |\n| 5% holdback for returns | Yes | Sale, with a receivable from the factor |\n\nOnly the repurchase agreement keeps control with Bear. See [Transfers of Receivables](/far/assets/cash-and-receivables#transfers-of-receivables).",
       "followups": [
         "How is a pledge of receivables different from an assignment?",
         "What does factoring without recourse mean?",
         "Why does a repurchase agreement keep control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00196.mcq-explain-choices": 2,
-    "MCQ-FAR-00196.mcq-concept": 2,
+    "MCQ-FAR-00196.mcq-explain-choices": 3,
+    "MCQ-FAR-00196.mcq-concept": 3,
     "MCQ-FAR-00196.mcq-remember": 1
   }
 }

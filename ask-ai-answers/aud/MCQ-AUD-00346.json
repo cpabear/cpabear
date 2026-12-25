@@ -3,33 +3,33 @@
   "hash": "ed9a362feb84",
   "answers": [
     {
-      "id": "MCQ-AUD-00346.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00346.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is agreeing record counts and cost totals between the two systems. This shows that what arrived matches what left.\n\n**Backing up the old system's data.** A backup lets Bear recover the original data. It does not compare anything, so missing assets go unnoticed.\n\n**Agreeing record counts and cost totals.** This is the answer. A dropped or duplicated asset changes the count, and a changed cost changes the total.\n\n**The vendor's certification of its conversion tool.** This says the tool can work, not that Bear's records were converted correctly.\n\n**Training the fixed asset accountant.** Training helps people use the new system. It does not check the data moved into it.",
+      "text": "The answer is agreeing record counts and cost totals between the two systems. A conversion can drop, duplicate, or alter thousands of records at once, so the control that matters proves that what arrived in the new system matches what left the old one.\n\n**Backing up the old system's data.** A backup is a sensible precaution: if the conversion fails, Bear can recover the original data. But it does not compare anything. A register that arrives with assets missing or costs truncated would pass straight through a backup unnoticed.\n\n**Agreeing record counts and cost totals.** This is the answer. Bear counts the assets and totals their cost in the old register, does the same in the new system, and investigates every difference. A dropped or duplicated asset changes the count, and a truncated or changed cost changes the total. The business owner signs off before the new system goes live.\n\n**The vendor's certification of its conversion tool.** A certification says the tool can work, not that Bear's data was converted correctly. The errors that matter in a conversion, fields mapped to the wrong place and records dropped, are specific to Bear's own data and setup.\n\n**Training the fixed asset accountant.** Training helps people use the new system after go-live. It does not check the data that was moved into it.\n\nEach wrong choice is a good practice around a conversion. Only the reconciliation tests the conversion itself.",
       "followups": [
         "What is a parallel run, and when is it used?",
         "Who should sign off before the new system goes live?",
         "How does a midyear conversion affect the auditor's tests of controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00346.mcq-concept.v2",
+      "id": "MCQ-AUD-00346.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A data conversion moves balances and records from an old system to a new one. It can damage thousands of records at once: dropped records, cut-off amounts, or fields mapped to the wrong place.\n\nSo the controls prove that what arrived matches what left:\n\n- compare record counts and control totals;\n- investigate every difference;\n- have the business owner sign off before go-live; and\n- sometimes, run both systems side by side and compare results.\n\nFor Bear, that means agreeing the number of assets and their total cost. Backups, vendor certifications, and training do not show completeness or accuracy. See [Data Conversion](/aud/internal-control/information-technology-controls#data-conversion).",
+      "text": "This question tests controls over data conversion. When an entity replaces a system, it moves its balances and master data, such as open invoices, customer and vendor files, and the fixed asset register, from the old system to the new one. A conversion can introduce errors into thousands of records at once: records dropped, amounts truncated, fields mapped to the wrong place.\n\nSo the controls focus on **proving that what arrived matches what left**:\n\n- Compare record counts and control totals between the old system and the new.\n- Investigate every difference.\n- Have the business owner sign off before the new system goes live.\n- Sometimes, run both systems side by side for a period, a parallel run, and compare their results.\n\nData conversion falls under managing program and other changes: the same discipline that applies to changing a program applies to developing or acquiring a new system and to converting its data.\n\nThe chapter's example shows the control at work: before Polar's go-live, the accounting team agrees the 4,812 open invoices and their $9.6 million total in the new system to the old system's closing report, and the controller signs off. Bear can do the same with its fixed asset register, agreeing the number of assets and their total cost between the systems.\n\nA backup, a vendor's certification, and training all help a conversion go smoothly, but none shows that Bear's records came across complete and accurate. See [Data Conversion](/aud/internal-control/information-technology-controls#data-conversion).",
       "followups": [
         "Why does a conversion affect the auditor's risk assessment?",
         "Which IT process covers new systems and data conversions?",
         "Why would a record count alone not be enough?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00346.mcq-explain-choices": 2,
-    "MCQ-AUD-00346.mcq-concept": 2,
+    "MCQ-AUD-00346.mcq-explain-choices": 3,
+    "MCQ-AUD-00346.mcq-concept": 3,
     "MCQ-AUD-00346.mcq-remember": 1
   }
 }

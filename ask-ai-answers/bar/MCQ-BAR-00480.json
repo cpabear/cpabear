@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00480.mcq-concept.v2",
+      "id": "MCQ-BAR-00480.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "After software is in service, upgrades and enhancements are capitalized only if they add functionality the software did not have before. Routine maintenance is expensed.\n\nEven for a qualifying enhancement, only external direct costs, direct payroll, and capitalized interest count. General and administrative overhead is expensed.\n\nDemand forecasting is new, so the module's outside fees and direct payroll are capitalized. See [Which Costs Are Capitalized](/bar/technical-accounting-assets-and-revenue/internally-developed-software#which-costs-are-capitalized).",
+      "text": "This question tests how costs incurred after internal-use software goes into service are treated. Once software is running, most costs just keep it running and are expensed. But a change that makes the software do something new adds to the asset, so it is treated like new development.\n\nThe rule: upgrades and enhancements are capitalized only if they add functionality the software did not have before; routine maintenance is expensed. Even for a qualifying enhancement, only the three qualifying kinds of cost are capitalized: external direct costs, payroll of employees who work directly on it, and capitalized interest. General and administrative overhead is expensed.\n\n| Polar's Year 3 cost | New functionality? | Kind of cost | Treatment |\n|---|---|---|---|\n| Outside programmers' fees, $180,000 | Yes | External direct cost | Capitalize |\n| Payroll for time on the module, $70,000 | Yes | Direct payroll | Capitalize |\n| Routine maintenance and bug fixes, $40,000 | No | Maintenance | Expense |\n| Overhead allocated to the module, $15,000 | Yes | Overhead | Expense |\n\nDemand forecasting is a function the inventory system did not have before, and management approved and committed to funding the module, so its qualifying costs are capitalized: $180,000 + $70,000 = $250,000. See [Which Costs Are Capitalized](/bar/technical-accounting-assets-and-revenue/internally-developed-software#which-costs-are-capitalized).",
       "followups": [
         "What if the module only fixed existing features?",
         "Why is overhead expensed even for qualifying projects?",
         "Is training staff on the new module capitalized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00480.mcq-steps.v2",
+      "id": "MCQ-BAR-00480.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Classify the project.** Forecasting is a function the system did not have before, so the module is an enhancement.\n2. **Keep the qualifying costs.** These are outside programmers' fees of $180,000 and direct payroll of $70,000.\n3. **Expense the rest.** Routine maintenance ($40,000) adds nothing new, and overhead ($15,000) never qualifies.\n4. **Add.** $180,000 + $70,000 = **$250,000**.",
+      "text": "1. **Classify the project.** Forecasting demand is a function the system did not have before, and management approved and committed to funding the module. It is an enhancement, capitalized under the same rules as original development.\n2. **Keep the module's qualifying costs.** Outside programmers' fees are external direct costs, $180,000. Payroll of employees who coded the module, for their time on it, is direct payroll, $70,000.\n3. **Expense the rest.** Routine maintenance and minor bug fixes on the existing system, $40,000, add no functionality. Allocated general and administrative overhead, $15,000, is never a qualifying cost.\n4. **Add.** $180,000 + $70,000 = $250,000.\n\nThe answer is $250,000, and Polar expenses $40,000 + $15,000 = $55,000.\n\nOn the exam, ask two questions of each cost after go-live: does the work add new functionality, and is the cost one of the three qualifying kinds? Only a cost that passes both is capitalized.",
       "followups": [
         "What entry records Polar's Year 3 costs?",
         "Would payroll for maintenance work be capitalized?",
         "What if the employees also worked on other projects?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00480.mcq-explain-choices": 1,
-    "MCQ-BAR-00480.mcq-concept": 2,
-    "MCQ-BAR-00480.mcq-steps": 2
+    "MCQ-BAR-00480.mcq-concept": 3,
+    "MCQ-BAR-00480.mcq-steps": 3
   }
 }

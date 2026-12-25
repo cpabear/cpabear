@@ -3,33 +3,33 @@
   "hash": "7e9c0dc792b5",
   "answers": [
     {
-      "id": "MCQ-AUD-00431.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00431.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the service auditor's competence and independence from the processor. The user auditor must be satisfied with both, and with the standards the report was issued under.\n\n**The service auditor's competence and independence from the processor.** This is the answer. The report is evidence about the processor's controls, so its value depends on who examined them.\n\n**The service auditor's independence from Panda, the user entity.** Wrong party. The service auditor examines the processor, and all its customers get the same report.\n\n**The service auditor's agreement to let Panda's auditor review its working papers.** The user auditor evaluates the report itself and does not need the working papers.\n\n**The service auditor's prior experience auditing Panda's own financial statements.** No relationship with Panda is needed, since the work concerns the processor's controls.",
+      "text": "The answer is the service auditor's competence and independence from the processor. Before using a SOC 1 Type 2 report as audit evidence, the user auditor must be satisfied with the service auditor's professional competence and its independence from the service organization, and with the adequacy of the standards under which the report was issued.\n\n**The service auditor's competence and independence from the processor.** This is the answer. The report is evidence about the processor's controls, so its value depends on who examined them: a CPA who is competent and independent of the organization it is reporting on.\n\n**The service auditor's independence from Panda, the user entity.** This points independence at the wrong party. The service auditor reports on the processor's controls, not on Panda, and the same report goes to all of the processor's customers. Independence from the service organization is what matters.\n\n**The service auditor's agreement to let Panda's auditor review its working papers.** The user auditor evaluates the report itself: the description, the tests, and the results. It does not need access to the service auditor's working papers before using the report.\n\n**The service auditor's prior experience auditing Panda's own financial statements.** The service auditor need not have any relationship with Panda. Its work is on the processor's controls, and it may have no dealings with Panda at all.\n\nEvaluating the service auditor and the report is one step in a sequence. Before relying on the report, Panda's auditor also checks that the controls address Panda's relevant assertions and that the period fits, evaluates the tests and results, covers any gap period, and considers complementary user entity controls.",
       "followups": [
         "Why does independence from the processor matter most?",
         "What does checking relevance and timing involve?",
         "What if the service auditor weren't independent of the processor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00431.mcq-concept.v2",
+      "id": "MCQ-AUD-00431.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A SOC report is evidence about another company's controls, prepared by a CPA the user auditor did not hire or supervise. So before using it, the user auditor must be satisfied with:\n\n- the service auditor's professional competence,\n- the service auditor's independence from the service organization, and\n- the adequacy of the standards under which the report was issued.\n\nIndependence runs to the company being examined, which here is the payroll processor. Panda is only one customer that receives the report, so the service auditor needs no relationship with Panda. See [Using a SOC 1 Report](/aud/internal-control/soc-reports#using-a-soc-1-report).",
+      "text": "This question tests a step in using a SOC 1 report: evaluating the service auditor and the report.\n\nThe idea: a SOC report is evidence about controls at another company, prepared by a CPA the user auditor did not engage and does not supervise. Its value rests on who examined the controls and under what standards, so the user auditor must be satisfied with both before using it.\n\nThe chapter's sequence for using a SOC 1 report:\n\n1. Understand the services.\n2. **Evaluate the service auditor and the report:** the service auditor's professional competence and independence from the service organization, and the adequacy of the standards under which the report was issued.\n3. Check relevance and timing.\n4. Evaluate the tests and results (Type 2).\n5. Address any gap period.\n6. Consider complementary user entity controls.\n\nIndependence runs to the party the service auditor examines. The service auditor examines the processor's description and controls and gives an opinion on them, so it must be independent of the processor. Panda is one of many customers that receive the same report; the service auditor does not report on Panda and needs no relationship with it.\n\nSo Panda's auditor must be satisfied with the service auditor's competence and its independence from the processor. See [Using a SOC 1 Report](/aud/internal-control/soc-reports#using-a-soc-1-report).",
       "followups": [
         "Which attestation standard does a SOC 1 service auditor follow?",
         "How does the auditor check the report's period is appropriate?",
         "Does using the report reduce Panda's auditor's responsibility?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00431.mcq-explain-choices": 2,
-    "MCQ-AUD-00431.mcq-concept": 2,
+    "MCQ-AUD-00431.mcq-explain-choices": 3,
+    "MCQ-AUD-00431.mcq-concept": 3,
     "MCQ-AUD-00431.mcq-remember": 1
   }
 }

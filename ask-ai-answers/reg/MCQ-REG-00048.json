@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00048.mcq-concept.v2",
+      "id": "MCQ-REG-00048.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The three types of audit differ in where they happen and how much they cover.\n\n| Audit type | Where it happens | Scope |\n|---|---|---|\n| Correspondence audit | Entirely by mail | Documents supporting a specific item, such as charitable contributions |\n| Office audit | At a local IRS office, where the taxpayer brings records | Usually limited to a few issues |\n| Field audit | At the taxpayer's home or place of business, by a revenue agent | The most comprehensive |\n\nOnly the field audit statement matches this table. See [Types of Audits](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#types-of-audits).",
+      "text": "This question tests the three types of IRS audits. In plain English, they differ in two ways: where the audit happens, and how much of the return it covers. The more of the return the IRS wants to examine, the closer it comes to the taxpayer's own books.\n\n| Audit type | Where it happens | Scope |\n|---|---|---|\n| Correspondence audit | Entirely by mail | Documents supporting a specific item, such as charitable contributions |\n| Office audit | At a local IRS office, where the taxpayer brings records | Usually limited to a few issues |\n| Field audit | At the taxpayer's home or place of business, by a revenue agent | The most comprehensive |\n\nEach statement in the question pairs a type with a place or a scope, so the task is to check each pairing against the table. A correspondence audit is by mail, not at the business, and it is the narrowest, not the most comprehensive. An office audit is limited to a few issues, not every item. Only the field audit statement matches: a revenue agent examines the books and records at the taxpayer's home or place of business. See [Types of Audits](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#types-of-audits).",
       "followups": [
         "Who conducts a field audit?",
         "Why did Panda Industries get a field audit?",
         "Is a math error notice a kind of audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00048.mcq-explain-choices": 1,
-    "MCQ-REG-00048.mcq-concept": 2,
+    "MCQ-REG-00048.mcq-concept": 3,
     "MCQ-REG-00048.mcq-remember": 1
   }
 }

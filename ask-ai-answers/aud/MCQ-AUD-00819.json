@@ -3,9 +3,9 @@
   "hash": "163b34ae9eba",
   "answers": [
     {
-      "id": "MCQ-AUD-00819.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00819.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an emphasis-of-matter paragraph citing the note on the restatement. Bear is correcting a material misstatement in released statements, so the auditor audits the revision and issues a new report that says so.\n\n**No new report, because the original report has already been released to users.** The original covers statements Bear no longer presents, so the revised ones need a new report.\n\n**An emphasis-of-matter paragraph citing the note on the restatement.** This is the answer. The paragraph tells users that the statements were restated and where to read why.\n\n**The original report's wording, redated to the date of the revision.** A new date alone does not tell readers that the statements changed or why.\n\n**A qualified opinion, because the original statements were misstated.** The new report covers the corrected statements, which no longer contain the misstatement.",
+      "text": "The answer is an emphasis-of-matter paragraph citing the note on the restatement. When management revises statements that have already been released, the auditor audits the revision and issues a new report. Because this revision corrects a material misstatement, the new report includes an emphasis-of-matter paragraph that says the statements have been restated and refers to the note that explains the correction.\n\n**No new report, because the original report has already been released to users.** Release does not end the matter once a subsequently discovered fact leads to revised statements. The original report covers statements Bear no longer presents, so the auditor issues a new report on the revised ones.\n\n**An emphasis-of-matter paragraph citing the note on the restatement.** This is the answer. The $700,000 of consigned goods belonged to another company, so Bear's year-end inventory was overstated, a fact that existed at the report date. The paragraph tells users that the statements they first received have been replaced, and where to read why. The auditor also assesses whether management's steps to inform those who received the original statements are timely and appropriate.\n\n**The original report's wording, redated to the date of the revision.** A new date alone gives readers no signal that the statements changed. Someone comparing the two sets could not tell why the inventory figure differs.\n\n**A qualified opinion, because the original statements were misstated.** The new report covers the revised statements, which correct the overstatement. A qualified opinion answers a misstatement that remains; here none does. The earlier error is explained in the note, not held against the corrected statements.",
       "followups": [
         "What if Bear's management refused to revise the statements?",
         "How does the auditor judge management's notice to users?",
@@ -15,9 +15,9 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00819.mcq-concept.v3",
+      "id": "MCQ-AUD-00819.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "For a subsequently discovered fact after release, the auditor discusses it with management and those charged with governance and determines whether revision is needed. If management **revises** to correct a material misstatement, the auditor:\n\n- performs procedures on the revision;\n- issues a new report with an emphasis-of-matter paragraph that says the statements were restated and refers to the note on the correction; and\n- assesses whether management's steps to inform recipients are timely and appropriate.\n\nUsers may hold two sets of statements, so the paragraph explains the difference. Bear's revised statements are fairly stated, so the opinion is not qualified.\n\nIf the new opinion differed from the earlier one, the report would also have to describe the earlier opinion and the reasons for the change.\n\nSee [After the Report Is Released](/aud/completing-the-audit-and-reporting/subsequent-events#after-the-report-is-released).",
+      "text": "This question tests what the auditor's new report says when released statements are revised for a subsequently discovered fact.\n\nA subsequently discovered fact existed at the report date and, had the auditor known of it, might have changed the report. When the auditor learns of one after the report has been released, it discusses the matter with management and those charged with governance, determines whether the statements need revision, and asks how management intends to address it. If management **revises** the statements to correct a material misstatement, the auditor:\n\n- performs the necessary procedures on the revision;\n- issues a new report on the revised statements, with an **emphasis-of-matter paragraph** that says they have been restated and refers to the note that explains the correction; and\n- assesses whether management's steps to inform anyone who received the original statements are timely and appropriate.\n\nThe paragraph has a job. Users may hold two sets of statements, and it tells them that the numbers changed and where to read why. The new report describes the earlier report itself, its date and its type of opinion, only if the new opinion differs from the earlier one.\n\nFor Bear, $700,000 of goods held on consignment for another company were counted in year-end inventory, overstating it. Management revised the statements and will notify the bank and others, and the auditor audited the revision. The revised statements are fairly stated, so the opinion is not qualified, and a simple redate would hide the change. See [After the Report Is Released](/aud/completing-the-audit-and-reporting/subsequent-events#after-the-report-is-released).",
       "followups": [
         "When would the new opinion differ from the earlier one?",
         "What if the report had not been released yet?",
@@ -28,8 +28,8 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00819.mcq-explain-choices": 3,
-    "MCQ-AUD-00819.mcq-concept": 3,
+    "MCQ-AUD-00819.mcq-explain-choices": 4,
+    "MCQ-AUD-00819.mcq-concept": 4,
     "MCQ-AUD-00819.mcq-remember": 1
   }
 }

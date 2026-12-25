@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00979.mcq-concept.v2",
+      "id": "MCQ-BAR-00979.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A government using the modified approach presents RSI schedules of recent condition assessments and of estimated and actual preservation costs.\n\nIt discusses significant changes in assessed condition, and differences between estimated and actual costs, in the notes to RSI beside those schedules. GASB 34 had put this discussion in MD&A. GASB 103 moved it out, so the explanation sits next to its data.\n\nBudget variance analysis moved the same way, to the notes to RSI beside the budgetary comparison schedules. See [The Five Required Sections](/bar/governmental-financial-statements/managements-discussion-and-analysis#the-five-required-sections).",
+      "text": "This question tests one of the two topics GASB 103 moved out of MD&A.\n\nThe idea: under GASB 34, MD&A had eight required topics, including a discussion of infrastructure reported under the modified approach. GASB 103 replaced those eight topics with five sections and placed the modified approach discussion where its numbers are: beside the RSI schedules that report the roads' condition and preservation costs. The explanation now sits next to the data it explains.\n\nThe rule: a government using the modified approach presents RSI schedules of recent condition assessments and of estimated and actual preservation costs. Discussion of significant changes in assessed condition and of differences between estimated and actual preservation costs goes in the notes to RSI, beside those schedules. Budget variance analysis moved the same way, to the notes to RSI beside the budgetary comparison schedules.\n\n| Topic | Under GASB 34 | Under GASB 103 |\n|---|---|---|\n| Modified approach infrastructure discussion | MD&A | Notes to RSI, beside the condition schedules |\n| Budget variance analysis | MD&A | Notes to RSI, beside the budgetary comparison schedules |\n\nSo Grizzly County discusses its road network's condition and preservation costs in the notes to RSI. See [The Five Required Sections](/bar/governmental-financial-statements/managements-discussion-and-analysis#the-five-required-sections).",
       "followups": [
         "What are MD&A's five sections under GASB 103?",
         "Is the modified approach mentioned in the accounting policies note?",
         "Do older study materials still list eight MD&A topics?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00979.mcq-explain-choices": 1,
-    "MCQ-BAR-00979.mcq-concept": 2,
+    "MCQ-BAR-00979.mcq-concept": 3,
     "MCQ-BAR-00979.mcq-remember": 1
   }
 }

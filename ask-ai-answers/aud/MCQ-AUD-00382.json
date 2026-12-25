@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00382.mcq-concept.v2",
+      "id": "MCQ-AUD-00382.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "At the posting step, a purchase can go to the wrong account, which threatens **classification**, or to the wrong period, which threatens **cutoff**. Check each fact: the services happened, the period is right, and Grizzly owes the firm. Only the account is wrong.\n\nThe design gap is that clerks choose accounts with no review, so every invoice is exposed. Default coding by vendor, or review of large invoices' coding, would help. See [What Could Go Wrong](/aud/internal-control/business-processes-and-walkthroughs#what-could-go-wrong).",
+      "text": "This question tests how a what-could-go-wrong analysis ties a weakness at one step of a process to one assertion.\n\nAt each step where data is created, changed, moved, or summarized, the auditor asks what could go wrong. At the posting step of Grizzly's purchasing process, the chapter lists two things: a purchase can be coded to the wrong account, which threatens **classification**, or to the wrong period, which threatens **cutoff**.\n\nThe way to pin down the assertion is to check each fact in the stem against the assertion it rules in or out:\n\n| Fact in the stem | What it shows | Assertion |\n|---|---|---|\n| Legal services were received and billed | The purchase happened | Occurrence is fine |\n| Recorded in November, when received and billed | The period is right | Cutoff is fine |\n| Grizzly owes the law firm | The liability is Grizzly's | Rights and obligations are fine |\n| Coded to advertising expense | The account is wrong | Classification is at risk |\n\nThe weakness is in the design: clerks choose the account for each invoice and no one reviews the coding. That leaves classification exposed on every invoice, not just this one. A control such as default account coding by vendor, or a review of the coding on invoices over a set amount, would address it. See [What Could Go Wrong](/aud/internal-control/business-processes-and-walkthroughs#what-could-go-wrong).",
       "followups": [
         "Can an automated control prevent coding errors like this?",
         "How do WCGWs affect the data an entity produces?",
         "Which assertions are at risk at the month-end step?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00382.mcq-explain-choices": 1,
-    "MCQ-AUD-00382.mcq-concept": 2,
+    "MCQ-AUD-00382.mcq-concept": 3,
     "MCQ-AUD-00382.mcq-remember": 1
   }
 }

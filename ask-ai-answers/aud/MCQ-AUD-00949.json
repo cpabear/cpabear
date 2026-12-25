@@ -3,33 +3,33 @@
   "hash": "7e5cffaf2675",
   "answers": [
     {
-      "id": "MCQ-AUD-00949.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00949.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that management believes the schedule is presented fairly. AU-C 725 requires management to represent that supplementary information, including its form and content, is fairly presented under the applicable criteria.\n\n**That management believes the schedule is presented fairly.** This is the answer. It is one of the required representations.\n\n**That the auditor has audited the schedule as a separate financial statement.** The auditor reports on it only in relation to the statements as a whole. A representation also states management's views, not the auditor's work.\n\n**That the allocation methods are the same as those used in the prior year.** That would be false, since Bear changed its rent allocation. Management must describe the change and why.\n\n**That the schedule will not be distributed without the audited statements.** An availability representation applies only when the schedule is not presented with the audited statements.",
+      "text": "The answer is that management believes the schedule is presented fairly. AU-C 725 requires management to represent that it believes the supplementary information, including its form and content, is fairly presented in accordance with the applicable criteria.\n\n**That management believes the schedule is presented fairly.** This is the answer. When the auditor reports on supplementary information in relation to the financial statements as a whole, the representations about it are management's: its responsibility for presenting the information under the applicable criteria, its belief that the information is fairly presented, whether the methods of measurement or presentation changed and why, and any significant assumptions or interpretations underlying it. This choice is the second of those.\n\n**That the auditor has audited the schedule as a separate financial statement.** Wrong on two counts. The auditor reports on the schedule only in relation to the statements as a whole and does not audit it as a separate statement. And a representation letter holds management's statements about its own responsibilities and beliefs, not statements about the auditor's work.\n\n**That the allocation methods are the same as those used in the prior year.** This would be untrue. Bear changed how it allocates rent among departments this year, so the representation about methods must state the change and the reason for it. The required representation is about whether the methods changed, and here the honest answer is yes.\n\n**That the schedule will not be distributed without the audited statements.** The availability representation applies only when the supplementary information is not presented with the audited statements, and even then it promises that management will make the audited statements readily available to the schedule's users, not that the schedule will stay with them. Bear's schedule is presented with the audited statements, so this representation does not apply.",
       "followups": [
         "What does reporting \"in relation to\" the statements mean?",
         "How should the letter describe Bear's rent allocation change?",
         "Are these representations dated as of the report date too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00949.mcq-concept.v2",
+      "id": "MCQ-AUD-00949.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When the auditor reports on supplementary information in relation to the statements as a whole, management must put its view of it in writing. AU-C 725 requires representations on:\n\n1. Management's responsibility for presenting it under the applicable criteria.\n2. Its belief that it is fairly presented, including form and content.\n3. Whether methods changed, and why.\n4. Significant assumptions or interpretations.\n\nIf it is not presented with the audited statements, management also promises to make the audited statements readily available. Here the change in rent allocation must be disclosed. See [Representations About Supplementary Information](/aud/completing-the-audit-and-reporting/sample-audit-letters#representations-about-supplementary-information).",
+      "text": "This question tests the extra representations the auditor obtains when it also reports on supplementary information.\n\nThe representation letter grows with the engagement. When the auditor is engaged to report on supplementary information, such as a schedule of operating expenses, in relation to the financial statements as a whole, management must put its own view of that information in writing, just as it does for the statements.\n\nAU-C 725 requires representations covering:\n\n1. management's acknowledgment of its responsibility for presenting the supplementary information in accordance with the applicable criteria;\n2. management's belief that the information, including its form and content, is fairly presented in accordance with those criteria;\n3. whether the methods of measurement or presentation changed from the prior period and, if so, the reasons; and\n4. any significant assumptions or interpretations underlying the measurement or presentation.\n\nWhen the information will **not** be presented with the audited statements, management also represents that it will make the audited statements readily available to the information's users no later than the date it issues the information and the auditor's report on it. These items join the letter as additional numbered representations, dated as of the report date like the rest.\n\nBear's schedule is presented with the audited statements, so the availability representation does not apply. Bear changed its rent allocation, so the methods representation must describe the change and its reason, not deny it. A statement that the auditor audited the schedule separately is neither true nor management's to make. That leaves management's belief that the schedule is fairly presented, which is required. See [Representations About Supplementary Information](/aud/completing-the-audit-and-reporting/sample-audit-letters#representations-about-supplementary-information).",
       "followups": [
         "What if Bear issued the schedule separately from the statements?",
         "Why are these representations added to the same letter?",
         "How does the auditor learn about the methods used?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00949.mcq-explain-choices": 2,
-    "MCQ-AUD-00949.mcq-concept": 2,
+    "MCQ-AUD-00949.mcq-explain-choices": 3,
+    "MCQ-AUD-00949.mcq-concept": 3,
     "MCQ-AUD-00949.mcq-remember": 1
   }
 }

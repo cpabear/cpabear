@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00625.mcq-concept.v2",
+      "id": "MCQ-FAR-00625.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Immediately after the acquisition, the only adjustment is the elimination entry:\n\n1. Start with the parent's balance sheet after it recorded the purchase.\n2. Remove the investment.\n3. Add all of the subsidiary's assets and liabilities at fair value.\n4. Add goodwill, and add the noncontrolling interest to equity.\n\nThe parent's own assets and liabilities stay at carrying amounts. The investment comes out because the subsidiary's actual assets and liabilities replace it.\n\nSee [The Consolidated Balance Sheet on the Acquisition Date](/far/special-topics-and-transactions/business-combinations#the-consolidated-balance-sheet-on-the-acquisition-date).",
+      "text": "This question tests how to build a consolidated balance sheet on the acquisition date.\n\n\"Immediately after the acquisition\" means the elimination entry is the only adjustment: Polar has earned nothing for the group yet, and there are no intercompany transactions to remove. The chapter's method:\n\n1. Start from the parent's own balance sheet after it has recorded the acquisition. The cash it paid has already left its books, and its investment in the subsidiary is an asset.\n2. Remove the investment.\n3. Add all of the subsidiary's assets and liabilities at fair value, each in full.\n4. Add goodwill, and add the noncontrolling interest to equity.\n\nThe parent's own assets and liabilities stay at their carrying amounts. For Bear and Polar, goodwill is ($540,000 + $60,000) - ($620,000 - $150,000) = $130,000, and:\n\n| | Assets | Liabilities | Equity |\n|---|---:|---:|---:|\n| Bear, after the purchase | $1,800,000 | $600,000 | $1,200,000 |\n| Remove the investment | (540,000) | | |\n| Polar at fair value | 620,000 | 150,000 | |\n| Goodwill | 130,000 | | |\n| Noncontrolling interest | | | 60,000 |\n| Consolidated | $2,010,000 | $750,000 | $1,260,000 |\n\nThe two sides balance, $750,000 + $1,260,000 = $2,010,000, a useful check on the work. See [The Consolidated Balance Sheet on the Acquisition Date](/far/special-topics-and-transactions/business-combinations#the-consolidated-balance-sheet-on-the-acquisition-date).",
       "followups": [
         "Do Bear's own assets ever get remeasured to fair value?",
         "Why is the noncontrolling interest added to equity?",
         "What does the elimination entry look like for this acquisition?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00625.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00625.mcq-explain-choices": 1,
-    "MCQ-FAR-00625.mcq-concept": 2,
+    "MCQ-FAR-00625.mcq-concept": 3,
     "MCQ-FAR-00625.mcq-steps": 1
   }
 }

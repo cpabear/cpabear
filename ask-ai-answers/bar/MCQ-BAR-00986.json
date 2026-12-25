@@ -3,33 +3,33 @@
   "hash": "adc1bd4af43a",
   "answers": [
     {
-      "id": "MCQ-BAR-00986.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00986.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Move it to RSI and add an original-to-final variance column.\" GASB 103 removed the choice of where the comparison goes and whether it shows variance columns.\n\n**Report the actual amounts on the GAAP basis.** The draft is already right. Actual amounts stay on the budgetary basis.\n\n**Remove the original budget column.** GASB 103 requires both the original and final budget columns.\n\n**Keep it among the basic statements and add an original-to-final column.** This fixes the column but not the location. The comparison is now RSI only.\n\n**Move it to RSI and add an original-to-final variance column.** This is the answer. The schedule goes after the notes and shows both variance columns. Significant variances are explained in the notes to RSI.",
+      "text": "The answer is \"Move it to RSI and add an original-to-final variance column.\" GASB 103 took away two choices that the older GASB 34 rules allowed: where the comparison goes and whether it shows variance columns. The draft fails on both.\n\n**Report the actual amounts on the GAAP basis.** The draft already has this right. The actual column stays on the budgetary basis, the same basis as the budget, so it shows whether the city complied with the budget. Differences from GAAP are reconciled separately.\n\n**Remove the original budget column.** GASB 103 requires both budget columns, the original and the final, so readers can see how much the budget changed during the year. Removing one would make the draft less compliant, not more.\n\n**Keep it among the basic statements and add an original-to-final column.** This fixes the columns but not the location. Under GASB 103 the comparison is presented only as required supplementary information; the option to present it as a basic financial statement is gone.\n\n**Move it to RSI and add an original-to-final variance column.** This is the answer. The schedule moves to RSI, after the notes to the basic financial statements, and shows the original budget, the final budget, actual amounts on the budgetary basis, and two variance columns: original to final and final to actual. Significant variances in both columns are explained in the notes to RSI.",
       "followups": [
         "Why does the schedule need both budget columns?",
         "What goes in the notes to RSI?",
         "Does the auditor's opinion cover the schedule once it is RSI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00986.mcq-concept.v2",
+      "id": "MCQ-BAR-00986.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "GASB 103, effective for fiscal years beginning after June 15, 2025, removed two choices GASB 34 allowed:\n\n| Feature | GASB 34 | GASB 103 |\n|---|---|---|\n| Location | Basic statement or RSI | RSI only |\n| Variance columns | Optional | Original to final, and final to actual |\n\nThe schedule now has original budget, final budget, both variances, and actual amounts on the budgetary basis. Significant variances are explained in the notes to RSI. Bear City must move its draft to RSI and add the missing column. See [Presentation Under GASB 103](/bar/governmental-financial-statements/budgetary-comparison-reporting#presentation-under-gasb-103).",
+      "text": "This question tests how GASB Statement No. 103 changed the presentation of budgetary comparisons. GASB 103 applies to fiscal years beginning after June 15, 2025.\n\nThe idea: under the older GASB 34 rules, a government had two choices. It could present the comparison as a basic financial statement or as RSI, and it could include or leave out variance columns. GASB 103 removed both choices, so every government now presents the comparison the same way.\n\n| Feature | Older GASB 34 rules | GASB 103 |\n|---|---|---|\n| Location | Basic financial statement or RSI | RSI only |\n| Variance columns | Optional | Required: original to final, and final to actual |\n\nThe required schedule has five columns: original budget, final budget, the original-to-final variance, actual amounts on the budgetary basis, and the final-to-actual variance. Significant variances in both variance columns are explained in the notes to RSI. Because the schedule is RSI, it sits after the notes to the basic statements and is not covered by the auditor's opinion on those statements.\n\nBear City's draft follows the old rules: it sits among the basic statements and has only the final-to-actual column. Its budget columns and its budgetary-basis actual column are already right. So the city must move the schedule to RSI and add the original-to-final variance column. See [Presentation Under GASB 103](/bar/governmental-financial-statements/budgetary-comparison-reporting#presentation-under-gasb-103).",
       "followups": [
         "What does the original-to-final variance column show?",
         "How are favorable and unfavorable variances labeled?",
         "What if the actual column were on the GAAP basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00986.mcq-explain-choices": 2,
-    "MCQ-BAR-00986.mcq-concept": 2,
+    "MCQ-BAR-00986.mcq-explain-choices": 3,
+    "MCQ-BAR-00986.mcq-concept": 3,
     "MCQ-BAR-00986.mcq-remember": 1
   }
 }

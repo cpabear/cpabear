@@ -3,33 +3,33 @@
   "hash": "1e22475f7526",
   "answers": [
     {
-      "id": "MCQ-AUD-00108.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00108.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Kodiak's board replaces its CEO and its CFO. A change in senior management usually calls for a revised letter, so the new officers acknowledge management's responsibilities.\n\n**The firm assigns a new senior to the engagement.** The firm's own staffing does not change the terms or management's responsibilities.\n\n**Kodiak's board replaces its CEO and its CFO.** This is the answer. The people now responsible for the statements and controls have not agreed to the terms.\n\n**Kodiak's revenue grows 4%, in line with its industry.** Only a significant change in size or nature counts, such as an acquisition that doubles the company.\n\n**Kodiak renews its bank loan on the same terms.** The renewal changes neither the business nor what users need, so the audit terms still fit.",
+      "text": "The answer is that Kodiak's board replaces its CEO and its CFO. A change in senior management is one of the circumstances that usually make a new or revised engagement letter appropriate, so that the new officers understand and acknowledge management's responsibilities.\n\n**The firm assigns a new senior to the engagement.** A change in the audit team is the firm's own staffing decision. It does not change the terms of the engagement or management's responsibilities, so it gives no reason to revise the letter.\n\n**Kodiak's board replaces its CEO and its CFO.** This is the answer. The officers who agreed to the original terms are gone, and the people now responsible for the financial statements and internal control have never acknowledged those responsibilities. A revised letter puts the terms in front of them.\n\n**Kodiak's revenue grows 4%, in line with its industry.** A significant change in the nature or size of the business can call for a revised letter, but ordinary growth in line with the industry is not one. The chapter's example of a significant change is an acquisition that doubles a company's size and adds a new segment.\n\n**Kodiak renews its bank loan on the same terms.** A renewal on the same terms changes neither the business nor the users' needs, so it gives no reason to revise the terms of the audit.\n\nThat Kodiak's management has always understood the audit removes one possible trigger, a sign of misunderstanding, and leaves the management change as the only real one.",
       "followups": [
         "Does a recurring nonissuer need a new letter every year?",
         "What if Kodiak switched to a new reporting framework?",
         "How is this different for an issuer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00108.mcq-concept.v3",
+      "id": "MCQ-AUD-00108.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A nonissuer does not need a new engagement letter every year. The auditor checks each year whether the terms need revising, and if not, reminds management of them.\n\nA new or revised letter is usually appropriate when there is:\n\n- a change in senior management or in those charged with governance;\n- a significant change in ownership, or in the nature or size of the business;\n- a change in legal or regulatory requirements, or in the financial reporting framework; or\n- any sign that management misunderstands the objective or scope of the audit.\n\nOf the four events, only the new CEO and CFO is on this list.\n\nSee [Recurring Engagements](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#recurring-engagements).",
+      "text": "This question tests when a continuing nonissuer client needs a new or revised engagement letter. Under AU-C 210, a new letter is not required every year, but each year the auditor assesses whether circumstances require revising the terms, and reminds management of them when they do not.\n\nThe idea behind the triggers is that the letter reflects an agreement between particular people about a particular engagement. When either side of that agreement changes in a way that matters, the letter should catch up. A new or revised letter is usually appropriate when there is:\n\n- a change in senior management or in those charged with governance;\n- a significant change in ownership, or in the nature or size of the business;\n- a change in legal or regulatory requirements, or in the financial reporting framework; or\n- any sign that management misunderstands the objective or scope of the audit.\n\nEach of the four events in the question can be tested against that list:\n\n| Event | Trigger? |\n|---|---|\n| New senior on the audit team | No: a firm staffing decision, not a change at the client |\n| New CEO and CFO | Yes: a change in senior management |\n| Revenue up 4%, in line with industry | No: not a significant change in size |\n| Loan renewed on the same terms | No: nothing about the business or users changes |\n\nSo the board's replacement of the CEO and CFO is the event most likely to lead to a revised letter. See [Recurring Engagements](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#recurring-engagements).",
       "followups": [
         "What would make a change in size significant?",
         "What if the new CFO refused to acknowledge management's responsibilities?",
         "Does the revised letter need all the required elements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00108.mcq-explain-choices": 3,
-    "MCQ-AUD-00108.mcq-concept": 3,
+    "MCQ-AUD-00108.mcq-explain-choices": 4,
+    "MCQ-AUD-00108.mcq-concept": 4,
     "MCQ-AUD-00108.mcq-remember": 1
   }
 }

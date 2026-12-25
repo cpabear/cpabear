@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00370.mcq-concept.v3",
+      "id": "MCQ-TCP-00370.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A distribution can leave inside and outside basis out of step. If the partner recognizes gain, or takes property at less than the partnership's basis, the remaining assets keep their old bases, so appreciation could be taxed again. With a §754 election, §734(b) **increases** the basis of the remaining property by:\n\n1. the gain the distributee recognizes, and\n2. the partnership's basis in the distributed property minus the partner's basis in it.\n\nSam's $35,000 of cash exceeds $30,000 of basis by a $5,000 gain, and the land loses its $20,000 basis. Both are added.\n\nThe adjustment benefits all remaining partners. Under §755, the gain part goes to capital gain property, the rest to property like the land. See [The Partnership's Basis After a Distribution (§734(b))](/tcp/entity-tax-compliance/partnerships#the-partnerships-basis-after-a-distribution-734b).",
+      "text": "This question tests the §734(b) adjustment to the partnership's basis after a distribution.\n\nA distribution can open a gap between inside and outside basis. When a partner recognizes gain because cash exceeds outside basis, or takes property at less than the partnership's basis in it, the partnership's remaining assets keep their old bases. The same appreciation could then be taxed again later. With a §754 election in effect, §734(b) closes the gap by **increasing** the basis of the partnership's remaining property by:\n\n1. the gain the distributee partner recognizes, and\n2. the excess of the partnership's basis in the distributed property over the partner's basis in it.\n\n| Item | Amount |\n|---|---:|\n| Cash distributed | $35,000 |\n| Sam's outside basis | 30,000 |\n| Sam's recognized gain | $5,000 |\n| Kodiak's basis in the land | $20,000 |\n| Sam's basis in the land (nothing left after the cash) | 0 |\n| Basis the land lost | $20,000 |\n| §734(b) increase: $5,000 + $20,000 | $25,000 |\n\nThe adjustment belongs to Kodiak, so it benefits every remaining partner, unlike a §743(b) adjustment, which belongs to one buyer. Under §755, the part for Sam's recognized gain goes to capital gain property, and the part for the basis difference goes to remaining property of the same kind as the land. See [The Partnership's Basis After a Distribution (§734(b))](/tcp/entity-tax-compliance/partnerships#the-partnerships-basis-after-a-distribution-734b).",
       "followups": [
         "What is a substantial basis reduction?",
         "What adjustment would a liquidating loss trigger?",
         "Why does Sam's gain call for a basis increase?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00370.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00370.mcq-explain-choices": 2,
-    "MCQ-TCP-00370.mcq-concept": 3,
+    "MCQ-TCP-00370.mcq-concept": 4,
     "MCQ-TCP-00370.mcq-steps": 2
   }
 }

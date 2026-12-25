@@ -3,33 +3,33 @@
   "hash": "bceb149e62d8",
   "answers": [
     {
-      "id": "MCQ-AUD-00187.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00187.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is May 14, Year 2. A nonissuer's file must be assembled within 60 days after the report release date (AU-C 230). From March 15: 16 days left in March, 30 in April, and 14 in May make 60.\n\n**March 29, Year 2.** This is 14 days after release, the PCAOB period (AS 1000) for issuers.\n\n**April 30, Year 2.** This counts 60 days from the report date, March 1. The clock starts at release.\n\n**May 14, Year 2.** This is the answer: March 15 plus 60 days.\n\n**March 15, Year 7.** This is the end of the minimum 5-year retention period, not the assembly deadline.",
+      "text": "The answer is May 14, Year 2. Bear is a nonissuer, so AICPA standards apply, and AU-C 230 requires the final audit file to be assembled no later than 60 days after the report release date. Counting from March 15, Year 2: 16 days remain in March, 30 days in April make 46, and 14 more days reach May 14.\n\n**March 29, Year 2.** This is 14 days after the report release date, the PCAOB's documentation completion period under AS 1000 for issuer audits. Bear is a nonissuer, so the AICPA's 60 days apply.\n\n**April 30, Year 2.** This counts 60 days from the report date, March 1: 30 days remain in March and 30 in April. The period runs from the report release date, the date the auditor grants permission to use the report, which is two weeks later.\n\n**May 14, Year 2.** This is the answer: March 15 plus 60 days.\n\n**March 15, Year 7.** This is the end of the minimum retention period for nonissuer documentation, at least 5 years from the report release date. Retention is how long the file must be kept. Assembly has to be completed much sooner, within 60 days.\n\nThe fiscal year-end, December 31, Year 1, is there to distract. Neither the completion period nor the retention period counts from the end of the year audited.",
       "followups": [
         "What deadline would apply if Bear were an issuer?",
         "Can anything be deleted from the file after May 14?",
         "How is the report date different from the release date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00187.mcq-concept.v2",
+      "id": "MCQ-AUD-00187.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Two clocks, both starting at the **report release date** (when the client may use the report), not the report date or year-end:\n\n| | AICPA (nonissuers) | PCAOB (issuers) |\n|---|---|---|\n| Assemble the final file | Within 60 days | Within 14 days |\n| Keep it | At least 5 years | 7 years |\n\nAfter the completion date, nothing may be deleted before the retention period ends. AS 1000 cut the PCAOB period from 45 days, so older materials may still say 45. See [Audit Documentation Basics](/aud/audit-planning-and-risk-assessment/planning-the-audit#audit-documentation-basics).",
+      "text": "This question tests the documentation completion date. After the auditor's report is released, the auditor has a limited time to assemble the final audit file, and then must keep it for a set period:\n\n| | AICPA (nonissuers) | PCAOB (issuers) |\n|---|---|---|\n| Documentation completion date | No later than 60 days after the report release date | No later than 14 days after the report release date |\n| Retention | At least 5 years from the report release date | 7 years from the report release date |\n\nTwo ideas drive the question. First, both periods run from the **report release date**, the date the auditor grants the client permission to use the report, not from the report date or the year-end. Second, assembly and retention are different clocks: one says when the file must be complete, the other says how long it must be kept. After the completion date, nothing may be deleted or discarded before the end of the retention period.\n\nThe PCAOB's 14-day period came with AS 1000, which replaced the former 45-day period for audits of fiscal years beginning on or after December 15, 2024, so older study materials may still show 45 days.\n\nFor Bear Co., a nonissuer, the report is dated March 1, Year 2, and released March 15, Year 2. The 60 days run from March 15: 16 days to the end of March, 30 in April, and 14 in May, so the file must be assembled by May 14, Year 2. The documentation must then be kept at least until March 15, Year 7. See [Audit Documentation Basics](/aud/audit-planning-and-risk-assessment/planning-the-audit#audit-documentation-basics).",
       "followups": [
         "Who must be able to understand the audit documentation?",
         "What belongs in the current file versus the permanent file?",
         "When did the PCAOB's 14-day period take effect?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00187.mcq-explain-choices": 2,
-    "MCQ-AUD-00187.mcq-concept": 2,
+    "MCQ-AUD-00187.mcq-explain-choices": 3,
+    "MCQ-AUD-00187.mcq-concept": 3,
     "MCQ-AUD-00187.mcq-remember": 1
   }
 }

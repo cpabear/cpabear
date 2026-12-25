@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00420.mcq-concept.v2",
+      "id": "MCQ-BAR-00420.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The effective cost of commercial paper is annual cost ÷ the money the company can actually use.\n\n- **The discount is the interest.** The issuer receives less than the face amount and repays the full face amount.\n- **A backup line fee** paid only because the company issues paper is also a cost of the paper.\n\nThe 6.5% rate on the line is not a cost here, because Polar does not draw on it. It is a comparison: at 5.16%, the paper is cheaper. See [Comparing Short-Term Financing Sources](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#comparing-short-term-financing-sources).",
+      "text": "This question tests the effective cost of commercial paper, which follows the same rule as every other short-term source: annual cost ÷ the money the company can actually use.\n\nCommercial paper is sold at a discount: investors pay less than the face amount and receive the face amount at maturity. The discount is the interest, and as with a discounted bank loan, the issuer receives less than it owes. Issuers usually back their paper with a bank line, and a fee the issuer pays for that line only because it issues paper is a cost of the paper.\n\n| Item | Amount |\n|---|---:|\n| Discount per issue ($5,000,000 - $4,940,000) | $60,000 |\n| Discounts a year (4 issues) | $240,000 |\n| Backup line fee | 15,000 |\n| Annual cost | $255,000 |\n| Money Polar can use | $4,940,000 |\n| Effective annual cost | 5.16% |\n\nThe 6.5% rate on the line is not a cost here, because Polar does not draw on it. Commercial paper is often cheaper than bank borrowing, which is why large companies with strong credit ratings use it, and at 5.16% against 6.5% it is cheaper for Polar too. See [Comparing Short-Term Financing Sources](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#comparing-short-term-financing-sources).",
       "followups": [
         "What if the backup line fee were $50,000?",
         "Why is commercial paper often cheaper than a bank loan?",
         "Which companies can issue commercial paper?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00420.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00420.mcq-explain-choices": 1,
-    "MCQ-BAR-00420.mcq-concept": 2,
+    "MCQ-BAR-00420.mcq-concept": 3,
     "MCQ-BAR-00420.mcq-steps": 1
   }
 }

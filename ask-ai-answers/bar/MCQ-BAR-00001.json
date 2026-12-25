@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00001.mcq-concept.v2",
+      "id": "MCQ-BAR-00001.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Horizontal analysis compares the same item across periods. A dollar change alone does not show whether growth was large, so you divide it by where the company started.\n\n- Dollar change = Current period - Prior period\n- Percentage change = Dollar change ÷ Prior period × 100\n\nThe prior period is always the base. For Grizzly, the change from Year 2 to Year 3 is measured against Year 2 revenue of $2,700,000, not Year 1 or Year 3.\n\nSee [Horizontal Analysis (Trend Analysis)](/bar/business-analysis-historical/financial-statement-analysis#horizontal-analysis-trend-analysis).",
+      "text": "This question tests horizontal analysis, which lines up the same item across periods to show how it changed over time.\n\nThe idea: a dollar change alone does not say whether growth was large or small. An increase of $540,000 means more for a company with $2,700,000 of revenue than for one with $27,000,000. Dividing the change by where the company started puts it in proportion.\n\nThe rule:\n\n- Dollar change = Current period - Prior period\n- Percentage change = (Current period - Prior period) ÷ Prior period × 100\n\nThe prior period is always the base. For Grizzly:\n\n| Year | Revenue | Dollar change | % change |\n|---|---:|---:|---:|\n| Year 1 | $2,400,000 | N/A | N/A |\n| Year 2 | $2,700,000 | $300,000 | 12.5% |\n| Year 3 | $3,240,000 | $540,000 | 20.0% |\n\nFrom Year 2 to Year 3, $540,000 ÷ $2,700,000 = 20.0%, so 20.0% is the answer. The table also shows the trend the method is meant to reveal: growth sped up from 12.5% to 20.0%. The numbers alone cannot say why. An analyst would look for a cause, such as a new product line or a price increase. See [Horizontal Analysis (Trend Analysis)](/bar/business-analysis-historical/financial-statement-analysis#horizontal-analysis-trend-analysis).",
       "followups": [
         "How is a trend index different from a percentage change?",
         "When should I use a base year instead?",
         "How would vertical analysis look at the same revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00001.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00001.mcq-explain-choices": 1,
-    "MCQ-BAR-00001.mcq-concept": 2,
+    "MCQ-BAR-00001.mcq-concept": 3,
     "MCQ-BAR-00001.mcq-steps": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00313.mcq-concept.v2",
+      "id": "MCQ-REG-00313.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Section 267 disallows Grant's loss on a sale to his daughter. Ivy takes a cost basis. If she later sells to an unrelated buyer at a **gain**, Grant's loss can reduce that gain, but not below zero. It never creates or increases a loss.\n\nIvy sells at a loss, so Grant's $15,000 is lost for good. Her own $5,000 loss is allowed, since the buyer is unrelated. It is long-term, because she held the shares two years. An individual may deduct only $3,000 of a net capital loss a year, so $2,000 carries forward.",
+      "text": "This question combines the related-party loss rule with the $3,000 limit on capital losses.\n\n**Section 267.** A loss on a sale between related parties, such as a parent and child, is disallowed. The buyer takes a cost basis. If the buyer later sells to an unrelated party at a **gain**, the seller's disallowed loss can reduce that gain, but not below zero. It never creates or increases a loss for the buyer.\n\nSo Grant's disallowed loss helps only if Ivy's later sale is at a gain. Hers is at a loss, so Grant's $15,000 ($25,000 - $40,000) does nothing for her and is lost permanently.\n\n**Ivy's own loss.** Her sale is to an unrelated buyer, so §267 does not touch it. Measured from her $25,000 cost, her loss is $25,000 - $20,000 = $5,000, long-term because she held the shares two years.\n\n**The limit.** With no other capital gains or losses, Ivy's net capital loss is $5,000, and an individual may deduct only $3,000 of a net capital loss against ordinary income each year.\n\n| Seller | Loss | Treatment |\n|---|---:|---|\n| Grant, to his daughter | $15,000 | Disallowed, and lost for good because Ivy's resale is at a loss |\n| Ivy, to an unrelated buyer | 5,000 | Allowed: $3,000 deducted, $2,000 carried forward |\n\nSo Ivy deducts $3,000 this year and carries $2,000 forward as a long-term capital loss.",
       "followups": [
         "How does the rule work if the buyer resells at a gain?",
         "Who counts as a related party under §267?",
         "How is a §267 loss different from a wash sale loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00313.mcq-steps.v2",
+      "id": "MCQ-REG-00313.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Grant's loss.** $25,000 - $40,000 = $15,000, disallowed.\n2. **Ivy's loss.** $20,000 - $25,000 = $5,000 loss.\n3. **Test Grant's loss.** It can only offset a gain, so it is lost.\n4. **Apply the limit.** Ivy deducts $3,000.\n5. **Carry forward.** $5,000 - $3,000 = $2,000. Answer: **$3,000; $2,000**.",
+      "text": "1. **Grant's loss.** $25,000 - $40,000 = a $15,000 loss, disallowed under §267 because Ivy is his daughter.\n2. **Ivy's basis.** Her cost: $25,000.\n3. **Ivy's loss.** $20,000 - $25,000 = a $5,000 loss, long-term because she held the shares two years.\n4. **Try to use Grant's loss.** It can only reduce a gain. Ivy has a loss, so it does nothing for her and is lost permanently.\n5. **Apply the limit.** Ivy's net capital loss is $5,000; as a single filer she deducts $3,000 against ordinary income.\n6. **Carry forward the rest.** $5,000 - $3,000 = $2,000.\n\nThe answer is $3,000; $2,000. In a related-party resale, first ask whether the buyer's own sale is at a gain or a loss. Only a gain lets the seller's disallowed loss do anything.",
       "followups": [
         "What if Ivy had held the shares only six months?",
         "How much of Grant's loss could Ivy use at $38,000?",
         "Can Ivy use her $2,000 carryforward against next year's gains?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00313.mcq-explain-choices": 1,
-    "MCQ-REG-00313.mcq-concept": 2,
-    "MCQ-REG-00313.mcq-steps": 2
+    "MCQ-REG-00313.mcq-concept": 3,
+    "MCQ-REG-00313.mcq-steps": 3
   }
 }

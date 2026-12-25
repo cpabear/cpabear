@@ -3,32 +3,32 @@
   "hash": "bef91d4e7a8c",
   "answers": [
     {
-      "id": "MCQ-REG-00969.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00969.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Polar Bank lied to Grizzly about Ben's finances to get it to sign. A surety may use its own defenses and most of the debtor's contract defenses, but not defenses personal to the debtor.\n\n**Ben was a minor.** Minority is personal to Ben, so Grizzly cannot use it.\n\n**Ben has filed for bankruptcy.** The debtor's inability to pay is the very risk a surety takes on.\n\n**Ben lied to Grizzly, and Polar Bank did not know.** Fraud by the debtor is a defense against the creditor only if the creditor knew of it, and Polar Bank did not.\n\n**Polar Bank lied to Grizzly.** This is the answer. Fraud by the creditor on the surety is the surety's own defense.",
+      "text": "The answer is that Polar Bank lied to Grizzly about Ben's finances to get it to sign. A surety can use defenses of its own and most of the debtor's contract defenses, but not defenses personal to the debtor.\n\n**Ben was a minor.** Lack of capacity, such as minority, is a defense personal to the debtor. Ben may be able to use it, but Grizzly cannot. Protection against this kind of risk is part of why a creditor asks for a surety in the first place.\n\n**Ben has filed for bankruptcy.** The debtor's bankruptcy or insolvency is exactly the risk a surety agrees to cover. If it were a defense, a surety would be worthless just when the creditor needs it most.\n\n**Ben lied to Grizzly, and Polar Bank did not know.** Fraud by the debtor that induced the surety to sign is not a defense against the creditor unless the creditor knew of it. Polar Bank did nothing wrong, so Grizzly remains liable to it and must look to Ben.\n\n**Polar Bank lied to Grizzly.** This is the answer. Fraud or duress by the creditor on the surety is the surety's own defense. The creditor cannot hold Grizzly to a promise it obtained by lying.\n\n| Fact | Defense for Grizzly? |\n|---|---|\n| Debtor's minority | No, personal to Ben |\n| Debtor's bankruptcy | No, the risk Grizzly took on |\n| Debtor's fraud, creditor unaware | No |\n| Creditor's fraud on the surety | Yes |",
       "followups": [
         "What if Polar Bank knew Ben had lied to Grizzly?",
         "Does releasing collateral give a surety a defense?",
         "Would Ben's payment of the loan release Grizzly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00969.mcq-concept.v2",
+      "id": "MCQ-REG-00969.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A surety can use most contract defenses the debtor has, plus defenses of its own. It cannot use defenses personal to the debtor.\n\nDefenses it **can** raise include the debtor's payment or performance, a material change without its consent, the creditor's release or impairment of collateral, and the creditor's fraud or duress on the surety. So can the creditor's release of the debtor without reserving rights against the surety.\n\nIt **cannot** raise the debtor's bankruptcy or lack of capacity, the creditor's failure to notify it or to sue the debtor first, or the debtor's fraud on the surety that the creditor did not know about. See [The Surety's Defenses](/reg/business-law/debtor-creditor-relationships#the-suretys-defenses).",
+      "text": "The question tests which defenses a surety can raise against the creditor.\n\nThe idea: a surety promises to pay if the debtor does not, so it should be able to resist payment when the debt is not really owed or when the creditor treated the surety unfairly. But it should not escape the very risks it agreed to cover, such as the debtor's inability to pay.\n\nThe rule: a surety can use most defenses the debtor could raise on the underlying contract, plus defenses of its own. It cannot use defenses personal to the debtor. Available: the debtor's payment or performance, a material modification without the surety's consent, the creditor's release or impairment of collateral, fraud or duress by the creditor on the surety, and the creditor's release of the debtor without reserving its rights against the surety. Not available: the debtor's bankruptcy or insolvency, the debtor's lack of capacity, the creditor's failure to notify the surety or sue the debtor first, and the debtor's fraud on the surety unless the creditor knew of it.\n\nApplied here: only Polar Bank's own lie to Grizzly is a defense. Ben's minority is personal to him, his bankruptcy is the risk Grizzly accepted, and Ben's lie does not affect Polar Bank, which did not know of it.\n\nSee the table in [The Surety's Defenses](/reg/business-law/debtor-creditor-relationships#the-suretys-defenses).",
       "followups": [
         "Is the creditor's failure to notify Grizzly a defense?",
         "How does a material modification affect a paid surety?",
         "What if Polar Bank released Ben from the loan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00969.mcq-explain-choices": 2,
-    "MCQ-REG-00969.mcq-concept": 2
+    "MCQ-REG-00969.mcq-explain-choices": 3,
+    "MCQ-REG-00969.mcq-concept": 3
   }
 }

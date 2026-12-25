@@ -3,16 +3,16 @@
   "hash": "64a2334b1b67",
   "answers": [
     {
-      "id": "MCQ-BAR-01576.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01576.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $264,500. The noncontrolling interest (NCI) takes its 25% of net income and translation loss, less its share of dividends.\n\n**$264,500.** This is the answer. To $250,000, add $40,000 of income, then subtract $10,000 of loss and $15,500 of dividends.\n\n**$274,500.** This leaves out the NCI's $10,000 share of the translation loss. The NCI bears it.\n\n**$280,000.** This leaves out the dividends. The outside shareholders' $15,500 reduces the NCI balance.\n\n**$293,500.** This applies Bear's 75% to every item instead of the NCI's 25%.",
+      "text": "The answer is $264,500. The noncontrolling interest's share of the translation adjustment is attributed to it, like its share of net income, and both are carried in the NCI balance, which its dividends reduce.\n\n**$264,500.** This is the answer. The NCI begins at $250,000, adds its 25% of net income ($40,000), subtracts its 25% of the translation loss ($10,000), and subtracts its 25% of the dividends, £12,500 × $1.24 = $15,500: $250,000 + $40,000 - $10,000 - $15,500 = $264,500.\n\n**$274,500.** This leaves out the NCI's $10,000 share of the translation loss. The NCI bears its share of the exchange rate effect, so the loss reduces its balance. Only Bear's 75% belongs in Bear's AOCI; the NCI's 25% stays with the NCI.\n\n**$280,000.** This leaves out the dividends. Of the £50,000 that Spirit Bear paid, 25% went to the outside shareholders, and that $15,500 reduces the NCI balance. The 75% paid to Bear is intercompany and is eliminated.\n\n**$293,500.** This applies Bear's 75% instead of the NCI's 25%: $250,000 + $120,000 - $30,000 - $46,500. The NCI's share is the 25% that Bear does not own.\n\nThe average and year-end rates do not enter the calculation: the net income and translation adjustment are already in dollars, and the dividends take the $1.24 rate on the date they were declared and paid.",
       "followups": [
         "How much of the translation loss goes to Bear's AOCI?",
         "What is comprehensive income attributable to the NCI here?",
         "Does consolidated OCI show the full $40,000 loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01576.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01576.mcq-explain-choices": 2,
+    "MCQ-BAR-01576.mcq-explain-choices": 3,
     "MCQ-BAR-01576.mcq-concept": 1,
     "MCQ-BAR-01576.mcq-steps": 1
   }

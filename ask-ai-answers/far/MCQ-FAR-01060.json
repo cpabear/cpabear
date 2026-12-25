@@ -3,28 +3,28 @@
   "hash": "9c5bac407f49",
   "answers": [
     {
-      "id": "MCQ-FAR-01060.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01060.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $140,000; $45,000. Purchases and proceeds are separate investing lines, each at the cash that moved.\n\n**$60,000; $45,000.** This uses the net increase in the account. Purchases also had to replace the $80,000 cost of equipment sold.\n\n**$110,000; $45,000.** This uses the $50,000 carrying amount. The account is kept at cost, so a sale removes $80,000.\n\n**$140,000; $45,000.** This is the answer: $560,000 - $500,000 + $80,000 = $140,000, and proceeds are the cash received.\n\n**$140,000; $50,000.** This reports carrying amount as proceeds. The cash was $45,000, and the $5,000 loss is added back in operating.",
+      "text": "The answer is $140,000; $45,000. Cash flows are reported gross: purchases of equipment and proceeds from selling it are separate investing lines, and each is the cash that actually moved.\n\n**$60,000; $45,000.** This takes the $60,000 net increase in the equipment account as the purchases. The account also lost the $80,000 cost of the equipment sold, so purchases had to cover that drop as well as the net increase.\n\n**$110,000; $45,000.** This adds back the $50,000 carrying amount of the equipment sold instead of its $80,000 cost. The equipment account is kept at cost, with accumulated depreciation in a separate contra-asset account, so a sale removes the asset's cost from it.\n\n**$140,000; $45,000.** This is the answer. Purchases = ending balance - beginning balance + cost of equipment sold = $560,000 - $500,000 + $80,000 = $140,000. The proceeds are the $45,000 of cash received.\n\n**$140,000; $50,000.** This gets the purchases right but reports the $50,000 carrying amount as the proceeds. The investing inflow is the cash received, $45,000. The $5,000 loss ($50,000 - $45,000) is added back to net income in operating activities and does not belong in investing at all.\n\n| Equipment, at cost | Amount |\n|---|---:|\n| January 1, Year 2 | $500,000 |\n| Purchases (solved for) | 140,000 |\n| Cost of equipment sold | (80,000) |\n| December 31, Year 2 | $560,000 |",
       "followups": [
         "How would Polar show the $5,000 loss in operating activities?",
         "Could Polar report one net line for equipment?",
         "How does accumulated depreciation give the carrying amount sold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01060.mcq-concept.v2",
+      "id": "MCQ-FAR-01060.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An equipment account at cost rises with purchases and falls by the **cost** of equipment sold. When only balances and the sale are given, rebuild it:\n\nBeginning + purchases - cost sold = ending\n\nPurchases and sales are separate investing lines, not netted. The sale's inflow is the cash received, and any gain or loss is removed from net income in operating. So Polar's purchases are $140,000 and its proceeds $45,000.\n\nSee [A Complete Statement](/far/financial-statement-presentation/statement-of-cash-flows#a-complete-statement).",
+      "text": "The question tests how a complete statement of cash flows reports equipment: purchases and sales on separate lines, each at the cash that moved, with any gain or loss handled in operating activities.\n\nThe idea: an equipment account at cost goes up when equipment is bought and down by the cost of equipment sold. When only the opening and closing balances and the sale are given, you rebuild the account to find the cash spent on purchases.\n\nThe rules from the chapter: cash flows are generally reported gross, so the purchase and the sale of equipment are separate lines, not netted. The investing inflow from a sale is the proceeds received. Under the indirect method, the gain or loss is removed from net income because the total cash from the sale is already in investing.\n\nApplied to Polar:\n\n- The account rose from $500,000 to $560,000, a $60,000 net increase, while the sale removed $80,000 of cost. Purchases = $60,000 + $80,000 = $140,000, an investing outflow.\n- The sale brought in $45,000, an investing inflow.\n- The $5,000 loss ($50,000 carrying amount - $45,000) is added back in operating activities.\n\nSo Polar reports purchases of $140,000 and proceeds of $45,000 on separate lines. The example statement in [A Complete Statement](/far/financial-statement-presentation/statement-of-cash-flows#a-complete-statement) shows the same layout, with the loss added back and the proceeds in investing.",
       "followups": [
         "What would change if the equipment sold for $55,000?",
         "When may cash flows be reported net?",
         "How does the statement reconcile to the ending cash balance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01060.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01060.mcq-explain-choices": 2,
-    "MCQ-FAR-01060.mcq-concept": 2,
+    "MCQ-FAR-01060.mcq-explain-choices": 3,
+    "MCQ-FAR-01060.mcq-concept": 3,
     "MCQ-FAR-01060.mcq-steps": 1
   }
 }

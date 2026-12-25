@@ -3,33 +3,33 @@
   "hash": "9b3289cfc815",
   "answers": [
     {
-      "id": "MCQ-AUD-00270.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00270.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the $750,000 post-closing entry by the CFO to a seldom-used account, unexplained. It has many signs of an override.\n\n**The monthly depreciation entries generated automatically by the fixed asset system.** These are automated, recurring entries that follow a set routine, with little sign of override.\n\n**The biweekly payroll entries interfaced from the payroll system, net of withholdings.** These routine system entries show no sign of override.\n\n**A $750,000 post-closing entry by the CFO to a seldom-used account, unexplained.** This is the answer. It is late, round, unexplained, in a rare account, and posted by someone who does not normally make entries.\n\n**The monthly utility accrual prepared by a staff accountant and reversed the next month.** A recurring accrual by the usual preparer, reversed on schedule, is routine.",
+      "text": "The answer is the $750,000 post-closing entry by the CFO to a seldom-used account, unexplained. It has nearly every characteristic the auditor looks for in an entry used to override controls.\n\n**The monthly depreciation entries generated automatically by the fixed asset system.** Automated, recurring entries produced by a system follow a set routine. They lack the characteristics of entries used to override controls, such as manual timing, unusual accounts, and missing support.\n\n**The biweekly payroll entries interfaced from the payroll system, net of withholdings.** Interfaced routine entries are processed by the system in the normal course of business. Payroll fraud is a misappropriation risk addressed with other procedures; these entries show no sign of override.\n\n**A $750,000 post-closing entry by the CFO to a seldom-used account, unexplained.** This is the answer. It was made after closing, it is in a round number, it goes to a seldom-used account, and it has no explanation. It was also recorded by the CFO rather than by the staff who normally post entries. Each is a fraud characteristic, and together they make it the clear selection.\n\n**The monthly utility accrual prepared by a staff accountant and reversed the next month.** A recurring accrual prepared by the person who normally makes it, and reversed on schedule, is a routine entry with little sign of manipulation.\n\nTesting journal entries is one of three procedures required in every audit in response to management override, with a focus on entries made at the end of the period.",
       "followups": [
         "What are the other two management override procedures?",
         "What must the auditor understand before selecting entries?",
         "Why are round-number entries a warning sign?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00270.mcq-concept.v2",
+      "id": "MCQ-AUD-00270.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Management can override controls that seem effective, so this is a significant risk that cannot be rebutted. In every audit the auditor must:\n\n1. Test journal entries and adjustments, focusing on period end.\n2. Review estimates for bias, including a look back at last year's significant ones.\n3. Evaluate the business rationale of significant unusual transactions.\n\nFor entries, the auditor understands the reporting process and its controls, then picks entries with fraud characteristics: unusual accounts, unusual preparers, period-end or post-closing timing with little explanation, and round numbers. Grizzly's CFO entry has all of these.\n\nSee [Management Override: A Fraud Risk in Every Audit](/aud/audit-planning-and-risk-assessment/fraud-risk#management-override-a-fraud-risk-in-every-audit).",
+      "text": "This question tests how the auditor selects journal entries in response to the risk of management override.\n\nManagement can override controls that otherwise appear effective, for example by recording entries outside the normal process. Because that risk exists in every entity, it is a significant risk that cannot be rebutted, and in every audit the auditor must:\n\n1. Test the appropriateness of journal entries and other adjustments, focusing on entries made at the end of the period\n2. Review accounting estimates for bias, including a retrospective review of the prior year's significant estimates\n3. Evaluate the business rationale for significant transactions outside the normal course of business or otherwise unusual\n\nFor journal entries, the auditor first understands the entity's financial reporting process and its controls over entries, then selects entries with the characteristics of fraud:\n\n| Characteristic | Grizzly's $750,000 entry |\n|---|---|\n| Unusual or seldom-used account | Yes |\n| Made by someone who does not normally make entries | Yes, the CFO |\n| Made at the end of the period or after closing, with little or no explanation | Yes, post-closing and unexplained |\n| Round number | Yes |\n\nThe other three entries are routine: depreciation generated by the fixed asset system, payroll interfaced from the payroll system, and a recurring accrual prepared by the person who normally makes it and reversed on schedule. Routine, system-generated entries carry the lowest risk of being used to override controls. The auditor would most likely select the CFO's post-closing entry. See [Management Override: A Fraud Risk in Every Audit](/aud/audit-planning-and-risk-assessment/fraud-risk#management-override-a-fraud-risk-in-every-audit).",
       "followups": [
         "What does a retrospective review of estimates involve?",
         "Can the risk of management override ever be rebutted?",
         "Why focus on entries made at the end of the period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00270.mcq-explain-choices": 2,
-    "MCQ-AUD-00270.mcq-concept": 2,
+    "MCQ-AUD-00270.mcq-explain-choices": 3,
+    "MCQ-AUD-00270.mcq-concept": 3,
     "MCQ-AUD-00270.mcq-remember": 1
   }
 }

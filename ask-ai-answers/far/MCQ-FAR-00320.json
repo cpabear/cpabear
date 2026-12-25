@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00320.mcq-concept.v2",
+      "id": "MCQ-FAR-00320.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a supplier finance program (reverse factoring), a bank pays the suppliers early at a discount, and the buyer pays the bank the full invoice on the original due date. For Bear, only whom it pays changes.\n\nASC 405-50 does not change recognition or presentation. It requires disclosure of:\n\n- The program's key terms.\n- The amount outstanding at period-end and where it appears on the balance sheet.\n- An annual rollforward of that amount.\n\nWithout these disclosures, a reader would not know part of accounts payable depends on a bank's program.\n\nSee [Trade Accounts Payable](/far/liabilities/current-liabilities-and-contingencies#trade-accounts-payable).",
+      "text": "This question tests how a buyer accounts for a supplier finance program, sometimes called reverse factoring.\n\nIn plain English: a bank steps in between Bear and its suppliers. The bank pays the suppliers early, at a discount the suppliers accept, and Bear pays the bank the full invoice on the original due date, 60 days after purchase. For Bear, nothing about the debt changes except whom it pays. The amount is the same and the due date is the same.\n\nThe rule: ASC 405-50 does not change how the buyer recognizes or presents the obligation. It requires disclosure of:\n\n- The program's key terms.\n- The amount outstanding at period-end and where it appears on the balance sheet.\n- An annual rollforward of that amount.\n\n| Question | Answer for Bear |\n|---|---|\n| Does the liability remain? | Yes, Bear owes the bank $400,000 |\n| At what amount? | The full invoice amount, $400,000 |\n| Does it move to bank borrowings? | No change in presentation |\n| What is new? | Disclosures |\n\nSo the requirement is disclosing the program's key terms and the $400,000 outstanding at year-end. The disclosures matter because a reader would otherwise not know that part of accounts payable depends on a bank's program. See [Trade Accounts Payable](/far/liabilities/current-liabilities-and-contingencies#trade-accounts-payable).",
       "followups": [
         "Who bears the discount in a supplier finance program?",
         "Why disclose where the amount appears on the balance sheet?",
         "How is this different from Bear borrowing from the bank?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00320.mcq-explain-choices": 1,
-    "MCQ-FAR-00320.mcq-concept": 2,
+    "MCQ-FAR-00320.mcq-concept": 3,
     "MCQ-FAR-00320.mcq-remember": 1
   }
 }

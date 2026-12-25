@@ -3,16 +3,16 @@
   "hash": "5b72122927bb",
   "answers": [
     {
-      "id": "MCQ-TCP-01157.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01157.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $15,000. Draft, breeding, dairy, or sporting livestock is §1231 property only if held 24 months or more (cattle and horses) or 12 months or more (other livestock). Poultry never qualifies.\n\n**$15,000.** This is the answer. The dairy cattle (30 months) and breeding hogs (14 months) qualify: $12,000 + $3,000 = $15,000.\n\n**$16,000.** This adds the chickens' $1,000. Poultry is never §1231 property, however long it is held.\n\n**$20,000.** This swaps the holding periods, counting the horses and dropping the hogs: $12,000 + $8,000.\n\n**$23,000.** This applies 12 months to horses too: $12,000 + $8,000 + $3,000. Horses need 24 months, and these were held only 20.",
+      "text": "The answer is $15,000. Livestock held for draft, breeding, dairy, or sporting purposes is §1231 property only if held long enough: 24 months or more for cattle and horses, 12 months or more for other livestock, and never for poultry.\n\n**$15,000.** This is the answer. The dairy cattle, held 30 months, meet the 24-month test, and the breeding hogs, held 14 months, meet the 12-month test for other livestock: $12,000 + $3,000 = $15,000.\n\n**$16,000.** This adds the chickens' $1,000 gain because they were held 26 months. Poultry is never §1231 property, however long it is held, so the chickens' gain is ordinary income.\n\n**$20,000.** This swaps the two holding periods: it counts the horses as if 12 months were enough and drops the hogs as if they needed 24 months, giving $12,000 + $8,000. The 24-month period applies to cattle and horses; hogs fall under the 12-month period for other livestock.\n\n**$23,000.** This applies the 12-month period to every animal except the poultry: $12,000 + $8,000 + $3,000. Horses, like cattle, need 24 months or more, and these were held only 20 months.\n\n| Animals | Held | Required | §1231? |\n|---|---|---|---|\n| Dairy cattle | 30 months | 24 months | Yes |\n| Breeding horses | 20 months | 24 months | No |\n| Breeding hogs | 14 months | 12 months | Yes |\n| Chickens | 26 months | Never qualify | No |\n\nThe horses' $8,000 and the chickens' $1,000 are ordinary income. Because the animals were raised on the ranch and never depreciated, there is no recapture to separate out first.",
       "followups": [
         "What if the horses had been held 25 months?",
         "Would purchased breeding cattle have depreciation recapture?",
         "Are livestock held for sale to customers §1231 property?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01157.mcq-concept.v2",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01157.mcq-explain-choices": 3,
+    "MCQ-TCP-01157.mcq-explain-choices": 4,
     "MCQ-TCP-01157.mcq-concept": 2,
     "MCQ-TCP-01157.mcq-steps": 3
   }

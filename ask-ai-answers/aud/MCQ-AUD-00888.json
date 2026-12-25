@@ -3,33 +3,33 @@
   "hash": "ec3ced2d8fbe",
   "answers": [
     {
-      "id": "MCQ-AUD-00888.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00888.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is March 6, Year 2, except for Note 15, dated March 12, Year 2. This dual dating gives only the new note a later date.\n\n**March 6, Year 2, with no separate date for Note 15.** Note 15 describes a March 12 fire, so it needs its own date.\n\n**March 6, Year 2, except for Note 15, dated March 12, Year 2.** This is the answer. The auditor checked only that note on March 12. After March 6, responsibility is limited to it.\n\n**March 12, Year 2, for the whole report, including all of the notes.** Redating all would require extending subsequent events procedures, which the auditor did not do.\n\n**March 20, Year 2, the date the report is released to the board.** The report date reflects when evidence was obtained, so the release date never sets it.",
+      "text": "The answer is March 6, Year 2, except for Note 15, dated March 12, Year 2. This is dual dating: the original date stays for everything except the note on the new event, which carries its own later date.\n\n**March 6, Year 2, with no separate date for Note 15.** The report date tells readers when the auditor's responsibility for subsequent events ended. Leaving March 6 as the only date would imply the auditor's work stopped there, yet Note 15 describes a fire on March 12. The note needs its own date.\n\n**March 6, Year 2, except for Note 15, dated March 12, Year 2.** This is the answer. The auditor obtained sufficient appropriate evidence about Note 15 on March 12 and did no further work on other subsequent events. Dual dating matches the dates to the work: March 6 for the report as a whole, March 12 for Note 15 alone. The auditor's responsibility after March 6 is limited to that one note.\n\n**March 12, Year 2, for the whole report, including all of the notes.** Redating the whole report is allowed, but it extends the auditor's responsibility for all subsequent events to March 12, and the auditor can take that on only by extending its subsequent events procedures to the new date. The stem says it did not.\n\n**March 20, Year 2, the date the report is released to the board.** The release date is never the report date. The report is dated when the auditor obtained sufficient appropriate evidence for the opinion.\n\nThe fact that decides the question is that the auditor did not extend its other subsequent events procedures, so only Note 15 can carry the later date.",
       "followups": [
         "What would the auditor need to do to redate everything?",
         "Does dual dating change responsibility for the other notes?",
         "Why doesn't the March 20 release date matter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00888.mcq-concept.v2",
+      "id": "MCQ-AUD-00888.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The report date shows how far the auditor's search for subsequent events reached. If an event needing disclosure arises after it but before release, there are two choices:\n\n| Choice | Date | Responsibility |\n|---|---|---|\n| Dual date | Original, except the new note | Through original date, plus that note |\n| Redate all | Later date | All events through later date, so procedures must be extended |\n\nBear's auditor got evidence only on Note 15 on March 12. So March 6 stays, with Note 15 dated March 12. See [Dating the Report](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#dating-the-report).",
+      "text": "This question tests dual dating. The idea: the report date tells readers how far the auditor's search for subsequent events reached. When something new turns up after that date, the report has to show how far the auditor's work on the new matter reached, without implying that it redid everything else.\n\nThe rule: the report is dated when the auditor obtained sufficient appropriate evidence, and that date ends the auditor's responsibility for searching out subsequent events. If an event that requires disclosure comes to light after the report date but before the report is released, the auditor has two choices:\n\n| Choice | How the report is dated | What the auditor takes responsibility for |\n|---|---|---|\n| Dual date | The original date, except for the note on the new event, which carries its own later date | Subsequent events through the original date, plus that one note through the later date |\n| Redate the whole report | The later date | All subsequent events through the later date, so the auditor must extend its subsequent events procedures |\n\nBear's report was dated March 6. The fire on March 12 led management to add Note 15, and the auditor obtained evidence about the note that day but did not extend its other procedures. It has support for March 12 only as to Note 15, so the report keeps March 6, with Note 15 dated March 12. The March 20 release date plays no part. See [Dating the Report](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#dating-the-report).",
       "followups": [
         "How was the original March 6 date chosen?",
         "Is dual dating required, or only allowed?",
         "What ends the auditor's search for subsequent events?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00888.mcq-explain-choices": 2,
-    "MCQ-AUD-00888.mcq-concept": 2,
+    "MCQ-AUD-00888.mcq-explain-choices": 3,
+    "MCQ-AUD-00888.mcq-concept": 3,
     "MCQ-AUD-00888.mcq-remember": 1
   }
 }

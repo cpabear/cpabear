@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00107.mcq-concept.v2",
+      "id": "MCQ-TCP-00107.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Most year-end moves must be done by December 31. A few contributions can still be made for the prior year until the return is due.\n\n| Move | Last day to count for 2026 |\n|---|---|\n| 401(k) or 403(b) deferral | Withheld from pay by December 31, 2026 |\n| Sale to harvest a loss | December 31, 2026 |\n| Charitable gift, including to a donor-advised fund | December 31, 2026 |\n| Roth conversion | December 31, 2026 |\n| Traditional IRA contribution, if eligible | April 15, 2027 |\n| HSA contribution, if eligible | April 15, 2027 |\n| SEP-IRA contribution | Due date of the return, including extensions |\n\nOn February 1, 2027, every December 31 move is closed. Of these four steps, only the HSA contribution can still lower Harper's 2026 taxable income. See [Planning Checklist](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#planning-checklist).",
+      "text": "This question tests which year-end moves have a deadline after year end. Planning is mostly a December exercise, because most moves count in the year they happen. A few contributions are the exception: they can be made for the prior year until the return's due date.\n\n| Move | Last day to count for 2026 |\n|---|---|\n| 401(k) or 403(b) deferral | Withheld from pay by December 31, 2026 |\n| Sale to harvest a loss | December 31, 2026 |\n| Charitable gift, including to a donor-advised fund | December 31, 2026 |\n| Roth conversion | December 31, 2026 |\n| Traditional IRA contribution, if eligible | April 15, 2027 |\n| HSA contribution, if eligible | April 15, 2027 |\n| SEP-IRA contribution | Due date of the return, including extensions |\n\nHarper's CPA is reviewing the projection on February 1, 2027, so every December 31 move is closed. The HSA contribution is still open: Harper had self-only HDHP coverage and no disqualifying coverage for all of 2026, and contributions are below the limit. A direct contribution designated for 2026 is deductible for AGI on the 2026 return, which lowers 2026 taxable income. That is why it is the only choice that still works. See [Planning Checklist](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#planning-checklist).",
       "followups": [
         "Why can a SEP contribution wait longer than an HSA's?",
         "Would a payroll HSA contribution have saved more?",
         "Must Harper tell the HSA trustee which year it is for?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00107.mcq-explain-choices": 1,
-    "MCQ-TCP-00107.mcq-concept": 2,
+    "MCQ-TCP-00107.mcq-concept": 3,
     "MCQ-TCP-00107.mcq-remember": 1
   }
 }

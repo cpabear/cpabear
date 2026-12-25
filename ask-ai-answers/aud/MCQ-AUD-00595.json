@@ -3,33 +3,33 @@
   "hash": "9dbd760cc6e1",
   "answers": [
     {
-      "id": "MCQ-AUD-00595.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00595.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to become more involved in its work, such as by reviewing more of its working papers. A less serious competence concern, such as no industry experience, can often be overcome this way.\n\n**Become more involved in its work.** This is the answer. The firm is independent and experienced, so closer involvement can fill the gap. That can also mean detailed instructions, more communication, and visits.\n\n**Replace the firm, because any concern rules out using it.** Only serious competence concerns or a lack of independence do that.\n\n**Make reference to the firm in the report.** A component auditor is on the engagement team, and reference applies only to a referred-to auditor. It would not fix the concern anyway.\n\n**Let the firm set component performance materiality equal to group performance materiality.** The group auditor sets it, and it must be lower than group performance materiality.",
+      "text": "The answer is to become more involved in its work, such as by reviewing more of its working papers. A less serious concern about a component auditor's competence, such as no experience in the component's industry, can often be overcome by more involvement: more detailed instructions, more frequent communication, visits to the component auditor, and review of more of its working papers.\n\n**Become more involved in its work.** This is the answer. The firm is independent and experienced in auditing, and the partner judged the concern not serious, so closer involvement can fill the gap in industry knowledge.\n\n**Replace the firm, because any concern rules out using it.** Only serious concerns about competence, or a lack of independence, rule out using a component auditor's work. A less serious concern can be addressed through more involvement.\n\n**Make reference to the firm in the report.** A component auditor is part of the engagement team and is not mentioned in the report. Making reference applies only to a referred-to auditor that has issued its own audit report on the component's statements, and it would not address a competence concern anyway.\n\n**Let the firm set component performance materiality equal to group performance materiality.** The group auditor, not the component auditor, sets component performance materiality, and it must be lower than group performance materiality to address aggregation risk. Raising it would not respond to a competence concern either.\n\nThe firm's independence matters to the answer: had it not been independent, no amount of involvement would help.",
       "followups": [
         "What would make a competence concern serious?",
         "Does the component auditor stay on the engagement team?",
         "Who sets component performance materiality?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00595.mcq-concept.v2",
+      "id": "MCQ-AUD-00595.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The group partner checks each component auditor's independence and competence before using it. A lack of independence rules the firm out. For competence, it depends on how serious the shortfall is:\n\n- **Serious concerns about competence** rule out using the firm's work, just as a lack of independence does.\n- **Less serious concerns**, such as a firm with little experience in the component's industry, can often be overcome by more involvement: more detailed instructions, more frequent communication, visits to the component auditor, and review of more of its working papers.\n\nThis fits SAS 149, under which component auditors are team members that the partner directs, supervises, and reviews.\n\nBear's concern is not serious, so more involvement answers it. See [When a Component Auditor Falls Short](/aud/audit-evidence-and-procedures/using-the-work-of-others#when-a-component-auditor-falls-short).",
+      "text": "This question tests the graded response to concerns about a component auditor's competence under SAS 149.\n\nThe group engagement partner evaluates each component auditor before involving it: does it understand and comply with the ethical requirements of the group audit, including independence, and does it have the competence and capabilities the work calls for? A lack of independence rules the firm out. A shortfall in competence depends on how serious it is:\n\n- **Serious concerns about competence** rule out using the firm's work, just as a lack of independence does.\n- **Less serious concerns**, such as a firm with little experience in the component's industry, can often be overcome by more involvement: more detailed instructions, more frequent communication, visits to the component auditor, and review of more of its working papers.\n\nThis fits the SAS 149 model, in which component auditors are members of the engagement team under the group engagement partner's direction, supervision, and review. More involvement is more of that direction, supervision, and review, aimed at the weak spot.\n\nApplied to Bear: the Canadian firm is independent and experienced in auditing but has never audited an entity in the subsidiary's industry, and the partner judged the concern not serious. So the partner becomes more involved in the firm's work, for example by reviewing more of its working papers. Replacing the firm is not required, the report still says nothing about it, and component performance materiality stays below group performance materiality, set by the group auditor. See [When a Component Auditor Falls Short](/aud/audit-evidence-and-procedures/using-the-work-of-others#when-a-component-auditor-falls-short).",
       "followups": [
         "How did the chapter's Mexican cinema example handle this?",
         "How would a lack of independence change the answer?",
         "Does the group team ever do the component's work itself?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00595.mcq-explain-choices": 2,
-    "MCQ-AUD-00595.mcq-concept": 2,
+    "MCQ-AUD-00595.mcq-explain-choices": 3,
+    "MCQ-AUD-00595.mcq-concept": 3,
     "MCQ-AUD-00595.mcq-remember": 1
   }
 }

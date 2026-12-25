@@ -3,33 +3,33 @@
   "hash": "59e8246ad7bc",
   "answers": [
     {
-      "id": "MCQ-AUD-00294.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00294.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the controller is wrong, because the auditor is not part of Grizzly's internal control. Grizzly's own people missed the duplicate payment, so its controls did not work.\n\n**The controller is right, because the error was corrected in time.** Correcting the error fixes the statements, not the weak control.\n\n**The controller is right, because the auditor's procedures served as a detective control.** The auditor's procedures support an opinion. They are not one of Grizzly's controls.\n\n**The controller is wrong, because the auditor is not part of Grizzly's internal control.** This is the answer. An error only the auditor caught reveals a control deficiency.\n\n**The controller is wrong, because any error must be reported as a material weakness.** Severity must be evaluated. A material misstatement the auditor finds is an indicator of a material weakness, but not every error is one.",
+      "text": "The answer is that the controller is wrong, because the auditor is not part of Grizzly's internal control. Internal control is carried out by the entity's board, management, and other personnel. The duplicate payment got past all of them and was found only by the external auditor, so Grizzly's controls did not work.\n\n**The controller is right, because the error was corrected in time.** Correcting the error fixes the financial statements, not the control. Grizzly's controls were supposed to prevent or detect the duplicate, and they did neither. The statements are now right, but the weakness that let $75,000 be paid twice is still there.\n\n**The controller is right, because the auditor's procedures served as a detective control.** This treats the auditor as part of Grizzly's system. External auditors may supply useful information, but they are not part of the entity's internal control and are not responsible for it. Their procedures support an opinion on the statements; they are not one of Grizzly's controls.\n\n**The controller is wrong, because the auditor is not part of Grizzly's internal control.** This is the answer. An error found only by the external auditor is one the entity's own controls failed to prevent or detect, so the finding reveals a control deficiency.\n\n**The controller is wrong, because any error must be reported as a material weakness.** The verdict is right, but the reason overstates the rule. The auditor evaluates how severe the deficiency is. A material misstatement found by the auditor is an indicator of a material weakness, but not every error the auditor finds is one.\n\nSo the auditor evaluates the control deficiency the duplicate payment reveals.",
       "followups": [
         "How does the auditor judge how severe the deficiency is?",
         "Who at Grizzly should have caught the duplicate payment?",
         "Are regulators part of an entity's internal control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00294.mcq-concept.v2",
+      "id": "MCQ-AUD-00294.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Internal control is carried out by the entity's board, management, and other personnel. External auditors are not part of it. They may supply useful information, but they are not responsible for it.\n\nSo when the auditor finds a misstatement the controls missed, it does not show the controls worked. It reveals a deficiency, which the auditor evaluates for severity. Grizzly's controller can fix the $75,000 error, but cannot count the auditor's catch as Grizzly's control.\n\nSee [Who Is Responsible for Internal Control](/aud/internal-control/coso-framework#who-is-responsible-for-internal-control).",
+      "text": "This question tests who is part of an entity's internal control, and what it means when the external auditor finds an error.\n\nCOSO defines internal control as a process effected by the entity's board of directors, management, and other personnel. Each has a role:\n\n| Party | Role |\n|---|---|\n| Management, led by the CEO | Designs, implements, and maintains internal control |\n| Board of directors, often through the audit committee | Oversees internal control (Principle 2) |\n| Internal auditors | Evaluate whether controls are present and functioning |\n| Other personnel | Perform controls in their daily work |\n| External auditors, regulators | Not part of the system; may supply useful information |\n\nThe external auditor's procedures are designed to support an opinion on the financial statements, not to operate as one of the entity's controls. So when the auditor finds a misstatement the entity's controls missed, the finding does not show that the controls worked. It reveals a deficiency, which the auditor evaluates for severity. A material misstatement found this way is an indicator of a material weakness.\n\nAt Grizzly, a $75,000 invoice was paid and recorded twice, and no one inside Grizzly caught it. The controller's correction makes the statements right, but the auditor's discovery cannot be counted as Grizzly's control working. So the controller is wrong, because the auditor is not part of Grizzly's internal control. See [Who Is Responsible for Internal Control](/aud/internal-control/coso-framework#who-is-responsible-for-internal-control).",
       "followups": [
         "What role do internal auditors play in internal control?",
         "Does the board run internal control or oversee it?",
         "When is an auditor-found misstatement a sign of material weakness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00294.mcq-explain-choices": 2,
-    "MCQ-AUD-00294.mcq-concept": 2,
+    "MCQ-AUD-00294.mcq-explain-choices": 3,
+    "MCQ-AUD-00294.mcq-concept": 3,
     "MCQ-AUD-00294.mcq-remember": 1
   }
 }

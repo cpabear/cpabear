@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00220.mcq-concept.v2",
+      "id": "MCQ-BAR-00220.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "CVP works with pretax income, but goals are often set as net income. Convert the target first.\n\nRequired pretax income = target net income ÷ (1 - tax rate)\n\nRequired units = (fixed costs + required pretax income) ÷ contribution margin per unit\n\nDivide by (1 - tax rate). Do not multiply by (1 + tax rate), because tax is a share of the larger pretax figure. Panda needs $120,000 before tax to keep $84,000.\n\nSee [Target Profit After Tax](/bar/business-analysis-prospective/planning-techniques#target-profit-after-tax).",
+      "text": "This question tests how to use an after-tax profit target in CVP analysis.\n\nThe idea: managers usually set goals as net income, but the CVP equation (contribution margin - fixed costs = operating income) runs before tax. Income tax takes a percentage of pretax income, so to keep a given amount after tax, the company must earn more than that amount before tax.\n\nThe rule:\n\nRequired pretax income = Target net income ÷ (1 - tax rate)\n\nRequired units = (Fixed costs + Required pretax income) ÷ Contribution margin per unit\n\n| Step | Computation | Result |\n|---|---|---:|\n| Contribution margin per lantern | $40 - $24 | $16 |\n| Required pretax income | $84,000 ÷ 0.70 | $120,000 |\n| Required lanterns | ($240,000 + $120,000) ÷ $16 | 22,500 |\n\nThe gross-up divides by (1 - tax rate). It does not multiply by (1 + tax rate), because the tax is a share of the larger pretax figure: 30% of $120,000 is $36,000, which leaves exactly $84,000. Skipping the gross-up altogether is the more common error, and the chapter's Bear Co. example shows its cost: adding $180,000 of target net income straight to fixed costs would understate the requirement at 9,000 coolers instead of 10,000. See [Target Profit After Tax](/bar/business-analysis-prospective/planning-techniques#target-profit-after-tax).",
       "followups": [
         "What if the target were a percentage of sales?",
         "Does the tax rate change the breakeven point itself?",
         "How do I check an after-tax target answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00220.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00220.mcq-explain-choices": 1,
-    "MCQ-BAR-00220.mcq-concept": 2,
+    "MCQ-BAR-00220.mcq-concept": 3,
     "MCQ-BAR-00220.mcq-steps": 1
   }
 }

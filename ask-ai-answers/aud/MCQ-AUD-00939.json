@@ -3,33 +3,33 @@
   "hash": "54f928e57cb4",
   "answers": [
     {
-      "id": "MCQ-AUD-00939.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00939.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the expected form and content of the auditor's report. AU-C 210 requires it in every engagement letter. The other three are optional, so the firm can leave them out to keep the letter short.\n\n**The audit fee and how it will be billed.** Fees are commonly included but are an optional business term.\n\n**The dates of interim fieldwork and the inventory count.** Timing is also optional. The standard does not require the letter to schedule the work.\n\n**The planned use of a valuation specialist.** The letter may mention specialists, but it does not have to.\n\n**The expected form and content of the auditor's report.** This is the answer. The letter also states that the report may differ from what is expected, for example if the opinion must be modified.",
+      "text": "The answer is the expected form and content of the auditor's report. It is one of the terms AU-C 210 requires in every engagement letter, while the other three are optional terms the firm may leave out to keep Polar's letter short.\n\n**The audit fee and how it will be billed.** Fees are common in engagement letters, and most firms include them, but they are an optional term. In the sample they sit under Other Matters, the part of the letter that holds the business arrangements rather than the required terms.\n\n**The dates of interim fieldwork and the inventory count.** Timing is also optional. The sample mentions November interim work and the December 31 count under Other Matters, but AU-C 210 does not require the letter to schedule the work.\n\n**The planned use of a valuation specialist.** The letter may describe the use of specialists or internal auditors, but it does not have to. This is another Other Matters item.\n\n**The expected form and content of the auditor's report.** This is the answer. The letter must describe the report the auditor expects to issue, together with a statement that circumstances may arise in which the report differs from what is expected. The sample's Reporting section does exactly that: it says the report will be addressed to the board and shareholders and that the auditor may need to modify the opinion, add an emphasis-of-matter or other-matter paragraph, or withdraw.\n\nThe CFO's wish for a short letter is a distractor. However short the letter, the required terms stay in; only the optional ones can go.",
       "followups": [
         "What other terms must every engagement letter include?",
         "Why must the letter say the report may differ?",
         "Does an issuer's engagement letter follow the same rules?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00939.mcq-concept.v2",
+      "id": "MCQ-AUD-00939.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The engagement letter records the understanding the audit cannot start without. AU-C 210 requires it to state:\n\n- the objective and scope of the audit,\n- the auditor's and management's responsibilities,\n- the inherent limitations of an audit and internal control,\n- the financial reporting framework, and\n- the expected report, noting that it may differ.\n\nBusiness terms such as fees, timing, and use of specialists are optional. So a short letter can drop those, but not the description of the expected report. See [Engagement Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#engagement-letter).",
+      "text": "This question tests the difference between the required and the optional contents of an engagement letter.\n\nThe idea is that the letter records the shared understanding without which the audit should not start: what the audit is, who is responsible for what, how much assurance it gives, the yardstick, and what the client will receive at the end. Business arrangements are useful to write down too, but the auditing standards leave them to the parties.\n\nAU-C 210 requires the letter to state:\n\n- the objective and scope of the audit;\n- the responsibilities of the auditor;\n- the responsibilities of management, the premise on which the audit is conducted;\n- the inherent limitations of an audit and of internal control;\n- the applicable financial reporting framework; and\n- the expected form and content of the reports, with a statement that a report may differ from what is expected.\n\nEverything under Other Matters is optional: fees, timing, the use of specialists or internal auditors, limits on the auditor's liability, and arrangements with a predecessor auditor.\n\nPolar's CFO wants the shortest letter possible. Honeycomb & Hollow can drop the fee, the fieldwork and count dates, and the planned use of a valuation specialist, because each is an Other Matters term. It cannot drop the description of the expected report, because that is on the required list. That is why the expected form and content of the auditor's report is the answer. See [Engagement Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#engagement-letter).",
       "followups": [
         "What responsibilities does management acknowledge in the letter?",
         "Why must the letter mention the limits of internal control?",
         "Must the letter be signed by Polar's CEO?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00939.mcq-explain-choices": 2,
-    "MCQ-AUD-00939.mcq-concept": 2,
+    "MCQ-AUD-00939.mcq-explain-choices": 3,
+    "MCQ-AUD-00939.mcq-concept": 3,
     "MCQ-AUD-00939.mcq-remember": 1
   }
 }

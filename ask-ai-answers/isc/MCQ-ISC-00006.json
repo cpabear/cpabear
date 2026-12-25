@@ -3,33 +3,33 @@
   "hash": "c6260528dc74",
   "answers": [
     {
-      "id": "MCQ-ISC-00006.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00006.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the database management system and the integration software. Middleware sits between the operating system and the applications, giving applications common services.\n\n**The Linux operating system and the database management system.** The database management system (DBMS) is middleware, but the operating system is the layer below it.\n\n**The database management system and the integration software.** This is the answer. The DBMS stores the accounting data and controls access to it. The integration software carries invoices from procurement to accounting. Applications use both services instead of building them.\n\n**The accounting application and the integration software.** The accounting application is the layer above middleware: business software that uses it.\n\n**The stored journal entries and the database management system.** Journal entries are data, the top layer. The DBMS manages the data; it is not the data.",
+      "text": "The answer is the database management system and the integration software. Middleware is the layer between the operating system and the applications, and both of these provide common services that Panda's applications rely on: storing data and carrying it between applications.\n\n**The Linux operating system and the database management system.** The DBMS is middleware, but the operating system is the layer beneath middleware. It manages the server's hardware and provides services to everything above it, including the DBMS.\n\n**The database management system and the integration software.** This is the answer. The DBMS stores the accounting application's journal entries and balances, enforces rules on that data, and controls access to it. The integration software carries approved invoices from the procurement system into the accounting application. Neither is a business application in its own right; each provides a service that applications use, so that each application does not have to build it.\n\n**The accounting application and the integration software.** The integration software is middleware, but the accounting application sits one layer up. It is the business software that uses middleware's services.\n\n**The stored journal entries and the database management system.** The DBMS is middleware, but the journal entries are data, the top layer of the stack. The DBMS manages the data; it is not the data.\n\nEach wrong choice pairs one real piece of middleware with a neighbor from the layer just above or below it, so the question is really testing the order of the layers.",
       "followups": [
         "Is application server software middleware too?",
         "Why is direct access to the DBMS restricted?",
         "Where does virtualization sit in the stack?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00006.mcq-concept.v2",
+      "id": "MCQ-ISC-00006.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Many applications need the same services, such as storing data or passing it to another system. Middleware is a separate layer of software that provides them, between the operating system and the business applications. Examples are database management systems, web and application server software, and integration software.\n\nFrom the bottom, the technology stack runs: hardware and facilities, virtualization, operating system, middleware, applications, and data. In Panda's case, the DBMS and the integration software are the middleware.\n\nEach layer needs its own controls. A database administrator who changes data directly in the DBMS bypasses the application's input controls, so access to the DBMS is restricted and logged. See [Middleware and the Technology Stack](/isc/information-systems/it-infrastructure#middleware-and-the-technology-stack).",
+      "text": "This question tests where middleware sits in the technology stack.\n\nThe idea: many applications need the same services, such as storing data or passing it to another system. Rather than have each application build those services itself, a separate layer of software provides them. That layer is middleware, and it sits between the operating system and the business applications. The chapter names three kinds: database management systems, web and application server software, and integration software.\n\nThe chapter pictures the whole environment as a stack, each layer depending on the ones below it. Panda's components fit it like this:\n\n| Layer | Panda's components |\n|---|---|\n| Data | Journal entries and balances |\n| Application | The accounting application and the procurement system |\n| Middleware | The DBMS and the integration software |\n| Operating system | Linux |\n| Physical hardware and facilities | The server |\n\nThe chapter's stack also has a virtualization layer, for hypervisors, between the hardware and the operating system; the facts do not mention one. Placed in the stack, the DBMS and the integration software are Panda's two middleware components.\n\nThe layers matter for controls because each has its own. A database administrator who can change data directly in the DBMS, outside the application, can bypass the application's input controls just as an operating system administrator can, so access to the DBMS is restricted and its activity logged. The stack also defines the cloud service models: each is set by how far up it the provider's responsibility reaches. See [Middleware and the Technology Stack](/isc/information-systems/it-infrastructure#middleware-and-the-technology-stack).",
       "followups": [
         "How does the stack define IaaS, PaaS, and SaaS?",
         "Who holds administrator rights at each layer in Kodiak's example?",
         "What does a DBMS do besides storing data?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00006.mcq-explain-choices": 2,
-    "MCQ-ISC-00006.mcq-concept": 2,
+    "MCQ-ISC-00006.mcq-explain-choices": 3,
+    "MCQ-ISC-00006.mcq-concept": 3,
     "MCQ-ISC-00006.mcq-remember": 1
   }
 }

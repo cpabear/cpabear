@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00690.mcq-concept.v3",
+      "id": "MCQ-TCP-00690.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Death gives property a fresh start for income tax. The heir's basis becomes its value at death, so the decedent's depreciation disappears. Only the heir's own depreciation can be recaptured.\n\n- Inherited property takes a basis equal to its fair market value at death.\n- The decedent's depreciation is never recaptured.\n- The heir's own business depreciation is recaptured on a later sale.\n- Inherited property is treated as held more than one year.\n\nKai's basis is $30,000 less $6,000 of depreciation, or $24,000. Of the $8,000 gain, only $6,000 is recaptured. A gift would have carried the father's depreciation over. See [Gifts, Inheritances, and Recapture](/tcp/property-transactions/gains-and-losses-on-asset-disposition#gifts-inheritances-and-recapture).",
+      "text": "This question tests how a transfer at death affects depreciation recapture.\n\nIn plain English, death gives property a fresh start for income tax. The heir's basis becomes the value at the date of death, so the gap between value and the decedent's depreciated basis, including all the depreciation behind it, simply disappears. From that point, the heir builds his own history, and only that history can be recaptured.\n\nThe rules:\n\n1. Property acquired from a decedent takes a basis equal to its **fair market value at death**.\n2. The decedent's depreciation is **never recaptured**.\n3. If the heir uses the property in a business and depreciates it, the heir's **own depreciation** is recaptured on a later sale.\n4. Inherited property is treated as held more than one year.\n\nKai's truck:\n\n| Item | Amount |\n|---|---:|\n| Basis at death (fair market value) | $30,000 |\n| Kai's depreciation | (6,000) |\n| Adjusted basis | $24,000 |\n| Gain ($32,000 - $24,000) | $8,000 |\n| §1245 recapture (Kai's depreciation only) | $6,000 |\n| §1231 gain | $2,000 |\n\nA gift would have carried the father's depreciation over to Kai; an inheritance does not. That is why the answer is $2,000. See [Gifts, Inheritances, and Recapture](/tcp/property-transactions/gains-and-losses-on-asset-disposition#gifts-inheritances-and-recapture).",
       "followups": [
         "Do the same rules apply to an inherited building?",
         "What is Kai's holding period for the truck?",
         "Does the father's estate report the recapture instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00690.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00690.mcq-explain-choices": 2,
-    "MCQ-TCP-00690.mcq-concept": 3,
+    "MCQ-TCP-00690.mcq-concept": 4,
     "MCQ-TCP-00690.mcq-steps": 2
   }
 }

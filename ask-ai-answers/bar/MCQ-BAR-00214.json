@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00214.mcq-concept.v2",
+      "id": "MCQ-BAR-00214.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Some effects, such as happier customers or less fraud, are real but hard to price. Instead of guessing, ask how big they must be to change the decision. Management can then judge whether that is plausible.\n\n1. The unpriced benefits need a present value at least equal to the negative NPV.\n2. Divide by the annuity factor to get an annual after-tax amount.\n3. Divide by (1 - tax rate) to get the pretax amount.\n\nHere that threshold is $20,000 a year. For a positive NPV, the same method shows how large unpriced costs must be to reverse the decision.\n\nSee [Intangible and Nonfinancial Factors](/bar/business-analysis-prospective/planning-techniques#intangible-and-nonfinancial-factors).",
+      "text": "This question tests how the chapter weighs benefits and costs that cannot be priced: turn the NPV into an annual threshold that management can judge.\n\nThe idea: some effects of a project, like happier customers or less fraud, are real but hard to measure. Rather than guess a number for each, ask how large they would have to be to change the decision. Management may not know exactly what better customer satisfaction is worth, but it can usually judge whether it is plausibly worth more than a given amount a year.\n\nThe rule:\n\n1. The unpriced benefits must have a present value at least equal to the negative NPV.\n2. Divide that amount by the annuity factor to get an annual amount after tax.\n3. Divide by (1 - tax rate) to get the annual amount before tax.\n\n| Step | Computation | Result |\n|---|---|---:|\n| Shortfall in present value | Given | $47,548 |\n| Annual amount after tax | $47,548 ÷ 3.169865 | $15,000 |\n| Annual amount before tax | $15,000 ÷ 0.75 | $20,000 |\n\nSo the system is worth buying only if management believes the satisfaction and fraud benefits are worth at least $20,000 a year before tax. The same method works the other way for a positive NPV: Bear Co.'s $110,773 becomes about $38,962 a year before tax, the amount its unpriced costs would have to exceed to reverse the decision. See [Intangible and Nonfinancial Factors](/bar/business-analysis-prospective/planning-techniques#intangible-and-nonfinancial-factors).",
       "followups": [
         "Which nonfinancial factors could weigh against the system?",
         "Why convert the shortfall to an annual amount?",
         "Should Cub try to quantify the fraud savings directly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00214.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00214.mcq-explain-choices": 1,
-    "MCQ-BAR-00214.mcq-concept": 2,
+    "MCQ-BAR-00214.mcq-concept": 3,
     "MCQ-BAR-00214.mcq-steps": 1
   }
 }

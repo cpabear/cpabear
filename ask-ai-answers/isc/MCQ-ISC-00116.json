@@ -3,33 +3,33 @@
   "hash": "2097bb070a9e",
   "answers": [
     {
-      "id": "MCQ-ISC-00116.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00116.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to agree the file's debit and credit totals to the ledger's Year 2 totals. Completeness is shown by comparing the file with figures produced independently from the source.\n\n**Confirm that no entry number in the file is blank or repeated.** This checks the file against itself. A query could omit a whole batch and still pass.\n\n**Agree the file's debit and credit totals to the ledger's Year 2 totals.** This is the answer. The ledger does not depend on the query. A difference shows something is missing or wrong and by how much.\n\n**Obtain a written statement from IT that the query selected every entry.** This is only inquiry of the people who produced the file. It says what they believe, not what the query returned.\n\n**Sort the file by date and confirm that each month of Year 2 appears.** Entries could be missing within a month, or a whole journal source could be left out.",
+      "text": "The answer is to agree the file's debit and credit totals to the ledger's Year 2 totals. Completeness can be shown only by comparing the file with something produced independently from the source, and the general ledger's totals for Year 2 are that something.\n\n**Confirm that no entry number in the file is blank or repeated.** This checks the file against itself. It would catch a damaged file, but a query that left out a whole batch of entries, such as one journal source or the last week of December, would still produce a file with no blank or repeated numbers.\n\n**Agree the file's debit and credit totals to the ledger's Year 2 totals.** This is the answer. The ledger's totals come from the source, not from the query, so if the file's totals agree, no group of entries is missing, whatever the query actually selected. If they differ, the difference shows that something is missing and how much.\n\n**Obtain a written statement from IT that the query selected every entry.** A written statement is still inquiry of the people who produced the file. It tells the auditor what IT believes the query did, not what it actually returned.\n\n**Sort the file by date and confirm that each month of Year 2 appears.** Every month could appear while entries within a month are missing, or while a whole journal source was left out.\n\nThe 48,210 lines and the fields on each line describe the file; on their own they do not show it is complete. A record count helps only when it is compared with a count from the source. Confirming the parameters the query used, or seeing it run, would add further evidence.",
       "followups": [
         "What is a hash total, and when would it help here?",
         "Which query parameters should the auditor confirm?",
         "Would watching IT run the query be enough evidence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00116.mcq-concept.v2",
+      "id": "MCQ-ISC-00116.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A data file cannot prove its own completeness. It can look neat and cover every month, yet miss records the query never selected.\n\nSo compare the extract's record count and control totals (total debits and credits, or a hash total of document numbers) with the same figures from the source, such as the general ledger. Also confirm the extraction's parameters: period, entities, and filters. This matters most when the auditor did not run or watch the extraction.\n\nBear's auditor did neither, so agreeing the totals to the ledger is the key check. See [Data Extraction Methods and Techniques](/isc/data-management/#data-extraction-methods-and-techniques).",
+      "text": "This question tests how an auditor gets evidence that extracted data is complete before relying on it.\n\nThe idea: a data file cannot prove its own completeness. It can be neat, numbered, and spread across every month, and still be missing a batch of records the query never selected. The only way to know is to compare the file with figures produced independently from the source.\n\nThe chapter's rule: however data is extracted, compare the extract's record count and control totals (total debits and credits, say, or a hash total of document numbers) with the same figures produced from the source, such as the general ledger's totals for the period, and confirm the parameters the extraction used: the period, the entities, and any filters. An auditor who neither ran the extraction nor watched it run needs this evidence, because a file can look complete and still be missing a whole batch of records.\n\n| Procedure | Compares the file with | Shows completeness? |\n|---|---|---|\n| Debit and credit totals agreed to the ledger | The source | Yes |\n| No blank or repeated entry numbers | Itself | No |\n| Every month present | Itself | No |\n| IT's written statement | Someone's assertion | No |\n\nBear's auditor did not see the query run, so the file needs that independent check. Agreeing its debit and credit totals to the general ledger's Year 2 totals shows whether entries are missing, which is why it is the answer. See [Data Extraction Methods and Techniques](/isc/data-management/#data-extraction-methods-and-techniques).",
       "followups": [
         "Why isn't a written statement from IT good evidence here?",
         "How does a record count differ from a control total?",
         "What extra evidence comes from seeing the query itself?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00116.mcq-explain-choices": 2,
-    "MCQ-ISC-00116.mcq-concept": 2,
+    "MCQ-ISC-00116.mcq-explain-choices": 3,
+    "MCQ-ISC-00116.mcq-concept": 3,
     "MCQ-ISC-00116.mcq-remember": 1
   }
 }

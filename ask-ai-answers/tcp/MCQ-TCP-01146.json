@@ -3,28 +3,28 @@
   "hash": "3d4556ad27cf",
   "answers": [
     {
-      "id": "MCQ-TCP-01146.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01146.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $20,000; $60,000. Under §1033, gain is recognized only to the extent proceeds are not reinvested, and the replacement's basis is cost less deferred gain. Panda's realized gain is $150,000 - $60,000 = $90,000.\n\n**$20,000; $60,000.** This is the answer. Panda kept $150,000 - $130,000 = $20,000, which is taxed. The other $70,000 is deferred, so the basis is $130,000 - $70,000 = $60,000.\n\n**$20,000; $110,000.** This subtracts the taxed $20,000 from cost. Basis is reduced by the deferred gain.\n\n**$20,000; $130,000.** A cost basis would let the $70,000 deferred gain escape tax for good.\n\n**$90,000; $130,000.** This taxes the whole gain. Partial reinvestment does not forfeit deferral.",
+      "text": "The answer is $20,000; $60,000. Under §1033, gain is recognized only to the extent the proceeds are not reinvested, and the replacement's basis is its cost less the deferred gain.\n\nPanda's realized gain is $150,000 - $60,000 = $90,000, and it reinvested $130,000 of the $150,000 it received.\n\n**$20,000; $60,000.** This is the answer. The $20,000 Panda kept is recognized, since it is less than the $90,000 gain. The other $70,000 is deferred, and the press's basis is $130,000 - $70,000 = $60,000.\n\n**$20,000; $110,000.** The gain is right, but this subtracts the $20,000 recognized gain from the press's cost. Basis is reduced by the gain that was deferred, not the gain that was taxed: the taxed gain is already behind Panda, while the deferred gain still has to be captured in the new press.\n\n**$20,000; $130,000.** The gain is right, but this gives the press a basis equal to its cost. A cost basis would let the $70,000 deferred gain escape tax for good, which is why basis is reduced by the deferred gain.\n\n**$90,000; $130,000.** This taxes the whole realized gain because Panda did not reinvest all of the proceeds. Partial reinvestment does not forfeit the deferral; Panda recognizes only the $20,000 it did not reinvest. A cost basis would follow if the whole gain were taxed, but that premise is wrong.\n\nA quick check of the answer: the old $60,000 basis, less the $20,000 of proceeds Panda kept, plus the $20,000 of gain recognized, is $60,000.",
       "followups": [
         "Does the old press's holding period carry over?",
         "What if Panda had spent $160,000 on the new press?",
         "What if Panda had bought a different kind of machine?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01146.mcq-concept.v3",
+      "id": "MCQ-TCP-01146.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "If you put all the insurance money back into similar property, you have not cashed out. Money you keep is cashed out, so that much is taxed. Once you elect §1033:\n\n- Realized gain = proceeds - adjusted basis of the old property.\n- Recognized gain = the lesser of realized gain or proceeds not reinvested.\n- Replacement basis = its cost - deferred gain.\n\nThe lower basis preserves the deferred gain for a later sale. The old property's holding period also tacks onto the new one. Panda kept $20,000 of proceeds, so that is what it recognizes. See [Gain Recognition and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-and-basis) and [Example 6: Partial Reinvestment](/tcp/property-transactions/nontaxable-disposition-of-assets#example-6-partial-reinvestment).",
+      "text": "The question tests the core §1033 computation for a partial reinvestment. The idea: an owner who puts all of the insurance money back into similar property has not cashed out, so taxing the gain would be unfair. An owner who keeps some of the money has cashed out that much, and that much is taxed.\n\nThe rule, once the owner elects:\n\n- Realized gain = proceeds - adjusted basis of the converted property\n- Recognized gain = the lesser of the realized gain or the proceeds not reinvested\n- Basis of the replacement = its cost - the deferred gain\n\nApplied to Panda: the realized gain is $150,000 - $60,000 = $90,000. Panda spent $130,000 on the new press, so $20,000 of the proceeds was not reinvested, and Panda recognizes $20,000. The remaining $70,000 is deferred, and the new press's basis is $130,000 - $70,000 = $60,000. That lower basis is where the deferred gain lives: if Panda sold the new press for $130,000 right away, the $70,000 gain would come back. Because the election was made, the old press's holding period tacks onto the new one.\n\nThe formulas are in [Gain Recognition and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-and-basis), and the chapter works a similar case in [Example 6: Partial Reinvestment](/tcp/property-transactions/nontaxable-disposition-of-assets#example-6-partial-reinvestment).",
       "followups": [
         "What if the replacement cost less than the old basis?",
         "How does the holding period tack onto the new press?",
         "When must Panda buy the replacement press?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01146.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01146.mcq-explain-choices": 3,
-    "MCQ-TCP-01146.mcq-concept": 3,
+    "MCQ-TCP-01146.mcq-explain-choices": 4,
+    "MCQ-TCP-01146.mcq-concept": 4,
     "MCQ-TCP-01146.mcq-steps": 2
   }
 }

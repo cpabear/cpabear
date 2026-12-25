@@ -3,33 +3,33 @@
   "hash": "35379bfdf1e8",
   "answers": [
     {
-      "id": "MCQ-AUD-00343.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00343.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is logging direct changes and having the controller review the log. The administrator needs the access, so someone independent must watch how it is used.\n\n**Multi-factor authentication for the administrator.** This proves who is signing in. The risk is the real administrator changing payment data.\n\n**The administrator reviewing a log of his own changes.** Reviewing your own work is not a control. An improper change would not be reported.\n\n**Restricting the server room to IT staff with badges.** This protects hardware. The administrator changes data from a workstation.\n\n**Logging direct changes, with the controller reviewing the log.** This is the answer. With a log the administrator cannot edit, the controller can match each change to an approved request and investigate any without one.",
+      "text": "The answer is logging direct changes and having the controller review the log. The administrator's access is needed, so it cannot simply be taken away. The control has to watch how it is used, and the watcher has to be someone other than the administrator.\n\n**Multi-factor authentication for the administrator.** Multi-factor authentication confirms that the person signing in is the administrator. The risk here is not an impostor; it is the real administrator, properly signed in, changing vendor payment data. Stronger sign-in does nothing to limit what he does once he is in.\n\n**The administrator reviewing a log of his own changes.** A review of one's own activity is not a control. An administrator who made an unauthorized change, such as pointing a vendor's payments to a different bank account, would not report it.\n\n**Restricting the server room to IT staff with badges.** Physical access controls protect the hardware. The administrator changes data logically, from a workstation, so a badge reader on the server room does not touch the risk.\n\n**Logging direct changes, with the controller reviewing the log.** This is the answer. Every direct change is written to a log that the administrator cannot edit, and the controller, who is independent of the administrator, reviews it. The controller can trace each logged change to an approved request and investigate any change that has none, so an unauthorized change to payment data comes to light.\n\nManagement's reason for the access, fixing data errors, is real, which is the point: needed privileged access is controlled by limiting and monitoring it rather than removing it.",
       "followups": [
         "Why must the log be protected from the administrator?",
         "Should administrators use their privileged accounts for everyday work?",
         "What if two administrators shared one login?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00343.mcq-concept.v2",
+      "id": "MCQ-AUD-00343.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Privileged access, such as a database administrator's, is powerful. It can bypass application controls, for example by changing a vendor's bank account without approval.\n\nBecause the access usually cannot be removed, controls limit it and watch it:\n\n- keep few such accounts, each assigned to a named person;\n- use them only for administrative work;\n- approve elevated access for a specific task, then remove it; and\n- log the activity, protect the logs, and have an independent person review them.\n\nGrizzly's approval workflow does not reach direct table changes, so the controller's log review is what would expose an unauthorized one. See [Privileged Access](/aud/internal-control/information-technology-controls#privileged-access).",
+      "text": "This question tests how an entity controls privileged access, the most dangerous access it grants.\n\nSome users need more power than others. System administrators create users and change permissions, database administrators can change data directly in the database, and some applications have a superuser role. This access keeps systems running, but it lets a privileged user go around application controls entirely: change a vendor's bank account without the approval workflow, edit a posted transaction, give his own account a role it should not have, or, if logging is weak, erase the trail.\n\nBecause the access cannot simply be removed, the controls **limit it and watch it**:\n\n- Keep privileged accounts few, each assigned to a named person rather than a shared login.\n- Use those accounts only for administrative work, and ordinary accounts for everything else.\n- Approve elevated access for a specific task and remove it afterward.\n- Log privileged activity, protect the logs from the administrators, and have someone independent of them review the logs.\n\nAn administrator's review of his or her own activity is not a control.\n\nGrizzly's database administrator can change the payables tables outside the ERP application and its approval workflow, so the workflow offers no protection against him. A log he cannot edit, reviewed by the controller, is the control that would reveal an unauthorized change to vendor payment data. Multi-factor authentication only proves identity, a self-review is no review, and a badge reader guards hardware he does not need to touch. See [Privileged Access](/aud/internal-control/information-technology-controls#privileged-access).",
       "followups": [
         "How does a privileged user bypass application controls?",
         "What does the controller do with an unmatched log entry?",
         "Why is elevated access removed after each task?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00343.mcq-explain-choices": 2,
-    "MCQ-AUD-00343.mcq-concept": 2,
+    "MCQ-AUD-00343.mcq-explain-choices": 3,
+    "MCQ-AUD-00343.mcq-concept": 3,
     "MCQ-AUD-00343.mcq-remember": 1
   }
 }

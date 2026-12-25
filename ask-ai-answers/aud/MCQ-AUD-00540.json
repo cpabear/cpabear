@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00540.mcq-concept.v2",
+      "id": "MCQ-AUD-00540.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An ADA is only as good as its data, so the process checks the data before using them.\n\n| Step | What the team does |\n|---|---|\n| 1. Plan the ADA | Define the objective, the population, the technique, and what will count as a notable item |\n| 2. Access and prepare the data | Request or extract the data and transform it into a usable form |\n| 3. Consider relevance and reliability | Validate the data: are they complete and accurate, and could they have been altered? |\n| 4. Perform the ADA | Run the analysis |\n| 5. Evaluate the results and conclude | Investigate notable items and decide whether the objective was met |\n\nPolar's tables were extracted and transformed, and either stage can lose records or add errors. So step 3 comes before running the query.\n\nSee [The ADA Process](/aud/audit-evidence-and-procedures/audit-data-analytics#the-ada-process).",
+      "text": "This question tests the order of the AICPA's process for performing an audit data analytic. The idea is that an ADA is only as good as what goes into it, so the process puts a checkpoint on the data between getting them and using them.\n\nThe five steps:\n\n| Step | What the team does |\n|---|---|\n| 1. Plan the ADA | Define the objective, the population, the technique, and what will count as a notable item |\n| 2. Access and prepare the data | Request or extract the data and transform it into a usable form |\n| 3. Consider relevance and reliability | Validate the data: are they complete and accurate, and could they have been altered? |\n| 4. Perform the ADA | Run the analysis |\n| 5. Evaluate the results and conclude | Investigate notable items and decide whether the objective was met |\n\nStep 3 exists because steps 1 and 2 do not guarantee good data. Polar's IT staff extracted the tables, and the team then transformed them; either stage can lose records or introduce errors. Results built on unreliable data are not good audit evidence, however clever the query.\n\nPolar's team has planned (step 1) and has extracted and prepared the sales and shipping tables (step 2). Running the query is step 4, and investigating flagged sales is step 5. So the next thing to do is step 3: test the data's completeness and accuracy, for example by agreeing record counts and totals to Polar's system. See [The ADA Process](/aud/audit-evidence-and-procedures/audit-data-analytics#the-ada-process).",
       "followups": [
         "What does a good data extraction request include?",
         "Why is a plan without a clear objective a problem?",
         "Could the transformation step have dropped records?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00540.mcq-explain-choices": 1,
-    "MCQ-AUD-00540.mcq-concept": 2,
+    "MCQ-AUD-00540.mcq-concept": 3,
     "MCQ-AUD-00540.mcq-remember": 1
   }
 }

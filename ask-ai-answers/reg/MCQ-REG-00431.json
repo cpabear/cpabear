@@ -3,33 +3,33 @@
   "hash": "ab7b9ef9952c",
   "answers": [
     {
-      "id": "MCQ-REG-00431.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00431.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is April 15, 2030. Spouses may switch from separate returns to a joint return within 3 years after the original due date, ignoring extensions.\n\n**October 15, 2027.** This applies the rule for the other direction. Joint filers cannot change to separate returns after the due date. Changing from separate to joint stays open for years.\n\n**October 15, 2028.** This is one year after the extended due date. That period belongs only to a decedent's personal representative, replacing a survivor's joint return with a separate one.\n\n**April 15, 2030.** This is the answer: 3 years after April 15, 2027, the original due date. Nothing has closed the window early: neither spouse has petitioned the Tax Court after a deficiency notice, sued for a refund, or settled the year with the IRS.\n\n**October 15, 2030.** This counts from the extended due date. Extensions do not lengthen the period, even though Gil and Hana filed on the extended date.",
+      "text": "The answer is April 15, 2030. Spouses who filed separate returns may replace them with a joint return within 3 years after the original due date of the returns, not counting any extension. Gil and Hana's 2026 returns were originally due April 15, 2027, so the window runs to April 15, 2030.\n\n**October 15, 2027.** This applies the rule for going the other way. Once spouses file a joint return, they cannot change to separate returns after the due date. Moving from separate returns to a joint return is the direction the law leaves open for years afterward.\n\n**October 15, 2028.** This is one year after the extended due date, the period a decedent's personal representative has to replace a survivor's joint return with a separate return for the decedent. It belongs only to a decedent's representative, and it runs in the joint-to-separate direction, so it has nothing to do with two living spouses.\n\n**April 15, 2030.** This is the answer: 3 years after April 15, 2027, the original due date. None of the events that close the window early has happened. Neither spouse has petitioned the Tax Court after a notice of deficiency, sued for a refund, or settled the year with the IRS.\n\n**October 15, 2030.** This counts the 3 years from the extended due date, October 15, 2027. The period runs from the original due date, and extensions do not lengthen it, even though Gil and Hana actually filed on the extended date.\n\nThe $3,000 of savings does not affect the deadline. It only explains why they want to switch.",
       "followups": [
         "What if Gil had sued for a refund in 2028?",
         "Could they switch from a joint return to separate returns?",
         "What if they had filed without extensions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00431.mcq-concept.v2",
+      "id": "MCQ-REG-00431.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Changing filing status after filing is mostly a one-way street.\n\n**Separate to joint** is allowed within 3 years after the original due date, ignoring extensions. It closes early if either spouse petitions the Tax Court after a deficiency notice, sues for a refund, or settles the year's tax with the IRS.\n\n**Joint to separate** is closed once the due date passes. The one exception: a decedent's personal representative may replace a survivor's joint return within 1 year after the due date, including extensions.\n\nGil and Hana are switching to joint, and their original due date was April 15, 2027. So they have until April 15, 2030. See [Switching Between Separate and Joint Returns](/reg/taxation-of-individuals/filing-status#switching-between-separate-and-joint-returns).",
+      "text": "This question tests how the choice between joint and separate returns can be changed after filing, and that the change runs mostly one way.\n\n**Separate to joint: open for 3 years.** Spouses who filed separate returns may replace them with a joint return within 3 years after the original due date of the returns, determined without regard to any extension (§6013(b)). The window closes early if either spouse petitions the Tax Court after a notice of deficiency for the year, sues for a refund, or settles the year's tax with the IRS. The switch often pays when a couple later finds that filing separately cost them credits or a lower bracket.\n\n**Joint to separate: closed at the due date.** Once spouses file jointly, they cannot change to separate returns after the due date of the return. The one exception belongs to a decedent's personal representative.\n\n| Change | Deadline |\n|---|---|\n| Separate returns to a joint return | 3 years after the original due date, ignoring extensions |\n| Joint return to separate returns | The due date of the return |\n| Decedent's personal representative replaces a survivor's joint return | 1 year after the due date, including extensions |\n\nGil and Hana filed separately, so the first row applies. Their 2026 returns were originally due April 15, 2027, and their extensions to October 15, 2027, do not count. Three years later is April 15, 2030, and none of the early-closing events has occurred. See [Switching Between Separate and Joint Returns](/reg/taxation-of-individuals/filing-status#switching-between-separate-and-joint-returns).",
       "followups": [
         "What if Hana petitioned the Tax Court in 2028?",
         "Does settling the year with the IRS close the window?",
         "Why can't joint filers switch to separate returns later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00431.mcq-explain-choices": 2,
-    "MCQ-REG-00431.mcq-concept": 2,
+    "MCQ-REG-00431.mcq-explain-choices": 3,
+    "MCQ-REG-00431.mcq-concept": 3,
     "MCQ-REG-00431.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "232e4a45fc7a",
   "answers": [
     {
-      "id": "MCQ-REG-00732.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00732.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Form 1120-S. Grizzly Design is eligible and filed a timely Form 2553. That form also elects corporate classification, so no Form 8832 was needed.\n\n**Schedule C of the member's Form 1040.** This is the default for a single-member LLC owned by an individual. The valid Form 2553 overrides it.\n\n**Form 1065.** This is the default for an LLC with two or more members. Grizzly Design has one, and it elected S status.\n\n**Form 1120.** An LLC files this after electing C corporation status on Form 8832. Form 2553 elects corporate classification and S status together, so this LLC is an S corporation.\n\n**Form 1120-S.** This is the answer. The member is a U.S. citizen, an eligible shareholder, and every other requirement is met. The member reports the K-1 items on a personal return.",
+      "text": "The answer is Form 1120-S. Grizzly Design is eligible, filed a timely Form 2553, and is therefore taxed as an S corporation. Filing Form 2553 is treated as also electing corporate classification, so the LLC needed no Form 8832.\n\n**Schedule C of the member's Form 1040.** This is the default for a single-member LLC owned by an individual: a disregarded entity, with its income on the owner's return. A default applies only when the LLC makes no election, and the valid Form 2553 overrides it.\n\n**Form 1065.** This is the default return for an LLC with two or more members. Grizzly Design has one member, and it has elected S status in any case.\n\n**Form 1120.** This is the return of an LLC that elects to be taxed as a C corporation on Form 8832. It captures only half of what Form 2553 does. That form elects corporate classification and S status together, so the LLC is an S corporation, not a C corporation.\n\n**Form 1120-S.** This is the answer. The only member is an individual who is a U.S. citizen, an eligible shareholder, and the LLC meets every other S corporation requirement. Its timely Form 2553 makes it an S corporation for the current year, so it files Form 1120-S, and the member reports the K-1 items on his or her own return.\n\nThe fact that Grizzly Design never filed Form 8832 is there to suggest it is still disregarded or cannot be a corporation. Neither follows: Form 2553 alone does both jobs.",
       "followups": [
         "What if Grizzly Design's member were a nonresident alien?",
         "Must the member be paid W-2 wages now?",
         "What return would Form 8832 alone have led to?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00732.mcq-concept.v2",
+      "id": "MCQ-REG-00732.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An LLC's default classification applies only until it elects something else:\n\n| Form filed | What it elects | The LLC then files |\n|---|---|---|\n| Form 8832 | Corporate classification | Form 1120, as a C corporation |\n| Form 2553 | S corporation status, treated as also electing corporate classification | Form 1120-S |\n\nAn S corporation must first be a corporation, but the LLC does not need two forms. Filing Form 2553 also elects corporate classification. The LLC must still meet the S corporation requirements.\n\nSo Grizzly Design's Form 2553 overrides the single-member default. See [Elections](/reg/taxation-of-entities/limited-liability-company#elections).",
+      "text": "This question tests how an LLC elects S corporation status.\n\nAn LLC's default classification (disregarded with one member, partnership with two or more) applies only until it elects something else. There are two elections:\n\n| Form filed | What it elects | The LLC then files |\n|---|---|---|\n| Form 8832 | Corporate classification | Form 1120, as a C corporation |\n| Form 2553 | S corporation status, treated as also electing corporate classification | Form 1120-S |\n\nAn S corporation must first be a corporation, so it might seem that an LLC needs two forms: Form 8832 to become a corporation, then Form 2553 to elect S status. It does not. Filing Form 2553 is treated as electing corporate classification at the same time. The LLC must still meet the S corporation requirements: it must be domestic, have no more than 100 eligible shareholders, and have one class of stock.\n\nGrizzly Design's only member is a U.S. citizen, an eligible shareholder, and the LLC meets every requirement. Its timely Form 2553 overrides the single-member default and makes it an S corporation for the current year, so it files Form 1120-S. Its member reports the K-1 items on his or her own return. See [Elections](/reg/taxation-of-entities/limited-liability-company#elections).",
       "followups": [
         "Who counts as an eligible shareholder of an LLC?",
         "How soon could Grizzly Design change its classification again?",
         "What can create a second class of stock in an LLC?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00732.mcq-explain-choices": 2,
-    "MCQ-REG-00732.mcq-concept": 2,
+    "MCQ-REG-00732.mcq-explain-choices": 3,
+    "MCQ-REG-00732.mcq-concept": 3,
     "MCQ-REG-00732.mcq-remember": 1
   }
 }

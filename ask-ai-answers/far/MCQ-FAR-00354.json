@@ -3,33 +3,33 @@
   "hash": "6d954828f921",
   "answers": [
     {
-      "id": "MCQ-FAR-00354.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00354.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A pending lawsuit in which Polar seeks damages from a former supplier.\" Only here does a future event decide whether Polar gains.\n\n**Interest accrued on a customer's note receivable that is not yet due.** Interest is earned as time passes. No future event decides it, so Polar records it as income.\n\n**An increase expected next year in the market price of Polar's products.** This is a hoped-for change in business conditions. No condition exists at year-end.\n\n**An unrealized holding gain on equity securities with a readily determinable fair value.** The value has already risen, and the gain goes in net income now. \"Unrealized\" means not yet sold, not uncertain.\n\n**A pending lawsuit in which Polar seeks damages from a former supplier.** This is the answer. A judgment or settlement will decide the outcome. The gain is not recorded until realized.",
+      "text": "The answer is \"A pending lawsuit in which Polar seeks damages from a former supplier.\" It is the only item where a condition exists at year-end and a future event will decide whether Polar gains.\n\n**Interest accrued on a customer's note receivable that is not yet due.** Interest is earned with the passage of time under the note's terms. Nothing about it waits on a future event, so Polar records it as interest receivable and interest income. It is not a contingency.\n\n**An increase expected next year in the market price of Polar's products.** This is a hoped-for change in business conditions, the good-news version of a general business risk. No condition exists at year-end whose outcome is uncertain, so it is not a contingency.\n\n**An unrealized holding gain on equity securities with a readily determinable fair value.** The gain has already happened: the securities' fair value rose. Under the fair value rules for equity securities, Polar recognizes it in net income now. \"Unrealized\" here means not yet sold, not uncertain, so nothing depends on a future event.\n\n**A pending lawsuit in which Polar seeks damages from a former supplier.** This is the answer. The suit exists at December 31, Year 1, and whether Polar collects depends on a future judgment or settlement. As a gain contingency, it is not recognized until realized, though Polar may disclose it, with care not to mislead readers about the likelihood of collecting.\n\nThe name \"unrealized holding gain\" is the trap: it sounds contingent, but the fair value change is already recognized.",
       "followups": [
         "When does Polar finally recognize the lawsuit gain?",
         "What should Polar's note about the suit say?",
         "Is a jury verdict for Polar still a gain contingency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00354.mcq-concept.v2",
+      "id": "MCQ-FAR-00354.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A gain contingency is a condition existing at the balance sheet date that may produce a gain, depending on a future event. The classic example is a lawsuit in which the company is the plaintiff.\n\nA gain contingency is never accrued, however likely. It may be disclosed, without misleading readers about the chance of collecting. It is recorded only when realized, such as on a final judgment or settlement.\n\nOnly Polar's suit is both existing and undecided. See [Gain Contingencies](/far/liabilities/contingencies-and-commitments#gain-contingencies).",
+      "text": "A gain contingency is the mirror image of a loss contingency: a condition that exists at the balance sheet date and may produce a gain, with the outcome decided by a future event. The classic example is a lawsuit in which the company is the plaintiff.\n\nThe rule for gains is strict. A gain contingency is never accrued, however likely. A probable or reasonably possible gain may be disclosed, as long as the note does not mislead readers about how likely it is to be realized. The gain is recognized only when realized, typically when a court judgment is final or a settlement is reached. Recording it earlier could put income on the books that never arrives.\n\nTest each of Polar's items against both parts of the definition:\n\n- **Accrued interest:** it exists, but it is earned with time; no future event decides it.\n- **Expected price increase:** no condition exists at year-end; it is a business expectation.\n- **Unrealized holding gain on equity securities:** it has already happened and is recognized in net income at fair value.\n- **Suit against the supplier:** it exists at year-end, and a judgment or settlement will decide the outcome.\n\nOnly the suit meets both parts, so it is the gain contingency. Polar records nothing for it in Year 1 and may describe it in the notes. See [Gain Contingencies](/far/liabilities/contingencies-and-commitments#gain-contingencies).",
       "followups": [
         "Why are gains and losses treated differently?",
         "Can Polar disclose an expected amount for the suit?",
         "Does a settlement after year-end change Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00354.mcq-explain-choices": 2,
-    "MCQ-FAR-00354.mcq-concept": 2,
+    "MCQ-FAR-00354.mcq-explain-choices": 3,
+    "MCQ-FAR-00354.mcq-concept": 3,
     "MCQ-FAR-00354.mcq-remember": 1
   }
 }

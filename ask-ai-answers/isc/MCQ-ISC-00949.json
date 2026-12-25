@@ -3,28 +3,28 @@
   "hash": "ff2ea83a49bd",
   "answers": [
     {
-      "id": "MCQ-ISC-00949.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00949.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $10,000. `UPPER` capitalizes each description, and `%` on both sides finds ADJ anywhere, even inside unrelated words.\n\n**$0.** This reads the pattern as if it were `'ADJ%'`, which needs ADJ at the start. The leading `%` allows any text first.\n\n**$5,000.** This counts only entry 1201, typed in capitals. `UPPER` capitalizes the other descriptions first, so they match too.\n\n**$9,200.** This drops entry 1203 because \"adjacent\" is not an adjustment. `LIKE` matches letters, not meanings.\n\n**$10,000.** This is the answer. Entries 1201 to 1204 add to $5,000 + $1,200 + $800 + $3,000 = $10,000.",
+      "text": "The answer is $10,000. `UPPER` puts every description in capitals before `LIKE` compares it, and `%` on both sides finds ADJ anywhere, including inside words that have nothing to do with adjustments.\n\n**$0.** This reads `'%ADJ%'` as if it were `'ADJ%'`, which finds only descriptions that begin with ADJ, and none of these does. The leading `%` lets any characters, or none, come before ADJ.\n\n**$5,000.** This counts only entry 1201, whose ADJUSTMENT is typed in capitals, as if the case-sensitive comparison still applied to the original text. `UPPER` turns adj., readjust, and adjacent into capitals first, so they match too.\n\n**$9,200.** This leaves out entry 1203, reasoning that \"adjacent\" is not an adjustment. That is true, but `LIKE` matches letters, not meanings. ADJACENT contains ADJ, so it is returned. That is the noise a short stem sweeps in.\n\n**$10,000.** This is the answer: entries 1201 ($5,000), 1202 ($1,200), 1203 ($800), and 1204 ($3,000).\n\n| Entry | Description in capitals | Contains ADJ? |\n|---|---|---|\n| 1201 | YEAR-END ADJUSTMENT, WAGES | Yes |\n| 1202 | INVENTORY ADJ. PER COUNT | Yes |\n| 1203 | RECLASS TO ADJACENT COST CENTER | Yes |\n| 1204 | READJUST BONUS ACCRUAL | Yes |\n| 1205 | NULL | Unknown |\n| 1206 | PLUG TO CLEAR SUSPENSE | No |\n\nNote what the search misses: the $20,000 entry with no description and the $9,000 plug. Keyword tests supplement tests based on amounts, accounts, users, and timing; they do not replace them.",
       "followups": [
         "Why search for a stem rather than a whole word?",
         "What if I use LOWER with a pattern in capitals?",
         "How should I test entries with no description?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00949.mcq-concept.v2",
+      "id": "MCQ-ISC-00949.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A keyword search uses `LIKE` after `UPPER` or `LOWER`. `'%ADJ%'` finds ADJ anywhere, and `UPPER` makes typed capitals irrelevant.\n\nEach choice trades completeness against noise. Without the leading `%`, only descriptions that begin with ADJ match. A short stem sweeps in words like ADJACENT, which someone must clear by hand. Here the search also misses entry 1205 ($20,000, NULL description) and entry 1206, a plug worded differently. So also test by amount, account, user, and timing. See [Searching Descriptions for Keywords](/isc/data-management/sql-joins-and-query-review#searching-descriptions-for-keywords).",
+      "text": "The question tests keyword searches of journal entry descriptions, a common part of journal entry testing for top-side adjustments and management override.\n\nIn SQL the search is a `LIKE` pattern applied after `UPPER` (or `LOWER`). `%` matches any characters, or none, so `'%ADJ%'` finds ADJ anywhere in the text. `UPPER` puts the description in capitals first, so it does not matter whether someone typed adj., ADJ, or Adjust, even in a database like Kodiak's that compares text with case sensitivity.\n\nEach part of the pattern trades completeness against noise. Leaving off the leading `%` finds only descriptions that begin with the stem. Leaving out `UPPER` makes the result depend on how each person typed. And a stem that is too short sweeps in unrelated words.\n\nHere, entries 1201, 1202, and 1204 are real adjustments, caught despite their different capitals and the \"re\" in front of readjust. Entry 1203 is returned too, because ADJACENT contains ADJ, and someone must clear it by hand. The total is $10,000. Meanwhile the search cannot see entry 1205, $20,000 with a NULL description, or entry 1206, a plug that only a different keyword would find. No keyword search finds an entry whose description is blank, NULL, or uninformative. See [Searching Descriptions for Keywords](/isc/data-management/sql-joins-and-query-review#searching-descriptions-for-keywords).",
       "followups": [
         "Which other keywords do journal entry tests search for?",
         "How do I search for several keywords at once?",
         "Why does a NULL description fail the LIKE test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-ISC-00949.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00949.mcq-explain-choices": 2,
-    "MCQ-ISC-00949.mcq-concept": 2,
+    "MCQ-ISC-00949.mcq-explain-choices": 3,
+    "MCQ-ISC-00949.mcq-concept": 3,
     "MCQ-ISC-00949.mcq-steps": 1
   }
 }

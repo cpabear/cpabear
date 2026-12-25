@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00990.mcq-concept.v2",
+      "id": "MCQ-FAR-00990.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **classified** balance sheet splits assets and liabilities into current and noncurrent. This shows whether current assets cover what is due within a year (or the operating cycle).\n\nAn **unclassified** one has no such split and lists items roughly in order of liquidity. Banks usually use it, because nearly everything they hold and owe is financial, with maturities of every length. See [How Industries Differ](/far/financial-statement-presentation/sample-financial-statements#how-industries-differ).",
+      "text": "This question tests when a balance sheet is classified and when it is not.\n\nA **classified** balance sheet splits assets and liabilities into current and noncurrent, with a subtotal for each current group. The split lets readers judge liquidity: whether the current assets that turn into cash within a year (or the operating cycle) will cover the liabilities due in that time. Most commercial and industrial companies present one, because that comparison means something for them. Bear Co., Apple, Costco, and Con Edison all do.\n\nAn **unclassified** balance sheet has no current and noncurrent groups. It lists assets and liabilities roughly in order of liquidity, starting with cash. Banks and other financial institutions usually present one, because nearly everything they hold and owe is a financial instrument (loans, securities, deposits, and borrowings) with maturities spread across every range and no operating cycle to anchor a current group. A line drawn at one year would tell readers little.\n\n| Entity | Balance sheet | Why |\n|---|---|---|\n| Retailer, manufacturer | Classified | Clear operating cycle; working capital matters |\n| Utility | Classified | Current items are still reported, though plant dominates |\n| Commercial bank | Unclassified, in order of liquidity | Nearly all financial instruments, no distinct operating cycle |\n\nSo a commercial bank is the entity most likely to present an unclassified balance sheet, as JPMorgan Chase does. See [How Industries Differ](/far/financial-statement-presentation/sample-financial-statements#how-industries-differ).",
       "followups": [
         "In what order does JPMorgan Chase list its assets?",
         "How does Con Edison's balance sheet set apart its plant?",
         "What share of a bank's assets is equity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00990.mcq-explain-choices": 1,
-    "MCQ-FAR-00990.mcq-concept": 2,
+    "MCQ-FAR-00990.mcq-concept": 3,
     "MCQ-FAR-00990.mcq-remember": 1
   }
 }

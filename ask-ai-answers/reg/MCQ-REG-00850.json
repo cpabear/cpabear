@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00850.mcq-concept.v2",
+      "id": "MCQ-REG-00850.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A private foundation pays no regular income tax on investments, but it owes an excise tax on net investment income (§4940). Public charities do not.\n\nThe tax is 1.39% of interest, dividends, and net capital gains, less the expenses of earning them.\n\nThe family's contributions are not investment income. The grants to schools are charitable spending, not investment expenses, though they count toward the minimum distribution of about 5% of investment assets.\n\nSo the foundation's base is $300,000 + $100,000 - $40,000 = $360,000.\n\nSee [Private foundations](/reg/taxation-of-entities/tax-exempt-organizations#private-foundations).",
+      "text": "This question tests the §4940 excise tax on a private foundation's net investment income.\n\nIn plain English, a private foundation pays no regular income tax on its investments, but because a small group controls it, the Code charges it a small excise tax on what those investments earn. Public charities do not pay it.\n\nThe rule: the tax is 1.39% of net investment income, which is the foundation's interest, dividends, and net capital gains from investments, less the expenses of producing that income.\n\n| Item | In the base? | Amount |\n|---|---|---:|\n| Interest and dividends | Yes | $300,000 |\n| Net capital gains on investments | Yes | 100,000 |\n| Expenses of managing investments | Subtracted | (40,000) |\n| Contributions received | No: gifts are not investment income | |\n| Grants paid | No: charitable distributions, not investment expenses | |\n| Net investment income | | $360,000 |\n\nThe tax is 1.39% × $360,000 = $5,004.\n\nKeep the two flows apart. Money coming in as gifts and going out as grants is the foundation's charitable work; the tax looks only at its investments. The grants matter elsewhere, toward the minimum distribution of about 5% of investment assets. See [Private foundations](/reg/taxation-of-entities/tax-exempt-organizations#private-foundations).",
       "followups": [
         "What other excise taxes apply to private foundations?",
         "Would a private operating foundation pay this tax too?",
         "Who are the foundation's disqualified persons?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00850.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00850.mcq-explain-choices": 1,
-    "MCQ-REG-00850.mcq-concept": 2,
+    "MCQ-REG-00850.mcq-concept": 3,
     "MCQ-REG-00850.mcq-steps": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00897.mcq-concept.v2",
+      "id": "MCQ-FAR-00897.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An **adjusting entry** is a routine period-end update that puts revenue and expense in the right period. A **correcting entry** fixes an error.\n\n| | Adjusting entry | Correcting entry |\n|---|---|---|\n| Purpose | Update timing | Fix an error |\n| Cash | Never | May be involved |\n| Accounts | One income statement, one balance sheet | Any combination |\n\nPurpose decides, not shape. The supplies entry has one balance sheet and one income statement account and no cash, yet it is correcting. The interest accrual is the adjusting entry.\n\nSee [Correcting Entries Are Different](/far/accounting-basics/adjusting-journal-entries#correcting-entries-are-different).",
+      "text": "This question tests the difference between an adjusting entry and a correcting entry.\n\nAn **adjusting entry** updates timing at period-end so that revenues and expenses fall in the period they belong to. It is routine: accruals and deferrals are made every period, not because anything went wrong. Adjusting entries share three features: they are recorded at period-end, before the statements are issued; they do not involve cash; and each touches one income statement account and one balance sheet account.\n\nA **correcting entry** fixes an error, such as a transaction that was missed or posted to the wrong account. It may involve cash, and it may touch two balance sheet accounts or two income statement accounts.\n\n| | Adjusting entry | Correcting entry |\n|---|---|---|\n| Purpose | Update timing | Fix an error |\n| Cash | Never | May be involved |\n| Accounts | One income statement, one balance sheet | Any combination |\n\nThe deciding test is purpose. The interest accrual records interest Bear earned in December but has not received, so it is the adjusting entry. The supplies entry looks like an adjustment, with one balance sheet account, one income statement account, and no cash, but it exists only because the purchase was misposted, so it is a correcting entry. See [Correcting Entries Are Different](/far/accounting-basics/adjusting-journal-entries#correcting-entries-are-different).",
       "followups": [
         "Is recording depreciation an adjusting entry?",
         "Why can't an adjusting entry involve cash?",
         "What other entries are accruals like this one?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00897.mcq-explain-choices": 1,
-    "MCQ-FAR-00897.mcq-concept": 2,
+    "MCQ-FAR-00897.mcq-concept": 3,
     "MCQ-FAR-00897.mcq-remember": 1
   }
 }

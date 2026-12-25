@@ -3,33 +3,33 @@
   "hash": "885926c7a0c0",
   "answers": [
     {
-      "id": "MCQ-AUD-00436.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00436.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is from another source, such as the data center's own SOC 1 report or other procedures. Under the carve-out method, the data center's controls are left out of the processor's description and tests.\n\n**From the processor's report, because its service auditor tested the data center's controls.** That is the inclusive method. Under carve-out, the data center's services are described, but its controls are excluded.\n\n**From testing the complementary user entity controls described in the processor's report.** These are controls Kodiak performs. They say nothing about the data center's access controls.\n\n**From another source, such as the data center's own SOC 1 report or other procedures.** This is the answer. The controls matter to the audit and the processor's report does not cover them, so the auditor looks elsewhere.\n\n**From an inquiry of the processor's management about the data center's controls.** Inquiry alone does not show that another company's controls were designed and operated effectively.",
+      "text": "The answer is from another source, such as the data center's own SOC 1 report or other procedures. The carve-out method leaves the subservice organization's controls out of the processor's description and out of the service auditor's tests, so the processor's report gives no tested evidence about them.\n\n**From the processor's report, because its service auditor tested the data center's controls.** That describes the inclusive method, under which the subservice organization's relevant controls are in the description and the tests. Under the carve-out method, the data center's services are described, but its controls are excluded.\n\n**From testing the complementary user entity controls described in the processor's report.** Complementary user entity controls are controls Kodiak itself must perform. They complement the processor's controls, but they say nothing about the data center's access controls.\n\n**From another source, such as the data center's own SOC 1 report or other procedures.** This is the answer. The data center's access controls are relevant to Kodiak's audit, and the processor's report does not cover them, so Kodiak's auditor looks elsewhere: the data center's own SOC 1 report, or procedures performed at the data center.\n\n**From an inquiry of the processor's management about the data center's controls.** Inquiry of the processor's management alone does not show that controls at another company were designed and operated effectively.\n\nOn the exam, let the method's name guide you: what is carved out of the report has to be found outside it.",
       "followups": [
         "What would the inclusive method have changed here?",
         "What are complementary subservice organization controls?",
         "What if the data center's controls weren't relevant to Kodiak?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00436.mcq-concept.v2",
+      "id": "MCQ-AUD-00436.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A subservice organization is a company that the service organization outsources work to, here the data center. A SOC report can treat it in one of two ways:\n\n| Method | What the report covers |\n|---|---|\n| Inclusive | The subservice organization's relevant controls are in the description and tests |\n| Carve-out | Its services are described, but its controls are excluded |\n\nUnder carve-out, the description lists complementary subservice organization controls, which the processor assumes the data center performs. These show what to look for, but they were not tested. Kodiak's auditor therefore needs other evidence, such as the data center's own SOC 1 report. See [Subservice Organizations](/aud/internal-control/soc-reports#subservice-organizations).",
+      "text": "This question tests how a SOC 1 report handles a subservice organization, a company the service organization itself outsources work to, and what that means for the user auditor.\n\nThe idea: Kodiak's payroll processor runs its system in another company's data center. The data center's access controls protect Kodiak's payroll data too, so they matter to the audit. Whether the processor's SOC report covers them depends on the method the report uses.\n\n| Method | What the report covers | Effect on the user auditor |\n|---|---|---|\n| Inclusive | The subservice organization's relevant controls are in the description and the service auditor's tests | The report covers both organizations |\n| Carve-out | The subservice organization's services are described, but its controls are excluded from the description and the tests | The user auditor may need evidence about the subservice organization's controls from another source |\n\nUnder the carve-out method, the description also identifies complementary subservice organization controls, the controls the processor assumes the data center performs. They tell the user auditor what to look for, but the service auditor has not tested them.\n\nHere the processor's report uses the carve-out method for the data center, and the data center's access controls are relevant to Kodiak's audit. The processor's report gives no tested evidence about them, so Kodiak's auditor obtains it from another source, such as the data center's own SOC 1 report or procedures performed there. See [Subservice Organizations](/aud/internal-control/soc-reports#subservice-organizations).",
       "followups": [
         "How do CUECs differ from complementary subservice organization controls?",
         "Which method gives the user auditor more in one report?",
         "Why isn't asking the processor's management enough?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00436.mcq-explain-choices": 2,
-    "MCQ-AUD-00436.mcq-concept": 2,
+    "MCQ-AUD-00436.mcq-explain-choices": 3,
+    "MCQ-AUD-00436.mcq-concept": 3,
     "MCQ-AUD-00436.mcq-remember": 1
   }
 }

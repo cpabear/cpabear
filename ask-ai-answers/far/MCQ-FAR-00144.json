@@ -3,16 +3,16 @@
   "hash": "690b7b3ae24d",
   "answers": [
     {
-      "id": "MCQ-FAR-00144.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00144.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A gain on translating the German subsidiary.\" AOCI holds only other comprehensive income (OCI), and translation adjustments are OCI. The other three go to net income.\n\n**A gain on a supplier payable denominated in euros.** This is a foreign currency transaction gain on Bear's own payable, which goes to net income.\n\n**An unrealized gain on equity securities.** Equity securities are measured through net income, so their gains never pass through OCI.\n\n**An unrealized gain on trading debt securities.** Trading gains also go to net income. Among debt securities, only available-for-sale gains go to OCI.\n\n**A gain on translating the German subsidiary.** This is the answer. Its euro statements are translated into dollars, and the adjustment goes to OCI.",
+      "text": "The answer is \"A gain on translating the German subsidiary.\" The AOCI column collects only items of other comprehensive income, and a translation adjustment is one. The other three are recognized in net income and reach equity through retained earnings.\n\n**A gain on a supplier payable denominated in euros.** This is a foreign currency transaction gain. Bear owes euros on its own payable, and gains and losses on such receivables and payables go to net income, so this one reaches equity through the retained earnings column.\n\n**An unrealized gain on equity securities.** Equity securities are measured through net income, so their unrealized gains do not pass through OCI. There is no available-for-sale category for equity securities.\n\n**An unrealized gain on trading debt securities.** Trading securities are measured at fair value through net income, so their unrealized gains never pass through OCI. Only the AFS category sends unrealized gains on debt securities to OCI.\n\n**A gain on translating the German subsidiary.** This is the answer. The subsidiary's functional currency is the euro, so its statements are translated into dollars when Bear consolidates, and the translation adjustment is OCI, which accumulates in AOCI.\n\nAll four items are gains, and two involve euros, so the wording alone does not decide it. What decides it is whether the item is on the short list of OCI items.",
       "followups": [
         "What else besides translation goes in the AOCI column?",
         "How would remeasuring a subsidiary be treated?",
         "Does the AOCI column tie to the comprehensive income statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00144.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00144.mcq-explain-choices": 2,
+    "MCQ-FAR-00144.mcq-explain-choices": 3,
     "MCQ-FAR-00144.mcq-concept": 1,
     "MCQ-FAR-00144.mcq-remember": 1
   }

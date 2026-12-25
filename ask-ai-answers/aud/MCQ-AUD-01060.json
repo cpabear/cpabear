@@ -3,33 +3,33 @@
   "hash": "4e53141f7457",
   "answers": [
     {
-      "id": "MCQ-AUD-01060.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01060.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the change from units-of-production to straight-line depreciation. Under AU-C 708, a material change in principle, or correction of a material misstatement in previously issued statements, requires an emphasis-of-matter paragraph.\n\n**A change from units-of-production to straight-line depreciation.** This is the answer. It is a change in estimate effected by a change in principle. It is accounted for prospectively, but for consistency it counts as a change in principle.\n\n**A change in the estimated useful lives of delivery trucks from 5 to 8 years.** This is a change in estimate, not a consistency matter.\n\n**A reclassification of freight costs to cost of sales in both years presented.** Both years are on the same basis, so it is generally not a consistency matter.\n\n**A Year 2 inventory error that the auditor found and Kodiak corrected before issuance.** This is an ordinary audit adjustment. The consistency matter is correcting previously issued statements.",
+      "text": "The answer is the change from units-of-production to straight-line depreciation. Under AU-C 708, a material change in accounting principle or correction of a material misstatement in previously issued statements requires an emphasis-of-matter paragraph, and a change in depreciation method counts as a change in principle for this purpose.\n\n**A change from units-of-production to straight-line depreciation.** This is the answer. A change in depreciation method is a change in estimate effected by a change in principle. ASC 250 accounts for it prospectively, like an estimate, but for the auditor's consistency evaluation it is treated as a change in accounting principle. Because it is not applied retrospectively, the paragraph also continues in later reports until every period presented uses straight-line depreciation.\n\n**A change in the estimated useful lives of delivery trucks from 5 to 8 years.** This is a change in accounting estimate, accounted for prospectively. It revises a judgment based on new information and is not a consistency matter, so the report needs no paragraph about it.\n\n**A reclassification of freight costs to cost of sales in both years presented.** A reclassification applied to both years leaves them on the same basis, so it generally is not a consistency matter. The auditor evaluates only whether the reclassification and its disclosure are appropriate.\n\n**A Year 2 inventory error that the auditor found and Kodiak corrected before issuance.** Correcting a current-year error before the statements are issued is an ordinary audit adjustment. The consistency matter is the correction of a material misstatement in **previously issued** statements, which this is not.",
       "followups": [
         "How long does the depreciation paragraph stay in later reports?",
         "Could a reclassification ever be a consistency matter?",
         "What does the emphasis-of-matter paragraph say?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01060.mcq-concept.v2",
+      "id": "MCQ-AUD-01060.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under AU-C 708, a material **change in accounting principle** or **correction of a material misstatement** in previously issued statements calls for an emphasis-of-matter paragraph.\n\n| Kodiak's Year 2 matter | What it is | Paragraph? |\n|---|---|---|\n| Units-of-production to straight-line | Change in estimate effected by a change in principle; treated as a change in principle | Yes |\n| Useful lives from 5 to 8 years | Change in estimate | No |\n| Freight reclassified in both years | Reclassification, both periods on the same basis | No |\n| Year 2 inventory error corrected before issuance | Ordinary audit adjustment | No |\n\nA depreciation method change is prospective but counts as a change in principle, so the paragraph continues until every period presented uses the new method. See [Reporting a Consistency Matter](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-a-consistency-matter).",
+      "text": "This question tests which changes affect consistency and so call for a paragraph in the auditor's report.\n\nComparative statements are useful only if the periods were prepared on the same basis. Under AU-C 708, two kinds of matters break that comparability and, when material, require an emphasis-of-matter paragraph in a nonissuer's report (an explanatory paragraph under AS 2820 for issuers):\n\n1. a **change in accounting principle**, and\n2. the **correction of a material misstatement** in previously issued financial statements.\n\nThe paragraph appears in its own section, describes the matter, refers to the note that explains it, and states that the opinion is not modified. Other changes do not affect consistency:\n\n| Kodiak's Year 2 matter | What it is | Paragraph? |\n|---|---|---|\n| Units-of-production to straight-line | Change in estimate effected by a change in principle; treated as a change in principle | Yes |\n| Useful lives from 5 to 8 years | Change in estimate | No |\n| Freight reclassified in both years | Reclassification, both periods on the same basis | No |\n| Year 2 inventory error corrected before issuance | Ordinary audit adjustment | No |\n\nThe depreciation change is the one exception within estimates: ASC 250 accounts for it prospectively, but the auditor's consistency evaluation treats it as a change in principle. Because it is not applied retrospectively, the paragraph continues in later reports until every period presented uses straight-line depreciation. See [Reporting a Consistency Matter](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-a-consistency-matter).",
       "followups": [
         "Is the opinion modified when a paragraph is added?",
         "Why is a depreciation method change treated as a principle?",
         "What if the inventory error had been in Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01060.mcq-explain-choices": 2,
-    "MCQ-AUD-01060.mcq-concept": 2,
+    "MCQ-AUD-01060.mcq-explain-choices": 3,
+    "MCQ-AUD-01060.mcq-concept": 3,
     "MCQ-AUD-01060.mcq-remember": 1
   }
 }

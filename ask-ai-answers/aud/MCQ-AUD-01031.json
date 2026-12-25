@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01031.mcq-concept.v2",
+      "id": "MCQ-AUD-01031.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The auditor often talks with management first, to clarify facts and let management add information. That makes no sense when management is the subject of the matter.\n\nSo under AU-C 260, discussing a matter with management first may not be appropriate when it concerns management's **competence or integrity**. Fraud involving management, or any fraud causing a material misstatement, is communicated to those charged with governance.\n\nA proposed adjustment, the controller's delays, and inventory observation timing are ordinary matters where management's input helps. Evidence that the CFO altered a reserve to earn a bonus points to possible management fraud, so it goes to the committee without first being previewed with the CFO. See [Who Receives the Communication](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#who-receives-the-communication).",
+      "text": "This question tests when the auditor should skip its usual step of discussing a matter with management before raising it with those charged with governance.\n\nThe idea: the auditor often talks to management first, to clarify the facts and give management a chance to provide information. That works when management is a reliable source on the matter. It does not work when management is the subject of the matter.\n\nThe rule in AU-C 260: discussing a matter with management before communicating it to those charged with governance may not be appropriate when the matter concerns management's **competence or integrity**. Such matters go directly to those charged with governance. Fraud involving management, or any fraud that causes a material misstatement, is also communicated to those charged with governance.\n\nApplied to Bear's four matters:\n\n- The proposed adjustment, the controller's delays, and the timing of the inventory observation are ordinary matters where management's input helps. The auditor discusses them with management first.\n- Evidence that the CFO altered a reserve to earn a bonus points to possible fraud by management and calls the CFO's integrity into question. Previewing it with the CFO would undercut the committee's oversight.\n\nSo the CFO's reserve is the matter to raise with the audit committee without first discussing it with management. The chapter's own example, evidence that a CFO manipulated an estimate, makes the same point in [Who Receives the Communication](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#who-receives-the-communication).",
       "followups": [
         "What if the matter questioned the controller's competence?",
         "Must this communication be in writing?",
         "Why discuss routine matters with management first?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01031.mcq-explain-choices": 1,
-    "MCQ-AUD-01031.mcq-concept": 2,
+    "MCQ-AUD-01031.mcq-concept": 3,
     "MCQ-AUD-01031.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "5681fc636ab9",
   "answers": [
     {
-      "id": "MCQ-REG-00176.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00176.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Wednesday, March 18, 2026. Panda's $72,000 lookback total makes it a semiweekly depositor, and Friday wages are deposited the following Wednesday.\n\n**Monday, March 16, 2026.** Next-day deposit applies only when $100,000 or more builds up in a day. Panda owes $6,000.\n\n**Wednesday, March 18, 2026.** This is the answer. The lookback period for 2026 is July 2024 through June 2025, when Panda reported more than $50,000.\n\n**Friday, March 20, 2026.** A Friday deadline is for wages paid Saturday through Tuesday, not for Friday wages.\n\n**Wednesday, April 15, 2026.** This treats Panda as a monthly depositor, using the $45,000 for calendar year 2025. The wrong 12 months.",
+      "text": "The answer is Wednesday, March 18, 2026. Panda's lookback period total of $72,000 makes it a semiweekly depositor for all of 2026, and taxes on wages paid on a Friday are due the following Wednesday.\n\n**Monday, March 16, 2026.** This applies the next-business-day rule. That rule applies only when an employer accumulates $100,000 or more of taxes on a single day, and Panda's liability is $6,000.\n\n**Wednesday, March 18, 2026.** This is the answer. The lookback period for 2026 is July 1, 2024, through June 30, 2025, when Panda reported $72,000, more than $50,000, so it deposits semiweekly. Wages paid on a Wednesday, Thursday, or Friday are due the following Wednesday. March 13 is a Friday, so the deposit is due March 18.\n\n**Friday, March 20, 2026.** This uses the semiweekly deadline for the wrong paydays. A Friday deadline applies to wages paid Saturday through Tuesday. Wages paid Wednesday through Friday are due the following Wednesday.\n\n**Wednesday, April 15, 2026.** This treats Panda as a monthly depositor, which would deposit by the 15th of the following month, because of its $45,000 for calendar year 2025. The schedule depends on the lookback period, not the prior calendar year.\n\nThe $45,000 for calendar year 2025 is there to distract. It is the wrong 12 months, and it plays no part in setting the 2026 schedule.",
       "followups": [
         "What would the deadline be for wages paid Monday?",
         "When can an employer pay its taxes with Form 941?",
         "Why does a new employer start as a monthly depositor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00176.mcq-concept.v2",
+      "id": "MCQ-REG-00176.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An employer deposits withheld income tax and both shares of FICA on a monthly or semiweekly schedule. It does not choose. The total reported for a **lookback period**, the 12 months ending June 30 of the prior year, decides it.\n\n| Taxes reported for the lookback period | Schedule | Deposit due |\n|---|---|---|\n| $50,000 or less | Monthly | By the 15th day of the following month |\n| More than $50,000 | Semiweekly | Wages paid Wednesday, Thursday, or Friday: the following Wednesday. Wages paid Saturday through Tuesday: the following Friday |\n\nOne rule overrides both schedules: $100,000 or more of taxes accumulated on any day must be deposited by the next business day.\n\nPanda's $72,000 lookback total means semiweekly, and its March 13 payday was a Friday. See [Depositing Employment Taxes](/reg/business-law/government-regulation-of-business#depositing-employment-taxes).",
+      "text": "This question tests how an employer's deposit schedule is set and what deadline each schedule gives.\n\nAn employer deposits the income tax it withholds and both shares of FICA on one of two schedules. It does not choose. The schedule for a calendar year depends on the total of these taxes it reported for a lookback period: the 12 months ending June 30 of the prior year. For 2026, that is July 1, 2024, through June 30, 2025.\n\n| Taxes reported for the lookback period | Schedule | Deposit due |\n|---|---|---|\n| $50,000 or less | Monthly | By the 15th day of the following month |\n| More than $50,000 | Semiweekly | Wages paid Wednesday, Thursday, or Friday: the following Wednesday. Wages paid Saturday through Tuesday: the following Friday |\n\nOne rule overrides both schedules: $100,000 or more of taxes accumulated on any day must be deposited by the next business day.\n\nPanda reported $72,000 for its lookback period, so it is a semiweekly depositor for all of 2026, whatever it reported for calendar year 2025. It paid wages on Friday, March 13, and $6,000 is far below the $100,000 trigger, so the deposit is due the following Wednesday, March 18, 2026. See [Depositing Employment Taxes](/reg/business-law/government-regulation-of-business#depositing-employment-taxes).",
       "followups": [
         "What happens when a monthly depositor reaches $100,000 in a day?",
         "What is the lookback period for 2027?",
         "How is FUTA tax deposited?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00176.mcq-explain-choices": 2,
-    "MCQ-REG-00176.mcq-concept": 2,
+    "MCQ-REG-00176.mcq-explain-choices": 3,
+    "MCQ-REG-00176.mcq-concept": 3,
     "MCQ-REG-00176.mcq-remember": 1
   }
 }

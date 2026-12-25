@@ -3,33 +3,33 @@
   "hash": "6a299c078471",
   "answers": [
     {
-      "id": "MCQ-BAR-00564.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00564.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is share-based equity award; profit-sharing arrangement. The Class B units give an equity interest and settle only in units. The phantom units pay on net income and can never settle in equity.\n\n**Share-based equity award; profit-sharing arrangement.** This is the answer. The Class B units are measured at grant-date fair value over 4 years. The phantom units are accrued as the payout is earned, under ASC 710.\n\n**Share-based equity award; share-based liability award.** A cash award is a share-based liability only if its payout depends on the price of the entity's equity. These units pay 1% of net income and share in no sale proceeds.\n\n**Profit-sharing arrangement; share-based liability award.** This reverses the two. An equity interest makes the Class B units share-based, and a net income payout makes the phantom units profit sharing.\n\n**Profit-sharing arrangement; profit-sharing arrangement.** Sharing in distributions does not make the Class B units profit sharing. An equity interest is a share-based payment.",
+      "text": "The answer is share-based equity award; profit-sharing arrangement. The Class B units give the manager an equity interest and are settled only in units, so they are an equity-classified share-based payment under Topic 718. The phantom units pay on net income, an operating metric, and can never be settled in equity, so they fall outside Topic 718 as a profit-sharing arrangement under ASC 710.\n\n**Share-based equity award; profit-sharing arrangement.** This is the answer. The Class B units are equity issued for 4 years of service and can never be settled in cash, so they are measured at grant-date fair value and recognized over the service period. The phantom units are accrued as the payout is earned under the general compensation guidance.\n\n**Share-based equity award; share-based liability award.** This treats the phantom units as cash-settled share-based awards because they pay cash and are called \"units.\" A cash award is a share-based liability only when its payout is based, at least in part, on the price of the entity's equity. These units pay 1% of net income and share in no sale proceeds, so they are not share-based at all.\n\n**Profit-sharing arrangement; share-based liability award.** This reverses the two awards. The Class B units give an equity interest, which makes them a share-based payment, and the phantom units pay on net income, which makes them profit sharing.\n\n**Profit-sharing arrangement; profit-sharing arrangement.** This treats the Class B units as profit sharing because they share in distributions. An award that gives the holder an equity interest is a share-based payment under Topic 718, however its returns are paid out.",
       "followups": [
         "What if the phantom units paid the units' value on a sale?",
         "How is the Class B award measured and recognized?",
         "What if Kodiak could be required to settle the units in cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00564.mcq-concept.v2",
+      "id": "MCQ-BAR-00564.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A profits interest gives an employee a share of future profits and growth. It is in Topic 718 if the holder gets an equity interest, or if the payout is based at least partly on the price of the entity's equity or may have to be settled in equity. Otherwise it is profit sharing or a bonus under ASC 710.\n\nBeing in scope only picks the Topic. The award must still be classified: Kodiak can never be required to pay cash for the Class B units, so they are equity.\n\nSo Kodiak's Class B units are equity, measured at grant date over the 4 years of service, and the phantom units are profit sharing. See [Profits Interests](/bar/technical-accounting-assets-and-revenue/stock-compensation#profits-interests).",
+      "text": "This question tests the scope of Topic 718 for the profits interests that partnerships and LLCs grant.\n\nThe idea: a profits interest gives an employee a share of the entity's future profits and growth in value. Some of these awards are really equity, and some are really a bonus. ASU 2024-01 sorts them with the ordinary Topic 718 scope test: an award is in Topic 718 if the holder receives an equity interest, or if its payout is based, at least in part, on the price of the entity's equity or may have to be settled in equity. Anything else is profit sharing or a bonus under ASC 710.\n\n| Award | Equity interest? | Payout tied to equity price? | Accounting |\n|---|---|---|---|\n| Class B units | Yes | Yes: the holder owns units, settled only in units | Topic 718, equity-classified |\n| Phantom units at 1% of net income | No | No, tied to an operating metric | ASC 710, profit sharing |\n\nBeing in scope only settles which Topic applies. The Class B units must then be classified, and since Kodiak can never be required to pay cash for them, they are equity: measured at grant-date fair value and recognized over the 4 years of service. The phantom units are accrued as the payout is earned. See [Profits Interests](/bar/technical-accounting-assets-and-revenue/stock-compensation#profits-interests).",
       "followups": [
         "When are phantom units a share-based liability award?",
         "Does ASU 2024-01 create a new scope test?",
         "What if the Class B units vested only on a sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00564.mcq-explain-choices": 2,
-    "MCQ-BAR-00564.mcq-concept": 2,
+    "MCQ-BAR-00564.mcq-explain-choices": 3,
+    "MCQ-BAR-00564.mcq-concept": 3,
     "MCQ-BAR-00564.mcq-remember": 1
   }
 }

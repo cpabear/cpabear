@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00794.mcq-concept.v2",
+      "id": "MCQ-REG-00794.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Losses reduce stock basis first and then debt basis. Later income repairs them in the opposite order.\n\n- Find the year's **net increase**: income items, including tax-exempt income, minus decreases such as distributions.\n- Apply it first to **debt basis**, until what losses took away is restored.\n- Apply the rest to **stock basis**.\n\nHere the net increase is $40,000 + $3,000 = $43,000. The note gets its $15,000 back, and the remaining $28,000 goes to stock.\n\nThe order matters because repaying a loan with reduced basis produces gain. Restoring the note first protects a later repayment. See [Losses limited to stock and debt basis](/reg/taxation-of-entities/s-corporation#losses-limited-to-stock-and-debt-basis).",
+      "text": "This question tests how basis is restored after losses have reduced a shareholder's debt basis. Losses work through stock basis first and then debt basis. Income works in the reverse order when debt basis has been reduced: the next net increase restores debt basis first, and only then increases stock basis.\n\nThe rule, step by step:\n\n1. Total the year's increases (income items, tax-exempt included) and subtract the year's decreases. The result is the net increase.\n2. If losses have reduced debt basis, apply the net increase to debt basis first, but only up to the amount losses took away (here, up to the note's $15,000 face amount).\n3. Apply the rest to stock basis.\n\n| Step | Debt basis | Stock basis |\n|---|---:|---:|\n| December 31, 2026 | $0 | $0 |\n| Net increase of $43,000 restores debt basis | 15,000 | |\n| Remaining $28,000 to stock basis | | 28,000 |\n| December 31, 2027 | $15,000 | $28,000 |\n\nRestoring the note first has a practical effect. A repayment of a loan with reduced basis produces gain, so rebuilding the note's basis before stock basis means a later repayment can come back tax free. See [Losses limited to stock and debt basis](/reg/taxation-of-entities/s-corporation#losses-limited-to-stock-and-debt-basis).",
       "followups": [
         "How is gain figured if a note is repaid with reduced basis?",
         "Is the gain capital or ordinary on a written note?",
         "Does a distribution ever reduce Marcus's debt basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00794.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00794.mcq-explain-choices": 1,
-    "MCQ-REG-00794.mcq-concept": 2,
+    "MCQ-REG-00794.mcq-concept": 3,
     "MCQ-REG-00794.mcq-steps": 1
   }
 }

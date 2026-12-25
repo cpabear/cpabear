@@ -3,33 +3,33 @@
   "hash": "a4e6c7485a7f",
   "answers": [
     {
-      "id": "MCQ-AUD-00521.mcq-explain-choices.v4",
+      "id": "MCQ-AUD-00521.mcq-explain-choices.v5",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Have Kodiak list all sales of that line since August 1 to measure the error.\" The cause is systematic and the affected sales can be identified.\n\n**Treat the four errors as an anomaly and exclude them from the projection.** U.S. standards allow no such exclusion, and the setting affects every sale of the line since August 1.\n\n**Have Kodiak list all sales of that line since August 1 to measure the error.** This is the answer. The extra discount is measured, and the failed update is evaluated as a possible control deficiency.\n\n**Project the sample's misstatement rate to all sales and take no other action.** This estimates what can be measured, spreads it over unaffected sales, and ignores the control failure.\n\n**Increase the sample size for all product lines and vouch a new sample.** A bigger sample tests unaffected lines and still only estimates an error that can be measured.",
+      "text": "The answer is to have Kodiak list all sales of that line since August 1 to measure the error. Once the auditor knows the cause is systematic and can see exactly which sales it touched, it measures the full misstatement instead of estimating it.\n\n**Treat the four errors as an anomaly and exclude them from the projection.** U.S. standards do not let the auditor leave a sample misstatement out as an anomaly. The international standard, ISA 530, has a narrow exception for a proven one-time event, but this error would not meet it either: the billing setting applied to every sale of the product line since August 1. Four errors may look few, but their cause reaches far beyond them.\n\n**Have Kodiak list all sales of that line since August 1 to measure the error.** This is the answer. For each exception, the auditor determines its cause, whether it is a misstatement, and its amount. Here the cause is known and systematic, and the affected sales can be identified: every sale of that product line from August 1 on. So the auditor asks Kodiak to list them and measures, sale by sale, the difference between the approved 10% discount and the 20% billed, rather than estimating it. The auditor also evaluates why the pricing update was not caught, as a possible control deficiency.\n\n**Project the sample's misstatement rate to all sales and take no other action.** Projection estimates a misstatement when the auditor cannot tell which items are affected. Here the cause shows exactly which sales are affected, so the full amount can be measured. A rate drawn from all sales would also mix the affected sales with many that cannot have the error. And \"no other action\" ignores the failed pricing update.\n\n**Increase the sample size for all product lines and vouch a new sample.** A bigger sample spreads effort over product lines and months the error cannot affect, and it still only estimates an amount that can be measured directly.",
       "followups": [
         "How do U.S. and international standards treat an isolated error?",
         "Does this error say anything about Kodiak's controls?",
         "What if management simply called it a one-time error?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00521.mcq-concept.v4",
+      "id": "MCQ-AUD-00521.mcq-concept.v5",
       "preset": "mcq-concept",
-      "text": "For each exception, the auditor determines its cause, whether it is a misstatement, and its amount. The cause drives the response:\n\n- Ordinary sample misstatements, even apparent one-time ones, are projected to the population.\n- A systematic error whose affected items can be identified is measured in full.\n\nA systematic error also raises a control question: why was it not prevented or caught?\n\nKodiak's wrong discount has applied to one product line since August 1, so those sales can be listed and the error measured.\n\nSee [Evaluating Exceptions in Tests of Details](/aud/audit-evidence-and-procedures/substantive-procedures#evaluating-exceptions-in-tests-of-details).",
+      "text": "This question tests how the auditor responds to an exception once it knows the cause.\n\nAn exception in a test of details is a difference between what was recorded and what the evidence supports. For each one, the auditor determines its **cause** (a one-time error, a systematic problem, or possible fraud), whether it is truly a **misstatement**, and its **amount**. The cause then drives the response:\n\n| What the auditor finds | Response |\n|---|---|\n| Misstatements found in a sample, the usual case | Project them to the population |\n| A misstatement that looks like a one-time event | Project it with the others; U.S. standards make no exception |\n| A systematic cause whose affected items can be identified | Have the client identify those items and measure the full misstatement |\n\nThe reasoning behind the last row is that an estimate is only needed when the auditor cannot see which items are wrong. When the cause draws a clear line around them, the auditor measures. A systematic error also says something about controls, so the auditor evaluates why the problem was not prevented or caught.\n\nFor Kodiak, the four invoices with a 20% discount instead of the approved 10% trace to a pricing update on August 1 that made the billing system apply the wrong discount to every sale of that product line. The cause is systematic and the affected sales are identifiable, so measuring them all is better than projecting from four. The auditor has Kodiak list all sales of that line since August 1, measures the full misstatement, and evaluates the failed pricing update as a possible control deficiency. See [Evaluating Exceptions in Tests of Details](/aud/audit-evidence-and-procedures/substantive-procedures#evaluating-exceptions-in-tests-of-details).",
       "followups": [
         "How is a misstatement in a sample projected to the population?",
         "Can a misstatement ever be left out of the projection?",
         "Can a timing difference be an exception but not a misstatement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00521.mcq-explain-choices": 4,
-    "MCQ-AUD-00521.mcq-concept": 4,
+    "MCQ-AUD-00521.mcq-explain-choices": 5,
+    "MCQ-AUD-00521.mcq-concept": 5,
     "MCQ-AUD-00521.mcq-remember": 2
   }
 }

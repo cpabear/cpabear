@@ -3,33 +3,33 @@
   "hash": "5ed28bcac84e",
   "answers": [
     {
-      "id": "MCQ-AUD-00735.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00735.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is classification. Reviewing an expense account for items that belong elsewhere, such as a capital cost charged to repairs, tests whether transactions are in the proper accounts.\n\n**Occurrence.** This asks whether a transaction really happened. The roof was installed, billed, and paid, so the charge is real.\n\n**Completeness.** This asks whether all transactions were recorded. Reviewing recorded expense cannot find omitted items.\n\n**Classification.** This is the answer. A roof extending the building's life by ten years belongs in PP&E, not repairs.\n\n**Accuracy, valuation, and allocation.** The $90,000 agrees with the invoice. The amount is right; the account is wrong.",
+      "text": "The answer is classification. Reviewing an expense account for items that belong elsewhere, such as a capital expenditure charged to repairs, tests whether transactions are recorded in the proper accounts.\n\n**Occurrence.** Occurrence asks whether a recorded transaction really happened. The roof was installed, billed, and paid, so the charge is real. The question is not whether it happened but which account it belongs in.\n\n**Completeness.** Completeness asks whether all transactions were recorded. The roof was recorded, and reviewing recorded expenses starts from what is already in the books, so it cannot find an omitted one.\n\n**Classification.** This is the answer. A cost that extends an asset's useful life should be capitalized. The $90,000 roof extends the warehouse's life by ten years, so it belongs in property, plant, and equipment, not in repairs and maintenance. Finding it there is what a review of expense accounts is designed to do.\n\n**Accuracy, valuation, and allocation.** This assertion concerns whether amounts are recorded correctly, and it is tested by recalculating accruals and vouching amounts. The $90,000 agrees with the contractor's invoice, so the amount is right; the account is wrong.\n\nThe stem's other facts, that Grizzly recorded the charge in November when the work was done and paid it in December, rule out cutoff as well. They are there to show that everything about the charge is right except where it was put.",
       "followups": [
         "How does the misclassification affect Grizzly's Year 1 income?",
         "Which assertion does a purchases cutoff test address?",
         "What would the auditor propose to correct the roof charge?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00735.mcq-concept.v2",
+      "id": "MCQ-AUD-00735.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each payables and expense procedure targets a particular error:\n\n| Procedure | Assertion |\n|---|---|\n| Search for unrecorded liabilities; confirm vendors with small or zero balances | Completeness |\n| Vouch recorded payables to purchase orders, receiving reports, and invoices | Existence |\n| Test purchases cutoff using receiving reports near year-end | Cutoff |\n| Recalculate accruals such as wages, interest, and utilities | Accuracy, valuation, and allocation |\n| Review expense accounts for items that belong elsewhere | Classification |\n\nClassification asks whether a transaction is in the proper account. A capital expenditure charged to repairs is the classic case: a cost that extends useful life should be capitalized and depreciated.\n\nGrizzly's roof happened, the amount and timing are right, but the account is wrong. See [Other Procedures for Payables and Expenses](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#other-procedures-for-payables-and-expenses).",
+      "text": "This question tests matching an audit procedure to the assertion it addresses. Each procedure for payables and expenses is aimed at one particular way the accounts could be wrong:\n\n| Procedure | Assertion |\n|---|---|\n| Search for unrecorded liabilities; confirm vendors with small or zero balances | Completeness |\n| Vouch recorded payables to purchase orders, receiving reports, and invoices | Existence |\n| Test purchases cutoff using receiving reports near year-end | Cutoff |\n| Recalculate accruals such as wages, interest, and utilities | Accuracy, valuation, and allocation |\n| Review expense accounts for items that belong elsewhere | Classification |\n\nClassification asks whether a transaction is recorded in the proper account. An expense account can be complete, real, and correctly totaled and still hold a cost that is not an expense at all. The classic example is a capital expenditure charged to repairs: a cost that extends an asset's useful life should be capitalized and depreciated, not expensed at once.\n\nGrizzly's $90,000 roof extends the warehouse's useful life by ten years, so it belongs in property, plant, and equipment. Every other attribute checks out: the work happened, the amount agrees with the invoice, and it was recorded in November when the work was done. The only thing wrong is the account, so the review primarily addresses classification. See [Other Procedures for Payables and Expenses](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#other-procedures-for-payables-and-expenses).",
       "followups": [
         "Why does vouching recorded payables test existence?",
         "Which procedure addresses the presentation assertion for payables?",
         "How are predictable expenses like rent usually tested?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00735.mcq-explain-choices": 2,
-    "MCQ-AUD-00735.mcq-concept": 2,
+    "MCQ-AUD-00735.mcq-explain-choices": 3,
+    "MCQ-AUD-00735.mcq-concept": 3,
     "MCQ-AUD-00735.mcq-remember": 1
   }
 }

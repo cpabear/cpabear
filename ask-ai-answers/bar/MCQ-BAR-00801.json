@@ -3,33 +3,33 @@
   "hash": "f00ded164f55",
   "answers": [
     {
-      "id": "MCQ-BAR-00801.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00801.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The executive committee as CODM, and how it uses the reported measures.\" The CODM is whoever allocates resources to segments and assesses their performance, and the committee does both monthly.\n\n**The board of directors as CODM, since it approves the budget.** Approving a budget is not regularly reviewing segment results.\n\n**The chief financial officer as CODM, since that office prepares the reports.** The CODM uses the reports to decide. Preparing them does not count.\n\n**Nothing, since a committee cannot serve as the CODM.** The CODM is a function, so a group such as a committee can fill it.\n\n**The executive committee as CODM, and how it uses the reported measures.** This is the answer. Kodiak discloses the CODM's title and position and how it uses the measures of segment profit or loss.",
+      "text": "The answer is \"The executive committee as CODM, and how it uses the reported measures.\" The CODM is the person or group that allocates resources to the operating segments and assesses their performance, and Kodiak's executive committee does both each month.\n\n**The board of directors as CODM, since it approves the budget.** Approving an annual budget is not the same as regularly reviewing segment results to allocate resources and assess performance. The executive committee does that each month, so the board is not the CODM.\n\n**The chief financial officer as CODM, since that office prepares the reports.** The CODM is the person or group that uses the segment reports to make decisions, not the one whose staff prepares them. The CFO sits on the committee, but the committee as a whole makes the decisions.\n\n**Nothing, since a committee cannot serve as the CODM.** The CODM can be a group, such as an executive committee, as well as an individual. And under the expanded disclosures, every public entity identifies its CODM.\n\n**The executive committee as CODM, and how it uses the reported measures.** This is the answer. The committee of the CEO, CFO, and COO reviews each division's results monthly and decides how to allocate capital and staff, so it is the CODM. Kodiak discloses its title and position and explains how it uses the reported measures of segment profit or loss to assess performance and allocate resources.",
       "followups": [
         "Is the CODM usually the chief executive officer?",
         "What else did ASU 2023-07 add to segment disclosures?",
         "Does the CODM's identity affect which segments exist?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00801.mcq-concept.v2",
+      "id": "MCQ-BAR-00801.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The CODM is a function, not a title: the person **or group** that allocates resources to operating segments and assesses their performance. It is often the CEO, but it can be an executive committee.\n\nUnder ASU 2023-07, a public entity discloses the CODM's title and position and explains how the CODM uses the reported measures to assess performance and allocate resources.\n\nAt Kodiak, the committee reviews results and allocates capital and staff each month. The board's budget approval and the CFO staff's reports do not make either one the CODM.\n\nSee [The Management Approach](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-management-approach).",
+      "text": "This question tests who the chief operating decision maker (CODM) is, and what Kodiak must disclose about it.\n\nThe idea: the CODM is a function, not a title. Under the management approach, segments follow how the business is run, so the CODM is whoever actually runs it at the segment level: the person or group that allocates resources and assesses performance. It is often the CEO, but it can be a group such as an executive committee.\n\nThe rule has two parts. First, identify the CODM by what it does: it regularly reviews the segments' operating results to make decisions about resources and assess performance. Second, under ASU 2023-07, disclose the CODM's title and position and explain how the CODM uses the reported measures to assess performance and allocate resources.\n\n| Party at Kodiak | What it does | CODM? |\n|---|---|---|\n| Board of directors | Approves the annual budget | No |\n| CFO's staff | Prepares the monthly reports | No |\n| Executive committee (CEO, CFO, COO) | Reviews each division's results monthly and allocates capital and staff | Yes |\n\nThe executive committee is the one doing the reviewing and the allocating, and Kodiak must name it and explain how it uses the measures. That is why the answer is the executive committee as CODM, and how it uses the reported measures. See [The Management Approach](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-management-approach).",
       "followups": [
         "What are the three characteristics of an operating segment?",
         "What if the CEO alone made the allocation decisions?",
         "Must Kodiak disclose how segment profit is measured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00801.mcq-explain-choices": 2,
-    "MCQ-BAR-00801.mcq-concept": 2,
+    "MCQ-BAR-00801.mcq-explain-choices": 3,
+    "MCQ-BAR-00801.mcq-concept": 3,
     "MCQ-BAR-00801.mcq-remember": 1
   }
 }

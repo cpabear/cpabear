@@ -3,32 +3,32 @@
   "hash": "941a010d48c8",
   "answers": [
     {
-      "id": "MCQ-ISC-01057.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-01057.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Extending the policy's scope to contractors and vendors.\" The contractor argues about who is covered, which the scope section decides.\n\n**Adding file-sharing programs to the prohibited activities.** Unauthorized software is already prohibited. He argues the rules do not bind him at all.\n\n**Giving notice of monitoring.** Monitoring notice is good practice, but it does not change who must follow the rules.\n\n**Setting stricter discipline.** Discipline applies only to people the policy covers, so he stays outside it.\n\n**Extending the policy's scope to contractors and vendors.** This is the answer. The policy covers only employees. Widening the scope applies the same rules and discipline to him.",
+      "text": "The answer is \"Extending the policy's scope to contractors and vendors.\" The contractor's argument is about who the policy covers, and that is the job of the scope section.\n\n**Adding file-sharing programs to the prohibited activities.** The policy already prohibits installing unauthorized software, which covers the file-sharing program. Naming it would not answer the contractor, who is not arguing that the program was allowed. He is arguing that the rules do not bind him. The mistake is fixing the rule rather than its reach.\n\n**Giving notice of monitoring.** A monitoring section is a sound part of any acceptable use policy: it tells users their use of the organization's systems may be reviewed. But notice of monitoring does not change who must follow the rules, so the contractor's argument would stand.\n\n**Setting stricter discipline.** The consequences section sets discipline for violations, but it can apply only to people the policy covers. Harsher discipline for employees does nothing about a contractor outside the policy's scope.\n\n**Extending the policy's scope to contractors and vendors.** The scope section says who the policy applies to, such as employees, contractors, and vendors, and which systems. Grizzly's policy names only \"all employees of Grizzly Inc.,\" so a contractor using a company laptop falls outside it. Extending the scope brings him under the same prohibitions and consequences as employees.\n\n| Section | What it covers |\n|---|---|\n| Scope | Who the policy applies to and which systems |\n| Permitted use | Business use and any allowed personal use |\n| Prohibited activities | Such as installing unauthorized software |\n| Security responsibilities | Password rules, locking screens, reporting incidents |\n| Monitoring | Notice that use may be monitored |\n| Consequences | Discipline for violations |",
       "followups": [
         "Does allowing personal use make work email private?",
         "What security responsibilities should an acceptable use policy list?",
         "How does a BYOD policy differ from an acceptable use policy?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-01057.mcq-concept.v2",
+      "id": "MCQ-ISC-01057.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An acceptable use policy (AUP) sets the rules for using the organization's technology and gives a basis for discipline. That basis reaches only as far as the policy does.\n\nThe **scope** section says who the policy applies to, such as employees, contractors, and vendors, and which systems. Every other section applies only to those in scope.\n\nGrizzly's policy names only employees, so strengthening its rules or penalties would not reach the contractor. See [Technology Acceptable Use Policies](/isc/security/mitigation#technology-acceptable-use-policies).",
+      "text": "An acceptable use policy (AUP) sets the rules for how people may use the organization's technology: computers, networks, email, internet access, and mobile devices. It sets clear expectations, reduces security and legal risk, supports compliance, and gives the organization a basis for discipline when the rules are broken. That basis reaches only as far as the policy does, which is the point this question tests.\n\nThe rule: an AUP has six main sections, each with its own job. Scope says who the policy applies to (employees, contractors, vendors) and which systems. Permitted use and prohibited activities set the rules. Security responsibilities list the user's duties, monitoring gives notice that use may be monitored, and consequences set the discipline for violations.\n\nApplied to Grizzly: its prohibited activities and consequences sections are sound. The contractor's argument rests on the scope, which names only employees. Contractors can have much the same access as employees, here a company laptop and a role in an ERP upgrade, so leaving them out of scope leaves a group of users with no stated rules and no basis for discipline. The fix is to extend the scope to contractors and vendors. Strengthening any other section would leave the gap open, because every section applies only to the people in scope.\n\nThe chapter's section on [Technology Acceptable Use Policies](/isc/security/mitigation#technology-acceptable-use-policies) lists the sections and what each covers.",
       "followups": [
         "Why should an acceptable use policy give notice of monitoring?",
         "What activities does an acceptable use policy usually prohibit?",
         "Which section covers reporting suspected security incidents?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-01057.mcq-explain-choices": 2,
-    "MCQ-ISC-01057.mcq-concept": 2
+    "MCQ-ISC-01057.mcq-explain-choices": 3,
+    "MCQ-ISC-01057.mcq-concept": 3
   }
 }

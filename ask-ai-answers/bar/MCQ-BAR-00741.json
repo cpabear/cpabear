@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00741.mcq-concept.v2",
+      "id": "MCQ-BAR-00741.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Kodiak has not sold the piece of value that comes back at the end. So that piece is neither revenue nor cost of goods sold. It stays on the balance sheet as the unguaranteed residual asset.\n\n- **Revenue:** fair value or, if lower, the lease receivable.\n- **Cost of goods sold:** carrying amount minus the unguaranteed residual asset.\n\nThe same $9,528 comes out of both, so selling profit is still fair value less carrying amount.\n\nSee [Variation: An Unguaranteed Residual](/bar/technical-accounting-combinations-and-reporting/leases#variation-an-unguaranteed-residual).",
+      "text": "This question tests why the unguaranteed residual is left out of both revenue and cost of goods sold in a sales-type lease.\n\nThe idea: Kodiak has sold Panda the use of the machine for most of its life, but not the piece of value that comes back at the end. That piece was never sold, so it should not show up as sales revenue, and its cost should not show up as cost of goods sold. It sits on the balance sheet instead, as the unguaranteed residual asset.\n\nThe rule: revenue is the fair value or, if lower, the lease receivable. Cost of goods sold is the carrying amount minus the unguaranteed residual asset. Removing the same amount from both sides leaves the selling profit unchanged.\n\n| Line | Calculation | Amount |\n|---|---|--:|\n| Revenue (lease receivable) | $25,000 × 3.992710 | $99,818 |\n| Cost of goods sold | $80,000 - $14,000 × 0.680583 | $70,472 |\n| Selling profit | | $29,346 |\n\nThe $9,528 residual is removed from both revenue (fair value $109,346 becomes $99,818) and cost ($80,000 becomes $70,472), so the profit is still $109,346 - $80,000 = $29,346. Cost of goods sold is $70,472. See [Variation: An Unguaranteed Residual](/bar/technical-accounting-combinations-and-reporting/leases#variation-an-unguaranteed-residual).",
       "followups": [
         "What entry does Kodiak record at commencement?",
         "How does the residual asset earn interest over the lease?",
         "Would a lessee guarantee change cost of goods sold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00741.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00741.mcq-explain-choices": 1,
-    "MCQ-BAR-00741.mcq-concept": 2,
+    "MCQ-BAR-00741.mcq-concept": 3,
     "MCQ-BAR-00741.mcq-steps": 1
   }
 }

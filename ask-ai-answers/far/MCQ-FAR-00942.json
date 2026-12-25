@@ -3,33 +3,33 @@
   "hash": "a67e7022a3e8",
   "answers": [
     {
-      "id": "MCQ-FAR-00942.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00942.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A fully depreciated truck removed only from the register.\" Only an error that moves cost and accumulated depreciation by the same amount leaves net book value unchanged.\n\n**A new machine costing $18,000 recorded only in the ledger.** This raises ledger cost but not accumulated depreciation, so ledger net book value would be higher.\n\n**An $18,000 impairment loss recorded only in the ledger.** Grizzly records impairment in accumulated depreciation, so ledger net book value would be lower.\n\n**A fully depreciated truck removed only from the register.** This is the answer. The ledger keeps $18,000 of cost and $18,000 of accumulated depreciation, which offset.\n\n**Depreciation of $18,000 posted twice to the ledger.** This raises accumulated depreciation only, so ledger net book value would be lower.",
+      "text": "The answer is \"A fully depreciated truck removed only from the register.\" The clue is the pattern: the ledger's cost and accumulated depreciation are each $18,000 higher, yet net book value agrees. Only an error that moves both columns by the same amount leaves net book value unchanged.\n\n**A new machine costing $18,000 recorded only in the ledger.** A new machine adds cost but no accumulated depreciation yet, so the ledger's cost would be $18,000 higher and its accumulated depreciation the same. The ledger's net book value would be $18,000 higher than the register's, not equal.\n\n**An $18,000 impairment loss recorded only in the ledger.** Grizzly records impairment losses in accumulated depreciation, so this raises the ledger's accumulated depreciation without touching cost. The ledger's net book value would be $18,000 lower.\n\n**A fully depreciated truck removed only from the register.** This is the answer. A fully depreciated asset has accumulated depreciation equal to its cost, so retiring it removes $18,000 from each column and nothing from net book value. Recorded only in the register, it leaves the ledger's cost and accumulated depreciation each $18,000 higher, with the same $412,000 net book value. If the truck was in fact scrapped, the ledger is wrong and needs the entry:\n\n```journal\nDec 31, Year 2\nDr. Accumulated depreciation[ca] 18,000\nCr. Equipment[a] 18,000\n```\n\n**Depreciation of $18,000 posted twice to the ledger.** A duplicate depreciation posting raises accumulated depreciation and depreciation expense but not cost, so the ledger's net book value would be $18,000 lower.\n\nThis is why cost and accumulated depreciation are reconciled separately. A comparison of net book value alone would have called these records in agreement.",
       "followups": [
         "What if the truck still had some book value?",
         "How would I confirm the truck was really scrapped?",
         "Why does Grizzly record impairment in accumulated depreciation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00942.mcq-concept.v2",
+      "id": "MCQ-FAR-00942.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A net comparison hides errors that move cost and accumulated depreciation by the same amount. So reconcile each column:\n\n| Error | Cost | Accumulated depreciation | Net book value |\n|---|---:|---:|---:|\n| New machine recorded only in the ledger | +18,000 | 0 | +18,000 |\n| Impairment recorded only in the ledger | 0 | +18,000 | -18,000 |\n| Depreciation posted twice to the ledger | 0 | +18,000 | -18,000 |\n| Fully depreciated truck removed only from the register | +18,000 | +18,000 | 0 |\n\nThe last pattern matches. A fully depreciated asset has equal cost and accumulated depreciation, so removing it has no net effect.\n\nTrace the item to its source document, here the retirement form, and fix the wrong record. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-3).",
+      "text": "This question tests why a property, plant, and equipment reconciliation compares cost and accumulated depreciation separately rather than net book value alone. Net agreement hides any error that moves both columns by the same amount.\n\nEach kind of error leaves its own footprint. Here is how each $18,000 error would leave the ledger compared with the register:\n\n| Error | Cost | Accumulated depreciation | Net book value |\n|---|---:|---:|---:|\n| New machine recorded only in the ledger | +18,000 | 0 | +18,000 |\n| Impairment recorded only in the ledger | 0 | +18,000 | -18,000 |\n| Depreciation posted twice to the ledger | 0 | +18,000 | -18,000 |\n| Fully depreciated truck removed only from the register | +18,000 | +18,000 | 0 |\n\nThe question describes the last pattern: both columns $18,000 higher in the ledger, and the same net book value. A fully depreciated asset is the classic cause, because its cost and accumulated depreciation are equal, so retiring it has no net effect at all.\n\nThe chapter's exercise has the same case: Grizzly's scrapped forklift was removed from the register but not the ledger, overstating the ledger's cost and accumulated depreciation by $25,000 each, which a net comparison missed. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-3). The fix is to find which record matches the source document, here the retirement form, and correct the other.",
       "followups": [
         "Why reconcile by asset class as well?",
         "What if the register were the wrong record here?",
         "How did the forklift hide in the chapter's exercise?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00942.mcq-explain-choices": 2,
-    "MCQ-FAR-00942.mcq-concept": 2,
+    "MCQ-FAR-00942.mcq-explain-choices": 3,
+    "MCQ-FAR-00942.mcq-concept": 3,
     "MCQ-FAR-00942.mcq-remember": 1
   }
 }

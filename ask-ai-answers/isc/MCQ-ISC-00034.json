@@ -3,33 +3,33 @@
   "hash": "5a5e91990721",
   "answers": [
     {
-      "id": "MCQ-ISC-00034.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00034.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that customer orders go unfilled and unbilled. Orders stuck in the error queue never reach the ERP system.\n\n**Invalid orders post to revenue and receivables uncorrected.** Orders that fail edit checks are held, not passed through. Nothing posts.\n\n**Orders already filled are processed a second time.** Duplicates come from an order sent or entered twice. A queue holds orders back.\n\n**Customer orders go unfilled and unbilled.** This is the answer. The 140 orders are not shipped, invoiced, or recorded, though many may only need a simple fix.\n\n**Order details are altered on the way to the ERP system.** Encryption addresses that. These orders arrived intact but failed edit checks.",
+      "text": "The answer is that customer orders go unfilled and unbilled. The orders in the error queue never reached the ERP system, so for three weeks they have not been shipped, invoiced, or recorded. The interface's completeness has failed.\n\n**Invalid orders post to revenue and receivables uncorrected.** This gets the edit checks backward. An order that fails them is held in the queue, not passed through. It posts nothing until someone corrects and resubmits it, so the risk is not bad data in the ledger but missing data.\n\n**Orders already filled are processed a second time.** Duplicate processing comes from an order sent or entered twice, which a duplicate check or a comparison of counts would catch. An unreviewed queue does the opposite: it holds orders back rather than repeating them.\n\n**Customer orders go unfilled and unbilled.** This is the answer. Many queued orders are real orders with fixable errors, such as a mistyped product code or a missing address. The queue is a control only if someone works it. With no one reviewing it, the 140 orders are stuck outside the ERP system: Bear's customers do not get their goods, and Bear does not record the sales or the receivables.\n\n**Order details are altered on the way to the ERP system.** Alteration in transit is a different interface risk, and Bear addresses it with encryption. The queued orders arrived intact; they were stopped because they failed the edit checks, not because anyone changed them.\n\nThe encryption fact is there to distract. It protects the orders in transit, which is not where these orders went wrong.",
       "followups": [
         "Which interface controls would have flagged the backlog sooner?",
         "Do edit checks protect completeness or accuracy?",
         "What does a reconciliation between two systems compare?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00034.mcq-concept.v2",
+      "id": "MCQ-ISC-00034.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Every connection between an ERP system and another system is an **interface**, and it is a control point. Data must arrive complete, accurate, authorized, and not duplicated or lost.\n\nEdit checks stop bad data. A rejected order waits in an error queue until someone corrects and resubmits it, so the queue protects completeness only if someone reviews it. Nobody did for three weeks, so orders went unfilled and unrecorded. See [Systems That Interact with ERP and AIS](/isc/information-systems/enterprise-and-accounting-information-systems#systems-that-interact-with-erp-and-ais).",
+      "text": "This question tests interface controls, and the difference between stopping bad data and losing good data.\n\nEvery connection between an ERP system and another system, such as Bear's e-commerce site, is an interface, and interfaces are control points. The chapter's rule is that data must arrive complete, accurate, and authorized, without being duplicated or lost on the way. The typical controls are record counts and control totals compared on both sides, edit checks on incoming data, error queues that someone reviews, and reconciliations between the two systems.\n\nEdit checks protect accuracy and validity: an order with an unknown product code or a missing address is stopped at the interface. But a stopped order is not thrown away. It waits in an error queue until someone corrects and resubmits it. So the error queue is part of the completeness control, and it works only if it is reviewed.\n\n| Interface risk | Bear's control | Working? |\n|---|---|---|\n| Orders altered in transit | Encryption | Yes |\n| Invalid data entering the ERP system | Edit checks | Yes |\n| Rejected orders never processed | Review of the error queue | No, for three weeks |\n\nWith no one working the queue, 140 orders sat outside the ERP system. They were not shipped, invoiced, or recorded, so completeness failed: customers are waiting for goods, and Bear has not recorded the sales or receivables. That is why the most likely effect is that customer orders go unfilled and unbilled. See [Systems That Interact with ERP and AIS](/isc/information-systems/enterprise-and-accounting-information-systems#systems-that-interact-with-erp-and-ais).",
       "followups": [
         "Why are interfaces treated as control points?",
         "Can an error queue hold orders that are valid?",
         "What other systems commonly connect to an ERP system?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00034.mcq-explain-choices": 2,
-    "MCQ-ISC-00034.mcq-concept": 2,
+    "MCQ-ISC-00034.mcq-explain-choices": 3,
+    "MCQ-ISC-00034.mcq-concept": 3,
     "MCQ-ISC-00034.mcq-remember": 1
   }
 }

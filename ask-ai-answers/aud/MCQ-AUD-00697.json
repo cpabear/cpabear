@@ -3,33 +3,33 @@
   "hash": "a69601d403ab",
   "answers": [
     {
-      "id": "MCQ-AUD-00697.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00697.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is positive requests to distributors, negative to retail customers. Each group gets the form that fits its risk.\n\n**Positive to distributors, negative to retail.** This is the answer. The distributors' $3,200,000 is large and disputed, so replies matter. The retail $1,800,000 is small, similar balances that meet all four negative conditions.\n\n**Negative to distributors, blank to retail.** This reverses the fit. Disputed large balances need positive requests, and blank requests lower response rates where negative ones suffice.\n\n**Negative requests to all customers.** Low retail risk does not extend to the distributors.\n\n**No requests.** The receivables are material, and the distributors' risk is not low, so confirmation is expected.",
+      "text": "The answer is positive requests to distributors and negative requests to retail customers. Grizzly's receivables are really two populations, and each gets the form that fits it: the distributors' large, disputed balances need replies, and the retail balances meet all four conditions for negative requests.\n\n**Positive to distributors, negative to retail.** This is the answer. The four distributors owe $3,200,000, and two disputed invoices last year, so positive requests, which require a reply either way, fit. The retail group, $5,000,000 - $3,200,000 = $1,800,000 spread over about 3,000 customers, or about $600 each on average, meets every condition: low assessed risk with effective controls, many small, similar balances, very few expected exceptions, and no reason to expect customers to ignore the requests.\n\n**Negative to distributors, blank to retail.** This reverses the fit. Large balances with past disputes call for positive requests, and blank requests, which ask customers to fill in the balance themselves, bring lower response rates across thousands of small balances where negative requests are enough.\n\n**Negative requests to all customers.** The low risk of the retail balances does not extend to the distributors. Their large balances and past disputes call for requests that require a reply.\n\n**No requests.** AU-C 330 presumes confirmation of material receivables. Effective controls over the retail balances do not make the distributors' risk low, and none of the three conditions for overcoming the presumption is met for them.\n\nBecause Grizzly is a nonissuer and the retail group meets all four conditions, negative requests may even be the only substantive procedure for that group.",
       "followups": [
         "What if Grizzly were an issuer?",
         "How should the auditor handle distributor nonresponses?",
         "Why do blank requests get lower response rates?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00697.mcq-concept.v2",
+      "id": "MCQ-AUD-00697.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "AU-C 330 presumes a nonissuer's receivables are confirmed unless they are immaterial, confirmation would be ineffective, or risk is low and other substantive procedures address it. Grizzly's $5,000,000 is material.\n\n| Type | When it fits |\n|---|---|\n| Positive | Large balances, higher assessed risk, or reason to expect disputes |\n| Blank (a form of positive) | When the auditor wants customers to fill in the balance rather than sign without checking; more reliable, but lower response rates |\n| Negative | Many small, similar balances where little misstatement is expected |\n\nFor a nonissuer, negative requests may stand alone when risk is low with effective controls, balances are many, small, and similar, few exceptions are expected, and customers are unlikely to ignore them.\n\nSo distributors get positive requests, retail customers negative. See [Positive, Negative, and Blank Requests](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#positive-negative-and-blank-requests).",
+      "text": "This question combines two rules: the presumption that a nonissuer's receivables are confirmed, and the choice among positive, negative, and blank requests.\n\n**Whether to confirm.** AU-C 330 presumes the auditor will confirm accounts receivable unless the balance is immaterial, confirmation would be ineffective, or the assessed risk is low and other planned substantive procedures address it. Grizzly's $5,000,000 is material, and nothing suggests customers will not respond, so confirmation is expected.\n\n**Which form.**\n\n| Type | When it fits |\n|---|---|\n| Positive | Large balances, higher assessed risk, or reason to expect disputes |\n| Blank (a form of positive) | When the auditor wants customers to fill in the balance rather than sign without checking; more reliable, but lower response rates |\n| Negative | Many small, similar balances where little misstatement is expected |\n\nUnder AICPA standards, negative requests may be the only substantive procedure when all four conditions hold: low assessed risk with evidence that controls operate effectively, a large number of small, homogeneous balances, a very low expected exception rate, and no reason to believe recipients will ignore the requests.\n\nApplied to Grizzly, the distributors owe $3,200,000 among four of them, with a history of disputes, so they get positive requests. The roughly 3,000 retail customers owe the other $1,800,000 in small, similar balances and meet all four conditions, so they get negative requests, which for a nonissuer may stand alone for that group. See [Positive, Negative, and Blank Requests](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#positive-negative-and-blank-requests).",
       "followups": [
         "Why is silence weak evidence from a negative request?",
         "How did the Kodiak Partners example split its requests?",
         "When can the presumption to confirm be overcome?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00697.mcq-explain-choices": 2,
-    "MCQ-AUD-00697.mcq-concept": 2,
+    "MCQ-AUD-00697.mcq-explain-choices": 3,
+    "MCQ-AUD-00697.mcq-concept": 3,
     "MCQ-AUD-00697.mcq-remember": 1
   }
 }

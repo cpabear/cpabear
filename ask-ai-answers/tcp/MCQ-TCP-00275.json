@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00275.mcq-concept.v2",
+      "id": "MCQ-TCP-00275.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Consolidated taxable income (CTI) starts by adding the members' separate taxable incomes. Two points differ from financial statements:\n\n1. Each member counts in full. Outside owners do not reduce it, as long as the group meets the 80% test.\n2. Intercompany interest, rent, and fees need no adjustment, because one member's income is the other's deduction. Adjustments apply to intercompany property gains and losses and dividends.\n\nSo the $25,000 of interest washes out. See [The Order of the Computation](/tcp/entity-tax-compliance/consolidated-returns#the-order-of-the-computation).",
+      "text": "This question tests two features of the consolidated computation that differ from consolidated financial statements.\n\nThe idea: CTI starts with the members' separate taxable incomes, added up. A payment from one member to another is income to one and a deduction to the other, so the two simply cancel in the total. And because the 80% test decides who is in, a member that passes it is in all the way: there is no carve-out for outside owners.\n\nThe rules:\n\n1. Each member's separate taxable income is included in full. There is no noncontrolling interest: a subsidiary that is 85% owned is included in full.\n2. Intercompany interest, rent, and service fees need no adjustment, because the income and deduction offset. The adjustments in this step are for intercompany gains and losses on property and for intercompany dividends.\n\n| | Amount |\n|---|---:|\n| Grizzly's taxable income (includes $25,000 of interest from Den Builders) | $500,000 |\n| Den Builders' taxable income (after deducting the $25,000) | 200,000 |\n| Adjustment for the intercompany interest | 0 |\n| CTI | $700,000 |\n\nThe interest raised Grizzly's income by $25,000 and lowered Den Builders' by $25,000, so the total is the same as if the loan never existed. See [The Order of the Computation](/tcp/entity-tax-compliance/consolidated-returns#the-order-of-the-computation).",
       "followups": [
         "How would an intercompany land sale be adjusted?",
         "Why does the tax return have no noncontrolling interest?",
         "Are intercompany dividends included in CTI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00275.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00275.mcq-explain-choices": 1,
-    "MCQ-TCP-00275.mcq-concept": 2,
+    "MCQ-TCP-00275.mcq-concept": 3,
     "MCQ-TCP-00275.mcq-steps": 1
   }
 }

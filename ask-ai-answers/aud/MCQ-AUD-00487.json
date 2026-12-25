@@ -3,33 +3,33 @@
   "hash": "a9d499efed3a",
   "answers": [
     {
-      "id": "MCQ-AUD-00487.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00487.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is reconciling each extract to its source system's totals and record counts. Data must be validated before any analytic, and this shows whether the extraction dropped or added records.\n\n**Selecting a sample of matched invoices to vouch to supporting documents.** This tests the analytic's results afterward. It does not validate the three extracts, and a record missing from an extract would never be matched or selected.\n\n**Reconciling each extract to its source system's totals and record counts.** This is the answer. Each of the three extracts is checked against its own system's dollar totals and record count. The auditor investigates differences before running the match.\n\n**Asking Grizzly's purchasing manager which invoices are likely to be exceptions.** Inquiry may help explain results later, but it does not validate any data.\n\n**Obtaining management's representation that the extracts are complete.** A representation is only management's word. The auditor needs to test the extracts itself.",
+      "text": "The answer is reconciling each extract to its source system's totals and record counts. Validating the data is a prerequisite to any audit data analytic, and reconciling each extract to control totals in its source system shows whether the extraction dropped or added records.\n\n**Selecting a sample of matched invoices to vouch to supporting documents.** Vouching matched items comes after the analytic and tests its results. It does not show that the three extracts are complete and accurate, and an invoice, purchase order, or receiving report missing from an extract would never be matched or selected.\n\n**Reconciling each extract to its source system's totals and record counts.** This is the answer. The analytic draws on three systems, so each extract is reconciled to its own source: its dollar total to the ledger or the system's totals, and its record count to the system's count. Any difference is investigated before the match is run. The auditor also validates the query criteria used to produce each extract.\n\n**Asking Grizzly's purchasing manager which invoices are likely to be exceptions.** Inquiry may help interpret the results later, but it does nothing to validate the data the analytic will use.\n\n**Obtaining management's representation that the extracts are complete.** A representation adds management's word, not evidence. The auditor tests the extracts itself.\n\nThe fact that the analytic compares every invoice is what makes validation so important. A full-population match on incomplete data can create false exceptions, where a purchase order or receiving report is simply missing from its extract, or hide real ones.",
       "followups": [
         "Why must each of the three extracts be reconciled separately?",
         "What false exceptions could an incomplete extract create?",
         "Should the auditor also validate the query criteria?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00487.mcq-concept.v2",
+      "id": "MCQ-AUD-00487.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An analytic is only as good as its data. If one extract dropped records, a three-way match will flag invoices as unsupported when their documents were simply left out. It can also miss real problems in records that never arrived.\n\nSo validating data is a prerequisite to any audit data analytic. The auditor reconciles each extract's dollar total and record count to its source system, and validates the query criteria that produced it. Grizzly's three extracts come from three systems, so each is reconciled separately.\n\nSee [Relationship to Audit Data Analytics](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#relationship-to-audit-data-analytics).",
+      "text": "This question combines the chapter's validation procedures with its point about **audit data analytics**: validating data is a prerequisite to any analytic.\n\nThe idea in plain English: an analytic is only as good as the data fed into it. A three-way match of every invoice with its purchase order and receiving report sounds thorough, but if one extract dropped records, the match will flag invoices as unsupported when their documents were simply left out, and it could miss real problems in records that never made it into the data. Unreliable data can create false exceptions or hide real misstatements.\n\nSo before running the analytic, the auditor validates each extract:\n\n| Validation step | What it shows |\n|---|---|\n| Reconcile the dollar total to the source system or ledger | The extract is complete and accurate in total |\n| Reconcile the record count to the source system's count | No records were dropped or added |\n| Validate the query criteria | The extract captured the right population |\n\nGrizzly's analytic uses extracts from three systems, so each one gets its own reconciliation to its source. Vouching matched invoices tests results after the fact, and neither an inquiry of the purchasing manager nor a representation validates the data.\n\nOn the exam, a choice that validates the data **before** the analysis is run is usually the better choice. See [Relationship to Audit Data Analytics](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#relationship-to-audit-data-analytics).",
       "followups": [
         "How does a hash total add to these reconciliations?",
         "What finer completeness tests suit the invoice extract?",
         "What if the analytic's results look odd anyway?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00487.mcq-explain-choices": 2,
-    "MCQ-AUD-00487.mcq-concept": 2,
+    "MCQ-AUD-00487.mcq-explain-choices": 3,
+    "MCQ-AUD-00487.mcq-concept": 3,
     "MCQ-AUD-00487.mcq-remember": 1
   }
 }

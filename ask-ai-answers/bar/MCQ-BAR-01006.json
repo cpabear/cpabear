@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01006.mcq-concept.v2",
+      "id": "MCQ-BAR-01006.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The net pension liability is the total pension liability (what was promised) minus plan fiduciary net position (what the plan holds). The schedule rolls each forward separately:\n\n| Side | Increased by | Decreased by |\n|---|---|---|\n| Total pension liability | Service cost, interest | Benefit payments |\n| Plan fiduciary net position | Contributions, investment income | Benefit payments, administrative expense |\n\nBenefit terms, assumption, and experience changes can also move the liability. Paying a benefit reduces **both** sides. See [Example: Schedule of Changes in Net Pension Liability (Three Years Accumulated)](/bar/governmental-financial-statements/required-supplementary-information#example-schedule-of-changes-in-net-pension-liability-three-years-accumulated).",
+      "text": "This question tests how the schedule of changes in the net pension liability rolls each side forward.\n\nThe idea: the net pension liability is the gap between what the employer has promised its employees and what the plan holds to pay them. Each side moves during the year for its own reasons, so the schedule rolls each forward separately and subtracts at the end.\n\n| Side | Increased by | Decreased by |\n|---|---|---|\n| Total pension liability | Service cost, interest | Benefit payments |\n| Plan fiduciary net position | Employer and employee contributions, net investment income | Benefit payments, administrative expense |\n\nChanges of benefit terms, changes of assumptions, and differences between expected and actual experience also change the total pension liability, in either direction; Bear City reports none for Year 4. Benefit payments appear on both sides, because paying a retiree settles part of the liability and uses plan assets at the same time.\n\nNet pension liability = total pension liability - plan fiduciary net position.\n\nFor Bear City's Year 4:\n\n| | Amount |\n|---|--:|\n| Total pension liability, ending | $53,200,000 |\n| Plan fiduciary net position, ending | 38,500,000 |\n| Net pension liability, ending | $14,700,000 |\n\nThe total pension liability is $50,000,000 + $2,500,000 + $3,700,000 - $3,000,000, and plan fiduciary net position is $36,000,000 + $2,100,000 + $900,000 + $2,600,000 - $3,000,000 - $100,000. See [Example: Schedule of Changes in Net Pension Liability (Three Years Accumulated)](/bar/governmental-financial-statements/required-supplementary-information#example-schedule-of-changes-in-net-pension-liability-three-years-accumulated).",
       "followups": [
         "Why are benefit payments on both sides of the schedule?",
         "What would an experience gain do to the liability?",
         "Which ratios follow the net pension liability in the schedule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01006.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01006.mcq-explain-choices": 1,
-    "MCQ-BAR-01006.mcq-concept": 2,
+    "MCQ-BAR-01006.mcq-concept": 3,
     "MCQ-BAR-01006.mcq-steps": 1
   }
 }

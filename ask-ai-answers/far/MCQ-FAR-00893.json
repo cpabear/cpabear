@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00893.mcq-concept.v2",
+      "id": "MCQ-FAR-00893.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Depreciation is a year-end adjustment that moves the used-up part of an asset's cost to expense. The credit goes to accumulated depreciation, a contra-asset, so original cost stays visible. Carrying amount is cost less accumulated depreciation.\n\nStraight-line spreads cost less salvage value evenly over the useful life. A partial first year gets only the months in use. Here that is $2,250, leaving $81,750. Fair value does not enter.\n\nSee [Depreciation](/far/accounting-basics/adjusting-journal-entries#depreciation).",
+      "text": "This question tests depreciation as a year-end adjustment and the carrying amount it leaves on the balance sheet.\n\nDepreciation is a deferral on a larger scale. Polar paid for the equipment up front and recorded an asset, and each period an adjusting entry moves the part of the cost used up to expense, just as with prepaid insurance. Two things differ. The amount is an estimate, based on cost, salvage value, and useful life. And the credit goes to accumulated depreciation, a contra-asset, so the balance sheet keeps showing original cost beside the depreciation to date. Cost less accumulated depreciation is the carrying amount.\n\nStraight-line depreciation spreads cost less salvage value evenly over the useful life, and a first partial year gets only the months the asset was in use:\n\n| Item | Amount |\n|---|--:|\n| Cost | $84,000 |\n| Salvage value | (12,000) |\n| Depreciable amount | 72,000 |\n| Annual depreciation (÷ 8 years) | 9,000 |\n| Year 1, October through December (× 3/12) | 2,250 |\n| Carrying amount ($84,000 - $2,250) | $81,750 |\n\nThe $80,000 fair value does not enter the carrying amount. Equipment is reported at cost less accumulated depreciation, not at fair value. See [Depreciation](/far/accounting-basics/adjusting-journal-entries#depreciation).",
       "followups": [
         "How does a missed depreciation entry affect later years?",
         "What if Polar had bought the equipment on July 1?",
         "Why isn't salvage value subtracted from the carrying amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00893.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00893.mcq-explain-choices": 1,
-    "MCQ-FAR-00893.mcq-concept": 2,
+    "MCQ-FAR-00893.mcq-concept": 3,
     "MCQ-FAR-00893.mcq-steps": 1
   }
 }

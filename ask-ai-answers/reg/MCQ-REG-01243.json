@@ -3,16 +3,16 @@
   "hash": "3ddee72a6b61",
   "answers": [
     {
-      "id": "MCQ-REG-01243.mcq-explain-choices.v3",
+      "id": "MCQ-REG-01243.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $105,000; $0. The adjusted basis is $60,000 - $35,000 = $25,000, so the gain is $25,000, all recaptured as ordinary income.\n\n**$80,000; ($10,000).** This compares the price with cost. Gain or loss is measured from adjusted basis, so there is a gain.\n\n**$80,000; $25,000.** This treats the whole gain as §1231 gain. Gain up to depreciation taken is §1245 recapture.\n\n**$105,000; $0.** This is the answer: $80,000 + $25,000. The price did not exceed cost, so there is no §1231 gain.\n\n**$115,000; ($10,000).** This recaptures all $35,000 of depreciation. Recapture cannot exceed the gain.",
+      "text": "The answer is $105,000; $0. On the sale of depreciated equipment, gain up to the depreciation taken is §1245 recapture, ordinary income included in ordinary business income; only gain above original cost is §1231 gain.\n\n**$80,000; ($10,000).** This compares the $50,000 price with the forklift's $60,000 cost and sees a $10,000 loss. Gain is measured against adjusted basis, and depreciation has reduced the basis to $60,000 - $35,000 = $25,000. The sale produces a gain, not a loss.\n\n**$80,000; $25,000.** This computes the $25,000 gain correctly but separately states all of it as §1231 gain. Gain up to the depreciation taken is recaptured as ordinary income first, and the whole gain is within the $35,000 of depreciation.\n\n**$105,000; $0.** This is the answer. The $25,000 gain is less than the $35,000 of depreciation, so all of it is §1245 recapture, added to ordinary business income: $80,000 + $25,000 = $105,000. The price did not exceed the $60,000 cost, so nothing is left for §1231.\n\n**$115,000; ($10,000).** This recaptures all $35,000 of depreciation and reports the $10,000 difference as a §1231 loss. Recapture is limited to the gain actually realized, so a sale at a $25,000 gain cannot produce $35,000 of ordinary income and a loss.\n\n| Piece of the gain | Amount | Where it goes |\n|---|---|---|\n| Up to depreciation taken (lesser of $25,000 or $35,000) | $25,000 | Ordinary business income |\n| Above original cost | $0 | Separately stated §1231 gain |",
       "followups": [
         "What if the forklift had sold for $65,000?",
         "What if Polar sold the forklift for $20,000?",
         "Is the recapture part of a partner's self-employment income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01243.mcq-concept.v2",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01243.mcq-explain-choices": 3,
+    "MCQ-REG-01243.mcq-explain-choices": 4,
     "MCQ-REG-01243.mcq-concept": 2,
     "MCQ-REG-01243.mcq-steps": 2
   }

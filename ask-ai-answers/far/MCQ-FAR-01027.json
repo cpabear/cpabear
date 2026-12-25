@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01027.mcq-concept.v2",
+      "id": "MCQ-FAR-01027.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A discontinued operation's results have two parts, each net of tax: operating income or loss for the period, and gain or loss on disposal (including impairment).\n\nA component held for sale is carried at the lower of carrying amount or fair value less costs to sell. After a write-down, the new amount is the starting point. The later sale records only the difference from it.\n\nSo Polar measures the Year 3 sale against $750,000. See [Measuring and Presenting the Results](/far/financial-statement-presentation/income-statement#measuring-and-presenting-the-results).",
+      "text": "The question tests the two parts of discontinued operations and how a write-down in one year affects the gain or loss on disposal the next.\n\nThe idea: once a component held for sale has been written down, its new carrying amount is the starting point for everything that follows. The impairment loss is reported once, in the year it is recognized, and the eventual sale produces only the difference between the proceeds and that written-down amount.\n\nThe rules:\n\n- The results of a discontinued operation have two parts, each reported net of tax: the income or loss from operations for the period, and the gain or loss on disposal, which includes any impairment loss recognized when the component is classified as held for sale.\n- A component held for sale is measured at the lower of its carrying amount or fair value less costs to sell.\n- The disposal gain or loss may be shown on the face of the income statement or disclosed in the notes.\n\nApplied to Polar: the Year 2 impairment of $150,000 brought the net assets to $750,000. In Year 3, the sale for $730,000 net of costs to sell produces a $20,000 loss. With the $40,000 operating loss, the pretax loss is $60,000, or $45,000 after the 25% tax benefit.\n\nSee [Measuring and Presenting the Results](/far/financial-statement-presentation/income-statement#measuring-and-presenting-the-results).",
       "followups": [
         "How would Year 2 look in Polar's comparative statements?",
         "What if fair value rose before the sale?",
         "Is depreciation recorded on the division in Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01027.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-01027.mcq-explain-choices": 1,
-    "MCQ-FAR-01027.mcq-concept": 2,
+    "MCQ-FAR-01027.mcq-concept": 3,
     "MCQ-FAR-01027.mcq-steps": 1
   }
 }

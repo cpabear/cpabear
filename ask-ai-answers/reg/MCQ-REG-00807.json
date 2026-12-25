@@ -3,33 +3,33 @@
   "hash": "960ba8ed644b",
   "answers": [
     {
-      "id": "MCQ-REG-00807.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00807.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Other deductions include an account described as partner draws.\" A validation check tests whether the return agrees with itself. A diagnostic flags an input that looks out of place.\n\n**Schedule L total assets do not equal total liabilities and capital.** This is a validation check: two totals on the return should match.\n\n**The Schedules K-1, box 1, do not add up to Schedule K, line 1.** This is a validation check, since the K-1s split Schedule K's total among the partners.\n\n**The partners' ending profit percentages total 110%.** This is a validation check, since they must total 100%.\n\n**Other deductions include an account described as partner draws.** This is the answer. The account's description is what looks wrong, even if every total agrees. Draws are distributions, never deductible, so they come off page 1 and go on Schedule K as distributions.",
+      "text": "The answer is \"Other deductions include an account described as partner draws.\" A validation check tests whether the return agrees with itself. A diagnostic reads the inputs and flags an item that looks out of place. Only the draws message does the second.\n\n**Schedule L total assets do not equal total liabilities and capital.** This is a validation check. A balance sheet that does not balance means the return disagrees with itself. The check compares two totals on the return; it does not need to know what any account is.\n\n**The Schedules K-1, box 1, do not add up to Schedule K, line 1.** This is a validation check. Schedule K reports the partnership's totals and the K-1s split them among the partners, so the K-1s must add up to Schedule K. A mismatch is an internal inconsistency.\n\n**The partners' ending profit percentages total 110%.** This is a validation check. The owners' percentages must total 100%, and 110% shows the return disagrees with itself, whatever the right percentages turn out to be.\n\n**Other deductions include an account described as partner draws.** This is the answer. The message comes from an account description that looks out of place, which is how a diagnostic works. Nothing in the return's arithmetic has to be wrong for it to appear: the draws can sit in other deductions while Schedule L balances, the K-1s add up, and the percentages total 100%. Draws are distributions, which are never deductible, so the reviewer removes them from page 1 and reports them as distributions on Schedule K, which increases ordinary business income.\n\nNeither kind of message gives the answer. Each points to where to look, and the reviewer traces the amount to the source data, classifies it, and corrects the input.",
       "followups": [
         "Why are partner draws never deductible?",
         "How is a guaranteed payment different from a draw?",
         "What should a reviewer do if a flagged item is correct?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00807.mcq-concept.v3",
+      "id": "MCQ-REG-00807.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Tax software raises two kinds of messages.\n\n| Kind | What it tests | Examples |\n|---|---|---|\n| Validation check | The return agrees with itself | Schedule L balances; K-1s add up to Schedule K; ownership totals 100% |\n| Diagnostic | An input looks misclassified | A contribution or partner draws among other deductions |\n\nA return can pass every validation check and still be wrong, which is why diagnostics matter. Whichever kind of message appears, the reviewer must trace the item. The draws message is about what an item is, so it is the diagnostic. See [How to work a diagnostic message](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#how-to-work-a-diagnostic-message).",
+      "text": "This question tests the two kinds of messages tax software raises after a return is prepared, and what each can catch.\n\nA **validation check** tests whether the return agrees with itself. It compares one part of the return with another, so it fails when two figures that should match do not. A **diagnostic** is a review note that reads the inputs, usually an account description or input code, and flags an item that looks misclassified.\n\n| Kind | What it tests | Examples |\n|---|---|---|\n| Validation check | The return agrees with itself | Schedule M-1 against the income total, Schedule L balances, the K-1s add up to Schedule K, the owners' percentages total 100% |\n| Diagnostic | An input looks out of place | A charitable contribution, or partner draws, among other deductions |\n\nSoftware often treats a failed validation check as an error that must be cleared before the return can be filed electronically.\n\nThe two catch different errors, because a return can agree with itself and still be wrong. Suppose the partner draws sit in other deductions and Schedule M-1 is taken from the return's own figures rather than built from the books. Every validation check can then pass, and only the diagnostic, or the reviewer's own reading of the source data, finds the draws.\n\nThat is why, of the four messages, only the one about partner draws is a diagnostic: it is about what an item is, not whether two figures match. Whichever kind it is, a message tells the reviewer where to look, not what the answer is. See [How to work a diagnostic message](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#how-to-work-a-diagnostic-message).",
       "followups": [
         "How do I work a Schedule M-1 reconciliation message?",
         "Why can't a reviewer just suppress a message?",
         "Where do partner draws belong on Form 1065?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00807.mcq-explain-choices": 3,
-    "MCQ-REG-00807.mcq-concept": 3,
+    "MCQ-REG-00807.mcq-explain-choices": 4,
+    "MCQ-REG-00807.mcq-concept": 4,
     "MCQ-REG-00807.mcq-remember": 2
   }
 }

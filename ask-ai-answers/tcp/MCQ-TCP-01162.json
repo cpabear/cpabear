@@ -3,28 +3,28 @@
   "hash": "09e3973694aa",
   "answers": [
     {
-      "id": "MCQ-TCP-01162.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01162.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $11,000. The machine's loss is a §1231 loss, ordinary and fully deductible here. The stock's capital loss offsets only $3,000 of ordinary income.\n\n**$3,000.** This adds the machine's loss to the $20,000 stock loss as capital losses, limited to $3,000. The machine is business property, so its loss is not capital.\n\n**$11,000.** This is the answer. The machine's basis is $60,000 - $38,000 = $22,000, so the loss is $22,000 - $14,000 = $8,000. Add $3,000 of the stock loss.\n\n**$28,000.** This deducts both in full. The other $17,000 of the stock loss carries over.\n\n**$49,000.** This measures the machine's loss from cost: $60,000 - $14,000 = $46,000, plus $3,000. Depreciation had reduced the basis to $22,000.",
+      "text": "The answer is $11,000. A sale of §1245 property at a loss has no recapture, so the loss is a §1231 loss, ordinary and fully deductible when it is the year's net result, while a capital loss offsets ordinary income only up to $3,000 a year.\n\n**$3,000.** This lumps the machine's loss in with the stock loss as a capital loss: $8,000 + $20,000 = $28,000, limited to $3,000. The machine is depreciable property used in the business for four years, so its loss is a §1231 loss, not a capital loss. With no other §1231 items, it is a net §1231 loss, which is ordinary.\n\n**$11,000.** This is the answer. The machine's basis is $60,000 - $38,000 = $22,000, so selling it for $14,000 produces an $8,000 §1231 loss, fully deductible as ordinary. The stock's $20,000 capital loss is deductible against ordinary income only up to $3,000. $8,000 + $3,000 = $11,000.\n\n**$28,000.** This deducts both losses in full: $8,000 + $20,000. The machine's loss is fully deductible, but the stock is a capital asset, and with no capital gains a single taxpayer deducts a net capital loss only up to $3,000 a year. The other $17,000 carries over.\n\n**$49,000.** This measures the machine's loss from its $60,000 cost: $60,000 - $14,000 = $46,000, plus $3,000. Depreciation reduced the machine's adjusted basis to $22,000, so the loss is only $8,000.\n\nRecapture never creates or increases a loss. On a sale at a loss there is simply nothing to recapture, and the whole loss goes into the §1231 netting.",
       "followups": [
         "What if Ellis also sold business land at a $20,000 gain?",
         "What if the machine had been held only ten months?",
         "Would a gain on the machine have been all ordinary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01162.mcq-concept.v3",
+      "id": "MCQ-TCP-01162.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Recapture takes back depreciation only when there is a gain. It never creates or increases a loss.\n\nA loss on §1245 property held more than one year is a §1231 loss. A net §1231 loss is ordinary and fully deductible, with no $3,000 limit. A net capital loss offsets ordinary income only up to $3,000 a year, and the rest carries over.\n\nSo Ellis deducts the machine's $8,000 loss in full, plus $3,000 of the stock loss. See [Sale at a Loss](/tcp/property-transactions/gains-and-losses-on-asset-disposition#sale-at-a-loss) and [The §1231 Netting Process](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-1231-netting-process).",
+      "text": "The question tests what happens when §1245 property is sold at a loss.\n\nThe idea: recapture exists to take back the benefit of depreciation when an asset is sold at a gain. When the asset is sold for less than its adjusted basis, there is no gain to take back, so recapture has nothing to do. The loss is then treated like any other loss on business property held more than one year.\n\nThe rules:\n\n- Recapture can never create or increase a loss.\n- A loss on §1245 property held more than one year is a §1231 loss.\n- A net §1231 loss is an ordinary loss, fully deductible with no $3,000 limit.\n- A net capital loss, by contrast, offsets ordinary income only up to $3,000 a year, with the rest carried over.\n\nApplied to Ellis: the machine's adjusted basis is $60,000 - $38,000 = $22,000, so the sale for $14,000 produces an $8,000 loss, with no recapture. It is the only §1231 item, so it is a net §1231 loss, deductible in full. The stock is a capital asset, so its $20,000 loss is a long-term capital loss: $3,000 is deducted against ordinary income and $17,000 carries over. The total deduction is $11,000.\n\nSee [Sale at a Loss](/tcp/property-transactions/gains-and-losses-on-asset-disposition#sale-at-a-loss) and [The §1231 Netting Process](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-1231-netting-process).",
       "followups": [
         "What if the machine had sold for $30,000 instead?",
         "Does a net §1231 loss affect later years' gains?",
         "What if Ellis also had a §1231 gain on land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01162.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01162.mcq-explain-choices": 3,
-    "MCQ-TCP-01162.mcq-concept": 3,
+    "MCQ-TCP-01162.mcq-explain-choices": 4,
+    "MCQ-TCP-01162.mcq-concept": 4,
     "MCQ-TCP-01162.mcq-steps": 2
   }
 }

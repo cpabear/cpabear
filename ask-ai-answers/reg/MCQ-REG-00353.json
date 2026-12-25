@@ -3,33 +3,33 @@
   "hash": "e2771e7c4c42",
   "answers": [
     {
-      "id": "MCQ-REG-00353.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00353.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the lathe she bought from her brother. Section 179 covers only property acquired by purchase. Buying from certain related persons, or taking a carryover or inherited basis, is not a purchase.\n\n**A drill press she bought from her father.** For an individual, related family means a spouse, ancestors, and lineal descendants. A father is an ancestor.\n\n**A table saw she inherited from her aunt.** Property acquired from a decedent, with a fair market value basis, is not purchased.\n\n**A sander she received as a gift from a friend.** A gift carries over the donor's basis, so it is not purchased.\n\n**A lathe she bought from her brother.** This is the answer. Siblings are not on the family list, and Dana paid for it. Used property can qualify.",
+      "text": "The answer is a lathe she bought from her brother. Section 179 covers only property acquired by purchase, and the Code's definition of purchase leaves out property from certain related persons and property with a carryover or inherited basis. A brother is not on the family list, so the lathe qualifies even though it is used.\n\n**A drill press she bought from her father.** Her father is an ancestor. For an individual, the family members whose sales do not count as purchases are a spouse, ancestors, and lineal descendants, so the drill press fails whatever price Dana paid.\n\n**A table saw she inherited from her aunt.** An aunt is not a related person, but that does not help. Inherited property takes a basis equal to its fair market value at the decedent's death, and property acquired from a decedent is not purchased.\n\n**A sander she received as a gift from a friend.** A gift carries over the donor's basis, and property whose basis carries over from the transferor is not purchased, however unrelated the friend is.\n\n**A lathe she bought from her brother.** This is the answer. Brothers and sisters are outside the family list, and Dana paid for the lathe, so it is purchased property. Used property qualifies as long as it was purchased.\n\nThat all four pieces are used is there to distract: used property can qualify. The same purchase test also decides whether used property qualifies for bonus depreciation.",
       "followups": [
         "Could the drill press get bonus depreciation instead?",
         "Is property bought from a spouse a purchase?",
         "How is the drill press depreciated, then?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00353.mcq-concept.v2",
+      "id": "MCQ-REG-00353.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Section 179 covers only property acquired by **purchase**, which the Code defines narrowly. Property is not purchased if it was acquired:\n\n- from a related person whose losses on a sale to the taxpayer would be disallowed (for individuals, only a spouse, ancestors, and lineal descendants);\n- by one member of a controlled group from another;\n- with a basis carried over, as with a gift or a tax-free contribution; or\n- from a decedent, with a fair market value basis.\n\nThe drill press from her father, the gift, and the inheritance each fail. Her brother is not on the list, so the lathe qualifies. Used property must pass the same test for bonus depreciation.\n\nSee [Section 179 Property Must Be Purchased](/reg/property-transactions/how-to-review-a-depreciation-schedule#section-179-property-must-be-purchased).",
+      "text": "This question tests the purchase requirement for Section 179. An asset's class decides whether it can be Section 179 property at all, but how it was acquired matters too: Section 179 covers only property acquired by **purchase**, and the Code defines purchase narrowly.\n\nProperty is not purchased if it was acquired:\n\n- from a related person whose losses on a sale to the taxpayer would be disallowed, with an individual's family limited for this purpose to a spouse, ancestors, and lineal descendants;\n- by one member of a controlled group of corporations from another member;\n- with a basis carried over from the transferor, as with a gift or a tax-free contribution to a corporation or partnership; or\n- from a decedent, with a basis equal to fair market value at death.\n\n| Dana's equipment | How she got it | Purchased? |\n|---|---|---|\n| Drill press | Bought from her father, an ancestor | No |\n| Table saw | Inherited from her aunt | No |\n| Sander | A gift from a friend | No |\n| Lathe | Bought from her brother | Yes |\n\nUsed property qualifies if it passes this test, and siblings are not on the family list, so only the lathe qualifies for Section 179. Used property must pass the same test to get bonus depreciation, which is why a used asset bought from a related party gets neither deduction. See [Section 179 Property Must Be Purchased](/reg/property-transactions/how-to-review-a-depreciation-schedule#section-179-property-must-be-purchased).",
       "followups": [
         "Is equipment bought from a grandchild purchased property?",
         "Can one controlled-group member expense property from another?",
         "What other test must used property pass for bonus?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00353.mcq-explain-choices": 2,
-    "MCQ-REG-00353.mcq-concept": 2,
+    "MCQ-REG-00353.mcq-explain-choices": 3,
+    "MCQ-REG-00353.mcq-concept": 3,
     "MCQ-REG-00353.mcq-remember": 1
   }
 }

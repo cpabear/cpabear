@@ -3,33 +3,33 @@
   "hash": "0b0ae1180e39",
   "answers": [
     {
-      "id": "MCQ-AUD-00470.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00470.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to review the report's filters to see which entry sources it captured. A report is only as complete as its criteria, and a \"Manual\" filter would miss entries tagged \"Interface.\"\n\n**Agree a sample of the listed entries to their supporting documentation.** Only listed entries can be sampled, so omitted ones are never found.\n\n**Review the report's filters to see which entry sources it captured.** This is the answer. If uploaded entries were excluded, the auditor has the report rerun.\n\n**Recompute the report's column totals and its footings for each month.** This tests arithmetic only. A report missing entries still adds up correctly.\n\n**Ask the IT staff member who ran the report whether it is complete.** This inquiry is weak, and they may not know about the tag.",
+      "text": "The answer is to review the report's filters to see which entry sources it captured. When data come from a query or report, the auditor validates the criteria that produced them, and the risk here sits in the criteria: a filter on \"Manual\" would miss manual entries the system tags as \"Interface.\"\n\n**Agree a sample of the listed entries to their supporting documentation.** Vouching listed entries tests whether they are supported. An entry the report left out never appears on it, so it can never be selected.\n\n**Review the report's filters to see which entry sources it captured.** This is the answer. Examining the query logic shows whether the report selected only entries tagged \"Manual\" and so excluded the manual entries uploaded through the spreadsheet tool. If it did, the auditor has the report rerun to capture them.\n\n**Recompute the report's column totals and its footings for each month.** Footing tests the report's arithmetic. A report that left out the uploaded entries still adds up correctly.\n\n**Ask the IT staff member who ran the report whether it is complete.** Inquiry of the person who ran the report is weak evidence. If that person did not know that uploaded manual entries are tagged \"Interface,\" the answer would be a sincere but wrong yes.\n\nThe spreadsheet upload tool is the key fact. Manual entries posted outside routine processing carry a high risk of management override, so a journal entry test that misses them misses the entries that matter most. The $25,000 threshold is a second filter worth checking, but it is not what could drop the uploaded entries.",
       "followups": [
         "What other boundary conditions should the auditor test?",
         "How would reperforming the extraction help here?",
         "Why are period-end manual entries so risky?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00470.mcq-concept.v2",
+      "id": "MCQ-AUD-00470.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A report can be accurate in every line yet leave out what the auditor needs. So the auditor **validates the search or query criteria**:\n\n| Step | What the auditor does |\n|---|---|\n| Review the query logic | Examine the SQL statement, report parameters, or filter settings |\n| Test boundary conditions | Check that date ranges, account codes, and other filters capture the full population |\n| Reperform the extraction | Run the same query independently and compare the result |\n| Look for exclusions | Determine whether any filter could leave out relevant transactions |\n\nGrizzly's accountants post some manual entries through an upload tool tagged \"Interface.\" A filter on \"Manual\" would exclude them, and only reviewing the filters shows that. These entries matter because manual entries carry a high risk of management override. See [Validating Search or Query Criteria](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#validating-search-or-query-criteria).",
+      "text": "This question tests **validating search or query criteria**, one of the two validation procedures the blueprint names.\n\nThe idea in plain English: a report is only as complete as the instructions that produced it. If the filter is wrong, the report can be accurate in every line and still leave out exactly the items the auditor needs. So when data come from a query, report, or filter, the auditor checks that the criteria captured the right population.\n\n| Step | What the auditor does |\n|---|---|\n| Review the query logic | Examine the SQL statement, report parameters, or filter settings |\n| Test boundary conditions | Check that date ranges, account codes, and other filters capture the full population |\n| Reperform the extraction | Run the same query independently and compare the result |\n| Look for exclusions | Determine whether any filter could leave out relevant transactions |\n\nGrizzly's report lists manual journal entries over $25,000. The auditor knows that some manual entries are posted through a spreadsheet upload tool and tagged \"Interface.\" If the report filters on the \"Manual\" tag, those entries are excluded. Reviewing the report's filters is how the auditor finds out. Vouching listed entries, footing the report, or asking the person who ran it all start from what the report contains, so none can show what it left out.\n\nThe chapter's Bear Co. example is the same problem: a query that pulled only the \"Operating\" ledger missed 23 adjusting and closing entries totaling $1.8 million. See [Validating Search or Query Criteria](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#validating-search-or-query-criteria).",
       "followups": [
         "What does \"test boundary conditions\" mean in practice?",
         "Should the auditor run the query itself?",
         "How would a date filter leave out year-end entries?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00470.mcq-explain-choices": 2,
-    "MCQ-AUD-00470.mcq-concept": 2,
+    "MCQ-AUD-00470.mcq-explain-choices": 3,
+    "MCQ-AUD-00470.mcq-concept": 3,
     "MCQ-AUD-00470.mcq-remember": 1
   }
 }

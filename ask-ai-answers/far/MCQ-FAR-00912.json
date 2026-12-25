@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00912.mcq-concept.v2",
+      "id": "MCQ-FAR-00912.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A parent's receivable from its subsidiary is the subsidiary's payable. Consolidated statements eliminate both in full, whatever the ownership percentage, so the group does not show money it owes itself.\n\nThe two must agree first. Differences are often items in transit, recorded by one company only. The other records each as of the balance sheet date:\n\n| Item | Who has not caught up | Correction |\n|---|---|---|\n| $15,000 of cash Cub mailed December 30 | Grizzly | Debit cash, credit receivable from Cub |\n| $9,000 of goods shipped FOB shipping point December 29 | Cub | Record the goods and the payable to Grizzly |\n\nBoth balances then equal $105,000, and all of it is eliminated. The 80% ownership affects noncontrolling interest, not the amount eliminated.\n\nSee [Reconciling Intercompany Balances](/far/accounting-basics/reconciliations-and-rollforwards#reconciling-intercompany-balances).",
+      "text": "Companies in a group keep two records of every balance between them: a parent's receivable from its subsidiary is the subsidiary's payable to the parent. Consolidated statements eliminate the pair in full, whatever the parent's ownership percentage, so the two must agree before they are eliminated. A difference left in place would show up in the consolidated balance sheet as an amount the group owes itself.\n\nMost differences are items in transit, recorded by one company and not yet by the other. Each is recorded as of the balance sheet date by the company that has not caught up:\n\n| Item | Who has not caught up | Correction |\n|---|---|---|\n| $15,000 of cash Cub mailed December 30 | Grizzly | Debit cash, credit receivable from Cub |\n| $9,000 of goods shipped FOB shipping point December 29 | Cub | Record the goods and the payable to Grizzly |\n\nCub had already sent the cash, so at December 31 it is Grizzly's cash in transit, not a receivable. The goods shipped FOB shipping point, so Cub owned them, and owed for them, from the moment they shipped.\n\nAfter the corrections, Grizzly's receivable is $120,000 - $15,000 = $105,000 and Cub's payable is $96,000 + $9,000 = $105,000. The agreed $105,000 is eliminated in full. The 80% ownership affects how the noncontrolling interest is reported, but not how much of an intercompany balance is eliminated. See [Reconciling Intercompany Balances](/far/accounting-basics/reconciliations-and-rollforwards#reconciling-intercompany-balances).",
       "followups": [
         "Why not just plug the difference before eliminating?",
         "What if a difference is an error, not an item in transit?",
         "Are intercompany revenues and expenses also eliminated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00912.mcq-steps.v2",
+      "id": "MCQ-FAR-00912.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Measure the difference between the two records:** $120,000 - $96,000 = $24,000. The $15,000 cash and $9,000 goods in transit explain it.\n2. **Correct Grizzly's side.** The cash was mailed in December, so it is in transit, not owed: $120,000 - $15,000 = $105,000.\n3. **Correct Cub's side.** Cub owned the goods once they shipped, so it owed for them: $96,000 + $9,000 = $105,000.\n4. **Eliminate the whole $105,000.** The 80% ownership does not change the amount.",
+      "text": "1. **Measure the difference.** Grizzly's receivable less Cub's payable: $120,000 - $96,000 = $24,000.\n2. **Explain it.** Cash in transit of $15,000 plus goods in transit of $9,000 = $24,000. Both are items in transit, so each side records what it has missed.\n3. **Correct Grizzly's side.** Cub mailed the cash on December 30, so at December 31 Grizzly has cash in transit, not a receivable: $120,000 - $15,000 = $105,000.\n4. **Correct Cub's side.** The goods shipped FOB shipping point on December 29, so Cub owned them and owed for them at year-end: $96,000 + $9,000 = $105,000.\n5. **Confirm agreement and eliminate.** Both are $105,000. Eliminate the whole $105,000.\n\nThe 80% ownership plays no part in the amount eliminated. On the exam, a percentage in an intercompany balance question is usually there to tempt a partial elimination.",
       "followups": [
         "What if Cub had mailed the cash on January 2?",
         "How would a $2,000 billing error by Grizzly change this?",
         "Where does the $15,000 appear on the consolidated balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00912.mcq-explain-choices": 1,
-    "MCQ-FAR-00912.mcq-concept": 2,
-    "MCQ-FAR-00912.mcq-steps": 2
+    "MCQ-FAR-00912.mcq-concept": 3,
+    "MCQ-FAR-00912.mcq-steps": 3
   }
 }

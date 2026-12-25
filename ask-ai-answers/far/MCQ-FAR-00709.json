@@ -3,33 +3,33 @@
   "hash": "5630976952e3",
   "answers": [
     {
-      "id": "MCQ-FAR-00709.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00709.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Level 2. The significant inputs, the Treasury yield curve and Panda's observed credit spread, are observable. The unobservable liquidity adjustment is not significant.\n\n**Level 1.** Level 1 needs a quoted price for the identical item in an active market. The loan has none.\n\n**Level 2.** This is the answer.\n\n**Level 3.** This assumes any unobservable input makes a measurement Level 3. Only a significant one does.\n\n**It is not classified in the hierarchy.** Only investments at net asset value per share, used as a practical expedient, are left out. Fair value option items are classified.",
+      "text": "The answer is Level 2. A measurement is classified in its entirety at the lowest level input that is significant to it. Bear's significant inputs, the Treasury yield curve and the credit spread observed on Panda's traded bonds, are observable, and its one unobservable input, the liquidity adjustment, is not significant.\n\n**Level 1.** Level 1 requires an unadjusted quoted price for the identical item in an active market. The loan has no quoted price. Panda's traded bonds are a different instrument, used only for their credit spread.\n\n**Level 2.** This is the answer. A yield curve and an observed credit spread are observable inputs other than a quoted price for the identical item, which is what Level 2 inputs are. The liquidity adjustment rests on Bear's own estimate, a Level 3 input, but it is not significant, so it does not pull the measurement down.\n\n**Level 3.** This would be right only if an unobservable input were significant. One small Level 3 input does not make the whole measurement Level 3.\n\n**It is not classified in the hierarchy.** Only investments measured at net asset value per share as a practical expedient fall outside the hierarchy. Items measured under the fair value option are classified like any other fair value measurement.\n\nBear's 7% borrowing rate is there to distract. It is entity-specific and is not an input to the loan's fair value.",
       "followups": [
         "What if the liquidity adjustment were significant?",
         "Why aren't Panda's bond prices a Level 1 input here?",
         "Which valuation approach is Bear using for the loan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00709.mcq-concept.v2",
+      "id": "MCQ-FAR-00709.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A measurement with mixed inputs is classified entirely at the **lowest level input that is significant** to it.\n\n- A significant Level 3 input makes it all Level 3.\n- An unobservable input that is not significant has no effect.\n\nHere:\n\n| Input | Level | Significant? |\n|---|---|---|\n| Treasury yield curve | 2 | Yes |\n| Credit spread on Panda's traded bonds | 2 | Yes |\n| Bear's liquidity adjustment | 3 | No |\n\nSo the measurement is Level 2. Electing the fair value option changes nothing. See [Fair Value Hierarchy](/far/special-topics-and-transactions/fair-value-measurement#fair-value-hierarchy).",
+      "text": "This question tests how a measurement with mixed inputs is classified in the fair value hierarchy.\n\nThe hierarchy ranks inputs. Level 1 inputs are unadjusted quoted prices for identical items in active markets; Level 2 inputs are other observable data, such as yield curves and credit spreads; Level 3 inputs are unobservable, the entity's own assumptions. A measurement that uses inputs from more than one level is classified **in its entirety** at the **lowest level input that is significant** to it. Two words carry the rule:\n\n- **Lowest:** a significant Level 3 input makes the whole measurement Level 3, however many observable inputs it also uses.\n- **Significant:** an unobservable input that is not significant does not affect the level.\n\nBear discounts the loan's contractual cash flows, an income approach technique, with these inputs:\n\n| Input | Level | Significant? |\n|---|---|---|\n| Treasury yield curve | 2 | Yes |\n| Credit spread on Panda's traded bonds | 2 | Yes |\n| Bear's liquidity adjustment | 3 | No |\n\nThe lowest level among the significant inputs is Level 2, so the measurement is Level 2. Electing the fair value option changes none of this. The chapter's own example fits: a corporate bond priced from Treasury rates plus an observed credit spread is Level 2. See [Fair Value Hierarchy](/far/special-topics-and-transactions/fair-value-measurement#fair-value-hierarchy).",
       "followups": [
         "Is an interest rate swap valued on SOFR Level 2?",
         "Does this Level 2 loan need a rollforward disclosure?",
         "What disclosures does a Level 2 measurement require?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00709.mcq-explain-choices": 2,
-    "MCQ-FAR-00709.mcq-concept": 2,
+    "MCQ-FAR-00709.mcq-explain-choices": 3,
+    "MCQ-FAR-00709.mcq-concept": 3,
     "MCQ-FAR-00709.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "f816d7d416c0",
   "answers": [
     {
-      "id": "MCQ-AUD-00922.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00922.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a description of the audit procedures the auditor performed. An issuer disclaimer leaves them out, because describing the work could overshadow the disclaimer.\n\n**A statement that the financial statements are management's responsibility.** This stays, in Basis for Disclaimer of Opinion. Management's responsibility does not change because the audit could not be finished.\n\n**The firm's statement that it is registered with the PCAOB and independent.** This stays too, in the same section, because registration and independence are true however the audit went.\n\n**A paragraph explaining all the substantive reasons for the disclaimer.** This is required. It appears right after the disclaimer, in the first section.\n\n**A description of the audit procedures the auditor performed.** This is the answer. A list of risk assessment, testing, and evaluations might suggest the auditor did enough to say something about the statements.",
+      "text": "The answer is a description of the audit procedures the auditor performed. An issuer disclaimer deliberately leaves out the procedures and the usual description of an audit, because describing the work could overshadow the disclaimer.\n\n**A statement that the financial statements are management's responsibility.** This stays. The Basis for Disclaimer of Opinion section keeps the sentence \"These financial statements are the responsibility of the Company's management.\" Responsibility for the statements does not change because the auditor could not finish its work.\n\n**The firm's statement that it is registered with the PCAOB and independent.** This stays too. It is the other sentence the Basis for Disclaimer of Opinion section keeps: the firm is registered with the PCAOB and required to be independent under the securities laws and the rules of the SEC and the PCAOB.\n\n**A paragraph explaining all the substantive reasons for the disclaimer.** This is required, not omitted. In the issuer report, the reasons appear in a separate paragraph right after the disclaimer, in the first section: Bear did not count its inventories, the new receivables system produced misstatements, and Bear's records do not permit other procedures.\n\n**A description of the audit procedures the auditor performed.** This is the answer. A normal issuer report says the audit included assessing risks, examining evidence on a test basis, and evaluating accounting principles, estimates, and presentation. The disclaimer drops all of that. A reader who saw a list of procedures might think the auditor did enough to say something about the statements, when the point of a disclaimer is that it did not.",
       "followups": [
         "What does the issuer disclaimer's first section say?",
         "Do critical audit matters appear in an issuer disclaimer?",
         "How does the nonissuer disclaimer treat the procedures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00922.mcq-concept.v2",
+      "id": "MCQ-AUD-00922.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A disclaimer says the auditor has no basis for an opinion. So anything that makes the audit sound complete comes out.\n\nThe issuer disclaimer has:\n\n1. A first section titled Disclaimer of Opinion on the Financial Statements, saying \"We were engaged to audit\" and that no opinion is expressed.\n2. A paragraph giving all the substantive reasons.\n3. A Basis for Disclaimer of Opinion covering management's responsibility and the firm's PCAOB registration and independence.\n\nIt leaves out the procedures, reasonable assurance, the statement that the audit provides a reasonable basis, and critical audit matters. See [Disclaimer of Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#disclaimer-of-opinion).",
+      "text": "This question tests how the issuer report changes when the auditor disclaims an opinion because of a scope limitation.\n\nThe idea: a disclaimer says the auditor has no basis for an opinion. Anything that makes the audit sound more complete than it was would undercut that message, so it comes out. What remains is the disclaimer itself, the reasons for it, and the few statements that are true no matter how the audit went.\n\nThe issuer disclaimer, as the chapter's sample shows it:\n\n1. **First section, renamed Disclaimer of Opinion on the Financial Statements.** \"We were engaged to audit\" the statements, followed by a statement that the firm does not express an opinion.\n2. **A separate paragraph right after it** giving all the substantive reasons.\n3. **Basis for Disclaimer of Opinion**, kept to two sentences: management's responsibility for the statements, and the firm's PCAOB registration and independence.\n\nLeft out: the procedures performed, the description of an audit (reasonable assurance, testing, evaluating estimates), the statement that the audits provide a reasonable basis, and critical audit matters, whose requirements do not apply to a disclaimer.\n\nApplied to Bear's uncounted inventories and unverifiable receivables, the report keeps management's responsibility, the registration and independence statement, and the reasons paragraph, and omits the description of the procedures. See [Disclaimer of Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#disclaimer-of-opinion).",
       "followups": [
         "Why must the reasons be in the report, not a note?",
         "How does the issuer disclaimer's heading differ from other reports?",
         "Does the nonissuer disclaimer also drop reasonable assurance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00922.mcq-explain-choices": 2,
-    "MCQ-AUD-00922.mcq-concept": 2,
+    "MCQ-AUD-00922.mcq-explain-choices": 3,
+    "MCQ-AUD-00922.mcq-concept": 3,
     "MCQ-AUD-00922.mcq-remember": 1
   }
 }

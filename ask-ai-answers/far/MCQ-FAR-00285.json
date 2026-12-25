@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00285.mcq-concept.v2",
+      "id": "MCQ-FAR-00285.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Two equity method rules apply:\n\n- **Excess amortization** reduces equity method income every year, so it makes a loss bigger.\n- An investor generally **stops recording losses at zero**. If it has guaranteed the investee's debts or committed more support, it keeps recording them.\n\nGrizzly guaranteed Kodiak's loans, so it records the full $158,000, and the balance turns into a liability. See [Core Mechanics](/far/assets/investments#core-mechanics).",
+      "text": "This question tests two equity method rules together: amortizing an excess of cost, and recognizing losses that would take the investment below zero.\n\n**Excess amortization.** Grizzly paid more than book value for its share of Kodiak's equipment. Kodiak's depreciation is based on its own carrying amount, so Grizzly records the extra depreciation on its share of the excess, $8,000 a year, as a reduction of equity method income. In a loss year, that makes the loss bigger.\n\n**Losses below zero.** An investor records its share of losses until the investment reaches zero and then generally stops, keeping track of the losses it skipped. The exception is an investor that has guaranteed the investee's obligations or committed to provide more support: it keeps recording losses, because it stands to bear them.\n\n| Item | Without a guarantee | With Grizzly's guarantee |\n|---|---:|---:|\n| Share of loss (30% × $500,000) | $150,000 | $150,000 |\n| Excess amortization | 8,000 | 8,000 |\n| Total equity method loss | $158,000 | $158,000 |\n| Loss recognized in Year 2 | $120,000 | $158,000 |\n| Investment balance, December 31 | $0 | $38,000 credit, a liability |\n\nGrizzly's guarantee of $1,000,000 of Kodiak's loans puts it in the right-hand column, so it recognizes the full $158,000. See [Core Mechanics](/far/assets/investments#core-mechanics).",
       "followups": [
         "What if Kodiak returns to profit next year?",
         "Does a commitment to provide support count like a guarantee?",
         "How would Kodiak's dividends affect Grizzly's investment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00285.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00285.mcq-explain-choices": 1,
-    "MCQ-FAR-00285.mcq-concept": 2,
+    "MCQ-FAR-00285.mcq-concept": 3,
     "MCQ-FAR-00285.mcq-steps": 1
   }
 }

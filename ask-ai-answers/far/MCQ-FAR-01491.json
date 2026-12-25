@@ -3,16 +3,16 @@
   "hash": "50d0aef89867",
   "answers": [
     {
-      "id": "MCQ-FAR-01491.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01491.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Restate the Year 2 financial statements. The readings on hand at year-end gave $27,000, but the accountant added them wrong. That is an error, and it is material.\n\n**Restate the Year 2 financial statements.** This is the answer. It raises Year 2 utilities expense and accrued liabilities by $9,000.\n\n**Charge it to Year 3 utilities expense.** This treats it as a change in estimate. That applies only when the accrual was reasonable given what was known.\n\n**Disclose it as a nonrecognized subsequent event.** The invoice came after issuance, when the evaluation of subsequent events had ended, and it shows no new condition.\n\n**Account for it as a change in accounting principle.** A change in principle switches methods. Polar used the same method and added incorrectly.",
+      "text": "The answer is Restate the Year 2 financial statements. After the statements are issued, a difference between an accrual and its invoice is a change in estimate only if the accrual was a reasonable estimate from the information available. An accrual with a mistake in arithmetic is an error.\n\n**Restate the Year 2 financial statements.** This is the answer. The meter readings on hand at year-end, added correctly, gave $27,000. The $18,000 accrual came from adding them wrong, so the Year 2 statements understated utilities expense and accrued liabilities by $9,000. A material error in issued statements is corrected by restatement.\n\n**Charge it to Year 3 utilities expense.** This is the treatment for a change in estimate: a reasonable accrual that later proves off is adjusted in the period the invoice arrives. It does not cover a computation that was wrong with the data in hand.\n\n**Disclose it as a nonrecognized subsequent event.** Subsequent events are evaluated through the date the statements are issued, and February 18 had passed when the invoice arrived. A nonrecognized event is also a condition that arose after the balance sheet date, and this liability existed, and could have been measured, at December 31.\n\n**Account for it as a change in accounting principle.** A change in principle is a move from one acceptable method to another. Polar did not change methods; it applied the same method incorrectly.\n\n| After issuance | Cause | Treatment |\n|---|---|---|\n| Reasonable estimate proves off | New information | Change in estimate, current period |\n| Accrual ignored available information or miscalculated | Mistake | Error, restate |",
       "followups": [
         "What if the accountant's estimate had been reasonable?",
         "How would restatement change Year 2 accrued liabilities?",
         "What if the invoice arrived before February 18?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01491.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01491.mcq-explain-choices": 2,
+    "MCQ-FAR-01491.mcq-explain-choices": 3,
     "MCQ-FAR-01491.mcq-concept": 1,
     "MCQ-FAR-01491.mcq-remember": 1
   }

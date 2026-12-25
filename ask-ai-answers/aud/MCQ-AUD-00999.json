@@ -3,16 +3,16 @@
   "hash": "73f7d7e56e9f",
   "answers": [
     {
-      "id": "MCQ-AUD-00999.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00999.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is fairly stated, except for the effects of the inventory matter. When a qualified matter affects the supplementary information, the \"in relation to\" opinion is qualified for it too.\n\n**Unmodified, because the schedule agrees with the consolidated totals.** Those totals include the $500,000 overstatement, so agreeing with them does not make the schedule fair.\n\n**No opinion, because the statements received a modified opinion.** Only an adverse opinion or a disclaimer rules out the opinion.\n\n**Fairly stated, except for the effects of the inventory matter.** This is the answer. The $500,000 error exceeds the $300,000 materiality and appears in Cub Supply's column.\n\n**Adverse, because the schedule includes a material misstatement.** The error is material but not pervasive, the same matter that only qualified the statements.",
+      "text": "The answer is fairly stated, except for the effects of the inventory matter. When the opinion on the statements is qualified and the qualified matter affects the supplementary information, the \"in relation to\" opinion is qualified for the same matter.\n\n**Unmodified, because the schedule agrees with the consolidated totals.** The schedule's totals carry the same $500,000 overstatement as the consolidated statements. Agreeing with misstated totals does not make the schedule fairly stated.\n\n**No opinion, because the statements received a modified opinion.** Only an adverse opinion or a disclaimer on the statements rules out an \"in relation to\" opinion. A qualified opinion does not.\n\n**Fairly stated, except for the effects of the inventory matter.** This is the answer. The \"in relation to\" opinion uses the same materiality as the audit, $300,000, and the $500,000 overstatement exceeds it. The overstatement appears in Cub Supply's column, so the qualified matter affects the schedule, and the auditor states that, except for the effects of the inventory matter, the schedule is fairly stated, in all material respects, in relation to the consolidated financial statements as a whole.\n\n**Adverse, because the schedule includes a material misstatement.** The misstatement is the same matter that qualified the opinion on the statements, and it is material but not pervasive. The \"in relation to\" opinion carries the qualification through rather than turning adverse.",
       "followups": [
         "What if the overstatement were material and pervasive?",
         "What if the inventory matter didn't affect the schedule?",
         "Could the auditor report on the schedule separately instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-00999.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00999.mcq-explain-choices": 2,
+    "MCQ-AUD-00999.mcq-explain-choices": 3,
     "MCQ-AUD-00999.mcq-concept": 1,
     "MCQ-AUD-00999.mcq-remember": 1
   }

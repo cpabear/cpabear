@@ -3,33 +3,33 @@
   "hash": "2dbce3479aa2",
   "answers": [
     {
-      "id": "MCQ-AUD-00577.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00577.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to verify the customers independently and consider whether they are fictitious. An undelivered request is a nonresponse, but a worse sign than silence: the customer may not exist.\n\n**Treat the three as exceptions and project their total.** An exception is a reply that differs from the records. No one replied.\n\n**Ask Panda's credit manager for updated addresses.** The bad addresses came from Panda's own records, and new ones from Panda's staff could lead back to Panda. The auditor needs an independent source.\n\n**Replace the three customers with others selected at random.** This drops exactly the balances that raise questions. Nonresponses are followed up, not swapped out.\n\n**Verify the customers independently and consider whether they are fictitious.** This is the answer. All three were added in December, with balances of $310,000, which fits fake sales. The auditor resends where possible, weighs fraud risk, and seeks outside evidence such as later cash receipts.",
+      "text": "The answer is to verify the customers independently and consider whether they are fictitious. A request returned undelivered counts as a nonresponse, but it deserves more attention than one that is simply ignored, because it raises the question of whether the customer exists.\n\n**Treat the three as exceptions and project their total.** An exception is a reply that differs from the entity's records. An undelivered request is a nonresponse: no customer has reported any difference, so there is nothing to project.\n\n**Ask Panda's credit manager for updated addresses.** The wrong addresses came from Panda's records, which is part of what needs explaining, and addresses supplied by Panda's staff could lead right back to Panda. The auditor obtains contact details from a source independent of Panda, such as the customers' websites or a business directory.\n\n**Replace the three customers with others selected at random.** Replacing the selections would drop exactly the balances that raise questions. Nonresponses are followed up and covered by alternative procedures, not swapped out.\n\n**Verify the customers independently and consider whether they are fictitious.** This is the answer. Three customers, all added in December, with balances totaling $310,000 and addresses that do not work, fit the pattern of fictitious sales. The auditor finds independent contact information and resends where it can, considers the fraud risk, and performs alternative procedures that rely on evidence from outside Panda, such as cash received after year-end.\n\nSeveral failed requests for customers recorded near year-end form a pattern that is a warning sign in itself.",
       "followups": [
         "What if the auditor cannot find the customers anywhere?",
         "Which alternative procedures carry the most weight here?",
         "How is an undelivered request different from an ignored one?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00577.mcq-concept.v2",
+      "id": "MCQ-AUD-00577.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A request that comes back, by post or as a bounced email, is a nonresponse. It also raises a question silence does not: does this customer exist? So the auditor:\n\n1. Finds out why it failed, gets an address from an independent source such as a business directory, and sends it again.\n2. Considers whether it points to a fictitious customer or other fraud.\n3. Performs alternative procedures, favoring outside evidence such as later cash receipts.\n\nSeveral failures for customers added near year-end are a warning sign in themselves, which is Panda's situation. See [Requests Returned Undelivered](/aud/audit-evidence-and-procedures/external-confirmations#requests-returned-undelivered).",
+      "text": "This question tests what an undelivered confirmation request tells the auditor.\n\nA positive request that comes back undelivered, whether a letter returned by the post office or an email that bounces, counts as a nonresponse. But it raises a question an ignored request does not: does the confirming party exist? A customer that cannot be reached at the address in the client's records may have moved, or the address may be wrong, but the customer may also be fictitious.\n\nSo the auditor:\n\n1. Finds out why the request failed, obtains a correct address from a source independent of the client, such as the customer's website or a business directory, and sends the request again.\n2. Considers whether the failure points to a fictitious customer or another fraud risk.\n3. Performs alternative procedures, giving particular weight to evidence from outside the client, such as cash received from the customer after year-end.\n\nSeveral failed requests for customers recorded near year-end form a pattern that is a warning sign in itself.\n\nApplied to Panda: three of 40 requests came back, all for customers added in December, with balances totaling $310,000. That is exactly the pattern. The auditor verifies the customers from sources independent of Panda and considers whether they are fictitious. New addresses from Panda's staff, or other customers swapped in, would leave the real question unanswered. See [Requests Returned Undelivered](/aud/audit-evidence-and-procedures/external-confirmations#requests-returned-undelivered).",
       "followups": [
         "What happens if a resent request gets an agreeing reply?",
         "What if none of the customers paid after year-end?",
         "Why does December timing make the pattern more suspicious?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00577.mcq-explain-choices": 2,
-    "MCQ-AUD-00577.mcq-concept": 2,
+    "MCQ-AUD-00577.mcq-explain-choices": 3,
+    "MCQ-AUD-00577.mcq-concept": 3,
     "MCQ-AUD-00577.mcq-remember": 1
   }
 }

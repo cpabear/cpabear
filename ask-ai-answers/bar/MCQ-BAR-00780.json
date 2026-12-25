@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00780.mcq-concept.v2",
+      "id": "MCQ-BAR-00780.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The U.S. GAAP taxonomy is a dictionary of standard elements, each one concept, such as Revenues. A company often reports a concept several ways: in total, by segment, or by area. Instead of a new element for each slice, the taxonomy uses **dimensions**, which are axes for breaking data down.\n\nEach amount carries a context: the entity, the period, and any dimension member. So one segment's revenue and total revenue share the Revenues element, and the segment member tells them apart.\n\nSee [XBRL](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#xbrl).",
+      "text": "This question tests the parts of an XBRL taxonomy, and in particular how one concept is broken down.\n\nThe idea: the U.S. GAAP Financial Reporting Taxonomy, maintained by the FASB, is a dictionary of standardized elements. Each element is one concept, such as Revenues. But a company often reports a concept more than once: in total, by segment, by geographic area. Rather than invent a new element for each slice, the taxonomy provides axes for slicing.\n\n| Component | What it does |\n|---|---|\n| Elements | Individual concepts, such as Revenues or Assets |\n| Labels | Human-readable names for each element |\n| References | Links to the authoritative literature, such as the ASC paragraph |\n| Calculation relationships | How elements add up to totals |\n| Presentation relationships | How elements are ordered and grouped for display |\n| Dimensions | Axes for breaking data down, such as by segment or geographic area |\n\nEach tagged amount carries a context that names the entity, the period, and any dimension members. So Polar's revenue for one segment and its consolidated revenue share the same Revenues element; the segment member in the context is what tells them apart.\n\nPolar wants one element, Revenues, reported for each of three segments. That is a breakdown along a segment axis, which is why the answer is dimensions. See [XBRL](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#xbrl).",
       "followups": [
         "What is an XBRL unit, such as U.S. dollars?",
         "Why should filers avoid extension elements when possible?",
         "How does software tell Year 1 revenue from Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00780.mcq-explain-choices": 1,
-    "MCQ-BAR-00780.mcq-concept": 2,
+    "MCQ-BAR-00780.mcq-concept": 3,
     "MCQ-BAR-00780.mcq-remember": 1
   }
 }

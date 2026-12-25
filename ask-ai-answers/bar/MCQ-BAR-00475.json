@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00475.mcq-concept.v2",
+      "id": "MCQ-BAR-00475.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Goodwill changes mainly through acquisitions, impairments, and disposals. The notes show these changes by reportable segment, so readers see what moved and where.\n\nThey also give the facts and amounts of any impairment, and the carrying amounts of indefinite-lived intangibles by major class. The balance sheet shows goodwill on its own line, and the income statement shows impairment losses on their own line.\n\nSo Bear shows the changes for each of its three segments. See [Presentation and Disclosure](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#presentation-and-disclosure).",
+      "text": "This question tests what the notes must say about goodwill.\n\nFor a public business entity, goodwill changes for three main reasons: a business combination adds it, an impairment reduces it, and a disposal takes part of it away. The notes lay those changes out by reportable segment, so readers can see what moved and where in the company it happened.\n\n| Item | Presentation |\n|---|---|\n| Goodwill | A separate line item on the balance sheet |\n| Goodwill impairment losses | A separate line item in the income statement, within continuing operations |\n| Notes | Changes in goodwill during the year (acquisitions, impairments, disposals) by reportable segment; the facts and amounts of any impairment; the carrying amounts of indefinite-lived intangibles by major class |\n\nFor Bear, the reconciliation shows, for each of its three reportable segments, goodwill at the start of Year 3, the goodwill added by the two acquisitions, the impairment loss, and goodwill at year-end. The notes also describe the impairment.\n\nEach wrong choice borrows from somewhere else: a fair value of goodwill alone is not measured, amortization belongs to the private company alternative, and undiscounted cash flows belong to the ASC 360 test. See [Presentation and Disclosure](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#presentation-and-disclosure).",
       "followups": [
         "How is goodwill shown on the balance sheet?",
         "Are indefinite-lived intangibles reconciled by segment too?",
         "What is the difference between a reporting unit and a segment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00475.mcq-explain-choices": 1,
-    "MCQ-BAR-00475.mcq-concept": 2,
+    "MCQ-BAR-00475.mcq-concept": 3,
     "MCQ-BAR-00475.mcq-remember": 1
   }
 }

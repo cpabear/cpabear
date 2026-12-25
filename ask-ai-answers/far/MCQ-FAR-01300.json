@@ -3,16 +3,16 @@
   "hash": "7fcf549a7868",
   "answers": [
     {
-      "id": "MCQ-FAR-01300.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01300.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $54,600. Each year's NOL deduction is limited to 80% of taxable income before it, and to the loss that is left.\n\n**$25,200.** This deducts 80% of Year 3 income, $480,000. Only $340,000 of the loss remains.\n\n**$54,600.** This is the answer. Year 2 used $160,000, leaving $340,000. Then ($600,000 - $340,000) × 21% = $54,600.\n\n**$63,000.** This lets the loss cover all of Year 2's $200,000. The 80% limit applied then too.\n\n**$126,000.** This is total expense, $600,000 × 21%. It includes $71,400 of deferred tax.",
+      "text": "The answer is $54,600. Under current federal law an NOL carries forward indefinitely, but each year's deduction is limited to 80% of taxable income before the deduction, and of course to the loss that is left.\n\n**$25,200.** This deducts 80% of Year 3 income, $480,000, leaving $120,000 taxable and $25,200 of tax. But only $340,000 of the loss remains after Year 2, so Grizzly can deduct no more than that.\n\n**$54,600.** This is the answer. Year 2 used $200,000 × 80% = $160,000, leaving $340,000. In Year 3 the limit is $480,000, so all $340,000 is deducted: $600,000 - $340,000 = $260,000 of taxable income, and $260,000 × 21% = $54,600.\n\n**$63,000.** This lets the loss shelter all of Year 2's $200,000, leaving $300,000 for Year 3 and $300,000 of taxable income. The 80% limit applied in Year 2 too, so Year 2 used only $160,000 and more was left for Year 3.\n\n**$126,000.** This is total income tax expense for Year 3, $600,000 × 21%. It includes $71,400 of deferred tax expense ($340,000 × 21%) for the part of the deferred tax asset used up, which is not current tax.\n\n| Item | Year 2 | Year 3 |\n|---|--:|--:|\n| Taxable income before the NOL | $200,000 | $600,000 |\n| 80% limit | 160,000 | 480,000 |\n| NOL available | 500,000 | 340,000 |\n| NOL deducted | 160,000 | 340,000 |\n| Taxable income | $40,000 | $260,000 |\n| Current tax at 21% | $8,400 | $54,600 |",
       "followups": [
         "What journal entry records Grizzly's Year 3 income taxes?",
         "How was the deferred tax asset recorded in Year 1?",
         "What if Grizzly doubted it could use the loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01300.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01300.mcq-explain-choices": 2,
+    "MCQ-FAR-01300.mcq-explain-choices": 3,
     "MCQ-FAR-01300.mcq-concept": 1,
     "MCQ-FAR-01300.mcq-steps": 1
   }

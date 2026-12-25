@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00136.mcq-concept.v2",
+      "id": "MCQ-TCP-00136.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An excess business loss is only delayed. It becomes part of a net operating loss (NOL), and the NOL rules of §172 then apply.\n\n- An NOL arising after 2020 generally cannot be carried back, but it carries forward indefinitely.\n- The deduction is limited to 80% of taxable income figured without the NOL and QBI deductions. What the limit blocks carries forward again.\n- The NOL deduction is not counted when the next year's excess business loss is figured (§461(l)(3)(A)), so it can offset wages and investment income.\n\nSo for Kai and Lee, the 2027 deduction is capped at 80% of their $250,000 of taxable income. See [The Carryforward as a Net Operating Loss](/tcp/passive-activity-and-at-risk-loss-limitations/#the-carryforward-as-a-net-operating-loss).",
+      "text": "This question tests what happens to an excess business loss after the year it arises: it becomes part of a net operating loss, and the NOL rules of §172 take over.\n\nIn plain English, §461(l) only delays the loss. The disallowed part rolls into the NOL, which can then offset any kind of income in later years, but not all of it at once: each year's NOL deduction is capped at 80% of taxable income, so some income is taxed every year until the NOL is used up.\n\nThe rules:\n\n- An NOL arising after 2020 generally cannot be carried back but carries forward indefinitely.\n- The NOL deduction is limited to 80% of taxable income computed without the NOL deduction and without the QBI deduction. What the limit blocks carries forward again.\n- The NOL deduction is not counted when the next year's excess business loss is figured (§461(l)(3)(A)), so it can offset wages and investment income.\n\n| Kai and Lee, 2027 | Amount |\n|---|---:|\n| Taxable income before the NOL deduction | $250,000 |\n| Limit: 80% × $250,000 | 200,000 |\n| NOL available | 238,000 |\n| NOL deduction, the lesser | 200,000 |\n| Carryforward to 2028: $238,000 - $200,000 | $38,000 |\n\nThe couple reports $50,000 of taxable income for 2027 and carries $38,000 to 2028. See [The Carryforward as a Net Operating Loss](/tcp/passive-activity-and-at-risk-loss-limitations/#the-carryforward-as-a-net-operating-loss).",
       "followups": [
         "Which losses can still be carried back?",
         "Does the QBI deduction affect the 80% base?",
         "How long can the $38,000 carry forward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00136.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00136.mcq-explain-choices": 1,
-    "MCQ-TCP-00136.mcq-concept": 2,
+    "MCQ-TCP-00136.mcq-concept": 3,
     "MCQ-TCP-00136.mcq-steps": 1
   }
 }

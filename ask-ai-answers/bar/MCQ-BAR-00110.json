@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00110.mcq-concept.v2",
+      "id": "MCQ-BAR-00110.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A plantwide rate per machine hour treats all overhead as if machine hours caused it. But setups and material moves depend on how many batches and moves a product needs. ABC gives each activity its own rate:\n\nActivity rate = activity cost pool ÷ total driver volume.\n\nA product's overhead is its use of each driver times that rate. Deluxe is low-volume but needs 15% of setups and 10% of moves, against only about 7% of machine hours. So the plantwide rate undercosts it.\n\nSee [When ABC Is Worth It](/bar/business-analysis-historical/activity-based-and-variable-costing#when-abc-is-worth-it).",
+      "text": "This question tests how activity-based costing builds a product's cost, and why it often raises the cost of a low-volume product.\n\nThe idea: a plantwide rate per machine hour charges every overhead cost as if machine hours caused it. Setups and material moves are not caused by machine hours; they depend on how many batches and moves a product needs. ABC gives each activity its own rate and charges each product for the activities it actually uses.\n\nThe rule: activity rate = activity cost pool ÷ total driver volume, and a product's overhead is its use of each driver times that driver's rate.\n\n| Pool | Rate | Deluxe uses | Overhead |\n|---|---|---:|---:|\n| Setups | $240,000 ÷ 400 = $600 | 60 | $36,000 |\n| Material handling | $90,000 ÷ 1,500 = $60 | 150 | 9,000 |\n| Machining | $360,000 ÷ 18,000 = $20 | 1,200 | 24,000 |\n| Total | | | $69,000 |\n\nPer stove, that is $69 of overhead, and with $40 of materials and $25 of labor, a Deluxe stove costs $134.\n\nThe plantwide rate would charge Deluxe only $46 a stove. Deluxe is a low-volume product that needs 15% of the setups (60 ÷ 400) and 10% of the moves (150 ÷ 1,500) but only about 7% of the machine hours (1,200 ÷ 18,000), so a machine hour rate undercosts it. See [When ABC Is Worth It](/bar/business-analysis-historical/activity-based-and-variable-costing#when-abc-is-worth-it).",
       "followups": [
         "How much overhead does ABC assign to Standard in total?",
         "Why aren't materials and labor run through activity pools?",
         "When does ABC give the same answer as one rate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00110.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00110.mcq-explain-choices": 1,
-    "MCQ-BAR-00110.mcq-concept": 2,
+    "MCQ-BAR-00110.mcq-concept": 3,
     "MCQ-BAR-00110.mcq-steps": 1
   }
 }

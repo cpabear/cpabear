@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00369.mcq-concept.v2",
+      "id": "MCQ-AUD-00369.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An estimate has a process too. Under AU-C 540, as revised by SAS 143, the auditor understands the methods, assumptions, and data management uses, and the controls over them.\n\nAt Bear, the **method** is the spreadsheet, the **data** is the aging report, and the **assumptions** are the loss rates. Each can fail differently and needs its own control. An incomplete aging report is a data risk, so the control must work on the data: agreeing it to the ledger.",
+      "text": "This question tests how controls over an accounting estimate line up with the estimate's inputs.\n\nAn estimate has a process too, and AU-C 540 (as revised by SAS 143) requires the auditor to understand it, including the methods, assumptions, and data management uses and the controls over them. Each input has its own way to go wrong, and a well-designed process puts a control on each:\n\n| Input | At Bear | What could go wrong | Control over it |\n|---|---|---|---|\n| Method | The spreadsheet that applies a loss rate to each aging category | Wrong technique or a broken formula | Approval and protection of the model |\n| Data | The ERP's aging report | Incomplete or inaccurate | Agreement of the data to the ledger |\n| Assumptions | The loss rate for each category | Unreasonable or biased | Review and approval by someone able to challenge them |\n\nThe question names a data risk: that the data are incomplete. The control that answers it has to work on the data, and agreeing the aging report's total to the receivables control account does exactly that, showing that every receivable reached the report. Locking formulas works on the method, approving loss rates works on the assumptions, and a ratio review checks only the result.",
       "followups": [
         "Does PCAOB AS 2501 have a similar requirement?",
         "What is an example of a method risk?",
         "Why do assumptions carry the most risk of bias?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00369.mcq-explain-choices": 1,
-    "MCQ-AUD-00369.mcq-concept": 2,
+    "MCQ-AUD-00369.mcq-concept": 3,
     "MCQ-AUD-00369.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "3c11a06e106e",
   "answers": [
     {
-      "id": "MCQ-ISC-00503.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00503.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is multi-factor authentication at the single sign-on. One login now opens four applications, so a stolen login exposes all of them.\n\n**Multi-factor authentication at the single sign-on.** This is the answer. MFA needs factors from two or more categories, such as a password plus an app code. A stolen password alone then opens nothing.\n\n**A separate password for each application behind it.** This undoes the benefit of single sign-on: fewer passwords to write down or reuse.\n\n**Discretionary access control by each application's owner.** This changes who may do what after sign-in. A stolen single sign-on login would still pass.\n\n**Longer retention of each application's sign-in logs.** This helps later investigations. It does not stop a stolen login.",
+      "text": "The answer is multi-factor authentication at the single sign-on. One sign-in will now open email, payroll, expenses, and file sharing, so a stolen single sign-on login exposes all four. Requiring MFA at that one sign-in protects everything behind it.\n\n**Multi-factor authentication at the single sign-on.** This is the answer. SSO concentrates access: whoever holds the login holds every application. MFA requires factors from two or more categories, such as a password plus a code from an authenticator app, so a stolen password alone no longer opens anything. The chapter's rule is that SSO should be paired with MFA for exactly this reason.\n\n**A separate password for each application behind it.** Separate passwords would undo the benefit of single sign-on, which is fewer passwords to manage, so users are less tempted to write them down or reuse them. The fix is to strengthen the one sign-in, not to add more.\n\n**Discretionary access control by each application's owner.** Letting owners decide who may use each application changes authorization, what a user may do once signed in. It does nothing to protect the sign-in itself, and a stolen SSO login would still pass. It also gives up central control.\n\n**Longer retention of each application's sign-in logs.** Longer retention helps an investigation after the fact. It does nothing to stop a stolen login from opening every application.\n\nThe stem's \"one password to remember instead of four\" states the benefit and hints at the cost: one password guarding four applications must be harder to steal than any one of the four was.",
       "followups": [
         "Which kind of MFA would resist phishing best?",
         "Is SSO itself a factor of authentication?",
         "Should Panda add account lockout after failed attempts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00503.mcq-concept.v2",
+      "id": "MCQ-ISC-00503.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Single sign-on (SSO)** lets one authentication open many applications. Users have fewer passwords to manage, so they are less likely to write them down or reuse them. The trade-off is that one stolen login opens everything.\n\nThat is why SSO should be paired with **multi-factor authentication**, which requires factors from at least two categories: something you know, have, or are. A stolen password alone is then not enough.\n\nPanda's one login will guard email, payroll, expenses, and files, so it needs MFA. See [Identification and Authentication](/isc/security/mitigation#identification-and-authentication).",
+      "text": "This question tests single sign-on and the control it should always come with.\n\n**Single sign-on (SSO)** lets one authentication give access to many applications. The benefit is real: users have fewer passwords to manage, so they are less likely to write them down or reuse them. The trade-off is concentration. Before SSO, a stolen password opened one application; with SSO, a stolen login opens all of them. That is why the chapter says SSO should be paired with **multi-factor authentication**, which requires factors from at least two different categories (something you know, have, or are), so that a stolen password alone is not enough.\n\n| Setup | What a stolen password opens |\n|---|---|\n| Four separate passwords | One application |\n| SSO alone | All four applications |\n| SSO with MFA | Nothing, without the second factor |\n\nPanda plans to put email, payroll, expense, and file-sharing applications behind one sign-on. That makes the single sign-in the most valuable credential in the company. MFA at that sign-in keeps the convenience and closes the gap. Separate passwords would throw the convenience away, discretionary access control is about authorization rather than authentication, and longer log retention acts only after the fact. So the control to pair with single sign-on is multi-factor authentication at the sign-on. See [Identification and Authentication](/isc/security/mitigation#identification-and-authentication).",
       "followups": [
         "Why is a password plus a PIN not MFA?",
         "What makes FIDO2 keys phishing-resistant?",
         "Which factor is a smart card?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00503.mcq-explain-choices": 2,
-    "MCQ-ISC-00503.mcq-concept": 2,
+    "MCQ-ISC-00503.mcq-explain-choices": 3,
+    "MCQ-ISC-00503.mcq-concept": 3,
     "MCQ-ISC-00503.mcq-remember": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "d6ffe1309ecd",
   "answers": [
     {
-      "id": "MCQ-ISC-00930.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00930.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to put parentheses around the two status tests. SQL applies `AND` before `OR`, so otherwise the amount test reaches only the Open test.\n\n**Parentheses around the two status tests.** This is the answer. Both statuses then need more than $10,000, giving invoices 5002, 5003, and 5005.\n\n**Parentheses around the amount test and the Open test.** This only spells out what SQL already does, so the $9,500 disputed invoice still appears.\n\n**Change the `OR` to `AND`.** No invoice is both open and disputed, so nothing returns.\n\n**Move the Disputed test to the start.** `AND` still binds first wherever a test sits, so the same invoices come back.",
+      "text": "The answer is to put parentheses around the two status tests. SQL applies `AND` before `OR`, so without parentheses the amount test attaches only to the Open test.\n\n**Parentheses around the two status tests.** This is the answer. `Amount > 10000 AND (Status = 'Open' OR Status = 'Disputed')` makes the amount test apply to both statuses. The result is invoices 5002 ($45,000), 5003 ($18,000), and 5005 ($30,000). Writing `Status IN ('Open', 'Disputed')` in place of the two status tests does the same thing.\n\n**Parentheses around the amount test and the Open test.** These parentheses only spell out what SQL already does. `(Amount > 10000 AND Status = 'Open') OR Status = 'Disputed'` is how the original condition is read, so disputed invoice 5004, at $9,500, still comes back.\n\n**Change the `OR` to `AND`.** That would require an invoice to be open and disputed at once. No row has two statuses, so the condition is false for every invoice and the query returns nothing.\n\n**Move the Disputed test to the start.** `Status = 'Disputed' OR Amount > 10000 AND Status = 'Open'` still applies `AND` first. Where a test sits in the line does not change which operator binds first, just as rewriting 2 + 3 × 4 as 3 × 4 + 2 does not change the result.\n\nWhenever a `WHERE` clause mixes `AND` and `OR` without parentheses, rewrite it with the parentheses SQL implies, then compare it with the population the procedure needs.",
       "followups": [
         "What does the original query return?",
         "Does NOT apply before AND in a WHERE clause?",
         "How would IN shorten this WHERE clause?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-ISC-00930.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00930.mcq-explain-choices": 2,
+    "MCQ-ISC-00930.mcq-explain-choices": 3,
     "MCQ-ISC-00930.mcq-concept": 1
   }
 }

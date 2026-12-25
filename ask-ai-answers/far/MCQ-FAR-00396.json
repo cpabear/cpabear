@@ -3,33 +3,33 @@
   "hash": "02a85c009eea",
   "answers": [
     {
-      "id": "MCQ-FAR-00396.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00396.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Disclose the lease, but recognize no asset or liability yet.\" A lessee records a lease at commencement, when the space is made available, not at signing.\n\n**Recognize a right-of-use asset and a lease liability at present value.** This treats signing as commencement. Both are recorded on April 1, Year 2.\n\n**Recognize a lease liability at present value, but no asset until April 1.** The asset and liability are recorded together, at commencement.\n\n**Neither recognize nor disclose the lease until it begins on April 1.** A lease not yet commenced that creates significant rights and obligations must be disclosed.\n\n**Disclose the lease, but recognize no asset or liability yet.** This is the answer. The lease is a significant, unrecorded commitment.",
+      "text": "The answer is \"Disclose the lease, but recognize no asset or liability yet.\" A lessee recognizes its lease at the commencement date, when the lessor makes the asset available for use, not when the lease is signed.\n\n**Recognize a right-of-use asset and a lease liability at present value.** This treats signing as commencement. On December 31, Year 1, the landlord is still finishing the space, so the lease has not commenced. Bear recognizes both the asset and the liability on April 1, Year 2.\n\n**Recognize a lease liability at present value, but no asset until April 1.** This splits the two. The right-of-use asset and the lease liability are recognized together, at commencement. Before then, Bear records neither.\n\n**Neither recognize nor disclose the lease until it begins on April 1.** This gets the recognition right but drops the disclosure. A lease that has not commenced but creates significant rights and obligations for the lessee is disclosed with its other lease information, and the question says this one does.\n\n**Disclose the lease, but recognize no asset or liability yet.** This is the answer. Until commencement the lease is an unrecorded commitment, and because it is significant, Bear discloses it.\n\nThe $80,000 annual payments and the seven-year term matter only on April 1, Year 2, when Bear measures the lease using the payments, the term, and the discount rate as of that date.",
       "followups": [
         "What discount rate does Bear use on April 1?",
         "What does commencement date mean exactly?",
         "When would a signed lease not need disclosure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00396.mcq-concept.v2",
+      "id": "MCQ-FAR-00396.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under ASC 842, a lessee records a right-of-use asset and a lease liability at the **commencement date**, when the lessor makes the asset available. Until then the landlord has not performed, so there is no right of use to record.\n\n- **Before commencement:** record nothing, but disclose leases that create significant rights and obligations.\n- **At commencement:** measure the term, payments, classification, and discount rate as of that date.\n\nBear's space is not available until April 1, Year 2, so at December 31, Year 1, it only discloses.\n\nSee [Leases Signed but Not Yet Commenced](/far/liabilities/commitments-and-warranties#leases-signed-but-not-yet-commenced).",
+      "text": "This question tests when a lessee puts a lease on its balance sheet. Under ASC 842, the lessee recognizes a right-of-use asset and a lease liability at the **commencement date**, the date the lessor makes the asset available for the lessee to use. Signing the lease is not enough.\n\nThe reason fits the rest of this chapter. Signing exchanges promises, but until Bear can use the space, the landlord has not performed: there is no right of use to record yet. A signed lease is a commitment until commencement.\n\nTwo rules follow:\n\n- **Before commencement**, the lessee records nothing, but it discloses leases that have not yet commenced and create significant rights and obligations for it, as part of its lease disclosures.\n- **At commencement**, everything is measured as of that date: the lease term, the lease payments, the classification, and the discount rate. If the rate implicit in the lease is not readily determinable, the lessee uses its incremental borrowing rate at commencement, not its rate on the day it signed.\n\nBear signed on November 15, Year 1, and the space becomes available on April 1, Year 2. At December 31, Year 1, the lease has not commenced, so Bear records no asset or liability, and because the lease creates significant rights and obligations, it discloses it. On April 1, Year 2, Bear measures and records both. See [Leases Signed but Not Yet Commenced](/far/liabilities/commitments-and-warranties#leases-signed-but-not-yet-commenced).",
       "followups": [
         "How would Bear measure the lease liability on April 1?",
         "Why isn't the signing date's rate used?",
         "How is this like an unexecuted purchase commitment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00396.mcq-explain-choices": 2,
-    "MCQ-FAR-00396.mcq-concept": 2,
+    "MCQ-FAR-00396.mcq-explain-choices": 3,
+    "MCQ-FAR-00396.mcq-concept": 3,
     "MCQ-FAR-00396.mcq-remember": 1
   }
 }

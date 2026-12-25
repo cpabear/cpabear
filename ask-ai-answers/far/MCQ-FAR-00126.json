@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00126.mcq-concept.v2",
+      "id": "MCQ-FAR-00126.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The direct method lists actual operating receipts and payments, so each item must be classified on its own:\n\n- **Operating:** cash from customers; crypto received from customers and sold nearly immediately; dividends received; operating lease payments; interest paid, including finance lease interest; and income taxes.\n- **Financing:** finance lease principal and dividends paid.\n\nDividends received are a return on an investment that enters net income. Dividends paid are distributions to owners.\n\nSee [Classifications That Are Easy to Get Wrong](/far/financial-statement-presentation/statement-of-cash-flows#classifications-that-are-easy-to-get-wrong).",
+      "text": "This question tests the classification of individual cash flows, presented with the direct method. The direct method lists the actual operating receipts and payments, so every line has to be classified correctly on its own:\n\n| Item | Section | Why |\n|---|---|---|\n| Cash received from customers | Operating | Principal revenue-producing activity |\n| Crypto assets from customers, sold nearly immediately | Operating | In substance a collection from customers |\n| Dividends received | Operating | A return on an investment that enters net income |\n| Operating lease payments | Operating | Single lease cost in net income |\n| Finance lease interest, $8,000 | Operating | Interest paid is operating under U.S. GAAP |\n| Finance lease principal, $32,000 | Financing | Repayment of a liability |\n| Income taxes paid | Operating | Taxes are not allocated to investing or financing |\n| Dividends paid | Financing | Distribution to owners |\n\nPolar's operating section:\n\n| Polar Co.: Operating Activities | Amount |\n|---|---:|\n| Cash received from customers | $900,000 |\n| Proceeds from crypto assets received from customers | 50,000 |\n| Dividends received | 10,000 |\n| Operating lease payments | (60,000) |\n| Interest paid on finance lease | (8,000) |\n| Income taxes paid | (70,000) |\n| Net cash provided by operating activities | $822,000 |\n\nSee [Classifications That Are Easy to Get Wrong](/far/financial-statement-presentation/statement-of-cash-flows#classifications-that-are-easy-to-get-wrong).",
       "followups": [
         "Why are operating lease payments not split like finance leases?",
         "Is interest received operating or investing?",
         "What must a direct method entity present in addition?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00126.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00126.mcq-explain-choices": 1,
-    "MCQ-FAR-00126.mcq-concept": 2,
+    "MCQ-FAR-00126.mcq-concept": 3,
     "MCQ-FAR-00126.mcq-steps": 1
   }
 }

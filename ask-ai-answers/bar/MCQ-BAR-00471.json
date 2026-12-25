@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00471.mcq-concept.v2",
+      "id": "MCQ-BAR-00471.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A public business entity tests goodwill by reporting unit: an operating segment or one level below. Each unit stands alone, so one unit's cushion does not shelter another. Each loss is the shortfall, capped at that unit's goodwill.\n\n| Reporting unit | Shortfall | Goodwill cap | Loss |\n|---|---:|---:|---:|\n| Retail | $400,000 | $800,000 | $400,000 |\n| Wholesale | 500,000 | 300,000 | 300,000 |\n| Online | None | 400,000 | 0 |\n| Total | | | $700,000 |\n\nWholesale's extra $200,000 is not recognized, because this test never writes down other assets. See [Impairment of Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-goodwill).",
+      "text": "This question tests the level at which a public business entity tests goodwill.\n\nGoodwill cannot be sold or valued on its own, so it is tested through the reporting unit it was assigned to at acquisition: an operating segment or one level below it. Each unit is a separate test. A unit whose fair value is above its carrying amount has no loss, and its cushion does not shelter any other unit.\n\nWithin each unit, the loss is the shortfall, capped at that unit's goodwill:\n\n| Reporting unit | Shortfall | Goodwill cap | Loss |\n|---|---:|---:|---:|\n| Retail | $400,000 | $800,000 | $400,000 |\n| Wholesale | 500,000 | 300,000 | 300,000 |\n| Online | None | 400,000 | 0 |\n| Total | | | $700,000 |\n\nOnline's fair value is $600,000 above its carrying amount, so it has no shortfall. Wholesale's other $200,000 of shortfall is not recognized by the goodwill test, which never writes down a unit's other assets. Testing the company as a whole would give only $10,000,000 - $9,700,000 = $300,000, but entity-level testing is open only to a private company that elects the accounting alternative. Bear's total loss is $700,000. See [Impairment of Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-goodwill).",
       "followups": [
         "How does Bear decide what its reporting units are?",
         "Could the qualitative assessment have spared the online unit?",
         "What is wholesale's carrying amount after the test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00471.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00471.mcq-explain-choices": 1,
-    "MCQ-BAR-00471.mcq-concept": 2,
+    "MCQ-BAR-00471.mcq-concept": 3,
     "MCQ-BAR-00471.mcq-steps": 1
   }
 }

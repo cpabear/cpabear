@@ -3,33 +3,33 @@
   "hash": "c1499e70ea12",
   "answers": [
     {
-      "id": "MCQ-ISC-00313.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00313.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to report it as a control gap whose severity the HR review lowers. A compensating control makes a design problem matter less without removing it.\n\n**Report it as a control gap whose severity the HR review lowers.** This is the answer. The restriction was never set up. The HR review is independent, covers every change, and worked all year. The clerk's right to change rates should still be removed.\n\n**Report it as a deviation, because a different control was performed.** A deviation is a well-designed control not performed. The restriction was never put in place, and the HR review is an extra control.\n\n**Report it as a documentation update that describes the HR review.** That fits an acceptable process change with the risk covered by design. The forbidden access still exists.\n\n**Close the finding, since the HR review fully covers the risk.** A compensating control lowers risk but does not remove the weakness. The clerk can still change rates.",
+      "text": "The answer is to report it as a control gap whose severity the HR review lowers. The clerk's access is a design problem, and an effective compensating control makes it matter less without making it go away.\n\n**Report it as a control gap whose severity the HR review lowers.** This is the answer. The narrative says only HR can change pay rates, but the clerk's role can too, so the documented restriction was never set up in the system: a control gap. The HR manager's review addresses the same risk, is independent of payroll, examines every rate change against approved forms each pay period, and was tested and operated all year. A raised rate would probably be caught within a pay period, so the gap is less serious. It is still reported, and the recommendation is to remove the right from the clerk's role, which would prevent the problem rather than detect it.\n\n**Report it as a deviation, because a different control was performed.** A deviation is a well-designed control that was not performed, or not as designed. The documented restriction was never put in place, so there was nothing to perform. And the HR review is a second control working alongside, not a substitute performance of the first.\n\n**Report it as a documentation update that describes the HR review.** A documentation update fits a process that changed for an acceptable reason, with the risk still covered by design. The access the narrative forbids still exists, so this is not a matter of rewriting the narrative.\n\n**Close the finding, since the HR review fully covers the risk.** A compensating control lowers the risk a weakness leaves; it does not remove the weakness. The clerk can still change pay rates, so the finding stands until her role is fixed.",
       "followups": [
         "Why is removing the clerk's access better than relying on the review?",
         "What if the HR review had not been tested?",
         "Would the review still compensate if done quarterly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00313.mcq-concept.v2",
+      "id": "MCQ-ISC-00313.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A compensating control is a backstop: another control, often detective and later, that may catch what a weak one lets through. It makes a finding less serious, but the weakness is still recorded and fixed.\n\nFirst classify the weakness itself: Grizzly's HR-only restriction was never set up, so it is a control gap. Then test the backstop: does it address the same risk, is it independent, precise, and frequent enough, and does it operate?\n\nThe HR manager's review passes all of these. Removing the clerk's right is still better, since prevention stops a raised rate before it is paid.\n\nSee [Compensating Controls](/isc/data-management/reconciling-and-improving-processes#compensating-controls).",
+      "text": "This question tests what a compensating control does to a finding, and what it does not do.\n\nIn plain English: a compensating control is a backstop. When one control is weak, another one, often detective and later in the process, may catch what gets through. That lowers the risk the weakness leaves, which affects how serious the finding is. But the weakness is still there, so it is still recorded and still fixed.\n\nThe rule has two parts. First, classify the weakness on its own terms. Grizzly's narrative says only HR can change pay rates, and the payroll clerk's role can change them too. The documented restriction was never put in place, so it is a control gap, a deficiency in design. Second, look for a compensating control and test it against the chapter's criteria: it addresses the same risk, is independent of the weakness, is precise and frequent enough, and actually operates.\n\n| Criterion | HR manager's review |\n|---|---|\n| Same risk | Yes, unauthorized pay rate changes |\n| Independent | Yes, HR is outside payroll |\n| Precise and frequent | Yes, every change, every pay period |\n| Operates | Yes, tested and operated all year |\n\nThe review passes, so the gap is less severe. The auditor still reports the gap and recommends removing the right from the clerk's role, because prevention stops a raised rate before it is paid, while the review only finds it afterward. See [Compensating Controls](/isc/data-management/reconciling-and-improving-processes#compensating-controls).",
       "followups": [
         "Can a compensating control lower a deviation's severity too?",
         "What makes a detective control precise enough?",
         "Is a compensating control ever enough to skip the fix?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00313.mcq-explain-choices": 2,
-    "MCQ-ISC-00313.mcq-concept": 2,
+    "MCQ-ISC-00313.mcq-explain-choices": 3,
+    "MCQ-ISC-00313.mcq-concept": 3,
     "MCQ-ISC-00313.mcq-remember": 1
   }
 }

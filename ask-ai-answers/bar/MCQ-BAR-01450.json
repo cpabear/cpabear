@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01450.mcq-concept.v2",
+      "id": "MCQ-BAR-01450.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A bank line draw is a **current liability**, so it raises both current assets and current liabilities.\n\nWith a **compensating balance**, the company must borrow more than it needs. The balance left on deposit still counts in current assets.\n\nAdding equal amounts to both sides of a ratio above 1.0 lowers it. A term loan would raise current assets only. See [Integrated Case: Funding Panda's New Product Line](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#integrated-case-funding-pandas-new-product-line).",
+      "text": "The question tests the liquidity step of the integrated case: how the way a permanent working capital need is funded changes the current ratio.\n\nThe chapter weighs funding sources by cost, maturity, liquidity, and risk. For liquidity, the key is where the new financing lands on the balance sheet. A draw on a bank line is a current liability, so it raises both current assets and current liabilities. When the bank requires a compensating balance, the company must borrow more than it needs, and the balance it leaves on deposit is part of its current assets. A term loan is long-term debt, so it raises current assets only. When a ratio is above 1.0, adding equal amounts to both sides lowers it.\n\nFor Grizzly, the current ratio starts at $4,000,000 ÷ $2,000,000 = 2.00. To have $1,800,000 to use after a 10% compensating balance, it must borrow $2,000,000. Current assets rise by the $1,800,000 of receivables and inventory and the $200,000 balance, to $6,000,000; current liabilities rise by $2,000,000, to $4,000,000. The ratio falls to 1.50. In the chapter's case, the same steps took Panda's ratio from 2.00 to 1.73. The line also fails the maturity test: financing a permanent need with short-term money is the aggressive strategy.\n\nSee [Integrated Case: Funding Panda's New Product Line](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#integrated-case-funding-pandas-new-product-line).",
       "followups": [
         "Which source did the chapter recommend for Panda?",
         "How does a term loan affect the current ratio?",
         "What is the matching principle?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01450.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01450.mcq-explain-choices": 1,
-    "MCQ-BAR-01450.mcq-concept": 2,
+    "MCQ-BAR-01450.mcq-concept": 3,
     "MCQ-BAR-01450.mcq-steps": 1
   }
 }

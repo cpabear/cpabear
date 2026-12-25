@@ -3,28 +3,28 @@
   "hash": "b4f6cf2f3399",
   "answers": [
     {
-      "id": "MCQ-REG-01194.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01194.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $20,000. A qualified charitable distribution (QCD) needs an owner 70½ or older, a direct transfer by the custodian, and a public charity, not a donor-advised fund.\n\n**$17,000.** This also excludes the $3,000 to the donor-advised fund, which does not qualify even when paid directly.\n\n**$18,000.** This excludes the $2,000 check to the animal shelter. The money passed through Opal's hands.\n\n**$20,000.** This is the answer. Only the $10,000 sent to the church qualifies: $30,000 - $10,000 = $20,000.\n\n**$30,000.** This copies box 2a. Custodians often show all of it as taxable, so the return removes the QCD and notes \"QCD.\"",
+      "text": "The answer is $20,000. A qualified charitable distribution (QCD) is excluded from income only if every condition is met: an IRA owner 70½ or older, a transfer made directly by the custodian to the charity, and a charity that is a public charity, not a donor-advised fund.\n\n**$17,000.** This treats both custodian transfers as QCDs, excluding the $3,000 sent to the donor-advised fund along with the $10,000 sent to the church: $30,000 - $13,000. A donor-advised fund is not a qualifying charity, even when the custodian pays it directly.\n\n**$18,000.** This excludes the church transfer and the $2,000 check to the animal shelter: $30,000 - $12,000. The shelter is a public charity, but the money passed through Opal's hands. Only a transfer straight from the custodian qualifies.\n\n**$20,000.** This is the answer. Only the $10,000 sent directly to the church meets every condition, so $30,000 - $10,000 = $20,000 is taxable.\n\n**$30,000.** This copies box 2a. Custodians often report the whole distribution as taxable, so the reviewer reports the $30,000 gross distribution, leaves the QCD out of the taxable amount, and notes \"QCD\" beside it.\n\n| Gift | Directly from custodian? | Public charity? | QCD? |\n|---|---|---|---|\n| $10,000 to church | Yes | Yes | Yes |\n| $3,000 to donor-advised fund | Yes | No | No |\n| $2,000 check to animal shelter | No | Yes | No |\n\nThe two gifts that are not QCDs may still be deductible on Schedule A if Opal itemizes.",
       "followups": [
         "Does the QCD count toward Opal's required minimum distribution?",
         "Can a QCD come from a 401(k) plan?",
         "Why is a QCD often better than a charitable deduction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01194.mcq-concept.v2",
+      "id": "MCQ-REG-01194.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A qualified charitable distribution lets an IRA owner 70½ or older give straight from the IRA. The amount is excluded from income, up to an indexed annual limit, counts toward the required minimum distribution, and cannot also be deducted.\n\nAll of these must hold: it comes from an IRA, not an employer plan; the custodian pays the charity directly; and the charity is public, not a donor-advised fund, supporting organization, or most private foundations.\n\nSo only Opal's church transfer qualifies. See [Qualified Charitable Distributions](/reg/taxation-of-individuals/how-to-review-form-1040#qualified-charitable-distributions).",
+      "text": "The question tests the conditions for a qualified charitable distribution (QCD).\n\nAn IRA owner who is 70½ or older can have the custodian pay part of a distribution straight to a charity. That part is excluded from gross income, up to an annual limit indexed for inflation, and it counts toward the owner's required minimum distribution. The trade-off is that the gift is not also deductible. Because the exclusion keeps AGI lower, it is usually worth more than a deduction.\n\nA transfer qualifies only if it meets every condition: it comes from an IRA, not an employer plan; it goes directly from the custodian to the charity, not through the owner's hands; and the charity is a public charity, not a donor-advised fund, a supporting organization, or most private foundations. The custodian often reports the whole distribution as taxable, so the return shows the gross distribution, leaves the QCD out of the taxable amount, and notes \"QCD.\"\n\nApplied to Opal, age 77: the $10,000 the custodian sent to her church qualifies. The $3,000 sent to her donor-advised fund fails the type-of-charity test, and the $2,000 check to the animal shelter fails the direct-transfer test because the money reached her first. Her taxable distribution is $30,000 - $10,000 = $20,000, and the $10,000 QCD counts toward her $24,000 required minimum distribution.\n\nSee [Qualified Charitable Distributions](/reg/taxation-of-individuals/how-to-review-form-1040#qualified-charitable-distributions).",
       "followups": [
         "Can Opal deduct the $3,000 donor-advised fund gift?",
         "What if Opal were 69 instead of 77?",
         "How does a QCD affect taxable Social Security benefits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01194.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01194.mcq-explain-choices": 2,
-    "MCQ-REG-01194.mcq-concept": 2,
+    "MCQ-REG-01194.mcq-explain-choices": 3,
+    "MCQ-REG-01194.mcq-concept": 3,
     "MCQ-REG-01194.mcq-steps": 1
   }
 }

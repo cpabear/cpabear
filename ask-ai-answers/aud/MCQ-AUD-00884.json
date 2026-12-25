@@ -3,33 +3,33 @@
   "hash": "f66b869699a2",
   "answers": [
     {
-      "id": "MCQ-AUD-00884.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00884.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is reasonable assurance that there is no material misstatement. The opinion says statements are fairly presented in all material respects, with high but not guaranteed assurance.\n\n**Absolute assurance that there is no misstatement.** No audit gives absolute assurance, and the opinion does not cover every size of misstatement.\n\n**Reasonable assurance that there is no material misstatement.** This is the answer. \"Reasonable\" means high, not certain. \"Material\" means misstatements that would influence users.\n\n**Reasonable assurance that there is no misstatement of any size.** This drops the word \"material.\" A clean opinion still allows immaterial errors to remain in the statements.\n\n**Limited assurance that no material changes are needed.** This is the wording of a review, which gives less assurance than the audit Kodiak received.",
+      "text": "The answer is reasonable assurance that there is no material misstatement. An unmodified opinion says the statements present fairly, in all material respects, and it rests on reasonable assurance: a high level of assurance, but not a guarantee.\n\n**Absolute assurance that there is no misstatement.** This is the banker's reading, and it overstates the opinion twice. No audit gives absolute assurance; reasonable assurance is the most an audit provides. And the opinion does not reach misstatements of every size.\n\n**Reasonable assurance that there is no material misstatement.** This is the answer. Both qualifiers matter. \"Reasonable\" means high, but short of a guarantee. \"Material\" limits the opinion to misstatements that would influence users' decisions. The opinion says the statements are fairly presented, not that they are correct, accurate, or free of error.\n\n**Reasonable assurance that there is no misstatement of any size.** This gets the level of assurance right but drops the word \"material.\" Statements that receive an unmodified opinion can still contain immaterial errors, and the auditor does not check every transaction to find them.\n\n**Limited assurance that no material changes are needed.** This is the conclusion a review gives, not an audit. A review provides limited assurance that no material modifications are needed; an audit's opinion rests on the higher level, reasonable assurance.\n\nThe banker's belief that the auditor checked every transaction is the misreading the question is built on. Kodiak's report itself says otherwise: its auditor's responsibilities section explains that reasonable assurance is not absolute.",
       "followups": [
         "Why can't an audit ever give absolute assurance?",
         "Can statements with a clean opinion still contain errors?",
         "What would Kodiak get from a review instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00884.mcq-concept.v2",
+      "id": "MCQ-AUD-00884.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An unmodified opinion carries two limits:\n\n| Words | Meaning | Rules out |\n|---|---|---|\n| Reasonable assurance | High, not a guarantee | Absolute assurance |\n| In all material respects | Errors that would influence users | A promise about every error |\n\nAn audit gives reasonable assurance. A review gives only limited assurance that no material modifications are needed. \"Unmodified\" (AICPA) and \"unqualified\" (PCAOB) mean the same.\n\nSo the banker is wrong: the auditor did not check everything or promise no errors. See [The Unmodified Opinion](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-unmodified-opinion).",
+      "text": "This question tests what an unmodified opinion actually promises. In plain English, it says: we did enough work to be reasonably sure the statements contain no misstatement big enough to matter. It does not say the statements are correct, accurate, or free of error.\n\nThe opinion's wording carries two limits:\n\n| Words in the opinion | What they mean | What they rule out |\n|---|---|---|\n| Reasonable assurance | A high level of assurance, but not a guarantee | Absolute assurance |\n| In all material respects | Covers misstatements that would influence users | A promise about every error, of any size |\n\nThe level of assurance also separates services. An audit gives reasonable assurance and ends in an opinion. A review gives limited assurance that no material modifications are needed, a lower level. The AICPA calls the clean audit opinion \"unmodified\" and the PCAOB calls it \"unqualified,\" but both mean the same thing.\n\nKodiak's banker thinks the auditor checked every transaction and found no errors. That would be absolute assurance about misstatements of any size, which no audit provides. The opinion Kodiak received gives reasonable assurance that there is no material misstatement, so that is the answer. See [The Unmodified Opinion](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-unmodified-opinion).",
       "followups": [
         "Where does the report say reasonable assurance is not absolute?",
         "Does an issuer's unqualified opinion promise anything more?",
         "What changes in the opinion when statements are misstated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00884.mcq-explain-choices": 2,
-    "MCQ-AUD-00884.mcq-concept": 2,
+    "MCQ-AUD-00884.mcq-explain-choices": 3,
+    "MCQ-AUD-00884.mcq-concept": 3,
     "MCQ-AUD-00884.mcq-remember": 1
   }
 }

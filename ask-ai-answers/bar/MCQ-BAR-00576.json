@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00576.mcq-concept.v2",
+      "id": "MCQ-BAR-00576.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Paying a lab in advance buys research that has not happened yet, so it is an asset, even if the cash cannot be refunded.\n\nA nonrefundable advance for goods or services for future R&D is capitalized, then expensed as they are delivered or performed. If the company no longer expects them, the rest is expensed at once.\n\nKodiak's $150,000 of tests done means $300,000 is still prepaid. The measure is work performed, not time passed. See [Nonrefundable Advance Payments](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#nonrefundable-advance-payments).",
+      "text": "This question tests nonrefundable advance payments for R&D under ASC 730-20.\n\nThe idea: paying a laboratory in advance is buying research that has not happened yet. Until the work is performed, Kodiak holds a right to receive services, which is an asset, even though it cannot get the cash back. The rule changes only the timing: the whole advance becomes R&D expense eventually, as the work is done.\n\nThe rule: a nonrefundable advance payment for goods or services to be used or rendered in future R&D activities is deferred and capitalized, then recognized as R&D expense as the goods are delivered or the services are performed. If the company stops expecting the goods or services, it charges whatever is left to expense at once.\n\nKodiak's entries:\n\n```journal\nSep 1, Year 1\nDr. Prepaid Research and Development[a] 450,000\nCr. Cash[a] 450,000\n```\n\n```journal\nDec 31, Year 1\nDr. Research and Development Expense[x] 150,000\nCr. Prepaid Research and Development[a] 150,000\n```\n\nThat leaves $450,000 - $150,000 = $300,000 of prepaid research and development at December 31, Year 1, to be expensed as the remaining tests are performed through February, Year 3. The measure is the work performed, not the time elapsed. See [Nonrefundable Advance Payments](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#nonrefundable-advance-payments).",
       "followups": [
         "How much R&D expense does Kodiak report for Year 1 in total?",
         "What if the lab finished all the tests in Year 1?",
         "How does Year 1 R&D expense compare with the cash paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00576.mcq-steps.v2",
+      "id": "MCQ-BAR-00576.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Capitalize the advance.** Record $450,000 as prepaid research and development when paid.\n2. **Expense the work performed.** $150,000 of tests were done by December 31.\n3. **Compute what is left.** $450,000 - $150,000 = **$300,000**.\n\nSpreading by months is the trap. Use the work done.",
+      "text": "1. **Capitalize the advance.** The $450,000 is nonrefundable but pays for services in future R&D activities, so it is recorded as prepaid research and development on September 1.\n2. **Expense the work performed.** The organization performed $150,000 of tests by December 31, so $150,000 moves from the asset to R&D expense.\n3. **Compute the remaining asset.** $450,000 - $150,000 = $300,000.\n4. **Set aside the rest.** The $500,000 of staff salaries is R&D expense and does not touch the prepaid account. The 18-month term and the February 28, Year 3, finish date do not set the expense; the work performed does.\n\nThe answer is $300,000.\n\nOn the exam, when a stem gives both a contract period and the amount of work done, use the work done. Spreading the advance over the months is the trap.",
       "followups": [
         "How would Kodiak record the Year 2 tests?",
         "What if only $90,000 of tests were done by year-end?",
         "Would the answer change if Kodiak paid on December 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00576.mcq-explain-choices": 1,
-    "MCQ-BAR-00576.mcq-concept": 2,
-    "MCQ-BAR-00576.mcq-steps": 2
+    "MCQ-BAR-00576.mcq-concept": 3,
+    "MCQ-BAR-00576.mcq-steps": 3
   }
 }

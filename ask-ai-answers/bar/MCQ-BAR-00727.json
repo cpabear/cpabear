@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00727.mcq-concept.v2",
+      "id": "MCQ-BAR-00727.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A receive-fixed, pay-SOFR swap turns fixed-rate debt into debt at SOFR. Polar's 7% note interest and the swap's 7% receipt cancel.\n\nIn a fair value hedge, the swap's net settlements and fair value changes, and the note's hedge adjustment, are presented in the same line as the note's interest. Here the two fair value changes offset exactly. If SOFR rose above 7%, Polar would pay the difference and expense would rise. See [Example: Bear Co. Hedges Fixed-Rate Debt](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#example-bear-co-hedges-fixed-rate-debt).",
+      "text": "This question tests what a receive-fixed swap does to a borrower's interest expense in a fair value hedge: it turns fixed-rate debt into variable-rate debt.\n\nThe idea: Polar's note pays 7% fixed. The swap pays Polar 7% fixed and charges it SOFR. The two fixed amounts cancel, leaving Polar paying SOFR. That is the point of a fair value hedge of fixed-rate debt: the hedged debt now behaves like variable-rate debt, so changes in its fair value from the benchmark rate are offset by the swap.\n\nThe rule: in a fair value hedge, the swap is carried at fair value, the note's carrying amount is adjusted for the hedged risk, and both changes, along with the swap's net settlements, are presented in the same income statement line as the hedged item's interest.\n\n| Year 2 | Amount |\n|---|--:|\n| Fixed interest on the note, $2,000,000 × 7% | $140,000 |\n| Net swap settlement received, (7% - 5.5%) × $2,000,000 | (30,000) |\n| Swap's change in fair value less the note's hedge adjustment | 0 |\n| Interest expense | $110,000 |\n\n$110,000 ÷ $2,000,000 = 5.5%, the year's SOFR. If SOFR were above 7%, the settlement would flip: Polar would pay the difference, and interest expense would rise above $140,000. See [Example: Bear Co. Hedges Fixed-Rate Debt](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#example-bear-co-hedges-fixed-rate-debt).",
       "followups": [
         "Why would Polar want its fixed-rate debt to float?",
         "How is the hedge adjustment recorded each year?",
         "What if the fair value changes did not offset exactly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00727.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00727.mcq-explain-choices": 1,
-    "MCQ-BAR-00727.mcq-concept": 2,
+    "MCQ-BAR-00727.mcq-concept": 3,
     "MCQ-BAR-00727.mcq-steps": 1
   }
 }

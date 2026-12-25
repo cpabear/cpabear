@@ -3,33 +3,33 @@
   "hash": "4e5b74c9d647",
   "answers": [
     {
-      "id": "MCQ-FAR-00528.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00528.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As a financing arrangement.\" Polar holds a call option at a price at or above what it received, so Bear does not obtain control.\n\n**As a lease, with Polar as the lessor.** That applies when the repurchase price is below the original selling price. Here it is higher.\n\n**As a financing arrangement.** This is the answer. Polar keeps the machine in inventory, records a $500,000 liability, and accrues the extra $40,000 as interest.\n\n**As a sale with a right of return.** That can arise from a put option, held by the customer. Here the seller holds the option.\n\n**As a sale, with $500,000 of revenue.** Polar can take the machine back, so Bear never gets control and no revenue is recorded.",
+      "text": "The answer is \"As a financing arrangement.\" Polar holds a call option, the right to buy the machine back, so Bear never really obtains control and no sale is recorded. Because the $540,000 repurchase price is at or above the $500,000 selling price, the arrangement is a financing.\n\n**As a lease, with Polar as the lessor.** A forward or call option is accounted for as a lease only when the repurchase price is below the original selling price, so that the customer has effectively paid to use the asset for a while. Here Polar would pay back more than it received.\n\n**As a financing arrangement.** This is the answer. Polar keeps the machine in inventory at its $380,000 cost and records a $500,000 liability for the cash received. The $40,000 by which the repurchase price exceeds the selling price is interest expense over the two years.\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 500,000\nCr. Financing liability[l] 500,000\n```\n\n**As a sale with a right of return.** That treatment can arise when the customer holds a put option, the right to make the seller buy the asset back. Here the seller holds the right.\n\n**As a sale, with $500,000 of revenue.** Because Polar can take the machine back, Bear does not obtain control, so no sale is recorded and no revenue is recognized.\n\nThe $450,000 expected market value is there to distract: it matters only for a put option held by the customer.",
       "followups": [
         "What if the repurchase price were $460,000?",
         "How would a put option held by Bear change this?",
         "How is the $40,000 of interest recognized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00528.mcq-concept.v2",
+      "id": "MCQ-FAR-00528.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When the seller must or may buy an asset back, the customer does not obtain **control**, so there is no sale. For a forward or call option, price decides:\n\n| Repurchase price | Accounting |\n|---|---|\n| Below selling price | Lease |\n| At or above selling price | Financing arrangement |\n\nA **put option**, held by the customer, follows other rules that weigh the customer's incentive to exercise and expected market value.\n\nPolar's $540,000 is above $500,000, so it has borrowed money.\n\nSee [Repurchase Agreements](/far/special-topics-and-transactions/revenue-recognition#repurchase-agreements).",
+      "text": "A **repurchase agreement** is a sale in which the seller promises, or has the option, to buy the asset back. If the seller must or may repurchase it, the customer is limited in what it can do with the asset, so it never really obtains **control**, and no sale is recorded. What is recorded instead depends on how the repurchase price compares with the original selling price:\n\n| Seller's position | Repurchase price below the selling price | Repurchase price at or above the selling price |\n|---|---|---|\n| Forward (seller must repurchase) | Lease | Financing arrangement |\n| Call option (seller may repurchase) | Lease | Financing arrangement |\n\nThe logic: if the seller gets the asset back for less, the customer has effectively paid to use it, which is a lease. If the seller pays back as much or more, the customer has effectively lent the seller money, with the asset as security, which is a financing.\n\nA **put option**, where the customer can force the repurchase, follows different rules that weigh the customer's economic incentive to exercise and the asset's expected market value.\n\nPolar holds a call option at $540,000, above the $500,000 selling price, so the transaction is a financing. Polar keeps the machine in inventory, records a $500,000 liability, and recognizes the $40,000 difference as interest expense over the two years. See [Repurchase Agreements](/far/special-topics-and-transactions/revenue-recognition#repurchase-agreements).",
       "followups": [
         "When is a put option a sale with right of return?",
         "How does Polar record the interest each year?",
         "Why does a lower repurchase price make it a lease?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00528.mcq-explain-choices": 2,
-    "MCQ-FAR-00528.mcq-concept": 2,
+    "MCQ-FAR-00528.mcq-explain-choices": 3,
+    "MCQ-FAR-00528.mcq-concept": 3,
     "MCQ-FAR-00528.mcq-remember": 1
   }
 }

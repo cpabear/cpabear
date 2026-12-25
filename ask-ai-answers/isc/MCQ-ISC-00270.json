@@ -3,33 +3,33 @@
   "hash": "0261c974d374",
   "answers": [
     {
-      "id": "MCQ-ISC-00270.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00270.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is customers 102 and 199. The left join from Invoices keeps orphan invoice 5007, and `IS NULL` in `HAVING` reports any group with no credit limit.\n\n**Customer 102 only.** This is the original query's result. The rewrite keeps invoice 5007, whose NULL limit passes `c.CreditLimit IS NULL`.\n\n**Customers 102 and 199.** This is the answer. Grizzly (102) has invoices of $45,000 and $30,000, so it owes $45,000 + $30,000 = $75,000 against a $60,000 limit. Customer 199 has no master record, so its limit is NULL. The others are under their limits.\n\n**Customers 102 and 105.** Sun Bear Sporting (105) has a NULL limit but no invoices, so a query starting from Invoices never sees it.\n\n**Customers 102, 105, and 199.** Customer 199 belongs, but Sun Bear Sporting has no invoices, so it has no row here.",
+      "text": "The answer is customers 102 and 199. Starting from Invoices with a left join keeps orphan invoice 5007, and the `IS NULL` test in `HAVING` reports any customer with no credit limit available.\n\n**Customer 102 only.** This is the original query's result. The rewrite starts from Invoices with a left join, so invoice 5007 is kept with NULL customer columns, and its NULL credit limit passes `c.CreditLimit IS NULL`.\n\n**Customers 102 and 199.** This is the answer. Grizzly Inc. (102) owes $45,000 + $30,000 = $75,000 against a $60,000 limit, so the first test is true. Customer 199 has no master record, so its CreditLimit comes back NULL, and the second test keeps its $4,000. Polar ($18,000 against $50,000), Panda ($9,500 + $6,000 = $15,500 against $30,000), and Kodiak Partners ($7,000 against $20,000) fail both tests.\n\n**Customers 102 and 105.** Sun Bear Sporting (105) does have a NULL limit, but it has no invoices. A left join from Invoices keeps every invoice, not every customer, so Sun Bear never appears.\n\n**Customers 102, 105, and 199.** Customer 199 belongs, but Sun Bear Sporting does not, for the same reason: with no invoices, it has no row in a query that starts from Invoices.\n\nFinding Sun Bear Sporting takes a second query that starts from Customers, `WHERE CreditLimit IS NULL`. Its missing limit is a risk even before it is billed.",
       "followups": [
         "Why does the query group by i.CustomerID, not c.CustomerID?",
         "How would I write the query that finds Sun Bear Sporting?",
         "Why does the disputed invoice count toward Panda's balance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00270.mcq-concept.v2",
+      "id": "MCQ-ISC-00270.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The left table decides which rows are guaranteed to appear, and a NULL test decides which are flagged.\n\nThe original query had two gaps: the inner join dropped invoice 5007, which has no customer record, and `SUM(i.Amount) > c.CreditLimit` is never true for a NULL limit. The rewrite fixes both for invoices:\n\n- A **left join from Invoices** keeps every open or disputed invoice.\n- **The added `OR c.CreditLimit IS NULL`** reports any group with no limit.\n\nSun Bear Sporting has a NULL limit but no invoices, so it needs a second query starting from Customers. See [Example: Customers Over Their Credit Limit](/isc/data-management/sql-joins-and-query-review#example-customers-over-their-credit-limit).",
+      "text": "This question tests how the choice of left table, and a NULL test in `HAVING`, decide what an exception report can show.\n\nThe original credit limit query had two completeness gaps: its inner join dropped invoice 5007, which has no customer record, and its comparison `SUM(i.Amount) > c.CreditLimit` can never be true when the limit is NULL. The rewrite closes both for invoices:\n\n- **A left join from Invoices.** Every open or disputed invoice is kept, including 5007, with NULL customer columns.\n- **`OR c.CreditLimit IS NULL`.** Any group with no limit available is reported, whether the customer record or only the limit is missing.\n\n| Group | Open and disputed total | Credit limit | Reported? |\n|---|---:|---:|---|\n| 101 | $18,000 | $50,000 | No |\n| 102 | $75,000 | $60,000 | Yes, over the limit |\n| 103 | $15,500 | $30,000 | No |\n| 104 | $7,000 | $20,000 | No |\n| 199 | $4,000 | NULL | Yes, no limit |\n\nThe result lists customers 102 and 199. But the left table decides which rows are guaranteed to appear, and here it is Invoices. Sun Bear Sporting has a NULL limit and no invoices, so no row brings it in, and finding it takes a second query that starts from Customers. See [Example: Customers Over Their Credit Limit](/isc/data-management/sql-joins-and-query-review#example-customers-over-their-credit-limit).",
       "followups": [
         "Could one query find both customer 199 and Sun Bear?",
         "Why is HAVING the right place for the limit test?",
         "What does the original credit limit query return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00270.mcq-explain-choices": 2,
-    "MCQ-ISC-00270.mcq-concept": 2,
+    "MCQ-ISC-00270.mcq-explain-choices": 3,
+    "MCQ-ISC-00270.mcq-concept": 3,
     "MCQ-ISC-00270.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "8b763d4a27e4",
   "answers": [
     {
-      "id": "MCQ-AUD-00009.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00009.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is advocacy. As Kodiak's expert witness, the firm would be promoting its client's position before a court.\n\n**Adverse interest.** This threat means the firm's interests oppose the client's, as when they sue each other. Here Kodiak is suing someone else, and the firm sides with Kodiak.\n\n**Self-interest.** This threat means the firm stands to gain, for example from a fee based on the damages awarded. It bills at standard hourly rates.\n\n**Advocacy.** This is the answer. It is the threat of promoting an attest client's position until objectivity or independence is compromised. For expert witness work for an attest client, no safeguard reduces it to an acceptable level, so independence would be impaired.\n\n**Self-review.** This threat arises when the firm audits its own earlier work. Testifying against a third party does not create that.",
+      "text": "The answer is advocacy. Testifying as an expert witness for Kodiak Partners about its damages puts the firm on its client's side of a dispute, promoting the client's claims before a court.\n\n**Adverse interest.** Adverse interest arises when the firm's interests are opposed to the client's, as when the firm and its client sue each other. Here the lawsuit is between Kodiak Partners and a former supplier, and the firm would stand with Kodiak, not against it. The word \"lawsuit\" is what makes this choice tempting.\n\n**Self-interest.** A self-interest threat would arise if the firm stood to gain from the outcome, for example through a fee based on the damages awarded. The firm would bill at its standard hourly rates, so its fee does not depend on how the case comes out. That is why the stem mentions the billing.\n\n**Advocacy.** This is the answer. An advocacy threat is the threat that a member will promote an attest client's interests or position to the point that objectivity or independence is compromised. An expert witness for the client argues the client's damages case, much as a firm that promotes a client's shares argues its investment case. Here a specific interpretation also settles the result: under the forensic accounting interpretation, no safeguard can reduce the advocacy threat from expert witness services for an attest client to an acceptable level, so taking on the engagement would impair the firm's independence for Kodiak's audit.\n\n**Self-review.** Self-review arises when the firm audits the results of its own earlier work, such as a valuation or a depreciation schedule it prepared. The testimony supports Kodiak's claim against a third party; it does not put the audit team in the position of evaluating work the firm performed.",
       "followups": [
         "Is there any exception for expert witness work?",
         "Could a second-partner review reduce the advocacy threat here?",
         "What if the firm's fee depended on the damages awarded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00009.mcq-concept.v3",
+      "id": "MCQ-AUD-00009.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Advocacy is the threat that a member promotes an attest client's interests or position so far that objectivity or independence is compromised. Examples are promoting its shares, testifying as its expert witness, or representing it in court.\n\nFor expert witness work for an attest client, a specific interpretation says no safeguard can cure the threat, so independence is impaired. The one exception is testimony for a large group that includes attest clients. At the outset, those clients must be under 20% of the group's members, voting interests, and claim, none may be lead plaintiff or defendant, and none alone may select or approve the expert.\n\nKodiak is suing on its own, so the exception does not fit. See [The Seven Threats](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-seven-threats).",
+      "text": "This question tests how to identify a threat to independence and what happens once it is named. The Code sorts threats into seven categories, and most exam questions describe a situation and ask which one it creates. Advocacy is the threat that a member promotes an attest client's interests or position so far that objectivity or independence is compromised. It arises whenever the firm takes the client's side in front of others: promoting its shares in an offering, testifying as an expert witness in support of its claims, or representing it in court.\n\nNaming the threat is the first step. The next is to check whether a specific rule or interpretation addresses the service, because if one does, the member follows it, and safeguards cannot rescue a relationship that a rule prohibits. The conceptual framework, with its evaluation of threats and safeguards, fills only the gaps between the rules.\n\nFor expert witness work, a specific interpretation applies. Under the **forensic accounting interpretation**, the advocacy threat from serving as an expert witness for an attest client cannot be reduced to an acceptable level by any safeguard, so independence is impaired. The one exception is testimony for a large group of plaintiffs or defendants that includes attest clients, if at the outset the firm's attest clients make up less than 20% of the group's members, voting interests, and claim, none of them is the lead plaintiff or defendant, and none alone can select or approve the expert.\n\nKodiak Partners is suing a former supplier on its own, so the exception does not fit. A partner testifying for Kodiak about its damages would be promoting Kodiak's position before a court. The threat is advocacy, and under the interpretation, the firm cannot take on the testimony and stay independent of Kodiak. See [The Seven Threats](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-seven-threats).",
       "followups": [
         "Which other services create an advocacy threat?",
         "How does the conceptual framework work when no rule applies?",
         "What makes a threat acceptable under the framework?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00009.mcq-explain-choices": 3,
-    "MCQ-AUD-00009.mcq-concept": 3,
+    "MCQ-AUD-00009.mcq-explain-choices": 4,
+    "MCQ-AUD-00009.mcq-concept": 4,
     "MCQ-AUD-00009.mcq-remember": 2
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00291.mcq-concept.v3",
+      "id": "MCQ-TCP-00291.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "All members' capital gains and losses, plus any net §1231 gain, are netted. A consolidated net capital loss cannot offset ordinary income. It carries back 3 years, earliest first, and then forward 5 as a short-term loss. Each earlier year absorbs only up to its capital gain net income.\n\nHere 2023 and 2024 absorb $22,000 and 2025 nothing. (A post-2017 NOL, by contrast, cannot be carried back.) See [Items Computed for the Group as a Whole](/tcp/entity-tax-compliance/consolidated-returns#items-computed-for-the-group-as-a-whole).",
+      "text": "This question tests how a consolidated net capital loss is used.\n\nThe idea: capital losses can offset only capital gains. The group nets all members' capital gains and losses together, and if the result is a loss, it does not touch ordinary income. Instead, it moves to other years that had capital gains: first back, then forward.\n\nThe rules:\n\n- All members' capital gains and losses, plus any net §1231 gain, are netted.\n- A consolidated net capital loss cannot offset ordinary income.\n- It carries back 3 years, earliest year first, and forward 5 years as a short-term capital loss.\n- In each earlier year, it is absorbed only up to that year's capital gain net income.\n\n| Year | Capital gain net income | Loss absorbed | Loss remaining |\n|---|---:|---:|---:|\n| 2026 net capital loss | | | $30,000 |\n| 2023 | $12,000 | $12,000 | 18,000 |\n| 2024 | 10,000 | 10,000 | 8,000 |\n| 2025 | 0 | 0 | 8,000 |\n\nThe $8,000 carries forward to 2027 through 2031. Note the contrast with NOLs: a post-2017 NOL cannot be carried back at all, but a corporation's net capital loss is still carried back first. See [Items Computed for the Group as a Whole](/tcp/entity-tax-compliance/consolidated-returns#items-computed-for-the-group-as-a-whole).",
       "followups": [
         "How does this differ from a post-2017 CNOL?",
         "What if Kodiak Realty had a $10,000 net §1231 gain?",
         "Would the result differ if each member filed separately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00291.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00291.mcq-explain-choices": 2,
-    "MCQ-TCP-00291.mcq-concept": 3,
+    "MCQ-TCP-00291.mcq-concept": 4,
     "MCQ-TCP-00291.mcq-steps": 2
   }
 }

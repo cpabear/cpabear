@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00795.mcq-concept.v2",
+      "id": "MCQ-AUD-00795.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An owner who controls two companies can move business between them at will. A reader of one company's statements needs to know that someone could steer its results, even in a year with no dealings between them.\n\nUnder ASC 850, the notes disclose the nature of a control relationship, even with no transactions, when two conditions hold:\n\n- The entities are under common ownership or management control.\n- That control could make the reporting entity's results or financial position significantly different from what they would be if the entities were autonomous.\n\nBoth hold here. Polar describes the relationship only. It does not report Panda's figures or estimate its own results as an independent company.\n\nSee [Disclosure Exceptions and Control Relationships](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#disclosure-exceptions-and-control-relationships).",
+      "text": "This question tests the one case in which related party disclosure is required without any transactions: a control relationship.\n\nIn plain English, an owner who controls two companies can move business between them whenever it chooses. Even in a year when the companies did no business together, a reader of one company's statements needs to know that someone could steer its results.\n\nThe rule under ASC 850: when the reporting entity and another entity are under common ownership or management control, and that control could make the reporting entity's results or financial position significantly different from what they would be if the two were autonomous, the notes disclose the nature of the control relationship, even with no transactions between them.\n\nThe disclosure is narrow. It describes the relationship; it does not report the other company's results or estimate what the entity would have earned on its own.\n\nApplied to Polar: the same individual wholly owns Polar and Panda and is CEO of both, and could direct customers and contracts from one to the other, which could significantly change Polar's results. So Polar discloses the nature of the control relationship. The chapter's Grizzly and Kodiak example follows the same pattern. See [Disclosure Exceptions and Control Relationships](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#disclosure-exceptions-and-control-relationships).",
       "followups": [
         "Which related party transactions need no disclosure at all?",
         "Would a 5% shareholder in both companies trigger this?",
         "What details are disclosed once transactions occur?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00795.mcq-explain-choices": 1,
-    "MCQ-AUD-00795.mcq-concept": 2,
+    "MCQ-AUD-00795.mcq-concept": 3,
     "MCQ-AUD-00795.mcq-remember": 1
   }
 }

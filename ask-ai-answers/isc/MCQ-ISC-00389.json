@@ -3,33 +3,33 @@
   "hash": "4a1c88b1d1ca",
   "answers": [
     {
-      "id": "MCQ-ISC-00389.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00389.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a Target Profile. The board wants the outcomes Kodiak should achieve, to compare with those it achieves today.\n\n**A Current Profile.** This describes outcomes achieved now, which Kodiak has already done.\n\n**A Community Profile.** This is a sector's shared baseline, like the association's. It can inform Kodiak's goals but is not Kodiak's own.\n\n**A Tier 4, Adaptive, rating.** Tiers describe how rigorous practices are, not which outcomes to reach, so it shows no gaps to close.\n\n**A Target Profile.** This is the answer. Comparing it with the Current Profile shows the gaps, which become the action plan.",
+      "text": "The answer is a Target Profile. The board wants a description of the outcomes Kodiak should achieve, so management can compare it with the outcomes Kodiak achieves today. That is what a Target Profile is for.\n\n**A Current Profile.** A Current Profile describes the Core outcomes an organization is achieving now. Kodiak has already done this: it has described the outcomes it achieves today. The board wants the other half of the comparison.\n\n**A Community Profile.** A Community Profile is a shared baseline that a sector or other group develops for organizations with similar needs, like the one Kodiak's industry association publishes. Kodiak can draw on it as a starting point, but it is the sector's baseline, not Kodiak's own description of where it should be in two years.\n\n**A Tier 4, Adaptive, rating.** This answers a different question. Tiers describe how rigorous Kodiak's risk governance and management practices are, not which outcomes it achieves. Moving from Tier 2 to Tier 4 would not show which outcome gaps to close, so a Tier cannot stand in for a Profile.\n\n**A Target Profile.** This is the answer. A Target Profile describes the outcomes an organization wants to achieve. Comparing it with the Current Profile shows the gaps, and the gaps become the action plan, which is exactly the work the board wants management to plan.\n\nThe association's baseline and Kodiak's Tier 2 practices are both real facts, but neither changes what the board asked for: Kodiak's own goal, stated in terms of outcomes.",
       "followups": [
         "How would Kodiak use the association's Community Profile?",
         "What are the steps for creating a Profile?",
         "What goes into the action plan after the gap analysis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00389.mcq-concept.v2",
+      "id": "MCQ-ISC-00389.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Organizational Profiles** describe current or target posture in terms of the Core's outcomes.\n\n| Profile | What it describes |\n|---|---|\n| **Current Profile** | Outcomes achieved now |\n| **Target Profile** | Outcomes wanted |\n| **Community Profile** | A sector's shared baseline |\n\nThe gap between current and target becomes the action plan. Tiers are separate: they describe rigor, not outcomes. Kodiak needs a Target Profile, possibly built with help from the association's baseline. See [Organizational Profiles](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#organizational-profiles).",
+      "text": "This question tests the CSF's Organizational Profiles and how they differ from the Tiers.\n\nThe idea is a before-and-after picture. An organization describes the cybersecurity outcomes it achieves today, describes the outcomes it wants to achieve, and treats the difference as a to-do list.\n\nThe rule: Organizational Profiles describe an organization's current or target cybersecurity posture in terms of the Core's outcomes.\n\n| Profile | What it describes |\n|---|---|\n| **Current Profile** | The Core outcomes the organization is achieving now |\n| **Target Profile** | The Core outcomes it wants to achieve |\n| **Community Profile** | A shared baseline a sector or other group develops for organizations with similar needs |\n\nThe gap between the Current and Target Profiles becomes the action plan. A Community Profile can inform the Target Profile, but it is not the organization's own goal. Tiers sit outside this picture altogether: they describe how rigorous the organization's practices are, not which outcomes it reaches.\n\nKodiak already has its Current Profile. The board wants a description of the outcomes Kodiak should achieve within two years, to compare with today's and plan the work to close the gaps. That is a Target Profile, which Kodiak may build with help from the association's Community Profile. See [Organizational Profiles](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#organizational-profiles).",
       "followups": [
         "Can a Profile cover only part of an organization?",
         "How often should Kodiak update its Current Profile?",
         "What does a Tier 2 rating tell the board?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00389.mcq-explain-choices": 2,
-    "MCQ-ISC-00389.mcq-concept": 2,
+    "MCQ-ISC-00389.mcq-explain-choices": 3,
+    "MCQ-ISC-00389.mcq-concept": 3,
     "MCQ-ISC-00389.mcq-remember": 1
   }
 }

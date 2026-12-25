@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01469.mcq-concept.v2",
+      "id": "MCQ-BAR-01469.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a business combination, identifiable assets and liabilities are recorded at fair value, and goodwill takes the rest of the price.\n\nAn intangible is indefinite-lived when nothing limits how long it adds to cash flows. Renewals expected to be cheap and without material changes count. A public business entity does not amortize these or goodwill; it tests them for impairment at least annually. Finite-lived ones are amortized.\n\nSo Polar's unamortized total is goodwill and the license. See [Example: Bear Co. Acquires Cub Entertainment](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-bear-co-acquires-cub-entertainment).",
+      "text": "The question tests how a business combination sorts the acquired intangibles into those that are amortized and those that are not.\n\nEvery identifiable asset and liability of the acquiree is recorded at fair value, and goodwill takes the rest of the price. After that, each intangible follows its own life. Assets with a foreseeable end are amortized over it; assets with no foreseeable end, goodwill included, are carried unamortized and tested for impairment.\n\nThe rules:\n\n- Goodwill = price paid - fair value of the identifiable net assets, for a 100% purchase.\n- An intangible is indefinite-lived when nothing limits the period it will contribute to cash flows. Renewals the entity expects to make at little cost and without material changes count toward that period.\n- A public business entity does not amortize goodwill or other indefinite-lived intangibles; it tests them for impairment at least annually.\n\nApplied to Polar: the identifiable net assets total $3,700,000, so goodwill is $2,300,000. The broadcast license is renewed routinely at little cost, and Polar plans to keep renewing it, so it is indefinite-lived. The customer relationships last 5 years and are amortized. The amount Polar will not amortize is $2,300,000 + $900,000 = $3,200,000.\n\nThe chapter's [Example: Bear Co. Acquires Cub Entertainment](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-bear-co-acquires-cub-entertainment) works through the same kind of acquisition with its full journal entry.",
       "followups": [
         "How much amortization do the customer relationships produce each year?",
         "What if regulators stopped renewing the license routinely?",
         "Is the license tested with goodwill or on its own?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01469.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01469.mcq-explain-choices": 1,
-    "MCQ-BAR-01469.mcq-concept": 2,
+    "MCQ-BAR-01469.mcq-concept": 3,
     "MCQ-BAR-01469.mcq-steps": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00254.mcq-concept.v2",
+      "id": "MCQ-REG-00254.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A buyer who gets goods by fraud, such as with a forged check, has voidable title, which the owner can undo. That buyer can pass good title only to someone who:\n\n- **Acts in good faith**, not knowing of the problem, and\n- **Gives value**, meaning any consideration that would support a contract.\n\nA person who receives a gift takes only what the giver had. The reason: if the goods were taken back, a paying buyer would lose money, while a gift recipient would lose only something free. Dan acted in good faith but gave no value. See [Voidable Title](/reg/business-law/sales-article-of-the-ucc#voidable-title).",
+      "text": "This question tests the value requirement in the voidable title rule.\n\nA person who buys goods from the owner by fraud, as Ben did with a forged cashier's check, gets voidable title: title the owner can undo, or avoid. Under UCC §2-403, a person with voidable title has the power to pass good title, but only to someone who is both:\n\n- **In good faith:** the purchaser does not know of the problem with the seller's title.\n- **A purchaser for value:** the purchaser gives any consideration that would support a contract, not necessarily the full price.\n\nAnyone else, such as someone who receives the goods as a gift, takes only what the giver had. The reason is fairness between two innocent parties. A good-faith buyer who paid would lose money if the goods were taken back. A gift recipient would lose only something it got for nothing, so the deceived owner's claim comes first.\n\n| Who got the forklift from Ben | Good faith? | Value? | Result |\n|---|---|---|---|\n| A buyer who paid and knew nothing | Yes | Yes | Takes good title |\n| Dan, as a birthday present | Yes | No | Takes Ben's voidable title, which Grizzly may avoid |\n\nDan meets only one of the two requirements, so Grizzly may avoid the title and recover the forklift from him. See [Voidable Title](/reg/business-law/sales-article-of-the-ucc#voidable-title).",
       "followups": [
         "What if Dan had resold the forklift to a stranger?",
         "How is a forged check different from theft here?",
         "Does the voidable title rule need a merchant seller?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00254.mcq-explain-choices": 1,
-    "MCQ-REG-00254.mcq-concept": 2,
+    "MCQ-REG-00254.mcq-concept": 3,
     "MCQ-REG-00254.mcq-remember": 1
   }
 }

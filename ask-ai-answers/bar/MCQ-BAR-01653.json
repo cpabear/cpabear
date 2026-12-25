@@ -3,16 +3,16 @@
   "hash": "4026131fd9f9",
   "answers": [
     {
-      "id": "MCQ-BAR-01653.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01653.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $1,050,000. Beginning net assets plus additions minus deductions equals ending net assets, so employer contributions are the missing addition.\n\n**$960,000.** This leaves out the $90,000 of administrative expenses as a deduction, so the additions come out $90,000 too low.\n\n**$1,050,000.** This is the answer. Net assets rose $900,000 and deductions were $1,500,000 + $90,000 = $1,590,000. So additions were $2,490,000. The other additions, $480,000 + $760,000 + $200,000 = $1,440,000, leave $1,050,000.\n\n**$1,300,000.** This is Kodiak's pension cost, the sponsor's expense under ASC 715. It is not what Kodiak paid into the plan.\n\n**$1,550,000.** This counts only the $260,000 of realized appreciation and drops the $500,000 unrealized. All $760,000 is an addition.",
+      "text": "The answer is $1,050,000. Ending net assets equal beginning net assets plus additions minus deductions, so the one missing addition is whatever makes the statement balance.\n\n**$960,000.** This leaves out the $90,000 of administrative expenses: $900,000 + $1,500,000 - $1,440,000. Trustee, recordkeeping, audit, and legal fees are deductions, so the additions must be $90,000 larger to reach the same ending balance.\n\n**$1,050,000.** This is the answer. Net assets rose $900,000. Deductions are $1,500,000 + $90,000 = $1,590,000, so total additions are $2,490,000. The other additions are $480,000 + $760,000 + $200,000 = $1,440,000, leaving $1,050,000 of employer contributions.\n\n**$1,300,000.** This is Kodiak's net periodic pension cost, the sponsor's expense in its own statements under ASC 715. It measures what the pension costs Kodiak for the year, not what Kodiak paid or committed to pay into the plan, and it plays no part in the plan's statements.\n\n**$1,550,000.** This counts only the $260,000 of realized appreciation and leaves out the $500,000 that is unrealized: $900,000 + $1,590,000 - ($480,000 + $260,000 + $200,000). Plan investments are at fair value, and net appreciation combines realized and unrealized gains, so all $760,000 is an addition.\n\n| Statement of changes | Amount |\n|---|---|\n| Interest and dividends | $480,000 |\n| Net appreciation in fair value | 760,000 |\n| Employer contributions | 1,050,000 |\n| Participant contributions | 200,000 |\n| Total additions | 2,490,000 |\n| Benefits paid | (1,500,000) |\n| Administrative expenses | (90,000) |\n| Net increase | 900,000 |\n| Net assets, January 1 | 12,000,000 |\n| Net assets, December 31 | $12,900,000 |",
       "followups": [
         "Why is Kodiak's pension cost not the plan's contribution?",
         "How would a contribution receivable affect this amount?",
         "What other items can be additions in a pension plan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01653.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01653.mcq-explain-choices": 2,
+    "MCQ-BAR-01653.mcq-explain-choices": 3,
     "MCQ-BAR-01653.mcq-concept": 1,
     "MCQ-BAR-01653.mcq-steps": 1
   }

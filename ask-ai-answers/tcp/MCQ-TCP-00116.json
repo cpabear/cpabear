@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00116.mcq-concept.v2",
+      "id": "MCQ-TCP-00116.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The required annual payment is the lesser of 90% of this year's tax or 100% of last year's tax. The second is 110% if last year's AGI exceeded $150,000.\n\nA move that cuts this year's tax lowers the requirement only when, and only as far as, the 90% figure falls below the prior-year figure.\n\nHere Devon's AGI was $140,000, so the prior-year figure is $50,000. Only the part of the cut below it counts. The 90% figure rests on a projection, so rely on it only if the deferral is certain. See [Paying Enough During the Year](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#paying-enough-during-the-year).",
+      "text": "This question tests how a planning move interacts with the estimated tax safe harbors. A move that cuts this year's tax also cuts the 90% figure, but the required payment moves only when the 90% figure is the lesser of the two tests.\n\nThe rule: the required annual payment is the lesser of 90% of this year's tax or 100% of last year's tax (110% if last year's AGI exceeded $150,000). Devon's 2025 AGI was $140,000, so the prior-year test is 100% × $50,000 = $50,000.\n\n| | 90% of 2026 tax | 100% of 2025 tax | Required (the lesser) |\n|---|---:|---:|---:|\n| Without the deferral | $54,000 | $50,000 | $50,000 |\n| With the deferral | 45,000 | 50,000 | 45,000 |\n\nThe deferral cuts the 90% figure by $9,000, but the first $4,000 of that only brings it down to the $50,000 that was already setting the requirement. Only the $5,000 below $50,000 lowers the required payment. With $30,000 of withholding, Devon needs $15,000 more instead of $20,000.\n\nThe chapter adds a caution: the 90% figure is only as good as the projection, while last year's tax is known. Devon should rely on the $45,000 only if the deferral is certain to happen. See [Paying Enough During the Year](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#paying-enough-during-the-year).",
       "followups": [
         "What if the deferral fell through after Devon paid less?",
         "Should the extra $15,000 be withheld or paid as estimates?",
         "How does the deferral affect Devon's 2027 safe harbor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00116.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00116.mcq-explain-choices": 1,
-    "MCQ-TCP-00116.mcq-concept": 2,
+    "MCQ-TCP-00116.mcq-concept": 3,
     "MCQ-TCP-00116.mcq-steps": 1
   }
 }

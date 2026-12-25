@@ -3,33 +3,33 @@
   "hash": "52e8c0f730fa",
   "answers": [
     {
-      "id": "MCQ-AUD-00399.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00399.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to inform the risk assessment, with control risk at the maximum. Seeing one review shows design and implementation, not operation over time.\n\n**To assess control risk for cash below the maximum for the year.** That requires evidence that the control operated effectively throughout the period, not one observation.\n\n**To reduce the substantive procedures on cash at year-end.** Less substantive work depends on reliance, which requires tests of operating effectiveness.\n\n**To support the operating effectiveness of the review through December.** Seeing a manual control once in September says nothing about the other months.\n\n**To inform the risk assessment, with control risk at the maximum.** This is the answer. The conclusion on design and implementation helps plan further procedures, but it does not permit reliance.",
+      "text": "The answer is to inform the risk assessment, with control risk at the maximum. Observing the controller review one bank reconciliation shows that the review is effectively designed and in use. That supports the risk assessment and the design of further procedures, but not reliance.\n\n**To assess control risk for cash below the maximum for the year.** Assessing control risk below the maximum requires evidence that the control operated effectively throughout the period of reliance. One observation in September is not a test of controls across the year.\n\n**To reduce the substantive procedures on cash at year-end.** Reducing substantive work is what reliance on a control buys, and reliance requires a test of operating effectiveness, not only of design and implementation.\n\n**To support the operating effectiveness of the review through December.** A manual control observed once in September says nothing about the other months. Rolling forward to year-end requires tests of the later period, and a monthly review needs a sample of months.\n\n**To inform the risk assessment, with control risk at the maximum.** This is the answer. Design and implementation are evaluated in every audit for the identified controls, and the conclusion feeds the risk assessment and the plan for further procedures. Until the auditor tests operating effectiveness across the period of reliance, control risk stays at the maximum.\n\nThe exception the chapter notes for a nonissuer audit is an automated control with effective general IT controls, where a single test can also support operating effectiveness. A manual review like this one does not qualify.",
       "followups": [
         "What would a test of this review's operation involve?",
         "Why can one test support an automated control?",
         "When is a test of operating effectiveness required?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00399.mcq-concept.v2",
+      "id": "MCQ-AUD-00399.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Design and implementation ask whether a control could work and is in use. Operating effectiveness asks whether it worked consistently throughout the period of reliance.\n\nThe first supports the risk assessment, with control risk at the maximum. Only the second allows control risk below the maximum and less substantive work. It needs a sample of occurrences across the period.\n\nAn automated control backed by effective general IT controls may need just one test. A manual review like this does not qualify.\n\nSee [Design and Implementation Versus Operating Effectiveness](/aud/internal-control/controls-in-business-processes#design-and-implementation-versus-operating-effectiveness).",
+      "text": "This question tests the line between design and implementation and operating effectiveness.\n\nThey answer different questions and support different conclusions:\n\n| | Design and implementation | Operating effectiveness |\n|---|---|---|\n| Question | Could the control prevent or detect a material misstatement, and is it in use? | Did it operate as designed, consistently, throughout the period of reliance? |\n| Extent | One transaction, or one occurrence of a periodic control | A sample of occurrences across the period; one test for an automated control with effective general IT controls |\n| What it supports | The risk assessment and the design of further procedures; control risk stays at the maximum | Control risk below the maximum and less substantive work |\n\nDesign and implementation are evaluated in every audit for the identified controls. Operating effectiveness is tested only when the auditor plans to rely on a control, when substantive procedures alone are not enough, and in an integrated audit.\n\nAt Panda, the auditor watched the controller review one month's reconciliation in September. That is exactly the evidence for design and implementation: the review could catch errors, and it is being done. It is not evidence that the review happened, and was done well, in the other months. So the auditor uses the conclusion to inform its risk assessment and plan its substantive work on cash, with control risk at the maximum. To rely on the review, it would test a sample of months across the period. See [Design and Implementation Versus Operating Effectiveness](/aud/internal-control/controls-in-business-processes#design-and-implementation-versus-operating-effectiveness).",
       "followups": [
         "Why is design evaluated before implementation?",
         "How does an interim test get rolled forward to year-end?",
         "Could a walkthrough ever count as a test of controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00399.mcq-explain-choices": 2,
-    "MCQ-AUD-00399.mcq-concept": 2,
+    "MCQ-AUD-00399.mcq-explain-choices": 3,
+    "MCQ-AUD-00399.mcq-concept": 3,
     "MCQ-AUD-00399.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "9e02f60338f8",
   "answers": [
     {
-      "id": "MCQ-REG-00828.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00828.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is choosing to deduct or credit foreign income taxes. Most elections that affect a partnership's income are made by the partnership. This one is left to each partner.\n\n**Electing out of bonus depreciation for a class of property.** The partnership makes it, and it binds all partners.\n\n**Electing to expense equipment under §179.** The partnership makes the election. Partners apply the limits again, but that is not making the election.\n\n**Choosing the method of accounting for inventories.** Accounting methods are chosen by the partnership and apply to every partner's income.\n\n**Choosing to deduct or credit foreign income taxes.** This is the answer. Each partner decides for all of his or her foreign taxes, so the partnership passes them through.",
+      "text": "The answer is choosing to deduct or credit foreign income taxes. Almost every election that affects how a partnership's income is computed is made by the partnership and binds every partner. The choice between deducting foreign taxes and claiming the credit is one of the few the Code leaves to each partner.\n\n**Electing out of bonus depreciation for a class of property.** The partnership makes this election on its own return, and it binds every partner. A partner who would rather have the larger deduction now must use the depreciation the partnership computed.\n\n**Electing to expense equipment under §179.** The partnership makes the §179 election and separately states the deduction. The partners then apply the §179 limits again on their own returns, but applying a limit is not making the election.\n\n**Choosing the method of accounting for inventories.** Accounting methods are chosen by the partnership and apply to the income every partner reports.\n\n**Choosing to deduct or credit foreign income taxes.** This is the answer. Each partner makes this choice on his or her own return, for all of his or her foreign taxes. That is why the partnership does not deduct foreign taxes on page 1 but passes them through for each partner to deduct or credit.\n\nThe §179 choice is the closest call, because it really is handled at two levels. The split is between the election, made once by the partnership, and the limits, applied by both the partnership and each partner.",
       "followups": [
         "Who elects to amortize the partnership's start-up costs?",
         "Which limits does each partner apply personally?",
         "Can one partner elect a different depreciation method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00828.mcq-concept.v3",
+      "id": "MCQ-REG-00828.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Owners report the income, but the entity makes the choices that shape it, so everyone shares one figure.\n\n| Election | Made by |\n|---|---|\n| Accounting methods, including inventories | Partnership |\n| Depreciation, including opting out of bonus | Partnership |\n| §179 | Partnership (partners apply limits again) |\n| Amortizing start-up and organization costs | Partnership |\n| Deducting or crediting foreign taxes | Each partner |\n\nThe foreign tax choice depends on each partner's situation. See [Elections and limits: entity or owner](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#elections-and-limits-entity-or-owner).",
+      "text": "This question tests who makes the elections for a pass-through entity: the entity or its owners.\n\nIn plain English, the owners report the income, but the entity makes the choices. Ordinary business income has to be one number that every owner takes a share of, so the choices that shape it are made once, by the entity, on its own return. An owner who would have chosen differently cannot redo the computation on his or her own return.\n\n| Election | Made by |\n|---|---|\n| Accounting method, including for inventories | Partnership |\n| Depreciation methods, including electing out of bonus depreciation | Partnership |\n| The §179 election | Partnership (each partner then applies the limits again) |\n| Amortizing start-up and organizational costs | Partnership |\n| Deducting foreign income taxes or claiming the credit | Each partner |\n\nThe Code leaves only a few elections to each owner, and the foreign tax choice is the one that comes up most. The better choice depends on the partner's own situation, so each partner makes it on his or her own return for all of his or her foreign taxes.\n\nThe chapter's example: Kodiak Partners elects out of bonus depreciation, and Jordan must use the depreciation Kodiak computed, but he decides for himself whether to deduct or credit his $2,000 share of Kodiak's foreign taxes. See [Elections and limits: entity or owner](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#elections-and-limits-entity-or-owner).",
       "followups": [
         "Does the same rule apply to S corporation shareholders?",
         "Who applies the 50% limit on business meals?",
         "How are foreign taxes reported to each partner?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00828.mcq-explain-choices": 3,
-    "MCQ-REG-00828.mcq-concept": 3,
+    "MCQ-REG-00828.mcq-explain-choices": 4,
+    "MCQ-REG-00828.mcq-concept": 4,
     "MCQ-REG-00828.mcq-remember": 1
   }
 }

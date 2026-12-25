@@ -3,16 +3,16 @@
   "hash": "9faff762163e",
   "answers": [
     {
-      "id": "MCQ-BAR-01381.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01381.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 1.33. The degree of financial leverage is the % change in EPS divided by the % change in EBIT. EPS rose 40% and EBIT 30%. Sales rose 15%.\n\n**0.75.** This turns the ratio upside down, 30% ÷ 40%. With fixed interest, EPS moves more than EBIT, so DFL exceeds 1.0.\n\n**1.33.** This is the answer. 40% ÷ 30% = 1.33.\n\n**2.00.** This is operating leverage, 30% ÷ 15%: the effect of sales on EBIT.\n\n**2.67.** This is total leverage, 40% ÷ 15%: the effect of sales on EPS. DFL covers only EBIT to EPS.",
+      "text": "The answer is 1.33. The degree of financial leverage is the percentage change in EPS divided by the percentage change in EBIT, and Bear's EPS rose 40% while its EBIT rose 30%.\n\nFirst the three changes: sales rose $300,000 ÷ $2,000,000 = 15%, EBIT rose $120,000 ÷ $400,000 = 30%, and EPS rose $0.90 ÷ $2.25 = 40%.\n\n**0.75.** This divides the change in EBIT by the change in EPS, 30% ÷ 40%, which turns the ratio upside down. With fixed interest to pay, EPS moves more than EBIT, so DFL is above 1.0; a result below 1.0 is a sign the ratio is inverted.\n\n**1.33.** This is the answer: 40% ÷ 30% = 1.33. The formula at Year 1's level confirms it: EBIT ÷ (EBIT - interest) = $400,000 ÷ ($400,000 - $100,000) = 1.33. The $100,000 of fixed interest is what makes EPS swing more than EBIT.\n\n**2.00.** This is the degree of operating leverage, 30% ÷ 15%: how much EBIT moves for a change in sales. Fixed operating costs create it. DFL picks up where DOL ends, from EBIT to EPS.\n\n**2.67.** This is the degree of total leverage, 40% ÷ 15%: how much EPS moves for a change in sales. It equals DOL × DFL = 2.00 × 1.33. DFL alone leaves out the step from sales to EBIT.\n\n| Measure | Change in | Divided by change in | Result |\n|---|---|---|--:|\n| DOL | EBIT (30%) | Sales (15%) | 2.00 |\n| DFL | EPS (40%) | EBIT (30%) | 1.33 |\n| DTL | EPS (40%) | Sales (15%) | 2.67 |",
       "followups": [
         "What would Bear's DFL be with no interest expense?",
         "How would DTL predict the effect of a 10% sales drop?",
         "Does DFL change as EBIT grows?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01381.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01381.mcq-explain-choices": 2,
+    "MCQ-BAR-01381.mcq-explain-choices": 3,
     "MCQ-BAR-01381.mcq-concept": 1,
     "MCQ-BAR-01381.mcq-steps": 1
   }

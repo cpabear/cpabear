@@ -3,33 +3,33 @@
   "hash": "e15e8e762531",
   "answers": [
     {
-      "id": "MCQ-REG-00082.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00082.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is its $90,000 of losses, plus any punitive damages a court awards. Fraud lifts the engagement letter's cap and allows punitive damages.\n\n**Only the $8,000 fee, because the engagement letter caps the CPA's liability.** A liability cap generally does not protect a CPA against fraud.\n\n**Its $90,000 of losses, but no punitive damages, because the claim arose from a contract.** Polar's claim rests on a knowing lie, and fraud is a tort. Punitive damages are available.\n\n**Its $90,000 of losses, plus any punitive damages a court awards.** This is the answer. The CPA knowingly lied to keep the engagement, and Polar relied and lost $90,000.\n\n**Punitive damages only, because fraud voids the engagement and its fee.** Punitive damages are added to actual losses. They do not replace them.",
+      "text": "The answer is its $90,000 of losses, plus any punitive damages a court awards. A client who proves fraud recovers its actual losses, the engagement letter's cap does not protect the CPA, and a court may add punitive damages.\n\n**Only the $8,000 fee, because the engagement letter caps the CPA's liability.** This gives the cap full effect. Contract terms that limit a CPA's liability generally do not protect against fraud. A CPA cannot lie to a client knowingly and then shelter behind a limit the client agreed to while trusting the CPA.\n\n**Its $90,000 of losses, but no punitive damages, because the claim arose from a contract.** This gets the actual losses right but treats the claim as a contract claim. The relationship began with an engagement letter, but Polar's claim rests on a knowing misrepresentation, and fraud is a tort. Punitive damages are one of the two consequences that set fraud apart from ordinary negligence.\n\n**Its $90,000 of losses, plus any punitive damages a court awards.** This is the answer. Polar proved each element of fraud: a material misrepresentation (\"certain to be upheld\"), made knowing it was false, to induce Polar to rely on it (to keep the engagement), justifiable reliance, and $90,000 of penalties and contest costs. So Polar recovers those losses, the cap does not apply, and punitive damages are available on top.\n\n**Punitive damages only, because fraud voids the engagement and its fee.** This swaps one remedy for the other. Punitive damages are added to the client's actual losses, not substituted for them, and nothing about fraud takes away the client's recovery of what it lost.\n\nThe $8,000 fee is in the stem only to make the cap concrete; under fraud it limits nothing.",
       "followups": [
         "What changes if the CPA was only negligent?",
         "How does constructive fraud differ from fraud?",
         "Can third parties sue the CPA for this fraud too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00082.mcq-concept.v2",
+      "id": "MCQ-REG-00082.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Fraud** is a deliberate or reckless lie. The client must prove:\n\n- a material misrepresentation of fact,\n- made knowing it was false (scienter), or with reckless disregard for the truth,\n- meant to be relied on,\n- justifiable reliance, and damages.\n\nIt is treated more harshly than carelessness. A court may add **punitive damages** to the actual losses, and a liability cap generally does not protect the CPA.\n\nSo Polar recovers its whole loss despite the cap. See [Fraud and Constructive Fraud](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#fraud-and-constructive-fraud).",
+      "text": "This question tests what makes fraud different from an ordinary negligence claim against a CPA.\n\nIn plain English, fraud is lying on purpose. The client must prove that the CPA made a material misrepresentation of fact, knowing it was false (scienter) or with reckless disregard for the truth, intending the client to rely on it; that the client justifiably relied; and that the client suffered damages. Because the wrong is deliberate or reckless, the law treats it more harshly than carelessness, in two ways:\n\n| | Ordinary negligence | Fraud |\n|---|---|---|\n| What the CPA did | Fell short of reasonable competence | Misrepresented a fact knowingly or recklessly |\n| Punitive damages | Not available | May be awarded on top of actual losses |\n| A liability cap in the engagement letter | May limit recovery | Generally does not protect the CPA |\n\nApply it to Polar. The CPA called an aggressive position \"certain to be upheld\" while knowing that was false, to keep the engagement. Polar relied on the statement, took the position, and lost $90,000 when the IRS disallowed it. Polar proved fraud, so the $8,000 cap in the engagement letter does not hold, Polar recovers its full $90,000, and a court may add punitive damages. See [Fraud and Constructive Fraud](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#fraud-and-constructive-fraud).",
       "followups": [
         "Is reckless disregard enough instead of knowing falsity?",
         "What defenses could the CPA raise against Polar?",
         "What if Polar had not actually relied on the statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00082.mcq-explain-choices": 2,
-    "MCQ-REG-00082.mcq-concept": 2,
+    "MCQ-REG-00082.mcq-explain-choices": 3,
+    "MCQ-REG-00082.mcq-concept": 3,
     "MCQ-REG-00082.mcq-remember": 1
   }
 }

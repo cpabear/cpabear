@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00417.mcq-concept.v2",
+      "id": "MCQ-AUD-00417.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Theft takes two steps: taking the asset and hiding the gap in the records. Custody allows the first, and recordkeeping allows the second.\n\nSo in cash receipts, people who handle payments should not post to customer accounts or reconcile the bank. One person with both can divert a check and cover it by lapping or with a false credit.\n\nIn the chapter's example, Honey splits the work: a receptionist lists checks, a cashier gets the checks, a receivables clerk gets the payment advices, and an assistant controller compares records daily.\n\nSee [Controls in the Cash Receipts Process](/aud/internal-control/controls-in-business-processes#controls-in-the-cash-receipts-process).",
+      "text": "This question combines the cash receipts process with segregation of duties.\n\nSegregation of duties separates three functions, authorization, recordkeeping, and custody of assets, so that no one person can both take an asset and hide it. Cash is the asset most easily stolen, so the cash receipts process leans hardest on the split between custody and recordkeeping: the people who handle customers' payments should not post them to customer accounts or reconcile the bank account.\n\nWhy that split matters: theft takes two steps, taking the asset and covering the gap in the records. Custody gives the first; recordkeeping gives the second. An employee who deposits checks and posts payments has both. She can divert a check and conceal it by lapping, applying the next customer's payment to the first customer's account, or by recording a false credit.\n\nHoney Entertainment's own design, described in the chapter, shows the split working: the receptionist lists and endorses each check, the cashier gets the checks, the receivables clerk gets the remittance advices, and each afternoon the assistant controller compares the list with the bank's deposit record and the day's postings. No one person could take a check and hide it.\n\nOf the four combinations, only depositing plus posting puts custody and recordkeeping in one pair of hands. The others are two parts of the deposit, the mailroom's own listing control, and a credit function with no cash. See [Controls in the Cash Receipts Process](/aud/internal-control/controls-in-business-processes#controls-in-the-cash-receipts-process).",
       "followups": [
         "How does a lockbox change the custody risk?",
         "What does comparing the list with the postings catch?",
         "Why send customer statements from outside receivables?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00417.mcq-explain-choices": 1,
-    "MCQ-AUD-00417.mcq-concept": 2,
+    "MCQ-AUD-00417.mcq-concept": 3,
     "MCQ-AUD-00417.mcq-remember": 1
   }
 }

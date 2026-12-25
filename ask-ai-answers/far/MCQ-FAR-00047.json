@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00047.mcq-steps.v2",
+      "id": "MCQ-FAR-00047.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Gross profit.** Net sales less cost of goods sold: $1,500,000 - $900,000 = $600,000.\n2. **Subtract operating costs.** Take off selling and administrative expenses and the machine impairment: $600,000 - $350,000 - $40,000 = $210,000.\n3. **Add the warehouse gain.** A property sale is operating: $210,000 + $25,000 = **$235,000**.\n4. **Leave out the rest.** Interest and dividends are nonoperating.",
+      "text": "1. **Compute gross profit.** $1,500,000 - $900,000 = $600,000.\n2. **Classify the remaining items.** Selling, general, and administrative expenses are operating. The impairment loss on a machine held for use and the gain on the warehouse are property, plant, and equipment items, which ASC 360 puts in operating income. Interest expense and dividend revenue are nonoperating.\n3. **Deduct the operating expenses and loss.** $600,000 - $350,000 - $40,000 = $210,000.\n4. **Add the operating gain.** $210,000 + $25,000 = $235,000.\n5. **Check against the distractor.** Income before income taxes would be $235,000 - $30,000 + $8,000 = $213,000, which is not what the question asks.\n\nOperating income: $235,000.\n\nOn the exam, the words \"gain\" and \"loss\" do not decide where a line goes. Ask what the asset is: property, plant, and equipment is operating, and investments are not.",
       "followups": [
         "What is Grizzly's income before income taxes?",
         "Would a gain on selling stock investments be operating?",
         "Where would an earthquake loss go in this statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00047.mcq-explain-choices": 1,
     "MCQ-FAR-00047.mcq-concept": 1,
-    "MCQ-FAR-00047.mcq-steps": 2
+    "MCQ-FAR-00047.mcq-steps": 3
   }
 }

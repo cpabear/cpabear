@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00708.mcq-concept.v3",
+      "id": "MCQ-REG-00708.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Self-employment tax applies to business earnings, not investment returns or asset sales. A general partner pays it on operating income and guaranteed payments for services, but not on:\n\n| Excluded item | On Sarah's K-1 |\n|---|---|\n| Rents from real estate, unless the partnership is a dealer or provides hotel-type services | $6,000 of net rental income |\n| Interest and dividends on the partnership's investments | $1,200 of interest |\n| Gains on property other than inventory: capital gains, §1231 gains, and §1245 recapture | $4,000 of §1231 gain and $3,000 of recapture |\n\nRecapture is the hidden one: ordinary income, but still gain on a sale, so take it out.\n\nSarah has $48,000 - $3,000 + $50,000 = $95,000, before the 92.35% adjustment.\n\nSee [Items that are not self-employment income](/reg/taxation-of-entities/general-partnership#items-that-are-not-self-employment-income).",
+      "text": "This question tests the §1402(a) exclusions: items on a general partner's K-1 that are not self-employment income.\n\nThe idea: self-employment tax applies to earnings from carrying on a trade or business, not to investment returns or gains on selling business assets. So even a general partner who works full time pays it only on her share of the partnership's operating income and on guaranteed payments for services. Three kinds of income are left out:\n\n| Excluded item | On Sarah's K-1 |\n|---|---|\n| Rents from real estate, unless the partnership is a dealer or provides hotel-type services | $6,000 of net rental income |\n| Interest and dividends on the partnership's investments | $1,200 of interest |\n| Gains on property other than inventory: capital gains, §1231 gains, and §1245 recapture | $4,000 of §1231 gain and $3,000 of recapture |\n\nThe recapture is the item that hides. It is ordinary income, so the partnership includes it in ordinary business income, but it is still gain on the sale of equipment, so it has to come back out of the ordinary business income share.\n\nSarah's self-employment income is $48,000 - $3,000 + $50,000 = $95,000, and Schedule SE then multiplies it by 92.35%. That is why the answer is $95,000. See [Items that are not self-employment income](/reg/taxation-of-entities/general-partnership#items-that-are-not-self-employment-income).",
       "followups": [
         "Does a partnership loss reduce self-employment income?",
         "Is the interest still taxed to Sarah?",
         "Would a limited partner's share be treated the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00708.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00708.mcq-explain-choices": 2,
-    "MCQ-REG-00708.mcq-concept": 3,
+    "MCQ-REG-00708.mcq-concept": 4,
     "MCQ-REG-00708.mcq-steps": 2
   }
 }

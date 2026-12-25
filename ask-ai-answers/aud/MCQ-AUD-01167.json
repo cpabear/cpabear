@@ -3,33 +3,33 @@
   "hash": "05bc29662d1a",
   "answers": [
     {
-      "id": "MCQ-AUD-01167.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01167.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to disclose the departure on the face of the statements or in a note. A preparation engagement has no report, so AR-C 70 requires an uncorrected departure to be disclosed in the statements, unless the accountant withdraws.\n\n**Describe the departure in a separate paragraph of the accountant's report.** That is how a compilation discloses a departure. A preparation has no report.\n\n**Disclose the departure on the face of the statements or in a note.** This is the answer. Land is overstated by $900,000 - $600,000 = $300,000.\n\n**Express a qualified conclusion on the statements because of the departure.** That is a review response. A preparation gives no conclusion.\n\n**Release the statements unchanged, since no assurance is provided on them.** A no-assurance statement does not excuse a known departure.",
+      "text": "The answer is to disclose the departure on the face of the statements or in a note. A preparation engagement has no report, so AR-C 70 requires a known departure that management will not correct to be disclosed in the statements themselves, unless the accountant withdraws.\n\n**Describe the departure in a separate paragraph of the accountant's report.** A separate paragraph in the report is how a compilation discloses a departure. A preparation engagement has no report, so there is no paragraph to add.\n\n**Disclose the departure on the face of the statements or in a note.** This is the answer. Carrying land at its $900,000 appraised value rather than its $600,000 cost overstates it by $900,000 - $600,000 = $300,000, a departure from GAAP that the statements themselves must disclose.\n\n**Express a qualified conclusion on the statements because of the departure.** A qualified conclusion is how a review handles a material departure. A preparation engagement gives no conclusion or assurance of any kind.\n\n**Release the statements unchanged, since no assurance is provided on them.** The no-assurance statement on each page does not excuse a known departure. AR-C 70 requires the departure to be disclosed so that users are not misled.\n\nThe CPA's lack of independence is there to distract. Independence is not required in a preparation engagement, and its absence is never disclosed.",
       "followups": [
         "How would a compilation handle the land departure?",
         "Could Bear omit all the notes and still disclose the departure?",
         "Does the no-assurance statement still go on each page?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01167.mcq-concept.v2",
+      "id": "MCQ-AUD-01167.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each SSARS engagement handles an uncorrected departure differently, depending on how it reaches users:\n\n| Engagement | Response |\n|---|---|\n| Preparation (AR-C 70): no report | Disclose on the face of the statements or in a note |\n| Compilation (AR-C 80): report with no conclusion | Separate paragraph in the report |\n| Review (AR-C 90) | Qualified conclusion, or adverse if pervasive |\n\nA preparation may omit substantially all disclosures if clearly indicated, but any other known departure must be disclosed. The CPA's lack of independence does not matter here. See [Preparation Engagements (AR-C 70)](/aud/attestation-and-review-engagements/accounting-and-review-services#preparation-engagements-ar-c-70).",
+      "text": "This question tests how each rung of the SSARS ladder handles a known departure from the framework that management refuses to correct. The answer depends on where each engagement can speak to users:\n\n| Engagement | How the accountant reaches users | Response to an uncorrected departure |\n|---|---|---|\n| Preparation (AR-C 70) | Only through the statements; there is no report | Disclose the departure on the face of the statements or in a note |\n| Compilation (AR-C 80) | A compilation report with no conclusion | Disclose it in a separate paragraph of the report |\n| Review (AR-C 90) | A review report with a conclusion | Qualified conclusion, or adverse if pervasive |\n\nA preparation engagement is the lightest rung: no report, no assurance, and no independence requirement. But no assurance does not mean anything goes. The accountant may omit substantially all disclosures if the omission is clearly indicated, yet any other known departure from the framework must be disclosed in the statements.\n\nBear insists on carrying land at its $900,000 appraised value instead of its $600,000 cost, a $300,000 departure from GAAP. Since the CPA does not withdraw, the departure is disclosed on the face of the statements or in a note. The CPA's lack of independence does not matter in a preparation engagement. See [Preparation Engagements (AR-C 70)](/aud/attestation-and-review-engagements/accounting-and-review-services#preparation-engagements-ar-c-70).",
       "followups": [
         "What legend goes on each page of prepared statements?",
         "How does a review report explain a qualified conclusion?",
         "Is omitting substantially all disclosures also a departure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01167.mcq-explain-choices": 2,
-    "MCQ-AUD-01167.mcq-concept": 2,
+    "MCQ-AUD-01167.mcq-explain-choices": 3,
+    "MCQ-AUD-01167.mcq-concept": 3,
     "MCQ-AUD-01167.mcq-remember": 1
   }
 }

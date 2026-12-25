@@ -3,16 +3,16 @@
   "hash": "d8d242b6b5f2",
   "answers": [
     {
-      "id": "MCQ-AUD-01529.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01529.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is A data dictionary describing each field. It says what each field holds and what its values mean, which is what the auditor needs to read a coded field.\n\n**Record counts and dollar totals for each code.** Counts show how often each code appears, not what it means.\n\n**A histogram of how often each code appears.** The auditor could only guess that a rare code means canceled, and a test built on a guess could miss those orders.\n\n**A second extract in a different file format.** The same codes would arrive with the same unexplained meaning.\n\n**A data dictionary describing each field.** This is the answer. It shows which ORD_STS code means canceled, so the auditor can filter those orders and check for recorded revenue.",
+      "text": "The answer is A data dictionary describing each field. A data dictionary documents what each field holds and what its values mean, which is exactly what the auditor needs to read a coded status field.\n\n**Record counts and dollar totals for each code.** Control totals tell the auditor whether the extract is complete, and Grizzly's already agree with the system. Breaking them out by code would show how many orders carry each code, but a count says nothing about what a code means.\n\n**A histogram of how often each code appears.** A histogram shows the distribution of the codes. The auditor might guess that a rare code marks canceled orders, but that is an assumption. A test for canceled orders recorded as revenue that rests on a guessed code could miss the very items it is looking for.\n\n**A second extract in a different file format.** The file format affects how the data load into the analysis tool. A new format would hold the same codes 1 to 6 with the same unexplained meaning.\n\n**A data dictionary describing each field.** This is the answer. A data dictionary describes each field, its data type, and the meaning of its values, so it tells the auditor which ORD_STS code means canceled. With that, the auditor can filter the canceled orders and check whether any were recorded as revenue.\n\nA good data request asks for the dictionary along with the data, so that questions like this one are answered before the analysis starts.",
       "followups": [
         "What else should a data extraction request specify?",
         "How do control totals show an extract is complete?",
         "Why must transformed data still reconcile to control totals?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01529.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01529.mcq-explain-choices": 2,
+    "MCQ-AUD-01529.mcq-explain-choices": 3,
     "MCQ-AUD-01529.mcq-concept": 1
   }
 }

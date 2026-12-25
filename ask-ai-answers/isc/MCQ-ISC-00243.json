@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00243.mcq-concept.v2",
+      "id": "MCQ-ISC-00243.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In `LIKE`, `%` matches any number of characters, including none, and `_` matches exactly one. So `'%Inc.'` matches names ending in \"Inc.\", and `NOT LIKE` keeps the rest.\n\nEvery aggregate except `COUNT(*)` ignores NULLs:\n\n| Function | Result |\n|---|---:|\n| `COUNT(*)` | 3 |\n| `COUNT(CreditLimit)` | 2 |\n| `SUM(CreditLimit)` | $50,000 |\n\nSo the $50,000 of limits covers only two of the three customers counted. See [COUNT, SUM, AVG, MIN, and MAX](/isc/data-management/sql-queries#count-sum-avg-min-and-max).",
+      "text": "This question combines two ideas: how `LIKE` patterns match text, and how `COUNT(*)` and `SUM` treat a NULL differently.\n\n**The pattern.** `LIKE` matches text against a pattern in which `%` stands for any number of characters (including none) and `_` for exactly one. `'%Inc.'` means anything followed by \"Inc.\" at the end, so it matches Polar Inc. and Grizzly Inc. `NOT LIKE` keeps every other name: Panda Industries, Kodiak Partners, and Sun Bear Sporting.\n\n**The aggregates.** Every aggregate function except `COUNT(*)` ignores NULLs:\n\n| Function | Sun Bear Sporting's NULL limit | Result |\n|---|---|---:|\n| `COUNT(*)` | Counts the row | 3 |\n| `COUNT(CreditLimit)` | Skips it | 2 |\n| `SUM(CreditLimit)` | Skips it | $50,000 |\n\nSo the query returns 3 customers and $30,000 + $20,000 = $50,000 of limits, which is why the answer is 3; $50,000.\n\nThe numbers are right, but they do not tell the whole story. A reader might assume the $50,000 covers three customers, when it covers two. The gap between `COUNT(*)` and `COUNT(CreditLimit)` is the chapter's quick test for missing data, and here it would show that one of the three customers has no limit on file at all. When a summary pairs a row count with a column total, check whether the column can be NULL. See [COUNT, SUM, AVG, MIN, and MAX](/isc/data-management/sql-queries#count-sum-avg-min-and-max).",
       "followups": [
         "Does LIKE treat capital and small letters the same?",
         "What does the underscore wildcard match?",
         "How would I list the customers with no limit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00243.mcq-steps.v2",
+      "id": "MCQ-ISC-00243.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Read the pattern.** `'%Inc.'` means names ending in \"Inc.\": Polar and Grizzly.\n2. **Apply NOT:** Panda ($30,000), Kodiak ($20,000), and Sun Bear Sporting (NULL) remain.\n3. **Count rows:** 3.\n4. **Sum limits,** skipping the NULL: $30,000 + $20,000 = $50,000.\n\nThe answer is **3; $50,000**.",
+      "text": "1. **Read the pattern.** `%` stands for any number of characters, so `'%Inc.'` matches names that end in \"Inc.\": Polar Inc. and Grizzly Inc.\n2. **Apply NOT LIKE.** It keeps the other three: Panda Industries ($30,000), Kodiak Partners ($20,000), and Sun Bear Sporting (NULL).\n3. **Count the rows.** `COUNT(*)` counts every row kept, whatever its values: 3.\n4. **Sum the limits.** `SUM` skips the NULL and adds the values present: $30,000 + $20,000 = $50,000.\n5. **Answer in the order asked.** Customers first, then Limits: 3; $50,000.\n\nThe answer is 3; $50,000.\n\nOn the exam, when a NULL sits in a summed column, expect one choice that drops its row from the count and one that makes the total NULL. `COUNT(*)` still counts the row, and `SUM` simply skips its value.",
       "followups": [
         "What would AVG(CreditLimit) return for these three customers?",
         "What if the pattern were 'P%' instead?",
         "Would COALESCE change the Limits total?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00243.mcq-explain-choices": 1,
-    "MCQ-ISC-00243.mcq-concept": 2,
-    "MCQ-ISC-00243.mcq-steps": 2
+    "MCQ-ISC-00243.mcq-concept": 3,
+    "MCQ-ISC-00243.mcq-steps": 3
   }
 }

@@ -3,33 +3,33 @@
   "hash": "73d6dd36c878",
   "answers": [
     {
-      "id": "MCQ-BAR-00331.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00331.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Governance and Culture. A board risk committee and a code of conduct set the oversight and values for all of ERM.\n\n**Governance and Culture.** This is the answer. Its principles include board risk oversight, the desired culture, and commitment to core values.\n\n**Strategy and Objective-Setting.** This sets risk appetite and weighs strategies. Panda has done neither here.\n\n**Performance.** This identifies, assesses, and responds to specific risks. Panda assessed none.\n\n**Information, Communication, and Reporting.** The code must be communicated, but deciding the core values is a governance matter.",
+      "text": "The answer is Governance and Culture. A board committee that oversees risk and a code of conduct that states core values and expected behavior set the tone for everything else in ERM, and that is this component's job.\n\n**Governance and Culture.** This is the answer. The component's five principles are board risk oversight, operating structures, the desired culture, commitment to core values, and attracting, developing, and retaining capable individuals. Panda's risk committee is board risk oversight (principle 1). Its code of conduct states core values (principle 4) and the behavior Panda expects, its desired culture (principle 3).\n\n**Strategy and Objective-Setting.** This component analyzes the business context, defines risk appetite, evaluates alternative strategies, and formulates business objectives (principles 6-9). Panda has not set an appetite or chosen a strategy here. Its board oversight and values shape how that work will be done, which places them in Governance and Culture.\n\n**Performance.** This component identifies, assesses, prioritizes, and responds to specific risks and develops a portfolio view (principles 10-14). Forming a committee and stating values assess no risk at all.\n\n**Information, Communication, and Reporting.** The code of conduct will have to be communicated to employees, which makes this choice tempting. But this component covers leveraging information and technology, communicating risk information, and reporting on risk, culture, and performance (principles 18-20). Deciding what the core values are is a Governance and Culture principle; spreading the word comes after.",
       "followups": [
         "Which principles fall under Strategy and Objective-Setting?",
         "Where would training employees on the code belong?",
         "Does defining risk appetite belong to Governance and Culture?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00331.mcq-concept.v2",
+      "id": "MCQ-BAR-00331.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Governance and Culture is the foundation of COSO's ERM framework: who is responsible for risk, and what values guide decisions.\n\n| Component | Principles | Focus |\n|---|---|---|\n| Governance and Culture | 1-5 | Who is responsible for risk, and what values guide decisions |\n| Strategy and Objective-Setting | 6-9 | How much risk the entity is willing to take |\n| Performance | 10-14 | What could go wrong, or right, and what to do about it |\n| Review and Revision | 15-17 | Whether the approach is still working |\n| Information, Communication, and Reporting | 18-20 | Whether the right people get the right risk information |\n\nIts five principles are board risk oversight, operating structures, desired culture, commitment to core values, and attracting, developing, and retaining capable people. Panda's committee and code fall under these. See [Five Components and Twenty Principles](/bar/business-analysis-prospective/risk-management#five-components-and-twenty-principles).",
+      "text": "This question tests the five components of COSO's ERM framework, and in particular what belongs to the first one.\n\nGovernance and Culture is the foundation the rest is built on: who is responsible for risk, and what values guide decisions. On it, the entity sets its strategy and appetite, manages specific risks, checks whether the approach still works, and keeps risk information flowing.\n\n| Component | Principles | Focus |\n|---|---|---|\n| Governance and Culture | 1-5 | Who is responsible for risk, and what values guide decisions |\n| Strategy and Objective-Setting | 6-9 | How much risk the entity is willing to take |\n| Performance | 10-14 | What could go wrong, or right, and what to do about it |\n| Review and Revision | 15-17 | Whether the approach is still working |\n| Information, Communication, and Reporting | 18-20 | Whether the right people get the right risk information |\n\nGovernance and Culture's principles are board risk oversight, operating structures, the desired culture, commitment to core values, and attracting, developing, and retaining capable individuals. Panda did two things. Its board formed a risk committee, which is board risk oversight. Management adopted a code of conduct stating core values and expected behavior, which is commitment to core values and the desired culture. Neither sets an appetite, assesses a risk, reviews results, or reports information, so both belong to Governance and Culture. See [Five Components and Twenty Principles](/bar/business-analysis-prospective/risk-management#five-components-and-twenty-principles).",
       "followups": [
         "Which component covers reporting on risk to the board?",
         "Where does hiring capable people fit in the framework?",
         "Do I need to memorize all 20 principles?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00331.mcq-explain-choices": 2,
-    "MCQ-BAR-00331.mcq-concept": 2,
+    "MCQ-BAR-00331.mcq-explain-choices": 3,
+    "MCQ-BAR-00331.mcq-concept": 3,
     "MCQ-BAR-00331.mcq-remember": 1
   }
 }

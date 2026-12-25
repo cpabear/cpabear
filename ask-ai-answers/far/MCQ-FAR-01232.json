@@ -3,16 +3,16 @@
   "hash": "afb97b1272db",
   "answers": [
     {
-      "id": "MCQ-FAR-01232.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01232.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $64,000. Only the common stock has a known fair value, so use the incremental method. Common gets its fair value of $336,000, and preferred gets the rest of the $500,000, or $164,000.\n\n**$0.** This records preferred at its par and gives common the rest. The class with a known value is measured first.\n\n**$64,000.** This is the answer: $164,000 less $100,000 of preferred par.\n\n**$164,000.** This is preferred's whole share. $100,000 of it is par, not APIC.\n\n**$296,000.** This is the APIC on the common stock, the wrong class.",
+      "text": "The answer is $64,000. When two classes are issued together and only one has a known fair value, the incremental method applies: the class with the known value is credited with its fair value, and the other class receives the remainder of the price.\n\n**$0.** This records the preferred stock at its $100,000 par, treating a class with no market price as worth only par, and gives the common stock the other $400,000. Par is a legal amount, not a value. The common stock is the class with a known fair value, so it is the one measured first.\n\n**$64,000.** This is the answer. The common stock is credited with its fair value, 8,000 × $42 = $336,000. The preferred stock receives $500,000 - $336,000 = $164,000, of which $100,000 (2,000 × $50) is par and $64,000 is APIC.\n\n**$164,000.** This is the total allocated to the preferred stock. Only the excess over the $100,000 par goes to APIC; the par goes to the preferred stock account.\n\n**$296,000.** This is the APIC on the common stock: $336,000 less its $40,000 par (8,000 × $5). It is a real number in the entry, but it belongs to the other class.\n\n```journal\nDr. Cash[a] 500,000\n    Cr. Preferred Stock[e] 100,000\n    Cr. APIC (Preferred)[e] 64,000\n    Cr. Common Stock[e] 40,000\n    Cr. APIC (Common)[e] 296,000\n```\n\nThe 6% dividend rate on the preferred stock plays no part in the allocation.",
       "followups": [
         "What if both classes had known market prices?",
         "How would direct issuance costs affect this entry?",
         "What if the preferred had the market price instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01232.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01232.mcq-explain-choices": 2,
+    "MCQ-FAR-01232.mcq-explain-choices": 3,
     "MCQ-FAR-01232.mcq-concept": 1,
     "MCQ-FAR-01232.mcq-steps": 1
   }

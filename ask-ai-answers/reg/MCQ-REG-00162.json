@@ -3,33 +3,33 @@
   "hash": "0378357e9f42",
   "answers": [
     {
-      "id": "MCQ-REG-00162.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00162.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is June 4. A debtor may rescind a reaffirmation until the discharge or until 60 days after the agreement is filed with the court, whichever is later.\n\n**May 20.** This is the discharge date, only one of the two deadlines. The later one controls.\n\n**May 31.** This counts 60 days from April 1, when Ava signed. The count starts at the April 5 filing.\n\n**June 4.** This is the answer. April 5 plus 60 days is June 4: 25 days left in April, 31 in May, and 4 in June. That is later than May 20.\n\n**July 19.** This counts 60 days from the May 20 discharge. No period runs from the discharge.",
+      "text": "The answer is June 4. A debtor may rescind a reaffirmation agreement at any time before the discharge or within 60 days after the agreement is filed with the court, whichever is later. Sixty days after the April 5 filing is June 4, which is later than the May 20 discharge.\n\n**May 20.** This ends the right to rescind at the discharge. The discharge is only one of the two deadlines, and the later one controls. Here the 60 days after filing run past it.\n\n**May 31.** This counts 60 days from April 1, when Ava signed the agreement: 29 days left in April plus 31 in May. The 60 days run from the date the agreement was filed with the court, April 5.\n\n**June 4.** This is the answer. Counting from the April 5 filing: 25 days remain in April, 31 in May, and 4 in June, for 60 days ending June 4. That is after the May 20 discharge, so June 4 is the later deadline.\n\n**July 19.** This counts 60 days from the May 20 discharge. Nothing runs from the discharge date: the rule compares the discharge itself with 60 days after the filing.\n\nIf Ava does not rescind by June 4, she remains personally liable on the $12,000 car loan despite her discharge. Her lawyer's declaration satisfies the filing requirement; it does not move the rescission deadline.",
       "followups": [
         "What if the discharge had come on June 20?",
         "Why would Ava reaffirm a debt at all?",
         "Can a reaffirmation agreement be made after the discharge?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00162.mcq-concept.v2",
+      "id": "MCQ-REG-00162.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A reaffirmation agreement revives personal liability on a debt the discharge would erase, often to keep a car. It binds only if:\n\n1. It was made before the discharge was granted.\n2. It was filed with the court with the required disclosures. If a lawyer represented the debtor, the lawyer must declare that it is fully informed and voluntary, that it does not impose an undue hardship, and that the lawyer advised the debtor of its consequences. Without a lawyer, the court must approve it for most consumer debts.\n3. The debtor has not rescinded it.\n\nThe debtor may rescind (cancel) until the discharge or 60 days after that filing, **whichever is later**. For Ava, that is June 4. See [Reaffirmation Agreements](/reg/business-law/debtor-creditor-relationships#reaffirmation-agreements).",
+      "text": "This question tests the protections around a reaffirmation agreement, especially the debtor's right to change her mind.\n\nA reaffirmation agreement makes the debtor personally liable again on a debt the discharge would otherwise wipe out, usually to keep collateral such as a car. Because it gives up part of the fresh start, it is enforceable only if all of these are true:\n\n1. It was made before the discharge was granted.\n2. It was filed with the court with the required disclosures. If a lawyer represented the debtor, the lawyer must declare that it is fully informed and voluntary, that it does not impose an undue hardship, and that the lawyer advised the debtor of its consequences. Without a lawyer, the court must approve it for most consumer debts.\n3. The debtor has not rescinded it.\n\nThe debtor may rescind, by notifying the creditor, at any time before the discharge or within 60 days after the agreement is filed with the court, whichever is later.\n\n| Deadline | Date |\n|---|---|\n| Discharge | May 20 |\n| 60 days after the April 5 filing | June 4 |\n| Later of the two | June 4 |\n\nAva's agreement was made April 1, before her discharge, and filed April 5 with her lawyer's declaration, so it meets the first two conditions. Her right to rescind lasts until the later deadline, June 4. After that, she is bound on the car loan as if there had been no bankruptcy. See [Reaffirmation Agreements](/reg/business-law/debtor-creditor-relationships#reaffirmation-agreements).",
       "followups": [
         "How does Ava rescind the agreement?",
         "Why does the Code guard reaffirmation so closely?",
         "Could Ava sign the agreement after May 20?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00162.mcq-explain-choices": 2,
-    "MCQ-REG-00162.mcq-concept": 2,
+    "MCQ-REG-00162.mcq-explain-choices": 3,
+    "MCQ-REG-00162.mcq-concept": 3,
     "MCQ-REG-00162.mcq-remember": 1
   }
 }

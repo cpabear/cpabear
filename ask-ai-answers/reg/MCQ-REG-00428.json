@@ -3,33 +3,33 @@
   "hash": "8a1eeca061aa",
   "answers": [
     {
-      "id": "MCQ-REG-00428.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00428.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the dependent mother in a nursing home. A dependent parent need not live with the taxpayer: paying more than half the cost of the parent's main home is enough.\n\n**A friend who lived with Pat all year and is her dependent.** A friend can be a dependent but is not related, so cannot qualify Pat.\n\n**Her brother, 30, who lived with her all year and earned $40,000.** The brother is too old to be a qualifying child, and $40,000 exceeds the $5,300 qualifying relative limit, so the brother is not a dependent.\n\n**Her daughter, 22, who lived with her and files a joint return.** A married child must be Pat's dependent, and a joint filer cannot be, unless filing only for a refund.\n\n**Her dependent mother, who lives in a nursing home Pat pays for.** This is the answer.",
+      "text": "The answer is her dependent mother, who lives in a nursing home Pat pays for. A dependent parent is the one qualifying person who need not live with the taxpayer: it is enough that Pat pays more than half the cost of keeping up her mother's main home, and a nursing home counts.\n\n**A friend who lived with Pat all year and is her dependent.** A friend can be a dependent under the qualifying relative test, as a member of the household who lives with the taxpayer all year. But a qualifying person for head of household must be related to the taxpayer, so a friend never qualifies, however long she lives there.\n\n**Her brother, 30, who lived with her all year and earned $40,000.** A brother is related, but he must also be Pat's dependent. At 30 he is too old to be a qualifying child, and his $40,000 of gross income is far above the qualifying relative limit of $5,300 for 2026, so he is not a dependent and not a qualifying person.\n\n**Her daughter, 22, who lived with her and files a joint return.** A married child is a qualifying person only if the taxpayer can claim her as a dependent. A person who files a joint return, other than one filed only to claim a refund, cannot be a dependent, so the daughter does not qualify Pat.\n\n**Her dependent mother, who lives in a nursing home Pat pays for.** This is the answer. The mother is related and is Pat's dependent, and for a dependent parent the residency requirement is replaced by a cost requirement: Pat must pay more than half the cost of the parent's main home. Paying for the nursing home meets it, so Pat files as head of household.",
       "followups": [
         "What if Pat's mother lived with her instead?",
         "Can Pat still claim the friend as a dependent?",
         "What if the daughter's joint return only claimed a refund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00428.mcq-concept.v2",
+      "id": "MCQ-REG-00428.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Head of household needs an unmarried (or considered unmarried) taxpayer on December 31, who pays over half the cost of a home and has a qualifying person, who must be related:\n\n| Qualifying person | Must live with the taxpayer? |\n|---|---|\n| Unmarried qualifying child | Yes, more than half the year |\n| Married qualifying child the taxpayer can claim as a dependent | Yes, more than half the year |\n| Dependent parent | No, if the taxpayer pays more than half the cost of the parent's home |\n| Other relative who is the taxpayer's dependent | Yes, more than half the year |\n\nThe friend is not related, and the brother and daughter are not dependents. The mother qualifies, and may live in a nursing home.\n\nSee [3. Head of Household (HOH)](/reg/taxation-of-individuals/filing-status#3-head-of-household-hoh).",
+      "text": "This question tests who is a qualifying person for head of household.\n\nHead of household has three requirements: the taxpayer is unmarried (or considered unmarried) on December 31, pays more than half the cost of keeping up a home for the year, and has a qualifying person who lived in that home for more than half the year. Pat meets the first two, so everything turns on the third.\n\nA qualifying person must be related to the taxpayer, and most must live in the taxpayer's home:\n\n| Qualifying person | Must live with the taxpayer? |\n|---|---|\n| Unmarried qualifying child | Yes, more than half the year |\n| Married qualifying child the taxpayer can claim as a dependent | Yes, more than half the year |\n| Dependent parent | No, if the taxpayer pays more than half the cost of the parent's home |\n| Other relative who is the taxpayer's dependent | Yes, more than half the year |\n\nApplied to Pat's choices:\n\n- The friend is a dependent but not related, so she fails.\n- The brother is related, but at 30 with $40,000 of income he is neither a qualifying child nor a qualifying relative, so he is not a dependent.\n- The married daughter files a joint return, so she cannot be a dependent.\n- The mother is a related dependent, and as a parent she may live elsewhere, including in a nursing home, as long as Pat pays more than half of its cost.\n\nSo the mother is the qualifying person who lets Pat file as head of household. See [3. Head of Household (HOH)](/reg/taxation-of-individuals/filing-status#3-head-of-household-hoh).",
       "followups": [
         "What costs count toward keeping up a home?",
         "Could a dependent aunt living elsewhere qualify Pat?",
         "What if Pat's mother had $8,000 of taxable interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00428.mcq-explain-choices": 2,
-    "MCQ-REG-00428.mcq-concept": 2,
+    "MCQ-REG-00428.mcq-explain-choices": 3,
+    "MCQ-REG-00428.mcq-concept": 3,
     "MCQ-REG-00428.mcq-remember": 1
   }
 }

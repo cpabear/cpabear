@@ -3,33 +3,33 @@
   "hash": "db6c6bc28f5e",
   "answers": [
     {
-      "id": "MCQ-AUD-00256.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00256.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that management can override controls and direct others to help conceal it. That makes its fraud easier to hide and harder to detect.\n\n**Management fraud usually involves amounts too small to be material.** Management fraud tends to involve large amounts that misstate the statements directly.\n\n**Management can override controls and direct others to help conceal it.** This is the answer. An employee usually has to work around controls; management can set them aside.\n\n**The auditor's responsibility extends only to fraud committed by employees.** It covers material misstatement from fraud or error, whoever causes it.\n\n**Management fraud rarely involves forged documents or collusion with others.** Management is well placed to use both to conceal fraud.",
+      "text": "The answer is that management can override controls and direct others to help conceal it. Fraud is harder to detect than error because it is concealed, and management is better placed than anyone to conceal it.\n\n**Management fraud usually involves amounts too small to be material.** This gets the size backward. Fraud by management tends to involve large amounts and to misstate the statements directly, usually by overstating revenue or assets or understating liabilities and expenses. Size is not what makes it hard to detect.\n\n**Management can override controls and direct others to help conceal it.** This is the answer. Management can override controls that otherwise appear effective, and it can direct employees to record or hide transactions. An employee usually has to work around the controls; management can set them aside. That makes its fraud easier to conceal and harder for the auditor to find.\n\n**The auditor's responsibility extends only to fraud committed by employees.** The auditor's responsibility is reasonable assurance that the statements are free of material misstatement, whether caused by fraud or error, whoever commits it. Management fraud is squarely within it.\n\n**Management fraud rarely involves forged documents or collusion with others.** Forgery and collusion are ways of concealing fraud, and management is well placed to use them. If they were rare in management fraud, it would be easier to detect, not harder.\n\nThis is why AU-C 240 requires a skeptical approach and treats management override as a fraud risk in every audit.",
       "followups": [
         "Why is fraud harder to detect than error?",
         "Which procedures respond to management override in every audit?",
         "Does reasonable assurance mean the auditor finds all fraud?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00256.mcq-concept.v2",
+      "id": "MCQ-AUD-00256.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Fraud is intentional deception that results in a misstatement. Unlike error, it is concealed, sometimes through forgery or collusion. So the risk of missing a material fraud is higher than for a material error.\n\nManagement fraud is harder still. Management can override controls that seem effective and direct others to record or hide transactions. That is why AU-C 240 treats management override as a fraud risk in every audit.\n\nThe auditor's duty does not change: reasonable assurance that the statements are free of material misstatement from fraud or error.\n\nSee [What Fraud Is](/aud/audit-planning-and-risk-assessment/fraud-risk#what-fraud-is).",
+      "text": "This question tests why fraud, and management fraud in particular, is hard to detect.\n\nFraud is an intentional act involving deception that results in a misstatement. Intent is what separates it from error, and it changes the auditor's problem. An error is not hidden. A fraud is concealed, sometimes through forged documents or collusion among several people. So even a well-planned audit carries a higher risk of missing a material fraud than a material error.\n\nWithin fraud, who commits it matters:\n\n| | Employee fraud | Management fraud |\n|---|---|---|\n| Typical form | Misappropriation of assets, often immaterial | Fraudulent financial reporting that misstates the statements directly |\n| Controls | Usually has to work around them | Can override controls that otherwise appear effective |\n| Other people | Needs their cooperation to collude | Can direct them to record or hide transactions |\n\nManagement's position is the difference. Because it can override controls and direct others, its fraud is easier to conceal and harder to detect. The auditor's responsibility is the same either way: reasonable assurance that the statements are free of material misstatement, whether caused by fraud or error. And because the risk of override exists in every entity, AU-C 240 requires a skeptical approach and treats management override as a fraud risk in every audit. See [What Fraud Is](/aud/audit-planning-and-risk-assessment/fraud-risk#what-fraud-is).",
       "followups": [
         "Does the auditor decide whether fraud legally occurred?",
         "How does professional skepticism help against concealment?",
         "What are the two types of fraud an auditor considers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00256.mcq-explain-choices": 2,
-    "MCQ-AUD-00256.mcq-concept": 2,
+    "MCQ-AUD-00256.mcq-explain-choices": 3,
+    "MCQ-AUD-00256.mcq-concept": 3,
     "MCQ-AUD-00256.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "38da84abd036",
   "answers": [
     {
-      "id": "MCQ-AUD-00058.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00058.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the firm is not independent, because of how the partner is paid. Independence is impaired if any audit partner earns pay for selling the audit client services other than audit, review, or attest services.\n\n**The firm is not independent, because of how the partner is paid.** This is the answer. A bonus based on Bear's tax fees gives the lead partner a reason to keep Bear's management happy.\n\n**The firm is independent, because tax compliance is a permitted service.** It is permitted, but a separate rule governs audit partner pay.\n\n**The firm is independent, because the audit committee preapproved the services.** Preapproval makes the tax service acceptable. It does nothing about the pay.\n\n**The firm is independent if the bonus is disclosed to the audit committee.** The rule prohibits the pay. Disclosure does not cure it.",
+      "text": "The answer is that the firm is not independent, because of how the partner is paid. The firm is not independent if any audit partner earns or receives compensation based on selling services other than audit, review, or attest services to the audit client, and the lead partner's bonus is based partly on the tax fees she brings in from Bear.\n\n**The firm is not independent, because of how the partner is paid.** This is the answer. The rule looks at the partner's incentives, not at the service. A bonus tied to selling tax work to Bear gives the person leading Bear's audit a financial reason to keep Bear's management happy, the kind of relationship the SEC's rules are built to prevent.\n\n**The firm is independent, because tax compliance is a permitted service.** The service is permitted: tax compliance is not on the prohibited list. But a separate rule governs how audit partners are paid, and a permitted service sold for a commission-like bonus still impairs independence.\n\n**The firm is independent, because the audit committee preapproved the services.** Preapproval, after the written description and discussion that Rule 3524 requires, makes the tax service itself acceptable. It does nothing about the partner's compensation.\n\n**The firm is independent if the bonus is disclosed to the audit committee.** The SEC's rule is a prohibition, not a disclosure requirement. Telling the committee about the bonus does not restore independence.\n\nThe question is built so that everything about the service is done right. That isolates the one thing that is wrong, which is the pay arrangement.",
       "followups": [
         "Why does the rule focus on audit partners' pay?",
         "What does Rule 3524 require before preapproving tax services?",
         "Which nonaudit services may an issuer's auditor never provide?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00058.mcq-concept.v2",
+      "id": "MCQ-AUD-00058.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An audit partner paid for selling nonaudit services to an audit client has a personal stake in pleasing its management. That can weaken the partner's willingness to take hard positions.\n\nSo the firm is not independent if any audit partner earns or receives compensation for selling the client services other than audit, review, or attest services.\n\nThis is separate from the rules on the service itself, and both must be met. Bear's tax work is permitted and properly preapproved, but the lead partner's bonus breaks the pay rule. Preapproval and disclosure do not cure it.\n\nSee [Services an Issuer's Auditor May Not Provide](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#services-an-issuers-auditor-may-not-provide).",
+      "text": "This question tests an SEC rule that is easy to overlook because it is about pay, not services.\n\nThe idea: even when a nonaudit service is permitted, an audit partner who is paid for selling it to the audit client has a personal financial stake in pleasing the client's management. That stake can make the partner reluctant to take hard positions in the audit. So the SEC keeps the incentive out of the relationship entirely.\n\nThe rule: the firm is not independent if any audit partner earns or receives compensation based on selling services other than audit, review, or attest services to the audit client.\n\nIt works alongside the rules for the service itself, and both must be satisfied:\n\n| Question | Bear's facts | Result |\n|---|---|---|\n| Is the service prohibited? | Tax compliance is not on the SOX list | Permitted |\n| Was it preapproved properly? | Yes, after the Rule 3524 description and discussion | Satisfied |\n| Is any audit partner paid for selling it? | The lead partner's bonus depends partly on Bear's tax fees | Independence impaired |\n\nThe first two rows clear the service. The third row is a separate test, and it fails. Neither preapproval nor disclosure cures it, because the rule prohibits the pay arrangement rather than requiring that it be approved or reported. So the firm is not independent because of how the partner is paid. See [Services an Issuer's Auditor May Not Provide](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#services-an-issuers-auditor-may-not-provide).",
       "followups": [
         "What would make the tax service itself prohibited?",
         "How does preapproval work for permitted tax services?",
         "Why is tax compliance allowed for issuer audit clients?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00058.mcq-explain-choices": 2,
-    "MCQ-AUD-00058.mcq-concept": 2,
+    "MCQ-AUD-00058.mcq-explain-choices": 3,
+    "MCQ-AUD-00058.mcq-concept": 3,
     "MCQ-AUD-00058.mcq-remember": 1
   }
 }

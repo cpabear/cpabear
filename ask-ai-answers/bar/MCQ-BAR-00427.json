@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00427.mcq-concept.v2",
+      "id": "MCQ-BAR-00427.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Income elasticity** shows how much demand changes when incomes change:\n\n% change in quantity demanded ÷ % change in income\n\n| Income elasticity | Type of good | Demand in a recession |\n|---|---|---|\n| Greater than 1 | Luxury | Falls by a larger percentage than incomes |\n| Between 0 and 1 | Necessity | Falls by a smaller percentage than incomes |\n| Less than 0 | Inferior | Rises |\n\nBear's value of 0.60 marks a necessity, so notebook sales should hold up relatively well in a recession. See [Necessities and Luxuries](/bar/business-analysis-prospective/economic-and-market-influences#necessities-and-luxuries).",
+      "text": "This question tests income elasticity of demand and what its size says about a product.\n\nThe idea: when buyers earn more, they buy more of most things, but not equally more. Groceries and utilities grow a little; resort travel and fine dining grow a lot. Some goods even lose sales as incomes rise. Income elasticity measures which kind of product a company sells, and so how hard a downturn will hit it.\n\nThe rule: income elasticity = % change in quantity demanded ÷ % change in income. The chapter classifies goods by its value:\n\n| Income elasticity | Type of good | Demand in a recession |\n|---|---|---|\n| Greater than 1 | Luxury | Falls by a larger percentage than incomes |\n| Between 0 and 1 | Necessity | Falls by a smaller percentage than incomes |\n| Less than 0 | Inferior | Rises |\n\nFor Bear's notebooks, income rose 5% and quantity rose 3%, so income elasticity is 3% ÷ 5% = 0.60. It is positive, so the notebooks are a normal good, and it is between 0 and 1, so they are a necessity. That is why the answer is 0.60; a necessity.\n\nThe planning use: on the same elasticity, if incomes fell 5% in a recession, Bear could expect notebook sales to fall only about 3%. Cub Entertainment's theme parks in the chapter, with an elasticity of 2.5, would be hit far harder. See [Necessities and Luxuries](/bar/business-analysis-prospective/economic-and-market-influences#necessities-and-luxuries).",
       "followups": [
         "Is every normal good a necessity?",
         "How should a luxury seller plan for a recession?",
         "What is an example of an inferior good?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00427.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00427.mcq-explain-choices": 1,
-    "MCQ-BAR-00427.mcq-concept": 2,
+    "MCQ-BAR-00427.mcq-concept": 3,
     "MCQ-BAR-00427.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00048.mcq-concept.v2",
+      "id": "MCQ-BAR-00048.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "EBITDAR is EBITDA plus operating lease cost. It lets a company that rents be compared with one that owns its locations, whose EBITDA carries no rent.\n\n| Lease type | Cost appears as | Effect on EBITDA |\n|---|---|---|\n| Finance lease | Interest and amortization | None, both are added back |\n| Operating lease | Lease cost in operating expenses | Lowers EBITDA |\n\nSo for Sun Bear, the finance lease costs are already excluded. Only the $300,000 of operating lease cost still has to be added back.\n\nSee [Normalizing for Lease Accounting](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#normalizing-for-lease-accounting).",
+      "text": "This question tests why analysts add rent back to EBITDA in industries that lease heavily, and what is already excluded before they do.\n\nUnder ASC 842, a lessee reports the two kinds of lease differently:\n\n| Lease type | Where its cost appears | Effect on EBITDA |\n|---|---|---|\n| Finance lease | Interest on the lease liability and amortization of the right-of-use asset | Both added back, so no effect |\n| Operating lease | A single lease cost, generally straight-line, within operating expenses | Reduces EBITDA |\n\nSo two restaurant chains with identical locations and identical cash costs can report very different EBITDA if one rents under operating leases and the other owns its buildings or uses finance leases. EBITDAR fixes that by adding the operating lease cost back:\n\n$$\n\\text{EBITDAR} = \\text{EBITDA} + \\text{Operating Lease Cost}\n$$\n\nFor Sun Bear, EBITDA is $200,000 + $60,000 + $80,000 + $160,000 = $500,000. That figure already excludes the finance leases, because their $20,000 of interest and $40,000 of amortization sit inside the interest and depreciation and amortization lines. Only the $300,000 of operating lease cost is still inside, so EBITDAR is $800,000 and the margin is $800,000 ÷ $4,000,000 = 20.0%. That margin can be compared with a chain that owns its locations, whose EBITDA carries no rent. See [Normalizing for Lease Accounting](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#normalizing-for-lease-accounting).",
       "followups": [
         "Which industries rely most on EBITDAR?",
         "Could Sun Bear call EBITDAR \"EBITDA\" in a filing?",
         "What would Sun Bear's EBITDA margin be?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00048.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00048.mcq-explain-choices": 1,
-    "MCQ-BAR-00048.mcq-concept": 2,
+    "MCQ-BAR-00048.mcq-concept": 3,
     "MCQ-BAR-00048.mcq-steps": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00602.mcq-concept.v2",
+      "id": "MCQ-REG-00602.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A qualified charitable distribution (QCD) is money an IRA custodian pays straight to a public charity for an owner aged 70½ or older. It is excluded from income, up to an annual limit, and counts toward the required minimum distribution. In exchange, it cannot also be deducted.\n\nVera's $7,000 meets the tests. The custodian still shows all $18,000 as taxable in box 2a, so the exclusion is made on the return, with \"QCD\" noted beside the line.\n\nExcluding usually beats deducting because it lowers AGI, which drives the floors and Social Security taxation. See [Qualified Charitable Distributions](/reg/taxation-of-individuals/how-to-review-form-1040#qualified-charitable-distributions).",
+      "text": "This question tests the qualified charitable distribution. An IRA owner who is 70½ or older can have the custodian pay part of a distribution straight to a charity. That part is excluded from gross income, up to an annual limit, and it counts toward the owner's required minimum distribution. The price of the exclusion is that the gift is not also deductible.\n\nVera's transfer meets every condition: she is 74, the money comes from a traditional IRA, the custodian paid it directly, and Polar University is a public charity. So:\n\n| Line | Draft | Corrected |\n|---|---:|---:|\n| Gross IRA distribution | $18,000 | $18,000 |\n| Taxable IRA distribution | 18,000 | 11,000 |\n| Charitable deduction for the $7,000 | 7,000 | 0 |\n\nHer Form 1099-R shows all $18,000 as taxable in box 2a, because the custodian reports the whole distribution. The return reports the gross distribution, leaves the QCD out of the taxable amount, and notes \"QCD\" beside it, as the Form 1040 instructions direct.\n\nFor an owner who itemizes, the exclusion is usually worth more than the deduction because it keeps AGI lower, and AGI drives the medical and charitable floors and the taxation of Social Security benefits. Vera's AGI falls by $7,000. See [Qualified Charitable Distributions](/reg/taxation-of-individuals/how-to-review-form-1040#qualified-charitable-distributions).",
       "followups": [
         "Which charities cannot receive a QCD?",
         "Can a QCD come from a 401(k) plan?",
         "What is the annual limit on QCDs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00602.mcq-steps.v2",
+      "id": "MCQ-REG-00602.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Test the transfer.** Vera is 74, and her IRA custodian paid a public charity directly, so it is a QCD.\n2. **Find the taxable distribution.** $18,000 - $7,000 = $11,000. She has no basis.\n3. **Remove the deduction.** An excluded amount cannot also be deducted, so it is $0.\n4. **Fix the return.** Report $18,000 gross and $11,000 taxable, note \"QCD,\" and remove the $7,000 from Schedule A.\n\nThe answer is **$11,000; $0**.",
+      "text": "1. **Test the transfer.** Vera is 74, so 70½ or older. The money comes from a traditional IRA. The custodian sent it directly to the charity, and Polar University is a public charity. It is a QCD.\n2. **Find the taxable distribution.** $18,000 gross, less the $7,000 QCD: $18,000 - $7,000 = $11,000. Her IRA holds no basis, so the rest is fully taxable.\n3. **Remove the deduction.** An amount excluded as a QCD cannot also be deducted, so the charitable deduction for the $7,000 is $0.\n4. **Fix the lines.** Report $18,000 as the gross distribution and $11,000 as the taxable amount, noting \"QCD,\" and take the $7,000 off Schedule A.\n5. **Answer in the order asked.** $11,000; $0.\n\nBox 2a does not settle the taxable amount here. The custodian showed all $18,000 as taxable, but the exclusion is applied on the return.\n\nOn the exam, when money moves from an IRA to a charity, check the conditions (age, an IRA, a direct transfer, a public charity) before deciding anything about Schedule A.",
       "followups": [
         "How much does the correction lower Vera's AGI?",
         "What if Vera were 69 instead of 74?",
         "Why does the custodian report all $18,000 as taxable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00602.mcq-explain-choices": 1,
-    "MCQ-REG-00602.mcq-concept": 2,
-    "MCQ-REG-00602.mcq-steps": 2
+    "MCQ-REG-00602.mcq-concept": 3,
+    "MCQ-REG-00602.mcq-steps": 3
   }
 }

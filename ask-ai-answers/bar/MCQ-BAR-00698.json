@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00698.mcq-concept.v2",
+      "id": "MCQ-BAR-00698.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under the temporal method, an expense follows the rate of its source.\n\n- An expense that uses up a nonmonetary asset, such as prepaid insurance or equipment, takes that asset's historical rate.\n- Expenses paid in cash as they occur take the rates when paid, approximated by the average.\n\nThe year-end rate is for monetary items on the balance sheet. Translation, by contrast, would put every expense at the average. See [Remeasurement: The Temporal Method](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#remeasurement-the-temporal-method).",
+      "text": "This question tests how the temporal method remeasures expenses, which do not all take the average rate.\n\nThe idea: remeasurement aims for what Panda would have reported in dollar books. In dollar books, an expense that uses up an asset is that asset's dollar cost moving to the income statement. Prepaid insurance bought on October 1, Year 1, cost a fixed number of dollars then, and using it up in Year 2 expenses those same dollars. Equipment and depreciation work the same way. Only expenses paid in cash as they occur take the year's rates, approximated by the average.\n\n| Expense | Source | Rate | Dollars |\n|---|---|---|--:|\n| Insurance | Prepaid asset, paid October 1, Year 1 | $0.060 historical | $36,000 |\n| Depreciation | Equipment | $0.065 historical | 65,000 |\n| Other operating expenses | Cash paid evenly in Year 2 | $0.052 average | 104,000 |\n| Total | | | $205,000 |\n\nThis is the income statement side of the monetary and nonmonetary split: a nonmonetary asset keeps its historical rate on the balance sheet, and so does the expense it becomes. Translation would put every expense at the average rate, $187,200, which is why identifying the method matters. See [Remeasurement: The Temporal Method](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#remeasurement-the-temporal-method).",
       "followups": [
         "Does amortization of a patent follow a historical rate?",
         "How is revenue collected in advance remeasured once earned?",
         "Where is the remeasurement gain or loss reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00698.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00698.mcq-explain-choices": 1,
-    "MCQ-BAR-00698.mcq-concept": 2,
+    "MCQ-BAR-00698.mcq-concept": 3,
     "MCQ-BAR-00698.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "a4c6cf7159c0",
   "answers": [
     {
-      "id": "MCQ-AUD-00060.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00060.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is yes, because $140,000 is not over 5% of the $3,000,000 total fees. The de minimis test uses all fees the client paid the auditor for the year.\n\n**No, because $140,000 exceeds 5% of the $800,000 of nonaudit fees.** Wrong base. Nonaudit fees alone are not the measure.\n\n**Yes, because $140,000 is not over 5% of the $3,000,000 total fees.** This is the answer. 5% × $3,000,000 = $150,000. The projects were also not recognized as nonaudit services at the start, were promptly reported, and were approved before the audit ended.\n\n**No, because $140,000 exceeds 5% of the $2,200,000 audit fee.** Wrong base. The audit fee alone is not the measure.\n\n**No, because every nonaudit service must be preapproved before it begins.** That is the general rule, but the de minimis exception covers this case.",
+      "text": "The answer is yes, because $140,000 is not over 5% of the $3,000,000 total fees. The de minimis exception measures the unapproved services against the total fees the client paid the auditor for the year, and Grizzly's facts meet every condition.\n\n**No, because $140,000 exceeds 5% of the $800,000 of nonaudit fees.** This uses the wrong base. Nonaudit fees are $660,000 + $140,000 = $800,000, and 5% × $800,000 = $40,000, but the test uses total fees, not nonaudit fees alone.\n\n**Yes, because $140,000 is not over 5% of the $3,000,000 total fees.** This is the answer. Total fees are $2,200,000 + $660,000 + $140,000 = $3,000,000, and 5% × $3,000,000 = $150,000. The $140,000 is within that limit. The other conditions are met too: the projects were not recognized as nonaudit services when the engagement began, the firm promptly brought them to the committee, and the committee approved them before the audit was completed.\n\n**No, because $140,000 exceeds 5% of the $2,200,000 audit fee.** This also uses the wrong base. 5% × $2,200,000 = $110,000, which the projects exceed, but the audit fee alone is not the measure; total fees are.\n\n**No, because every nonaudit service must be preapproved before it begins.** Preapproval is the general rule, but the de minimis exception exists for exactly this situation: services not recognized as nonaudit services at the start, within the 5% limit, promptly approved before the audit is completed.",
       "followups": [
         "What if the committee approved after the audit was completed?",
         "Would the exception cover services known to be nonaudit upfront?",
         "Does the 5% test include the tax compliance fees?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00060.mcq-concept.v2",
+      "id": "MCQ-AUD-00060.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An issuer's audit committee must preapprove every audit service and permitted nonaudit service. A narrow de minimis exception covers small oversights. All of these must be true:\n\n1. The services were **not recognized as nonaudit services** when the engagement began.\n2. Their total is **no more than 5% of the fees the client paid the auditor for the year**.\n3. They are **promptly brought to the committee** and **approved before the audit is completed**.\n\nHere the limit is 5% × $3,000,000 = $150,000, so the $140,000 qualifies.\n\nSee [The Audit Committee's Role](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#the-audit-committees-role).",
+      "text": "This question tests the de minimis exception to the audit committee's preapproval requirement.\n\nThe general rule is strict: the audit committee of an issuer must preapprove every audit service and every permitted nonaudit service. The exception is narrow and exists for honest oversights, small nonaudit services that nobody recognized as nonaudit services when the engagement began. They qualify only if all of these are true:\n\n1. They were **not recognized as nonaudit services** when the engagement began.\n2. Their total is **no more than 5% of the fees the client paid the auditor for the year**.\n3. They are **promptly brought to the committee** and **approved before the audit is completed**.\n\nThe base for the 5% test is everything Grizzly paid the firm for the year:\n\n| Fees | Amount |\n|---|---|\n| Audit | $2,200,000 |\n| Preapproved tax compliance | $660,000 |\n| Advisory projects not preapproved | $140,000 |\n| Total | $3,000,000 |\n\nThe limit is 5% × $3,000,000 = $150,000. The advisory projects total $140,000, which is within it. They were not recognized as nonaudit services when the engagement began, and the firm brought them to the committee promptly, which approved them before the audit was completed. All three conditions are met, so the projects qualify.\n\nUsing only the nonaudit fees ($40,000 limit) or only the audit fee ($110,000 limit) would reach the opposite conclusion, which is why those two bases appear among the choices. See [The Audit Committee's Role](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#the-audit-committees-role).",
       "followups": [
         "Can preapproval be delegated to a committee member?",
         "How do preapproval policies work for recurring services?",
         "Does the de minimis exception apply to nonissuer audits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00060.mcq-explain-choices": 2,
-    "MCQ-AUD-00060.mcq-concept": 2,
+    "MCQ-AUD-00060.mcq-explain-choices": 3,
+    "MCQ-AUD-00060.mcq-concept": 3,
     "MCQ-AUD-00060.mcq-remember": 1
   }
 }

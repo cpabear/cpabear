@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00094.mcq-concept.v2",
+      "id": "MCQ-TCP-00094.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "To avoid the penalty, a client must pay through withholding and estimates the lesser of 90% of this year's tax or 100% of last year's (110% if last year's AGI exceeded $150,000), in four equal installments.\n\nWithholding counts as paid evenly through the year, but an estimate counts only when paid. So late withholding can fix earlier shortfalls. A January estimate could not.\n\nAvery still owes the rest with the return, but no penalty.\n\nSee [Paying Enough During the Year](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#paying-enough-during-the-year).",
+      "text": "This question tests the estimated tax safe harbors and why year-end withholding is the best fix for a shortfall.\n\nThe idea: to avoid the underpayment penalty, a client must pay enough during the year through withholding and estimates, in four equal installments. The client does not have to pay the whole tax, only a required annual payment.\n\nThe rules:\n\n- The required annual payment is the lesser of 90% of this year's tax or 100% of last year's tax (110% if last year's AGI exceeded $150,000).\n- The penalty is figured installment by installment.\n- Withholding is treated as paid evenly through the year, whenever it actually comes out of pay. An estimated payment counts only from the day it is made.\n\n| Test | Avery's amount |\n|---|---:|\n| 90% of 2026 tax: 90% × $70,000 | $63,000 |\n| 100% of 2025 tax (2025 AGI $140,000) | 48,000 |\n| Required annual payment (the lesser) | 48,000 |\n| Withholding already projected | (36,000) |\n| Shortfall | $12,000 |\n\nExtra withholding of $12,000 in December brings total withholding to $48,000, which counts as $12,000 in each quarter, so every installment is met. A $12,000 estimate on January 15 would satisfy the fourth installment but leave the first three short until then, and the penalty would run on them. Avery still owes $22,000 with the return; the safe harbor avoids the penalty, not the tax. See [Paying Enough During the Year](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#paying-enough-during-the-year).",
       "followups": [
         "What is the annualized income installment method?",
         "Which taxes count toward the 90% test?",
         "What if Avery's projection proves too high?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00094.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00094.mcq-explain-choices": 1,
-    "MCQ-TCP-00094.mcq-concept": 2,
+    "MCQ-TCP-00094.mcq-concept": 3,
     "MCQ-TCP-00094.mcq-steps": 1
   }
 }

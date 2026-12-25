@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00682.mcq-concept.v2",
+      "id": "MCQ-REG-00682.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Self-employment (SE) tax is the owner's version of both halves of Social Security and Medicare. Multiply Schedule C net profit by 92.35%, then apply 12.4% Social Security up to the wage base and 2.9% Medicare. Half of the tax is an adjustment to income.\n\nOnly Schedule C expenses reduce SE tax. Adjustments to income, such as health insurance, come later and do not.\n\nMarcus: $80,000 × 92.35% = $73,880. At 15.3% the tax is $11,304, and half is $5,652.\n\nSee [Self-Employment Tax](/reg/taxation-of-entities/sole-proprietorship#self-employment-tax).",
+      "text": "This question tests how self-employment tax is figured and what reduces it.\n\nA sole proprietor pays self-employment (SE) tax as the owner's version of both halves of Social Security and Medicare, the employer's and the employee's. The computation:\n\n1. Start with Schedule C net profit.\n2. Multiply by 92.35% to get net earnings from self-employment.\n3. Apply 12.4% Social Security, up to the wage base, and 2.9% Medicare, with no cap.\n4. Deduct half of the SE tax as an adjustment to income on Schedule 1.\n\nThe order matters. Net earnings from self-employment start from Schedule C net profit, so only expenses on Schedule C reduce SE tax. Adjustments to income, such as the self-employed health insurance deduction and the half-SE-tax deduction itself, come later on the return and do not reduce it.\n\n| Step | Amount |\n|---|---:|\n| Schedule C net profit | $80,000 |\n| × 92.35% = net earnings from self-employment | 73,880 |\n| × 15.3% = SE tax (under the $184,500 wage base) | 11,304 |\n| ÷ 2 = deduction for half of SE tax | $5,652 |\n\nThe $6,000 of health insurance lowers Marcus's AGI but plays no part in this computation. See [Self-Employment Tax](/reg/taxation-of-entities/sole-proprietorship#self-employment-tax).",
       "followups": [
         "Why does the computation use 92.35% of net profit?",
         "How does an S corporation owner avoid some of this tax?",
         "Would a home office deduction lower Marcus's SE tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00682.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00682.mcq-explain-choices": 1,
-    "MCQ-REG-00682.mcq-concept": 2,
+    "MCQ-REG-00682.mcq-concept": 3,
     "MCQ-REG-00682.mcq-steps": 1
   }
 }

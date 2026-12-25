@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00462.mcq-steps.v3",
+      "id": "MCQ-TCP-00462.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Split the year at Sam's death.** Before March 1 the trust was revocable, so the $6,000 of interest goes on Sam's final Form 1040.\n2. **Find the trust's income.** From Sam's death to year-end, the bonds paid $30,000.\n3. **Set the exemption.** With no §645 election, this is a trust, not part of the estate. It may accumulate income, so it is complex: $100.\n4. **Deduct distributions.** There were none.\n5. **Compute taxable income.** $30,000 - $100 = **$29,900**.",
+      "text": "1. **Split the year at Sam's death.** Before March 1, 2026, Sam could revoke the trust, so it was a grantor trust. The $6,000 of interest paid then goes on his final Form 1040.\n2. **Identify the trust's income.** From Sam's death through December 31, 2026, the bonds paid $30,000.\n3. **Check for a §645 election.** None was made, so the trust is taxed as a trust, not as part of the estate. No $600 exemption.\n4. **Classify the trust.** The trustee may accumulate income for the grandchildren, so it is complex: $100 exemption.\n5. **Apply the distribution deduction.** The trustee distributed nothing, so the deduction is $0.\n6. **Compute taxable income.** $30,000 - $0 - $100 = $29,900.\n\nThe answer is $29,900.\n\nThree facts set a trust's exemption, so check them in order: a §645 election gives $600, an instrument that requires all income to be paid out gives $300, and anything else gives $100.",
       "followups": [
         "What if the terms required all income to be paid out?",
         "How could the 65-day election help this trust?",
         "When must the §645 election be made?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00462.mcq-explain-choices": 2,
     "MCQ-TCP-00462.mcq-concept": 2,
-    "MCQ-TCP-00462.mcq-steps": 3
+    "MCQ-TCP-00462.mcq-steps": 4
   }
 }

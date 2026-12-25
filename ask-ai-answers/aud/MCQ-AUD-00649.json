@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00649.mcq-steps.v2",
+      "id": "MCQ-AUD-00649.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with the estimate.** The audited value is $3,600,000.\n2. **Apply precision on each side.** $3,600,000 - $150,000 = $3,450,000, and $3,600,000 + $150,000 = $3,750,000.\n3. **Apply the rule.** A recorded amount inside that range is accepted as not materially misstated.\n4. **Take the top of the range.** The answer is **$3,750,000**.\n\nDo not add the $250,000 tolerable misstatement to the estimate or the range.",
+      "text": "1. **Identify the point estimate.** Mean-per-unit puts the audited value at $3,600,000.\n2. **Apply precision on each side.** Lower limit: $3,600,000 - $150,000 = $3,450,000. Upper limit: $3,600,000 + $150,000 = $3,750,000.\n3. **Apply the decision rule.** A recorded amount from $3,450,000 to $3,750,000 is accepted as not materially misstated. One outside that range may be materially misstated, and the auditor would investigate further or propose an adjustment.\n4. **Find the highest acceptable amount.** The top of the interval, $3,750,000.\n5. **Set aside tolerable misstatement.** The $250,000 is not part of this comparison.\n\nThe highest recorded balance the auditor could accept is $3,750,000.\n\nOn the exam, \"±\" means the amount goes on each side. Write out both ends of the interval before reading the choices, and the double-width trap at $3,900,000 disappears.",
       "followups": [
         "What if precision were ±$250,000 instead?",
         "Would a recorded $3,400,000 be accepted?",
         "How does the sample's variability affect precision?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00649.mcq-explain-choices": 1,
     "MCQ-AUD-00649.mcq-concept": 2,
-    "MCQ-AUD-00649.mcq-steps": 2
+    "MCQ-AUD-00649.mcq-steps": 3
   }
 }

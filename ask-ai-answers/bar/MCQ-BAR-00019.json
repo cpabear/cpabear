@@ -3,33 +3,33 @@
   "hash": "9eb9fe1cabac",
   "answers": [
     {
-      "id": "MCQ-BAR-00019.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00019.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A February bond issue to finance a new plant.\" An event after year-end but before the statements are issued is disclosed, not recognized, if its condition arose after year-end.\n\n**A February bond issue to finance a new plant.** This is the answer. The borrowing did not exist on December 31, Year 2, so Polar discloses it and records nothing.\n\n**A Year 2 lawsuit loss judged probable, estimated at $200,000.** A probable loss that can be reasonably estimated is accrued and disclosed.\n\n**A customer's January bankruptcy after years of losses.** The customer was already failing on December 31. The bankruptcy is evidence of that, so Polar adjusts its Year 2 allowance for credit losses.\n\n**Inventory damaged in a December fire, found in January.** The fire happened before year-end, so Polar writes the inventory down in Year 2.",
+      "text": "The answer is \"A February bond issue to finance a new plant.\" Under ASC 855, an event after the balance sheet date but before the statements are issued is recognized if it gives evidence about a condition that existed at year-end, and disclosed only if the condition arose afterward. Under ASC 450, a probable, reasonably estimable loss contingency is accrued.\n\n**A February bond issue to finance a new plant.** This is the answer. On December 31, Year 2, Polar had no such bonds; the borrowing is a new condition that arose in February. Polar records nothing in its Year 2 statements and discloses the issue in the notes.\n\n**A Year 2 lawsuit loss judged probable, estimated at $200,000.** A loss contingency that is probable and can be reasonably estimated is accrued as a liability and a loss in Year 2, and disclosed. Disclosure alone is for a loss that is only reasonably possible.\n\n**A customer's January bankruptcy after years of losses.** The bankruptcy came after year-end, but the customer's decline was already under way on December 31. The bankruptcy is evidence that the receivable was impaired at that date, so Polar adjusts its Year 2 allowance for credit losses.\n\n**Inventory damaged in a December fire, found in January.** The fire happened before year-end; only the discovery came later. The January finding is evidence about the inventory's condition on December 31, so Polar writes it down in Year 2.",
       "followups": [
         "What if the fire had happened in February instead?",
         "What if the lawsuit loss were only reasonably possible?",
         "How should an analyst use a disclosed subsequent event?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00019.mcq-concept.v2",
+      "id": "MCQ-BAR-00019.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The statements show the company's position at year-end. News that sheds light on that position changes the numbers. Something new that happens later goes only in the notes.\n\nFor events after year-end but before issuance, ask when the condition arose, not when the company learned of it:\n\n| Item | Treatment |\n|---|---|\n| Condition existed at year-end | Recognize |\n| Condition arose afterward | Disclose only, if needed to avoid misleading readers |\n| Loss contingency, probable and estimable | Accrue and disclose |\n| Loss contingency, reasonably possible | Disclose only |\n\nThe February bonds are a new condition.\n\nSee [Events Reported Only in the Notes](/bar/business-analysis-historical/financial-statement-analysis#events-reported-only-in-the-notes).",
+      "text": "This question tests which events change the amounts in the financial statements and which appear only in the notes.\n\nThe idea: the statements report the company's position at the balance sheet date. Anything that tells you more about that position belongs in the numbers, even if you learn it later. Anything genuinely new after that date belongs in the notes, so readers are not misled, but it does not rewrite the year-end numbers.\n\nThe rules the chapter uses:\n\n| Item | Reporting |\n|---|---|\n| Loss contingency, probable and reasonably estimable (ASC 450) | Accrued, and disclosed |\n| Loss contingency, reasonably possible | Disclosed only |\n| Subsequent event, condition existed at the balance sheet date (ASC 855) | Recognized in the statements |\n| Subsequent event, condition arose after the balance sheet date | Disclosed only, when needed to keep the statements from being misleading |\n\nFor each subsequent event, the key question is when the condition arose, not when Polar found out:\n\n- The customer's decline and the fire damage both existed on December 31, Year 2, so they are recognized.\n- The lawsuit loss is probable and estimable, so it is accrued.\n- The February bond issue created borrowing that did not exist at year-end. It is the one item Polar discloses without recognizing.\n\nThat is why the bond issue is the answer. An analyst who computes debt ratios from the December 31 balance sheet will not see the new bonds, which is why the chapter stresses reading the notes. See [Events Reported Only in the Notes](/bar/business-analysis-historical/financial-statement-analysis#events-reported-only-in-the-notes).",
       "followups": [
         "How would the February bonds change Polar's debt ratios later?",
         "What if the customer's decline began only in January?",
         "How is a remote loss contingency reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00019.mcq-explain-choices": 2,
-    "MCQ-BAR-00019.mcq-concept": 2,
+    "MCQ-BAR-00019.mcq-explain-choices": 3,
+    "MCQ-BAR-00019.mcq-concept": 3,
     "MCQ-BAR-00019.mcq-remember": 1
   }
 }

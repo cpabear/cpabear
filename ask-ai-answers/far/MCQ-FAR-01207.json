@@ -3,28 +3,28 @@
   "hash": "4687046eeac6",
   "answers": [
     {
-      "id": "MCQ-FAR-01207.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01207.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0; $203,233. Nothing is recorded until commencement. Then use that day's rate, and the ordinary annuity factor because payments come at the end of each year.\n\n**$0; $203,233.** This is the answer. The December 31 balance is zero, and on March 1 the liability is $60,000 × 3.387211 = $203,233.\n\n**$0; $207,906.** This uses 6%, the rate at signing. The rate that counts is the 7% rate at commencement.\n\n**$0; $217,459.** This uses the annuity due factor, as if the first payment were due at commencement. Panda pays at the end of each year.\n\n**$207,906; $203,233.** This records the lease at signing. A signed lease is only a commitment until the warehouse is available.",
+      "text": "The answer is $0; $203,233. A lessee recognizes a lease at the commencement date, not the signing date, and measures it with the discount rate and facts as of commencement.\n\n**$0; $203,233.** This is the answer. Nothing is on the December 31, Year 1, balance sheet because the warehouse is not yet available. On March 1, Year 2, the liability is $60,000 × 3.387211 = $203,233, using the 7% rate in effect at commencement and the ordinary annuity factor, since each payment comes at the end of a lease year.\n\n**$0; $207,906.** The timing is right, but this discounts at 6%, the rate on the day Panda signed: $60,000 × 3.465106. The incremental borrowing rate that counts is the one at the commencement date.\n\n**$0; $217,459.** This uses the 7% annuity due factor, 3.624316, as if the first payment were due at commencement. Panda pays at the end of each lease year, so the ordinary annuity factor applies.\n\n**$207,906; $203,233.** This recognizes the lease when it is signed, at the 6% rate, and remeasures it at commencement. A signed lease is a commitment until the lessee gets the asset, so the Year 1 balance sheet shows no lease liability. Panda discloses the lease instead if it creates significant rights and obligations.\n\n| Present value of the payments | 6% | 7% |\n|---|---:|---:|\n| Ordinary annuity | $207,906 | $203,233 |\n| Annuity due | $220,381 | $217,459 |",
       "followups": [
         "What does Panda disclose about the lease at year-end?",
         "Where do initial direct costs go at commencement?",
         "What if the warehouse were available on December 1, Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01207.mcq-concept.v2",
+      "id": "MCQ-FAR-01207.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A signed lease is just a commitment until the lessee gets the asset. Under ASC 842, the asset and liability are recorded at **commencement**, when the lessor makes the asset available. Until then, leases that create significant rights and obligations are disclosed.\n\nEverything is measured at commencement, including the rate. Without a readily determinable implicit rate, use the incremental borrowing rate then.\n\nSo Panda shows $0 at December 31 and records $203,233 on March 1, using 7%.\n\nSee [Leases Signed but Not Yet Commenced](/far/liabilities/commitments-and-warranties#leases-signed-but-not-yet-commenced).",
+      "text": "The question tests when a lease reaches the balance sheet. A signed lease is a promise: until the lessor hands over the asset, the lessee has nothing to use, and the lease is a commitment like any other unexecuted contract.\n\nThe rule under ASC 842: a lessee recognizes its right-of-use asset and lease liability at the commencement date, the date the lessor makes the asset available for use, not the date the lease is signed. Until then, it discloses leases that have not commenced but create significant rights and obligations for it. Everything is measured as of the commencement date: the lease term, the payments, the classification, and the discount rate. When the implicit rate is not readily determinable, the lessee uses its incremental borrowing rate at commencement.\n\nApplied to Panda:\n\n- December 31, Year 1: the warehouse is still being finished, so Panda records no lease liability and discloses the lease.\n- March 1, Year 2: Panda discounts four end-of-year payments of $60,000 at 7%, its rate on that date: $60,000 × 3.387211 = $203,233.\n\nThe 6% rate from the signing date plays no part, and neither do the annuity due factors, which would apply only if payments were due at the start of each year.\n\nSee [Leases Signed but Not Yet Commenced](/far/liabilities/commitments-and-warranties#leases-signed-but-not-yet-commenced).",
       "followups": [
         "What if the lessor's implicit rate were readily determinable?",
         "What if payments were due at the start of each year?",
         "Is the lease classification also decided at commencement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01207.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01207.mcq-explain-choices": 2,
-    "MCQ-FAR-01207.mcq-concept": 2,
+    "MCQ-FAR-01207.mcq-explain-choices": 3,
+    "MCQ-FAR-01207.mcq-concept": 3,
     "MCQ-FAR-01207.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "6730bc60ea39",
   "answers": [
     {
-      "id": "MCQ-TCP-00791.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00791.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is no one, since Jamie never sold the shares. Only the original buyer can use the seller's disallowed loss, against a gain on a taxable disposition. A gift is not one.\n\n**Pat, when Jamie gives the shares away.** Deferring the loss until the property leaves applies only to sales within a controlled group of corporations. Between parent and child, Pat's loss is gone.\n\n**Jamie, as a deduction in the year of her gift.** The disallowed loss never becomes a deduction for the buyer. It only reduces a gain.\n\n**Jamie's son, to reduce his gain on the sale.** He takes Jamie's $50,000 basis but not the loss benefit, so his gain is $95,000 - $50,000 = $45,000.\n\n**No one, since Jamie never sold the shares.** This is the answer. Pat's $30,000 loss was disallowed because Jamie is Pat's daughter. By giving the shares away, Jamie let the benefit lapse.",
+      "text": "The answer is no one, since Jamie never sold the shares. Only the original buyer can use the seller's disallowed loss, and only to reduce a gain on a sale or other taxable disposition. A gift is neither.\n\n**Pat, when Jamie gives the shares away.** This treats the loss as deferred until the property leaves the family, which is the rule only for sales between members of a controlled group of corporations. Between a parent and a child, the loss is disallowed to Pat for good.\n\n**Jamie, as a deduction in the year of her gift.** A gift produces no gain for the loss to reduce, and the disallowed loss never becomes a deduction for the buyer on its own.\n\n**Jamie's son, to reduce his gain on the sale.** This lets the benefit follow the shares. Jamie's son takes her $50,000 basis under the gift rules, but not the benefit of Pat's loss, which belongs only to the original buyer. He recognizes the full $95,000 - $50,000 = $45,000 gain.\n\n**No one, since Jamie never sold the shares.** This is the answer. Pat's loss, $50,000 - $80,000 = ($30,000), was disallowed because Jamie is Pat's daughter. Jamie could have used it to reduce a gain on a later sale, but by giving the shares away, she let it lapse.\n\nThe $70,000 value at the time of the gift is there to distract. It is above Jamie's $50,000 basis, so her son simply takes her basis, and the value does nothing to revive the loss.",
       "followups": [
         "What if Jamie had sold the shares for $95,000?",
         "Why does the son take Jamie's $50,000 basis?",
         "Could Pat deduct the loss on a sale to a son-in-law?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00791.mcq-concept.v2",
+      "id": "MCQ-TCP-00791.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A disallowed loss belongs to the original buyer personally, not to the property.\n\n- The seller never deducts it.\n- Only the original buyer can use it, and only to reduce a gain on a taxable sale or other disposition.\n- A donee takes the buyer's basis but gets no benefit from the loss.\n\nSo Jamie's gift ends the $30,000 benefit, and Jamie's son recognizes the full $45,000 gain. Had Jamie sold the shares for $95,000, the gain would have been only $15,000. See [The Buyer's Holding Period and Later Gifts](/tcp/property-transactions/related-party-transactions#the-buyers-holding-period-and-later-gifts).",
+      "text": "This question tests who can use a seller's disallowed loss after a related party sale.\n\nIn plain English, the disallowed loss is a personal benefit of the original buyer, not a feature of the property. It can reduce the buyer's gain when the buyer sells or otherwise disposes of the property in a taxable transaction. If the buyer gives the property away, there is no gain for it to reduce, and the next owner cannot pick it up.\n\nThe rules:\n\n1. The seller's loss on a sale to a related party is disallowed; the seller never deducts it.\n2. Only the original buyer can use it, and only to reduce a gain on a taxable sale or other disposition.\n3. A donee takes the buyer's basis under the gift rules but gets no benefit from the disallowed loss.\n\n| Person | Role | Use of Pat's $30,000 loss |\n|---|---|---|\n| Pat | Seller | None: disallowed |\n| Jamie | Original buyer | Could have reduced a gain on her own sale; a gift leaves nothing to reduce |\n| Jamie's son | Donee | None |\n\nSo Jamie's son recognizes $95,000 - $50,000 = $45,000, the full gain from Jamie's cost, and the $30,000 is gone for good. Had Jamie sold the shares for $95,000 herself, she would have recognized only $45,000 - $30,000 = $15,000. See [The Buyer's Holding Period and Later Gifts](/tcp/property-transactions/related-party-transactions#the-buyers-holding-period-and-later-gifts).",
       "followups": [
         "What if Jamie had sold the shares for $60,000?",
         "Does a sale within a controlled group work the same way?",
         "When is a loss between relatives postponed rather than lost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00791.mcq-explain-choices": 2,
-    "MCQ-TCP-00791.mcq-concept": 2,
+    "MCQ-TCP-00791.mcq-explain-choices": 3,
+    "MCQ-TCP-00791.mcq-concept": 3,
     "MCQ-TCP-00791.mcq-remember": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "771b267efc6a",
   "answers": [
     {
-      "id": "MCQ-TCP-01055.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01055.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $5,000. The 25% tax falls on the larger of two excesses, total lobbying or grassroots lobbying. The total limit is 20% of $500,000 plus 15% of $200,000, or $130,000. The grassroots limit is a quarter of that, $32,500.\n\n**$2,500.** This taxes the total excess, $140,000 - $130,000 = $10,000, and misses the larger grassroots excess.\n\n**$4,375.** This takes 20% of all $700,000, giving a $140,000 limit, a $35,000 grassroots limit, and a $17,500 excess. The 20% rate covers only the first $500,000.\n\n**$5,000.** This is the answer. The grassroots excess is $52,500 - $32,500 = $20,000, and 25% of it is $5,000.\n\n**$7,500.** This taxes both excesses, 25% × ($10,000 + $20,000). Only the larger is taxed.",
+      "text": "The answer is $5,000. An electing charity pays a 25% excise tax on the larger of two excesses: lobbying over its lobbying nontaxable amount, and grassroots lobbying over one-quarter of that amount.\n\nFirst the limits. The nontaxable amount is 20% of the first $500,000 of exempt purpose expenditures plus 15% of the next $200,000: $100,000 + $30,000 = $130,000. The grassroots limit is $130,000 / 4 = $32,500.\n\n**$2,500.** This taxes only the total lobbying excess, $140,000 - $130,000 = $10,000. It misses the grassroots excess, $52,500 - $32,500 = $20,000, which is larger, and the tax is on the larger excess.\n\n**$4,375.** This applies 20% to all $700,000 of exempt purpose expenditures, for a $140,000 limit and a $35,000 grassroots limit. With those limits, total lobbying has no excess, and the grassroots excess is $17,500, taxed at $4,375. The scale slides: 20% applies only to the first $500,000.\n\n**$5,000.** This is the answer: 25% × $20,000, the grassroots excess, which is larger than the $10,000 total excess.\n\n**$7,500.** This taxes both excesses, 25% × ($10,000 + $20,000). The tax applies to one excess only, the larger.\n\n| Lobbying | Spent | Limit | Excess |\n|---|---:|---:|---:|\n| Total | $140,000 | $130,000 | $10,000 |\n| Grassroots | 52,500 | 32,500 | 20,000 |\n\nKodiak keeps its exemption. It would lose it only if its lobbying, or its grassroots lobbying, normally exceeded 150% of the limit, measured over 2023 through 2026 combined, and its earlier years were well within its limits.",
       "followups": [
         "What counts as grassroots lobbying under §501(h)?",
         "What is the most a charity's nontaxable amount can be?",
         "Can a private foundation make the §501(h) election?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01055.mcq-concept.v3",
+      "id": "MCQ-TCP-01055.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The §501(h) election replaces the vague \"substantial part\" test with dollar limits.\n\n- The nontaxable amount is 20% of the first $500,000 of exempt purpose expenditures, 15% and 10% of the next two $500,000 layers, and 5% of the rest, up to $1,000,000.\n- The grassroots limit (urging the public to contact legislators) is one-quarter of it.\n- A 25% tax applies to the larger excess.\n- Exemption is lost only if lobbying normally exceeds 150% of a limit over four years.\n\nKodiak's excesses are $10,000 total and $20,000 grassroots, so the tax is $5,000. See [The §501(h) Lobbying Election](/tcp/entity-tax-compliance/tax-exempt-organizations#the-501h-lobbying-election).",
+      "text": "The question tests the §501(h) lobbying election and its two separate limits.\n\nThe idea: without the election, a public charity may lobby only if lobbying is not a \"substantial part\" of its activities, a test with no number in it. The election swaps that uncertainty for a formula, with a tax on overspending instead of an immediate threat to the exemption.\n\nThe rule: an electing charity's lobbying nontaxable amount is a sliding percentage of its exempt purpose expenditures: 20% of the first $500,000, 15% of the next $500,000, 10% of the next $500,000, and 5% of the rest, never more than $1,000,000 in all. Grassroots lobbying, which urges the public to contact legislators, has its own limit of one-quarter of the nontaxable amount. Spending over either limit draws a 25% excise tax under §4911 on the larger of the two excesses. The exemption is lost only if lobbying normally exceeds 150% of a limit, tested on the current year and the three before it.\n\nApplied to Kodiak: the nontaxable amount on $700,000 of expenditures is $100,000 + $30,000 = $130,000, and the grassroots limit is $32,500. Total lobbying of $140,000 is $10,000 over; grassroots lobbying of $52,500 is $20,000 over. The tax is 25% × $20,000 = $5,000. Kodiak keeps its exemption, because its earlier years were well within its limits.\n\nThe chapter works a full example in [The §501(h) Lobbying Election](/tcp/entity-tax-compliance/tax-exempt-organizations#the-501h-lobbying-election).",
       "followups": [
         "How is the 150% test measured over four years?",
         "What happens to a charity that lobbies without the election?",
         "Can a church elect the §501(h) expenditure test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01055.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01055.mcq-explain-choices": 3,
-    "MCQ-TCP-01055.mcq-concept": 3,
+    "MCQ-TCP-01055.mcq-explain-choices": 4,
+    "MCQ-TCP-01055.mcq-concept": 4,
     "MCQ-TCP-01055.mcq-steps": 2
   }
 }

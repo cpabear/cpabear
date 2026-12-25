@@ -3,33 +3,33 @@
   "hash": "e3bf2d6b2859",
   "answers": [
     {
-      "id": "MCQ-AUD-00986.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00986.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an unmodified opinion, with an other-matter paragraph describing the omission. RSI is not part of the basic financial statements, so leaving it out does not affect the opinion on them.\n\n**No effect, because the auditor does not audit required supplementary information.** The auditor does report on RSI, and a nonissuer's report must describe an omission.\n\n**An unmodified opinion, with an other-matter paragraph describing the omission.** This is the answer. The paragraph says management omitted the MD&A the GASB requires and that the opinion is not affected.\n\n**A qualified opinion, because GASB requires the omitted information.** This treats RSI as part of the statements. Required to accompany them is not the same as being in them.\n\n**An unmodified opinion, with an emphasis-of-matter paragraph on the omission.** That paragraph points to something in the statements. The MD&A is not part of them and is not presented.",
+      "text": "The answer is an unmodified opinion, with an other-matter paragraph describing the omission. RSI is required by the GASB but is not part of the basic financial statements, so leaving it out is reported in the RSI paragraph and does not touch the opinion.\n\n**No effect, because the auditor does not audit required supplementary information.** The auditor does not audit RSI, but it does report on it. A nonissuer's report always includes an other-matter paragraph on RSI, and an omission must be described there.\n\n**An unmodified opinion, with an other-matter paragraph describing the omission.** This is the answer. The RSI paragraph is expanded to say that management has omitted the MD&A that the GASB requires, and that the opinion on the basic financial statements is not affected by the missing information. The auditor has sufficient appropriate evidence and found no misstatements in the statements, so the opinion is unmodified.\n\n**A qualified opinion, because GASB requires the omitted information.** This treats RSI as part of the basic financial statements. An omission of RSI is reported in the other-matter paragraph and is never a reason to qualify the opinion on the statements.\n\n**An unmodified opinion, with an emphasis-of-matter paragraph on the omission.** An emphasis-of-matter paragraph points to a matter appropriately presented or disclosed in the financial statements. The MD&A is not part of the statements, and here it is not presented at all.\n\nThe qualified choice is the classic trap: \"required\" sounds like \"part of the statements,\" but the GASB requires RSI to accompany the statements, not to be in them.",
       "followups": [
         "What does the RSI paragraph say when nothing is wrong?",
         "What if the MD&A were presented but materially wrong?",
         "Would an issuer's report mention the missing information?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00986.mcq-concept.v2",
+      "id": "MCQ-AUD-00986.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "RSI sits beside the financial statements, so a problem with it is reported beside the opinion, not in it.\n\nA nonissuer's report always includes an other-matter paragraph on RSI. It is expanded when:\n\n- the RSI is omitted;\n- some of it departs materially from the prescribed guidelines;\n- the limited procedures could not be completed; or\n- the auditor has unresolved doubts about whether it follows the guidelines.\n\nNone of these affects the opinion on the basic financial statements. Grizzly County's missing MD&A is the first case.\n\nSee [Reporting on RSI](/aud/completing-the-audit-and-reporting/supplementary-information#reporting-on-rsi).",
+      "text": "This question tests how an RSI exception affects the auditor's report. The idea: RSI sits beside the financial statements, not inside them, so a problem with it is reported beside the opinion, not in it.\n\nFor nonissuers, the auditor's report always includes an other-matter paragraph on RSI. When everything is in order, the paragraph identifies the RSI, states that the framework requires it, states that the auditor applied certain limited procedures, and states that the auditor does not express an opinion or provide any assurance on it. The paragraph is expanded to describe any of four exceptions:\n\n- the RSI is omitted;\n- some of it departs materially from the prescribed guidelines;\n- the auditor was unable to complete the limited procedures; or\n- the auditor has unresolved doubts about whether it is presented according to the guidelines.\n\nNone of these affects the opinion on the basic financial statements, because RSI is not part of them.\n\nGrizzly County omits the MD&A that the GASB requires and will not add it, which is the first exception. The auditor's evidence on the statements is sufficient and it found no misstatements, so the opinion is unmodified, and the other-matter paragraph is expanded to state that management has omitted the MD&A and that the opinion on the basic financial statements is not affected. See [Reporting on RSI](/aud/completing-the-audit-and-reporting/supplementary-information#reporting-on-rsi).",
       "followups": [
         "What are the limited procedures applied to RSI?",
         "What if the auditor has unresolved doubts about the RSI?",
         "How is a missing note disclosure handled instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00986.mcq-explain-choices": 2,
-    "MCQ-AUD-00986.mcq-concept": 2,
+    "MCQ-AUD-00986.mcq-explain-choices": 3,
+    "MCQ-AUD-00986.mcq-concept": 3,
     "MCQ-AUD-00986.mcq-remember": 1
   }
 }

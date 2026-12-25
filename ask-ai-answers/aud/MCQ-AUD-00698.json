@@ -3,33 +3,33 @@
   "hash": "8a456dfdfe09",
   "answers": [
     {
-      "id": "MCQ-AUD-00698.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00698.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is disclosing the concentration of credit risk. Cub owed 65% of receivables at year-end, and paying later does not change that.\n\n**An allowance covering the full balance.** Concentration is not uncollectibility. Cub's January payment shows the balance was collectible.\n\n**A note disclosing the concentration of credit risk.** This is the answer. Polar's results depend on one customer's credit, and significant concentrations are disclosed.\n\n**A note presenting it as a related party receivable.** A major customer is not automatically a related party, and Cub is not one.\n\n**No disclosure, because Cub paid in January.** Payment bears on valuation, not on the concentration at December 31.",
+      "text": "The answer is a note disclosing the concentration of credit risk. At December 31, Year 1, 65% of Polar's receivables depended on one customer. Cub's confirmation and January payment show the balance was real and collectible, but they do not change the fact that Polar's receivables were concentrated in one customer at the balance sheet date.\n\n**An allowance covering the full balance.** Concentration is not collectibility. Cub confirmed the balance without exception and paid it in full after year-end, which is direct evidence that it was collectible, so there is nothing to reserve.\n\n**A note disclosing the concentration of credit risk.** This is the answer. When one customer owes most of the receivables, Polar's results depend on that customer's credit, and significant concentrations of credit risk are disclosed in the notes.\n\n**A note presenting it as a related party receivable.** Economic importance does not make a customer a related party, and the stem says Cub is not one. Cub is a major customer, which is a concentration, not a related party relationship.\n\n**No disclosure, because Cub paid in January.** Payment after year-end bears on valuation. It does not undo the concentration that existed at December 31, Year 1, which is what the disclosure describes.\n\nEach piece of evidence answers its own question: the confirmation supports existence, the January payment supports valuation, and the 65% share calls for disclosure.",
       "followups": [
         "What other receivable disclosures does the auditor check?",
         "Would a related party need different disclosure?",
         "Why is a January payment strong evidence of collectibility?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00698.mcq-concept.v2",
+      "id": "MCQ-AUD-00698.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Three separate questions apply to a receivable: is it real, will it be collected, and what do users need to know?\n\nDisclosures include pledged, factored, or sold receivables, related party receivables, concentrations of credit risk, revenue recognition policies, and disaggregated revenue and contract balances.\n\n| Question | Evidence for Cub | Conclusion |\n|---|---|---|\n| Does the balance exist? | Cub confirmed it without exception | Yes |\n| Was it collectible? | Cub paid in full in January, Year 2 | Yes, so no allowance is needed |\n| Is Cub a related party? | The stem says it is not | No related party disclosure |\n| Were receivables concentrated? | Cub owed 65% at December 31, Year 1 | Yes, so disclose the concentration |\n\nA concentration matters even when the balance is good, because one customer's weakness would put most receivables at risk. See [Presentation and Disclosure](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#presentation-and-disclosure).",
+      "text": "This question tests the disclosure side of receivables, and keeping three separate questions apart: is the balance real, will it be collected, and what do users need to know about it?\n\nThe chapter's presentation and disclosure rule: the auditor checks that the notes and the balance sheet tell users what they need to know, including receivables that have been pledged, factored, or sold, receivables from related parties, concentrations of credit risk, the revenue recognition policies, and the disaggregation of revenue and contract balances under ASC 606.\n\n| Question | Evidence for Cub | Conclusion |\n|---|---|---|\n| Does the balance exist? | Cub confirmed it without exception | Yes |\n| Was it collectible? | Cub paid in full in January, Year 2 | Yes, so no allowance is needed |\n| Is Cub a related party? | The stem says it is not | No related party disclosure |\n| Were receivables concentrated? | Cub owed 65% at December 31, Year 1 | Yes, so disclose the concentration |\n\nA concentration matters to users even when every balance is good, because Polar's results depend on one customer's credit: if that customer weakened, most of the receivables would be at risk at once. Strong evidence on existence and collectibility does not remove that exposure from the year-end picture.\n\nSo the auditor expects a note disclosing the concentration of credit risk. See [Presentation and Disclosure](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#presentation-and-disclosure).",
       "followups": [
         "Which assertion does a confirmation mainly support?",
         "When does a pledged receivable need disclosure?",
         "Which ASC 606 disclosures does the auditor check?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00698.mcq-explain-choices": 2,
-    "MCQ-AUD-00698.mcq-concept": 2,
+    "MCQ-AUD-00698.mcq-explain-choices": 3,
+    "MCQ-AUD-00698.mcq-concept": 3,
     "MCQ-AUD-00698.mcq-remember": 1
   }
 }

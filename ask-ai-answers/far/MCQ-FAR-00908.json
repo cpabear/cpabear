@@ -3,33 +3,33 @@
   "hash": "2be0ff1a93c0",
   "answers": [
     {
-      "id": "MCQ-FAR-00908.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00908.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A $4,840 check that cleared the bank, recorded in the books as $4,480.\" The books took out $360 too little, so the book side is $360 too high.\n\n**A $4,840 check that cleared the bank, recorded in the books as $4,480.** This is the answer.\n\n**A $4,480 check that cleared the bank, recorded in the books as $4,840.** The books took out $360 too much, so they would be $360 too low.\n\n**A $360 deposit in transit subtracted from the balance per bank.** It should be added, so the gap would be twice the amount, $720.\n\n**A $360 outstanding check left off the list of outstanding checks.** The bank balance is not reduced for it, so the bank side would be $360 too high.",
+      "text": "The answer is \"A $4,840 check that cleared the bank, recorded in the books as $4,480.\" Work out what each error does to each side of the reconciliation. Only this one makes the book side exactly $360 too high.\n\n**A $4,840 check that cleared the bank, recorded in the books as $4,480.** This is the answer. The bank paid $4,840, but Bear's books took out only $4,480, so the books understate the disbursement by $4,840 - $4,480 = $360, and the book balance is $360 too high. The difference is divisible by 9 ($360 = 9 × $40), the mark of a transposition.\n\n**A $4,480 check that cleared the bank, recorded in the books as $4,840.** This is the same transposition the other way round. The books overstate the disbursement by $360, so the book balance would be $360 too low, the opposite of the difference found.\n\n**A $360 deposit in transit subtracted from the balance per bank.** A deposit in transit is added to the balance per bank. Subtracting it instead misstates the bank side by twice the item, $720, so the book side would be $720 higher, not $360.\n\n**A $360 outstanding check left off the list of outstanding checks.** Outstanding checks are subtracted from the balance per bank. Leaving one off makes the adjusted bank balance $360 too high, so the bank side would exceed the book side.\n\nTwo tests settle questions like this: the size of the difference (one item, twice an item, or a multiple of 9) and its direction (which side is too high).",
       "followups": [
         "What entry corrects the $360 check error?",
         "How would I spot a sign error from the difference?",
         "Why does a transposition always give a multiple of 9?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00908.mcq-concept.v2",
+      "id": "MCQ-FAR-00908.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The size of an unexplained difference hints at the error:\n\n| The difference equals | It suggests |\n|---|---|\n| A single transaction | A posting made in one record and not the other |\n| Twice an item | An item added when it should have been subtracted, or the reverse |\n| An amount evenly divisible by 9 | A transposition, two digits swapped |\n\nThe direction matters too: which side is too high? Here the book side is $360 higher. Recording a $4,840 check as $4,480 does exactly that, and $360 = 9 × $40 points to a transposition. The fix is a book-side credit to cash for $360.\n\nSee [Investigating an Unexplained Difference](/far/accounting-basics/reconciliations-and-rollforwards#investigating-an-unexplained-difference).",
+      "text": "An unexplained difference is work not yet done, and the chapter gives clues to narrow the search. The size of the difference points to the kind of error:\n\n| The difference equals | It suggests |\n|---|---|\n| A single transaction | A posting made in one record and not the other |\n| Twice an item | An item added when it should have been subtracted, or the reverse |\n| An amount evenly divisible by 9 | A transposition, two digits swapped |\n\nSize alone is not enough, because several errors can produce the same amount. The direction matters too: which side, books or bank, is too high?\n\nHere the adjusted book balance is $360 higher than the adjusted bank balance. A check that cleared at $4,840 but was recorded as $4,480 means Bear took $360 too little out of cash, so the book balance is $360 too high. That fits both tests: the right direction, and $360 = 9 × $40, a transposition.\n\nThe other choices fail one test or the other. The reverse transposition, $4,480 recorded as $4,840, makes the books $360 too low. Omitting a $360 outstanding check makes the bank side too high. Subtracting a $360 deposit in transit gives a $720 difference, twice the item.\n\nOnce found, the error is in the books, so it gets a book-side entry: a $360 credit to cash, with the debit to the account the check paid, such as accounts payable. See [Investigating an Unexplained Difference](/far/accounting-basics/reconciliations-and-rollforwards#investigating-an-unexplained-difference).",
       "followups": [
         "How do earlier reconciliations help find a difference?",
         "Why are manual entries the first place to look?",
         "Can a small net difference hide larger errors?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00908.mcq-explain-choices": 2,
-    "MCQ-FAR-00908.mcq-concept": 2,
+    "MCQ-FAR-00908.mcq-explain-choices": 3,
+    "MCQ-FAR-00908.mcq-concept": 3,
     "MCQ-FAR-00908.mcq-remember": 1
   }
 }

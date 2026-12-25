@@ -3,16 +3,16 @@
   "hash": "01fb6407b359",
   "answers": [
     {
-      "id": "MCQ-FAR-01231.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01231.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $1,600,000. Contributed capital is what owners paid in: the par value of preferred and common stock, plus additional paid-in capital. Earnings, other comprehensive income, and treasury stock are not part of it.\n\n**$500,000.** This is the stock's par value alone. It leaves out the APIC that owners also paid in.\n\n**$1,400,000.** This leaves out the preferred stock. Every class of stock counts.\n\n**$1,510,000.** This subtracts treasury stock. Carried at cost, it is deducted from total equity, not from contributed capital.\n\n**$1,600,000.** This is the answer: $200,000 + $300,000 + $1,100,000.",
+      "text": "The answer is $1,600,000. Contributed capital is what owners have invested in the company: capital stock (the par value of every class issued) plus additional paid-in capital.\n\n**$500,000.** This is capital stock alone, the $200,000 par of the preferred stock plus the $300,000 par of the common stock. It stops halfway: the $1,100,000 of APIC is also money owners paid in, just above par, so it belongs in contributed capital.\n\n**$1,400,000.** This leaves out the preferred stock: $300,000 + $1,100,000 = $1,400,000. Capital stock includes the par value of every class issued, preferred as well as common, so the $200,000 of preferred stock counts.\n\n**$1,510,000.** This subtracts the $90,000 of treasury stock from contributed capital. Treasury stock carried at cost is a single deduction at the end of the equity section, after retained earnings and AOCI, not a reduction of what owners paid in.\n\n**$1,600,000.** This is the answer: $200,000 + $300,000 + $1,100,000. The other three balances in the trial balance belong to equity but not to contributed capital.\n\n| Balance | Contributed capital? |\n|---|---|\n| Preferred and common stock | Yes |\n| Additional paid-in capital | Yes |\n| Retained earnings | No, earned capital |\n| AOCI | No, other comprehensive income |\n| Treasury stock | No, deducted from total equity |\n\nTotal stockholders' equity is $1,600,000 + $750,000 + $60,000 - $90,000 = $2,320,000.",
       "followups": [
         "How would a debit balance in AOCI change total equity?",
         "Is stock subscriptions receivable deducted from contributed capital?",
         "Where does treasury stock go under the par value method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01231.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01231.mcq-explain-choices": 2,
+    "MCQ-FAR-01231.mcq-explain-choices": 3,
     "MCQ-FAR-01231.mcq-concept": 1,
     "MCQ-FAR-01231.mcq-steps": 1
   }

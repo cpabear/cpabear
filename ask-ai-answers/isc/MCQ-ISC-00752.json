@@ -3,33 +3,33 @@
   "hash": "93c053245a4b",
   "answers": [
     {
-      "id": "MCQ-ISC-00752.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00752.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Exception noted. For 2 of the 25 changes sampled, no approval was recorded before deployment.\" It states the number tested and the number and nature of deviations, factually.\n\n**\"Exception noted. For 2 of the 25 changes sampled, no approval was recorded before deployment.\"** This is the answer. Deviations are reported even when the criterion is met.\n\n**\"No exceptions noted. The 2 unapproved changes did not affect the achievement of CC8.1.\"** It hides deviations and puts a conclusion, which belongs in the opinion, into the results.\n\n**\"Minor exception noted. The 2 unapproved changes were isolated and not significant.\"** \"Minor\" plays down the deviations, the second sentence concludes, and the number tested is missing.\n\n**\"Exception noted. Management has since configured the pipeline to require approval for every change.\"** A later fix is management's statement and belongs in its own response section.",
+      "text": "The answer is \"Exception noted. For 2 of the 25 changes sampled, no approval was recorded before deployment.\" It gives the number of items tested and the number and nature of the deviations, in factual terms, and it is reported even though CC8.1 was met.\n\n**\"Exception noted. For 2 of the 25 changes sampled, no approval was recorded before deployment.\"** This is the answer. A results entry with deviations must state the extent of testing, including the number of items tested (25), and the number (2) and nature (no second engineer's approval before deployment) of the deviations. It is written as fact, in the service auditor's voice.\n\n**\"No exceptions noted. The 2 unapproved changes did not affect the achievement of CC8.1.\"** Every deviation is reported, even when the criterion is still met. Materiality decides the opinion, not whether a deviation is disclosed, because a deviation that does not change the opinion may still matter to a particular user. The conclusion that CC8.1 was met belongs in the opinion, not in the results.\n\n**\"Minor exception noted. The 2 unapproved changes were isolated and not significant.\"** \"Minor\" plays down the deviations, \"isolated and not significant\" puts conclusions where only facts belong, and the entry leaves out the number of items tested.\n\n**\"Exception noted. Management has since configured the pipeline to require approval for every change.\"** A fix is management's statement about events after the deviations, and it does not change what happened during the period. It belongs in management's response, in the other information section, not in the service auditor's results.\n\nWhere the service auditor has identified the cause of the 2 deviations, adding it to the entry would help users.",
       "followups": [
         "Where does management's fix appear in the report?",
         "How would the entry change if the cause were known?",
         "Why report deviations that don't change the opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00752.mcq-concept.v2",
+      "id": "MCQ-ISC-00752.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Users read the results to see exactly what the service auditor found and judge it for their own purposes. So the results state facts, neutrally. Conclusions belong in the opinion, and explanations to management.\n\nWith no deviations, a result reads \"No exceptions noted.\" With deviations, it states the extent of testing, including the number of items tested, and the number and nature of the deviations, even if the criterion was met. The cause helps if known. \"Minor\" and \"has since corrected\" do not belong.\n\nPolar's entry therefore reports 2 missing approvals out of 25 changes sampled.\n\nSee [Writing the Test Result](/isc/soc-engagements/evaluating-soc-2-controls#writing-the-test-result).",
+      "text": "This question tests how a test result with exceptions is written in a SOC 2 report.\n\nThe idea: users read the results section to see exactly what the service auditor found, then draw their own conclusions for their own purposes. So the results report facts, completely and neutrally, and leave conclusions to the opinion and explanations to management.\n\nThe rule: each entry gives the criterion, the control as stated in the description, the test performed, and the results. With no deviations, the result reads \"No exceptions noted.\" With deviations, the result must state:\n\n- the **extent of testing** that found them, including the **number of items tested**,\n- the **number and nature** of the deviations, and\n- **every** deviation, even if the criterion was still met.\n\nGiving the cause, where the service auditor has identified it, also helps users. Words that minimize (\"minor\"), conclusions (\"isolated and not significant\"), and management's claims (\"has since corrected\") do not belong.\n\nApplied to Polar: the service auditor inspected approvals for 25 of 1,140 changes and found 2 deployed without a second engineer's approval. It concluded CC8.1 was met because another tested control addressed the risk, but that conclusion lives in the opinion. The results must still show the 2 deviations, with the 25 items tested.\n\n| The entry needs | In the correct entry |\n|---|---|\n| Number of items tested | 25 changes sampled |\n| Number of deviations | 2 |\n| Nature | No approval recorded before deployment |\n\nSo the entry reads: \"Exception noted. For 2 of the 25 changes sampled, no approval was recorded before deployment.\" See [Writing the Test Result](/isc/soc-engagements/evaluating-soc-2-controls#writing-the-test-result).",
       "followups": [
         "What goes in the test description column?",
         "Does an exception automatically modify the opinion?",
         "What does \"Minor exception noted\" leave out?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00752.mcq-explain-choices": 2,
-    "MCQ-ISC-00752.mcq-concept": 2,
+    "MCQ-ISC-00752.mcq-explain-choices": 3,
+    "MCQ-ISC-00752.mcq-concept": 3,
     "MCQ-ISC-00752.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "8ebc9287543d",
   "answers": [
     {
-      "id": "MCQ-REG-00083.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00083.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Grizzly recovers nothing, because its own negligence contributed. Under contributory negligence, any client fault that helped cause the loss bars recovery.\n\n**Grizzly recovers nothing, because its own negligence contributed.** This is the answer. Its controller withheld invoices the CPA had asked for.\n\n**Grizzly recovers $40,000 reduced by its percentage of fault.** This is comparative negligence, which most states follow, but not this one.\n\n**Grizzly recovers the full $40,000, because the CPA was also negligent.** This ignores the client's own fault, which is a defense.\n\n**Grizzly recovers only the fee it paid the CPA for the return.** Negligence damages are the actual loss, not a fee refund, and here even that is barred.",
+      "text": "The answer is that Grizzly recovers nothing, because its own negligence contributed. The state follows contributory negligence, under which any negligence by the client that contributed to its loss bars recovery entirely.\n\n**Grizzly recovers nothing, because its own negligence contributed.** This is the answer. The court found Grizzly negligent: its controller withheld sales invoices the CPA had asked for. That fault contributed to the $40,000 of penalties, so under contributory negligence Grizzly's claim fails, even though the CPA was negligent too.\n\n**Grizzly recovers $40,000 reduced by its percentage of fault.** This is the comparative negligence rule, which reduces the client's recovery by its share of fault. Most states follow it, which is what makes this choice tempting, but the stem says this state follows contributory negligence.\n\n**Grizzly recovers the full $40,000, because the CPA was also negligent.** This ignores the defense altogether. The CPA's negligence would make it liable for the full $40,000 if Grizzly were blameless. The client's own fault is a defense, and here it bars the claim.\n\n**Grizzly recovers only the fee it paid the CPA for the return.** A fee refund is not the measure of negligence damages; damages are the client's actual loss. And under contributory negligence, Grizzly's own fault bars even a partial recovery.\n\nThe court's finding that the CPA missed an obvious gap in the sales records settles breach, but it does not decide the case. Once the client is also at fault, the state's rule on the client's own fault controls the result.",
       "followups": [
         "Why was missing the gap in sales records a breach?",
         "What other defenses can a CPA raise against a client?",
         "What if Grizzly had handed over every invoice?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00083.mcq-concept.v2",
+      "id": "MCQ-REG-00083.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A client who helped cause its own loss, for example by withholding information, cannot shift all of it to the CPA. States handle this in two ways:\n\n- **Contributory negligence:** the client's fault bars recovery entirely.\n- **Comparative negligence:** recovery is reduced by the client's share of fault.\n\nThe CPA here was negligent, but the controller's withholding of invoices also contributed to the penalties. In a contributory negligence state, that ends the claim. See [Defenses](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#defenses).",
+      "text": "This question tests the client's own fault as a defense to a negligence claim.\n\nThe idea is that a client who helped cause its own loss should not shift all of it to the CPA. A client that withholds information or supplies false information shares the blame. States handle that shared blame in one of two ways:\n\n| Rule | Effect of the client's own negligence | Grizzly, with a $40,000 loss |\n|---|---|---|\n| Contributory negligence | Bars recovery entirely | Recovers nothing |\n| Comparative negligence | Reduces recovery by the client's share of fault | $40,000 less Grizzly's share; at 30% fault, $40,000 × 70% = $28,000 |\n\nThe 30% in the last column is only an illustration; the court here assigned no percentage, because under contributory negligence it does not matter.\n\nApply the rule the stem names. The CPA was negligent in not following up on an obvious gap in the sales records, so Grizzly could prove duty and breach. But Grizzly's controller withheld invoices the CPA had asked for, which contributed to the penalties. In a contributory negligence state, that contribution ends the claim, so Grizzly recovers nothing. The same facts in a comparative negligence state would only reduce the award. See [Defenses](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#defenses).",
       "followups": [
         "Which rule do most states follow?",
         "How does the no-causation defense differ from this one?",
         "When does the statute of limitations defense apply?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00083.mcq-explain-choices": 2,
-    "MCQ-REG-00083.mcq-concept": 2,
+    "MCQ-REG-00083.mcq-explain-choices": 3,
+    "MCQ-REG-00083.mcq-concept": 3,
     "MCQ-REG-00083.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "117c087f929e",
   "answers": [
     {
-      "id": "MCQ-BAR-01118.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01118.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the garage it has decided to sell, with a sale probable in Year 3. A capital asset is held for sale when the government has decided to pursue the sale and the sale is probable within one year of the statement date.\n\n**A garage it has decided to sell, with a sale probable in Year 3.** This is the answer. It meets both conditions, since Year 3 is within a year of December 31, Year 2.\n\n**A garage it has not yet decided whether to keep or to sell.** The county is still weighing the choice. It must first decide to pursue a sale.\n\n**A garage it has decided to sell, with a sale probable only in Year 5.** The decision is made, but the sale is not probable within one year.\n\n**A garage it has closed and plans to tear down during Year 3.** A garage to be demolished will not be sold.",
+      "text": "The answer is the garage it has decided to sell, with a sale probable in Year 3. Under GASB 104, a capital asset is held for sale when the government has decided to pursue its sale and the sale is probable within one year of the statement date. Only this garage meets both conditions.\n\n**A garage it has decided to sell, with a sale probable in Year 3.** This is the answer. Polar has decided to pursue the sale, and Year 3 falls within one year of the December 31, Year 2, statement date. For this garage, the note gives its historical cost and accumulated depreciation by major class, and the carrying amount of any debt it secures, here none.\n\n**A garage it has not yet decided whether to keep or to sell.** This fails the first condition. A capital asset is held for sale only once the government has decided to pursue its sale; weighing the choice is not enough.\n\n**A garage it has decided to sell, with a sale probable only in Year 5.** This meets the first condition but fails the second. The sale must be probable within one year of the statement date, and Year 5 is well beyond December 31, Year 3.\n\n**A garage it has closed and plans to tear down during Year 3.** A garage the county plans to demolish will not be sold, so there is no decision to pursue a sale. Its timing, within the next year, is beside the point.\n\nThe similar carrying amounts and the absence of secured debt do not affect the answer; they only remove other differences among the garages.",
       "followups": [
         "What does the note disclose for a capital asset held for sale?",
         "What other assets must GASB 104 show separately?",
         "Could the Year 5 garage qualify in a later year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01118.mcq-concept.v2",
+      "id": "MCQ-BAR-01118.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The note warns readers which assets the government expects to part with soon.\n\nUnder GASB 104, a capital asset is **held for sale** only if both are true:\n\n1. The government has **decided to pursue the sale** of the asset.\n2. The sale is **probable within one year** of the financial statement date.\n\nFor these assets, the note gives historical cost and accumulated depreciation by major class, and the carrying amount of any debt they secure.\n\nOnly the garage with a sale probable in Year 3 passes both tests.\n\nSee [Note Disclosures](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#note-disclosures).",
+      "text": "This question tests the GASB 104 disclosure of capital assets held for sale.\n\nThe idea: readers of the capital asset note should know which assets the government expects to part with soon, since those will not keep providing service. GASB draws the line at a firm intention and a near-term, likely sale.\n\nThe rule: a capital asset is **held for sale** when both conditions are met:\n\n1. The government has **decided to pursue the sale** of the asset.\n2. The sale is **probable within one year** of the financial statement date.\n\nFor assets held for sale, the note gives historical cost and accumulated depreciation by major class, and the carrying amount of any debt they secure.\n\n| Garage | Decided to sell? | Sale probable within one year? | Held for sale? |\n|---|---|---|---|\n| Sale probable in Year 3 | Yes | Yes | Yes |\n| Not yet decided | No | | No |\n| Sale probable only in Year 5 | Yes | No | No |\n| To be torn down in Year 3 | No sale | | No |\n\nOnly the first garage meets both conditions. GASB 104 also requires the note to show lease assets, subscription assets, intangible right-to-use assets from partnerships, and other intangible assets separately from owned assets. See [Note Disclosures](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#note-disclosures).",
       "followups": [
         "How is depreciation shown in the capital asset note?",
         "Does the note show held-for-sale assets by major class?",
         "When did GASB 104 become testable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01118.mcq-explain-choices": 2,
-    "MCQ-BAR-01118.mcq-concept": 2,
+    "MCQ-BAR-01118.mcq-explain-choices": 3,
+    "MCQ-BAR-01118.mcq-concept": 3,
     "MCQ-BAR-01118.mcq-remember": 1
   }
 }

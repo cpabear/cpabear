@@ -3,33 +3,33 @@
   "hash": "2de40d689832",
   "answers": [
     {
-      "id": "MCQ-ISC-00344.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00344.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the records HHS asks for while investigating a complaint. The Privacy Rule requires only two disclosures: to the individual on request, and to HHS when it checks compliance.\n\n**Records HHS asks for while investigating a complaint about Panda.** This is the answer. A covered entity must disclose PHI to HHS when it investigates or reviews compliance.\n\n**Records a specialist asks for in order to treat the patient.** Treatment disclosures are permitted without authorization, but Panda is never forced to make them.\n\n**Claim details the patient's insurer needs in order to pay a claim.** Payment disclosures are also permitted without authorization, but the rule does not compel them.\n\n**Information the patient's daughter asks for while helping with his care.** Sharing with involved family is permitted after a chance to agree or object, never required.",
+      "text": "The answer is the records HHS asks for while investigating a complaint about Panda. The Privacy Rule requires only two disclosures: to the individual who asks for his or her own information, and to HHS when it investigates compliance. Everything else on the list is permitted, which means Panda may make it but need not.\n\n**Records HHS asks for while investigating a complaint about Panda.** This is the answer. HHS enforces the rule, and a covered entity must disclose PHI to it when it investigates or reviews the entity's compliance. Panda has no choice here.\n\n**Records a specialist asks for in order to treat the patient.** Treatment is one of the routine purposes that need no authorization, so Panda may send the records. But permitted is not required: the rule lets Panda disclose for treatment without making it do so.\n\n**Claim details the patient's insurer needs in order to pay a claim.** Payment is permitted without authorization for the same reason, and it is not required by the Privacy Rule either. Panda may have business reasons to send the claim, but the rule does not compel it.\n\n**Information the patient's daughter asks for while helping with his care.** Talking with family members involved in a patient's care is permitted when the patient has had an opportunity to agree or object. It is never required.\n\nThe note that the patient signed no authorization is a reminder that none of these four needs one: the HHS disclosure is required, and the other three are permitted without authorization.",
       "followups": [
         "When is a disclosure to the patient required?",
         "What if the daughter's father objected to sharing?",
         "Which uses need the patient's written authorization?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00344.mcq-concept.v2",
+      "id": "MCQ-ISC-00344.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A covered entity may not use or disclose PHI unless the rule requires or permits it, or the individual authorizes it in writing.\n\n| Tier | What it means | Examples |\n|---|---|---|\n| Required | The covered entity must disclose | To the individual, on request for his or her own information; to HHS, when it investigates compliance |\n| Permitted without authorization | The covered entity may disclose but need not | Treatment, payment, and health care operations; disclosures with an opportunity to agree or object; incidental disclosures; public interest and benefit activities; a limited data set |\n| Authorization needed | Allowed only with the individual's written authorization | Most other uses, such as marketing |\n\nThe difference is \"must\" versus \"may.\" Treatment, payment, and family involvement are permitted but not forced. Of Panda's four requests, only HHS's investigation compels disclosure.\n\nSee [Permitted Uses and Disclosures](/isc/regulations-standards-and-frameworks/#permitted-uses-and-disclosures).",
+      "text": "This question tests the Privacy Rule's three tiers of use and disclosure. The rule starts from a ban: a covered entity may not use or disclose PHI unless the rule requires or permits it, or the individual gives written authorization.\n\n| Tier | What it means | Examples |\n|---|---|---|\n| Required | The covered entity must disclose | To the individual, on request for his or her own information; to HHS, when it investigates compliance |\n| Permitted without authorization | The covered entity may disclose but need not | Treatment, payment, and health care operations; disclosures with an opportunity to agree or object; incidental disclosures; public interest and benefit activities; a limited data set |\n| Authorization needed | Allowed only with the individual's written authorization | Most other uses, such as marketing |\n\nThe distinction that matters here is between \"must\" and \"may.\" Treatment, payment, and family involvement are everyday disclosures, and the rule lets Panda make them without asking the patient. But the rule never forces Panda to make them. Only two disclosures are compelled, and only one of Panda's four requests comes from either source: HHS, investigating a complaint.\n\nSo the HHS request is the one disclosure the Privacy Rule requires. See [Permitted Uses and Disclosures](/isc/regulations-standards-and-frameworks/#permitted-uses-and-disclosures).",
       "followups": [
         "What does the opportunity to agree or object cover?",
         "Does the minimum necessary standard apply to HHS?",
         "What are public interest and benefit disclosures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00344.mcq-explain-choices": 2,
-    "MCQ-ISC-00344.mcq-concept": 2,
+    "MCQ-ISC-00344.mcq-explain-choices": 3,
+    "MCQ-ISC-00344.mcq-concept": 3,
     "MCQ-ISC-00344.mcq-remember": 1
   }
 }

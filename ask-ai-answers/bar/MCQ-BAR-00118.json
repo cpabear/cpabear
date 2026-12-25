@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00118.mcq-concept.v2",
+      "id": "MCQ-BAR-00118.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "If fixed overhead were divided by actual units in a bad year, inventory would carry the cost of an idle plant into later years. U.S. GAAP (ASC 330) prevents that.\n\nFixed production overhead is allocated on **normal capacity**. The rate per unit is not raised because production is abnormally low. The **unallocated overhead** is expensed in the period. So Panda expenses the $8 overhead in units sold plus the overhead for the 10,000 units it never made.\n\nSee [Normal Capacity and Abnormal Costs](/bar/business-analysis-historical/activity-based-and-variable-costing#normal-capacity-and-abnormal-costs).",
+      "text": "This question tests the GAAP rule for fixed overhead when production is abnormally low.\n\nThe idea: if fixed overhead were simply divided by the units made, a bad year would load each unit with more fixed overhead, and inventory would carry the cost of an idle plant into later years. U.S. GAAP (ASC 330) prevents that.\n\nThe rule: fixed production overhead is allocated to units on the basis of the plant's **normal capacity**. The rate per unit is not increased because production is abnormally low; the **unallocated overhead** is expensed in the period it is incurred.\n\n| Panda, Year 2 | Units | Fixed overhead at $8 |\n|---|---:|---:|\n| Sold (cost of goods sold) | 36,000 | $288,000 |\n| Ending inventory | 4,000 | 32,000 |\n| Produced | 40,000 | $320,000 |\n| Not produced (unallocated, expensed) | 10,000 | 80,000 |\n| Normal capacity | 50,000 | $400,000 |\n\nThe rate is $400,000 ÷ 50,000 = $8. The year's fixed overhead expense is the $288,000 in cost of goods sold plus the $80,000 of unallocated overhead, $368,000. Only the $32,000 in ending inventory waits for a later year. Dividing by actual production instead, $10 a unit, would put 4,000 × $10 = $40,000 in ending inventory, $8,000 of it a cost of the equipment failure. See [Normal Capacity and Abnormal Costs](/bar/business-analysis-historical/activity-based-and-variable-costing#normal-capacity-and-abnormal-costs).",
       "followups": [
         "When may actual production be used instead of normal capacity?",
         "How would variable costing treat the $80,000?",
         "What other abnormal costs are expensed immediately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00118.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00118.mcq-explain-choices": 1,
-    "MCQ-BAR-00118.mcq-concept": 2,
+    "MCQ-BAR-00118.mcq-concept": 3,
     "MCQ-BAR-00118.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01150.mcq-concept.v2",
+      "id": "MCQ-BAR-01150.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The liability is what the county expects to pay for leave already earned, with the taxes that go with it.\n\n- **Include** leave earned by past service that carries forward and is more likely than not to be used or paid. Sick leave used as time off counts.\n- **Exclude** leave likely to be converted into defined benefit postemployment benefits.\n- **Measure** at the statement-date pay rate, plus salary-related payments such as the employer's Social Security and Medicare taxes.\n\nSo the pension-credit hours are left out.\n\nSee [Example](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#example).",
+      "text": "This question tests the full GASB 101 calculation: which leave to include, the rate to use, and the salary-related payments to add.\n\nThe idea: the liability is what the county expects to pay for leave employees have already earned, including the payroll taxes that will go with it, but not leave that will end up as a pension benefit, since the pension liability already covers that.\n\nThe rules:\n\n1. **Include** unused leave attributable to services already rendered that accumulates and is more likely than not to be used for time off or otherwise paid or settled. Sick leave used as time off counts, even if it is never paid at termination.\n2. **Exclude** leave more likely than not to be converted into defined benefit postemployment benefits, such as sick leave credited toward a pension.\n3. **Measure** at the pay rate as of the statement date, **plus salary-related payments** such as the employer's share of Social Security and Medicare taxes.\n\n| Component | Calculation | Amount |\n|---|---|--:|\n| Vacation | 18,000 hours × $30 | $540,000 |\n| Sick leave used as time off | 12,000 hours × $30 | 360,000 |\n| Sick leave converted to pension credit | Excluded | None |\n| Salary-related payments | $900,000 × 7.65% | 68,850 |\n| **Compensated absences liability** | | **$968,850** |\n\nSee [Example](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#example).",
       "followups": [
         "Why was sick leave excluded under the old GASB 16 rules?",
         "Is the whole liability reported in the governmental funds?",
         "What about leave used but not yet paid at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01150.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01150.mcq-explain-choices": 1,
-    "MCQ-BAR-01150.mcq-concept": 2,
+    "MCQ-BAR-01150.mcq-concept": 3,
     "MCQ-BAR-01150.mcq-steps": 1
   }
 }

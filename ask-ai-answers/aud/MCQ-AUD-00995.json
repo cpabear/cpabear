@@ -3,33 +3,33 @@
   "hash": "c5ec3e9ff855",
   "answers": [
     {
-      "id": "MCQ-AUD-00995.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00995.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is read it and consider whether it is materially inconsistent with the statements. The summary is in the annual report but is neither required nor covered by an engagement to report, so it is other information under AU-C 720.\n\n**None, because GAAP does not require it and the firm was not engaged to report on it.** Both facts are true, but AU-C 720 still gives the auditor a duty to read other information.\n\n**Apply limited procedures and describe them in an other-matter paragraph.** Those apply to required supplementary information, which this is not.\n\n**Read it and consider whether it is materially inconsistent with the statements.** This is the answer. The auditor also compares it with its audit knowledge and gives no opinion.\n\n**Report whether it is fairly stated in relation to the statements as a whole.** That requires an engagement to report on it under AU-C 725, which the firm does not have.",
+      "text": "The answer is read it and consider whether it is materially inconsistent with the statements. The summary is not required by GAAP and the firm was not engaged to report on it, but it appears in Polar's annual report, so it is other information under AU-C 720.\n\n**None, because GAAP does not require it and the firm was not engaged to report on it.** Both facts are true, but they do not end the analysis. Information in the annual report that is neither RSI nor supplementary information the auditor reports on is other information, and AU-C 720 gives the auditor a duty to read it.\n\n**Apply limited procedures and describe them in an other-matter paragraph.** Limited procedures and the other-matter paragraph apply to required supplementary information. GAAP does not require the summary, so it is not RSI.\n\n**Read it and consider whether it is materially inconsistent with the statements.** This is the answer. The auditor reads the summary, considers whether it is materially inconsistent with the financial statements or with the auditor's knowledge from the audit, and gives no opinion on it.\n\n**Report whether it is fairly stated in relation to the statements as a whole.** An \"in relation to\" opinion is given only when the auditor is engaged to report on the information under AU-C 725, and the engagement letter does not ask Honeycomb & Hollow to do so.\n\nThe letter from the chief executive officer is other information too, handled the same way; the question asks only about the summary.",
       "followups": [
         "What if the summary contradicted the financial statements?",
         "Where does the auditor's report mention the summary?",
         "What if Polar engaged the firm to report on the summary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00995.mcq-concept.v2",
+      "id": "MCQ-AUD-00995.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Sort information that comes with audited statements by asking in order:\n\n1. **Does the standard setter require it?** Then it is RSI.\n2. **If not, was the auditor engaged to report on it?** Then AU-C 725 applies.\n3. **If neither, and it is in the annual report,** it is other information under AU-C 720.\n\n| Category | Procedures | Assurance |\n|---|---|---|\n| RSI | Inquire, compare, obtain representations | None |\n| Supplementary information the auditor reports on | Reconcile to the records and evaluate | \"In relation to\" opinion |\n| Other information in the annual report | Read and consider | None |\n\nPolar's five-year summary falls in the third group.\n\nSee [Comparing the Three Categories](/aud/completing-the-audit-and-reporting/supplementary-information#comparing-the-three-categories).",
+      "text": "This question tests how to classify information that comes with audited statements. The idea: the auditor's responsibility for each item depends on two questions asked in order, with a fallback for anything left in the annual report.\n\n1. **Is it required by the standard setter?** If so, it is RSI: limited procedures, no assurance.\n2. **If not, was the auditor engaged to report on it?** If so, AU-C 725 applies: an opinion on whether it is fairly stated in relation to the financial statements as a whole.\n3. **If neither, and it appears in the annual report,** it is other information under AU-C 720. The auditor reads it, considers whether it is materially inconsistent with the statements or with the auditor's knowledge from the audit, and gives no opinion.\n\n| Category | Procedures | Assurance |\n|---|---|---|\n| RSI | Inquire, compare, obtain representations | None |\n| Supplementary information the auditor reports on | Reconcile to the records and evaluate | \"In relation to\" opinion |\n| Other information in the annual report | Read and consider | None |\n\nPolar's five-year summary is not required by GAAP, and the engagement letter does not ask the firm to report on it. It appears in the annual report, so the auditor reads it and considers whether it is materially inconsistent with the statements. See [Comparing the Three Categories](/aud/completing-the-audit-and-reporting/supplementary-information#comparing-the-three-categories).",
       "followups": [
         "Which parts of a government's ACFR are other information?",
         "Can supplementary information ever be RSI?",
         "Does any of the three categories affect the audit opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00995.mcq-explain-choices": 2,
-    "MCQ-AUD-00995.mcq-concept": 2,
+    "MCQ-AUD-00995.mcq-explain-choices": 3,
+    "MCQ-AUD-00995.mcq-concept": 3,
     "MCQ-AUD-00995.mcq-remember": 1
   }
 }

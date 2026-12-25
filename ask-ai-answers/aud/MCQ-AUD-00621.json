@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00621.mcq-concept.v2",
+      "id": "MCQ-AUD-00621.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When one sample serves several attributes, each selected document is examined for all of them. But each attribute has its own tolerable and expected deviation rates, so each calls for its own sample size.\n\nThe sample must be as large as the **largest** size any attribute requires. A smaller one shortchanges the most demanding attribute. Adding the sizes double counts, since every document is checked for every attribute anyway.\n\nHere the price check needs the most. Population size barely matters for 24,000 invoices. See [Testing Several Attributes With One Sample](/aud/audit-sampling/sampling-for-tests-of-controls#testing-several-attributes-with-one-sample).",
+      "text": "This question tests how to size one sample that serves several attributes. Because pulling documents is the costly part of a test of controls, the auditor examines each selected document for every attribute at once. But each attribute has its own tolerable and expected deviation rates, so each calls for its own sample size.\n\nThe rule: one sample can serve all the attributes only if it is as large as the largest size any attribute requires. A smaller sample shortchanges the most demanding attribute; adding the sizes double counts, since every document is examined for every attribute anyway.\n\n| Attribute | Required size at 95% confidence | Covered by a sample of 93? |\n|---|---:|---|\n| Credit approval | 29 | Yes, with room to spare |\n| Shipping document | 59 | Yes, with room to spare |\n| Price check | 93 | Yes, exactly |\n\nThe chapter's figures show how such differences arise. At 95% confidence with no deviations expected, a 10% tolerable rate needs 29 items and a 5% tolerable rate needs 59; keeping the 5% tolerable rate and expecting a 1% deviation rate raises the size to 93.\n\nPopulation size barely matters for a population as large as Grizzly's 24,000 invoices. So the smallest sample that lets the auditor evaluate all three attributes as planned is 93, and each attribute is then evaluated on its own. See [Testing Several Attributes With One Sample](/aud/audit-sampling/sampling-for-tests-of-controls#testing-several-attributes-with-one-sample).",
       "followups": [
         "How is each attribute evaluated after testing?",
         "Why does expecting deviations raise the sample size?",
         "Can one invoice be a deviation for two attributes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00621.mcq-steps.v2",
+      "id": "MCQ-AUD-00621.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **List the required sizes.** Credit approval 29, shipping document 59, price check 93.\n2. **Take the largest.** One sample must meet all three needs, so it is **93** invoices.\n\nDo not add them (29 + 59 + 93 = 181, which double counts) or average them (181 ÷ 3 = 60.3, up to 61, which is too small).",
+      "text": "1. **List each attribute's required size.** Credit approval 29, shipping document 59, price check 93.\n2. **Recall how one sample covers several attributes.** Each selected invoice is examined for all three, so the sample must meet every attribute's requirement at once.\n3. **Take the largest requirement.** The largest of 29, 59, and 93 is 93.\n4. **Rule out the shortcuts.** Averaging gives 181 ÷ 3 = 60.3, rounded up to 61, which is short of the 93 the price check needs. Adding gives 29 + 59 + 93 = 181, which double counts invoices that are examined for every attribute anyway.\n5. **Set aside the population size.** For 24,000 invoices, population size has little effect.\n\nThe auditor examines 93 invoices.\n\nOn the exam, when one sample serves several attributes, the answer is the largest single requirement, never a sum or an average.",
       "followups": [
         "What if the auditor tested only 59 invoices?",
         "How would 90% confidence change these sizes?",
         "Why does the 24,000-invoice population barely matter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00621.mcq-explain-choices": 1,
-    "MCQ-AUD-00621.mcq-concept": 2,
-    "MCQ-AUD-00621.mcq-steps": 2
+    "MCQ-AUD-00621.mcq-concept": 3,
+    "MCQ-AUD-00621.mcq-steps": 3
   }
 }

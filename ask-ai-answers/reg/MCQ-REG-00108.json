@@ -3,33 +3,33 @@
   "hash": "e6728eac61db",
   "answers": [
     {
-      "id": "MCQ-REG-00108.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00108.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Bear and Ivy are both liable for the misrepresentation. A principal is liable for false statements by an agent with authority to speak on the subject, and the agent who lied is liable too.\n\n**Bear is not liable, because Ivy is an independent contractor.** That rule comes from respondeat superior, which depends on control. Liability for misrepresentation depends on authority, so it covers independent contractors.\n\n**Bear is not liable, because it did not know of Ivy's statement.** Knowledge is not required. Ivy spoke while doing what Bear authorized.\n\n**Only Bear is liable, because Ivy acted for a disclosed principal.** An agent for a disclosed principal is generally not liable on the contract. But anyone who commits fraud is liable for it.\n\n**Bear and Ivy are both liable for the misrepresentation.** This is the answer. Selling a forklift includes describing its engine, and Ivy knowingly lied. Polar may rescind the $20,000 purchase or recover damages.",
+      "text": "The answer is that Bear and Ivy are both liable for the misrepresentation. A principal is liable for an agent's false statements to a third party when the agent has authority to make statements on that subject, and the agent who made a fraudulent statement is liable too.\n\n**Bear is not liable, because Ivy is an independent contractor.** The general rule that a principal is not liable for an independent contractor's torts comes from respondeat superior, which rests on control. Liability for misrepresentations rests on the agent's authority instead, so it applies to agents who are not employees. Ivy's own car, office, and hours prove she is an independent contractor, but they do not help Bear here.\n\n**Bear is not liable, because it did not know of Ivy's statement.** A principal is liable for an agent's misrepresentations made within the agent's authority even if it never knew of them. Bear authorized Ivy to sell the forklifts; what she said in selling them is Bear's responsibility.\n\n**Only Bear is liable, because Ivy acted for a disclosed principal.** This borrows the contract rule that an agent for a disclosed principal is generally not liable on the contract. Fraud is different: an agent who commits fraud is personally liable for it, whoever the principal is.\n\n**Bear and Ivy are both liable for the misrepresentation.** This is the answer. Ivy had authority to sell Bear's forklifts, which includes describing their condition, so Bear is liable for her statement about the engine. Ivy knowingly lied, so she is liable for her own fraud. Polar may rescind the $20,000 purchase or recover damages.\n\nThe details showing that Ivy is an independent contractor (commission pay, her own car and office, her own hours) are there to tempt the independent contractor rule; they do not decide the question.",
       "followups": [
         "What remedies does Polar have for the fraud?",
         "Would Bear be liable for Ivy's car accident on a sales call?",
         "Can Bear recover from Ivy what it pays Polar?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00108.mcq-concept.v2",
+      "id": "MCQ-REG-00108.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Respondeat superior rests on **control**: a principal generally is not liable for an independent contractor's torts, because it controls only the result.\n\nMisrepresentation rests on **authority** instead. A principal is liable for an agent's false statements when the agent has actual or apparent authority to speak on that subject, even if the principal never knew of them. The agent is liable for her own fraud, and the buyer may rescind or recover damages.\n\nSo Ivy's independence does not protect Bear. Bear authorized her to sell forklifts, which includes describing them.\n\nSee [Intentional Torts and Misrepresentations](/reg/business-law/agency#intentional-torts-and-misrepresentations).",
+      "text": "This question tests the principal's liability for an agent's misrepresentations, a rule that works differently from respondeat superior.\n\nMost vicarious liability rests on **control**. Under respondeat superior, an employer is liable for an employee's torts within the scope of employment because it controls how the work is done. A principal is generally not liable for an independent contractor's torts, because it controls only the result.\n\nMisrepresentations rest on **authority** instead. A principal is liable for an agent's false statements to a third party when the agent has actual or apparent authority to make statements on that subject, such as a sales agent describing the goods it sells. Because the basis is authority, not control:\n\n| Point | Misrepresentation rule |\n|---|---|\n| Applies to independent contractors? | Yes |\n| Requires the principal to know of the statement? | No |\n| Is the agent who lied also liable? | Yes, for her own fraud |\n| Third party's remedies for fraud | Rescind the contract or recover damages |\n\nApply it to Ivy. She is an independent contractor, paid by commission, with her own car, office, and hours. But Bear authorized her to sell its forklifts, and describing a forklift's engine is part of selling it. Her false statement that the engine was rebuilt is therefore Bear's responsibility, even though Bear knew nothing of it, and Ivy is liable for her own fraud. Both are liable to Polar. See [Intentional Torts and Misrepresentations](/reg/business-law/agency#intentional-torts-and-misrepresentations).",
       "followups": [
         "What factors make someone an independent contractor?",
         "When is a principal liable for a contractor's other torts?",
         "Does the rule cover statements outside the agent's authority?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00108.mcq-explain-choices": 2,
-    "MCQ-REG-00108.mcq-concept": 2,
+    "MCQ-REG-00108.mcq-explain-choices": 3,
+    "MCQ-REG-00108.mcq-concept": 3,
     "MCQ-REG-00108.mcq-remember": 1
   }
 }

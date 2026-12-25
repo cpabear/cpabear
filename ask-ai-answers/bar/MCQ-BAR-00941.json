@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00941.mcq-concept.v2",
+      "id": "MCQ-BAR-00941.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Governmental funds record revenue only when it is **measurable and available**, meaning cash comes soon enough to pay the year's bills.\n\n- **Property taxes:** generally collected within 60 days after year-end.\n- **Other revenues:** each government sets and discloses its own period.\n\nAmounts collected later are receivables offset by **deferred inflows of resources** (unavailable revenue). Government-wide statements use full accrual, so this test does not apply there.\n\nEach receivable is tested against its own period.\n\nSee [Summary of Significant Accounting Policies](/bar/governmental-financial-statements/notes-to-financial-statements#summary-of-significant-accounting-policies).",
+      "text": "This question tests how the **availability period** disclosed in the accounting policies note decides modified accrual revenue.\n\nThe idea: a governmental fund focuses on current financial resources, so it reports revenue only when the cash will come in soon enough to pay the year's bills. \"Soon enough\" is a period after year-end, and the government tells readers what period it used.\n\nThe rule: under modified accrual, revenue must be measurable and available. For **property taxes**, available generally means collected within 60 days after year-end. For other revenues, such as grants and charges, each government sets its own period (60 days, 90 days, and one year are all seen) and discloses it. Amounts collected later are reported as receivables offset by **deferred inflows of resources** (unavailable revenue) until they become available.\n\n| Receivable | Collected after year-end | Period | Year 2 revenue |\n|---|---|---|--:|\n| Property taxes | Within 45 days | 60 days | $400,000 |\n| Property taxes | In 75 days | 60 days | 0 |\n| Reimbursement grants | In 80 days | 90 days | 250,000 |\n| Reimbursement grants | In 160 days | 90 days | 0 |\n| Total | | | $650,000 |\n\nThe other $150,000 + $100,000 = $250,000 is a deferred inflow at June 30, Year 2. The government-wide statements use full accrual, so availability does not apply there. See [Summary of Significant Accounting Policies](/bar/governmental-financial-statements/notes-to-financial-statements#summary-of-significant-accounting-policies).",
       "followups": [
         "How is the $250,000 shown on the fund balance sheet?",
         "Could Bear City use one year for grants?",
         "What does measurable mean under modified accrual?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00941.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00941.mcq-explain-choices": 1,
-    "MCQ-BAR-00941.mcq-concept": 2,
+    "MCQ-BAR-00941.mcq-concept": 3,
     "MCQ-BAR-00941.mcq-steps": 1
   }
 }

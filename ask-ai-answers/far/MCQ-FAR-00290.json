@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00290.mcq-concept.v2",
+      "id": "MCQ-FAR-00290.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Kodiak paid one price for two assets. Fair values show how to split it, but the books record what Kodiak paid.\n\nIn an asset acquisition:\n\n- Assets are recorded at **cost**, including direct costs such as legal fees.\n- Total cost is allocated by **relative fair values**.\n- No goodwill or gain arises. A price above or below total fair value is spread over the assets.\n\nA business combination instead records assets at fair value, expenses transaction costs, and can create goodwill.\n\nKodiak's $240,000 cost is below the $300,000 total fair value, so the patent is recorded below its $180,000 fair value.\n\nSee [Intangibles Bought with Other Assets](/far/assets/intangible-assets#intangibles-bought-with-other-assets).",
+      "text": "This question tests how to record an intangible bought together with other assets in a deal that is not a business combination: an asset acquisition.\n\nThe idea: Kodiak paid one price for a bundle. Each asset needs its own cost, so the price has to be split, and the fair values tell how much of the bundle each asset represents. But what goes on the books is still what Kodiak paid, not what the assets are worth.\n\nThe rules for an asset acquisition:\n\n- Assets are recorded at **cost**, which includes direct costs of the acquisition such as legal fees.\n- The total cost is allocated in proportion to the assets' **relative fair values**.\n- No goodwill and no gain arise. If the price is above or below total fair value, the allocation spreads the difference over the assets.\n\nA business combination works differently:\n\n| | Asset acquisition | Business combination |\n|---|---|---|\n| Identifiable assets recorded at | Allocated cost | Fair value |\n| Transaction costs | Part of cost | Expensed |\n| Price above fair value of net assets | Spread over the assets | Goodwill |\n\nFor Kodiak, cost is $230,000 + $10,000 = $240,000, and the patent is $180,000 ÷ $300,000 = 60% of total fair value, so its cost is $240,000 × 60% = $144,000. Kodiak paid $60,000 less than total fair value, and the allocation absorbs that, which is why the patent is recorded below its $180,000 fair value. See [Intangibles Bought with Other Assets](/far/assets/intangible-assets#intangibles-bought-with-other-assets).",
       "followups": [
         "What if Kodiak had paid $330,000 for both assets?",
         "How is the patent amortized after the purchase?",
         "Why does an asset acquisition never create goodwill?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00290.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00290.mcq-explain-choices": 1,
-    "MCQ-FAR-00290.mcq-concept": 2,
+    "MCQ-FAR-00290.mcq-concept": 3,
     "MCQ-FAR-00290.mcq-steps": 1
   }
 }

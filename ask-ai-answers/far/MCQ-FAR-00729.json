@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00729.mcq-concept.v2",
+      "id": "MCQ-FAR-00729.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Restrictions come only from donors. An NFP may not imply one because an asset will be used for years.\n\n| Gift | Donor stipulation? | Class when received | When the restriction ends |\n|---|---|---|---|\n| Asset with no stipulations | None | Without donor restrictions | Never restricted |\n| Asset with an explicit use period | Yes | With donor restrictions | Over the stipulated period |\n| Cash to buy an asset | Yes, a purpose | With donor restrictions | When the asset is placed in service |\n\nSo only the building is without donor restrictions: $2,000,000. See [Gifts of Long-Lived Assets](/far/specialized-reporting/not-for-profit-accounting#gifts-of-long-lived-assets).",
+      "text": "This question tests how gifts tied to long-lived assets are classified when received. The principle is that restrictions come only from donors.\n\n| Gift | Donor stipulation? | Class when received | When the restriction ends |\n|---|---|---|---|\n| Asset with no stipulations | None | Without donor restrictions | Never restricted |\n| Asset with an explicit use period | Yes | With donor restrictions | Over the stipulated period |\n| Cash to buy an asset | Yes, a purpose | With donor restrictions | When the asset is placed in service |\n\nThe first row is the one candidates miss. A building will serve Polar for decades, and it is tempting to imply a time restriction over that life. The NFP may not do so. Without a donor's stipulation, a donated long-lived asset is a contribution without donor restrictions, and its depreciation is an expense in that column like any other.\n\nThe second row turns on an explicit stipulation. The equipment donor required at least five years of use in the chemistry program, so that gift is with donor restrictions and is released over the five years.\n\nThe third row covers cash for an asset not yet bought. The telescope gift stays restricted until Polar places the telescope in service.\n\nContributions without donor restrictions: $2,000,000, the building alone. See [Gifts of Long-Lived Assets](/far/specialized-reporting/not-for-profit-accounting#gifts-of-long-lived-assets).",
       "followups": [
         "Why can't an NFP imply a time restriction on a building?",
         "What if the telescope were placed in service in Year 2?",
         "Where does depreciation of the donated building go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00729.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00729.mcq-explain-choices": 1,
-    "MCQ-FAR-00729.mcq-concept": 2,
+    "MCQ-FAR-00729.mcq-concept": 3,
     "MCQ-FAR-00729.mcq-steps": 1
   }
 }

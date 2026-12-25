@@ -3,16 +3,16 @@
   "hash": "33dfd99e45a4",
   "answers": [
     {
-      "id": "MCQ-AUD-01549.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01549.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the assessed risk of material misstatement for inventory rises. Even when internal audit meets every condition, higher risk means the external auditor does more work directly.\n\n**Two more CIAs on staff.** Higher competence allows more use of internal audit's work, not less.\n\n**Gives up its last operating duty.** Having no operating duties strengthens objectivity, so this also allows more use.\n\n**Assessed risk for inventory rises.** This is the answer. The riskier the area, the more the external auditor tests it itself.\n\n**More routine, less judgment.** Routine work is where internal audit can be used most.",
+      "text": "The answer is that the assessed risk of material misstatement for inventory rises. Even when the internal audit function meets every condition in AU-C 610, the external auditor does more of the work directly as risk rises.\n\n**Two more CIAs on staff.** Higher competence lets the external auditor use more of the function's work, not less. Lower competence is what calls for more direct work.\n\n**Gives up its last operating duty.** Fewer operating duties strengthen the support for objectivity, and stronger objectivity points toward using more of internal audit's work.\n\n**Assessed risk for inventory rises.** This is the answer. The higher the assessed risk of material misstatement, the more of the work the external auditor performs itself, so Honeycomb would use less of internal audit's tests on inventory.\n\n**More routine, less judgment.** Work that involves little judgment is where the external auditor can lean most on internal audit. It is more judgment, not less, that calls for more direct work.\n\n| Factor | Points toward more direct work when |\n|---|---|\n| Judgment involved | It is greater |\n| Assessed risk of material misstatement | It is higher |\n| Support for objectivity | It is weaker |\n| Competence | It is lower |\n\nThree of the four changes move a factor in the direction that allows more use. Only the rise in risk moves the other way. The age of the inventory system is not one of the factors.",
       "followups": [
         "Does Honeycomb reperform any of internal audit's work?",
         "Who makes the significant judgments when internal audit helps?",
         "What must the documentation show about the work used?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01549.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01549.mcq-explain-choices": 2,
+    "MCQ-AUD-01549.mcq-explain-choices": 3,
     "MCQ-AUD-01549.mcq-concept": 1
   }
 }

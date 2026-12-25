@@ -3,16 +3,16 @@
   "hash": "5ecbe12b7bf9",
   "answers": [
     {
-      "id": "MCQ-TCP-00359.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00359.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $100,000. A partner's own loan to the partnership is recourse debt allocated wholly to that partner, and Sarah also gets 40% of the nonrecourse note.\n\n**$40,000.** This leaves out her own loan, which is a partnership liability like any other.\n\n**$64,000.** This shares her loan by profit ratio. She alone bears the risk of not being repaid, so all $60,000 is hers.\n\n**$100,000.** This is the answer: $60,000 for her loan plus 40% × $100,000 = $40,000 of the nonrecourse note.\n\n**$120,000.** This also gives her 40% of the $50,000 recourse bank loan. That loan goes to Jamie, who alone bears its risk.",
+      "text": "The answer is $100,000. A loan from a partner is a recourse liability allocated entirely to the lending partner, so Sarah gets all of her own $60,000 loan plus her 40% share of the nonrecourse note.\n\n**$40,000.** This counts only Sarah's 40% share of the $100,000 nonrecourse note and leaves out her own loan. When a partner lends to the partnership, the partnership owes a liability to that partner, and it is part of the partner's outside basis like any other partnership debt.\n\n**$64,000.** This shares Sarah's loan by profit ratios: 40% × ($60,000 + $100,000) = $64,000. Sarah bears the whole risk of loss on the loan she made, since she is the one who goes unpaid if Grizzly cannot repay it, so all $60,000 of it is allocated to her.\n\n**$100,000.** This is the answer. Sarah's own loan: $60,000. Her share of the nonrecourse note by profit ratio: 40% × $100,000 = $40,000. Total: $60,000 + $40,000 = $100,000. The recourse bank loan goes to Jamie.\n\n**$120,000.** This also gives Sarah 40% of the $50,000 recourse bank loan: $100,000 + $20,000 = $120,000. A recourse liability goes to the partner who bears its economic risk of loss, and that is Jamie alone.\n\nThe 7% interest rate is there to distract. The interest Grizzly pays Sarah is income to her, but it does not change how the loan enters her basis.",
       "followups": [
         "How does Grizzly treat the interest it pays Sarah?",
         "What happens to Sarah's basis when Grizzly repays her loan?",
         "How much do these liabilities add to Jamie's basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00359.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00359.mcq-explain-choices": 2,
+    "MCQ-TCP-00359.mcq-explain-choices": 3,
     "MCQ-TCP-00359.mcq-concept": 1,
     "MCQ-TCP-00359.mcq-steps": 1
   }

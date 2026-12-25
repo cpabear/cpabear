@@ -3,33 +3,33 @@
   "hash": "cd51812b2c47",
   "answers": [
     {
-      "id": "MCQ-BAR-01089.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01089.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as restricted fund balance of the general fund. The fund no longer qualifies, but the grant restriction stays with the money.\n\n**As restricted fund balance of the general fund.** This is the answer. Assigned transfers cannot support a special revenue fund, so its resources move to the general fund, still restricted.\n\n**As unassigned fund balance of the general fund.** Moving the money does not remove the grantor's restriction.\n\n**As assigned fund balance of the emergency services fund.** The fund no longer qualifies, and the grant money is restricted, not assigned.\n\n**As restricted fund balance of the emergency services fund.** The classification is right, but the fund must no longer be reported.",
+      "text": "The answer is \"As restricted fund balance of the general fund.\" Two things change and one does not: the fund stops qualifying, so its resources move to the general fund, but the grant agreement's restriction moves with them.\n\n**As restricted fund balance of the general fund.** This is the answer. The emergency services fund's foundation, the restricted federal grant, has ended, and its future inflows will come only from assigned general fund transfers, which cannot be a foundation. So Grizzly stops reporting it as a special revenue fund and reports its remaining resources in the general fund. The grant agreement still restricts the $400,000 to emergency services, so it is restricted fund balance there.\n\n**As unassigned fund balance of the general fund.** This gets the fund right but drops the constraint. Moving the money to the general fund does not remove the grantor's restriction. Only resources with no constraint at all are unassigned.\n\n**As assigned fund balance of the emergency services fund.** This keeps the fund and classifies the money by its future financing, the finance director's assigned transfers. The fund no longer qualifies, and in any case the $400,000 is grant money that the agreement still restricts, wherever it is reported.\n\n**As restricted fund balance of the emergency services fund.** This gets the classification right but keeps a fund that no longer qualifies. Once a government no longer expects restricted or committed revenue sources to provide a substantial portion of a fund's inflows, it stops reporting the fund as a special revenue fund.",
       "followups": [
         "What if the board committed a new tax to emergency services?",
         "Why aren't assigned transfers enough to keep the fund?",
         "Which other governmental funds can report restricted fund balance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01089.mcq-concept.v2",
+      "id": "MCQ-BAR-01089.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A special revenue fund exists only while restricted or committed revenue is expected to provide a substantial portion of its inflows. When that stops being true, the government stops reporting the fund. Its remaining resources move to the general fund and **keep their constraints**.\n\nGrizzly's grant ended and only assigned transfers remain, so the fund closes. The unspent $400,000 is still restricted by the grantor. The constraint follows the grantor, not the fund that happens to hold the money. See [Special Revenue Funds](/bar/governmental-transactions-and-items/fund-balances-and-components#special-revenue-funds).",
+      "text": "This question tests what happens when a special revenue fund loses its foundation.\n\nThe idea: a special revenue fund exists only because specific revenues are restricted or committed to its purpose and keep providing a substantial share of its inflows. That test is not passed once and forgotten. When the dedicated revenue goes away, so does the reason for a separate fund. But the money already in the fund does not lose its strings just because the fund closes.\n\nThe rule: if a government no longer expects a substantial portion of the fund's inflows to come from restricted or committed revenue sources, it stops reporting the fund as a special revenue fund and reports the fund's remaining resources in the general fund. The resources keep their constraints when they move.\n\n| Question | Grizzly's facts | Result |\n|---|---|---|\n| Does the fund still qualify? | Grant ended; only assigned transfers ahead | No, fold it into the general fund |\n| Does the $400,000 keep its constraint? | Grant agreement still restricts it | Yes, restricted |\n\nSo the $400,000 is restricted fund balance of the general fund. Classification follows the source of the constraint, the grantor, not the fund that happens to hold the money. See [Special Revenue Funds](/bar/governmental-transactions-and-items/fund-balances-and-components#special-revenue-funds).",
       "followups": [
         "Is the special revenue fund test checked every year?",
         "How would the restricted grant show in net position?",
         "What if the unspent grant money had no remaining restriction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01089.mcq-explain-choices": 2,
-    "MCQ-BAR-01089.mcq-concept": 2,
+    "MCQ-BAR-01089.mcq-explain-choices": 3,
+    "MCQ-BAR-01089.mcq-concept": 3,
     "MCQ-BAR-01089.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00408.mcq-concept.v2",
+      "id": "MCQ-BAR-00408.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Compare short-term sources by their effective annual rate: yearly cost, net of savings, divided by the money you can use.\n\nStated rates mislead. A compensating balance leaves part of the loan on deposit. A discounted loan takes interest up front. Factoring has fees and savings. A trade discount's cost is per period and must be annualized.\n\nSo the 7.5% loan costs more than the 8% discounted loan. Kodiak keeps no other money at that bank, so the balance counts fully. See [Comparing Short-Term Financing Sources](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#comparing-short-term-financing-sources).",
+      "text": "This question tests the one measure that puts every short-term source on the same footing: the effective annual rate.\n\nStated rates are not comparable, because terms change how much money the borrower can actually use and what it really pays. A compensating balance leaves part of the loan on deposit. A discounted loan deducts the interest up front. Factoring comes with fees and savings. A trade discount is a cost per period, not per year. The fix is the same for all of them: annual cost, net of any savings, divided by the money the company can actually use.\n\n| Source | Computation | Effective rate |\n|---|---|---:|\n| Discounted bank loan | 8% ÷ (1 - 0.08) | 8.70% |\n| Factoring | $46,000 ÷ $500,000 | 9.20% |\n| Bank loan, 20% compensating balance | 7.5% ÷ (1 - 0.20) | 9.38% |\n| Skipping 1/10, net 40 | 0.01 ÷ 0.99 × 365 ÷ 30 | 12.29% |\n\nThe discounted bank loan is cheapest. The compensating balance formula applies because Kodiak keeps no other money at that bank; if it already kept a balance there for its own needs, that loan would cost less. Rates also differ in quality: factoring buys credit protection and collection services along with the money. See [Comparing Short-Term Financing Sources](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#comparing-short-term-financing-sources).",
       "followups": [
         "Is commercial paper cheaper than these sources?",
         "Why might factoring be worth a higher rate?",
         "What does stretching payables really cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00408.mcq-explain-choices": 1,
-    "MCQ-BAR-00408.mcq-concept": 2,
+    "MCQ-BAR-00408.mcq-concept": 3,
     "MCQ-BAR-00408.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "023c1b09aa49",
   "answers": [
     {
-      "id": "MCQ-AUD-00196.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00196.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is cutoff, which means transactions are recorded in the correct period. Comparing recording dates with shipping dates around year-end tests that.\n\n**Occurrence.** This asks whether recorded sales happened. It is tested by vouching sales from across the year to support, not by checking dates near year-end.\n\n**Completeness.** This asks whether all sales were recorded. It is tested by tracing shipping documents into the sales journal. This test starts from recorded sales.\n\n**Classification.** This asks whether sales went to the proper accounts. The test is about dates.\n\n**Cutoff.** This is the answer. A Year 3 shipment recorded in Year 2 overstates Year 2 revenue. A Year 2 shipment recorded in Year 3 understates it.",
+      "text": "The answer is cutoff. The cutoff assertion is that transactions are recorded in the correct period, and comparing the recording dates of sales near year-end with their shipping dates tests exactly that.\n\n**Occurrence.** Vouching recorded sales to shipping documents tests whether the sales happened, and that test draws its sample from across the year. This test is aimed at the days around year-end and asks when the sales happened. A sale shipped on January 2, Year 3, really happened; the problem would be recording it in Year 2.\n\n**Completeness.** Completeness is tested by tracing shipping documents into the sales journal to find sales that were never recorded. This test starts from recorded sales and compares their dates with their shipments, so it is not looking for missing entries.\n\n**Classification.** Classification asks whether transactions were recorded in the proper accounts, such as sales rather than other income. This test concerns dates, not accounts.\n\n**Cutoff.** This is the answer. The sample straddles year-end, the last five days of Year 2 and the first five of Year 3, and the comparison is between the date each sale was recorded and the date it shipped. A Year 3 shipment recorded as a Year 2 sale would overstate Year 2 revenue, and a Year 2 shipment recorded in Year 3 would understate it.\n\nThe two clues that point to cutoff are the window around year-end and the comparison of dates. When both appear, the test is about the period, not about whether the sale is real or recorded.",
       "followups": [
         "Is cutoff an assertion about balances or transactions?",
         "How would a cutoff error affect Year 3's revenue?",
         "Why use shipping dates for the comparison?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00196.mcq-concept.v2",
+      "id": "MCQ-AUD-00196.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Assertions are management's claims in the financial statements, and the auditor designs procedures to test them. **Cutoff** means transactions are recorded in the correct period. A cutoff test looks just before and after year-end and compares each recording date with the date the event happened, usually shipment for a sale of goods.\n\n| Assertion | Question about the sales | Typical test |\n|---|---|---|\n| Occurrence | Did they happen? | Vouch recorded sales from across the year to support |\n| Completeness | Were they all recorded? | Trace shipping documents into the sales journal |\n| Cutoff | Right period? | Compare recording and shipping dates around year-end |\n| Classification | Right accounts? | Check the accounts used |\n\nCub's auditor is testing cutoff. See [Financial Statement Assertions](/aud/audit-planning-and-risk-assessment/planning-the-audit#financial-statement-assertions).",
+      "text": "This question tests the cutoff assertion. Assertions are the representations, explicit or implicit, that management makes when it presents financial statements, and the auditor designs procedures to address each one. For classes of transactions and events, such as sales, the assertions include occurrence, completeness, accuracy, cutoff, classification, and presentation.\n\n**Cutoff** means transactions are recorded in the correct period. Because a period ends at year-end, a cutoff test focuses on transactions just before and just after it. It compares the date each transaction was recorded with the date it took place, which for a sale of goods is usually the shipping date. Errors in either direction misstate both years: a sale recorded too early overstates the earlier year, and one recorded too late understates it.\n\nThe neighboring assertions ask different questions:\n\n| Assertion | Question about the sales | Typical test |\n|---|---|---|\n| Occurrence | Did they happen? | Vouch recorded sales from across the year to support |\n| Completeness | Were they all recorded? | Trace shipping documents into the sales journal |\n| Cutoff | Were they recorded in the right period? | Compare recording and shipping dates around year-end |\n| Classification | Were they recorded in the right accounts? | Check the accounts used |\n\nCub Entertainment's auditor selects sales recorded in the last five days of Year 2 and the first five days of Year 3 and compares each recording date with its shipping date. That is a cutoff test: it asks when the sales happened, not whether. See [Financial Statement Assertions](/aud/audit-planning-and-risk-assessment/planning-the-audit#financial-statement-assertions).",
       "followups": [
         "What are the transaction assertions under SAS 145?",
         "Which assertion does tracing shipping documents test?",
         "Does cutoff apply to purchases and expenses too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00196.mcq-explain-choices": 2,
-    "MCQ-AUD-00196.mcq-concept": 2,
+    "MCQ-AUD-00196.mcq-explain-choices": 3,
+    "MCQ-AUD-00196.mcq-concept": 3,
     "MCQ-AUD-00196.mcq-remember": 1
   }
 }
