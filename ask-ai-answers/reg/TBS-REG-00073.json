@@ -3,45 +3,45 @@
   "hash": "4fd2c17b0f7a",
   "answers": [
     {
-      "id": "TBS-REG-00073.tbs-concept.v1",
+      "id": "TBS-REG-00073.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Chapter 7 trades an individual's nonexempt property for a discharge of most debts that arose before the filing, but some property and some debts are treated differently.\n\n- **Automatic stay.** Filing halts lawsuits, garnishments, and most other collection, but not the collection of domestic support.\n- **The estate.** It takes the property owned at filing, plus an inheritance the debtor becomes entitled to within 180 days. Later wages and exempt property stay with the debtor.\n- **Discharge.** Domestic support, most student loans, recent income taxes, and debts obtained by fraud survive.\n- **Reaffirmation.** An agreement to keep paying counts only if made before the discharge, and the debtor has a limited time to rescind.\n\nDroste's letter has to apply each of these to dates and debts in the file. See [Discharge](/reg/business-law/debtor-creditor-relationships#discharge).",
+      "text": "Chapter 7 is a trade: an individual gives up nonexempt property and in return is freed from most debts that arose before the filing. The aim is a fresh start, so the law draws lines, mostly by date, around what goes in and what is wiped out.\n\n- **Who may file.** An individual with primarily consumer debts takes the means test only if income is above the state median. Being insolvent is not required.\n- **Automatic stay.** Filing halts lawsuits, garnishments, and other collection at once. The collection of child support and alimony goes on.\n- **The estate.** It holds what the debtor owned at filing, less exempt property. A homestead exemption protects equity, which is value minus the mortgage. Pay for work done after filing stays out, but an inheritance comes in if the debtor becomes entitled to it within 180 days after filing.\n- **Debts that survive.** Domestic support, most student loans (unless repaying them would be an undue hardship), income tax whose return was due within 3 years before filing, and debts obtained by fraud. A finding of fraud on one debt does not cancel the rest of the discharge.\n- **Reaffirmation.** A debtor may promise to keep paying a debt, but only in an agreement made before the discharge and filed with the court. The debtor may rescind until the discharge or 60 days after that filing, whichever is later.\n\nChapters 11 and 13 work differently: they rest on a plan to pay creditors over time.\n\nFor Droste's letter, check each sentence for the right chapter, the right rule, and the right dates, counting from the June 29, 2026, petition. See [Discharge](/reg/business-law/debtor-creditor-relationships#discharge).",
       "followups": [
         "What can cause a court to deny the whole discharge?",
-        "How does Chapter 13 treat wages earned after filing?",
-        "When can creditors force someone into bankruptcy?"
+        "Which other property received after filing enters the estate?",
+        "Who may file a Chapter 13 case?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00073.tbs-steps.v1",
+      "id": "TBS-REG-00073.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"Your income is below the state median\".** Keep it. The Case Summary shows $58,000 against a median of $66,500, so the means test raises no presumption of abuse.\n2. **\"You must also pay your creditors\".** Delete it. A plan paid from future wages belongs to Chapter 13, not Chapter 7.\n3. **\"Your filing stopped Crestlake's lawsuit\".** Replace it with the version that leaves out child support. The automatic stay halts the lawsuit and the garnishment, but not the collection of domestic support.\n4. **\"Your $45,000 of equity\".** Keep it. Equity is $310,000 - $265,000 = $45,000, which is within the $60,000 exemption.\n5. **\"The $19,400 of wages\".** Replace it with the version that gives Droste the wages and the estate the $25,000. Pay for work done after filing stays out of a Chapter 7 estate. The cousin died 141 days after filing, within the 180 days, so the inheritance comes in.\n6. **\"It also released you from your student loans\".** Replace it with the version about undue hardship. Student loans survive unless the court finds one, whatever their age.\n7. **\"You also still owe your income tax\".** Replace it with the version that keeps 2025 and discharges 2021. Tax survives if its return was due within three years before the June 29, 2026, petition. Only the 2025 return, due April 15, 2026, was.\n8. **\"You also still owe Skylark\".** Keep it. The court found that the loan was obtained with a false statement.\n9. **\"Your right to rescind\".** Replace it with November 9, 2026. The right lasts until the later of the October 6 discharge or 60 days after the September 10 filing of the agreement.\n10. **\"You also reaffirmed your Pinnace card\".** Replace it with the version that says the agreement came after the discharge. It was signed on October 20, two weeks too late.",
+      "text": "1. **\"Your income is below the state median\".** Keep it. The Case Summary shows $58,000 against a $66,500 median, and only an individual above the median has to pass the means test.\n2. **\"You must also pay your creditors\".** Delete it. A plan of three to five years paid from future wages is Chapter 13. None of the other versions is true in Chapter 7 either, so the sentence should go.\n3. **\"Your filing stopped Crestlake's lawsuit\".** Replace it with the version that says the filing stopped the lawsuit and the garnishment, but not the collection of child support. The stay covers lawsuits already begun, but it never stops the collection of domestic support.\n4. **\"Your $45,000 of equity\".** Keep it. Equity is $310,000 - $265,000 = $45,000, within the $60,000 exemption. Comparing the exemption with the $310,000 value would be wrong, because the mortgage lender's share was never Droste's to protect.\n5. **\"The $19,400 of wages\".** Replace it with the version that reverses the two: the wages are Droste's to keep, and the $25,000 belongs to the estate. The wages were for work after filing. The cousin died on November 17, 141 days after June 29 and so within 180 days. The February payment date does not matter, because the right to the money arose at the death.\n6. **\"It also released you from your student loans\".** Replace it with the version that says the loans remain unless the court finds undue hardship. Their age no longer matters, and the Schedule of Debts says that Droste has not asked for a ruling.\n7. **\"You also still owe your income tax\".** Replace it with the version that keeps 2025 and discharges 2021. Three years before the petition is June 29, 2023. The 2025 return was due after that, on April 15, 2026. The 2021 return was due on April 18, 2022, and was honest and filed on time.\n8. **\"You also still owe Skylark\".** Keep it. The court found that a false written statement of income got the loan, so that debt survives. The other debts are unaffected.\n9. **\"Your right to rescind\".** Replace it with the version that ends the right on November 9, 2026. The agreement was filed on September 10, and 60 days later is November 9, which is later than the October 6 discharge.\n10. **\"You also reaffirmed your Pinnace card\".** Replace it with the version that says the agreement is not enforceable because it was made after the discharge. Droste signed on October 20, two weeks too late, so the $14,300 stays discharged. An unsecured debt can be reaffirmed, so the lack of collateral is not the reason.",
       "followups": [
         "What if the cousin had died in January 2027?",
-        "Could Droste still ask for a hardship ruling?",
-        "What happens to the car if Droste stops paying Gantry?"
+        "What if Droste's home equity had been $75,000?",
+        "What if the car agreement had been filed in July?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00073.tbs-exhibits.v1",
+      "id": "TBS-REG-00073.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Case Summary.** The opening passages about Chapter 7 and the means test are checked against the income and the state median. The passage about the house is checked against its value, the mortgage, and the exemption. Keep the filing and discharge dates at hand, because most other passages depend on them. The 2015 case and the counseling date change nothing.\n\n**Schedule of Debts.** The passages on student loans, income tax, and Skylark are checked here. For each debt, read the note and not the amount. The tax returns' due dates matter, and so does what the court has or has not decided.\n\n**Events After Filing.** The passage on collection efforts is checked against the July events. The one on money received or expected is checked against the date of the cousin's death and the line about wages. The two on reaffirmation are checked against when each agreement was signed and filed. The date on which the executor expects to pay is not the one to use.",
+      "text": "**Case Summary.** This is for the opening sentences and the house, and its dates are used throughout.\n\n- **Petition and discharge dates.** Every time limit in the letter runs from one of these, so keep both at hand.\n- **Income and state median.** Compare them for the sentence on the means test. Primarily consumer debts are what bring that test into play.\n- **House, mortgage, and exemption.** Work out the equity first, then compare it with the exemption.\n- **Credit counseling and the 2015 case.** Both only show that Droste could file and receive a discharge. They change no answer.\n\n**Schedule of Debts.** This is for the paragraph on debts that remain. Read the notes, not the amounts.\n\n- **Student loans.** Decide whether the age of the loans or the missing hardship ruling is the fact that counts.\n- **The two IRS lines.** Take each due date and count back from the petition. Treat the two years separately.\n- **Skylark.** Note what the court found, and ask how far that finding reaches.\n- **Danae Droste.** The kind of debt matters for the sentence on collection efforts.\n- **Gantry and Pinnace.** One loan is secured and the other is not. Decide whether that affects a reaffirmation.\n\n**Events After Filing.** This is for collection, new money, and the two reaffirmations.\n\n- **The three July events.** For each, ask whether the automatic stay reaches that kind of collection.\n- **The two agreements.** Note when each was signed and filed, and compare those dates with the discharge. For the right to rescind, work out both possible end dates before you choose.\n- **The cousin's will.** Two dates appear, the death and the expected payment. Decide which one gives the right to the money, then count from the petition.\n- **The line on wages.** Note when the work was done.",
       "followups": [
-        "Which debts survive a Chapter 7 discharge?",
-        "What must a reaffirmation agreement include?",
-        "Does bankruptcy stop a criminal case?"
+        "What makes a reaffirmation agreement enforceable?",
+        "Does the automatic stay stop a criminal case?",
+        "Which taxes besides recent ones survive a discharge?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00073.tbs-concept": 1,
-    "TBS-REG-00073.tbs-steps": 1,
-    "TBS-REG-00073.tbs-exhibits": 1
+    "TBS-REG-00073.tbs-concept": 2,
+    "TBS-REG-00073.tbs-steps": 2,
+    "TBS-REG-00073.tbs-exhibits": 2
   }
 }

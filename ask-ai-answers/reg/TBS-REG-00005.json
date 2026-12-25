@@ -3,45 +3,45 @@
   "hash": "55140892e941",
   "answers": [
     {
-      "id": "TBS-REG-00005.tbs-concept.v1",
+      "id": "TBS-REG-00005.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The strength of the authority behind a position decides whether disclosure is needed to avoid the substantial understatement penalty.\n\n- **Substantial authority.** The weight of authority for it is substantial compared with the weight against. No disclosure is needed.\n- **Reasonable basis only.** It is protected only if adequately disclosed: on Form 8275, or Form 8275-R if contrary to a regulation.\n- **Neither.** Disclosure does not help.\n\nStatutes, regulations, rulings, and court decisions count as authority. Journal articles and counsel's opinions do not. A decision from the taxpayer's own appeals court is substantial authority by itself.\n\nWeigh each position separately. See [Standards for Return Positions](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#standards-for-return-positions).",
+      "text": "A taxpayer may take a position that the IRS disputes, but the weaker its support, the more openly it has to be taken. The support sets the disclosure, and both decide whether the position counts toward the substantial understatement penalty.\n\n- **Substantial authority.** The authorities for the position are substantial in weight compared with those against it. It is left out of the understatement, disclosed or not. A decision for the taxpayer from the court of appeals that would hear its case is enough by itself.\n- **Reasonable basis only.** The position rests on some real authority but is outweighed. It is left out only if it is adequately disclosed, on Form 8275, or on Form 8275-R if it is contrary to a regulation.\n- **Neither.** Disclosure does not help.\n\n**What counts as authority.** The Code, regulations, rulings, and court decisions count, and a source can carry weight without binding anyone. Articles and opinions of counsel do not, however persuasive. An old case also loses its weight when Congress changes the law it applied.\n\n**Who is bound.** The Tax Court follows the court of appeals to which the case would go, which for a corporation depends on its principal place of business. A decision from another circuit is still weighed, but it does not control.\n\n**The test.** For a C corporation, an understatement is substantial if it exceeds the lesser of 10% of the correct tax (or $10,000, if greater) or $10,000,000.\n\nFor each Larchmont position, list what is on each side, strike what is not authority, and note whether a regulation stands in the way. See [Standards for Return Positions](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#standards-for-return-positions).",
       "followups": [
-        "What is the Golsen rule?",
-        "How does the Tax Court treat its own summary opinions?",
-        "What makes disclosure adequate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-REG-00005.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Binding decision (first table, B2).** The Client Profile puts Larchmont's principal place of business in Texas, so its appeals go to the Fifth Circuit. The Tax Court follows that court's decision, even over its own earlier opinions.\n2. **Authority against (first table, B3).** A proposed regulation binds no one until it is adopted, but it still counts as authority, and this one would deny the deduction. The journal article also argues against the deduction, but an article is not authority. Choose the proposed regulation.\n3. **Kiln payment (second table, B2, C2).** The Fifth Circuit decision is substantial authority by itself. Choose Substantial authority and No disclosure is needed.\n4. **Dallas payment (B3, C3).** The Code, as amended in 2017, says a government's contribution is not a contribution to capital. The 1990s cases applied the old law, and the article and counsel's letter are not authority. Choose Neither substantial authority nor a reasonable basis, and Disclosure will not help.\n5. **Certification fee (B4, C4).** The District Court decision gives a reasonable basis, but the regulation and Tax Court opinion outweigh it, so authority is not substantial. Because it is contrary to a regulation, disclose on Form 8275-R.\n6. **Relining (B5, C5).** The Arizona decision gives a reasonable basis, but the ruling and Tax Court opinion outweigh it, so it falls short of substantial authority. Disclose on Form 8275.\n7. **Understatement (third table, B2).** With all four positions disallowed, taxable income is $6,400,000 + $2,300,000 + $1,150,000 + $450,000 + $620,000 = $10,920,000. The correct tax is 21% of that, or $2,293,200. Less the $1,344,000 shown, the understatement is $949,200. Only the kiln payment has substantial authority, so remove its tax, 21% × $2,300,000 = $483,000: $949,200 - $483,000 = $466,200.\n8. **Threshold (third table, B3).** For a C corporation it is the lesser of $10,000,000 or the greater of $10,000 and 10% of the correct tax: 10% × $2,293,200 = $229,320.",
-      "followups": [
-        "How much would the substantial understatement penalty be?",
-        "What would change if Larchmont attached both disclosure forms?",
-        "What happens to authority when the IRS announces nonacquiescence?"
+        "What disclosure does a reportable transaction need?",
+        "How do courts treat Treasury regulations since 2024?",
+        "How does more likely than not differ from substantial authority?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00005.tbs-exhibits.v2",
-      "preset": "tbs-exhibits",
-      "text": "**Memo from Tax Manager.** This drives the four positions in the second table and the amounts in the third. For each, note the authority on both sides, its court and date, whether a later statute changed the law, and whether the position contradicts a regulation or only a ruling.\n\n**Research Notes.** These are for the first table and the kiln payment's row. For each source, note the court or issuer, which way it points, and whether it can be weighed as authority.\n\n**Client Profile.** Use the principal place of business to find the appeals court. The draft taxable income and tax start the third table. The note on tax shelters and reportable transactions rules out their special rules.",
+      "id": "TBS-REG-00005.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Binding decision (first table, B2).** Larchmont's only plant and principal place of business are in Dallas, so an appeal would go to the Fifth Circuit. The Tax Court follows that court even over its own opinions: **Fifth Circuit Court of Appeals decision**.\n2. **Authority against, binding no one (B3).** A proposed regulation binds nobody until it is adopted, but it is weighed as authority, and this one would deny the deduction: **Proposed Treasury regulation**. The journal article also argues against it, but an article is not authority.\n3. **Kiln decommissioning (second table, B2 and C2).** The Fifth Circuit's decision is enough by itself, and the ruling, the final regulation, and the regular opinion add to it. Choose **Substantial authority** and **No disclosure is needed**.\n4. **City of Dallas payment (B3 and C3).** The Code now says that a government's contribution is not a contribution to capital. The two 1990s cases applied the old law, and the article and counsel's letter are not authority. Choose **Neither substantial authority nor a reasonable basis** and **Disclosure will not help**.\n5. **Certification fee (B4 and C4).** The Colorado decision is real authority. But it is on appeal, and a final regulation and a Tax Court regular opinion outweigh it. Choose **Reasonable basis, but not substantial authority**. The position is contrary to a regulation, so choose **Disclose on Form 8275-R**.\n6. **Kiln relining (B5 and C5).** The Arizona decision supports it, but a revenue ruling on nearly the same facts and a Tax Court regular opinion outweigh one district court. Choose **Reasonable basis, but not substantial authority**. The conflict is with a ruling, not a regulation, so choose **Disclose on Form 8275**.\n7. **Understatement (third table, B2).** With all four disallowed, taxable income is $6,400,000 + $2,300,000 + $1,150,000 + $450,000 + $620,000 = $10,920,000. The correct tax is 21% × $10,920,000 = $2,293,200, and $2,293,200 - $1,344,000 = $949,200. Only the kiln decommissioning payment comes out, since it has substantial authority: 21% × $2,300,000 = $483,000, and $949,200 - $483,000 = **$466,200**. Positions 3 and 4 stay in because nothing was disclosed. Position 2 would stay in even if it had been.\n8. **Threshold (B3).** 10% of the correct tax is 10% × $2,293,200 = **$229,320**, which is more than $10,000 and less than $10,000,000. Using the $1,344,000 shown on the return would give $134,400, but the test uses the tax that should have been shown.",
       "followups": [
-        "Which sources count as authority for a tax position?",
-        "When must the Tax Court follow an appeals court?",
-        "What is a reasonable basis?"
+        "What if Larchmont's only plant were in California?",
+        "What if both disclosure forms had been attached?",
+        "How would the threshold differ for an individual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00005.tbs-exhibits.v3",
+      "preset": "tbs-exhibits",
+      "text": "**Memo from Tax Manager.** This gives three of the four positions in full and every amount for the third table.\n\n- **Kiln decommissioning payment.** Only the amount is here. Its sources are in the research notes.\n- **City of Dallas payment.** Compare the dates of the cases with the date Congress changed the Code. Then ask which of the other two sources can be weighed at all.\n- **Certification fee.** List the regulation and the two court decisions, and note what has happened to the Colorado case since. What the position conflicts with decides which form would be used.\n- **Kiln relining.** Do the same with the ruling and the two decisions. The last sentence says what the position is contrary to.\n\n**Research Notes.** These are for the first table and the kiln decommissioning row.\n\n- **What each source is.** Sort them into those that count as authority and those that do not, before you read what they say.\n- **Which way each points.** Weigh the ones that count against each other.\n- **Courts of appeals.** The two disagree. Use the client's location to see which one matters more.\n- **The summary opinion and the private letter ruling.** Ask whether either one can bind a court in Larchmont's case.\n\n**Client Profile.** This connects the law to Larchmont.\n\n- **Principal place of business.** It fixes the court of appeals.\n- **Draft taxable income and tax.** Add back the disallowed items to the first to find the correct tax, then compare that with the second. Decide which tax figure the threshold uses.\n- **No tax shelter or reportable transaction, and complete records.** These rule out the special rules, so disclosure can work where the support is strong enough.\n- **Gross receipts.** They change no answer.",
+      "followups": [
+        "Which sources bind the IRS but not a court?",
+        "What does nonacquiescence tell a taxpayer?",
+        "When is a Tax Court opinion precedent?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00005.tbs-concept": 1,
-    "TBS-REG-00005.tbs-steps": 2,
-    "TBS-REG-00005.tbs-exhibits": 2
+    "TBS-REG-00005.tbs-concept": 2,
+    "TBS-REG-00005.tbs-steps": 3,
+    "TBS-REG-00005.tbs-exhibits": 3
   }
 }
