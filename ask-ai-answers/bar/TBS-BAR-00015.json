@@ -3,45 +3,45 @@
   "hash": "388b32a26752",
   "answers": [
     {
-      "id": "TBS-BAR-00015.tbs-concept.v1",
+      "id": "TBS-BAR-00015.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A short-term decision turns on relevant costs and revenues: only the future amounts that differ between the choices.\n\n- **Make or buy.** Count the costs that buying would avoid, plus any income the freed space could earn. Fixed costs that continue either way do not count.\n- **Special order.** At capacity, add the contribution margin lost on displaced sales to the order's own variable costs.\n- **Lease or buy.** Discount the after-tax cash flows of each at the after-tax cost of borrowing, since leasing takes the place of a loan.\n\nHalvard's unit costs include fixed overhead, so separate what changes from what does not. See [Relevant Costs: Make, Buy, or Replace](/bar/business-analysis-prospective/investment-alternatives#relevant-costs-make-buy-or-replace).",
+      "text": "A choice between two courses of action turns on what differs between them. A cost that will be paid either way cannot favor one over the other, however carefully the accounting system assigns it to a unit. That is why a full cost per unit can mislead.\n\n- **Make or buy.** The cost of making is only what buying would avoid: variable costs, plus any fixed cost that would really stop. If the space could earn something else, that income is given up by making, so it counts as a cost of making too. This is an opportunity cost.\n- **Special order.** Start with the order's own variable costs, adjusted for anything that differs from a regular sale. With idle capacity, any price above that adds to income. Once the plant is full, the order also costs the contribution margin on the regular sales it pushes out.\n- **Lease or buy.** Both choices finance the same equipment, and leasing takes the place of borrowing. So discount after-tax cash flows at the after-tax cost of debt. Lease payments are deductible. A buyer deducts depreciation and interest instead. Discounted at the after-tax loan rate, the after-tax loan payments are worth exactly the amount borrowed.\n\nThe same comparison gives a break-even price: the amount at which the company is equally well off either way. The numbers do not settle everything, since quality, delivery, and obsolescence matter as well.\n\nFor Halvard, separate the fixed overhead that would stop from the part that would go on, compare the order with idle capacity, and choose the discount rate before you use a factor. See [Relevant Costs: Make, Buy, or Replace](/bar/business-analysis-prospective/investment-alternatives#relevant-costs-make-buy-or-replace).",
       "followups": [
-        "Why can full cost per unit mislead a decision?",
-        "How does capacity change a special-order decision?",
-        "What qualitative factors matter when buying a component?"
+        "How is a system replacement decision analyzed?",
+        "Does an old asset's book value matter in a replacement?",
+        "What qualitative factors could favor making a component?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00015.tbs-steps.v1",
+      "id": "TBS-BAR-00015.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Relevant make cost (B2).** From the Component Cost Report, add materials, labor, variable overhead, and the avoidable supervisor salary of $80,000 ÷ 40,000 = $2: $9 + $7 + $3 + $2 = $21.00.\n2. **Buying (B3).** Buying avoids $21 × 40,000 = $840,000 of costs and earns $60,000 of rent, $900,000 in all. It costs $21.50 × 40,000 = $860,000, so income rises $40,000.\n3. **Highest price (B4).** Halvard is no worse off if the purchase costs no more than that $900,000: $900,000 ÷ 40,000 = $22.50.\n4. **Lost margin (B6).** Only 6,000 pumps of capacity are idle, so the 10,000-pump order displaces 4,000 regular sales. Each loses $180 - $110 = $70, or $280,000.\n5. **Order profit (B7).** Its variable cost is $110 - $10 commission + $4 fittings = $104. Margin of 10,000 × ($140 - $104) = $360,000, less $280,000 lost, gives $80,000.\n6. **Lowest price (B8).** The price must cover the $104 cost plus the lost margin of $280,000 ÷ 10,000 = $28 per pump, so it is $132.00.\n7. **Leasing (B10).** Discount at the after-tax borrowing rate, 8% × 75% = 6%. The after-tax payment is $124,000 × 75% = $93,000, and $93,000 × 3.465 = $322,245.\n8. **Buying benches (B11).** The loan payments are worth the $400,000 borrowed. Subtract the present value of the depreciation tax saving, $100,000 × 25% = $25,000 a year. That is $25,000 × 3.465 = $86,625, leaving $313,375.\n9. **Lease or buy (second table, B2).** Choose buy, because its after-tax cost has the lower present value: $313,375 against $322,245.",
+      "text": "1. **Relevant cost of making (first table, B2).** The cost report shows which costs would stop: materials $9 + labor $7 + variable overhead $3, plus the supervisor's salary, $80,000 ÷ 40,000 = $2. The total is **$21.00**. The other $6 of fixed overhead is depreciation and plant costs that go on either way.\n2. **Effect of buying (B3).** Buying avoids $21 × 40,000 = $840,000 and brings in $60,000 of rent, $900,000 in all. It costs $21.50 × 40,000 = $860,000. Income rises by **$40,000**. On the $27 full cost, buying would seem to save $5.50 a unit, or $220,000, which counts savings that will not happen.\n3. **Highest price (B4).** Halvard breaks even when the purchases cost the same $900,000: $900,000 ÷ 40,000 = **$22.50**.\n4. **Lost margin (B6).** The email gives capacity of 50,000 pumps and budgeted sales of 44,000, so 6,000 are free. The order for 10,000 displaces 4,000 regular sales, each worth $180 - $110 = $70: 4,000 × $70 = **$280,000**.\n5. **Effect of the order (B7).** A pump for this order costs $110 - $10 commission + $4 fittings = $104. The order earns 10,000 × ($140 - $104) = $360,000. Less the $280,000 lost, income rises by **$80,000**. Fixed overhead of $1,500,000 is the same with or without the order, so the $30 a pump stays out.\n6. **Lowest price (B8).** Each pump must cover its own $104 and a share of the lost margin, $280,000 ÷ 10,000 = $28: **$132.00**. Stopping at $104 would be right only if the whole order fitted into idle capacity.\n7. **Leasing (B10).** The loan rate in the lease quote is 8%, so the after-tax cost of debt is 8% × (1 - 25%) = 6%. The after-tax payment is $124,000 × 75% = $93,000. $93,000 × 3.465 = **$322,245**.\n8. **Buying the benches (B11).** At 6%, the after-tax loan payments are worth the $400,000 borrowed. Depreciation of $400,000 ÷ 4 = $100,000 saves $25,000 of tax a year, worth $25,000 × 3.465 = $86,625. The cost is $400,000 - $86,625 = **$313,375**.\n9. **Lease or buy (second table, B2).** Buying costs $322,245 - $313,375 = $8,870 less, so choose **Buy: its after-tax cost has the lower present value**. Avoiding the outlay is no reason to lease, because the bank would lend the full price.",
       "followups": [
-        "Why discount at the after-tax cost of debt?",
-        "Why is the $30 fixed overhead per pump ignored?",
-        "How does depreciation reduce the cost of buying?"
+        "What if the overseas order were for only 6,000 pumps?",
+        "What if the supervisor would be moved, not laid off?",
+        "What if the lease included maintenance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00015.tbs-exhibits.v1",
+      "id": "TBS-BAR-00015.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Component Cost Report.** This drives the first three amounts. For each cost, decide whether buying would stop it. Read the note on the fixed overhead, including the supervisor, and note the volume, the supplier's price, and the space rent.\n\n**Email from VP of Sales.** Use it for the order rows. Check the plant capacity against budgeted sales, the price and variable cost, and the changes to commission and fittings. Then decide whether the fixed overhead changes with the order.\n\n**Lease Quote.** Use it for the bench rows and the second table. Take the purchase price, lease payments, depreciation method, tax rate, and loan rate, then decide which discount factor applies. Maintenance is the same either way, so you can skip it.",
+      "text": "**Component Cost Report.** This is for the first three amounts.\n\n- **The four cost elements.** For each one, ask whether it would stop if Halvard bought the housing.\n- **The paragraph on fixed overhead.** It splits the fixed amount into parts with different futures. Turn the part that would stop into an amount per unit with the budgeted volume.\n- **Brisk's offer and the floor space.** Set the supplier's price against your relevant cost. Then decide which side of the comparison the lease income belongs on. It matters for the change in income and for the highest price, but the first row leaves it out.\n\n**Email from VP of Sales.** This is for the special order.\n\n- **Capacity and budgeted sales.** Compare the order with the room left in the plant. The last paragraph tells you what happens to regular orders that do not fit.\n- **The regular price and variable cost.** Use them for the margin on a regular sale.\n- **The commission and the fittings.** Adjust the variable cost for this order only.\n- **Fixed overhead.** Ask whether the yearly total depends on the order before you use the amount per pump.\n- **The distributor's markets.** These tell you whether regular prices would suffer.\n\n**Lease Quote.** This is for the last two amounts and the final question.\n\n- **The loan rate and the tax rate.** Use the two together to choose a row of the factor table.\n- **The lease payments.** Take them after tax.\n- **The purchase price and the depreciation.** Find what the loan is worth today and what the depreciation saves in tax.\n- **Maintenance.** It is the same under both choices, so it changes no answer.",
       "followups": [
-        "Which costs are avoidable in a make-or-buy?",
-        "How do I know whether capacity is a limit?",
-        "Which rate fits a lease-or-buy decision?"
+        "What makes a fixed cost avoidable?",
+        "What is an opportunity cost?",
+        "What qualitative factors could favor leasing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00015.tbs-concept": 1,
-    "TBS-BAR-00015.tbs-steps": 1,
-    "TBS-BAR-00015.tbs-exhibits": 1
+    "TBS-BAR-00015.tbs-concept": 2,
+    "TBS-BAR-00015.tbs-steps": 2,
+    "TBS-BAR-00015.tbs-exhibits": 2
   }
 }

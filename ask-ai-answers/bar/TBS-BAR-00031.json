@@ -3,45 +3,45 @@
   "hash": "0573f64076ce",
   "answers": [
     {
-      "id": "TBS-BAR-00031.tbs-concept.v2",
+      "id": "TBS-BAR-00031.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A lessor classifies each lease as sales-type, direct financing, or operating, and that choice drives its income and balance sheet.\n\n- **Sales-type.** Any one of five criteria is enough. Ownership transfers, a purchase option is reasonably certain to be exercised, or the term covers a major part of the economic life. The payments plus any residual the lessee guarantees are worth substantially all of fair value. Or the asset is too specialized for the lessor to use otherwise.\n- **Direct financing.** If none is met, count a residual guaranteed by an unrelated third party too. The lease is direct financing if the total is now worth substantially all of fair value and collection is probable.\n- **Operating.** Every other lease. The asset stays on the lessor's books, and lease income is straight-line.\n\nArdent's three leases have different residual guarantees, and who guarantees matters. See [How a Lessor Classifies a Lease](/bar/technical-accounting-combinations-and-reporting/leases#how-a-lessor-classifies-a-lease).",
+      "text": "A lessor's accounting depends on how much of the asset it has really given up. If the lease passes most of the asset's value to the lessee, it is much like a sale on credit. If not, the lessor is simply renting out something it still owns.\n\n**Classification takes up to two tests**\n\n- **Sales-type.** One of five criteria is enough: title transfers, a purchase option is reasonably certain to be used, the term is a major part of the remaining economic life, the asset has no other use to the lessor, or the present value is substantially all of fair value. That present value counts the payments and any residual the lessee guarantees.\n- **Direct financing.** If none is met, add a residual guaranteed by an unrelated third party and test the present value again. Collection must also be probable.\n- **Operating.** This is what remains.\n\n**Measurement follows**\n\n- **Sales-type.** The net investment is the lease receivable plus the unguaranteed residual, both at present value. A residual that no one guarantees has not been sold, so revenue and cost of goods sold both leave it out. Interest is earned on the whole net investment. Commissions are expensed at once when fair value differs from carrying amount.\n- **Operating.** The lessor keeps the asset and depreciates it. Fixed payments are income evenly over the term, whatever the timing of the cash, and commissions are spread the same way.\n\nFor Ardent, look at who guarantees each residual, and for how much. Two leases that look alike can part ways on that fact alone. See [How a Lessor Classifies a Lease](/bar/technical-accounting-combinations-and-reporting/leases#how-a-lessor-classifies-a-lease).",
       "followups": [
-        "What is an unguaranteed residual asset?",
-        "How does a manufacturer measure selling profit on a sales-type lease?",
-        "When does a lessor expense initial direct costs immediately?"
+        "What happens to profit in a direct financing lease?",
+        "What if collection is not probable in a sales-type lease?",
+        "How does a lessor treat variable lease payments?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00031.tbs-steps.v2",
+      "id": "TBS-BAR-00031.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Lease 1 (first table, B2).** The Lease Summary shows that the term is only 62.5% of the economic life. But the payments are worth $90,000 × 4.100197 = $369,018, and Ostrander's guaranteed residual $40,000 × 0.712986 = $28,519. Together they are $397,537. That is 96.5% of the $411,797 fair value, so the lease is sales-type.\n2. **Lease 2 (B3).** The term is 25% of the crane's life. Discounting each year's payment at 6% gives $217,841, only 36% of fair value. No residual is guaranteed, so it is an operating lease.\n3. **Lease 3 (B4).** The term is 40% of the economic life, and the payments are worth $52,000 × 3.312127 = $172,231, only 83.9% of fair value, so it is not sales-type. The insurer's guarantee is worth $45,000 × 0.735030 = $33,076. Adding it gives $172,231 + $33,076 = $205,307, all of fair value. Collection is probable, so it is direct financing.\n4. **Lease 1 revenue and cost (second table, B2, B3).** Revenue is the $397,537 lease receivable, which is below fair value. The unguaranteed residual is $60,000 - $40,000 = $20,000, worth $20,000 × 0.712986 = $14,260 today. Cost of goods sold is $310,000 - $14,260 = $295,740.\n5. **Interest and net investment (B4, B5).** The net investment includes the unguaranteed residual, so it starts at $397,537 + $14,260 = $411,797. Interest is $411,797 × 7% = $28,826. The year-end balance is $411,797 + $28,826 - $90,000 = $350,623.\n6. **Lease 2 income (third table, B2).** An operating lessor spreads the rising payments evenly over the three years: ($70,000 + $80,000 + $96,000) ÷ 3 = $82,000.\n7. **Commission and accrual (B3, B4).** The broker's commission is expensed over the term: $9,000 ÷ 3 = $3,000. Income of $82,000 exceeds the $70,000 received, so accrued rent is $12,000.",
+      "text": "1. **Lease 1 classification (first table, B2).** The lease summary gives a term of 5 ÷ 8 = 62.5% of the economic life, below the 75% in the controller's policy. Now test present value. The payments are $90,000 × 4.100197 = $369,018, and the residual Ostrander guarantees is $40,000 × 0.712986 = $28,519. Together: $397,537, or 96.5% of the $411,797 fair value. It is a **Sales-type lease**. Without the guarantee, the payments alone would be 89.6%, just short.\n2. **Lease 2 classification (B3).** The term is 3 ÷ 12 = 25% of the life. The payments differ, so discount each one: $70,000 × 0.943396 + $80,000 × 0.889996 + $96,000 × 0.839619 = $217,841, about 36% of $600,000. No one guarantees a residual, so the second test fails as well. It is an **Operating lease**.\n3. **Lease 3 classification (B4).** The term is 4 ÷ 10 = 40%. The payments are $52,000 × 3.312127 = $172,231, or 83.9% of $205,307. An insurer's guarantee does not count here, so no sales-type criterion is met. It does count in the second test: $45,000 × 0.735030 = $33,076, and $172,231 + $33,076 = $205,307, all of fair value. Collection is probable, so it is a **Direct financing lease**.\n4. **Lease 1 revenue (second table, B2).** Revenue is the lower of fair value, $411,797, and the lease receivable: **$397,537**.\n5. **Lease 1 cost of goods sold (B3).** Ostrander guarantees $40,000 of the $60,000 residual, so $20,000 is unguaranteed, worth $20,000 × 0.712986 = $14,260. Ardent has not sold that part: $310,000 - $14,260 = **$295,740**.\n6. **Lease 1 interest (B4).** The net investment includes both parts: $397,537 + $14,260 = $411,797. Interest is $411,797 × 7% = **$28,826**. The $6,000 commission does not join it, because fair value differs from carrying amount.\n7. **Lease 1 net investment at year-end (B5).** $411,797 + $28,826 - $90,000 = **$350,623**.\n8. **Lease 2 income (third table, B2).** Spread the rising payments evenly: ($70,000 + $80,000 + $96,000) ÷ 3 = **$82,000**. Recording the $70,000 received would be cash-basis income.\n9. **Lease 2 commission (B3).** An operating lessor defers it and expenses it over the term: $9,000 ÷ 3 = **$3,000**.\n10. **Accrued rent (B4).** Income earned less cash received is $82,000 - $70,000 = **$12,000**. The $50,000 of depreciation is a separate expense and does not affect it.",
       "followups": [
-        "Why doesn't the insurer's guarantee count in the sales-type test?",
-        "What happens to the $6,000 commission on Lease 1?",
-        "How does the accrued rent reverse in later years?"
+        "What is the accrued rent balance at the end of Year 2?",
+        "What if Ostrander had guaranteed the full $60,000?",
+        "What does Ardent record when Lease 3 begins?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00031.tbs-exhibits.v1",
+      "id": "TBS-BAR-00031.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Lease Summary.** Test each lease's term against the economic life, and its payments against fair value. Read each residual row closely: decide whether a guarantee exists and who gives it. Check the facts about ownership, purchase options, specialized assets, and collection. Lease 1's fair value and carrying amount feed the second table. Lease 2's uneven payments feed the third.\n\n**Present Value Factors.** Match the rate and periods to each lease. Use annuity factors for level payments and single-sum factors for a residual or uneven payments.\n\n**Email from Controller.** The 75% and 90% policy drives the classifications. Decide how each commission is treated based on that lease's classification. The crane's depreciation affects none of the amounts asked for. Ostrander's credit upgrade and Ardent's 5.5% borrowing rate can be skipped.",
+      "text": "**Lease Summary.** This has the facts for all three classifications.\n\n- **Lease term and remaining economic life.** Divide one by the other for each lease, and compare the result with the policy in the controller's email.\n- **Payments.** Two leases have level payments, and one does not. That decides which kind of factor to use.\n- **Residual value.** Read this row slowly. For each lease, note the amount expected, the amount guaranteed, and who gives the guarantee. The answers feed the classification tests and the split of Lease 1's residual.\n- **Fair value and carrying amount.** Fair value is the base of the present value test. For Lease 1, the two together also bear on revenue, on cost of goods sold, and on how a commission is treated.\n- **The sentence below the table.** It deals with several criteria at once, and with collection. Note where collection enters the tests.\n\n**Present Value Factors.** Match the rate and the number of periods to each lease.\n\n- **Annuity factors.** These are for level payments.\n- **Factors for $1.** These are for a residual, or for payments that change from year to year.\n\n**Email from Controller.** This adds the policy and the costs of signing the leases.\n\n- **The 75% and 90% policy.** Use it as the benchmark for the term and present value tests.\n- **The two commissions.** Each belongs to a different lease. Settle the classification first, because it decides whether a commission is expensed at once or over time.\n- **The crane's depreciation.** Ask whether any amount in the third table includes it.\n- **Ostrander's credit rating and Ardent's 5.5% borrowing rate.** These change no answer. A lessor uses the rate implicit in the lease.",
       "followups": [
-        "What are the five sales-type lease criteria?",
-        "Which discount rate does a lessor use?",
-        "What makes a cost an initial direct cost?"
+        "What are the five sales-type criteria?",
+        "Why does a lessor use the rate implicit in the lease?",
+        "What is an unguaranteed residual asset?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00031.tbs-concept": 2,
-    "TBS-BAR-00031.tbs-steps": 2,
-    "TBS-BAR-00031.tbs-exhibits": 1
+    "TBS-BAR-00031.tbs-concept": 3,
+    "TBS-BAR-00031.tbs-steps": 3,
+    "TBS-BAR-00031.tbs-exhibits": 2
   }
 }

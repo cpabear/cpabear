@@ -3,45 +3,45 @@
   "hash": "540928fb38ef",
   "answers": [
     {
-      "id": "TBS-BAR-00064.tbs-concept.v2",
+      "id": "TBS-BAR-00064.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A make-or-buy decision compares the after-tax cash flows that change, discounted at the cost of capital.\n\n- **Relevant costs.** Count savings on the purchase price less the added variable and fixed cash costs. Allocated overhead that does not change is left out.\n- **Tax effects.** Depreciation saves tax, and salvage proceeds above the asset's tax basis are taxed.\n- **Working capital.** It is paid at the start and recovered at the end.\n- **Mutually exclusive choices.** When only one can be chosen, pick the higher net present value (NPV), even if the other has a higher internal rate of return (IRR) or shorter payback.\n\nHere each in-house alternative is compared with buying from Calvert. See [Relevant Costs: Make, Buy, or Replace](/bar/business-analysis-prospective/investment-alternatives#relevant-costs-make-buy-or-replace).",
+      "text": "Making a part instead of buying it is an investment: money goes out for equipment now so that less goes to the supplier later. It is worth doing when the after-tax savings, in today's dollars, are more than the outlay.\n\n- **Measure every amount against buying.** The benefit is the purchase price avoided, less the new variable and fixed cash costs. Overhead that the accounting system would charge to the part, but that the plant pays anyway, is not a cash flow of the project.\n- **Take tax into account.** Savings raise taxable income. Depreciation lowers it, so add the tax it saves. Salvage above the asset's tax basis is taxed.\n- **Remember working capital.** It is paid in at the start and recovered at the end, with no tax effect.\n- **Discount at the cost of capital.** Net present value (NPV) is the value added. The internal rate of return (IRR) is the rate at which NPV is zero. Payback shows only how soon the outlay comes back.\n- **Choose by NPV.** When only one alternative can be used, a percentage can mislead, because a small investment may earn a high rate on few dollars.\n\nThe same model gives an indifference price. Find the supplier's price at which NPV is zero. At that price Larkhill would be equally well off making or buying.\n\nFor Larkhill, the savings grow with volume, so each year needs its own cash flow. The two alternatives also trade equipment cost against cost per set, which is why their ranking may depend on the measure you use. See [Internal Rate of Return (IRR)](/bar/business-analysis-prospective/investment-alternatives#internal-rate-of-return-irr).",
       "followups": [
-        "Why can NPV and IRR rank projects differently?",
-        "What is a depreciation tax shield?",
-        "Why ignore allocated overhead?"
+        "What reinvestment rate does IRR assume?",
+        "How would a higher cost of capital affect the two alternatives?",
+        "What nonfinancial factors matter in a make-or-buy decision?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00064.tbs-steps.v2",
+      "id": "TBS-BAR-00064.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Year 1 cash flow (first table, B2, C2).** Savings are the Calvert price less variable cost, times volume, minus fixed costs, then taxed at 25%. B saves $8.60 - $5.40 = $3.20 a set: ($3.20 × 100,000 - $70,000) × 75% = $187,500. Add the tax saved by depreciation, $800,000 ÷ 5 × 25% = $40,000, for $227,500. C saves $5.60 a set: ($5.60 × 100,000 - $140,000) × 75% = $315,000, plus $1,700,000 ÷ 5 × 25% = $85,000, for $400,000. Leave out the overhead charge, because the plant's total overhead does not change.\n2. **Year 5 cash flow (B3, C3).** Volume is now 140,000 sets. B's after-tax savings of $283,500, plus its $40,000 depreciation tax saving and $50,000 of recovered working capital, give $373,500. C's $843,000 is savings of $483,000, its $85,000 tax saving, $50,000 of working capital, and salvage of $300,000 × 75% = $225,000.\n3. **NPV (B4, C4).** Years 2 to 4 work like Year 1: $275,500, $323,500, and $323,500 for B, and $484,000, $568,000, and $568,000 for C. Discount all five cash flows at 10% and subtract the outlay of equipment plus working capital. B's present value of $1,130,203 less $850,000 is $280,203. C's $2,101,399 less $1,750,000 is $351,399.\n4. **Payback (B5, C5).** After three years, B has recovered $826,500, leaving $23,500 of Year 4's $323,500: 3.07 years. C has recovered $1,452,000, leaving $298,000 of $568,000: 3.52 years.\n5. **Indifference price (second table, B2).** Each $1 cut in Calvert's price lowers C's NPV by $358,290, which is 75% of the five years' volumes discounted at 10%. So $8.60 - $351,399 ÷ $358,290 = $7.62.\n6. **IRRs (third table, B2, B3).** IRR is the rate at which NPV is zero. B's NPV is $24,085 at 20% and -$15,972 at 22%, so its IRR is between 20% and 22%. C's is $33,304 at 16% and -$56,297 at 18%, so it is between 16% and 18%.\n7. **Choice (B4).** Choose Alternative C, because its NPV at the 10% cost of capital is higher, despite a lower IRR. Larkhill can use only one of the two, so the one that adds more value wins.",
+      "text": "1. **Year 1 cash flow (first table, B2 and C2).** Each set made avoids Calvert's $8.60. Alternative B saves $8.60 - $5.40 = $3.20 a set: ($3.20 × 100,000 - $70,000) × 75% = $187,500. Depreciation of $800,000 ÷ 5 = $160,000 saves $40,000 of tax, so the total is **$227,500**. Alternative C saves $5.60 a set: ($5.60 × 100,000 - $140,000) × 75% = $315,000. Its tax saving is $1,700,000 ÷ 5 × 25% = $85,000, for **$400,000**. Leave out the $0.90 overhead charge, because the plant's total overhead stays the same.\n2. **Year 5 cash flow (B3 and C3).** Volume is now 140,000. B: ($3.20 × 140,000 - $70,000) × 75% = $283,500, + $40,000 + $50,000 of working capital = **$373,500**. C: ($5.60 × 140,000 - $140,000) × 75% = $483,000, + $85,000 + $50,000 + salvage of $300,000 × 75% = $225,000. That makes **$843,000**.\n3. **Net present value (B4 and C4).** Years 2, 3, and 4 follow the same pattern: $275,500, $323,500, and $323,500 for B, and $484,000, $568,000, and $568,000 for C. Multiply each year by its 10% factor. B: $1,130,203 - ($800,000 + $50,000) = **$280,203**. C: $2,101,399 - ($1,700,000 + $50,000) = **$351,399**.\n4. **Payback (B5 and C5).** After three years B has recovered $826,500, so $850,000 - $826,500 = $23,500 is left. $23,500 ÷ $323,500 = 0.07: **3.07** years. C has recovered $1,452,000, so $298,000 is left. $298,000 ÷ $568,000 = 0.52: **3.52** years. The policy counts working capital in the outlay.\n5. **Indifference price (second table, B2).** A $1 cut in Calvert's price takes $0.75 after tax from each set. Discount that over the volumes: $0.75 × (100,000 × 0.909 + 120,000 × 0.826 + 140,000 × (0.751 + 0.683 + 0.621)) = $358,290. C's NPV reaches zero after a cut of $351,399 ÷ $358,290 = $0.98: $8.60 - $0.98 = **$7.62**.\n6. **IRR of B (third table, B2).** With the policy's other factors, NPV is $24,085 at 20% and -$15,972 at 22%. The sign changes, so the IRR is **Between 20% and 22%**.\n7. **IRR of C (B3).** NPV is $33,304 at 16% and -$56,297 at 18%: **Between 16% and 18%**.\n8. **The choice (B4).** Larkhill needs only one source of pole sets. Choose **Alternative C, because its NPV at the 10% cost of capital is higher, despite a lower IRR**. It adds $351,399 against $280,203. B earns a better rate, but on about half the money.",
       "followups": [
-        "How do you find an IRR range from factors?",
-        "Why is salvage value taxed here?",
-        "How would an accelerated depreciation method change NPV?"
+        "What if the empty floor space could be rented out?",
+        "What if the salvage value of the automated line were zero?",
+        "How would accelerated tax depreciation change these NPVs?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00064.tbs-exhibits.v1",
+      "id": "TBS-BAR-00064.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Supplier Quote and Volume Forecast.** The fixed price per set is the cost avoided by making the sets. The yearly volumes drive every cash flow, the indifference price, and the NPVs.\n\n**Engineering Estimates.** Use the equipment cost, variable and fixed costs, salvage value, and working capital for each alternative. Note the empty floor space and decide whether the overhead charge changes any cash flow.\n\n**Capital Budgeting Policy.** It sets the discount and tax rates, the depreciation method, how salvage is taxed, when cash moves, and how payback is measured. The factor table gives the 10% present values and the higher rates for locating each IRR.",
+      "text": "**Supplier Quote and Volume Forecast.** This gives the cost of the choice Larkhill has now.\n\n- **The price per set.** It is the amount saved on each set made in house. It is also the figure you change in the second table.\n- **The volumes.** They differ for the first three years, so work out a cash flow for each year. They are used again for the indifference price.\n\n**Engineering Estimates.** This gives the cash flows of each alternative.\n\n- **Variable cost per set.** Compare it with the supplier's price before you multiply by volume.\n- **Additional fixed cash costs.** The word \"additional\" tells you whether they belong in the comparison.\n- **Equipment cost.** Use it for the outlay and for depreciation.\n- **Salvage value and working capital.** Both come back in Year 5. Look in the policy to see which of them is taxed.\n- **The sentences below the table.** Read what they say about the floor space and about total overhead. Then decide whether either one creates a cash flow for the project.\n\n**Capital Budgeting Policy.** This gives the rules of measurement.\n\n- **Items 1 and 2.** The cost of capital, the tax rate, and the depreciation method shape every yearly amount. Note what the policy says about tax on salvage.\n- **Item 3.** It tells you when each amount is paid or received, and so which factor it takes.\n- **Item 4.** It says what counts as the outlay for payback and how to treat a part of a year.\n- **The factor table.** Use the 10% column for NPV and the indifference price. For each IRR, recompute NPV with the other columns until you find two neighboring rates between which its sign changes. Then compare what the measures say about the two alternatives before you make the last choice.",
       "followups": [
-        "What counts as a relevant cash flow?",
-        "How does working capital affect a project?",
-        "What does the payback method leave out?"
+        "What makes a cost relevant in a make-or-buy decision?",
+        "What does payback leave out?",
+        "What is an opportunity cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00064.tbs-concept": 2,
-    "TBS-BAR-00064.tbs-steps": 2,
-    "TBS-BAR-00064.tbs-exhibits": 1
+    "TBS-BAR-00064.tbs-concept": 3,
+    "TBS-BAR-00064.tbs-steps": 3,
+    "TBS-BAR-00064.tbs-exhibits": 2
   }
 }

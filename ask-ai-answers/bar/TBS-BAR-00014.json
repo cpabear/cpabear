@@ -3,45 +3,45 @@
   "hash": "c1e6fa1d2fa4",
   "answers": [
     {
-      "id": "TBS-BAR-00014.tbs-concept.v1",
+      "id": "TBS-BAR-00014.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Capital budgeting counts only the after-tax cash flows that change because of the project, then discounts them at the required return.\n\n- **Relevant flows.** Ignore sunk costs and overhead that does not change in total. Leave out interest, since the discount rate already charges for financing.\n- **Depreciation.** It is not cash, but it saves tax.\n- **End of life.** A sale above tax basis is taxed. Recovered working capital is not.\n- **Ranking.** For mutually exclusive projects without capital rationing, the higher net present value (NPV) wins, even if other measures disagree.\n\nLine 4 is larger than the retrofit, so rates of return and payback can mislead. See [Comparison of Capital Budgeting Methods](/bar/business-analysis-prospective/investment-alternatives#comparison-of-capital-budgeting-methods).",
+      "text": "A capital project is worth taking when the cash it brings in, after tax and in today's dollars, is more than the cash it costs. Two skills are needed: choosing the right cash flows and reading what each measure says.\n\n**Choosing the cash flows**\n\n- **Count only what changes because of the project.** Money already spent is sunk, and overhead that will be paid anyway is not a cost of the project.\n- **Leave financing out.** The discount rate already charges for the cost of capital, so subtracting interest would charge for it twice.\n- **Working capital** goes in at the start and comes back at the end. It is a loan to the project, not an expense, so it has no tax effect.\n- **Depreciation** is not cash, but each dollar deducted saves tax. What that saving is worth today depends on when it arrives.\n- **A sale at the end** is taxed on the amount above the asset's tax basis.\n\n**Reading the measures**\n\n- **Net present value (NPV)** is the value added in dollars. Above zero, the project earns more than the required return.\n- **Internal rate of return (IRR)** is the rate at which NPV is zero.\n- **Profitability index** is present value received for each dollar invested. It helps most when capital is short.\n- **Payback** is how long the investment takes to come back. It ignores the time value of money and everything after that date.\n\nRatios and rates ignore size, so they can rank projects differently from NPV. When only one project can be chosen, follow NPV. For Thornbury, sort the lines of the request first, then check whether capital is limited. See [Estimating the Cash Flows](/bar/business-analysis-prospective/investment-alternatives#estimating-the-cash-flows).",
       "followups": [
-        "Why is working capital part of the initial investment?",
-        "How does depreciation create a tax shield?",
-        "When can IRR and NPV disagree?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00014.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Initial investment (B2).** From the Capital Request, add price, installation, and working capital: $900,000 + $100,000 + $100,000 = $1,100,000. The feasibility study is already spent.\n2. **Annual cash flow (B3).** Sales less cash costs are $700,000 - $340,000 = $360,000, which is $360,000 × 75% = $270,000 after tax. Depreciation is $1,000,000 ÷ 5 = $200,000, and it saves $200,000 × 25% = $50,000 of tax. Together they are $320,000. Leave out the allocated overhead, because its total does not change, and the interest, because the 10% discount rate already covers financing.\n3. **Year 5 extra cash (B4).** The line is fully depreciated, so the whole sale price is taxed, and it nets $60,000 × 75% = $45,000. Add back the $100,000 of working capital: $145,000.\n4. **NPV (B5).** Discount the annual cash flow and the Year 5 extra cash at 10%: $320,000 × 3.791 = $1,213,120 and $145,000 × 0.621 = $90,045. Then take off the investment: $1,213,120 + $90,045 - $1,100,000 = $203,165.\n5. **Profitability index (B6).** Divide the present value of inflows by the investment: ($1,213,120 + $90,045) ÷ $1,100,000 = 1.18.\n6. **Payback (B7).** Cash flows are level, so divide the investment by them: $1,100,000 ÷ $320,000 = 3.44 years.\n7. **IRR range (second table, B2).** Repeat the NPV with other factors. At 16%, it is $320,000 × 3.274 + $145,000 × 0.476 - $1,100,000 = $16,700. At 18%, it is $320,000 × 3.127 + $145,000 × 0.437 - $1,100,000 = -$35,995. NPV is zero at the internal rate of return (IRR), so the IRR is between 16% and 18%.\n8. **Choice (B3).** Only one project can be done, so take the larger NPV. Choose Line 4, because it adds more value in present value terms: $203,165 against the retrofit's $115,576.\n9. **Accelerated depreciation (B4).** NPV rises, because the same total tax savings arrive sooner and are worth more today.",
-      "followups": [
-        "How does the discount rate already cover financing?",
-        "Why is recovered working capital not taxed?",
-        "Why does the retrofit have a higher IRR?"
+        "What reinvestment rate does each method assume?",
+        "How are projects with unequal lives compared?",
+        "How does the discounted payback period work?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00014.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Capital Request.** Nearly every Line 4 response comes from here. For each item, decide whether it changes Thornbury's cash because of the line, when, and whether it is taxed. Check the study's timing, whether overhead changes in total, and how financing relates to the 10% required return.\n\n**Present Value Factors.** Use the 10% row for NPV. The other rows help you bracket the IRR. The annuity column is for level yearly amounts, and the other column is for a single amount.\n\n**Email from CFO.** This matters for the project choice. Note that only one project can be done, capital is available for either, and both have the same risk. The retrofit's measures are already computed for you.",
+      "id": "TBS-BAR-00014.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Initial investment (first table, B2).** From the capital request: price $900,000 + installation $100,000 + working capital $100,000 = **$1,100,000**. The $25,000 study was paid last year, whatever Thornbury decides now.\n2. **Annual cash flow (B3).** Cash profit after tax is ($700,000 - $340,000) × 75% = $270,000. Tax depreciation is ($900,000 + $100,000) ÷ 5 = $200,000 a year, which saves $200,000 × 25% = $50,000 of tax. Together: **$320,000**. Leave out the $30,000 of overhead, because total overhead will not change, and the loan interest, because the 10% rate covers financing.\n3. **Year 5 extra cash (B4).** The line has no tax basis left, so all of the sale price is taxed: $60,000 × 75% = $45,000. The working capital comes back untaxed. $45,000 + $100,000 = **$145,000**.\n4. **Net present value (B5).** Use the 10% factors: $320,000 × 3.791 = $1,213,120 for the five equal amounts, and $145,000 × 0.621 = $90,045 for the single one. $1,213,120 + $90,045 - $1,100,000 = **$203,165**.\n5. **Profitability index (B6).** Present value of what comes in, divided by the investment: $1,303,165 ÷ $1,100,000 = **1.18**.\n6. **Payback (B7).** The yearly amounts are equal, so divide: $1,100,000 ÷ $320,000 = **3.44** years. The Year 5 extra cash arrives after that and plays no part.\n7. **IRR range (second table, B2).** Find where NPV changes sign. At 16%: $320,000 × 3.274 + $145,000 × 0.476 - $1,100,000 = $16,700. At 18%: $320,000 × 3.127 + $145,000 × 0.437 - $1,100,000 = -$35,995. The IRR is **Between 16% and 18%**.\n8. **Which project (B3).** The CFO's email says that only one can be done and that capital is available for either. Compare NPVs: $203,165 for Line 4 and $115,576 for the retrofit. Choose **Line 4, because it adds more value in present value terms**. The retrofit has the better IRR, index, and payback, but it earns them on $400,000 rather than $1,100,000.\n9. **Accelerated depreciation (B4).** The deductions still total $1,000,000, so the same tax is saved over five years. More of it comes in the early years, when the factors are larger: **NPV rises, because the same total tax savings arrive sooner**.",
       "followups": [
-        "What makes a cost relevant to a project?",
-        "How do I bracket an IRR with factors?",
-        "What does mutually exclusive mean for a decision?"
+        "What if Thornbury had only $1,000,000 to invest?",
+        "What if the line sold for less than its tax basis?",
+        "How would a higher required return change Line 4's NPV?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00014.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Capital Request.** This supplies every cash flow for Line 4. Take each line and ask whether it changes Thornbury's cash because of the project, when, and whether tax applies.\n\n- **Price, installation, and working capital.** These are the candidates for the opening investment. Note which of them is depreciated and which comes back.\n- **Sales and cash operating costs.** Take the difference and tax it.\n- **Depreciation.** Work out the yearly deduction, then the tax it saves. Do not treat the deduction itself as cash.\n- **Disposal.** Compare the sale price with the tax basis at that date to find how much is taxed.\n- **The other three lines.** The allocated overhead, the feasibility study, and the bank loan each need a decision. Use what the request says about total overhead, about when the study was paid, and about what the 10% return is for.\n\n**Present Value Factors.** This is for the net present value and the IRR range.\n\n- **The columns.** One is for a single amount at the end of Year 5, and the other is for equal yearly amounts.\n- **The rows.** Use the project's required return for net present value. Then try other rows to find two neighboring rates between which net present value changes sign.\n\n**Email from CFO.** This is for the choice between the projects.\n\n- **The first paragraph.** It says whether both projects can be done, whether capital is short, and how their risks compare. Each fact affects which measure should decide.\n- **The retrofit's figures.** All its measures are worked out. Set them beside yours for Line 4, and notice the difference in the size of the two investments before you weigh the rates and ratios.",
+      "followups": [
+        "What makes a cost sunk?",
+        "When is the profitability index the best measure?",
+        "What are the weaknesses of the payback period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00014.tbs-concept": 1,
-    "TBS-BAR-00014.tbs-steps": 2,
-    "TBS-BAR-00014.tbs-exhibits": 1
+    "TBS-BAR-00014.tbs-concept": 2,
+    "TBS-BAR-00014.tbs-steps": 3,
+    "TBS-BAR-00014.tbs-exhibits": 2
   }
 }

@@ -3,45 +3,45 @@
   "hash": "73080aa78bb9",
   "answers": [
     {
-      "id": "TBS-BAR-00036.tbs-concept.v2",
+      "id": "TBS-BAR-00036.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "At commencement, a lessee measures a lease liability at the present value of its lease payments. The lease term and what counts as a payment drive that figure.\n\n- **Term.** Include renewal periods the lessee is reasonably certain to use, judged by economic incentives.\n- **Payments.** Include fixed rent, index-based rent at the commencement index, and the amount probably owed under a residual value guarantee.\n- **Left out.** Usage-based charges, and nonlease services unless the lessee elects to combine them.\n- **Rate.** Use the implicit rate if readily determinable, otherwise the incremental borrowing rate.\n- **Classification.** A lease is a finance lease if, among other tests, its term covers a major part of the asset's remaining economic life.\n\nThe memo applies each of these points to the press. See [Interpreting a Lease Agreement (Lessee)](/bar/technical-accounting-combinations-and-reporting/leases#interpreting-a-lease-agreement-lessee).",
+      "text": "A lease liability is the present value of what the lessee must pay for the right to use an asset. So the work is in reading the agreement: what is the right, how long does it last, and which payments are for it?\n\n- **Is there a lease?** The asset must be identified, and the customer must direct its use and get substantially all of its benefits.\n- **Components.** A service such as maintenance is separate from the use of the asset, unless the lessee has elected, for that class of asset, to combine the two.\n- **Term.** Add a renewal period to the noncancelable period if the lessee is reasonably certain to renew. That is a high bar, and it rests on economic incentives, not on what a manager says.\n- **Payments.** Fixed amounts count. So do amounts tied to an index, at its level on the first day, with no forecast. Amounts tied to usage are expensed as they occur. Under a residual value guarantee, a lessee counts only what it will probably owe.\n- **Rate.** Use the rate implicit in the lease if it can readily be determined, or else the lessee's incremental borrowing rate. A lessee that is not a public business entity may elect a risk-free rate.\n- **Classification.** A finance lease meets one of five criteria, such as a term that covers a major part of the economic life. It has interest and amortization, not one straight-line cost.\n\nThe order matters, because the term affects the payments, the factors, and the classification. For Tarnwood, compare the renewal rent with the market and ask what losing the press would mean. See [Interpreting a Lease Agreement (Lessee)](/bar/technical-accounting-combinations-and-reporting/leases#interpreting-a-lease-agreement-lessee).",
       "followups": [
-        "When is a renewal option reasonably certain to be exercised?",
-        "How does a finance lease's expense differ from an operating lease's?",
-        "Which lessees may use a risk-free rate?"
+        "When does a lessee reassess the lease term?",
+        "How does a purchase option affect the lease payments?",
+        "When does a supplier's substitution right mean there is no lease?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00036.tbs-steps.v2",
+      "id": "TBS-BAR-00036.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Contract (\"Yes. The Press\").** Keep the original text. The Press is identified by serial number, Calloway may not substitute another, and Tarnwood decides how the Press is used, so the contract contains a lease.\n2. **Term (\"The lease term is\").** Use eight years. The $90,000 renewal rent is far below the market's $160,000, and Tarnwood has no other press that can do the work, so renewal is reasonably certain.\n3. **Maintenance (\"Tarnwood combines the\").** Exclude the $12,000 and expense it, since Tarnwood combines components only for vehicles.\n4. **CPI (\"The rent for\").** Measure rent at $150,000. Later CPI changes are expensed when they occur, not forecast.\n5. **Usage charge (\"The usage charge\").** Keep it. Charges based on use are expensed, not included in payments.\n6. **Guarantee (\"The lease payments\").** A lessee includes only the shortfall it expects to owe, the guaranteed amount less the expected value: $200,000 - $170,000 = $30,000.\n7. **Rate (\"Because the rate\").** Use the 7% borrowing rate. A public business entity cannot elect the risk-free rate.\n8. **Classification (\"Over the five-year\").** Eight of 10 years is 80% of the economic life, above the 75% that Tarnwood's policy treats as a major part, so this is a finance lease. Title does not pass to Tarnwood, so amortize straight-line over the eight-year lease term.\n9. **Gain (\"Tarnwood also recognizes\").** Delete it. A lessee never records the lessor's selling profit.\n10. **Lease liability (B2).** Discount each payment at 7%. The initial rent is $150,000 × 4.100197 = $615,030, the renewal rent is $90,000 × 1.871102 = $168,399, and the guarantee is $30,000 × 0.582009 = $17,460. The total is $800,889.",
+      "text": "1. **\"Yes. The Press is identified\".** Keep the original text. Section 1 names the serial number, bars substitution, and lets Tarnwood decide how the Press is used. Calloway's maintenance is a service. It does not give Calloway control.\n2. **\"The lease term is the five-year\".** Choose eight years, based on the below-market renewal rent. The data sheet puts market rent at about $160,000, against $90,000, and Tarnwood has no other press that can do the work. A manager's intention is not an economic incentive, and the ten-year life is not the lease term.\n3. **\"Tarnwood combines the maintenance\".** Choose the revision that excludes the $12,000 and expenses it as the services are received. The policy combines components for vehicles only. Nothing is prepaid.\n4. **\"The rent for the Press is projected\".** Choose $150,000 a year at the commencement CPI. An index-based payment is measured with the index on the first day. Later changes are recognized when they occur. Leaving the rent out altogether would confuse it with a usage charge.\n5. **\"The usage charge of $4 an hour\".** Keep the original text. It depends on how much the Press runs, so the expected $14,000 a year is not a lease payment.\n6. **\"The lease payments include the full $200,000\".** Choose $30,000. The Press is expected to be worth $170,000, so Tarnwood expects to owe $200,000 - $170,000 = $30,000.\n7. **\"Because the rate implicit in the lease\".** Choose the 7% incremental borrowing rate. Tarnwood is a public business entity, so the risk-free election is closed to it.\n8. **\"Over the five-year term\".** Choose the finance lease amortized over eight years. The term is 8 ÷ 10 = 80% of the economic life, above the 75% in Tarnwood's policy. The Press goes back at the end, so amortization stops with the lease term and not at year ten.\n9. **\"Tarnwood also recognizes a gain\".** Delete the text. The $85,000 is the lessor's fair value less its cost, and it never enters a lessee's books.\n10. **Lease liability (B2).** Discount each kind of payment at 7%. The rent for years 1 to 5 is $150,000 × 4.100197 = $615,030. The renewal rent for years 6 to 8 is $90,000 × 1.871102 = $168,399. The guarantee is $30,000 × 0.582009 = $17,460. The total is **$800,889**. The full $200,000 guarantee would add $116,402 in place of $17,460 and overstate the liability by nearly $99,000.",
       "followups": [
-        "What is the right-of-use asset at commencement?",
-        "How would the CPI change be recorded in Year 3?",
-        "Why does the lessor include the full guarantee?"
+        "What are interest and amortization for the first year?",
+        "What if the renewal rent were at market?",
+        "How much of the guarantee would Calloway include in its receivable?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00036.tbs-exhibits.v1",
+      "id": "TBS-BAR-00036.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Lease Agreement Excerpt.** Check the contract passage against Sections 1 and 5, and the term against Section 2. Section 3 splits the rent and sets the CPI adjustment and renewal rent, which test the payment passages. Sections 4, 6, and 7 cover the usage charge, the guarantee, and title.\n\n**Lease Data Sheet.** Compare renewal rent with market rent when judging the term. Use the policies for the maintenance and classification passages, and the rates for the discount rate passage. The CPI forecast, expected usage, and expected residual value each test a passage. Decide whether Calloway's cost matters to a lessee. Choose your factors only after you settle the term and rate. The broker's commission affects the right-of-use asset, not the liability you are asked for.",
+      "text": "**Lease Agreement Excerpt.** Take the sections in turn. Nearly every passage of the memo rests on one of them.\n\n- **Section 1.** Use it to decide whether the asset is identified and who directs its use.\n- **Section 2.** It gives the noncancelable period and the renewal option. Ask whether the date of the notice is what decides the term.\n- **Section 3.** Split each payment into the part for the Press and the part for maintenance. Note the renewal rent, and note that part of the rent follows an index. Decide at which level of the index it is measured.\n- **Section 4.** Ask what makes this charge go up or down, and compare it with the index in Section 3.\n- **Section 5.** Its last sentence tells you whether the stated amounts can be used as they are if the components are separated.\n- **Section 6.** This is the amount Tarnwood promises. Decide how much of such a promise a lessee counts as a payment.\n- **Section 7.** Title and the lack of a purchase option bear on classification and on the amortization period.\n\n**Lease Data Sheet.** This gives the estimates and policies to set beside the agreement.\n\n- **Market rent.** Compare it with the renewal rent when you judge the term.\n- **Economic life.** Compare it with the term you decided on, using the policy below the table.\n- **Expected fair value at the end.** Set it against the guaranteed amount.\n- **The rates.** Three are listed. Check which kind of company may use each one.\n- **CPI outlook and operating hours.** Both are forecasts. Decide whether the rules let a forecast into the liability.\n- **Calloway's cost and the broker's commission.** Ask whose books each one belongs in. The memo already treats the commission correctly, and it is not part of the liability.\n- **The policy paragraph.** It says which class of asset combines components, and which kind of entity Tarnwood is.\n- **The factors.** Choose them last. The term you settled on tells you how many periods you need, and a yearly rent and a single amount at the end take different kinds of factor.",
       "followups": [
-        "What makes a payment variable rather than fixed?",
-        "How do I separate lease and nonlease components?",
-        "What makes a lease a finance lease?"
+        "What counts as an economic incentive to renew?",
+        "How do index-based and usage-based payments differ?",
+        "When may a lessee combine lease and nonlease components?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00036.tbs-concept": 2,
-    "TBS-BAR-00036.tbs-steps": 2,
-    "TBS-BAR-00036.tbs-exhibits": 1
+    "TBS-BAR-00036.tbs-concept": 3,
+    "TBS-BAR-00036.tbs-steps": 3,
+    "TBS-BAR-00036.tbs-exhibits": 2
   }
 }
