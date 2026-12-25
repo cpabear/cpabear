@@ -138,7 +138,7 @@ Now try one from the book. Polar gives you its sales and its cost of goods sold 
 
 ```screen
 # Grow each line first, then take the share
-[left 54]
+[left 60]
 table tight | Year 1 | Growth | Year 2
 - @q1 Revenue | $800,000 | 25% | @q1b $1,000,000
 - @q2 Cost of goods | 480,000 | 20% | @q2b 576,000

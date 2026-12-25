@@ -4,6 +4,7 @@ title: Fix it, cap it, // or lock it in
 subtitle: Every hedge has a price, even the free ones
 bear: biplane
 question: MCQ-BAR-01460
+links: Risk Management: the chapter, its practice questions, and a simulation
 ---
 
 ## The rate can move (hook)
@@ -15,8 +16,8 @@ columns h=470 $
 - @a Year 1 | 300000
 - @b green Year 2 | 500000
 [right]
-table Grizzly Inc.'s loan |
-- @l Borrowed | $5,000,000
+table Grizzly Inc. |
+- @l Loan | $5,000,000
 - @r Rate | SOFR + 2%
 - @a SOFR in Year 1 | 4%
 - @b SOFR in Year 2 | 8%
@@ -28,29 +29,33 @@ table Grizzly Inc.'s loan |
 
 ```screen
 # A swap trades the rate that moves for one that does not
-svg h=330
-<icon name="landmark" x="110" y="60" size="110" /><text x="110" y="230" text-anchor="middle" font-weight="500">Its lender</text>
-<icon name="plane" x="840" y="60" size="110" /><text x="840" y="230" text-anchor="middle" font-weight="500">Grizzly</text>
-<icon name="repeat" x="1570" y="60" size="110" /><text x="1570" y="230" text-anchor="middle" font-weight="500">Swap bank</text>
-<arrow x="260" y="74" width="430" way="back" data-at="pay" text="SOFR + 2%" />
-<arrow x="990" y="14" width="430" way="back" class="green" data-at="get" text="SOFR" />
-<arrow x="990" y="134" width="430" data-at="fix" text="4%" />
+svg h=430
+<icon name="landmark" x="110" y="110" size="140" /><text x="110" y="310" text-anchor="middle" font-weight="500">Its lender</text>
+<icon name="plane" x="840" y="110" size="140" /><text x="840" y="310" text-anchor="middle" font-weight="500">Grizzly</text>
+<icon name="repeat" x="1570" y="110" size="140" /><text x="1570" y="310" text-anchor="middle" font-weight="500">Swap bank</text>
+<arrow x="260" y="134" width="430" height="92" way="back" data-at="pay" text="SOFR + 2%" />
+<arrow x="990" y="64" width="430" height="92" way="back" class="green" data-at="get" text="SOFR" />
+<arrow x="990" y="204" width="430" height="92" data-at="fix" text="4%" />
+text @flat Both on the same $5,000,000
+--- @t1
+# The SOFR that comes in cancels the SOFR that goes out
 table What Grizzly pays | SOFR at 4% | SOFR at 8%
 - @t1 To its lender | 6% | 10%
 - @t2 From the swap bank | (4%) | (8%)
 - @t3 To the swap bank | 4% | 4%
 - (total) @t4 In all | 6% | 6%
+note @rule For any swap ;; Add what it pays, and subtract what it gets
 ```
 
-The first way is to fix it, with a swap. [pay] Grizzly still pays its lender SOFR plus 2, just like before. The lender doesn't even have to know. But now it makes a deal with a bank, on the same $5,000,000. [get] The bank pays Grizzly SOFR, whatever it is. [fix] And Grizzly pays the bank a flat 4%. Now add it all up. [t1] When SOFR is 4%, Grizzly pays 6. [t2] It gets 4 back, [t3] and it pays 4. [t4] That's 6%. And when SOFR is 8%, it pays its lender 10, it gets 8 back, it pays 4, and that's 6% again. The SOFR that comes in cancels the SOFR that goes out. On the exam, that's how you do any swap. Add everything that it pays, and subtract everything that it gets.
+The first way is to fix it, with a swap. [pay] Grizzly still pays its lender SOFR plus 2, just like before. That loan doesn't change at all. But now it makes a second deal, with a bank. [get] The bank pays Grizzly SOFR, whatever it is. [fix] And Grizzly pays the bank a flat 4%. [flat] Both of those are on the same $5,000,000 as the loan. Now add it all up. [t1] When SOFR is 4%, Grizzly pays 6. [t2] It gets 4 back, [t3] and it pays 4. [t4] That's 6%. And when SOFR is 8%, it pays its lender 10, it gets 8 back, it pays 4, and that's 6% again. The SOFR that comes in cancels the SOFR that goes out. [rule] On the exam, that's how you do any swap. Add everything that it pays, and subtract everything that it gets.
 
 ## What a swap costs (price)
 
 ```screen
 # With a swap, a lower rate does not help
 [left 66]
-chart h=600 x=2..8 y=2..10:2 % xt="2 SOFR at 2%, 4 4%, 6 6%, 8 8%" right=60
-- @un line gray 2,4 8,10 at=6.05,9.3 ;; No hedge
+chart h=540 left=90 x=2..8 y=2..10:2 % xt="2 2%, 5 SOFR at 5%, 8 8%" right=60
+- @un line gray 2,4 8,10 at=3.5,9.3 ;; No hedge
 - @sw line green 2,6 8,6 at=6.5,5.3 ;; Swap
 - @lo area gray 2,4 4,6 2,6 2,4
 [right]
@@ -65,10 +70,10 @@ So what's the catch? Here's the loan with nothing done to it. [un] It costs more
 ```screen
 # A cap stops the rate at 5%
 [left 66]
-chart h=600 x=2..8 y=2..10:2 % xt="2 SOFR at 2%, 4 4%, 6 6%, 8 8%" right=60
-- @un line gray 2,4 8,10 at=6.05,9.3 ;; No hedge
+chart h=540 left=90 x=2..8 y=2..10:2 % xt="2 2%, 5 SOFR at 5%, 8 8%" right=60
+- @un line gray 2,4 8,10 at=3.5,9.3 ;; No hedge
 - @cap line green 2,4.5 5,7.5 8,7.5 at=6.5,6.8 ;; Cap
-- @k vline 5
+- @k vline gray 5
 [right]
 note @pr The premium ;; 0.5%, or $25,000 a year
 note @most The most that it pays ;; 5% + 2% + 0.5% = ==@most+3 7.5%==
@@ -81,10 +86,10 @@ What if Grizzly thinks that rates might fall, and it wants to be there if they d
 ```screen
 # A collar keeps the rate between two lines
 [left 66]
-chart h=600 x=2..8 y=2..10:2 % xt="2 SOFR at 2%, 3 3%, 5 5%, 8 8%" right=60
-- @un line gray 2,4 8,10 at=6.05,9.3 ;; No hedge
-- @c1 vline 5
-- @f1 vline 3
+chart h=540 left=90 x=2..8 y=2..10:2 % xt="2 2%, 5 SOFR at 5%, 8 8%" right=60
+- @un line gray 2,4 8,10 at=3.5,9.3 ;; No hedge
+- @c1 vline gray 5
+- @f1 vline gray 3
 - @col line green 2,5 3,5 5,7 8,7 at=6.3,6.3 ;; Collar
 [right]
 table The deal |
@@ -100,11 +105,11 @@ And if it doesn't want to pay the $25,000? [un] Then there's the collar. [c1] Gr
 ```screen
 # SOFR goes to 6%
 [left 60]
-table What Grizzly signed | The terms
+table The deal | Terms
 - @f1 The loan | <SOFR + 2%
-- @f2 A swap | <Pay 4%, and get SOFR
+- @f2 A swap | <Pay 4%, get SOFR
 - @f3 Or a cap | <At 5%, for 0.5%
-- @f4 Or a collar | <From 3% to 5%, for $0
+- @f4 Or a collar | <3% to 5%, for $0
 [right]
 countdown What does each one cost, all in?
 --- @done
@@ -138,18 +143,19 @@ Interest rates aren't the only thing that moves. [rec] Grizzly has a customer in
 ```screen
 # A forward is flat, and an option has a floor
 [left 66]
-chart h=600 left=130 x=1..1.2 y=140000..180000:10000 $ xt="1 $1.00 a euro, 1.08 $1.08, 1.2 $1.20" right=60
-- @no line gray 1,150000 1.2,180000 at=1.015,146500 ;; No hedge
-- @fw line green 1,162000 1.2,162000 at=1.002,164500 ;; Forward
-- @op line dark 1,159000 1.08,159000 1.2,177000 at=1.145,165000 ;; Option
+chart h=540 x=1..1.2 y=150000..180000:10000 $ xt="1 $1.00 a euro, 1.08 $1.08, 1.2 $1.20" right=60
+- @miss! area gray 1.08,162000 1.2,180000 1.2,162000 1.08,162000
+- @no line gray 1,150000 1.2,180000 at=1.055,152500 ;; No hedge
+- @fw line green 1,162000 1.2,162000 at=1.02,164500 ;; Forward
+- @op line dark 1,159000 1.08,159000 1.2,177000 at=1.15,166000 ;; Option
 [right]
-table For €150,000 |
-- @fw Forward, at $1.08 | $162,000
-- @op Option, at least | $159,000
+table €150,000 |
+- @fw Forward | $162,000
+- @op Option floor | $159,000
 note @fu Need fuel instead? ;; Oil futures lock in that price
 ```
 
-[no] With no hedge, what Grizzly gets depends on the euro in 90 days. Now, it's going to have euros that it wants to get rid of. So it sells them today, for delivery in 90 days. That's a forward contract. [fw] At $1.08, that's $162,000, no matter what. If it needed euros instead, it would do the opposite, and buy them forward. Look at that line. It's flat, like the swap. And it has the same catch. If the euro goes to $1.20, Grizzly still gets $162,000. The other way is an option. For 2 cents a euro, or $3,000, Grizzly can buy the right to sell at $1.08. [op] If the euro falls, it uses the option, and it nets $159,000. If the euro goes up, it throws the option away, and sells at the market price. That's the cap all over again. You pay a premium, and you keep the upside. [fu] It even works for things you buy. If it's jet fuel that you're worried about, oil futures lock in that price the same way.
+[no] With no hedge, what Grizzly gets depends on the euro in 90 days. Now, it's going to have euros that it wants to get rid of. So it sells them today, for delivery in 90 days. That's a forward contract. [fw] At $1.08, that's $162,000, no matter what. If it needed euros instead, it would do the opposite, and buy them forward. Look at that line. It's flat, like the swap. And it has the same catch. [miss] If the euro goes to $1.20, Grizzly still gets $162,000. The other way is an option. For 2 cents a euro, or $3,000, Grizzly can buy the right to sell at $1.08. [op] If the euro falls, it uses the option, and it nets $159,000. If the euro goes up, it throws the option away, and sells at the market price. That's the cap all over again. You pay a premium, and you keep the upside. [fu] It even works for things you buy. If it's jet fuel that you're worried about, oil futures lock in that price the same way.
 
 ## Two questions (recap)
 
@@ -175,7 +181,7 @@ Now one from the book. Sloth Security has customers in Japan, and suppliers in J
 [left 52]
 table In 90 days | Yen
 - @a Customers pay Sloth | ¥200,000,000
-- @b Sloth pays its suppliers | (350,000,000)
+- @b Suppliers get paid | (350,000,000)
 - (total) @c Net liability | (¥150,000,000)
 note @d What hurts? ;; A stronger yen, so buy it now
 [right]

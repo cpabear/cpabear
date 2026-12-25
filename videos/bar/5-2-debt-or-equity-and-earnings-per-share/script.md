@@ -37,7 +37,7 @@ table For $1,000,000 | Borrow at 8% | Sell stock at $20
 - @i New interest, each year | @i1 $80,000 | @i2 $0
 - @s New shares | @s1 0 | @s2 50,000
 - @t Shares in all | @t1 200,000 | @t2 250,000
-note @opp Both plans lower earnings per share ;; @opp2 Interest shrinks the top, and new shares grow the bottom
+note @opp Each plan has a cost ;; @opp2 Interest shrinks the top, and new shares grow the bottom
 ```
 
 In FAR, you worked out earnings per share after the shares were already sold. Here, you do it before, to decide whether to sell them. Bear has 200,000 shares today, and no debt. Look at what each plan changes. [i] If it borrows $1,000,000 at 8%, [i1] it pays $80,000 of interest every year. [i2] If it sells stock, there's no interest. [s] But there are more owners. [s1] Borrowing doesn't add any shares. [s2] Selling stock at $20 adds 50,000 of them. [t] So it's [t1] 200,000 shares, [t2] or 250,000. [opp] Either way, something works against you. Earnings per share is a fraction. [opp2] Interest makes the top smaller, and new shares make the bottom bigger. The question is which one hurts less.
@@ -68,7 +68,7 @@ stack max=9 A year's cost of each $20 raised by selling stock: $1.80
 note @when In a good year, the lender gets no more ;; @when2 The new shareholder does
 ```
 
-Why did that happen? Think about $20 of the money. If Bear borrows it, it pays 8%, and after the tax savings, that's really 6%. [debt] So that $20 costs $1.20 a year. If Bear gets the $20 by selling a share, the new owner gets a full share of the earnings. [eq] In a good year, that's $1.80. That's 9% of what they paid. [when] And here's the part to remember. The lender gets $1.20 no matter how well Bear does. [when2] The new owner's share goes up and down with the business. So in a slow year, the new owner is the cheap one.
+Why did that happen? Think about $20 of the money. If Bear borrows it, it pays 8%, and after the tax savings, that's really 6%. [debt] So that $20 costs $1.20 a year. If Bear gets the $20 by selling a share, the new owner gets a full share of the earnings. [eq] In a good year, that's $1.80. That's 9% of what they paid. [when] And here's the part to remember. The lender costs $1.20 no matter how well Bear does. [when2] The new owner's share goes up and down with the business. So in a slow year, the new owner is the cheap one.
 
 ## Draw both plans (lines)
 
@@ -133,12 +133,12 @@ Now let's change one fact. [f1] Say that Bear already has a loan of $500,000, [f
 table | Borrow | Sell stock
 - @r1 An owner of 20,000 shares has | @r1a 10% | @r1b 8%
 - @r2 Slow year: EBIT ÷ interest | @r2a 2.5 times | @r2b No interest
-- @r3 Debt-to-equity | @r3a Goes up | @r3b Goes down
+- @r3 Debt-to-equity, if there's old debt | @r3a Goes up | @r3b Goes down
 - @r4 Loan covenants | @r4a Tighter | @r4b Easier to meet
 note @conv In between: a convertible bond ;; Lower interest now, and maybe more shares later
 ```
 
-So if Bear expects $600,000, should it just borrow? Not so fast. Look at what else changes. [r1] Somebody who has 20,000 shares owns [r1a] 10% of Bear today. [r1b] If it sells stock, that drops to 8%. That's dilution. So far, that's another point for borrowing. [r2] But in the slow year, Bear earns $200,000, and [r2a] that covers its interest only two and a half times. [r2b] With stock, there's nothing to cover. [r3] Borrowing pushes debt-to-equity up, [r3a] and [r3b] selling stock pulls it down. [r4] So if there's a loan covenant, [r4a] borrowing eats up the room that's left, [r4b] and stock gives some back. [conv] There's a plan in the middle, too. A convertible bond pays less interest, because the lender can turn it into stock one day. If they do, the new shares show up then.
+So if Bear expects $600,000, should it just borrow? Not so fast. Look at what else changes. [r1] Somebody who has 20,000 shares owns [r1a] 10% of Bear today. [r1b] If it sells stock, that drops to 8%. That's dilution. So far, that's another point for borrowing. [r2] But in the slow year, Bear earns $200,000, and [r2a] that covers its interest only two and a half times. [r2b] With stock, there's nothing to cover. [r3] And if Bear already had that old loan, borrowing more would push debt-to-equity up, [r3a] and [r3b] selling stock would pull it down. [r4] So if there's a loan covenant, [r4a] borrowing eats up the room that's left, [r4b] and stock gives some back. [conv] There's a plan in the middle, too. A convertible bond pays less interest, because the lender can turn it into stock one day. If they do, the new shares show up then.
 
 ## The steps (recap)
 

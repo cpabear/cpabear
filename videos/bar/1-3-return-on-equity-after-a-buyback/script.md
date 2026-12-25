@@ -10,7 +10,7 @@ question: MCQ-BAR-00025
 
 ```screen
 # Cub's president calls it a record year
-[left 50]
+[left 42]
 image letter 4:3 ;; The president of a movie theater company on a stage in an empty theater, holding up a gold trophy, while one investor in the front row looks at a sheet of paper and frowns
 [right]
 table | Last year | This year
@@ -82,7 +82,7 @@ list
 - @debt Leverage doubled, and interest took back a little
 ```
 
-Now put this year beside it. [tax] The tax rate [tax2] didn't change. [int] Interest did. Cub used to pay $120,000, and now it pays 180. So it keeps less of its operating income, [int2] 0.70. [op] The operating margin [op2] is the same. [turn] Turnover [turn2] is the same. [lev] And leverage. $4 million of assets, over $1 million of equity. [lev2] It went from 2 to 4. [roe] Multiply again, and 18% becomes [roe2] 31.5%. [same] So nothing about the business got better. [debt] The whole increase came from debt. On the exam, that's what this model is for. If the margin or the turnover moved, the company is running better, or worse. If leverage moved, it's taking on more risk.
+Now put this year beside it. [tax] The tax rate [tax2] didn't change. [int] Interest did. Cub used to pay $120,000, and now it pays 180. So it keeps less of its operating income, [int2] 0.70. [op] The operating margin [op2] is the same. [turn] Turnover [turn2] is the same. [lev] And leverage. $4 million of assets, over $1 million of equity. [lev2] It went from 2 to 4. [roe] Multiply again, and 18% becomes [roe2] 31.5%. [same] So nothing about the business got better. [debt] The whole increase came from debt. On the exam, that's what this model is for. If the margin or the turnover moved, the company is running better, or worse. If leverage went up, it's taking on more risk.
 
 ## When borrowing helps (works)
 

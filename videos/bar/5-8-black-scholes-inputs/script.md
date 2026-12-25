@@ -26,7 +26,7 @@ table Bear Co. | Morning | Night
 # You can lose $6.88, and no more
 [left 66]
 chart h=600 x=30..80 y=-10..30:10 $ xt="30 $30, 40 $40, 50 $50, 60 $60, 70 $70, 80 $80"
-- @ax hline 0
+- @ax hline gray 0
 - @flat line gray 30,-6.88 50,-6.88
 - @up line green 50,-6.88 80,23.12
 [right]
@@ -117,8 +117,8 @@ svg h=590
 <path d="M60 462H680M920 462H1540" stroke="var(--text)" stroke-width="3" />
 <g data-at="c1" data-fx="fade"><text x="370" y="380" text-anchor="middle">$5</text><text x="370" y="512" text-anchor="middle">Goes up to $55: you make $5</text></g>
 <g data-at="w1" data-fx="fade"><text x="1230" y="200" text-anchor="middle">$20</text><text x="1230" y="512" text-anchor="middle">Goes up to $70: you make $20</text></g>
-<g data-at="c2" data-fx="fade"><text x="370" y="566" text-anchor="middle" class="ax">Goes down to $45: you use nothing</text></g>
-<g data-at="w2" data-fx="fade"><text x="1230" y="566" text-anchor="middle" class="ax">Goes down to $30: you use nothing</text></g>
+<g data-at="c2" data-fx="fade"><text x="370" y="566" text-anchor="middle" class="ax">Goes down to $45: you walk away</text></g>
+<g data-at="w2" data-fx="fade"><text x="1230" y="566" text-anchor="middle" class="ax">Goes down to $30: you walk away</text></g>
 --- @slide
 # That was the extra $1.91
 svg h=230
@@ -135,7 +135,7 @@ And that leaves volatility, which is how much the stock swings around. Usually, 
 ## Now turn it around: a put (put)
 
 ```screen
-# For a put, only volatility stays the same
+# Four of these flip for a put, and one does not
 table left When this goes up | A call | A put
 - @a Stock price | Up | @a2 Down
 - @b Exercise price | Down | @b2 Up
@@ -144,7 +144,7 @@ table left When this goes up | A call | A put
 - (hl@same) @e Volatility | Up | @e2 Up
 ```
 
-One more kind of option. A put is the right to sell at a set price. So you want the stock to drop. Turn each answer around. [a] If the stock goes up, [a2] a put is worth less. [b] If the exercise price goes up, [b2] you get to sell for more, so it's worth more. [c] If the interest rate goes up, [c2] the money that you'll get later is worth less today, so the put goes down. [d] Dividends pull the stock down, [d2] and that's good for a put. [e] And volatility? [e2] A put stops losing at the same place as a call. It's got the same lopsided shape. So bigger swings help it, too. [same] That's the only row where they agree.
+One more kind of option. A put is the right to sell at a set price. So you want the stock to drop. Turn each answer around. [a] If the stock goes up, [a2] a put is worth less. [b] If the exercise price goes up, [b2] you get to sell for more, so it's worth more. [c] If the interest rate goes up, [c2] the money that you'll get later is worth less today, so the put goes down. [d] Dividends pull the stock down, [d2] and that's good for a put. [e] And volatility? [e2] A put stops losing at the same place as a call. It's got the same lopsided shape. So bigger swings help it, too. [same] That's the only row where they agree. What about time? More of it usually helps a put, too, but not always, so it isn't on the list.
 
 ## Reason it out (recap)
 

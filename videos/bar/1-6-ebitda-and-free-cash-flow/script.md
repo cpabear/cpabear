@@ -94,7 +94,7 @@ list
 note @out Dividends and loan payments ;; They come out of free cash flow. Do not subtract them to get it.
 ```
 
-So Sun Bear's owners would like a $100,000 dividend. Can it afford one? [capx] If you look at EBITDA, it's easy. [frx] If you look at free cash flow, it can't, unless it borrows. And which one is right? Well, think about the bikes. EBITDA adds back depreciation, as if the bikes would last forever. They don't. People leave them out in the rain. If Sun Bear stops buying new ones, in a few years it has nothing to rent. [out] One trap, though. Free cash flow is what's available to pay the lenders and the owners. So loan payments and dividends come out of it. When a question gives you those, don't subtract them to get free cash flow.
+So Sun Bear's owners would like a $100,000 dividend. Can it afford one? [capx] If you look at EBITDA, it's easy. [frx] If you look at free cash flow, this year didn't bring in enough. Sun Bear would have to borrow, or use up some of the cash it has in the bank. And which one is right? Well, think about the bikes. EBITDA adds back depreciation, as if the bikes would last forever. They don't. People leave them out in the rain. If Sun Bear stops buying new ones, in a few years it has nothing to rent. [out] One trap, though. Free cash flow is what's available to pay the lenders and the owners. So loan payments and dividends come out of it. When a question gives you those, don't subtract them to get free cash flow.
 
 ## Up, and back down (recap)
 

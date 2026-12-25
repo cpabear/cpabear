@@ -10,16 +10,16 @@ question: MCQ-BAR-00046
 
 ```screen
 # Here is an easy way to raise profit
-[left 50]
+[left 42]
 image empty-class 4:3 ;; An empty training room at a security company: chairs stacked on the tables, a whiteboard half erased, and a coffee cup left on the windowsill
 [right]
-table If Sloth cuts training in half | This year
+table If Sloth cuts training in half | First year
 - @cut Training cost | ($200,000)
 - @up Operating income | +$200,000
 - @com Complaints so far | None
 ```
 
-Imagine that you run Sloth Security. You watch the alarms in 10,000 homes, and it's December, and you'd like a better year. So here's an idea. Cut the training for your technicians in half. [cut] That saves $200,000. [up] So operating income goes up by $200,000, right away. [com] Nobody complains, and the owners are thrilled. If you only read the income statement, this was a great decision. So when would you find out that it wasn't? [title] In this video, we'll build a scorecard that would have told you, about a year before the profit does.
+Imagine that you run Sloth Security. You watch the alarms in 10,000 homes, and it's December, and you'd like next year to look better. So here's an idea. Cut the training for your technicians in half. [cut] That saves $200,000. [up] So operating income goes up by $200,000, right away. [com] Nobody complains, and the owners are thrilled. If you only read the income statement, this was a great decision. So when would you find out that it wasn't? [title] In this video, we'll build a scorecard that would have told you, about a year before the profit does.
 
 ## Profit finds out last (late)
 
@@ -64,6 +64,7 @@ Robert Kaplan and David Norton came up with a way to look at all of it together.
 ```screen
 # Each level pushes on the one above it
 svg h=620
+<g data-at="t" data-fx="fade"><text x="1340" y="28" text-anchor="end" class="ax">Before</text><text x="1640" y="28" text-anchor="end" class="ax">After</text></g>
 <path data-at="r" data-fx="rise" d="M60 511V424" stroke="var(--green)" stroke-width="5" />
 <path data-at="k" data-fx="rise" d="M60 356V269" stroke="var(--green)" stroke-width="5" />
 <path data-at="m" data-fx="rise" d="M60 201V114" stroke="var(--green)" stroke-width="5" />
@@ -81,7 +82,7 @@ svg h=620
 <g data-at="m" data-fx="fade"><text x="600" y="92">Sales next year</text><text x="1340" y="92" text-anchor="end" class="ax"></text><text x="1640" y="92" text-anchor="end" font-weight="500">$350,000 less</text></g>
 ```
 
-The real use of it is that the levels are connected. So let's follow Sloth's decision up. [t] At the bottom, training goes from 40 hours a year to 20. [r] So one level up, 3 alarms in 100 are handled wrong, instead of 1. [k] Then the customers notice. 92% of them used to stay every year, and now it's 85. [m] And at the top, that's $350,000 of sales that Sloth doesn't have next year. So it saved $200,000 this year, and it loses $350,000 the next. And look at the order. The damage starts at the bottom, and it reaches the money last. So if you want to know what next year's profit looks like, look at the bottom of this year's scorecard.
+The real use of it is that the levels are connected. So let's follow Sloth's decision up. [t] At the bottom, training goes from 40 hours a year to 20. [r] So one level up, 3 alarms in 100 are handled wrong, instead of 1. [k] Then the customers notice. 92% of them used to stay every year, and now it's 85. [m] And at the top, that's $350,000 of sales that Sloth doesn't have next year. So it saves $200,000 in the first year, and it loses $350,000 of sales in the next one. And look at the order. The damage starts at the bottom, and it reaches the money last. So if you want to know what next year's profit looks like, look at the bottom of this year's scorecard.
 
 ## Who really stayed? (stay)
 
@@ -111,7 +112,7 @@ table Sloth's scorecard | Target | Actual
 [left 48]
 countdown Which one would you fix first?
 [right]
-note @g1 Look for signals that disagree ;; @g2 Then find where the trouble starts
+note @g1! Look for signals that disagree ;; @g2! Then find where the trouble starts
 ```
 
 So here's the card for the year of the cut, and this is how a question might show it to you. [c1] Operating income beat its target. [c1b] $1.2 million. [c2] Fewer customers stayed [c2b] than Sloth wanted. [c3] There were three times as many mistakes [c3b] as it allows. [c4] And training [c4b] was half of what it should be. Sloth can only fix one of these first. Which one would you pick? [stop] Stop the video here, and decide. [pause 8] [fix] It's the training. The other two won't get better until that does. When you see a scorecard on the exam, [g1] look for signals that don't agree. Very often, a good financial result is hiding something weak underneath it. [g2] Then go down the card, and look for where the trouble starts.

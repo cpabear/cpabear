@@ -67,12 +67,12 @@ We're only halfway down. [o] Operating income fell 30%. [i] Next is the interest
 ```screen
 # The drop grows at every fixed line
 svg h=600
-<g data-at="s"><column x="140" y="353" width="260" height="110" class="gray" /></g>
-<g data-at="o"><column x="700" y="133" width="260" height="330" class="gray" /></g>
+<g data-at="s"><column x="140" y="369" width="260" height="94" class="gray" /></g>
+<g data-at="o"><column x="700" y="181" width="260" height="282" class="gray" /></g>
 <g data-at="e"><column x="1260" y="40" width="260" height="423" class="green" /></g>
 <path d="M60 465H1600" stroke="var(--text)" stroke-width="3" />
-<g data-at="s" data-fx="fade"><text x="270" y="334" text-anchor="middle">10%</text></g>
-<g data-at="o" data-fx="fade"><text x="830" y="114" text-anchor="middle">30%</text></g>
+<g data-at="s" data-fx="fade"><text x="270" y="350" text-anchor="middle">10%</text></g>
+<g data-at="o" data-fx="fade"><text x="830" y="162" text-anchor="middle">30%</text></g>
 <g data-at="e" data-fx="fade"><text x="1390" y="21" text-anchor="middle">45%</text></g>
 <trail y="513" stops="s 270, o 830, e 1390" />
 <g data-at="s" data-fx="fade"><text x="270" y="566" text-anchor="middle">Sales</text></g>

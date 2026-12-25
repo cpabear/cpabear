@@ -33,7 +33,7 @@ list numbers
 - @s5 Enrich ;; Add rainy days from the weather service
 ```
 
-In the last two videos, everything depended on the sales forecast. So where does that come from? It starts with data, and data has to be made ready. The exam has a name for each step. [s1] You collect it. [s2] You clean it, so nothing's in there twice, and the mistakes are fixed. [s3] You scrub it. That means you test it against rules. Can a store sell a negative number of umbrellas? If it did, somebody should look into it. [s4] You structure it, so that everything's in the same format. [s5] And you can enrich it, which means that you add something from outside. For Cub, that's the number of rainy days each month.
+In the last two videos, everything depended on the sales forecast. So where does that come from? It starts with data, and data has to be made ready. The exam has a name for each step. [s1] You collect it. [s2] You clean it, so nothing's in there twice, and the mistakes are fixed. [s3] You scrub it. That means you test it against rules. Can a store sell a negative number of umbrellas? If the file says it did, somebody should look into it. [s4] You structure it, so that everything's in the same format. [s5] And you can enrich it, which means that you add something from outside. For Cub, that's the number of rainy days each month.
 
 ## Is it all there, and is it right? (checks)
 

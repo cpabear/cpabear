@@ -42,7 +42,7 @@ Let's see where the money comes from. In 5.4, we took one project and asked yes 
 # The IRR is where value hits zero
 [left 66]
 chart h=600 x=0..20 y=-10..50:10 xt="0 0%, 5 5%, 10 10%, 15 15%, 20 20%"
-- @ax hline 0
+- @ax hline gray 0
 - @curve line gray 0,25.51 2,22.08 4,18.82 6,15.73 8,12.8 10,10 12,7.34 14,4.8 16,2.37 18,0.06 20,-2.16
 - @ten dot dark 10,10 at=10.4,16 ;; $10,000 at 10%
 - @zero dot green 18.05,0 at=13.6,-6 ;; IRR, 18%
@@ -52,7 +52,7 @@ note @rule Say yes if ;; The IRR is above the rate that the money costs
 small @curve The truck's net present value, in thousands, by discount rate
 ```
 
-First, where does that 18% come from? It's called the internal rate of return, or IRR. Take the truck's net present value, and try it with different discount rates. [curve] The higher the rate, the less the future is worth, so the line goes down. [ten] At 10%, the truck is worth $10,000. [ax] Keep going, and at some point, the value hits zero. [zero] That's at about 18%. That's the IRR. It's the rate at which the project just breaks even. [rule] So the test is simple. If a project earns more than the money costs, say yes. On the exam, you won't have to solve for it from nothing. You'll get a table of factors, and you look for the rate where the present value of the cash matches the cost.
+First, where does that 18% come from? It's called the internal rate of return, or IRR. Take the truck's net present value, and try it with different discount rates. [curve] The higher the rate, the less the future is worth, so the line goes down. [ten] At 10%, the truck is worth $10,000. [ax] Keep going, and at some point, the value hits zero. [zero] That's at about 18%. That's the IRR. It's the rate at which the project just breaks even. [rule] So the test is simple. If a project earns more than the money costs, say yes. On the exam, a question may give you a table of factors instead. Then you look for the rate where the present value of the cash matches the cost.
 
 ## Put the orchard next to it (cross)
 
@@ -60,7 +60,7 @@ First, where does that 18% come from? It's called the internal rate of return, o
 # The two lines cross at about 14%
 [left 66]
 chart h=600 x=0..20 y=-10..50:10 xt="0 0%, 5 5%, 10 10%, 15 15%, 20 20%"
-- @ax hline 0
+- @ax hline gray 0
 - @t line gray 0,25.51 2,22.08 4,18.82 6,15.73 8,12.8 10,10 12,7.34 14,4.8 16,2.37 18,0.06 20,-2.16 at=1.2,17.5 ;; Truck
 - @o line green 0,48.34 2,40.65 4,33.53 6,26.91 8,20.74 10,15 12,9.64 14,4.63 16,-0.05 18,-4.44 20,-8.56 at=4,38 ;; Orchard
 - @c dot dark 13.86,4.97
@@ -122,7 +122,7 @@ The last one is the profitability index. Take the present value of what comes in
 ## One project, or two? (recap)
 
 ```screen
-# For one project, they all agree
+# For one project, three of them always agree
 table left | Say yes when
 - @r1 Net present value (NPV) | @r1b It is above $0
 - @r2 IRR | @r2b It is above the cost of the money

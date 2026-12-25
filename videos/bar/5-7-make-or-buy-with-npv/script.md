@@ -22,7 +22,7 @@ table Is this machine worth buying? | Net present value
 - @y Leave it out | @y2! ?
 ```
 
-Larkhill Outdoor Gear makes tents. It buys the poles from another company, and it's thinking about making them itself. An engineer has written up the numbers. [a] There's a machine, [b] a cost for each set of poles, [c] and a line for factory overhead, at 90 cents a set. It's a small number, near the bottom. [h] But look at what it does. [x] If you count it, the machine loses money. [y] If you leave it out, [y2] it's well worth buying. So you'd better know which one is right. [title] Let's work the whole simulation, and at the end, we'll choose between two machines that each win on something.
+Larkhill Outdoor Gear makes tents. It buys the poles from another company, and it's thinking about making them itself. An engineer has written up the numbers. [a] There's a machine, [b] a cost for each set of poles, [c] and a line for factory overhead, at 90 cents a set. It's a small number, near the bottom. [h] But look at what it does. [x] If you count it, the machine isn't worth buying. [y] If you leave it out, [y2] it's well worth buying. So you'd better know which one is right. [title] Let's work the whole simulation, and at the end, we'll choose between two machines that each win on something.
 
 ## What is on the screen (view)
 
@@ -160,7 +160,7 @@ strip done 4 @d2+0.6 $7.62
 # At $7.62, making and buying are equal
 [left 60]
 chart h=470 x=7.2..8.8 y=-200..400:200 xt="7.2 $7.20, 7.62 $7.62, 8.2 $8.20, 8.6 $8.60"
-- @ax hline 0
+- @ax hline gray 0
 - @line line gray 7.2,-150.2 8.7,387.2
 - @now dot dark 8.6,351.4 at=7.95,352 ;; Today
 - @zero dot green 7.62,0 at=7.68,-80 ;; Equal
@@ -198,7 +198,7 @@ strip done 5 @pick Alternative C
 # B has the higher rate, and C has the higher value
 [left 64]
 chart h=520 x=10..22 y=-200..400:200 xt="10 10%, 14 14%, 18 18%, 22 22%"
-- @ax hline 0
+- @ax hline gray 0
 - @b line gray 10,280.2 16,114.5 18,67.7 20,24.1 22,-16 at=17.6,150 ;; B
 - @c line green 10,351.4 16,33.3 18,-56.3 20,-139.4 21,-178.5 at=11.4,370 ;; C
 [right]
@@ -209,7 +209,7 @@ note @pick The one to choose ;; ==@pick+0.6 Alternative C==
 small @b Net present value, in thousands, by discount rate
 ```
 
-So look at where we are. [b] B gets the money back sooner, and it earns a higher rate. [rb] It wins twice. [c] C starts higher, and it drops off faster, because so much of its cash comes in Year 5. [ax] It hits zero first. But Larkhill's money doesn't cost 20%, or 16. It costs 10. [rc] And at 10%, on the left edge of this chart, C is worth about $71,000 more. Larkhill can buy only one of them. So when the rankings don't agree, [pick] follow net present value, and choose Alternative C. On the list, that's the one that says its value is higher, despite a lower rate of return.
+So look at where we are. [b] B gets the money back sooner, and it earns a higher rate. [rb] It wins twice. [c] C starts higher, and it drops off faster, because it costs twice as much, and more of its cash comes in Year 5. [ax] It hits zero first. But Larkhill's money doesn't cost 20%, or 16. It costs 10. [rc] And at 10%, on the left edge of this chart, C is worth about $71,000 more. Larkhill can buy only one of them. So when the rankings don't agree, [pick] follow net present value, and choose Alternative C. On the list, that's the one that says its value is higher, despite a lower rate of return.
 
 ## Check it before you move on (recap)
 
