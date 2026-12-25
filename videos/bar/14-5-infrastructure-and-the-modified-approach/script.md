@@ -103,7 +103,8 @@ table Assessment | Promised | Score
 text @lv Remember **3 and 5**
 --- @sp
 # Then the last 5 years of spending
-columns h=500 Repairs, in $ millions
+[left 92]
+columns h=500 Repairs, in millions of dollars
 - (legend) gray Estimated
 - (legend) green Spent
 - @y1 Year 6 | 3.0 | 3.1
@@ -111,6 +112,7 @@ columns h=500 Repairs, in $ millions
 - @y1 Year 8 | 3.1 | 3.2
 - @y1 Year 9 | 3.2 | 3.2
 - @y1 Year 10 | 3.3 | 3.4
+[right]
 ```
 
 How would somebody outside the county know if it's keeping the promise? They look in the required supplementary information, after the notes. There are two schedules, and the numbers to remember [lv] are 3 and 5. The first one has the last three assessments. [a1] Here they're from Year 4, [a2] Year 7, [a3] and Year 10. And you can compare each one to the promise. [sp] The second one covers the last five years. [y1] It puts what the county thought it would need next to what it really spent. If the green bars start coming up short, the score will probably be next.

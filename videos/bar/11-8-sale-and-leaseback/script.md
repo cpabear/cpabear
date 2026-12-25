@@ -51,19 +51,16 @@ So is the first deal a real sale? You know the test from revenue, in FAR. It's a
 
 ```screen
 # The leaseback is an operating lease
-[left 56]
-table Test | Polar's lease | Finance?
-- @t1 Life | @t1a 5 of 25 years, 20% | No
-- @t2 Value | @t2a $168,495 is 34% | No
-- @t3 The other three | None apply | No
-[right]
-eq
-- @t2 Rent | $40,000
-- @f × Factor at 6% | 4.212364
-- @v = (total) Present value | $168,495
+stack max=100 Life: 25 years
+- @t1a green 20 5 years ;; 20%
+- (mark) @t1 75 75%
+stack max=100 Value: $500,000
+- @v green 34 $168,495 ;; 34%
+- (mark) @t2 90 90%
+text @f $40,000 × 4.212364 = $168,495
 ```
 
-So test the leaseback, the way you'd test any lease. [t1] The building has 25 years left, and Polar's staying for 5. [t1a] That's 20%, a long way from 75. [t2] Then the present value. Polar pays $40,000 at the end of each year, [f] and at 6%, the factor for 5 years is 4.212364. [v] So that's $168,495, [t2a] which is 34% of the building. The benchmark is 90. [t3] And there's no transfer at the end, no option to buy, and nothing special about the building. So it's an operating lease. Polar can't buy it back. Kodiak has control, and this is a sale.
+So test the leaseback, the way you'd test any lease. [t1] The building has 25 years left, and Polar's staying for 5. [t1a] That's 20%, a long way from 75. [t2] Then the present value, and the benchmark there is 90%. Polar pays $40,000 at the end of each year, [f] and at 6%, the factor for 5 years is 4.212364. [v] So that's $168,495, or 34% of the building. And there's no transfer at the end, no option to buy, and nothing special about the building. So it's an operating lease. Polar can't buy it back. Kodiak has control, and this is a sale.
 
 ## The entries (entries)
 
@@ -92,14 +89,16 @@ stack max=560000 Kodiak pays $560,000
 - @b gray 300000 $300,000 ;; Book value
 - @g green 200000 $200,000 ;; Gain
 - @x dark 60000 $60,000 ;; Loan
+--- @j1
+# So the gain does not move
 journal The sale, at $560,000
 - @j1 Dr Cash | 560,000
 - @j1 Cr Building | 300,000
 - @j2 Cr Financial liability | 60,000
-- @j3 Cr Gain | 200,000
+- (hl@j3+0.6) @j3 Cr Gain | 200,000
 ```
 
-Now change one fact. The building's still worth $500,000, but Kodiak pays $560,000. Is the gain $260,000? Ask yourself why anybody would pay $60,000 too much. Kodiak isn't giving it away. It'll get that money back, in rent that's higher than it should be. So Polar has borrowed it. [b] The first $300,000 covers the building's carrying amount. [g] From there up to the fair value is the gain, $200,000, the same as before. [x] And the $60,000 on top is a loan. [j1] So in the entry, the cash is $560,000, and the building goes out at $300,000. [j2] The $60,000 is a financial liability, [j3] and the gain doesn't move.
+Now change one fact. The building's still worth $500,000, but Kodiak pays $560,000. Is the gain $260,000? Ask yourself why anybody would pay $60,000 too much. Kodiak isn't giving it away. It'll get that money back, in rent that's higher than it should be. So Polar has borrowed it. [b] The first $300,000 covers the building's carrying amount. [g] From there up to the fair value is the gain, $200,000, the same as before. [x] And the $60,000 on top is a loan. [j1] So here's the entry. The cash is $560,000, and the building goes out at $300,000. [j2] The $60,000 is a financial liability, [j3] and the gain doesn't move.
 
 ## You try the low price (low)
 
@@ -126,9 +125,9 @@ You try the other direction. [a] This time, Kodiak pays only $470,000. [b] The b
 [left 62]
 journal The sale, at $470,000
 - @a Dr Cash | 470,000
-- (hl@b+0.6) @b Dr Right-of-use asset | 30,000
+- @b Dr Right-of-use asset | 30,000
 - @c Cr Building | 300,000
-- @d Cr Gain | 200,000
+- (hl@d+0.6) @d Cr Gain | 200,000
 [right]
 note @w Why would you sell for less? ;; Because the rent will be lower
 ```
@@ -140,7 +139,7 @@ Why would Polar sell a building for $30,000 less than it's worth? [w] Because it
 ```screen
 # If it is not a sale, it is a loan
 [left 62]
-journal If Polar could buy it back
+journal Not a sale
 - @a Dr Cash | 500,000
 - @b Cr Financial liability | 500,000
 [right]
@@ -174,7 +173,7 @@ Here's one from the book. Panda sells a warehouse, and leases it back. The buyer
 ```screen
 # Start from the fair value, not the price
 [left 50]
-table Kodiak pays $1,100,000
+table The warehouse
 - @w Fair value | $1,000,000
 - @b Carrying amount | 700,000
 - (total) (hl@g+0.6) @g Gain | $300,000
