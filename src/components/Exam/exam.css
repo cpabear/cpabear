@@ -307,18 +307,19 @@
   padding-right: 12px;
 }
 
-/* Ask AI, at the right end of the toolbar, apart from the exam's own tools. */
+/* Ask AI, at the right end of the toolbar, apart from the exam's own tools:
+   between a hairline at its left and the edge of the screen. */
 .exam-tools--ask {
   justify-content: flex-end;
-  padding-right: 12px;
 }
 
 .exam .exam-tool--ask {
-  width: 82px;
+  width: 94px;
 }
 
 .exam .exam-tool.exam-tool--ask {
   margin-left: 0;
+  border-right: 0;
 }
 
 .exam-tool svg {
