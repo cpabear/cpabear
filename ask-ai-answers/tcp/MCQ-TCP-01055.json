@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01055.mcq-steps.v2",
+      "id": "MCQ-TCP-01055.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Compute the lobbying nontaxable amount.** 20% × $500,000 = $100,000, plus 15% × $200,000 = $30,000, for $130,000.\n2. **Compute the grassroots limit.** $130,000 / 4 = $32,500.\n3. **Find the total lobbying excess.** $140,000 - $130,000 = $10,000.\n4. **Find the grassroots excess.** $52,500 - $32,500 = $20,000.\n5. **Take the larger excess.** $20,000 is larger than $10,000.\n6. **Apply the 25% tax.** 25% × $20,000 = $5,000.\n7. **Check the exemption.** The earlier years were well within the limits, so lobbying does not normally exceed 150%, and Kodiak keeps its exemption.\n\nThe tax is $5,000. On the exam, always compute both excesses and tax only the larger one.",
+      "text": "1. **Limit on all lobbying.** Under the expenditure test, the limit is a sliding percentage of exempt purpose expenditures: 20% of the first $500,000, then 15% of the next $500,000. For Kodiak, 20% × $500,000 = $100,000 and 15% × $200,000 = $30,000, for a limit of $130,000.\n2. **Limit on grassroots lobbying.** Appeals to the general public have a tighter limit, one-quarter of the total: $130,000 ÷ 4 = $32,500.\n3. **Excess over each limit.** For all lobbying, $140,000 - $130,000 = $10,000. For grassroots, $52,500 - $32,500 = $20,000.\n4. **Tax.** Grassroots spending is also part of total lobbying, so only the larger excess is taxed: 25% × $20,000 = **$5,000**.\n5. **What the earlier years are for.** They bear on whether Kodiak normally spends too much and could lose its exemption. They do not change the tax.\n\nThe most common slip is to test only total lobbying, which gives $2,500. Taxing both excesses gives $7,500.",
       "followups": [
         "What if grassroots lobbying had been $30,000 instead?",
         "How would $1,800,000 of expenditures change the limit?",
         "When does exceeding the limits cost the exemption?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01055.mcq-explain-choices": 4,
     "MCQ-TCP-01055.mcq-concept": 4,
-    "MCQ-TCP-01055.mcq-steps": 2
+    "MCQ-TCP-01055.mcq-steps": 3
   }
 }

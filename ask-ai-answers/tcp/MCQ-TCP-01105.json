@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01105.mcq-steps.v1",
+      "id": "MCQ-TCP-01105.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List each asset's built-in gain or loss.** Land: $300,000 - $180,000 = $120,000. Equipment: $40,000 - $70,000 = ($30,000). Cash: $0.\n2. **Add the receivables.** Their basis is zero under the cash method: $90,000 - $0 = $90,000.\n3. **Subtract the unpaid expenses.** The 2025 wages will be deducted when paid: ($25,000).\n4. **Net everything.** $120,000 - $30,000 + $90,000 + $0 - $25,000 = $155,000.\n5. **Set aside the extra fact.** The $60,000 of AE&P does not enter NUBIG.\n\nNUBIG is $155,000. On the exam, net every asset, loss assets included, and look for cash-method items before you total.",
+      "text": "1. **What NUBIG measures.** It is all the gain, net of losses, that built up in the C years and has not been taxed yet. It caps what the built-in gains tax can reach, so net every asset.\n2. **Land.** $300,000 - $180,000 = $120,000 of gain.\n3. **Equipment.** Loss assets count too: $70,000 - $40,000 = $30,000 of loss.\n4. **Receivables.** The cash method has not taxed them, so their basis is $0 and all $90,000 is gain.\n5. **Unpaid wages.** The work was done in a C year, but the deduction comes later, so the $25,000 counts against the gain.\n6. **NUBIG.** $120,000 - $30,000 + $90,000 - $25,000 = **$155,000**.\n7. **What stays out.** Cash has no built-in gain, and accumulated E&P matters for distributions, not for this tax.\n\nThe most common slip is to net only the land and equipment, which gives $90,000. Counting the receivables but not the wages gives $180,000.",
       "followups": [
-        "How much built-in gain do the receivables produce when collected?",
+        "What if Panda sold the land in 2027 for $350,000?",
         "What if the receivables were worth only $80,000?",
-        "Does NUBIG change after the conversion date?"
+        "What if the equipment were worth more than its basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01105.mcq-explain-choices": 3,
     "MCQ-TCP-01105.mcq-concept": 3,
-    "MCQ-TCP-01105.mcq-steps": 1
+    "MCQ-TCP-01105.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01096.mcq-steps.v1",
+      "id": "MCQ-TCP-01096.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Test for large corporation status.** The preceding 3 years are 2023, 2024, and 2025. Taxable income of $1,100,000 in 2023 is at least $1,000,000, so Grizzly is large.\n2. **First installment.** It may use last year's tax: 25% × $63,000 = $15,750.\n3. **Current-year installment.** 25% × $200,000 = $50,000.\n4. **Second installment.** $50,000 plus the first installment's shortfall of $50,000 - $15,750 = $34,250: $84,250.\n5. **Third installment.** $50,000.\n6. **Total by September 15.** $15,750 + $84,250 + $50,000 = $150,000, or 75% × $200,000.\n\nThe answer is $150,000. On the exam, check all 3 preceding years for the $1,000,000 test, not just last year.",
+      "text": "1. **Is Grizzly large?** A corporation is large if its taxable income reached $1,000,000 in any of the 3 preceding years. It did in 2023, with $1,100,000, so the lower income of 2024 and 2025 does not help.\n2. **What that costs.** A large corporation may base only its first installment on last year's tax. The rest must follow the current year.\n3. **First installment.** 25% × $63,000 = $15,750.\n4. **Regular quarter for 2026.** 25% × $200,000 = $50,000.\n5. **Second installment.** It must also make up what the first one saved, $50,000 - $15,750 = $34,250: $50,000 + $34,250 = $84,250.\n6. **Third installment.** $50,000.\n7. **Total by September 15.** $15,750 + $84,250 + $50,000 = **$150,000**, which is 75% of $200,000.\n\nThe most common slip is to skip the make-up amount, which gives $115,750. Missing the 2023 income and using last year's tax throughout gives $47,250.",
       "followups": [
-        "What is Grizzly's smallest fourth installment?",
-        "What if Grizzly were not a large corporation?",
+        "Why would Grizzly bother with the smaller first installment?",
+        "What if Grizzly's 2023 taxable income had been $900,000?",
         "What if Grizzly expected only $50,000 of 2026 tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01096.mcq-explain-choices": 3,
     "MCQ-TCP-01096.mcq-concept": 1,
-    "MCQ-TCP-01096.mcq-steps": 1
+    "MCQ-TCP-01096.mcq-steps": 2
   }
 }

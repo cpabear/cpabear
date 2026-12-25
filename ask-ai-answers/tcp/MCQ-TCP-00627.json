@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00627.mcq-steps.v2",
+      "id": "MCQ-TCP-00627.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Set Alex's starting basis.** A §721 contribution gives him his $50,000 basis in the land.\n2. **Compute Sun Bear's gain.** $260,000 - $50,000 = $210,000.\n3. **Allocate the built-in gain.** $200,000 - $50,000 = $150,000 to Alex under §704(c).\n4. **Share the later appreciation.** $210,000 - $150,000 = $60,000, split 50/50: $30,000 each.\n5. **Total Alex's gain.** $150,000 + $30,000 = $180,000.\n6. **Increase his basis.** $50,000 + $180,000 = $230,000.\n\nAnswer: $230,000.\n\nA quick check: when partners contributed equal value and the ceiling rule does not bind, a sale of the contributed property leaves them with equal outside bases. Pat's is $200,000 + $30,000 = $230,000, which matches.",
+      "text": "1. **Starting basis.** Alex recognized no gain on the contribution, so the $50,000 basis carries over twice: to his interest and to the land in Sun Bear's hands.\n2. **Sun Bear's gain.** $260,000 - $50,000 = $210,000.\n3. **Built-in gain.** Part of that gain grew while Alex owned the land: $200,000 - $50,000 = $150,000. Section 704(c) taxes it to him alone, so that Pat does not pay tax on it.\n4. **Later appreciation.** The rest arose in the partnership and is split equally: $210,000 - $150,000 = $60,000, or $30,000 each.\n5. **Alex's outside basis.** Gain taxed to a partner raises basis, so that it is not taxed again when the interest is sold: $50,000 + $150,000 + $30,000 = **$230,000**.\n6. **Check.** Pat's basis is $200,000 + $30,000 = $230,000. The two put in equal value, so they should match.\n\nThe most common slip is to split the whole $210,000 equally, which gives $155,000. Adding only the $30,000 gives $80,000.",
       "followups": [
-        "What if the land had sold for $300,000?",
+        "What if the land had sold for $180,000?",
         "What if Sun Bear had sold the land after 8 years?",
         "Would a $100,000 cash distribution to Alex now be taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00627.mcq-explain-choices": 2,
     "MCQ-TCP-00627.mcq-concept": 4,
-    "MCQ-TCP-00627.mcq-steps": 2
+    "MCQ-TCP-00627.mcq-steps": 3
   }
 }

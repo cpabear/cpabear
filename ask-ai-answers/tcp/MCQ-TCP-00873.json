@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00873.mcq-steps.v1",
+      "id": "MCQ-TCP-00873.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **State and local taxes.** $18,000 is under the $40,400 cap, and MAGI is below the phase-down: $18,000.\n2. **Mortgage interest.** Acquisition debt of $400,000 is under $750,000: $12,000.\n3. **Charitable floor.** 0.5% × $240,000 AGI = $1,200.\n4. **Gifts after the floor.** $10,000 - $1,200 = $8,800.\n5. **Add.** $18,000 + $12,000 + $8,800 = $38,800.\n6. **Compare.** $38,800 exceeds the $32,200 standard deduction, so they itemize.\n\nItemized deductions are $38,800. On the exam, apply the 0.5% floor to AGI, not to the gifts.",
+      "text": "1. **State and local taxes.** The deduction is capped at $40,400 for 2026. Their $18,000 is under the cap, and their income is too low for the cap to shrink, so all of it counts.\n2. **Mortgage interest.** Interest on up to $750,000 of debt used to buy a home is deductible. Their loan is $400,000, so the full $12,000 counts.\n3. **Floor on gifts.** Starting in 2026, gifts count only above 0.5% of AGI: 0.5% × $240,000 = $1,200.\n4. **Gifts after the floor.** $10,000 - $1,200 = $8,800.\n5. **Total.** $18,000 + $12,000 + $8,800 = **$38,800**. That beats the $32,200 joint standard deduction, so itemizing is worthwhile.\n\nThe most common slip is to forget the floor, which gives $40,000. Taking 0.5% of the gifts, not of AGI, removes only $50 and gives $39,950. Using the old $10,000 cap on state and local taxes gives $30,800.",
       "followups": [
         "What if their AGI were $400,000?",
         "What if their state and local taxes were $45,000?",
         "Would giving appreciated shares change the floor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00873.mcq-explain-choices": 1,
     "MCQ-TCP-00873.mcq-concept": 3,
-    "MCQ-TCP-00873.mcq-steps": 1
+    "MCQ-TCP-00873.mcq-steps": 2
   }
 }

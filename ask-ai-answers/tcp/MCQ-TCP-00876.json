@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00876.mcq-steps.v1",
+      "id": "MCQ-TCP-00876.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm eligibility for 2026.** HDHP coverage all year, no other coverage, and no Medicare until 2027: eligible for all 12 months.\n2. **Find the limit.** Self-only $4,400 + $1,000 catch-up = $5,400.\n3. **Total contributions so far.** $2,000 from Taylor + $500 from the employer = $2,500.\n4. **Find the room left.** $5,400 - $2,500 = $2,900.\n5. **Check the deadline.** A 2026 contribution can be made until April 15, 2027.\n\nTaylor can still contribute $2,900. On the exam, subtract every source of contributions, and remember that next year's Medicare does not touch this year's room.",
+      "text": "1. **Was Taylor eligible for 2026?** Eligibility is tested month by month. Taylor had a high-deductible plan all year, no other coverage, and no Medicare, so all 12 months count.\n2. **Limit for 2026.** Self-only coverage allows $4,400, and at 55 or older Taylor adds the catch-up: $4,400 + $1,000 = $5,400. The $8,750 is for family coverage only.\n3. **Already contributed.** One limit covers every source, the employer included: $2,000 + $500 = $2,500.\n4. **Room left.** $5,400 - $2,500 = **$2,900**.\n5. **Is March 2027 too late?** No. Contributions for a year can be made until the return's due date, April 15, 2027. Medicare ends the right to contribute for months after it starts, not for 2026.\n\nThe most common slip is to ignore the employer's $500, which gives $3,400. Forgetting the catch-up gives $1,900. Assuming that Medicare closes 2026 as well gives $0.",
       "followups": [
         "What if Taylor had family HDHP coverage?",
         "Is the contribution deductible for AGI?",
-        "Can Taylor make the contribution directly instead of through payroll?"
+        "What if Medicare had started in July 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00876.mcq-explain-choices": 1,
     "MCQ-TCP-00876.mcq-concept": 3,
-    "MCQ-TCP-00876.mcq-steps": 1
+    "MCQ-TCP-00876.mcq-steps": 2
   }
 }

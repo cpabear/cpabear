@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00094.mcq-steps.v1",
+      "id": "MCQ-TCP-00094.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the current-year test.** 90% × $70,000 = $63,000.\n2. **Compute the prior-year test.** Avery's 2025 AGI was $140,000, not over $150,000, so use 100%: $48,000.\n3. **Take the lesser.** $48,000 is the required annual payment, or $12,000 per installment.\n4. **Subtract what is already paid.** Withholding $36,000, no estimates: $48,000 - $36,000 = $12,000 short.\n5. **Choose the fix.** Withholding is treated as paid evenly, so $12,000 more in December makes total withholding $48,000, or $12,000 per quarter, covering all four installments.\n\nAnswer: $12,000.\n\nOn safe harbor questions, check last year's AGI against $150,000 before you pick 100% or 110%.",
+      "text": "1. **Test on this year's tax.** Paying 90% of the current tax avoids the penalty: 90% × $70,000 = $63,000.\n2. **Test on last year's tax.** Paying 100% of the 2025 tax also works, $48,000. The 110% version is only for prior-year AGI over $150,000, and Avery's was $140,000.\n3. **Required annual payment.** Meeting either test is enough, so take the lesser, $48,000.\n4. **Shortfall.** $48,000 - $36,000 = **$12,000**.\n5. **Why December withholding works.** Withholding counts as paid evenly through the year, whenever it is taken. Total withholding of $48,000 is $12,000 for each installment, which covers the three that are already past. An estimated payment counts only from the day it is made, so it could not do that.\n\nThe most common slip is to use 110%, which gives $52,800 - $36,000 = $16,800. Aiming for 90% of the 2026 tax gives $27,000, and withholding the full tax gives $34,000.",
       "followups": [
         "How much would Avery owe with the return?",
-        "What if Avery paid the $12,000 on January 15?",
+        "What if Avery's 2025 AGI had been $160,000?",
         "What if Avery's 2025 tax had been $65,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00094.mcq-explain-choices": 1,
     "MCQ-TCP-00094.mcq-concept": 3,
-    "MCQ-TCP-00094.mcq-steps": 1
+    "MCQ-TCP-00094.mcq-steps": 2
   }
 }

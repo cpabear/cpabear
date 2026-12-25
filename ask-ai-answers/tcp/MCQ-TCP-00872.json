@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00872.mcq-steps.v1",
+      "id": "MCQ-TCP-00872.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with profit to date.** $50,000 through November 30.\n2. **Add December collections.** $50,000 + $30,000 = $80,000.\n3. **Skip unbilled work.** The $12,000 will be collected in 2027, so it adds nothing for 2026.\n4. **Subtract December payments.** $80,000 - $6,000 = $74,000.\n5. **Skip unpaid bills.** The $4,000 bill is paid in 2027, so it is a 2027 deduction.\n\nThe projection shows $74,000. On the exam, ask one question of each cash-method item: when does the cash move?",
+      "text": "1. **What the method asks.** A cash-method business reports income when it collects and deducts expenses when it pays. For each item, ask in which year the cash moves.\n2. **Profit to date.** $50,000 through November.\n3. **December collections.** The $30,000 was billed earlier, but the cash arrives in 2026: $50,000 + $30,000 = $80,000.\n4. **December payments.** The $6,000 is paid in 2026: $80,000 - $6,000 = **$74,000**.\n5. **December work.** The $12,000 is earned in 2026 but not billed until January, so it is 2027 income.\n6. **The supplier's bill.** Receiving a bill is not paying it, so the $4,000 is a 2027 deduction.\n\nThe most common slip is to count the finished work, which gives $86,000. Counting the unpaid bill as well gives $82,000, the profit on the accrual method. Deducting the bill but leaving out the work gives $70,000, a mix of the two methods.",
       "followups": [
-        "What would the profit be on the accrual method?",
         "How much self-employment tax does $74,000 of profit bring?",
-        "Could Lark deduct the bill by paying it December 31?"
+        "Could Lark deduct the bill by paying it December 31?",
+        "What if a customer paid for the $12,000 in December?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00872.mcq-explain-choices": 3,
     "MCQ-TCP-00872.mcq-concept": 3,
-    "MCQ-TCP-00872.mcq-steps": 1
+    "MCQ-TCP-00872.mcq-steps": 2
   }
 }

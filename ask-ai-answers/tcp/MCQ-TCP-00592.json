@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00592.mcq-steps.v1",
+      "id": "MCQ-TCP-00592.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the employer's FICA.** 7.65% × $80,000 = $6,120.\n2. **Compute Polar's ordinary business income.** $200,000 - $80,000 - $6,120 = $113,880.\n3. **Identify QBI.** Jordan's QBI is the $113,880 that passes through. His $80,000 salary is wages, not QBI.\n4. **Check the limits.** Jordan is below the threshold, so the W-2 wage limit does not apply, and 20% of taxable income exceeds 20% of QBI.\n5. **Compute the deduction.** 20% × $113,880 = $22,776.\n\nAnswer: $22,776.\n\nRemember the employer's FICA. It is easy to subtract the salary and stop, but the corporation's share of payroll tax is a deduction too.",
+      "text": "1. **Employer's FICA.** Paying a salary costs Polar more than the salary: 7.65% × $80,000 = $6,120.\n2. **Polar's ordinary business income.** Both the salary and the FICA are deductible: $200,000 - $80,000 - $6,120 = $113,880.\n3. **Jordan's QBI.** He owns all of Polar, so the full $113,880 passes through to him. His $80,000 salary stays out, because wages are never qualified business income.\n4. **Limits.** His taxable income is below the threshold, so the W-2 wage limit does not apply. The other cap, 20% of taxable income, is higher than 20% of QBI, so it does not bind either.\n5. **Deduction.** 20% × $113,880 = **$22,776**.\n\nThe most common slip is to forget the employer's FICA, which gives 20% × $120,000 = $24,000. Counting the salary as QBI gives $38,776. Taking 20% of the $200,000 earned before Jordan is paid gives $40,000.",
       "followups": [
-        "What if the salary were $60,000?",
-        "What if Polar earned $300,000 before the salary?",
-        "Does the employee's share of FICA reduce QBI?"
+        "How would a $100,000 salary change the deduction?",
+        "When does the W-2 wage limit start to matter?",
+        "Why not pay Jordan no salary at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00592.mcq-explain-choices": 3,
     "MCQ-TCP-00592.mcq-concept": 3,
-    "MCQ-TCP-00592.mcq-steps": 1
+    "MCQ-TCP-00592.mcq-steps": 2
   }
 }

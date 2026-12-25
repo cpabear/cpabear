@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01098.mcq-steps.v2",
+      "id": "MCQ-TCP-01098.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Confirm §351 applies.** Morgan owns 100% after the transfer, so no gain or loss is recognized.\n2. **Morgan's stock basis.** Substituted basis: $40,000 + $90,000 = $130,000.\n3. **Compare totals.** Total basis $130,000; total FMV $70,000 + $50,000 = $120,000. Net built-in loss: $10,000.\n4. **Reduce the loss property.** Only the equipment has a built-in loss, so it takes the whole reduction: $90,000 - $10,000 = $80,000.\n5. **Leave the gain property alone.** The land keeps its $40,000 carryover basis.\n\nThe answer is $80,000; $130,000. On the exam, net all the property a shareholder contributes before applying §362(e)(2).",
+      "text": "1. **Does §351 apply?** Morgan owns 100% after the transfer, so neither the gain on the land nor the loss on the equipment is recognized.\n2. **Morgan's stock basis.** The shares take the basis of what she gave up: $40,000 + $90,000 = $130,000.\n3. **Net built-in loss.** Without a limit, the same loss could be deducted twice, once on the equipment and once on the stock. Section 362(e)(2) prevents that by comparing totals: basis of $130,000 against FMV of $70,000 + $50,000 = $120,000. The excess is $10,000.\n4. **Grizzly's basis in the equipment.** The reduction goes only to the loss property: $90,000 - $10,000 = $80,000. The land keeps its $40,000 basis.\n5. **Answer in the order asked.** Equipment first, then shares: **$80,000; $130,000**.\n\nThe most common slip is to test the equipment alone and cut its basis to FMV, which gives $50,000; $130,000. The land's $30,000 of built-in gain offsets most of the equipment's $40,000 loss.",
       "followups": [
         "What if the land's FMV were only $40,000?",
         "What are the bases if Morgan and Grizzly elect?",
         "What is Grizzly's loss if it sells the equipment for $50,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01098.mcq-explain-choices": 4,
     "MCQ-TCP-01098.mcq-concept": 2,
-    "MCQ-TCP-01098.mcq-steps": 2
+    "MCQ-TCP-01098.mcq-steps": 3
   }
 }

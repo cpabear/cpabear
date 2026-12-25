@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00070.mcq-steps.v1",
+      "id": "MCQ-TCP-00070.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the floor.** 7.5% × $80,000 = $6,000.\n2. **Count the expenses paid through November.** $4,000.\n3. **Add the hearing aids.** Charged to a credit card on December 12, so paid in 2026: $5,000.\n4. **Leave out the surgeon's advance.** The $2,000 is for a February 2027 procedure, care not yet received, so it does not count for 2026.\n5. **Total qualifying expenses.** $4,000 + $5,000 = $9,000.\n6. **Subtract the floor.** $9,000 - $6,000 = $3,000.\n\nAnswer: $3,000.\n\nOn the exam, test each payment twice: was it paid this year (a card charge counts when made), and was it for care already received?",
+      "text": "1. **Floor.** Medical costs count only above 7.5% of AGI: 7.5% × $80,000 = $6,000.\n2. **Paid through November.** $4,000 counts.\n3. **Hearing aids.** An expense is deducted in the year it is paid, and a credit card charge is payment on the day of the charge. Paying the card company in January only repays a loan. The $5,000 counts for 2026.\n4. **Surgeon's advance.** The $2,000 was paid in 2026, but the care comes in February 2027. Paying ahead for next year's care generally does not speed up the deduction, so it stays out.\n5. **Total.** $4,000 + $5,000 = $9,000.\n6. **Deduction.** $9,000 - $6,000 = **$3,000**.\n\nThe most common slip is to include the advance, which gives $5,000. Moving the hearing aids to January leaves only $4,000, which is under the floor, for a deduction of $0. Forgetting the floor gives $9,000.",
       "followups": [
         "What if the hearing aids were bought in January?",
         "What if insurance reimbursed $1,000 of the costs?",
         "Is any of the surgeon's payment deductible later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00070.mcq-explain-choices": 1,
     "MCQ-TCP-00070.mcq-concept": 3,
-    "MCQ-TCP-00070.mcq-steps": 1
+    "MCQ-TCP-00070.mcq-steps": 2
   }
 }

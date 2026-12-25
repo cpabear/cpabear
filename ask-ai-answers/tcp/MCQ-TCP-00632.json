@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00632.mcq-steps.v2",
+      "id": "MCQ-TCP-00632.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Compute Kodiak's gain on the land.** $600,000 - $200,000 = $400,000.\n2. **Find Bear's share.** 30% × $400,000 = $120,000.\n3. **Find Bear's share of inside basis.** 30% × ($400,000 cash + $200,000 land) = $180,000.\n4. **Compute the §743(b) adjustment.** Outside basis $300,000 - $180,000 = $120,000.\n5. **Allocate the adjustment.** Cash has no built-in gain, so all $120,000 goes to the land.\n6. **Offset the gain.** $120,000 - $120,000 = $0.\n\nAnswer: $0.\n\nA §743(b) adjustment equals the buyer's outside basis minus its share of inside basis. Check it against the buyer's share of the built-in gain: here both are $120,000, which is why the gain disappears.",
+      "text": "1. **Bear's share of the gain.** Kodiak's gain is $600,000 - $200,000 = $400,000, and 30% × $400,000 = $120,000. Bear already paid for that growth in the price of the interest.\n2. **Bear's share of inside basis.** This is what Kodiak's books hold for Bear: 30% × ($400,000 + $200,000) = $180,000.\n3. **Basis adjustment.** With a §754 election in effect, §743(b) closes the gap between what Bear paid and that share: $300,000 - $180,000 = $120,000.\n4. **Where it goes.** The adjustment follows the assets whose value differs from basis. Cash never does, so all $120,000 belongs to the land.\n5. **Net gain.** The adjustment is extra basis for Bear alone: $120,000 - $120,000 = **$0**.\n\nThe most common slip is to stop at Bear's share of the gain, $120,000, which is right only with no election. Spreading the adjustment over cash and land by value gives the land just $72,000 of it and leaves a gain of $48,000.",
       "followups": [
-        "What happens to the adjustment if Kodiak keeps the land?",
+        "What if Kodiak keeps the land instead of selling it?",
         "What if Kodiak sold the land for $700,000?",
-        "How would Kodiak's cash affect the adjustment?"
+        "Does the adjustment change what the other partners report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00632.mcq-explain-choices": 4,
     "MCQ-TCP-00632.mcq-concept": 4,
-    "MCQ-TCP-00632.mcq-steps": 2
+    "MCQ-TCP-00632.mcq-steps": 3
   }
 }

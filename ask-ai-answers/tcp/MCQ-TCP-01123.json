@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01123.mcq-steps.v1",
+      "id": "MCQ-TCP-01123.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Bruin's basis.** Carryover from Jordan: $35,000.\n2. **Total gain.** $62,000 - $35,000 = $27,000.\n3. **Character.** Contributed inventory sold within 5 years, so all $27,000 is ordinary under §724.\n4. **Built-in gain.** $50,000 - $35,000 = $15,000, allocated to Jordan.\n5. **Later appreciation.** $27,000 - $15,000 = $12,000; Jordan's 20% share is $2,400.\n6. **Jordan's ordinary income.** $15,000 + $2,400 = $17,400.\n\nThe answer is $17,400. On the exam, settle character first (§724), then allocation (§704(c)), and keep the two questions separate.",
+      "text": "1. **Bruin's gain.** The lot keeps Jordan's $35,000 basis: $62,000 - $35,000 = $27,000.\n2. **Character.** The lot was inventory to Jordan. A dealer could otherwise turn ordinary income into capital gain by moving lots into a partnership, so §724 keeps the gain ordinary for 5 years after the contribution. Bruin sold after three, so all $27,000 is ordinary, even though Bruin held the lot as an investment.\n3. **Built-in gain.** Section 704(c) gives Jordan what had built up before the contribution: $50,000 - $35,000 = $15,000.\n4. **Later appreciation.** $27,000 - $15,000 = $12,000 is shared, and Jordan's part is 20% × $12,000 = $2,400.\n5. **Jordan's ordinary income.** $15,000 + $2,400 = **$17,400**.\n\nThe most common slip is to stop at the built-in gain, $15,000, as if §724 covered nothing more. It covers the whole gain. Going by Bruin's investment purpose gives $0.",
       "followups": [
         "What would the other partners report?",
         "What if Bruin were a dealer in lots?",
         "What if the sale came after five years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01123.mcq-explain-choices": 3,
     "MCQ-TCP-01123.mcq-concept": 1,
-    "MCQ-TCP-01123.mcq-steps": 1
+    "MCQ-TCP-01123.mcq-steps": 2
   }
 }

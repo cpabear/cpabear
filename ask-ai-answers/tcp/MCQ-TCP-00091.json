@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00091.mcq-steps.v1",
+      "id": "MCQ-TCP-00091.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the shortfall.** Required $30,000 - withdrawn $18,000 = $12,000.\n2. **Check the correction.** Leslie took the missing $12,000 and filed Form 5329 with the 2026 return. The window for a 2026 shortfall runs to the end of 2028, and no IRS notice closed it sooner, so the correction is timely.\n3. **Pick the rate.** Corrected in time: 10% instead of 25%. No waiver was requested, so the tax is not removed.\n4. **Compute.** 10% × $12,000 = $1,200.\n\nAnswer: $1,200.\n\nApply the excise tax to the shortfall, not the whole RMD, and then ask whether the correction came within the window.",
+      "text": "1. **Shortfall.** The tax falls only on what should have come out and did not: $30,000 - $18,000 = $12,000.\n2. **Starting rate.** A missed RMD costs 25% of the shortfall.\n3. **Was it corrected in time?** The rate drops to 10% if the owner takes the missing amount and reports the tax within the correction window. For a 2026 shortfall, that runs through the end of 2028, unless the IRS acts first. Leslie did both in 2027, and no notice had come.\n4. **Can it be waived?** Only on request, for a reasonable error. Leslie did not ask, so the 10% stands.\n5. **Tax.** 10% × $12,000 = **$1,200**.\n\nThe most common slip is to stop at 25%, which gives $3,000. Expecting a quick correction to erase the tax gives $0, but that takes a waiver. Applying 25% to the whole RMD gives $7,500, as if the $18,000 had never been withdrawn.",
       "followups": [
-        "What would Leslie owe without the correction?",
         "In which year is the $12,000 taxed?",
-        "Could Leslie have avoided the tax entirely?"
+        "How would Leslie ask for a waiver?",
+        "How is the amount of an RMD computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00091.mcq-explain-choices": 1,
     "MCQ-TCP-00091.mcq-concept": 3,
-    "MCQ-TCP-00091.mcq-steps": 1
+    "MCQ-TCP-00091.mcq-steps": 2
   }
 }

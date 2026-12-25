@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01128.mcq-steps.v2",
+      "id": "MCQ-TCP-01128.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find Dana's bases.** Her outside basis covers both items, so she takes Bruin's: inventory $40,000, land $30,000.\n2. **Inventory gain.** $60,000 - $40,000 = $20,000.\n3. **Inventory character.** Sold 4 years after the distribution, within 5 years: ordinary.\n4. **Land gain.** $45,000 - $30,000 = $15,000.\n5. **Land character.** A capital asset to Dana, with a holding period of six years plus two months: long-term.\n\nThe answer is $20,000; $15,000. On the exam, run the 5-year clock for inventory from the distribution date, but add the partnership's holding period for everything else.",
+      "text": "1. **Dana's bases.** She takes Bruin's basis in each item, as long as her outside basis covers it. $150,000 is enough: $40,000 for the inventory and $30,000 for the land.\n2. **Inventory gain.** $60,000 - $40,000 = $20,000.\n3. **Inventory character.** Section 735 keeps the gain ordinary for 5 years after the distribution, so that a partner cannot turn a store's stock into a capital asset by taking it home. Dana sold after four years, so all $20,000 is ordinary.\n4. **Land gain.** $45,000 - $30,000 = $15,000.\n5. **Land character.** Land has no such rule, and Dana holds it as an investment. Bruin's six years count toward her holding period, so the gain is long-term.\n6. **Answer in the order asked.** **$20,000; $15,000**.\n\nThe most common slip is to go by how Dana held the inventory, which gives $0; $35,000. Making only the $12,000 of gain at the distribution date ordinary gives $12,000; $23,000.",
       "followups": [
         "What if Dana sold the inventory in year six?",
         "What is Dana's outside basis after the distribution?",
         "How does §735 treat distributed receivables?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01128.mcq-explain-choices": 4,
     "MCQ-TCP-01128.mcq-concept": 4,
-    "MCQ-TCP-01128.mcq-steps": 2
+    "MCQ-TCP-01128.mcq-steps": 3
   }
 }

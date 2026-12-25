@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01036.mcq-steps.v2",
+      "id": "MCQ-TCP-01036.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Confirm what reaches §461(l).** The $600,000 loss cleared basis and at-risk and is nonpassive. The $50,000 passive loss is suspended under §469, so leave it out.\n2. **Total the business deductions.** $600,000.\n3. **Total the business income.** Consulting income only: $30,000. Leave out the $150,000 of wages and the $40,000 investment gain.\n4. **Find the net business loss.** $600,000 - $30,000 = $570,000.\n5. **Subtract the threshold.** $570,000 - $256,000 = $314,000.\n\nThe answer is $314,000. On the exam, cross out wages and investment income before you net anything against the business loss.",
+      "text": "1. **What reaches this limit.** Section 461(l) applies last, after the basis, at-risk, and passive limits. The $600,000 loss cleared them all, and it is nonpassive because Morgan works in the business full time. The $50,000 partnership loss is suspended under the passive rules, so it never gets here.\n2. **Business income.** Only income from a trade or business can absorb the loss: $30,000 from consulting.\n3. **What stays out.** Being an employee is not a business for this purpose, so the $150,000 of wages does not count, even though Panda paid it. The $40,000 gain came from an investment.\n4. **Net business loss.** $600,000 - $30,000 = $570,000.\n5. **Excess business loss.** A single taxpayer may deduct a net business loss only up to the threshold: $570,000 - $256,000 = **$314,000** is above it.\n\nThe most common slip is to net the wages against the loss, which gives $164,000. Counting the stock gain gives $274,000, and adding the suspended passive loss gives $364,000.",
       "followups": [
         "How much of the $600,000 loss can Morgan deduct in 2026?",
-        "What would the answer be at the 2027 threshold?",
-        "Which form reports the excess business loss?"
+        "What happens to the $314,000 in 2027?",
+        "What would the threshold be on a joint return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01036.mcq-explain-choices": 4,
     "MCQ-TCP-01036.mcq-concept": 4,
-    "MCQ-TCP-01036.mcq-steps": 2
+    "MCQ-TCP-01036.mcq-steps": 3
   }
 }

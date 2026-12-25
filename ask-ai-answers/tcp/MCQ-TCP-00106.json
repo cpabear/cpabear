@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00106.mcq-steps.v1",
+      "id": "MCQ-TCP-00106.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the current-year test.** 90% × $30,000 = $27,000.\n2. **Compute the prior-year test.** 2025 AGI of $231,000 exceeded $150,000, so 110% × $38,000 = $41,800.\n3. **Take the lesser.** $27,000, or $27,000 ÷ 4 = $6,750 per installment.\n4. **Find the excess paid.** Each $8,000 payment exceeds $6,750 by $1,250: 3 × $1,250 = $3,750, carried forward to January.\n5. **Size the January payment.** $6,750 - $3,750 = $3,000.\n6. **Check the total.** $8,000 × 3 + $3,000 = $27,000, the required annual payment.\n\nAnswer: $3,000.\n\nWhen the current-year tax falls, rerun the safe harbor before writing a fourth-quarter check, and count overpayments from earlier installments.",
+      "text": "1. **Test on this year's tax.** 90% × $30,000 = $27,000.\n2. **Test on last year's tax.** Jesse's 2025 AGI of $231,000 is above $150,000, so the rate is 110%: 110% × $38,000 = $41,800.\n3. **Required annual payment.** Meeting either test is enough, so take the lesser, $27,000. Each installment is $27,000 ÷ 4 = $6,750.\n4. **Earlier overpayments.** Jesse paid more than needed three times: $8,000 - $6,750 = $1,250 each, and 3 × $1,250 = $3,750. The excess carries forward to the next installment.\n5. **January payment.** $6,750 - $3,750 = **$3,000**.\n6. **Check.** 3 × $8,000 + $3,000 = $27,000, the full required amount.\n\nThe most common slip is to pay a normal fourth installment of $6,750 and forget the excess already paid. Staying with last year's tax, although this year's is much lower, gives $41,800 - $24,000 = $17,800.",
       "followups": [
         "What if Jesse's 2026 tax were $40,000?",
         "Could Jesse skip the January payment entirely?",
-        "Why does the 110% test apply to Jesse?"
+        "How much does Jesse still owe with the return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00106.mcq-explain-choices": 1,
     "MCQ-TCP-00106.mcq-concept": 3,
-    "MCQ-TCP-00106.mcq-steps": 1
+    "MCQ-TCP-00106.mcq-steps": 2
   }
 }

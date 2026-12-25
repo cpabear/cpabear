@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00569.mcq-steps.v1",
+      "id": "MCQ-TCP-00569.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Kodiak's gain.** As if it sold the land: $240,000 - $100,000 = $140,000.\n2. **Riley's ownership before.** 120 of 200 = 60%.\n3. **Riley's ownership after.** 120 - 60 = 60 shares of 200 - 60 = 140 outstanding = 42.9%.\n4. **Test substantially disproportionate.** Below 50%: yes. Below 80% × 60% = 48%: yes. The redemption is an exchange.\n5. **Basis of the shares redeemed.** $180,000 × 60/120 = $90,000.\n6. **Riley's gain.** $240,000 - $90,000 = $150,000.\n7. **Answer in the order asked.** Kodiak first, then Riley: $140,000; $150,000.\n\nA redemption paid in property needs two separate computations. Kodiak's gain uses the land's basis; Riley's uses her stock basis.",
+      "text": "1. **Kodiak's gain.** A corporation that hands out appreciated property is taxed as if it had sold it, even in a redemption: $240,000 - $100,000 = $140,000.\n2. **Riley's share before.** 120 ÷ 200 = 60%.\n3. **Riley's share after.** Redeemed shares leave both counts: 60 ÷ 140 = 42.9%.\n4. **Sale or dividend.** The redemption is substantially disproportionate if she ends below 50% and below 80% of her old share, 80% × 60% = 48%. At 42.9% she passes both, so she has a sale, and Kodiak's E&P does not matter to her.\n5. **Basis of the redeemed shares.** She gave up half of her shares: $180,000 × 60/120 = $90,000.\n6. **Riley's gain.** $240,000 - $90,000 = $150,000.\n7. **Answer in the order asked.** **$140,000; $150,000**.\n\nThe most common slip is to subtract the basis of all 120 shares, which gives Riley $60,000. The rest of the basis stays with the shares she keeps. Treating the redemption as tax-free to Kodiak gives $0; $150,000.",
       "followups": [
-        "What is Riley's basis in her remaining 60 shares?",
         "What if Kodiak redeemed only 30 of Riley's shares?",
+        "What if Riley's son owned the other 80 shares?",
         "What tax does Kodiak owe on its $140,000 gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00569.mcq-explain-choices": 1,
     "MCQ-TCP-00569.mcq-concept": 1,
-    "MCQ-TCP-00569.mcq-steps": 1
+    "MCQ-TCP-00569.mcq-steps": 2
   }
 }

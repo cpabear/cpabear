@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01129.mcq-steps.v1",
+      "id": "MCQ-TCP-01129.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total gain.** $180,000 - $130,000 = $50,000.\n2. **Inventory.** $45,000 - $38,000 = $7,000 of ordinary income; all inventory counts in a sale.\n3. **Equipment gain.** $50,000 - $20,000 = $30,000.\n4. **Depreciation taken.** $60,000 - $20,000 = $40,000.\n5. **Recapture.** Lesser of the $30,000 gain or the $40,000 of depreciation: $30,000, an unrealized receivable.\n6. **Ordinary income.** $7,000 + $30,000 = $37,000. Capital gain: $50,000 - $37,000 = $13,000, the land's gain.\n\nThe answer is $37,000. On the exam, list each asset's gain and mark the hot ones before splitting the total.",
+      "text": "1. **Total gain.** $180,000 - $130,000 = $50,000. A sale of an interest gives capital gain, except for the part that comes from hot assets (§751).\n2. **Inventory.** In a sale of an interest, all inventory is hot, whether or not it has risen much in value: $45,000 - $38,000 = $7,000.\n3. **Equipment gain.** $50,000 - $20,000 = $30,000.\n4. **Depreciation recapture.** It counts as an unrealized receivable. It is the smaller of the gain, $30,000, and the depreciation taken, $60,000 - $20,000 = $40,000, so it is $30,000.\n5. **Ordinary income.** $7,000 + $30,000 = **$37,000**.\n6. **The rest.** $50,000 - $37,000 = $13,000 is capital gain, which matches the land: $55,000 - $42,000 = $13,000.\n\nThe most common slip is to count only the inventory, which gives $7,000. Leaving the inventory out because it is not \"substantially appreciated\" gives $30,000. That test is only for certain distributions.",
       "followups": [
         "What if Alex's share of Kodiak's liabilities were $40,000?",
         "What if the inventory had a built-in loss?",
         "Could an installment sale defer the ordinary income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01129.mcq-explain-choices": 3,
     "MCQ-TCP-01129.mcq-concept": 1,
-    "MCQ-TCP-01129.mcq-steps": 1
+    "MCQ-TCP-01129.mcq-steps": 2
   }
 }

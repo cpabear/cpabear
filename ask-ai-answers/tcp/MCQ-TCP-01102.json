@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01102.mcq-steps.v2",
+      "id": "MCQ-TCP-01102.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Identify the covered employee.** The chief executive officer of a public corporation is a covered employee, so the $1,000,000 limit applies.\n2. **Total the pay from the controlled group.** Bear's $900,000 salary + Bear's $400,000 bonus + Polar's $200,000 = $1,500,000.\n3. **Apply the limit.** Deductible: $1,000,000. Not deductible: $1,500,000 - $1,000,000 = $500,000.\n4. **Compute the tax cost.** 21% × $500,000 = $105,000.\n\nThe answer is $105,000. On the exam, add up the executive's pay from every member of the controlled group, bonuses included, before applying the $1,000,000 cap.",
+      "text": "1. **Who is covered.** Bear is publicly traded, and its chief executive officer is a covered employee. Section 162(m) lets such a corporation deduct at most $1,000,000 a year of that person's pay.\n2. **Pay from Bear.** The bonus counts along with the salary, because performance-based pay no longer escapes the limit: $900,000 + $400,000 = $1,300,000.\n3. **Pay from Polar.** For tax years beginning after 2025, pay from every member of the controlled group counts. Bear owns all of Polar, so add its $200,000: $1,300,000 + $200,000 = $1,500,000.\n4. **Pay that cannot be deducted.** $1,500,000 - $1,000,000 = $500,000.\n5. **Added tax.** Each dollar of lost deduction leaves a dollar of income taxed at 21%: 21% × $500,000 = **$105,000**.\n\nThe most common slip is to stop at Bear's own pay, which gives 21% × $300,000 = $63,000. Leaving out the bonus gives $21,000. Answering $500,000 mistakes the lost deduction for its tax cost.",
       "followups": [
         "What if Polar paid the executive $100,000 instead?",
         "Is the executive taxed on the nondeductible $500,000?",
         "What if Bear were a private company?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01102.mcq-explain-choices": 2,
     "MCQ-TCP-01102.mcq-concept": 2,
-    "MCQ-TCP-01102.mcq-steps": 2
+    "MCQ-TCP-01102.mcq-steps": 3
   }
 }

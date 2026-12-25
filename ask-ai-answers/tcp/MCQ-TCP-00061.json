@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00061.mcq-steps.v1",
+      "id": "MCQ-TCP-00061.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **MAGI with the December sale.** $101,200, which is $1,200 over $100,000.\n2. **Count the steps.** $1,200 is one full $1,000 and part of another: 2 steps.\n3. **Reduce the deduction.** 2 × $200 = $400; $3,000 - $400 = $2,600.\n4. **MAGI without the sale.** $101,200 - $1,500 = $99,700, under the threshold, so the full $3,000 is deductible.\n5. **Change in taxable income.** Income falls by $1,500, and the deduction rises by $3,000 - $2,600 = $400: $1,500 + $400 = $1,900.\n\nAnswer: $1,900.\n\nOn the exam, \"or part of $1,000\" means rounding the excess up to the next whole step. Read the phase-out wording before dividing.",
+      "text": "1. **Two effects.** Postponing the sale takes the gain out of 2026. It also lowers MAGI, which decides how much of the car loan interest is deductible. Measure both.\n2. **Deduction with the sale.** MAGI of $101,200 is $1,200 over $100,000. A part of $1,000 counts as a full step, so there are 2 steps: 2 × $200 = $400 lost, and $3,000 - $400 = $2,600 is deductible.\n3. **Deduction without the sale.** $101,200 - $1,500 = $99,700. That is under $100,000, so the full $3,000 is deductible.\n4. **Drop in taxable income.** The gain leaves, and the lost deduction comes back: $1,500 + $400 = **$1,900**.\n\nThe most common slip is to count only the gain, $1,500. Two others come from the steps: rounding $1,200 down to one step gives $1,700, and reducing the deduction in proportion, 20% of $1,200, gives $1,740.",
       "followups": [
         "What would the $1,900 save at a 22% rate?",
-        "Does the deferred gain raise Kai's 2027 MAGI instead?",
-        "What if only $1,200 of the gain could be deferred?"
+        "What if the postponed gain were only $1,000?",
+        "What happens to the $1,500 gain in 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00061.mcq-explain-choices": 3,
     "MCQ-TCP-00061.mcq-concept": 1,
-    "MCQ-TCP-00061.mcq-steps": 1
+    "MCQ-TCP-00061.mcq-steps": 2
   }
 }

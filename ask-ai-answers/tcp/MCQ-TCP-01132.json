@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01132.mcq-steps.v1",
+      "id": "MCQ-TCP-01132.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Apply the presumption.** Cash 10 months after the contribution, within 2 years, with nothing rebutting it: a disguised sale.\n2. **Fraction sold.** $90,000 ÷ $300,000 = 30%.\n3. **Basis of the part sold.** 30% × $120,000 = $36,000.\n4. **Gain.** $90,000 - $36,000 = $54,000.\n5. **Outside basis.** The 70% contributed carries its basis: 70% × $120,000 = $84,000. The cash does not reduce it.\n\nThe answer is $54,000; $84,000. On the exam, check the 2-year window first, then use the cash-to-value fraction to split both the property and its basis.",
+      "text": "1. **What really happened.** Sam put in land and took out cash ten months later. Within 2 years, the two steps are presumed to be a sale of part of the land, and nothing here rebuts that.\n2. **Part sold.** The cash paid for this fraction of the value: $90,000 ÷ $300,000 = 30%.\n3. **Basis of the part sold.** A part sale uses the same fraction of basis: 30% × $120,000 = $36,000.\n4. **Gain.** $90,000 - $36,000 = $54,000.\n5. **Outside basis.** The other 70% is a true contribution and carries its basis into the interest: 70% × $120,000 = $84,000. The cash was the sale price, not a distribution, so it does not reduce this.\n6. **Answer in the order asked.** **$54,000; $84,000**.\n\nThe most common slip is to treat the cash as an ordinary tax-free distribution, which gives $0; $30,000. Finding the gain but keeping all of the basis in the interest gives $54,000; $120,000.",
       "followups": [
         "What if the cash were $150,000?",
         "What if the land's basis were $300,000?",
-        "Why doesn't the cash reduce Sam's outside basis?"
+        "What is Kodiak's basis in the land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01132.mcq-explain-choices": 3,
     "MCQ-TCP-01132.mcq-concept": 3,
-    "MCQ-TCP-01132.mcq-steps": 1
+    "MCQ-TCP-01132.mcq-steps": 2
   }
 }

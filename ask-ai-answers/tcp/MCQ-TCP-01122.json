@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01122.mcq-steps.v1",
+      "id": "MCQ-TCP-01122.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the loss.** $150,000 basis - $110,000 price = $40,000.\n2. **Test the sale to Kodiak.** Dana owns 60%, more than 50%, so §707(b) disallows the whole loss: $0.\n3. **Test the sale to the unrelated buyer.** No related-party rule applies, so she has a $40,000 capital loss.\n4. **Check the capital loss limit.** Her $200,000 of capital gains absorbs all $40,000, so the whole loss is deductible for 2026.\n\nThe answer is $0; $40,000. On the exam, check the seller's ownership percentage before accepting any loss on a sale to a partnership.",
+      "text": "1. **Loss on either sale.** The price is the same, so the loss is too: $150,000 - $110,000 = $40,000.\n2. **Sale to Kodiak.** Dana owns 60% of its capital and profits. Above 50%, §707(b) disallows the whole loss, because the land would stay in a business she controls. She deducts $0.\n3. **Sale to the unrelated buyer.** The land truly leaves her hands, so no related-party rule applies, and she has a $40,000 capital loss. She can still give Kodiak the cash.\n4. **Can she use it now?** Capital losses offset capital gains without limit, and she has $200,000 of gains, so all $40,000 is deductible for 2026.\n5. **Answer in the order asked.** **$0; $40,000**.\n\nThe most common slip is to disallow only Dana's 60% share, which leaves 40% × $40,000 = $16,000. The rule works on the whole loss or not at all. Missing the ownership test gives $40,000; $40,000.",
       "followups": [
         "What if Dana had no other capital gains?",
         "What if Dana owned 45% of Kodiak?",
         "Why is contributing the land a worse choice?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01122.mcq-explain-choices": 3,
     "MCQ-TCP-01122.mcq-concept": 3,
-    "MCQ-TCP-01122.mcq-steps": 1
+    "MCQ-TCP-01122.mcq-steps": 2
   }
 }

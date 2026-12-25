@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01033.mcq-steps.v1",
+      "id": "MCQ-TCP-01033.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the contributed property.** Adjusted basis of the lot: $40,000. Its FMV does not matter.\n2. **Subtract the relief.** Kodiak takes the lot subject to the $24,000 mortgage: $40,000 - $24,000 = $16,000.\n3. **Add Kim's share of the mortgage as a partnership liability.** 25% × $24,000 = $6,000, so $16,000 + $6,000 = $22,000.\n4. **Check for gain.** Net relief is $24,000 - $6,000 = $18,000, less than the $40,000 basis, so there is no §731 gain.\n\nThe answer is $22,000. On the exam, write the liability as two lines, relief out and share in, so you never record only one side.",
+      "text": "1. **Contributed property.** A partner's basis starts with the adjusted basis of what she puts in, because no gain or loss is recognized on the contribution. For the lot, that is $40,000. Its FMV plays no part.\n2. **Relief from the mortgage.** Kodiak takes the lot subject to the debt, so Kim is treated as receiving $24,000 of money. That reduces basis: $40,000 - $24,000 = $16,000.\n3. **Kim's share of the same debt.** It is now a partnership liability, and her share counts as money she contributed. Kodiak shares it by profits: 25% × $24,000 = $6,000.\n4. **Outside basis.** $16,000 + $6,000 = **$22,000**.\n5. **Gain check.** Net relief is $24,000 - $6,000 = $18,000, which is less than her $40,000 basis, so she recognizes no gain.\n6. **What stays out.** The other partners' $48,000 of cash goes into their bases, not hers.\n\nThe most common slip is to record only one side of the debt. Relief alone gives $16,000. Her share alone gives $46,000.",
       "followups": [
         "How would a 40% profit share change her basis?",
         "What happens to Kim's basis when Kodiak repays the mortgage?",
-        "Does the lot's FMV ever matter to Kim's basis?"
+        "What if the mortgage had been larger than the lot's basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01033.mcq-explain-choices": 3,
     "MCQ-TCP-01033.mcq-concept": 3,
-    "MCQ-TCP-01033.mcq-steps": 1
+    "MCQ-TCP-01033.mcq-steps": 2
   }
 }

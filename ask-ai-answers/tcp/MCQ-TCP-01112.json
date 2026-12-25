@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01112.mcq-steps.v1",
+      "id": "MCQ-TCP-01112.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Treat the distribution as a sale.** Polar's gain on the land: $80,000 - $30,000 = $50,000.\n2. **Pass the gain through by ownership.** Alex and Dana each own half: $50,000 × 50% = $25,000 each.\n3. **Find Dana's gain.** $25,000, though she received only cash.\n4. **Find Alex's basis in the land.** Its FMV when distributed: $80,000.\n5. **Adjust stock basis.** Each shareholder adds $25,000 of gain, then subtracts the $80,000 received.\n\nDana reports $25,000, and Alex's basis in the land is $80,000. On the exam, compute the corporation's gain first, then split it by stock ownership.",
+      "text": "1. **Polar's gain.** An S corporation that distributes appreciated property is taxed as if it had sold it at FMV: $80,000 - $30,000 = $50,000.\n2. **Dana's share.** Every S corporation item is divided by stock ownership, and no special allocations are allowed: 50% × $50,000 = $25,000. She reports it even though Alex got the land and she got cash.\n3. **Alex's basis in the land.** The appreciation has now been taxed, so the land takes its $80,000 FMV.\n4. **Stock basis.** Each owner adds $25,000 of gain and then subtracts the $80,000 received. Both have enough basis, so the distributions themselves are tax-free.\n5. **Answer in the order asked.** **$25,000; $80,000**.\n\nThe most common slip is to give all of the gain to Alex because he took the land, which gives $0; $80,000. Carrying over Polar's $30,000 basis, the partnership rule, gives $25,000; $30,000.",
       "followups": [
         "What if Polar had distributed loss property to Alex?",
         "How much stock basis does Dana need for this?",
-        "What would Alex report when he sells the land for $90,000?"
+        "What would Alex report if he sold the land for $90,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01112.mcq-explain-choices": 3,
     "MCQ-TCP-01112.mcq-concept": 1,
-    "MCQ-TCP-01112.mcq-steps": 1
+    "MCQ-TCP-01112.mcq-steps": 2
   }
 }

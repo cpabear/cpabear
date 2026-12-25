@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00095.mcq-steps.v1",
+      "id": "MCQ-TCP-00095.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the 2026 tax.** $36,000 + $14,000 + $1,000 = $51,000, including self-employment tax and the NIIT.\n2. **Apply the 90% test.** 90% × $51,000 = $45,900.\n3. **Check last year's AGI.** $210,000 exceeds $150,000, so the prior-year test is 110%.\n4. **Apply the prior-year test.** 110% × $43,000 = $47,300.\n5. **Take the lesser.** $45,900.\n6. **Split it into installments.** $45,900 ÷ 4 = $11,475 each. Reese has no withholding, so all of it comes from quarterly estimates.\n\nAnswer: $45,900.\n\nWhen a stem lists several taxes, the safe harbor uses all of them: income tax, self-employment tax, the Additional Medicare Tax, and the NIIT.",
+      "text": "1. **Total 2026 tax.** Estimated tax covers more than income tax. Reese must also prepay self-employment tax and the NIIT: $36,000 + $14,000 + $1,000 = $51,000.\n2. **Test on this year's tax.** 90% × $51,000 = $45,900.\n3. **Which prior-year percentage?** Reese's 2025 AGI of $210,000 is above $150,000. Higher-income taxpayers must pay 110% of last year's tax instead of 100%.\n4. **Test on last year's tax.** 110% × $43,000 = $47,300.\n5. **Required annual payment.** Either test avoids the penalty, so take the lesser: **$45,900**. With no withholding, that is $45,900 ÷ 4 = $11,475 for each installment.\n\nThe most common slip is to use 100% of the 2025 tax, which gives $43,000. It looks like the lesser amount, but Reese's AGI rules it out. Leaving out the NIIT gives $45,000, and using income tax alone gives $32,400.",
       "followups": [
         "What if Reese's 2026 tax were $55,000?",
         "How much would Reese owe with the return?",
         "What if Reese had $20,000 of withholding?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00095.mcq-explain-choices": 1,
     "MCQ-TCP-00095.mcq-concept": 3,
-    "MCQ-TCP-00095.mcq-steps": 1
+    "MCQ-TCP-00095.mcq-steps": 2
   }
 }

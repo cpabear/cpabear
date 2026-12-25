@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00858.mcq-steps.v1",
+      "id": "MCQ-TCP-00858.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the transfers by year.** Check mailed December 31: 2026. Shares received December 18: 2026. Note paid February 2027: 2027.\n2. **Drop what is not Jesse's gift.** The fund's $1,500 grant is not deductible by Jesse.\n3. **Value the shares.** Held four years, so fair market value: $12,000.\n4. **Total the 2026 gifts.** $5,000 + $12,000 = $17,000.\n5. **Compute the floor.** 0.5% × $150,000 = $750.\n6. **Subtract.** $17,000 - $750 = $16,250.\n\nJesse deducts $16,250 for 2026. On the exam, date each gift by how it was made, then value it, then apply the floor.",
+      "text": "1. **The check.** A mailed check is a gift on the day of mailing, as long as it clears in the normal course. December 31 counts: $5,000.\n2. **The shares.** Shares count when they reach the fund's account, December 18. Jesse held them more than a year, so the deduction is their $12,000 value, not the $4,000 basis.\n3. **The grant to the church.** Jesse already gave this money to the fund. The fund makes the grant, so Jesse has no second deduction.\n4. **The note.** A promise to pay is not a payment. The $2,000 counts in 2027, when Jesse pays it.\n5. **Gifts for 2026.** $5,000 + $12,000 = $17,000.\n6. **Floor.** Only the part above 0.5% of AGI is deductible: 0.5% × $150,000 = $750, and $17,000 - $750 = **$16,250**.\n\nThe most common slip is to date the check by when it cleared, which gives $11,250. Using the basis of the shares gives $8,250, and forgetting the floor gives $17,000.",
       "followups": [
         "What if Jesse took the standard deduction?",
         "What if the shares had been held only five months?",
-        "When will the promissory note be deductible?"
+        "What if the shares had arrived on January 3, 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00858.mcq-explain-choices": 3,
     "MCQ-TCP-00858.mcq-concept": 3,
-    "MCQ-TCP-00858.mcq-steps": 1
+    "MCQ-TCP-00858.mcq-steps": 2
   }
 }

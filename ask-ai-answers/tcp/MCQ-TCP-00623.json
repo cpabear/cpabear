@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00623.mcq-steps.v2",
+      "id": "MCQ-TCP-00623.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Confirm the type of distribution.** It liquidates Alex's entire interest, and §751(b) does not apply.\n2. **Apply the cash.** $80,000 - $30,000 = $50,000. No gain, since the cash is less than basis.\n3. **Apply the inventory at Kodiak's basis.** $50,000 - $20,000 = $30,000.\n4. **Look for other property.** None was distributed, so nothing can absorb the $30,000.\n5. **Recognize the leftover as a loss.** Alex has a $30,000 capital loss.\n\nAnswer: $30,000.\n\nOn a liquidation question, check the list of distributed items before computing anything. A loss is possible only when the list is cash, receivables, and inventory alone.",
+      "text": "1. **Can there be a loss?** Only when the partner's interest ends and the partner receives nothing but cash, unrealized receivables, and inventory. Alex's distribution fits.\n2. **Cash first.** Cash uses up outside basis dollar for dollar: $80,000 - $30,000 = $50,000 left.\n3. **Inventory next.** It keeps Kodiak's inside basis of $20,000 and cannot take more, because a higher basis would wipe out ordinary income that is still to be taxed. That leaves $50,000 - $20,000 = $30,000.\n4. **Leftover basis.** Land or other property would have absorbed it, and there would be no loss. None was distributed, so Alex recognizes a capital loss of **$30,000**.\n5. **What stays out.** The inventory's $25,000 FMV matters only when Alex sells it.\n\nThe most common slip is to subtract that FMV, which gives a loss of $25,000. Giving the inventory all of the remaining basis gives $0, the result for other property but not for inventory.",
       "followups": [
         "What if Alex's outside basis had been $70,000?",
-        "What if the cash had been $60,000?",
+        "What if the cash had been $90,000?",
         "What if Alex later sells the inventory for $15,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00623.mcq-explain-choices": 4,
     "MCQ-TCP-00623.mcq-concept": 4,
-    "MCQ-TCP-00623.mcq-steps": 2
+    "MCQ-TCP-00623.mcq-steps": 3
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00877.mcq-steps.v1",
+      "id": "MCQ-TCP-00877.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Required annual payment.** The lesser of 90% × $60,000 = $54,000 or 110% × $40,000 = $44,000: $44,000.\n2. **Each installment.** $44,000 ÷ 4 = $11,000.\n3. **What each early installment has.** Withholding of $24,000 ÷ 4 = $6,000, plus the $4,000 estimate: $10,000.\n4. **Shortfall per installment.** $11,000 - $10,000 = $1,000.\n5. **Gross it up for even crediting.** Extra withholding is split four ways: $1,000 × 4 = $4,000.\n\nSydney needs $4,000 of extra December withholding. On the exam, multiply a per-installment shortfall by four when you fix it with withholding.",
+      "text": "1. **Required annual payment.** Take the lesser of 90% × $60,000 = $54,000 or last year's tax. Sydney's 2025 AGI is above $150,000, so last year's tax counts at 110%: 110% × $40,000 = $44,000.\n2. **Each installment.** $44,000 ÷ 4 = $11,000.\n3. **What each has now.** Withholding is credited evenly, however it was taken: $24,000 ÷ 4 = $6,000. With the $4,000 estimate, each of the first three has $10,000.\n4. **Shortfall in each.** $11,000 - $10,000 = $1,000.\n5. **Extra withholding.** New withholding is also credited evenly, a quarter to each installment, so only a quarter of it reaches any one of them. To add $1,000 to each, Sydney needs 4 × $1,000 = **$4,000**.\n\nThe most common slip is to add up the three shortfalls and withhold $3,000. The fourth installment takes its quarter too, so each gets only $750. Using 100% of last year's tax gives $0, as if nothing were short.",
       "followups": [
         "What January payment would Sydney still need?",
-        "What if Sydney paid a $3,000 estimate on January 15 instead?",
+        "What if Sydney paid a $3,000 estimate in December instead?",
         "Does the 110% rule depend on this year's AGI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00877.mcq-explain-choices": 1,
     "MCQ-TCP-00877.mcq-concept": 3,
-    "MCQ-TCP-00877.mcq-steps": 1
+    "MCQ-TCP-00877.mcq-steps": 2
   }
 }

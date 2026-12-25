@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01050.mcq-steps.v1",
+      "id": "MCQ-TCP-01050.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Remove the nondeductible fees.** $25,000 - $5,000 allocable to tax-exempt interest = $20,000 of deductions.\n2. **Find gross income.** Only the $14,000 of taxable interest; tax-exempt interest is not gross income.\n3. **Leave out the exemption.** The $100 does not count toward excess deductions.\n4. **Compute the excess.** $20,000 - $14,000 = $6,000.\n5. **Assign it.** Pat receives all of the property, so all $6,000 passes to her, for her 2026 return only.\n\nThe excess deductions are $6,000. On the exam, strip out the exemption and any nondeductible expense before comparing deductions with gross income.",
+      "text": "1. **Why deductions pass out.** The trust ends in 2026, so it has no later year in which to use extra deductions. The law lets them go to whoever receives the property.\n2. **Deductible fees.** Costs of earning tax-exempt income are never deductible: $25,000 - $5,000 = $20,000.\n3. **Gross income.** Only the $14,000 of taxable interest counts. The $6,000 of tax-exempt interest is not gross income, so it cannot absorb any fees.\n4. **Exemption.** The $100 is an allowance for the trust itself, so it does not add to what passes out.\n5. **Excess deductions.** $20,000 - $14,000 = **$6,000**. Pat receives all of the property, so all of it goes to her, for 2026 only.\n\nThe most common slip is to use all $25,000 of fees, which gives $11,000. Adding the exemption gives $6,100. Counting the tax-exempt interest as income makes the fees look covered and gives $0.",
       "followups": [
         "What if the trust split its property between two beneficiaries?",
         "How does Pat deduct the $6,000 on her return?",
         "What if the trust also had a capital loss carryover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01050.mcq-explain-choices": 3,
     "MCQ-TCP-01050.mcq-concept": 3,
-    "MCQ-TCP-01050.mcq-steps": 1
+    "MCQ-TCP-01050.mcq-steps": 2
   }
 }

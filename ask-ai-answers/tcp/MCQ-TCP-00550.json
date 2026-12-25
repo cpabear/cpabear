@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00550.mcq-steps.v1",
+      "id": "MCQ-TCP-00550.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the floor and cap.** Floor: 1% × $1,500,000 = $15,000 a year. Cap: 10% × $1,500,000 = $150,000.\n2. **Even plan.** Each year: $30,000 - $15,000 = $15,000 deducted, $30,000 over two years. The cap is never exceeded, so the other $30,000 is lost.\n3. **Bunched plan.** 2026: $60,000 - $15,000 = $45,000 deducted. 2027: no gift, no deduction.\n4. **Find the extra deduction.** $45,000 - $30,000 = $15,000.\n5. **Convert it to tax.** 21% × $15,000 = $3,150.\n\nAnswer: $3,150.\n\nThe floor is paid once for each year of giving. Count how many times each plan pays it; the difference times the floor is the extra deduction.",
+      "text": "1. **Floor and cap.** A corporation deducts only the gifts above 1% of taxable income, and no more than 10%. Each year the floor is 1% × $1,500,000 = $15,000 and the cap is 10% × $1,500,000 = $150,000.\n2. **Two gifts of $30,000.** Each year deducts $30,000 - $15,000 = $15,000, so two years deduct $30,000.\n3. **What happens to the rest.** Amounts lost to the floor carry forward only from a year in which gifts also exceed the cap. Neither plan comes near $150,000, so they are gone for good.\n4. **One gift of $60,000.** Kodiak meets the floor once: $60,000 - $15,000 = $45,000 deducted in 2026.\n5. **Tax saved.** The extra deduction is $45,000 - $30,000 = $15,000, worth 21% × $15,000 = **$3,150**.\n\nThe most common slip is to think that bunching escapes the floor, which gives $6,300. Stopping at the tax value of the whole $45,000 gives $9,450, which is not the difference between the plans.",
       "followups": [
         "What if Kodiak's taxable income were $3,000,000?",
         "What if Kodiak gave only $10,000 a year?",
-        "Does the floor amount ever carry forward?"
+        "How long do gifts above the 10% cap carry forward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00550.mcq-explain-choices": 1,
     "MCQ-TCP-00550.mcq-concept": 3,
-    "MCQ-TCP-00550.mcq-steps": 1
+    "MCQ-TCP-00550.mcq-steps": 2
   }
 }

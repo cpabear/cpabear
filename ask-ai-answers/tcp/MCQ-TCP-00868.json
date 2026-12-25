@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00868.mcq-steps.v1",
+      "id": "MCQ-TCP-00868.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the age for the year.** Born in 1951, Ellery reaches 75 in 2026.\n2. **Pick the factor.** The factor at 75 is 24.6.\n3. **Pick the balance.** Use December 31, 2025: $492,000. Ignore the 2026 balance.\n4. **Divide.** $492,000 ÷ 24.6 = $20,000.\n5. **Set the deadline.** This is not Ellery's first RMD, so it is due by December 31, 2026.\n\nThe 2026 RMD is $20,000. On the exam, match the factor to the age reached this year and the balance to the end of last year.",
+      "text": "1. **Age for the year.** The factor goes by the age the owner reaches during the year, even if the birthday is in December: 2026 - 1951 = 75.\n2. **Factor.** At 75 it is 24.6, the number of years over which the IRS table spreads the account. It shrinks each year, so the share paid out grows.\n3. **Balance.** The rule uses the value at the end of the year before, December 31, 2025, so that the owner knows the amount from the first day of the year: $492,000.\n4. **RMD.** $492,000 ÷ 24.6 = **$20,000**.\n5. **What stays out.** The November 30, 2026, balance does not count. A fall in value during the year does not lower the RMD.\n\nThe most common slip is to use the current balance, which gives $467,400 ÷ 24.6 = $19,000. Using the factor for 74, last year's age, gives $19,294. Using the factor for 73, the age at which RMDs began, gives $18,566.",
       "followups": [
         "What if Ellery had been born in 1960?",
-        "How would Ellery's first RMD deadline have worked?",
-        "Does a December withdrawal count toward the RMD?"
+        "When was Ellery's first RMD due?",
+        "What if Ellery takes only $15,000 in 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00868.mcq-explain-choices": 1,
     "MCQ-TCP-00868.mcq-concept": 3,
-    "MCQ-TCP-00868.mcq-steps": 1
+    "MCQ-TCP-00868.mcq-steps": 2
   }
 }

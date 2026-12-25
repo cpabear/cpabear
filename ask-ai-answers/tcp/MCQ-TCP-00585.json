@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00585.mcq-steps.v1",
+      "id": "MCQ-TCP-00585.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Treat each asset as sold at FMV.** Land: $90,000 - $30,000 = $60,000 gain. Equipment: $20,000 - $50,000 = $30,000 loss.\n2. **Recognize the gain, not the loss.** Only the $60,000 gain is recognized; the equipment loss is not.\n3. **Pass the gain through.** Jordan is the sole shareholder, so all $60,000 is his.\n4. **Increase basis for income first.** $100,000 + $60,000 = $160,000.\n5. **Reduce basis by the FMV distributed.** $90,000 + $20,000 = $110,000. $160,000 - $110,000 = $50,000.\n\nAnswer: $50,000.\n\nMeasure a property distribution at FMV, and add the year's gain to basis before subtracting the distribution.",
+      "text": "1. **Gain on the land.** An S corporation that distributes appreciated property is taxed as if it had sold it at FMV: $90,000 - $30,000 = $60,000. As sole shareholder, Jordan is allocated all of it.\n2. **Loss on the equipment.** The rule works in one direction only. The $50,000 - $20,000 = $30,000 loss is not recognized, so it does not pass through or offset the land's gain.\n3. **Basis after income.** Income is added before distributions come off, which protects the distribution from tax: $100,000 + $60,000 = $160,000.\n4. **Amount distributed.** Property counts at FMV: $90,000 + $20,000 = $110,000.\n5. **Basis after the distribution.** $160,000 - $110,000 = **$50,000**.\n\nThe most common slip is to net the equipment's loss against the gain, which gives $20,000. Measuring the distribution by Polar's basis of $80,000 gives $80,000. Leaving out the gain gives $100,000 - $110,000, which stops at $0.",
       "followups": [
         "What if the equipment were worth $60,000?",
-        "What if Polar distributed only the land?",
-        "How would cash of $110,000 change the answer?"
+        "What if Polar sold the equipment and distributed the cash?",
+        "What basis does Jordan take in the land and equipment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00585.mcq-explain-choices": 3,
     "MCQ-TCP-00585.mcq-concept": 3,
-    "MCQ-TCP-00585.mcq-steps": 1
+    "MCQ-TCP-00585.mcq-steps": 2
   }
 }

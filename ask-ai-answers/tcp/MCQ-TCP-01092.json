@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01092.mcq-steps.v1",
+      "id": "MCQ-TCP-01092.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Value bonus depreciation.** All $1,000,000 deducted in 2026 at 21%: $210,000.\n2. **Value the 2026 MACRS deduction if Bear elects out.** 21% × $200,000 = $42,000.\n3. **Value the later MACRS deductions.** 28% × $800,000 = $224,000.\n4. **Total the elect-out plan.** $42,000 + $224,000 = $266,000.\n5. **Compare.** $266,000 - $210,000 = $56,000. Check: 7% × $800,000 = $56,000.\n\nThe answer is $56,000. On the exam, apply the rate difference only to the deductions that actually move between years.",
+      "text": "1. **Savings with bonus depreciation.** All of the deduction lands in 2026, at the old rate: 21% × $1,000,000 = $210,000.\n2. **2026 savings if Bear elects out.** Bear still gets the regular first-year deduction at 21%: 21% × $200,000 = $42,000.\n3. **Later savings if Bear elects out.** The rest is deducted after the rate goes up, so each dollar saves more: 28% × $800,000 = $224,000.\n4. **Total if Bear elects out.** $42,000 + $224,000 = $266,000.\n5. **Difference.** $266,000 - $210,000 = **$56,000**. As a check, only $800,000 changes years, and it gains 7 points: 7% × $800,000 = $56,000.\n6. **What the $5,000,000 is for.** It shows that Bear has enough income to use every deduction in the year it is taken.\n\nThe most common slip is to apply the 7 points to the full $1,000,000, which gives $70,000. Forgetting the $200,000 that Bear still deducts in 2026 gives $14,000.",
       "followups": [
         "What if the new rate were 25% instead of 28%?",
         "How would present values change the comparison?",
         "Should Bear also shift income when rates rise?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01092.mcq-explain-choices": 1,
     "MCQ-TCP-01092.mcq-concept": 1,
-    "MCQ-TCP-01092.mcq-steps": 1
+    "MCQ-TCP-01092.mcq-steps": 2
   }
 }

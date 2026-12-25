@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01116.mcq-steps.v1",
+      "id": "MCQ-TCP-01116.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with debt basis.** $4,000 at the beginning of 2026.\n2. **Restore it with the year's income.** Net income restores debt basis before stock basis: $4,000 + $2,000 = $6,000.\n3. **Measure the repayment.** $20,000 repaid - $6,000 of basis = $14,000.\n4. **Decide the character.** An open account with no note: ordinary income.\n\nKim recognizes $14,000 of ordinary income. On the exam, restore debt basis with the year's income before you measure the repayment, then check whether there is a note.",
+      "text": "1. **Debt basis before the repayment.** Losses used up most of Kim's basis in the advance. Income for the year restores debt basis before stock basis, and it counts even though the repayment came in December: $4,000 + $2,000 = $6,000.\n2. **Income on the repayment.** She gets back $20,000 of money but has only $6,000 of basis to recover: $20,000 - $6,000 = $14,000. In effect, the losses she deducted earlier are taken back.\n3. **Character.** Capital gain needs a sale or exchange. Collecting a note is treated as one, but collecting an open account is not, so this is ordinary income.\n4. **Answer.** **$14,000 of ordinary income**.\n\nThe most common slip is on character. With a written note, the answer would be $14,000 of long-term capital gain, but Kim had no note. Skipping the year's income gives $16,000. Ignoring basis altogether gives $20,000.",
       "followups": [
-        "What if Kim held a written note instead?",
         "How would a $5,000 partial repayment be taxed?",
-        "What if Grizzly had no income in 2026?"
+        "What if Grizzly had no income in 2026?",
+        "How could Kim have avoided the ordinary income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01116.mcq-explain-choices": 3,
     "MCQ-TCP-01116.mcq-concept": 3,
-    "MCQ-TCP-01116.mcq-steps": 1
+    "MCQ-TCP-01116.mcq-steps": 2
   }
 }

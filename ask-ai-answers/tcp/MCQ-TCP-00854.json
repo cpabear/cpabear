@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00854.mcq-steps.v1",
+      "id": "MCQ-TCP-00854.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Adjusted basis.** $90,000 cost - $50,000 depreciation = $40,000.\n2. **Total gain.** $100,000 - $40,000 = $60,000.\n3. **Recapture.** The lesser of the $50,000 of depreciation or the $60,000 gain: $50,000, all reported in 2026.\n4. **Gain left for the installment method.** $60,000 - $50,000 = $10,000.\n5. **Gross profit percentage.** $10,000 ÷ $100,000 contract price = 10%.\n6. **Installment gain in 2026.** 10% × $20,000 = $2,000.\n7. **Total for 2026.** $50,000 + $2,000 = $52,000.\n\nReese reports $52,000 in 2026 and $8,000 in 2027. On the exam, take out recapture first, then spread only what is left.",
+      "text": "1. **Total gain.** Depreciation reduces basis: $90,000 - $50,000 = $40,000. The gain is $100,000 - $40,000 = $60,000.\n2. **Recapture.** The $50,000 of depreciation was deducted against ordinary income, so that much of the gain is ordinary (§1245). It is taxed in full in the year of sale, whatever cash has come in.\n3. **Gain that can wait.** $60,000 - $50,000 = $10,000 follows the payments.\n4. **Gross profit percentage.** The recapture is added to basis, so it is not taxed twice: $10,000 ÷ $100,000 = 10%.\n5. **Installment gain for 2026.** Only the closing payment counts: 10% × $20,000 = $2,000.\n6. **Gain for 2026.** $50,000 + $2,000 = **$52,000**.\n\nThe most common slip is to spread the whole gain, 60% × $20,000 = $12,000. Reporting the installment part alone gives $2,000, and reporting the recapture alone gives $50,000. The lower bracket expected for 2027 does not change what must be reported now.",
       "followups": [
         "What if Reese elected out of the installment method?",
         "How much gain does Reese report in 2027?",
         "How is the interest on the note taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00854.mcq-explain-choices": 3,
     "MCQ-TCP-00854.mcq-concept": 3,
-    "MCQ-TCP-00854.mcq-steps": 1
+    "MCQ-TCP-00854.mcq-steps": 2
   }
 }

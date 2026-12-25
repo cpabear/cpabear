@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01214.mcq-steps.v1",
+      "id": "MCQ-TCP-01214.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the rule.** Taylor sells to his wife, a U.S. citizen, so §1041 applies, at a gain or a loss.\n2. **Taylor's 2026 gain.** Realized: $90,000 - $50,000 = $40,000. Recognized under §1041: $0.\n3. **Rowan's basis.** She takes Taylor's basis, $50,000, not her $90,000 cost.\n4. **Rowan's 2027 gain.** $95,000 - $50,000 = $45,000.\n5. **Character.** Taylor's holding period since 2018 tacks on, so the gain is long-term capital gain.\n\nThe answer is $0; $45,000. On the exam, when the buyer is a spouse, set §267 aside and use the carryover basis of §1041.",
+      "text": "1. **Which rule applies.** The buyer is Taylor's wife, a U.S. citizen, so §1041 governs the sale. It covers every transfer between spouses, at a gain or a loss, even a sale for full value.\n2. **Taylor's gain.** He realizes $90,000 - $50,000 = $40,000, but §1041 recognizes none of it, so his 2026 gain is $0.\n3. **Rowan's basis.** The gain is deferred, not forgiven, so it stays with the shares. Rowan is treated as receiving a gift and takes Taylor's $50,000 basis, not her $90,000 cost.\n4. **Rowan's gain.** The 2027 buyer is unrelated, so nothing shields this sale: $95,000 - $50,000 = $45,000. That is Taylor's deferred $40,000 plus $5,000 of growth in Rowan's hands.\n5. **Answer in the order asked.** Taylor first, then Rowan: **$0; $45,000**.\n\nThe most common slip is to give Rowan a cost basis, which leads to $0; $5,000 and leaves $40,000 of gain that nobody ever reports. Taxing Taylor's sale as if only losses were blocked gives $40,000; $5,000.",
       "followups": [
-        "What would Rowan recognize selling the shares for $40,000?",
-        "Is the result the same if Taylor gave Rowan the shares?",
-        "What if the sale came six months after a divorce?"
+        "What would Rowan recognize if she sold the shares for $40,000?",
+        "What if the sale came six months after a divorce?",
+        "What if Rowan were a nonresident alien?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01214.mcq-explain-choices": 3,
     "MCQ-TCP-01214.mcq-concept": 3,
-    "MCQ-TCP-01214.mcq-steps": 1
+    "MCQ-TCP-01214.mcq-steps": 2
   }
 }

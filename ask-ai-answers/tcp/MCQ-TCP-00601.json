@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00601.mcq-steps.v2",
+      "id": "MCQ-TCP-00601.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Apply the election's order.** AE&P first, then AAA.\n2. **Distribute from AE&P.** The lesser of $60,000 or $30,000 of AE&P: $30,000, a dividend.\n3. **Distribute the rest from AAA.** $60,000 - $30,000 = $30,000, within the $80,000 of AAA, tax-free since Sam's $100,000 basis covers it.\n4. **Adjust stock basis.** Only the AAA layer reduces it: $100,000 - $30,000 = $70,000.\n5. **Adjust AAA.** Only the AAA layer reduces it: $80,000 - $30,000 = $50,000.\n\nAnswer: $70,000; $50,000.\n\nFor a \"respectively\" question, write both amounts in the order asked, basis first, then AAA, before you look at the choices.",
+      "text": "1. **Order of the layers.** A distribution normally comes out of AAA first. Grizzly's election turns that around, so AE&P goes first.\n2. **AE&P layer.** The first $30,000 is a dividend. These are old C corporation profits that were never taxed to a shareholder, so Sam is taxed on them now. A taxed dividend is not a return of his investment, so it does not touch his stock basis or AAA.\n3. **AAA layer.** The rest is $60,000 - $30,000 = $30,000. This is S corporation income already taxed to Sam, so it comes out tax-free and reduces both accounts.\n4. **Stock basis.** $100,000 - $30,000 = $70,000.\n5. **AAA.** $80,000 - $30,000 = $50,000.\n6. **Answer in the order asked.** **$70,000; $50,000**.\n\nThe most common slip is to subtract the whole $60,000 from both, which gives $40,000; $20,000. Reducing only one of them by the dividend gives $40,000; $50,000 or $70,000; $20,000.",
       "followups": [
         "What if the distribution had been $20,000?",
-        "What if Grizzly's AAA had been $10,000?",
-        "How much dividend income does Sam report?"
+        "What would the result be without the election?",
+        "Why would Grizzly make this election?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00601.mcq-explain-choices": 4,
     "MCQ-TCP-00601.mcq-concept": 4,
-    "MCQ-TCP-00601.mcq-steps": 2
+    "MCQ-TCP-00601.mcq-steps": 3
   }
 }

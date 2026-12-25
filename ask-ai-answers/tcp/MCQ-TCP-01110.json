@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01110.mcq-steps.v1",
+      "id": "MCQ-TCP-01110.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check control.** Riley and Morgan together own 100% of the stock afterward, so §351 applies.\n2. **Find the gain realized.** $130,000 of stock + $20,000 of cash = $150,000 received, less the land's $90,000 basis = $60,000.\n3. **Find the gain recognized.** The lesser of the $60,000 realized or the $20,000 of boot: $20,000.\n4. **Find Riley's stock basis.** $90,000 + $20,000 of gain - $20,000 of cash = $90,000.\n5. **Note Grizzly's basis.** $90,000 + $20,000 = $110,000.\n\nRiley recognizes $20,000, and her stock basis is $90,000. On the exam, write the basis formula out: property basis, plus gain, minus boot.",
+      "text": "1. **Does §351 apply?** Riley and Morgan contribute property together and own all of the stock afterward, so it does. Gain is taxed only to the extent of boot.\n2. **Gain realized.** Riley receives $130,000 of stock + $20,000 of cash = $150,000 for land with a $90,000 basis: $150,000 - $90,000 = $60,000.\n3. **Gain recognized.** The $20,000 of cash is boot. It is less than the $60,000 realized, so she recognizes $20,000.\n4. **Stock basis.** Start with the land's basis, add the gain she was taxed on, and subtract the cash she took out: $90,000 + $20,000 - $20,000 = $90,000.\n5. **Check.** The stock is worth $130,000, and $130,000 - $90,000 = $40,000 is the gain still deferred.\n6. **Answer in the order asked.** **$20,000; $90,000**.\n\nThe most common slip is to subtract the cash but forget to add the gain, which gives $20,000; $70,000. Ignoring the boot gives $0; $90,000.",
       "followups": [
-        "How would $10,000 of boot change the answer?",
+        "What is Grizzly's basis in the land?",
         "What is Morgan's basis in her stock?",
         "What if Riley's realized gain were only $15,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01110.mcq-explain-choices": 3,
     "MCQ-TCP-01110.mcq-concept": 3,
-    "MCQ-TCP-01110.mcq-steps": 1
+    "MCQ-TCP-01110.mcq-steps": 2
   }
 }

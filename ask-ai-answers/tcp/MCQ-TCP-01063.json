@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01063.mcq-steps.v2",
+      "id": "MCQ-TCP-01063.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Compute the debt-financed percentage.** $240,000 / $600,000 = 40%.\n2. **Find gross UBTI.** 40% × $36,000 of dividends = $14,400.\n3. **Find the allowable deduction.** 40% × $11,000 of margin interest = $4,400.\n4. **Net them.** $14,400 - $4,400 = $10,000.\n5. **Take the specific deduction.** $10,000 - $1,000 = $9,000.\n6. **Leave out the excluded income.** The $20,000 of bank interest is not debt-financed, so it is excluded.\n\nUBTI is $9,000. On the exam, apply the same debt-financed percentage to both the income and the deductions, and use average adjusted basis, not cost, as the denominator.",
+      "text": "1. **Why the dividends count.** A charity's dividends are normally excluded from UBTI, but not to the extent that the stock was bought with borrowed money. The margin loan is acquisition indebtedness.\n2. **Debt-financed percentage.** Average debt over average adjusted basis: $240,000 ÷ $600,000 = 40%.\n3. **Taxable dividends.** 40% × $36,000 = $14,400.\n4. **Deductible interest.** The same share of the loan's cost is allowed against them: 40% × $11,000 = $4,400.\n5. **Net.** $14,400 - $4,400 = $10,000.\n6. **Specific deduction.** $10,000 - $1,000 = **$9,000**.\n7. **What stays out.** No debt financed the bank deposits, so their $20,000 of interest keeps its exclusion.\n\nThe most common slip is to tax the 40% of dividends and forget the interest, which gives $13,400. Using 60%, the share that Grizzly paid with its own money, gives $14,000. Leaving out the percentage altogether gives $24,000.",
       "followups": [
         "What if average acquisition indebtedness were $300,000?",
-        "What would Grizzly's tax be at 21%?",
+        "What would the tax be if Grizzly is a corporation?",
         "How does the specific deduction work with several businesses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01063.mcq-explain-choices": 4,
     "MCQ-TCP-01063.mcq-concept": 4,
-    "MCQ-TCP-01063.mcq-steps": 2
+    "MCQ-TCP-01063.mcq-steps": 3
   }
 }

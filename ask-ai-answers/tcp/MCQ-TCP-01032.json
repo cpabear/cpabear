@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01032.mcq-steps.v1",
+      "id": "MCQ-TCP-01032.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute Polar's gain.** FMV $35,000 - basis $10,000 = $25,000 under §311(b), passed through to Alex.\n2. **Add the gain to stock basis.** $50,000 + $25,000 = $75,000. Income items come before distributions.\n3. **Subtract the distribution at FMV.** $75,000 - $35,000 = $40,000. It does not exceed basis, so it is tax-free.\n4. **Set Alex's basis in the land.** Its FMV, $35,000 (§301(d)).\n5. **Answer in the order asked.** Land basis first, then stock basis: $35,000; $40,000.\n\nOn the exam, run the entity's gain through stock basis before you subtract any property distribution.",
+      "text": "1. **Polar's gain.** An S corporation that distributes appreciated property is taxed as if it had sold the property at FMV (§311(b)): $35,000 - $10,000 = $25,000. Alex owns all of the stock, so the whole gain passes through to him.\n2. **Stock basis after the gain.** Alex is taxed on that gain, so his basis rises, and increases come before distributions: $50,000 + $25,000 = $75,000.\n3. **Stock basis after the distribution.** A property distribution counts at FMV: $75,000 - $35,000 = $40,000. It does not exceed his basis, so it is tax-free.\n4. **Basis in the land.** Because the appreciation has now been taxed, the land takes its FMV, $35,000 (§301(d)).\n5. **Answer in the order asked.** Land first, then stock: **$35,000; $40,000**.\n\nThe most common slip is to subtract the land's FMV but forget Polar's gain, which gives $35,000; $15,000. Using the partnership rules, with no gain and a carryover basis, gives $10,000; $40,000.",
       "followups": [
         "What if Polar also distributed $45,000 of cash?",
         "Is Polar's $25,000 gain long-term or short-term?",
         "When does Alex's holding period for the land begin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01032.mcq-explain-choices": 3,
     "MCQ-TCP-01032.mcq-concept": 3,
-    "MCQ-TCP-01032.mcq-steps": 1
+    "MCQ-TCP-01032.mcq-steps": 2
   }
 }

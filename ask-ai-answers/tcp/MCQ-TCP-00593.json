@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00593.mcq-steps.v1",
+      "id": "MCQ-TCP-00593.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute QBI.** $250,000 - $60,000 salary - $4,590 employer FICA = $185,410.\n2. **Compute the tentative deduction.** 20% × $185,410 = $37,082.\n3. **Compute the wage-only limit.** 50% × $60,000 = $30,000.\n4. **Compute the wage-and-UBIA limit.** 25% × $60,000 + 2.5% × $800,000 = $15,000 + $20,000 = $35,000.\n5. **Take the greater limit.** $35,000.\n6. **Take the lesser of the tentative deduction and the limit.** $37,082 versus $35,000: $35,000.\n\nAnswer: $35,000.\n\nCompute both wage limits every time and keep the greater; then compare it with 20% of QBI and keep the lesser.",
+      "text": "1. **QBI.** Kim's salary is wages, not QBI, and both the salary and the employer's FICA reduce the income that passes through: $250,000 - $60,000 - $4,590 = $185,410.\n2. **Tentative deduction.** 20% × $185,410 = $37,082.\n3. **Limit based on wages.** Kim's income is above the phase-in range, so the deduction is tied to the payroll and property the business has. The first measure is 50% × $60,000 = $30,000.\n4. **Limit based on wages and property.** The second helps a business with much equipment and little payroll: 25% × $60,000 + 2.5% × $800,000 = $15,000 + $20,000 = $35,000.\n5. **Deduction.** The law allows the greater of the two limits, $35,000. It is less than the $37,082 tentative deduction, so Kim deducts **$35,000**.\n\nThe most common slip is to check only 50% of wages, which gives $30,000. Leaving the UBIA out of the second measure gives $15,000. Applying no limit gives $37,082, which would be right only at a lower income.",
       "followups": [
         "What if Grizzly's UBIA were $200,000?",
         "What if Grizzly earned $150,000 before Kim's salary?",
-        "How much total FICA does Kim's salary bear?"
+        "What if Kim's taxable income were below the threshold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00593.mcq-explain-choices": 3,
     "MCQ-TCP-00593.mcq-concept": 3,
-    "MCQ-TCP-00593.mcq-steps": 1
+    "MCQ-TCP-00593.mcq-steps": 2
   }
 }

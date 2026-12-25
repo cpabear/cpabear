@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00851.mcq-steps.v1",
+      "id": "MCQ-TCP-00851.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the rate difference.** 32% in 2027 - 22% in 2026 = 10 percentage points.\n2. **Price the conversion both ways.** December: 22% × $15,000 = $3,300. January: 32% × $15,000 = $4,800. Converting in December saves $1,500.\n3. **Price the estimate both ways.** December: saves 22% × $5,000 = $1,100. January: saves 32% × $5,000 = $1,600. Paying in January saves $500 more.\n4. **Add the two savings.** $1,500 + $500 = $2,000.\n\nThe reversed plan lowers the two-year tax by $2,000. On the exam, price each move in both years separately, then add; never net income against deductions.",
+      "text": "1. **Which way to move things.** The usual advice, to put off income and speed up deductions, assumes that next year's rate is no higher. Kendall's rises from 22% to 32%, so do the reverse: income in 2026, deductions in 2027.\n2. **Conversion.** In December it costs 22% × $15,000 = $3,300. In January it would cost 32% × $15,000 = $4,800. Converting in December saves $4,800 - $3,300 = $1,500.\n3. **State tax estimate.** It is deductible in the year it is paid. In December it saves 22% × $5,000 = $1,100, and in January 32% × $5,000 = $1,600. Waiting saves $1,600 - $1,100 = $500 more.\n4. **Total.** Each move helps by itself, so add them: $1,500 + $500 = **$2,000**.\n\nThe most common slip is to net the $5,000 against the $15,000 first, which gives 10% × $10,000 = $1,000. The two items go to different years, so they never offset. Counting only the conversion gives $1,500.",
       "followups": [
         "What if Kendall's rate stayed at 22% in 2027?",
-        "When is a December state estimate deductible?",
+        "What if Kendall were already over the SALT cap?",
         "Should Kendall also delay a December charitable gift?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00851.mcq-explain-choices": 3,
     "MCQ-TCP-00851.mcq-concept": 3,
-    "MCQ-TCP-00851.mcq-steps": 1
+    "MCQ-TCP-00851.mcq-steps": 2
   }
 }

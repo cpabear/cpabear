@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00867.mcq-steps.v1",
+      "id": "MCQ-TCP-00867.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Income tax.** 32% × $4,000 = $1,280.\n2. **Check the Social Security wage base.** Wages after the reduction are $246,000, above $184,500, so Social Security tax does not change: $0.\n3. **Medicare tax.** 1.45% × $4,000 = $58.\n4. **Check the Additional Medicare threshold.** $246,000 is above $200,000, so the whole reduction saves 0.9%: 0.9% × $4,000 = $36.\n5. **Add.** $1,280 + $0 + $58 + $36 = $1,374.\n\nThe contribution saves $1,374. On the exam, test the wages after the reduction against each payroll tax's limit before you add its rate.",
+      "text": "1. **What the salary reduction does.** Paid through a cafeteria plan, the $4,000 is not wages for income tax or payroll tax. Wages fall from $250,000 to $246,000. The saving is every tax that this last $4,000 would have borne.\n2. **Income tax.** 32% × $4,000 = $1,280.\n3. **Social Security tax.** It stops at $184,500. Bailey is above that with or without the contribution, so nothing is saved.\n4. **Medicare tax.** It has no ceiling: 1.45% × $4,000 = $58.\n5. **Additional Medicare Tax.** It applies above $200,000, and $246,000 is still over the line, so the whole $4,000 escapes it: 0.9% × $4,000 = $36.\n6. **Total saving.** $1,280 + $58 + $36 = **$1,374**.\n\nThe most common slip is to add the usual 7.65% of payroll tax. The 6.2% in it is worth $248 here, and counting it gives $1,622. Forgetting the 0.9% gives $1,338, and stopping at income tax gives $1,280.",
       "followups": [
-        "What if wages after the reduction fell below $200,000?",
+        "What if Bailey's salary were $150,000?",
         "How much would a direct contribution save by comparison?",
-        "What is the HSA limit for self-only coverage in 2027?"
+        "How much more could Bailey contribute for 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00867.mcq-explain-choices": 1,
     "MCQ-TCP-00867.mcq-concept": 3,
-    "MCQ-TCP-00867.mcq-steps": 1
+    "MCQ-TCP-00867.mcq-steps": 2
   }
 }

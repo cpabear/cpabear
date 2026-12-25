@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00079.mcq-steps.v1",
+      "id": "MCQ-TCP-00079.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the floor.** 0.5% × $300,000 AGI = $1,500 a year.\n2. **Deductions from giving each year.** $12,000 - $1,500 = $10,500 in each year; $10,500 × 2 = $21,000.\n3. **Deductions from bunching.** 2026: $24,000 - $1,500 = $22,500. 2027: no itemized gifts, so nothing.\n4. **Extra deductions from bunching.** $22,500 - $21,000 = $1,500.\n5. **Tax saved.** They are in the 24% bracket in both years: 24% × $1,500 = $360.\n\nAnswer: $360.\n\nOn the exam, when both plans give the same total, the difference comes only from limits applied each year. Find the limit that bunching applies fewer times.",
+      "text": "1. **Floor.** Since 2026, itemized gifts count only above 0.5% of AGI, and the floor applies again in each year with gifts: 0.5% × $300,000 = $1,500.\n2. **Giving each year.** $12,000 - $1,500 = $10,500 a year, and 2 × $10,500 = $21,000 for the two years.\n3. **Bunching.** A gift to a donor-advised fund is deducted when the fund receives it, whenever the charities are paid: $24,000 - $1,500 = $22,500 in 2026, and nothing in 2027.\n4. **Extra deduction.** $22,500 - $21,000 = $1,500, exactly one year's floor.\n5. **Tax saved.** They itemize at 24% in both years: 24% × $1,500 = **$360**.\n\nThe most common slip is to think that a bunched gift escapes the floor, which gives $720. It still meets the floor once. Treating the second $12,000 as a new deduction gives $2,880, but it would have been deducted in 2027 anyway.",
       "followups": [
         "What if their 2027 bracket were 32%?",
         "Are the fund's grants in 2027 deductible?",
         "What if their AGI were $200,000 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00079.mcq-explain-choices": 1,
     "MCQ-TCP-00079.mcq-concept": 1,
-    "MCQ-TCP-00079.mcq-steps": 1
+    "MCQ-TCP-00079.mcq-steps": 2
   }
 }

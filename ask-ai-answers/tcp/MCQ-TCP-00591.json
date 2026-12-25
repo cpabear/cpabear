@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00591.mcq-steps.v1",
+      "id": "MCQ-TCP-00591.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Restore debt basis with the year's income.** $24,000 + $10,000 = $34,000. Stock basis is zero, so the income goes to debt basis first, and it counts before the repayment.\n2. **Find the fraction repaid.** $30,000 ÷ $60,000 = 50%.\n3. **Compute the basis recovered.** $30,000 × $34,000 ÷ $60,000 = $17,000.\n4. **Compute the gain.** $30,000 - $17,000 = $13,000.\n5. **Decide the character.** The loan is evidenced by a written note held since 2024, so the gain is long-term capital gain.\n\nAnswer: $13,000.\n\nRestore basis for the year's income first, then prorate. Prorating the old $24,000, or not prorating at all, gives the wrong answers.",
+      "text": "1. **Debt basis for the year.** Losses had cut into Jordan's debt basis, and later income restores it before it adds to stock basis. The year's income counts before the repayment is measured: $24,000 + $10,000 = $34,000.\n2. **Why there is gain.** Polar owes $60,000, but Jordan's basis in the note is only $34,000. Each dollar repaid is part return of basis and part gain.\n3. **Share repaid.** $30,000 ÷ $60,000 = 50%.\n4. **Basis recovered.** Half of the loan takes half of the basis: 50% × $34,000 = $17,000.\n5. **Gain.** $30,000 - $17,000 = **$13,000**. The other $17,000 of basis stays with the principal still owed.\n\nThe most common slip is to set the whole $34,000 of basis against the $30,000, which gives $0. The basis belongs to the entire loan. Prorating the old $24,000, before the year's income, gives $30,000 - $12,000 = $18,000.",
       "followups": [
         "What if Polar repaid the whole $60,000 in 2027?",
-        "What if 2027 income had been $20,000?",
-        "How should Jordan time future repayments?"
+        "Is the $13,000 gain ordinary or capital?",
+        "What if 2027 income had been $40,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00591.mcq-explain-choices": 3,
     "MCQ-TCP-00591.mcq-concept": 3,
-    "MCQ-TCP-00591.mcq-steps": 1
+    "MCQ-TCP-00591.mcq-steps": 2
   }
 }

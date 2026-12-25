@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01048.mcq-steps.v1",
+      "id": "MCQ-TCP-01048.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compare distributions with DNI.** $30,000 + $50,000 = $80,000, more than $60,000 of DNI, so the tier rules apply.\n2. **First tier.** Dana's required $30,000 carries out $30,000 of DNI.\n3. **Second tier.** DNI left: $60,000 - $30,000 = $30,000, all to Sam, the only second-tier beneficiary.\n4. **Character.** Taxable interest is $45,000 / $60,000 = 75% of DNI.\n5. **Sam's taxable interest.** $30,000 × 75% = $22,500. He also excludes $30,000 × 25% = $7,500 of tax-exempt interest.\n6. **The rest.** $50,000 - $30,000 = $20,000 of corpus, tax-free.\n\nSam reports $22,500 of taxable interest. On the exam, allocate DNI by tier first, then split each share by class.",
+      "text": "1. **Why the tiers matter.** The trust paid out $30,000 + $50,000 = $80,000, but beneficiaries are taxed on no more than DNI, $60,000. The tier rules decide who carries it.\n2. **First tier.** Income that must be paid goes first, so Dana's $30,000 takes $30,000 of DNI.\n3. **Second tier.** Sam's payment was at the trustee's discretion, so he takes what is left: $60,000 - $30,000 = $30,000. His other $20,000 is corpus and is tax-free.\n4. **Mix of income.** Each share of DNI holds the same blend, since the instrument says nothing else. Taxable interest is $45,000 ÷ $60,000 = 75%.\n5. **Sam's taxable interest.** 75% × $30,000 = **$22,500**. The other $7,500 of his DNI is tax-exempt interest.\n\nThe most common slip is to share DNI by total payments, which gives Sam $60,000 × 50/80 = $37,500 of DNI and $28,125 of taxable interest. Treating all of his DNI as taxable gives $30,000.",
       "followups": [
         "How much taxable interest does Dana report?",
         "What is the trust's income distribution deduction?",
         "What if Sam and Pat shared the second tier?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01048.mcq-explain-choices": 3,
     "MCQ-TCP-01048.mcq-concept": 1,
-    "MCQ-TCP-01048.mcq-steps": 1
+    "MCQ-TCP-01048.mcq-steps": 2
   }
 }

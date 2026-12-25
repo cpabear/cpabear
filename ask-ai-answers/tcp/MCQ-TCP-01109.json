@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01109.mcq-steps.v1",
+      "id": "MCQ-TCP-01109.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List gross receipts, counting the stock sale at its gain.** Gain: $100,000 - $60,000 = $40,000. Gross receipts: $160,000 + $50,000 + $30,000 + $40,000 = $280,000.\n2. **Find the limit.** 25% × $280,000 = $70,000.\n3. **Find passive investment income.** Interest and dividends: $50,000 + $30,000 = $80,000. The stock gain and the consulting fees are not included.\n4. **Compare.** $80,000 - $70,000 = $10,000.\n\nPassive investment income exceeds the limit by $10,000. On the exam, put each item in two columns, gross receipts and passive investment income, before you compare.",
+      "text": "1. **Stock sale.** Receipts from selling stock count only to the extent of the gain. Otherwise a company could pass the test by trading shares back and forth: $100,000 - $60,000 = $40,000.\n2. **Gross receipts.** $160,000 + $50,000 + $30,000 + $40,000 = $280,000.\n3. **Limit.** 25% × $280,000 = $70,000.\n4. **Passive investment income.** The list is royalties, rents, dividends, interest, and annuities: $50,000 + $30,000 = $80,000. Fees for services are earned by work, and a gain on stock is not on the list, so both stay out.\n5. **Excess.** $80,000 - $70,000 = **$10,000**.\n\nThe most common slip is to count the stock at its full $100,000 price. Gross receipts become $340,000 and the limit $85,000, which seems to leave no excess, $0. Leaving the sale out altogether gives $20,000. Adding the gain to passive income gives $50,000.",
       "followups": [
         "How much more stock gain would Bear need to pass?",
-        "Would selling more stock at a gain help Bear pass?",
-        "Does the amount of Bear's AE&P matter for this test?"
+        "How is the §1375 tax computed?",
+        "What happens if Bear fails this test three years running?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01109.mcq-explain-choices": 3,
     "MCQ-TCP-01109.mcq-concept": 3,
-    "MCQ-TCP-01109.mcq-steps": 1
+    "MCQ-TCP-01109.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01133.mcq-steps.v1",
+      "id": "MCQ-TCP-01133.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the partnership.** Capital is not material and Jordan is a general partner, so receivables, and goodwill the agreement does not provide for, go to §736(a).\n2. **Receivables.** $50,000, §736(a): ordinary income.\n3. **Goodwill.** The agreement provides for it, so the $80,000 is §736(b).\n4. **Total §736(b) payments.** $70,000 cash + $80,000 goodwill = $150,000.\n5. **Capital gain.** $150,000 - $70,000 outside basis = $80,000.\n\nThe answer is $50,000; $80,000. On the exam, classify each payment under §736 before you compare anything with basis.",
+      "text": "1. **Which rules apply.** Section 736 splits a retiring partner's payments in two. For a general partner in a service firm, payments for unrealized receivables are ordinary income (§736(a)). Payments for his share of other property are treated as a distribution (§736(b)).\n2. **Receivables.** $50,000 of ordinary income.\n3. **Goodwill.** It would join the receivables if the agreement were silent. This agreement provides for the payment, so the $80,000 is for property.\n4. **Payments for property.** $70,000 for cash + $80,000 for goodwill = $150,000.\n5. **Capital gain.** A distribution is taxed only above outside basis: $150,000 - $70,000 = $80,000.\n6. **Answer in the order asked.** **$50,000; $80,000**.\n\nThe most common slip is to treat the goodwill as ordinary income, which gives $130,000; $0. Forgetting that Jordan recovers his basis first gives $50,000; $150,000. Treating every payment as one for property gives $0; $130,000.",
       "followups": [
-        "What if the agreement were silent on goodwill?",
         "What if Jordan were a limited partner?",
-        "What if Jordan's outside basis were $160,000?"
+        "What if Jordan's outside basis were $160,000?",
+        "Which of these payments can Sun Bear deduct?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01133.mcq-explain-choices": 3,
     "MCQ-TCP-01133.mcq-concept": 3,
-    "MCQ-TCP-01133.mcq-steps": 1
+    "MCQ-TCP-01133.mcq-steps": 2
   }
 }

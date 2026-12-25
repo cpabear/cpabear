@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01113.mcq-steps.v1",
+      "id": "MCQ-TCP-01113.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Take AAA first.** $40,000 from AAA, covered by Morgan's $60,000 basis: tax-free. Basis: $60,000 - $40,000 = $20,000.\n2. **Take AE&P next.** $30,000 is a dividend. Basis stays at $20,000.\n3. **Recover the remaining basis.** Distribution left: $120,000 - $40,000 - $30,000 = $50,000. The first $20,000 is tax-free. Basis: $0.\n4. **Treat the rest as capital gain.** $50,000 - $20,000 = $30,000.\n\nMorgan reports a $30,000 dividend and $30,000 of capital gain. On the exam, track stock basis down each layer, and remember that the dividend layer does not reduce it.",
+      "text": "1. **AAA layer.** With no election, AAA goes first. It holds S corporation income already taxed to Morgan, so the first $40,000 is tax-free and reduces her basis: $60,000 - $40,000 = $20,000.\n2. **AE&P layer.** Next come the C corporation earnings, which no shareholder has been taxed on: $30,000 of dividend income. A dividend does not reduce basis, so $20,000 remains.\n3. **What is left.** $120,000 - $40,000 - $30,000 = $50,000.\n4. **Return of basis.** The next $20,000 is a tax-free return of her remaining basis.\n5. **Capital gain.** With no basis left, the rest is taxed as if she had sold stock: $50,000 - $20,000 = $30,000.\n6. **Answer in the order asked.** **$30,000; $30,000**.\n\nThe most common slip is to apply her full $60,000 of basis to the last layer, which gives $30,000; $0. The AAA layer already used $40,000 of it. Treating everything after AAA as a dividend gives $80,000; $0.",
       "followups": [
         "What if the distribution were only $60,000?",
         "Would the election change Morgan's total income here?",
         "What if Cub's AAA were $80,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01113.mcq-explain-choices": 3,
     "MCQ-TCP-01113.mcq-concept": 1,
-    "MCQ-TCP-01113.mcq-steps": 1
+    "MCQ-TCP-01113.mcq-steps": 2
   }
 }

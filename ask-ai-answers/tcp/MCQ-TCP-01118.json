@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01118.mcq-steps.v1",
+      "id": "MCQ-TCP-01118.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the transition period.** The later of December 31, 2027 (1 year after the last S year) or March 15, 2027 (the last S return's due date): December 31, 2027.\n2. **Place the distribution.** August 2027 falls within the period.\n3. **Apply AAA.** The first $30,000 is applied against basis, tax-free: $80,000 - $30,000 = $50,000.\n4. **Treat the excess under the C corporation rules.** $50,000 - $30,000 = $20,000, a dividend because $100,000 of E&P covers it.\n\nRiley has $20,000 of dividend income. On the exam, find the period's end date first, then split the distribution at AAA.",
+      "text": "1. **Transition period.** After an S election ends, there is a last chance to take out AAA tax-free. It runs to the later of 1 year after the last S year, December 31, 2027, or the due date of the last S return, March 15, 2027. The August cash falls inside it.\n2. **Up to AAA.** Riley was already taxed on this income, so the first $30,000 is applied against her stock basis, tax-free: $80,000 - $30,000 = $50,000 of basis left.\n3. **Beyond AAA.** The rest is $50,000 - $30,000 = $20,000. Grizzly is now a C corporation, so its usual rules apply.\n4. **Dividend.** C corporation distributions are dividends as far as E&P goes. Grizzly has $100,000, so all **$20,000** is dividend income. Riley's remaining basis does not protect it.\n\nThe most common slip is to treat all $50,000 as a dividend because the S election is gone. Letting basis cover the whole amount gives $0.",
       "followups": [
         "What if the distribution came in January 2028?",
-        "How would a $30,000 distribution be taxed?",
+        "What if Grizzly distributed land instead of cash?",
         "Does the dividend reduce Riley's stock basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01118.mcq-explain-choices": 3,
     "MCQ-TCP-01118.mcq-concept": 3,
-    "MCQ-TCP-01118.mcq-steps": 1
+    "MCQ-TCP-01118.mcq-steps": 2
   }
 }
