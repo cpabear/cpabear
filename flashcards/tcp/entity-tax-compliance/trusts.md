@@ -361,7 +361,7 @@ DNI to each?
 - **Dana: \$40,000.** Required income is the first tier and absorbs DNI first.
 - **Alex: \$15,000** and **Sam: \$5,000.** The \$20,000 of DNI left is shared pro rata by the second tier (75% and 25%).
 
-The rest of Alex's and Sam's distributions is tax-free corpus.
+The rest of Alex's and Sam's distributions is tax-free.
 
 ## trust-depreciation
 title: Dividing depreciation

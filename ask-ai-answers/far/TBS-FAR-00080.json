@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00080",
+  "hash": "e6b2773a30a0",
+  "answers": [
+    {
+      "id": "TBS-FAR-00080.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A lessee puts almost every lease on its balance sheet, and the classification decides how the cost reaches the income statement.\n\n- **Finance lease.** Any one of five tests is enough: title passes, the lessee is reasonably certain to use a purchase option, the term is a major part of the asset's life, the present value is substantially all of its fair value, or the asset is so specialized that the lessor has no other use for it.\n- **Guarantee.** The present value test counts the whole residual value guaranteed. The liability counts only what the lessee will probably owe.\n- **Services.** Separate them by standalone prices, unless the lessee elects to combine them.\n- **Initial direct costs.** Only costs that depend on getting the lease join the right-of-use asset.\n\nEach of Oxcombe's leases turns on a different term. See [Lease Payments](/far/special-topics-and-transactions/lease-accounting#lease-payments).",
+      "followups": [
+        "What makes a purchase option reasonably certain?",
+        "How does the cost of a finance lease change over time?",
+        "When can a lessee use the short-term lease exception?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-FAR-00080.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"This is an operating lease, because the lease term ...\"** Oxcombe can pay $40,000 for a line worth about $130,000, and it needs the line. Choose \"a finance lease, because we are reasonably certain to buy the line when the lease ends.\"\n2. **\"We will amortize ...\"** Oxcombe expects to own the line for its whole life, so keep the original text.\n3. **\"This is an operating lease, because the present value ...\"** The test counts the full guarantee, which brings the present value to $136,457: $136,457 ÷ $150,000 = 91%. Choose the finance lease sentence that counts the rent and the $45,000 guarantee, at 91% of the trailers' fair value.\n4. **\"In measuring the lease liability ...\"** Only the expected shortfall counts, $45,000 - $37,000 = $8,000. Keep the original text.\n5. **\"We use the short-term lease exception ...\"** This lease runs 3 years, and the exception stops at 12 months. Delete the text.\n6. **\"We treat the whole $150,000 ...\"** Split the payment by standalone prices: $150,000 × $140,000 ÷ ($140,000 + $35,000) = $120,000. Choose $120,000 as a lease payment and $30,000 as the cost of the guards.\n7. **\"Its right-of-use asset includes ...\"** Only the $18,000 paid to the earlier tenant depended on the lease. Choose the sentence that includes it and expenses the $6,500 of legal fees.\n8. **\"Its lease cost will be ...\"** An operating lease has one level cost, so keep the original text.\n9. **Sorting line (B2).** Include the purchase price. The rent is worth $96,000 × 4.100197 = $393,619, and the price $40,000 × 0.712986 = $28,519, which add to $422,138.\n10. **Trailers (B3).** The rent is worth $38,000 × 2.624316 = $99,724, and the $8,000 owed at the end $8,000 × 0.816298 = $6,530, which add to $106,254.\n11. **Warehouse (B4, B5).** The liability is $120,000 × 4.766540 = $571,985, without the renewal years. The asset adds the $18,000: $571,985 + $18,000 = $589,985.",
+      "followups": [
+        "Why does the classification test use the full guarantee?",
+        "What is the warehouse's lease cost each year?",
+        "Over how many years is the trailers' asset amortized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-FAR-00080.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Summary of Lease Contracts.** For each lease, compare the term with the remaining economic life, and the present value of the payments with the fair value. Then read the last row, because each contract adds a different term. Decide what each one does to the classification and to the payments you discount (B2 to B4). The warehouse payment covers two things.\n\n**Email from Operations Director.** For the sorting line, compare the option price with the expected value. For the trailers, compare the expected value with the amount guaranteed. For the warehouse, ask whether each cost would have been paid if the lease had not been signed (B5). The two yearly prices are for splitting the payment, and the plan to move is for the lease term.\n\n**Lease Policies and Present Value Factors.** The first policy gives the thresholds for the two percentage tests. Check the memo's sentences on the short-term exception and the $150,000 payment against the elections. Use an annuity factor for yearly payments and a single-amount factor for anything due once at the end.",
+      "followups": [
+        "Which costs are initial direct costs?",
+        "What are the five tests for a finance lease?",
+        "How do renewal options affect the lease term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00080.tbs-concept": 1,
+    "TBS-FAR-00080.tbs-steps": 1,
+    "TBS-FAR-00080.tbs-exhibits": 1
+  }
+}

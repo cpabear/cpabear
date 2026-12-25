@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00071",
+  "hash": "716fbe83626d",
+  "answers": [
+    {
+      "id": "TBS-TCP-00071.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A loss is worth the tax rate on the gain it offsets, and only if the wash sale rule does not take the loss away.\n\n- **Netting.** Short-term losses offset short-term gains first, and long-term losses offset long-term gains first. What is left on one side then offsets the other.\n- **Rates.** Short-term gains are taxed like wages. Long-term gains have lower rates. The 3.8% net investment income tax can apply on top of both.\n- **Wash sales.** A loss is disallowed to the extent identical shares are bought within 30 days before or after the sale. Purchases by a spouse or in an IRA count.\n\nThe Brandvolds have gains of both kinds, so each loss needs a holding period and a check for purchases near the sale date. Shares that have gained value keep their old basis when given to a child.\n\nSee [Which Loss to Harvest](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#which-loss-to-harvest).",
+      "followups": [
+        "How long must I wait to buy the shares back?",
+        "When is a long-term loss more useful than a short-term loss?",
+        "What happens to a loss disallowed by a wash sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00071.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Corriden (B2, C2).** No shares were bought near the sale, so the loss is $46,000 - $28,000 = $18,000. The shares were held less than a year, so it is a short-term capital loss.\n2. **Tresk (B3, C3).** Averill's IRA bought 500 shares 15 days before the sale, which replaces every share sold. The loss allowed is 0, so the character is no loss allowed for 2026.\n3. **Velmara (B4, C4).** The loss is $41,000 - $30,000 = $11,000. On December 10, the shares have been held one day less than a year, so it is a short-term capital loss.\n4. **Alderbrook (B5, C5).** The loss is $72,000 - $47,000 = $25,000, or $25 a share. The dividend bought 100 shares 10 days earlier, so $2,500 is disallowed. The other $22,500 is a long-term capital loss.\n5. **Tax saved by the four sales (second table, B2).** The $29,000 of short-term losses offsets gain taxed at 35% + 3.8% = 38.8%, which saves $11,252. Ordinary income alone passes $613,700, so long-term gain is taxed at 20% + 3.8% = 23.8%, and the $22,500 saves $5,355. Together they save $16,607.\n6. **Waiting to sell Tresk (B3).** By December 28, the IRA's purchase is 33 days old, so the $14,000 loss is allowed. Only $2,000 of short-term gain is left, which saves $776. The other $12,000 offsets long-term gain and saves $2,856. The total is $3,632.\n7. **Linnea's tax (B4).** Linnea's basis is $9,000, so the gain is $24,000. The first $49,450 - $38,450 = $11,000 is taxed at 0%, and the other $13,000 at 15%, or $1,950.\n8. **Velmara on December 14 (third table, B2).** The loss becomes long-term and offsets gain taxed 15 points lower, so it saves 15% × $11,000 = $1,650 less tax.\n9. **Giving Corriden (B3).** Linnea's basis for a loss would be the value on the gift date, so the $18,000 decline would never be deducted.",
+      "followups": [
+        "Why does an IRA purchase make the loss disappear for good?",
+        "Which gains are subject to the net investment income tax?",
+        "How much net capital loss can offset wages each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00071.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Position Report.** Use the basis and value of each block to measure its loss, and the purchase date to decide whether it is short-term or long-term. Count the days for Velmara, bought on December 11, 2025. The Pellmoor line gives the basis and holding period that pass to Linnea with a gift. You can skip the money market fund.\n\n**Notes from Client Call.** Look for purchases of the same stocks within 30 days of each sale date, by either spouse or any of their accounts. Compare the number of shares bought with the number sold. Linnea's taxable income is for the row on the Pellmoor gift.\n\n**2026 Projection and Rates.** Use the gains to date to see which gain each loss offsets first. Ordinary income fills the brackets before long-term gain does, so use it to find the rate on each kind of gain. Check adjusted gross income against the threshold for the 3.8% tax. The single column is for Linnea. The standard deduction is already in taxable income.",
+      "followups": [
+        "How do I count one year for a holding period?",
+        "Which purchases count toward the 30-day window?",
+        "How do ordinary income and long-term gain share the brackets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00071.tbs-concept": 1,
+    "TBS-TCP-00071.tbs-steps": 1,
+    "TBS-TCP-00071.tbs-exhibits": 1
+  }
+}

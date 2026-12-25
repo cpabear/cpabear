@@ -1225,22 +1225,22 @@
     },
     {
       "question": "tcp-trusts.tier-system",
-      "hash": "4e48aa6814db",
+      "hash": "f8160096275a",
       "answers": [
         {
-          "id": "tcp-trusts.tier-system.card-plain.v1",
+          "id": "tcp-trusts.tier-system.card-plain.v2",
           "preset": "card-plain",
-          "text": "There is $60,000 of taxable income to hand around and $80,000 of payments, so some people will get part of theirs tax-free. The question is who.\n\nDana has a right to the income, so Dana's payment is treated as income first, all $40,000 of it. Alex and Sam were paid because the trustee chose to, so they share whatever income is left. There is $20,000 left, and Alex got three times as much as Sam, so Alex takes three quarters of it. Everything beyond that came out of the principal, and nobody is taxed on it.",
+          "text": "There is $60,000 of taxable income to hand around and $80,000 of payments, so some people will get part of theirs tax-free. The question is who.\n\nDana has a right to the income, so Dana's payment is treated as income first, all $40,000 of it. Alex and Sam were paid because the trustee chose to, so they share whatever income is left. There is $20,000 left, and Alex got three times as much as Sam, so Alex takes three quarters of it. Nobody is taxed on the rest.",
           "followups": [
             "What if DNI were only $35,000?",
             "What if the payments did not exceed DNI?",
             "Is a payment to charity in a tier?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-trusts.tier-system.card-steps.v1",
+          "id": "tcp-trusts.tier-system.card-steps.v2",
           "preset": "card-steps",
           "text": "1. **Fill the first tier.** Dana's $40,000 is required income, so it takes $40,000 of DNI.\n2. **Find what is left:** $60,000 - $40,000 = $20,000.\n3. **Add the second tier:** $30,000 + $10,000 = $40,000 of discretionary payments. Alex has $30,000 ÷ $40,000 = 75%, and Sam has 25%.\n4. **Share the $20,000.** Alex: 75% × $20,000 = **$15,000**. Sam: 25% × $20,000 = **$5,000**.\n5. **Check:** $40,000 + $15,000 + $5,000 = $60,000, all of DNI.\n\nThe slip is to share DNI over all three payments. That would give Dana only $30,000, half of the $60,000, because Dana received half of the $80,000.",
           "followups": [
@@ -1249,10 +1249,10 @@
             "What if part of DNI were tax-exempt interest?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-trusts.tier-system.card-matters.v1",
+          "id": "tcp-trusts.tier-system.card-matters.v2",
           "preset": "card-matters",
           "text": "Three people's tax bills hang on the ranking. Share DNI evenly over all $80,000 of payments, and Dana reports $30,000 instead of $40,000, Alex reports $22,500 instead of $15,000, and Sam reports $7,500 instead of $5,000. Dana underpays, and the other two overpay, on the same trust return.\n\nIt also helps a trustee explain things. Alex and Sam received $40,000 between them and are taxed on half of it. In a year when Dana's required income uses up all of DNI, a discretionary payment would be entirely tax-free to them, though it would bring the trust no deduction either.",
           "followups": [
@@ -1261,13 +1261,13 @@
             "How does each beneficiary learn their share?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
-        "tcp-trusts.tier-system.card-plain": 1,
-        "tcp-trusts.tier-system.card-steps": 1,
-        "tcp-trusts.tier-system.card-matters": 1
+        "tcp-trusts.tier-system.card-plain": 2,
+        "tcp-trusts.tier-system.card-steps": 2,
+        "tcp-trusts.tier-system.card-matters": 2
       }
     },
     {

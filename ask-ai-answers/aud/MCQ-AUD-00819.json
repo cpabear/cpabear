@@ -1,35 +1,35 @@
 {
   "question": "MCQ-AUD-00819",
-  "hash": "ddfa85996970",
+  "hash": "163b34ae9eba",
   "answers": [
     {
-      "id": "MCQ-AUD-00819.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00819.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a paragraph citing the note on the revision and the earlier report. When released statements are revised, the auditor audits the revision and issues a new report with an emphasis-of-matter or other-matter paragraph.\n\n**No new report, because the original report has already been released.** The original covers statements Bear no longer presents, so the revised ones need a new report.\n\n**A paragraph citing the note on the revision and the earlier report.** This is the answer. The paragraph tells users the statements changed, why, and which report is replaced.\n\n**The original report's wording, redated to the date of the revision.** A new date alone does not tell readers that the statements changed or why.\n\n**A qualified opinion, because the original statements were misstated.** The new report covers the corrected statements, which no longer contain the misstatement.",
+      "text": "The answer is an emphasis-of-matter paragraph citing the note on the restatement. Bear is correcting a material misstatement in released statements, so the auditor audits the revision and issues a new report that says so.\n\n**No new report, because the original report has already been released to users.** The original covers statements Bear no longer presents, so the revised ones need a new report.\n\n**An emphasis-of-matter paragraph citing the note on the restatement.** This is the answer. The paragraph tells users that the statements were restated and where to read why.\n\n**The original report's wording, redated to the date of the revision.** A new date alone does not tell readers that the statements changed or why.\n\n**A qualified opinion, because the original statements were misstated.** The new report covers the corrected statements, which no longer contain the misstatement.",
       "followups": [
         "What if Bear's management refused to revise the statements?",
         "How does the auditor judge management's notice to users?",
-        "Why wouldn't dual dating work after release?"
+        "Which date goes on the new report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00819.mcq-concept.v2",
+      "id": "MCQ-AUD-00819.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "For a subsequently discovered fact after release, the auditor discusses it with management and those charged with governance and determines whether revision is needed. If management **revises**, the auditor:\n\n- performs procedures on the revision;\n- issues a new report with an emphasis-of-matter or other-matter paragraph referring to the note on the revision and to the earlier report; and\n- assesses whether management's steps to inform recipients are timely and appropriate.\n\nUsers may hold two sets of statements and reports, so the paragraph explains the difference. Bear's revised statements are fairly stated, so the opinion is not qualified, and a redate alone would hide the change.\n\nSee [After the Report Is Released](/aud/completing-the-audit-and-reporting/subsequent-events#after-the-report-is-released).",
+      "text": "For a subsequently discovered fact after release, the auditor discusses it with management and those charged with governance and determines whether revision is needed. If management **revises** to correct a material misstatement, the auditor:\n\n- performs procedures on the revision;\n- issues a new report with an emphasis-of-matter paragraph that says the statements were restated and refers to the note on the correction; and\n- assesses whether management's steps to inform recipients are timely and appropriate.\n\nUsers may hold two sets of statements, so the paragraph explains the difference. Bear's revised statements are fairly stated, so the opinion is not qualified.\n\nIf the new opinion differed from the earlier one, the report would also have to describe the earlier opinion and the reasons for the change.\n\nSee [After the Report Is Released](/aud/completing-the-audit-and-reporting/subsequent-events#after-the-report-is-released).",
       "followups": [
-        "Is the paragraph emphasis-of-matter or other-matter?",
+        "When would the new opinion differ from the earlier one?",
         "What if the report had not been released yet?",
         "Would an issuer's auditor follow the same steps?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00819.mcq-explain-choices": 2,
-    "MCQ-AUD-00819.mcq-concept": 2,
+    "MCQ-AUD-00819.mcq-explain-choices": 3,
+    "MCQ-AUD-00819.mcq-concept": 3,
     "MCQ-AUD-00819.mcq-remember": 1
   }
 }

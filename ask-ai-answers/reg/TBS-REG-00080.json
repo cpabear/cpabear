@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00080",
+  "hash": "7d8ab8db8308",
+  "answers": [
+    {
+      "id": "TBS-REG-00080.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A partner's share of a loss must pass three limits in order, basis, amount at risk, and passive activity, before it reaches the return.\n\n- **Basis.** It includes a share of partnership debt. Recourse debt goes to the partner who would have to pay it, usually the general partner. Nonrecourse debt is shared by profits.\n- **Amount at risk.** Nonrecourse debt counts only if it is qualified nonrecourse financing, such as a bank mortgage on the real estate. A loan from the seller never qualifies.\n- **Passive losses.** Rental losses offset only passive income. A general partner who actively participates may use the $25,000 allowance, but a limited partner may not.\n\nStonebarrow Court has all three kinds of debt, so its partners' limits differ. See [Basis and liabilities](/reg/taxation-of-entities/limited-partnership#basis-and-liabilities).",
+      "followups": [
+        "What happens to suspended losses when a partner sells out?",
+        "Why can basis be higher than the amount at risk?",
+        "Can a limited partner ever materially participate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00080.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Ilkley's limits (first table, B2, C2).** Only the general partner shares the $200,000 recourse loan. Basis is $80,000 + $200,000 + 20% × $700,000 = $420,000. At risk leaves out the seller's note: $80,000 + $200,000 + 20% × $400,000 = $360,000.\n2. **Sedgewick's limits (B3, C3).** Basis is $200,000 + 50% × $700,000 = $550,000. The bank mortgage is qualified nonrecourse financing, so the amount at risk is $200,000 + 50% × $400,000 = $400,000.\n3. **Lumsden's limits (B4, C4).** The $50,000 distribution comes off first. Basis is $70,000 + 30% × $700,000 = $280,000, and the amount at risk is $70,000 + 30% × $400,000 = $190,000.\n4. **Ilkley's loss (second table, B2, C2).** The share is 20% × $860,000 = $172,000, within both limits, so $0 is suspended at risk. The loss is passive, but Ilkley actively participates. The allowance is $25,000 - 50% × $30,000 = $10,000, so $10,000 is deductible.\n5. **Sedgewick's loss (B3, C3).** The share is $430,000 against $400,000 at risk, so $30,000 is suspended. The rest offsets only the $45,000 of passive income, so $45,000 is deductible. Dividends and interest are portfolio income.\n6. **Lumsden's loss (B4, C4).** The share is $258,000 against $190,000 at risk, so $68,000 is suspended. Lumsden has no passive income, and a limited partner cannot use the allowance, so $0 is deductible.\n7. **Payments for services (third table, B2, B3).** Both are guaranteed payments for services, so all of each is self-employment income. That holds for a limited partner too.",
+      "followups": [
+        "What if Sedgewick had guaranteed the recourse loan?",
+        "When could Lumsden use the suspended $68,000?",
+        "Would the allowance change if Ilkley's income rose to $150,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00080.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Partnership Agreement Summary.** Use the cash and the percentages in every row of the first two tables. The liability paragraph says who would have to pay a recourse debt, and the last paragraph says how nonrecourse debts are shared. The management paragraph matters for the passive loss rules, so note who takes part and as what kind of partner.\n\n**Partnership Results and Debts.** The loss is shared by the percentages in the second table. Note which partner received a distribution, and use it before the loss. For each debt, decide who shares it for basis and whether it counts as at risk: look at recourse, the lender, and the security. The two payments for services are the rows of the third table.\n\n**Partner Tax Information.** This supports only the deductible amounts. For each partner, separate passive income from wages and portfolio income. Then decide whether the rental allowance is open to that kind of partner, and apply the phaseout if it is. Modified AGI matters only for a partner who can use the allowance.",
+      "followups": [
+        "What is qualified nonrecourse financing?",
+        "What counts as active participation in a rental?",
+        "Is a guaranteed payment always self-employment income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00080.tbs-concept": 1,
+    "TBS-REG-00080.tbs-steps": 1,
+    "TBS-REG-00080.tbs-exhibits": 1
+  }
+}

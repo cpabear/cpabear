@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00077",
+  "hash": "74a3b9c22892",
+  "answers": [
+    {
+      "id": "TBS-BAR-00077.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "When a foreign subsidiary's currency moves, the parent's investment changes in dollars, and that change waits in equity until the investment is sold.\n\n- **Translation adjustment.** Net assets held all year feel the whole change in the rate. Income and dividends feel only the part after they arise or are paid.\n- **Noncontrolling interest.** Other comprehensive income shows the whole adjustment. The outside owners bear their share, and the parent's accumulated balance holds only the parent's share.\n- **Release.** The parent's balance goes to net income when it sells the whole investment, loses control, or substantially liquidates the subsidiary. A sale that keeps control releases nothing.\n\nStourton owns 80% of Ormskirk, so ask of each amount whether it covers all of the net assets or one owner's share. See [When the Subsidiary Is Not Wholly Owned](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#when-the-subsidiary-is-not-wholly-owned).",
+      "followups": [
+        "Why does the translation adjustment go to other comprehensive income?",
+        "How do I decide a subsidiary's functional currency?",
+        "What does a reclassification adjustment do?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00077.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Beginning net assets (B2).** These were held all year while the pound fell: £4,000,000 × ($1.25 - $1.30) = -$200,000.\n2. **Income and dividends (B3, B4).** Income came in at the average rate: £600,000 × ($1.25 - $1.27) = -$12,000. The dividend left at $1.26 and avoided the last cent of the fall: £200,000 × $0.01 = $2,000.\n3. **Year 2 adjustment (B5).** Add the losses on the opening net assets and on income, then take off the $2,000 gain on the dividend. The adjustment is -$210,000, and consolidated other comprehensive income includes all of it.\n4. **Noncontrolling interest's comprehensive income (second table, B2).** Translated net income is £600,000 × $1.27 = $762,000. The partner gets 20% of income and of the loss: 20% × ($762,000 - $210,000) = $110,400.\n5. **Accumulated balance (second table, B3).** The total loss is last year's $120,000 plus $210,000, or $330,000. Stourton's equity holds 80% of it, -$264,000.\n6. **Noncontrolling interest (second table, B4).** All of the net assets are translated at the year-end rate: £4,400,000 × $1.25 = $5,500,000. The partner owns 20%, or $1,100,000.\n7. **Proposals A and C (third table, B2, B4).** Both end Stourton's control, so all of the balance in Stourton's equity goes to net income, even if it keeps 30%.\n8. **Proposals B and D (third table, B3, B5).** Neither ends Stourton's control or liquidates Ormskirk, so none goes to net income. In B, a share moves to the noncontrolling interest. In D, the balance stays in Stourton's equity.\n9. **Sell the whole interest (entry 1).** Remove the net assets, the partner's interest, and the translation loss. The gain is what is left.\n\n```journal\nDr. Cash[a] 4,750,000\nDr. Noncontrolling interest[e] 1,100,000\nCr. Net assets of Ormskirk[a] 5,500,000\nCr. Accumulated other comprehensive income[e] 264,000\nCr. Gain on sale of Ormskirk[g] 86,000\n```\n\n10. **Sell 20% of the shares (entry 2).** The noncontrolling interest rises by 20% × $5,500,000. A quarter of the $264,000 loss moves with it. The rest is paid-in capital, not a gain.\n\n```journal\nDr. Cash[a] 1,250,000\nCr. Noncontrolling interest[e] 1,100,000\nCr. Accumulated other comprehensive income[e] 66,000\nCr. Additional paid-in capital[e] 84,000\n```",
+      "followups": [
+        "Why does the dividend reduce the translation loss?",
+        "Why is there no gain when Stourton keeps control?",
+        "What if the pound had risen during Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00077.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Ormskirk Net Assets.** The table gives the pounds for the first part: the opening balance, the income, and the dividend. The text says when each arose. The notes from last year's file give the ownership split, for the second part. They also give the opening translation balance. Check whether that balance covers all of Ormskirk or only Stourton's share.\n\n**Exchange Rates.** Match each item in the first table with the rate when it arose, and compare that rate with the year-end rate. The noncontrolling interest needs the year-end rate too. Two rates change no answer here: the one when Ormskirk was formed and the one for delivery in 90 days.\n\n**Memo from the Treasurer.** For each proposal, find what Stourton would still own and who would control the board. Those two facts decide what happens to the translation balance. The prices in Proposals A and B are for the two entries. You can skip the price in Proposal C, because no entry is asked for it.",
+      "followups": [
+        "Which events release the cumulative translation adjustment?",
+        "Which exchange rate applies to net income?",
+        "How is a noncontrolling interest in a foreign subsidiary measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00077.tbs-concept": 1,
+    "TBS-BAR-00077.tbs-steps": 1,
+    "TBS-BAR-00077.tbs-exhibits": 1
+  }
+}

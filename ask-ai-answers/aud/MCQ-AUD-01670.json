@@ -15,20 +15,20 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01670.mcq-concept.v2",
+      "id": "MCQ-AUD-01670.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Once a report is out, people rely on it. The auditor works through management first and acts alone only if that fails.\n\n1. Discuss it with management and those charged with governance, and determine whether revision is needed and how management will address it.\n2. If management revises, audit the revision and issue a new report referring to the revision note and the earlier report.\n3. If management neither revises nor informs users, notify management and those charged with governance that the auditor will seek to prevent future reliance.\n4. If they still do not act, take appropriate action, possibly notifying regulators and known users, usually after consulting counsel.\n\nPolar has passed step 3, so the auditor is at step 4.\n\nSee [After the Report Is Released](/aud/completing-the-audit-and-reporting/subsequent-events#after-the-report-is-released).",
+      "text": "Once a report is out, people rely on it. The auditor works through management first and acts alone only if that fails.\n\n1. Discuss it with management and those charged with governance, and determine whether revision is needed and how management will address it.\n2. If management revises, audit the revision and issue a new report that tells readers about the restatement and refers to the note on it.\n3. If management neither revises nor informs users, notify management and those charged with governance that the auditor will seek to prevent future reliance.\n4. If they still do not act, take appropriate action, possibly notifying regulators and known users, usually after consulting counsel.\n\nPolar has passed step 3, so the auditor is at step 4.\n\nSee [After the Report Is Released](/aud/completing-the-audit-and-reporting/subsequent-events#after-the-report-is-released).",
       "followups": [
         "What if Polar's management agrees to restate?",
         "Would a fire after release require any action?",
         "How does an omitted procedure differ from a discovered fact?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01670.mcq-explain-choices": 2,
-    "MCQ-AUD-01670.mcq-concept": 2
+    "MCQ-AUD-01670.mcq-concept": 3
   }
 }

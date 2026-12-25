@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00072",
+  "hash": "99507c95a514",
+  "answers": [
+    {
+      "id": "TBS-FAR-00072.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Adjusting entries put revenue in the period when it is earned and expenses in the period when they are incurred, whatever the dates of the cash.\n\n- **Deferral.** Cash moved first. If all of it was booked as revenue or expense, move the part for later months to a liability or an asset.\n- **Accrual.** A cost has built up but is not yet paid or recorded. Record the expense and a payable.\n- **Depreciation.** It begins when an asset is placed in service.\n- **Correction.** An amount in the wrong account is moved to the right one.\n- **Purchases.** A buyer records goods when title passes, which the shipping terms decide.\n\nFor each Cawdrey matter, compare how it was booked with what its document supports. The corrected balances then flow into the multiple-step income statement. See [The Four Types of Adjustment](/far/accounting-basics/adjusting-journal-entries#the-four-types-of-adjustment).",
+      "followups": [
+        "How does a correcting entry differ from an adjusting entry?",
+        "What if a prepayment was first recorded as an asset?",
+        "What happens if an accrual is left out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-FAR-00072.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Stallard (entry 1).** The $54,000 fee covers 12 months, and 9 of them fall in Year 3. All of it was booked as revenue, so debit Sales and service revenue and credit Unearned revenue for $54,000 × 9/12 = $40,500.\n2. **Loxley (entry 2).** Eight of the 12 months are unused, and the whole fee was expensed. Debit Prepaid expenses and credit General and administrative expenses for $28,800 × 8/12 = $19,200.\n3. **Marrable Bank (entry 3, C6).** Interest for November and December is unpaid. Debit Interest expense and credit Interest payable for $480,000 × 7.5% × 2/12 = $6,000. C6 is $30,000 + $6,000 = $36,000.\n4. **Conveyor (entry 4).** Half a year of depreciation was missed: ($260,000 - $20,000) ÷ 8 × 6/12 = $15,000. Debit General and administrative expenses and credit Accumulated depreciation.\n5. **Freight (entry 5, C3).** Delivering goods to customers is a selling cost. Debit Selling expenses and credit Cost of goods sold for $46,000. C3 is $2,126,000 - $46,000 = $2,080,000.\n6. **Vanterrel (entry 6).** The fixtures were shipped FOB destination and arrived in Year 3, so choose No Entry Required.\n7. **Revenue (C2).** Take out the unearned part of the Stallard fee: $3,480,000 - $40,500 = $3,439,500.\n8. **General and administrative (C4).** Take out the unused Loxley fee and add the conveyor's depreciation: $498,000 - $19,200 + $15,000 = $493,800.\n9. **Operating income (C5).** Selling expenses are now $512,000 + $46,000 = $558,000. The van was used in the business, so its $14,000 gain belongs here too: $3,439,500 - $2,080,000 - $558,000 - $493,800 + $14,000 = $321,700.\n10. **Tax and net income (C7, C8).** Add interest income and subtract interest expense to get pretax income: $321,700 + $5,000 - $36,000 = $290,700. Tax is $290,700 × 25% = $72,675, and net income is $290,700 - $72,675 = $218,025.",
+      "followups": [
+        "Why is the van's gain part of operating income?",
+        "When would the fixtures be recorded?",
+        "What entry follows when the interest is paid in April?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-FAR-00072.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Draft Income Statement.** These are the balances that your entries change. Take selling expenses and interest income from here, because the table has no row for either. Look at where the draft puts the gain on sale of equipment, and decide whether it belongs there.\n\n**Source Documents.** These show the right amounts. For Stallard and Loxley (entries 1 and 2), count the months before and after December 31. For Marrable Bank (entry 3), use the principal, the rate, and the last payment date. For the conveyor (entry 4), use the date it was placed in service, its life, and its residual value. For Vanterrel (entry 6), compare the shipping terms with the date of arrival. The van's figures only let you check the recorded gain.\n\n**Email from Bookkeeper.** This shows how each matter was booked, which decides the accounts that your entry must change. It lists two kinds of freight (entry 5), so decide where each belongs. It also names the expense account for the conveyor's depreciation, and it says that no income tax has been recorded.",
+      "followups": [
+        "What does FOB destination mean for the buyer?",
+        "How is a prepaid expense different from an accrued one?",
+        "Which items sit below operating income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00072.tbs-concept": 1,
+    "TBS-FAR-00072.tbs-steps": 1,
+    "TBS-FAR-00072.tbs-exhibits": 1
+  }
+}

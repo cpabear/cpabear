@@ -201,7 +201,7 @@ const lossHarvest: TbsQuestion = {
     grid("questions", [330, 480], [
       [head("Question"), head("Answer")],
       [
-        cell("What changes if the Velmara shares are sold on December 14, 2026, instead of December 10, at the same price?"),
+        cell("The other three sales take place as in Part 1. What changes if the Velmara shares are sold on December 14, 2026, instead of December 10, at the same price?"),
         pick(
           [
             "Nothing, because the shares will not have been held for more than one year",
@@ -878,9 +878,8 @@ const currentDistributions: TbsQuestion = {
           ["Share of profits, losses, and debt", "25%", "25%", "50%"],
           ["Basis on January 1, 2026", "42,000", "51,000", "112,000"],
           ["Capital account at fair value, January 1, 2026", "95,000", "104,000", "215,000"],
-          ["Share of 2026 ordinary income", "20,000", "20,000", "40,000"],
+          ["Share of 2026 ordinary income", "18,000", "18,000", "36,000"],
           ["Share of 2026 tax-exempt interest", "1,000", "1,000", "2,000"],
-          ["Share of 2026 gifts to charity", "(2,000)", "(2,000)", "(4,000)"],
         ],
         { align: MONEY4 },
       ),
@@ -898,11 +897,11 @@ const currentDistributions: TbsQuestion = {
         cell("Gain recognized on the distributions"),
         num(
           8000,
-          "A partner has gain only when cash exceeds outside basis. Orsolya's basis before the distribution is $42,000 + $20,000 + $1,000 - $2,000 = $61,000. The $6,000 drop in Orsolya's share of debt counts as cash, so cash is $63,000 + $6,000 = $69,000, which is $8,000 more.",
+          "A partner has gain only when cash exceeds outside basis. Orsolya's basis before the distribution is $42,000 + $18,000 + $1,000 = $61,000. The $6,000 drop in Orsolya's share of debt counts as cash, so cash is $63,000 + $6,000 = $69,000, which is $8,000 more.",
         ),
         num(
           0,
-          "Oswin's cash is $10,000 plus the $6,000 drop in the share of debt, or $16,000. That is less than Oswin's basis of $70,000, so there is no gain. Receiving property never causes gain here, however valuable it is.",
+          "Oswin's cash is $10,000 plus the $6,000 drop in the share of debt, or $16,000. That is less than Oswin's basis of $51,000 + $18,000 + $1,000 = $70,000, so there is no gain. Receiving property never causes gain here, however valuable it is.",
         ),
         num(
           0,
@@ -921,7 +920,7 @@ const currentDistributions: TbsQuestion = {
         ),
         num(
           116000,
-          "Wendeline's basis before the distribution is $112,000 + $40,000 + $2,000 - $4,000 = $150,000. It falls by the $12,000 drop in debt and by the $22,000 basis the truck takes: $150,000 - $12,000 - $22,000 = $116,000.",
+          "Wendeline's basis before the distribution is $112,000 + $36,000 + $2,000 = $150,000. It falls by the $12,000 drop in debt and by the $22,000 basis the truck takes: $150,000 - $12,000 - $22,000 = $116,000.",
         ),
       ],
     ]),
@@ -1531,7 +1530,7 @@ const partnerExit: TbsQuestion = {
         " ",
         segment(
           "exchange",
-          "You could also put off the tax on the sale by using the cash to buy an interest in another partnership within 180 days.",
+          "You could also put off the tax on the sale by using the cash to buy an interest in another surveying partnership within 180 days.",
           [
             "You could also put off the tax on the sale by using the cash to buy an interest in another surveying firm within 45 days.",
             "You could also put off the tax on the sale by having an intermediary hold the cash until you buy another partnership interest.",
@@ -1617,7 +1616,7 @@ const deferredExchanges: TbsQuestion = {
     p(
       "It is May 2027. Corbinian Thorvald, an individual who files on a calendar-year basis, has asked you to check the exchanges on the 2026 return before the IRS does. Ignore the exception for a taxpayer who receives at least 95% of the value of all the properties named.",
     ),
-    p("**Part 1.** For each exchange, select its status in column B, and enter in column C the gain Corbinian must recognize on it. Enter whole numbers. If no gain is recognized, enter 0."),
+    p("**Part 1.** For each exchange, select its status in column B, and enter in column C the total gain Corbinian must recognize on it, in whatever year it is taxed. Enter whole numbers. If no gain is recognized, enter 0."),
     grid("exchanges", [250, 340, 220], [
       [head("Exchange"), head("Status"), head("Gain recognized ($)")],
       [
@@ -1650,7 +1649,7 @@ const deferredExchanges: TbsQuestion = {
         ),
         num(
           430000,
-          "The exchange failed by one day, so it is a taxable sale: $640,000 - $210,000 = $430,000. The $20,000 of savings Corbinian added is part of the orchard's cost and does not reduce the gain.",
+          "The exchange failed by one day, so it is a taxable sale: $640,000 - $210,000 = $430,000. The $20,000 of savings is part of the orchard's cost and does not reduce the gain. The installment rules may let Corbinian report it in 2027, since Tilden held the cash until then, but the amount is the same.",
         ),
       ],
       [

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00075",
+  "hash": "8765ade78fe7",
+  "answers": [
+    {
+      "id": "TBS-AUD-00075.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A walkthrough tells the auditor whether each control is designed effectively and whether it has been implemented, which are two separate questions.\n\n- **Design.** A control is designed effectively if, working as intended, it would prevent or detect and correct a material misstatement on a timely basis.\n- **Implementation.** A control is implemented if it exists and the entity is using it. A written narrative does not show that.\n- **Evidence.** Inquiry alone is not enough. The auditor adds observation, inspection, or reperformance.\n\nA control that fails either question leaves a risk open, and the auditor names it by assertion. In payroll, the main risks are paying someone who does not work there (occurrence) and paying the wrong amount (accuracy). Jevington's narrative says what should happen, and the walkthrough shows what does. See [Performing a Walkthrough](/aud/internal-control/business-processes-and-walkthroughs#performing-a-walkthrough).",
+      "followups": [
+        "Does a walkthrough test operating effectiveness?",
+        "Which payroll duties should be separated?",
+        "What questions should I ask during a walkthrough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-AUD-00075.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **New hires (first table, B2, C2).** HR's signed form comes first, and the system refused a payroll clerk. The control is designed effectively and implemented, so select None in C2.\n2. **Pay rates (B3, C3).** The design lets only HR change rates, but a payroll clerk changed one in the walkthrough. The control is designed effectively, but not implemented. The open risk is pay at a rate that HR did not approve (accuracy).\n3. **Employees who leave (B4, C4).** HR followed the narrative, but removal waits for the end of the quarter. A manager who left on September 10 was still paid until September 30. The control is not designed effectively, and it leaves open pay to someone who does not work for Jevington (occurrence).\n4. **Hours (B5, C5).** The team saw a supervisor approve hours and saw the system leave out an unapproved record. The control is designed effectively and implemented, so select None in C5.\n5. **Comparison with HR's list (B6, C6).** The analyst only told the team about it. There is no conclusion yet, because the only evidence is inquiry. The open risk is again pay to someone who does not work for Jevington (occurrence).\n6. **Department codes (B7, C7).** Comparing total payroll with the budget cannot show a wrong code, because the total does not change. The control is not designed effectively, and it leaves open pay charged to the wrong account (classification).\n7. **Gross pay at the approved rate (second table, B2).** The rate form says $24.00. Regular pay is 40 × $24.00 = $960. The overtime rate is 1.5 × $24.00 = $36.00, so 4 hours come to 4 × $36.00 = $144. Gross pay is $960 + $144 = $1,104.\n8. **Overstatement (B3).** The register shows $1,219, so it is too high by $1,219 - $1,104 = $115.",
+      "followups": [
+        "How could Jevington fix the control over employees who leave?",
+        "What evidence would support the monthly comparison?",
+        "Why is a wrong department code a classification problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-AUD-00075.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Payroll Process Narrative.** For the first table, read this for design. Suppose that each control works just as written, and ask whether it would stop or find the error it is meant for, and how soon. For department codes, ask what the quarterly comparison could and could not show. The last line, on the treasurer, concerns a control that is not in the task.\n\n**Walkthrough Notes.** Read this for implementation, note by note against the narrative. Look for what the team saw, inspected, or had someone try, and for what it was only told. Where practice differs from the narrative, or an example went wrong, decide whether the design or the use of the control is at fault.\n\n**Payroll Records for Selected Employee.** This is for the second table. Use the hours, the rate that HR signed, and the overtime policy, then compare your result with the payroll register. You can skip the bank file, because net pay is not asked for.",
+      "followups": [
+        "What makes a control well designed?",
+        "Why isn't inquiry enough in a walkthrough?",
+        "What can go wrong in a payroll process?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00075.tbs-concept": 1,
+    "TBS-AUD-00075.tbs-steps": 1,
+    "TBS-AUD-00075.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00077",
+  "hash": "f33c976f0f44",
+  "answers": [
+    {
+      "id": "TBS-TCP-00077.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Cash that leaves a C corporation costs the least when the company can deduct it, so compare the two taxes together.\n\n- **Pay and rent.** The company deducts a reasonable amount. Anything above that is a constructive dividend, which is not deductible.\n- **Dividends.** The company deducts nothing, and the shareholder pays the lower rate for dividends and long-term gain.\n- **Redemptions.** Buying back stock is a sale only if the shareholder's percentage falls enough. If it does not, the whole payment is a dividend while E&P lasts.\n- **Loans.** A real loan is not income, but interest below the federal rate is treated as if it were charged and paid.\n\nLudmila controls Ferreby, so test each plan by its substance, not its label.\n\nSee [Compensation Planning](/tcp/entity-tax-planning/tax-planning-for-c-corporations#compensation-planning).",
+      "followups": [
+        "What makes a shareholder's salary unreasonable?",
+        "Whose shares count as mine in a redemption?",
+        "How does a partial liquidation change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00077.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Bonus (B2, C2).** The study supports pay of $360,000, and the salary uses $260,000, so $100,000 of the bonus is deductible. Ferreby saves 21% × $100,000, a change of -$21,000. Ludmila pays 35% × $100,000 = $35,000 on that part. The other $50,000 is a dividend taxed at 23.8%, or $11,900. The total is $46,900.\n2. **Dividend (B3, C3).** A dividend is not deductible, so Ferreby's change is 0. Ludmila receives $250 × 600 = $150,000 and pays 23.8%, or $35,700.\n3. **Rent (B4, C4).** Fair rent is $5,000 × 12 = $60,000, which saves Ferreby 21% × $60,000 = $12,600, entered as -$12,600. Ludmila pays 35% on the $60,000, or $21,000. The other $90,000 is a dividend, taxed at 23.8%, or $21,420. The total is $42,420.\n4. **Redemption (B5, C5).** Ferreby's change is 0. Ludmila would still own 450 of 850 shares, more than half, so the whole payment is a dividend and costs $35,700.\n5. **Loan (B6, C6).** Interest at the 4% federal rate is $6,000, so Ferreby pays 21% × $6,000 = $1,260. Ludmila is not charged 3% × $150,000 = $4,500 of that. It is a dividend, taxed at 23.8% × $4,500 = $1,071.\n6. **\"Apart from the loan ...\"** Say that the bonus costs the least, at $25,900 for both together: $46,900 - $21,000 = $25,900. The rent costs $29,820, and the dividend and the redemption $35,700 each.\n7. **\"To be sure of capital gain treatment ...\"** Say at least 231 shares, which brings Ludmila below 48%. The limit is 80% of the old 60%, and 369 of 769 shares is 47.98%.\n8. **\"Bertil's shares ...\"** Keep the original text. The ownership rules for redemptions leave out brothers and sisters.\n9. **\"Ferreby could then forgive the loan ...\"** Delete the text. Forgiving the debt would give Ludmila a $150,000 dividend.",
+      "followups": [
+        "Does the $1,000,000 pay cap apply to private companies?",
+        "What if Ferreby had no earnings and profits?",
+        "What happens to the basis of shares redeemed as a dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00077.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Five Proposals.** Read what each payment is for, since that decides whether Ferreby can deduct it and how Ludmila is taxed. The dividend is stated for each share, so work out Ludmila's part. For the loan, compare the interest charged with the federal rate.\n\n**Pay and Rent Study.** The pay limit covers salary and bonus together, so compare it with Ludmila's regular salary plus the bonus. The monthly rental value sets the fair rent for the year. These two figures also test the memo's sentence about the cheapest plan.\n\n**Company and Tax Facts.** Use the share counts to find Ludmila's percentage before and after a redemption, for plan D and for the memo. The family facts tell you whose shares to consider under the ownership rules. The amount of E&P shows whether a payment can be a dividend in full. Bertil's basis and the years the shares were bought change no answer.",
+      "followups": [
+        "Which costs should I add when comparing the plans?",
+        "How do I test whether a redemption is a sale?",
+        "How is forgone interest on a loan figured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00077.tbs-concept": 1,
+    "TBS-TCP-00077.tbs-steps": 1,
+    "TBS-TCP-00077.tbs-exhibits": 1
+  }
+}

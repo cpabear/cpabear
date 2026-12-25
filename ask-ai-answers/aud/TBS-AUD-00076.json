@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00076",
+  "hash": "154322a3ea8a",
+  "answers": [
+    {
+      "id": "TBS-AUD-00076.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Revenue belongs in the period when control of the goods passes to the customer, and only if there was a real sale. For goods that are shipped, the shipping terms usually decide the date.\n\n- **FOB shipping point.** Control passes when the goods leave the seller.\n- **FOB destination.** Control passes when the goods reach the customer.\n- **Consignment.** The goods stay the seller's until the dealer sells them, whatever the shipping terms say.\n- **Bill-and-hold.** The seller may record revenue before shipping only if strict conditions are met. One is that it cannot use the goods or send them to another customer.\n\nAn early sale overstates revenue, and a late one understates it. The cost of the goods moves with the sale. See [Cutoff](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#cutoff).",
+      "followups": [
+        "What are all the conditions for a bill-and-hold sale?",
+        "Which assertion does a cutoff error affect?",
+        "Why is revenue a presumed fraud risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-AUD-00076.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Fallowdene (first table, B2).** These bicycles are on consignment, and the dealer had sold only 40%. The other 60% is not yet revenue: 60% × $75,000 = $45,000 overstated.\n2. **Barrowdene and Trethowan (B3, B8).** Barrowdene's goods left on December 29 under FOB shipping point, and the sale was recorded that day. Trethowan's arrived on January 2 under FOB destination, and the sale was recorded in January. Both are in the right year, so enter 0.\n3. **Cloverley (B4).** Under FOB destination, control passed on January 4, so $62,000 is overstated.\n4. **Eastcote (B5).** Skarne may use the frames for other customers, so the bill-and-hold conditions are not met. All $90,000 is overstated.\n5. **Glimmerton (B6).** There is no order and no shipment, so the $38,000 sale did not occur and is overstated.\n6. **Orrisdale (B7).** Under FOB shipping point, control passed on December 31, but the sale was recorded in January. Revenue is understated, so enter -$56,000.\n7. **Entries 1 and 2.** Reverse the sale and its cost. For Cloverley, debit Sales revenue and credit Accounts receivable for $62,000, and debit Inventory and credit Cost of goods sold for $37,200. For Fallowdene, use the same accounts for $45,000 and for a cost of 60% × $45,000 = $27,000.\n8. **Entry 3.** Add Orrisdale's sale. Debit Accounts receivable and credit Sales revenue for $56,000, and debit Cost of goods sold and credit Inventory for $33,600.\n9. **Income before taxes (second table, B2).** Net revenue is overstated by $45,000 + $62,000 + $90,000 + $38,000 - $56,000 = $179,000. The related cost is $27,000 + $37,200 + $54,000 + $22,800 - $33,600 = $107,400. Income is overstated by $179,000 - $107,400 = $71,600.\n10. **Invoice 4425 (B3).** The sales manager entered it with no order or shipment behind it, and their bonus depends on sales. Evaluate it as possible fraud, look for others like it, and tell higher management.",
+      "followups": [
+        "What entry would correct the Eastcote invoice?",
+        "Why is inventory adjusted along with cost of goods sold?",
+        "How would cutoff testing find the Orrisdale sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-AUD-00076.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Sales Journal Excerpt.** The date recorded tells you which year each sale is in now. The sales amounts are for the first table, and the cost column is for the second half of each entry and for the income question. The paragraph below the table names the accounts that the system uses.\n\n**Shipping Records.** For each invoice, read the shipping terms first. They tell you whether the shipping date or the delivery date matters. Then compare that date with the date recorded. Note which invoices have no dates, and look for the reason in the next exhibit.\n\n**Customer File Notes.** An agreement here can overrule the shipping terms. For Fallowdene, look at when it must pay, what it may return, and the share that it had sold by year end. For Eastcote, test the agreement against the conditions for a bill-and-hold sale. For Glimmerton, consider what evidence there is of a sale, who entered the invoice, and what that person stood to gain. That note also serves the last question. Cloverley's payment terms of 60 days affect nothing.",
+      "followups": [
+        "How do shipping terms decide when revenue is recorded?",
+        "When does a consignor record revenue?",
+        "What documents support that a sale occurred?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00076.tbs-concept": 1,
+    "TBS-AUD-00076.tbs-steps": 1,
+    "TBS-AUD-00076.tbs-exhibits": 1
+  }
+}

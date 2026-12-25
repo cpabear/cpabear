@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00077",
+  "hash": "ded817923233",
+  "answers": [
+    {
+      "id": "TBS-FAR-00077.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Dealings with stockholders change equity directly, and a company never has a gain or loss on its own stock.\n\n- **Stock for property.** Record it at the fair value of the stock or of the property, whichever is easier to determine.\n- **Retirement.** Remove the par value and the original additional paid-in capital. Any cost above the issue price reduces retained earnings.\n- **Dividends.** Cumulative preferred stock collects its unpaid years first. A property dividend is measured at the asset's fair value when declared, with any gain or loss in income. A return of capital reduces paid-in capital, not retained earnings.\n- **Book value per share.** Subtract the preferred stockholders' claim, then divide by the common shares outstanding.\n\nPendrake's board minutes set the terms of each event, so take them in date order. See [Distributions to Shareholders](/far/equity/stockholders-equity#distributions-to-shareholders).",
+      "followups": [
+        "Do treasury shares receive dividends?",
+        "When is a dividend a return of capital?",
+        "Are dividends in arrears a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-FAR-00077.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Patent (entry 1).** The stock's closing price is better evidence than an appraiser's range: 12,000 × $30 = $360,000. Debit Patent for that amount. Credit Common stock for the par value, 12,000 × $2 = $24,000, and Additional paid-in capital, common for the other $336,000.\n2. **Retirement (entry 2).** Debit Common stock for par, 4,000 × $2 = $8,000, and Additional paid-in capital, common for 4,000 × $18 = $72,000. Credit Treasury stock for the cost, 4,000 × $26 = $104,000. The other $24,000 is a debit to Retained earnings.\n3. **Property dividend (entry 3).** First bring the shares to their fair value on August 15: debit the investment and credit the gain for $145,000 - $118,000 = $27,000. Then debit Retained earnings and credit Property dividends payable for $145,000.\n4. **December dividend (entry 4).** After the issue, the retirement, and the 6,000 shares still in treasury, 300,000 + 12,000 - 4,000 - 6,000 = 302,000 shares are outstanding. Debit Retained earnings for 302,000 × $0.35 = $105,700. Debit Additional paid-in capital, common for the return of capital, 302,000 × $0.25 = $75,500. Credit Dividends payable for $181,200.\n5. **May dividend (B2, B3).** A year of preferred dividends is 5,000 × $100 × 6% = $30,000, and three years are due: $30,000 × 3 = $90,000. Common stock gets the rest: $150,400 - $90,000 = $60,400.\n6. **Paid-in capital (B4).** The patent issue in entry 1 adds to this account, and entries 2 and 4 reduce it: $5,400,000 + $336,000 - $72,000 - $75,500 = $5,588,500.\n7. **Retained earnings (B5).** Add net income, then subtract the retirement charge and the dividends: $1,260,000 + $631,200 - $24,000 - $150,400 - $145,000 - $105,700 = $1,466,100.\n8. **Total equity (B6).** Common stock is now $616,000, and the treasury shares left cost $156,000: $500,000 + $616,000 + $5,588,500 + $1,466,100 - $156,000 = $8,014,600.\n9. **Book value per share (B7).** Subtract the call price of the preferred stock, 5,000 × $105 = $525,000: ($8,014,600 - $525,000) ÷ 302,000 = $24.80.",
+      "followups": [
+        "Why doesn't the September 12 value matter?",
+        "What if the preferred stock were participating?",
+        "What entry is made when the shares are distributed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-FAR-00077.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Stockholders' Equity at the Start of the Year.** These balances begin rows B4 to B6. The first line describes the preferred stock: its rate, whether unpaid dividends build up, whether it shares in more, and its call price (B2, B3, and B7). Under the table are the original issue price and the cost of the treasury shares, for entry 2, and the years without dividends.\n\n**Extracts from Board Minutes.** Each resolution gives the date and terms of an event. For the patent (entry 1), choose between two kinds of evidence of value. For the December dividend (entry 4), see how the $0.60 is split, and count the shares outstanding on that date. Decide whether each earlier resolution changed that count.\n\n**Controller's Notes.** The table gives three amounts for the Winterslow shares, so decide which date's fair value belongs in entry 3. The policy on retired shares says where the excess cost goes in entry 2. The note on net income tells you whether to adjust it for that year's events in B5.",
+      "followups": [
+        "Which is better evidence, a market price or an appraisal?",
+        "How do I count shares outstanding?",
+        "What is preferred stock's claim in book value per share?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00077.tbs-concept": 1,
+    "TBS-FAR-00077.tbs-steps": 1,
+    "TBS-FAR-00077.tbs-exhibits": 1
+  }
+}

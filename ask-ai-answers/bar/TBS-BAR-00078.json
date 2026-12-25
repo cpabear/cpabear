@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00078",
+  "hash": "b1fd3d981e7a",
+  "answers": [
+    {
+      "id": "TBS-BAR-00078.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A sales-type lease treats the lessor as having sold the asset on credit, except for any part that it expects to get back without a guarantee.\n\n- **Classification.** A lease is sales-type if it meets any one of five criteria, such as a term that covers a major part of the asset's economic life.\n- **Net investment.** This is the lease receivable plus the unguaranteed residual asset, both at present value. The receivable includes a guaranteed residual value.\n- **Profit.** Revenue and cost of goods sold both leave out the unguaranteed part.\n- **Afterward.** Interest accrues on the net investment. Usage charges are income when the use occurs.\n\nWivenhoe's payments come at the start of each year, and only part of the residual value is guaranteed. See [Sales-Type Leases](/bar/technical-accounting-combinations-and-reporting/leases#sales-type-leases).",
+      "followups": [
+        "What are the other four sales-type criteria?",
+        "When is a lease a direct financing lease?",
+        "How does an operating lease differ for the lessor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00078.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Classification (B2).** The term is 6 ÷ 8 = 75% of the crane's economic life, which the controller's policy calls a major part. It is sales-type, because the term covers a major part of the crane's life.\n2. **Commission (B3).** Fair value differs from the carrying amount, so expense it on January 1, Year 1.\n3. **Lease receivable (second table, B2).** Payments come at the start of each year, so use the annuity due factor: $400,000 × 5.212364 = $2,084,946. Add the guaranteed residual, $250,000 × 0.704961 = $176,240. The total is $2,261,186.\n4. **Residual asset, cost, and profit (second table, B3, B4, B5).** No one guarantees the other $110,000 of the expected residual value. Its present value is $110,000 × 0.704961 = $77,546. Leave that part out of the cost: $1,900,000 - $77,546 = $1,822,454. Revenue equals the receivable, so the profit is $2,261,186 - $1,822,454 = $438,732.\n5. **Year 1 schedule (third table, B2, B3).** The net investment is $2,261,186 + $77,546 = $2,338,732. The first payment cuts it to $1,938,732 at once. Interest at 6% is $116,324, so the year ends at $2,055,056.\n6. **Year 2 schedule (third table, C2, C3).** The next payment leaves $1,655,056. Interest is $99,303, and the year ends at $1,754,359.\n7. **Commencement (entry 1).** Replace the crane with the two lease assets, and record the sale.\n\n```journal\nDr. Lease receivable[a] 2,261,186\nDr. Unguaranteed residual asset[a] 77,546\nDr. Cost of goods sold[x] 1,822,454\nCr. Sales revenue[r] 2,261,186\nCr. Inventory[a] 1,900,000\n```\n\n8. **Usage charge (entry 2).** It depends on use, so it is income of Year 1: 1,480 × $45 = $66,600.\n\n```journal\nDr. Accounts receivable[a] 66,600\nCr. Variable lease income[r] 66,600\n```\n\n9. **No guarantee (fourth table, B2).** The $176,240 would move from the receivable to the residual asset. Sales revenue and cost of goods sold would both fall, and selling profit would not change.\n10. **Doubtful collection (fourth table, B3).** The lease is still sales-type, but no sale is recorded. The crane would stay on the books, and each payment would be a deposit liability.",
+      "followups": [
+        "Why does the first payment carry no interest?",
+        "What is the net investment when the lease ends?",
+        "Why doesn't doubtful collection change the classification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00078.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Lease Agreement Summary.** Compare the lease term with the crane's economic life in the controller's email. The date of the first payment decides which annuity factor fits. The usage charge is for entry 2, so ask whether it belongs in the lease receivable. The guarantee splits the residual value into two parts.\n\n**Email from the Controller.** The inventory cost and fair value are for the second table and for the commission. The expected residual value works with the guarantee in the agreement. The policy on the last line is for classification. The view on the purchase option also bears on it. The hours are for entry 2. One of the two interest rates is not used, so decide which rate a lessor applies.\n\n**Present Value Factors.** You need one column and two of its three rows. Match the rate, then match the timing of the payments. Use the single-sum factor for each part of the residual value.",
+      "followups": [
+        "What is the rate implicit in a lease?",
+        "How does an annuity due differ from an ordinary annuity?",
+        "How are a lessor's initial direct costs treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00078.tbs-concept": 1,
+    "TBS-BAR-00078.tbs-steps": 1,
+    "TBS-BAR-00078.tbs-exhibits": 1
+  }
+}

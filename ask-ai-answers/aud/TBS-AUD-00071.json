@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00071",
+  "hash": "255ef6529326",
+  "answers": [
+    {
+      "id": "TBS-AUD-00071.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The AICPA Code sets rules that apply to clients of every kind, not only to audit clients.\n\n- **Contingent fees and commissions.** Neither is allowed for a client that also receives an audit, a review, an examination of prospective information, or a compilation that third parties will use when the report does not disclose a lack of independence. For other clients, a commission must be disclosed. A contingent fee to prepare a tax return or refund claim is never allowed.\n- **Referral fees.** Payment for recommending a CPA's services is allowed for any client, if it is disclosed.\n- **Client records.** What the client provided goes back on request, whatever is owed. Records that the firm prepared may wait for the fee due on that work.\n- **Conflicts and confidences.** Both usually turn on the client's consent.\n\nHere, the services that each client receives decide most of the fee questions. See [Fees](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#fees).",
+      "followups": [
+        "What makes a fee contingent?",
+        "How does a commission differ from a referral fee?",
+        "Which attest services block a commission?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-AUD-00071.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Obermoss proposals (first table, B2, B3).** The firm audits Obermoss. The vendor's 8% is a commission, which is not allowed for an audit client, even if disclosed. The $1,500 is for referring Obermoss to another CPA, so it is a referral fee and is allowed if disclosed.\n2. **Jessamy and Fenlark (B4, B5).** The firm compiles statements that a lender or bank uses. Jessamy's report discloses the lack of independence, so the commission is allowed if disclosed. Fenlark's report does not, so the contingent fee is not allowed, even if disclosed.\n3. **Umberlee (B6, B7).** Umberlee receives no attest services, so the savings fee is allowed as proposed, with no disclosure to make. A contingent fee for an amended tax return is never allowed, whoever the client is.\n4. **Client records (second table, B2 to B5).** Tansley provided the contracts and bank statements, so provide them; no unpaid fee lets the firm hold them back. The firm prepared the ledger, so it may first collect the $6,400 due for that work. The review fee is paid, so provide the adjusting entries without holding them back. The working papers are the firm's property, so it need not provide them.\n5. **Two clients, one building (third table, B2).** Advising both sides is a conflict of interest. Go ahead only if safeguards are adequate and both clients consent after hearing of the conflict.\n6. **Obermoss's information (B3).** The peer reviewer's request needs no consent. The bank, the shareholder, and the supplier are outsiders, so theirs do.\n7. **AI tool (B4).** The provider may keep what is entered, so the answer is no, unless it is bound to confidentiality or Umberlee specifically consents.\n8. **Odalys Verrinder (B5).** Talking with the controller failed, so take the concern to a higher level, such as the CFO or the audit committee.",
+      "followups": [
+        "Why does Jessamy's compilation report change the answer?",
+        "Could the firm charge Umberlee an hourly fee for the return?",
+        "What if Odalys's higher-ups also refuse to act?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-AUD-00071.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Client Service List.** Start each fee question here. For each client, note whether the firm audits, compiles, or does neither. For a compilation, note who will use the statements and what the report says about independence.\n\n**Proposed Fee Arrangements.** For the first table, ask three things about each proposal. Who pays the firm? Does the amount depend on a result? Is it for a product, for another CPA's services, or for a tax return? The last line says what clients have been told so far. The percentages themselves decide nothing.\n\n**Records Request from Tansley.** For the second table, sort each item by who prepared it and whether it completes the client's own records. Then use the billing note to match each unpaid or paid fee with the work it was for.\n\n**Questions from Staff.** These are the four rows of the third table. Look for whom the firm would advise, who is asking for Obermoss's information and why, what the AI provider may do with the data, and whom Odalys Verrinder has already told. The 4% of stock and the $300,000 of repairs need no computation.",
+      "followups": [
+        "Which records belong to the client?",
+        "When may a CPA share client information without consent?",
+        "What is a conflict of interest under the Code?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00071.tbs-concept": 1,
+    "TBS-AUD-00071.tbs-steps": 1,
+    "TBS-AUD-00071.tbs-exhibits": 1
+  }
+}

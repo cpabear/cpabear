@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00078",
+  "hash": "6a61080c3da2",
+  "answers": [
+    {
+      "id": "TBS-TCP-00078.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A partner can leave by selling to the other partners or by being bought out by the partnership, and the same cash can be taxed differently.\n\n- **Sale.** The gain is the cash plus the debt the partner is freed from, less outside basis. The part from untaxed receivables is ordinary, and the rest is capital.\n- **Buyout.** Payments for the partner's share of property are a distribution, taxed as capital gain above basis. Other payments are ordinary income to the partner and reduce the other partners' income.\n- **Service firms.** For a general partner where capital is not a material income-producing factor, receivables are in the second group. So is goodwill, unless the agreement provides for it.\n\nCheck what Cobblewick's agreement says before you classify each payment to Zadie.\n\nSee [Payments to a Retiring or Deceased Partner (§736)](/tcp/entity-tax-planning/tax-planning-for-partnerships#payments-to-a-retiring-or-deceased-partner-736).",
+      "followups": [
+        "What basis do the buying partners take in the interest?",
+        "Which assets produce ordinary income when an interest is sold?",
+        "How do these rules differ when capital is a material factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00078.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"Your amount realized would be ...\"** Debt that Zadie is freed from counts as well as cash. Zadie's share of the note is $90,000 ÷ 3 = $30,000, so change this to $310,000, the cash plus the share of the note.\n2. **\"Your gain would be $190,000.\"** Keep the original text. The gain is the amount realized less the basis of the interest, $310,000 - $120,000 = $190,000.\n3. **\"All of the gain ...\"** The receivables have not been taxed yet, so Zadie's third is ordinary: $180,000 ÷ 3 = $60,000 of ordinary income. The rest is long-term capital gain. Choose the version that says so.\n4. **\"If the firm buys you out ...\"** Keep the original text. This is a service firm, Zadie is a general partner, and the agreement does not mention goodwill. Both the $60,000 for receivables and the $90,000 for goodwill are ordinary, or $150,000.\n5. **\"The rest would be a distribution ...\"** The rest is $130,000 of cash plus the $30,000 of debt, or $160,000. Less the $120,000 basis, the long-term capital gain is $40,000.\n6. **\"Ansgar and Mirela would each report ...\"** Keep the original text. The ordinary payments reduce their income, and $150,000 ÷ 2 = $75,000.\n7. **\"The two proposals would cost you the same ...\"** The sale costs $60,000 × 35% + $130,000 × 20% = $47,000. The buyout costs $150,000 × 35% + $40,000 × 20% = $60,500. So the buyout costs $13,500 more federal income tax than the sale.\n8. **\"Amending Article 9 ...\"** If the agreement provides for goodwill, the $90,000 becomes capital gain. Say that this would bring Zadie's tax down to what the sale would cost.\n9. **\"You could also put off the tax ...\"** Delete the text. A partnership interest cannot be exchanged tax-free, because like-kind treatment covers only real property.",
+      "followups": [
+        "What do the other partners lose if the agreement is amended?",
+        "Would a section 754 election help the partners who stay?",
+        "Can a seller of an interest report the gain in installments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00078.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Projected Balance Sheet.** Take one-third of each asset's value and basis. Compare the two for each asset to see where Zadie's gain comes from, and ask which of that income has never been taxed. The note matters too, because Zadie is freed from a share of it. The lines on the election and on recapture tell you which complications to leave out.\n\n**Two Proposals.** The cash is the same in both, so look at who pays and what the payment is for. The release from the bank note applies to both. The equal shares afterward are for the sentence on what Ansgar and Mirela would report. The new bank loan changes no answer.\n\n**Partnership Agreement and Facts.** Check the letter's buyout paragraph against Article 9, the kind of partner Zadie is, and the source of the firm's income. Use Zadie's basis for both gains, and the two tax rates for the paragraph that compares the proposals. The date Zadie joined the firm is for the holding period.",
+      "followups": [
+        "How does partnership debt enter a partner's gain?",
+        "Why does it matter how the firm earns its income?",
+        "What counts as a partner's outside basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00078.tbs-concept": 1,
+    "TBS-TCP-00078.tbs-steps": 1,
+    "TBS-TCP-00078.tbs-exhibits": 1
+  }
+}

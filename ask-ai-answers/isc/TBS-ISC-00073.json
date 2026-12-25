@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00073",
+  "hash": "e781a621804f",
+  "answers": [
+    {
+      "id": "TBS-ISC-00073.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A system conversion is safe when the method fits the risk, the data arrives intact, and the go-live criteria are met.\n\n- **Parallel.** The old and new systems both run until the results agree. It is the safest method and the costliest.\n- **Pilot.** One location goes first, and the others follow.\n- **Phased.** Parts of the system go live in stages.\n- **Direct.** The old system stops as the new one starts. It is the riskiest method.\n\nControl totals test the converted data. A record count finds missing or extra records, a dollar total finds changed amounts, and a hash total of ID numbers finds changed numbers. Osterhaut also set go-live criteria in advance, so each status is judged against its own wording. See [System Conversion Approaches](/isc/information-systems/change-management#system-conversion-approaches).",
+      "followups": [
+        "When is a direct conversion reasonable?",
+        "What does a hash total prove?",
+        "Who signs user acceptance testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00073.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **General ledger (B2).** The controller wants both ledgers running until two closes agree. That is a parallel conversion.\n2. **Store registers (B3).** One store goes first and the other 25 follow, which is a pilot.\n3. **Plant operations (B4).** All four plants take on one function at a time, so the conversion is phased.\n4. **Expense reports (B5).** The old system stops at go-live, and a failure would do little harm. That is a direct conversion.\n5. **Open receivables (second table, B2, C2).** The balance should be $3,418,650 - $5,900 - $21,340 = $3,391,410, and it is, so enter 0. The hash total should be 24,306,118 - 195,044 - 70,262 = 24,040,812, but the new system shows 24,041,532. Identifying numbers were changed on records that did convert.\n6. **Open payables (second table, B3, C3).** The balance should be $1,906,220 - $12,480 = $1,893,740. The new system shows $1,891,040, so enter -2,700. The record count and hash total agree with what is expected, so amounts were changed on records that did convert.\n7. **Inventory (second table, B4, C4).** The items removed had no balance, so the new system is $5,291,160 - $5,283,900 = $7,260 too high. It should hold 7,410 - 265 = 7,145 items and holds 7,151. Records were added or loaded twice.\n8. **Acceptance (third table, B2).** The IT project manager signed for expense reports, but the travel manager owns them. The approval came from the wrong person, so the criterion is not met.\n9. **Cutover time (third table, B3).** The latest trial took 27 hours against a limit of 30, so the criterion is met.\n10. **Training (third table, B4).** Only 331 ÷ 372 = 89.0% of users have finished, and the criterion asks for 90%. It is not met, because the result is outside the limit.\n11. **Return to the old system (third table, B5).** The test succeeded 41 days before go-live, and the limit is 30. It was done, but not within the time allowed.",
+      "followups": [
+        "Why does only the hash total catch a wrong customer number?",
+        "Why can't IT sign acceptance for a business module?",
+        "Why does an old rollback test need repeating?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00073.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Module Owner Interviews.** This is for the first table. For each module, look at whether the old and new systems can run together, whether one place goes first, and whether functions go live one by one. Also note how much harm a failure would do. The 90 expense reports a month matter only for judging that harm.\n\n**Data Conversion Report.** This is for the second table. For each file, start with the old system's figure and subtract what was removed in cleansing and what was rejected. Do that for the record count, the balance, and the hash total. Then see which of the three disagrees with the new system, and in which direction.\n\n**Go-Live Status Report.** This is for the third table. Compare each status with the exact wording of its criterion. Check who signed and who owns the module, which trial counts, what share of users is trained, and how many days separate the test from go-live. The planned date of January 4, Year 3, is in the lines above the table.",
+      "followups": [
+        "What are go-live criteria for?",
+        "What happens to records rejected in a conversion?",
+        "What does data cleansing involve?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00073.tbs-concept": 1,
+    "TBS-ISC-00073.tbs-steps": 1,
+    "TBS-ISC-00073.tbs-exhibits": 1
+  }
+}

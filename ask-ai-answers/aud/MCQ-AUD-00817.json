@@ -1,35 +1,35 @@
 {
   "question": "MCQ-AUD-00817",
-  "hash": "1ed3922fca11",
+  "hash": "8ba50b5dfa52",
   "answers": [
     {
-      "id": "MCQ-AUD-00817.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00817.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to audit the revision and dual date the report or date it later. Management revised the statements before release.\n\n**Audit the revision and dual date the report or date it later.** This is the answer. The customer was already in difficulty at year-end. Dual dating limits added responsibility to the revised matter. A later date for the whole report extends the subsequent events procedures to that date.\n\n**Release the report as dated, because the search ended on March 4.** The statements have changed since then, so a March 4 report would not cover the revision.\n\n**Modify the opinion, because the statements were misstated on March 4.** Modification is for a refusal to revise. Kodiak revised, so the released statements are not misstated.\n\n**Add an emphasis-of-matter paragraph that refers to the earlier report.** That belongs in a new report after the original was released. This one has not been.",
+      "text": "The answer is to audit the revision and dual date the report or date it later. Management revised the statements before release.\n\n**Audit the revision and dual date the report or date it later.** This is the answer. The customer was already in difficulty at year-end. Dual dating limits added responsibility to the revised matter. A later date for the whole report extends the subsequent events procedures to that date.\n\n**Release the report as dated, because the search ended on March 4.** The statements have changed since then, so a March 4 report would not cover the revision.\n\n**Modify the opinion, because the statements were misstated on March 4.** Modification is for a refusal to revise. Kodiak revised, so the released statements are not misstated.\n\n**Add an emphasis-of-matter paragraph that refers to the earlier report.** That is for readers who may already have the original. Nothing has been released, so there is no earlier report to explain.",
       "followups": [
         "Which is better here, dual dating or a later date?",
         "What procedures does the auditor perform on the revision?",
         "What if management had refused to revise?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00817.mcq-concept.v2",
+      "id": "MCQ-AUD-00817.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "If management revises the statements for a fact learned between the report and release dates, the report must reach the revision. The auditor tests it, then dates the report one of two ways:\n\n| Dating | Auditor's added responsibility |\n|---|---|\n| Dual dating (\"March 4, Year 2, except for Note X, as to which the date is ...\") | Only the revised matter, through the later date |\n| A single later date for the entire report | All subsequent events through the new date, with procedures extended to it |\n\nKodiak's customer was already in difficulty at December 31, so this is a recognized event. Management increased the allowance, and the auditor audits the revision.\n\nA modified opinion applies to a refusal before release. A new report referring to the earlier one applies after release.\n\nSee [Dual Dating](/aud/completing-the-audit-and-reporting/subsequent-events#dual-dating).",
+      "text": "If management revises the statements for a fact learned between the report and release dates, the report must reach the revision. The auditor tests it, then dates the report one of two ways:\n\n| Dating | Auditor's added responsibility |\n|---|---|\n| Dual dating (\"March 4, Year 2, except for Note X, as to which the date is ...\") | Only the revised matter, through the later date |\n| A single later date for the entire report | All subsequent events through the new date, with procedures extended to it |\n\nKodiak's customer was already in difficulty at December 31, so this is a recognized event. Management increased the allowance, and the auditor audits the revision.\n\nA modified opinion applies to a refusal before release. If the original had already gone out, the auditor would issue a new report that tells readers about the restatement.\n\nSee [Dual Dating](/aud/completing-the-audit-and-reporting/subsequent-events#dual-dating).",
       "followups": [
         "Why is dual dating usually preferred?",
         "Does a later date require new written representations?",
         "What if Kodiak's report had already been released?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00817.mcq-explain-choices": 2,
-    "MCQ-AUD-00817.mcq-concept": 2,
+    "MCQ-AUD-00817.mcq-explain-choices": 3,
+    "MCQ-AUD-00817.mcq-concept": 3,
     "MCQ-AUD-00817.mcq-remember": 1
   }
 }

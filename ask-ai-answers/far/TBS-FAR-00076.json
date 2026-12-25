@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00076",
+  "hash": "6418df7f064e",
+  "answers": [
+    {
+      "id": "TBS-FAR-00076.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A note payable is recorded at the present value of what will be paid, so a note with no stated interest still contains interest.\n\n- **Finding the value.** Use the cash price of the property, or the note's market value, if either is known. If neither is, discount the payments at the rate an independent lender would charge the borrower.\n- **Discount.** The face amount less that value is a discount. It becomes interest expense over the note's life, at the effective rate times the carrying amount.\n- **Installments.** Each equal payment covers the period's interest first, and the rest reduces the principal.\n- **Current portion.** Report the carrying amount due within one year, without interest that has not been incurred.\n\nTarnbrook's treasurer says what is known about each note's value. See [Noninterest-Bearing Notes](/far/liabilities/long-term-liabilities-and-bonds#noninterest-bearing-notes).",
+      "followups": [
+        "Why not use the seller's borrowing rate?",
+        "How is a discount on a note shown on the balance sheet?",
+        "Why does interest rise each year on this note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-FAR-00076.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Oven (entry 1).** The memo says that neither the oven nor the note has a known value, so discount at the 8% that a lender would charge Tarnbrook. $400,000 × 0.793832 = $317,533. Debit Oven for that amount, debit Discount on notes payable for $400,000 - $317,533 = $82,467, and credit Notes payable for $400,000.\n2. **Maddock interest (entry 2).** Year 1 interest was $317,533 × 8% = $25,403, so Year 2 began with a carrying amount of $317,533 + $25,403 = $342,936. Year 2 interest is $342,936 × 8% = $27,435. Nothing is paid until maturity, so debit Interest expense and credit Discount on notes payable.\n3. **Wetherill payment (entry 3).** Interest comes first: $500,000 × 7% = $35,000. The rest is principal: $121,945 - $35,000 = $86,945. Debit Interest expense and Notes payable for those amounts, and credit Cash for $121,945.\n4. **Trucks (entry 4).** A known cash price sets the value, so debit Delivery trucks for $78,000. Debit Discount on notes payable for $90,000 - $78,000 = $12,000, and credit Notes payable for $90,000.\n5. **Maddock balance (B2, C2).** The note is due on December 31, Year 3, within one year, so all of it is current. Its carrying amount is $342,936 + $27,435 = $370,371. C2 is 0.\n6. **Wetherill balance (B3, C3).** After the payment, the balance is $500,000 - $86,945 = $413,055. Year 3 interest will be $413,055 × 7% = $28,914, so the principal due in Year 3 is $121,945 - $28,914 = $93,031 (B3). The rest is noncurrent: $413,055 - $93,031 = $320,024 (C3).\n7. **Interest expense (second table).** Add the year's interest on the two notes: $27,435 + $35,000 = $62,435.",
+      "followups": [
+        "What is the Maddock entry for Year 3?",
+        "Why not impute a rate for the truck note?",
+        "Why isn't the whole next payment a current liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-FAR-00076.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Note Agreements.** Use the face amounts, the dates, and the payment terms. Two notes state no interest rate, so entries 1 and 4 must decide what each purchase was worth. For the bank loan, the equal payment and the 7% rate are for entry 3 and the row for Wetherill Bank. The dates of the payments decide what is current and what is noncurrent. You can skip the collateral.\n\n**Memo from Treasurer.** For the oven (entry 1), read what is and is not known about its value, then choose between the two interest rates given. For the trucks (entry 4), decide which of the two prices measures what Tarnbrook bought. The last point means that no plan changes when any note is due.\n\n**Present Value Factors.** You need only one factor, for the oven note, once you have chosen its rate. Match the number of periods to the note's term, and notice that it has a single payment. The bank loan's payment is given, so it needs no factor.",
+      "followups": [
+        "When is a rate imputed on a note?",
+        "What is the difference between a lump-sum and an annuity factor?",
+        "What does the discount account measure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00076.tbs-concept": 1,
+    "TBS-FAR-00076.tbs-steps": 1,
+    "TBS-FAR-00076.tbs-exhibits": 1
+  }
+}
