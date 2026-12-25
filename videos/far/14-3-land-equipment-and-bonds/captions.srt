@@ -463,116 +463,112 @@ And for bonds, put in the gain or
 the loss that nobody recorded.
 
 103
-00:06:25,750 --> 00:06:27,830
-Now you try one from the book.
+00:06:25,750 --> 00:06:28,870
+Now you try one from the book, about land.
 
 104
-00:06:28,150 --> 00:06:31,550
-Bear Co. sold equipment
-to Polar Co. a year ago,
+00:06:29,110 --> 00:06:33,054
+Bear Co. sold it to Polar
+Co., and two years later,
 
 105
-00:06:31,550 --> 00:06:35,350
-and you want the group's
-depreciation for Year 2.
+00:06:33,054 --> 00:06:36,470
+Polar sold it to somebody
+outside the group.
 
 106
-00:06:35,510 --> 00:06:37,030
-Start with the gain.
+00:06:36,470 --> 00:06:39,270
+You want the group's gain in Year 3.
 
 107
-00:06:37,030 --> 00:06:39,595
+00:06:39,270 --> 00:06:41,809
 Stop the video here, and work it out.
 
 108
-00:06:48,295 --> 00:06:49,968
-First, the gain.
+00:06:50,509 --> 00:06:54,981
+There's a sale to an outsider,
+so go back to the first cost.
 
 109
-00:06:50,208 --> 00:06:58,768
-The equipment's book value was
-$150,000, less $60,000, so $90,000.
+00:06:54,981 --> 00:06:59,101
+The land left the group for $150,000.
 
 110
-00:06:58,768 --> 00:07:05,168
-Bear sold it for $120,000,
-and that's a gain of $30,000.
+00:06:59,101 --> 00:07:03,741
+And the group had paid $100,000
+for it, back when Bear bought it.
 
 111
-00:07:05,168 --> 00:07:11,088
-There are five years left, so the
-extra depreciation is $6,000 a year.
+00:07:03,741 --> 00:07:07,141
+So the gain is $50,000.
 
 112
-00:07:11,648 --> 00:07:13,648
-Now add the two companies.
+00:07:07,141 --> 00:07:09,701
+You can also build it from two parts.
 
 113
-00:07:13,648 --> 00:07:19,648
-$200,000 and $90,000 is $290,000.
+00:07:09,701 --> 00:07:15,621
+Bear's $30,000 gain has been waiting
+since Year 1, and now it's earned.
 
 114
-00:07:19,648 --> 00:07:25,568
-Take out the $6,000, and
-the group has $284,000.
+00:07:15,621 --> 00:07:18,741
+Polar's books add $20,000 more.
 
 115
-00:07:25,568 --> 00:07:27,568
+00:07:19,301 --> 00:07:21,301
 Now the wrong answers.
 
 116
-00:07:27,568 --> 00:07:32,741
-$266,000 takes out all $24,000
-of Polar's depreciation,
+00:07:21,301 --> 00:07:25,581
+$20,000 is only the gain
+in Polar's own books.
 
 117
-00:07:32,741 --> 00:07:36,608
-as if the group didn't use the equipment.
+00:07:25,581 --> 00:07:29,141
+$30,000 is only the part that was waiting.
 
 118
-00:07:36,608 --> 00:07:41,488
-$278,000 takes out two years of the extra.
+00:07:29,141 --> 00:07:36,021
+And $44,000 adds Polar's
+$20,000 to 80% of the $30,000.
 
 119
-00:07:41,488 --> 00:07:47,088
-But this is Year 2's income statement,
-so it gets Year 2's $6,000.
+00:07:36,021 --> 00:07:39,811
+But when the land leaves the
+group, the whole gain is earned,
 
 120
-00:07:47,088 --> 00:07:50,288
-Year 1's is in opening retained earnings.
+00:07:39,811 --> 00:07:41,801
+so the 80% doesn't matter.
 
 121
-00:07:50,288 --> 00:07:53,989
-And $290,000 takes out nothing.
-
-122
-00:07:54,689 --> 00:07:57,550
+00:07:42,501 --> 00:07:45,362
 That's land, equipment, and bonds.
 
-123
-00:07:57,550 --> 00:08:00,459
+122
+00:07:45,362 --> 00:07:48,271
 The full chapter is free on cpabear.com,
 
-124
-00:08:00,459 --> 00:08:03,790
+123
+00:07:48,271 --> 00:07:51,602
 along with practice
 questions on all three.
 
-125
-00:08:03,790 --> 00:08:07,950
+124
+00:07:51,602 --> 00:07:55,762
 In the next video, the group
 finally has its net income.
 
-126
-00:08:07,950 --> 00:08:10,910
+125
+00:07:55,762 --> 00:07:58,722
 But some of it belongs
 to the other owners.
 
-127
-00:08:10,910 --> 00:08:12,030
+126
+00:07:58,722 --> 00:07:59,842
 How much?
 
-128
-00:08:12,030 --> 00:08:13,133
+127
+00:07:59,842 --> 00:08:00,945
 See you there.

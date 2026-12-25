@@ -466,101 +466,99 @@ And if a gift isn't cash, like
 equipment, subtract it, and disclose it.
 
 104
-00:05:47,633 --> 00:05:49,952
+00:05:47,633 --> 00:05:49,627
 Now you try one from the book.
 
 105
-00:05:49,952 --> 00:05:54,832
-Bruin got two gifts of cash, and
-only one of them has to come out.
+00:05:49,867 --> 00:05:53,822
+Polar University receives
+cash in four different ways,
 
 106
-00:05:54,832 --> 00:05:57,436
-Stop the video here, and work it out.
+00:05:53,822 --> 00:05:56,347
+and only one of them is financing.
 
 107
-00:06:06,136 --> 00:06:10,429
-Start with $600,000, the
-increase in total net assets.
+00:05:56,347 --> 00:05:58,187
+Look for what the donor said.
 
 108
-00:06:10,429 --> 00:06:16,904
-Add back $80,000 of depreciation, and
-the $15,000 increase in payables.
+00:05:58,187 --> 00:06:00,472
+Stop the video here, and work it out.
 
 109
-00:06:16,904 --> 00:06:18,376
-Then the gifts.
+00:06:09,172 --> 00:06:13,003
+Nobody restricted the first
+dividends, so they're operating,
 
 110
-00:06:18,376 --> 00:06:25,416
-A donor restricted $250,000 to a
-permanent endowment, so that's financing.
+00:06:13,003 --> 00:06:15,332
+just as they'd be in a business.
 
 111
-00:06:25,416 --> 00:06:26,616
-Subtract it.
+00:06:15,332 --> 00:06:18,311
+Selling investments is
+an investing inflow,
 
 112
-00:06:26,616 --> 00:06:30,536
-The other $100,000 had
-no donor restrictions.
+00:06:18,311 --> 00:06:20,692
+even when the endowment owns them.
 
 113
-00:06:30,536 --> 00:06:34,056
-The board just has a plan for
-it, so leave it where it is.
+00:06:20,692 --> 00:06:25,172
+The gift for tutoring is
+restricted, and that's the trap.
 
 114
-00:06:34,056 --> 00:06:37,016
-That's $445,000.
+00:06:25,172 --> 00:06:27,172
+Tutoring is a program.
 
 115
-00:06:37,576 --> 00:06:39,416
-Now the wrong answers.
+00:06:27,172 --> 00:06:31,892
+It isn't a building or an endowment,
+so the gift is operating.
 
 116
-00:06:39,416 --> 00:06:44,856
-$345,000 takes out the
-board's $100,000, too.
+00:06:31,892 --> 00:06:33,652
+That leaves the last one.
 
 117
-00:06:44,856 --> 00:06:50,936
-$415,000 subtracts the increase in
-payables, when it should be added.
+00:06:33,652 --> 00:06:37,892
+A donor says that these dividends
+have to be added to the endowment.
 
 118
-00:06:50,936 --> 00:06:55,771
-And $695,000 forgets to take
-out the endowment gift.
+00:06:37,892 --> 00:06:43,044
+It's a donor's restriction, for a
+long-term purpose, so they're financing.
 
 119
-00:06:56,471 --> 00:07:01,831
+00:06:43,744 --> 00:06:49,104
 So with a gift of cash, look for
 the donor's words, not the board's.
 
 120
-00:07:01,831 --> 00:07:04,716
+00:06:49,104 --> 00:06:51,988
 The full chapter is free on cpabear.com,
 
 121
-00:07:04,716 --> 00:07:08,311
+00:06:51,988 --> 00:06:55,584
 along with practice
 questions and simulations.
 
 122
-00:07:08,311 --> 00:07:11,927
+00:06:55,584 --> 00:06:59,200
 Next, we'll go from charities to cities,
 
 123
-00:07:11,927 --> 00:07:17,483
+00:06:59,200 --> 00:07:04,756
 and see how one fire truck can
 cost $200,000 in one statement,
 
 124
-00:07:17,483 --> 00:07:19,591
+00:07:04,756 --> 00:07:06,864
 and $20,000 in another.
 
 125
-00:07:19,591 --> 00:07:20,597
+00:07:06,864 --> 00:07:07,870
 See you there.

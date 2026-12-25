@@ -580,147 +580,128 @@ The steps stay the same on every question.
 Only the facts change.
 
 131
-00:07:17,224 --> 00:07:18,740
+00:07:17,224 --> 00:07:18,801
 Now you try one.
 
 132
-00:07:18,740 --> 00:07:20,900
-This question is from the book.
+00:07:18,801 --> 00:07:22,721
+This question is from the
+book, and it's about step one.
 
 133
-00:07:20,900 --> 00:07:24,370
-Panda Industries sells
-a machine, installs it,
+00:07:22,721 --> 00:07:26,401
+Panda Industries has an agreement
+to build some equipment.
 
 134
-00:07:24,370 --> 00:07:26,740
-and maintains it for two years.
+00:07:26,401 --> 00:07:31,121
+Run each choice past the five
+tests, and find the one that fails.
 
 135
-00:07:26,740 --> 00:07:31,060
-The question is how much
-revenue belongs in Year 1.
-
-136
-00:07:31,060 --> 00:07:33,442
+00:07:31,281 --> 00:07:33,655
 Stop the video here, and work it out.
 
+136
+00:07:42,355 --> 00:07:45,559
+An agreement has to pass all five tests,
+
 137
-00:07:42,142 --> 00:07:43,418
-Let's work it.
+00:07:45,559 --> 00:07:48,770
+so failing any one of them is enough.
 
 138
-00:07:43,578 --> 00:07:49,025
-The contract, the three promises,
-and the $90,000 price are all given,
+00:07:48,770 --> 00:07:51,010
+Both sides have to approve it.
 
 139
-00:07:49,025 --> 00:07:52,458
-so steps one to three are done for you.
+00:07:51,170 --> 00:07:55,010
+The rights have to be clear,
+and so do the payment terms.
 
 140
-00:07:52,458 --> 00:07:53,658
-Step four.
+00:07:55,010 --> 00:07:57,490
+It needs commercial substance.
 
 141
-00:07:53,818 --> 00:07:57,698
-The standalone prices add up to $100,000,
+00:07:57,490 --> 00:08:00,370
+And collection has to be probable.
 
 142
-00:07:57,698 --> 00:08:01,818
-so each promise gets 90% of its own price.
+00:08:00,530 --> 00:08:05,650
+The last choice says that it isn't,
+so Panda has no contract yet.
 
 143
-00:08:01,818 --> 00:08:06,936
-That's $72,000 for the machine,
-$9,000 for the installation,
+00:08:05,650 --> 00:08:08,690
+If any cash comes in, it's a liability.
 
 144
-00:08:06,936 --> 00:08:09,978
-and $9,000 for the maintenance.
+00:08:09,410 --> 00:08:11,330
+Now the wrong answers.
 
 145
-00:08:09,978 --> 00:08:11,338
-Step five.
+00:08:11,330 --> 00:08:13,730
+Paying after delivery is fine.
 
 146
-00:08:11,338 --> 00:08:15,828
-The machine and the installation
-are finished on October 1,
+00:08:13,730 --> 00:08:16,691
+You can still tell when
+the customer will pay,
 
 147
-00:08:15,828 --> 00:08:18,378
-so all of that is Year 1 revenue.
+00:08:16,691 --> 00:08:18,850
+and that's all the test asks for.
 
 148
-00:08:18,378 --> 00:08:20,962
-The maintenance runs for 24 months,
+00:08:18,850 --> 00:08:20,997
+A spoken agreement is fine, too,
 
 149
-00:08:20,962 --> 00:08:26,138
-and only three of them fall in Year
-1: October, November, and December.
+00:08:20,997 --> 00:08:23,970
+as long as both sides are committed to it.
 
 150
-00:08:26,138 --> 00:08:32,138
-Three twenty-fourths of $9,000 is $1,125.
+00:08:23,970 --> 00:08:27,682
+And a bonus for early delivery
+makes the price uncertain,
 
 151
-00:08:32,138 --> 00:08:37,578
-Add the three amounts,
-and you get $82,125.
+00:08:27,682 --> 00:08:30,210
+but you deal with that in step three.
 
 152
-00:08:37,578 --> 00:08:41,258
-Each wrong answer comes from
-missing one part of that.
+00:08:30,210 --> 00:08:33,239
+It doesn't stop the agreement
+from being a contract.
 
 153
-00:08:41,258 --> 00:08:45,258
-$81,000 leaves out the three
-months of maintenance.
-
-154
-00:08:45,258 --> 00:08:50,498
-$81,250 takes the whole
-discount off the machine.
-
-155
-00:08:50,498 --> 00:08:54,778
-And $91,250 skips step four.
-
-156
-00:08:54,778 --> 00:08:58,292
-It's more than the customer is
-paying, so it can't be right.
-
-157
-00:08:58,992 --> 00:09:00,912
+00:08:33,939 --> 00:08:35,859
 That's the five-step model.
 
-158
-00:09:00,912 --> 00:09:03,815
+154
+00:08:35,859 --> 00:08:38,762
 The full chapter is free on cpabear.com,
 
-159
-00:09:03,815 --> 00:09:07,552
+155
+00:08:38,762 --> 00:08:42,499
 along with practice
 questions and simulations.
 
-160
-00:09:07,552 --> 00:09:11,647
+156
+00:08:42,499 --> 00:08:46,594
 In the next video, we'll slow
 down on steps one and two:
 
-161
-00:09:11,647 --> 00:09:14,376
+157
+00:08:46,594 --> 00:08:49,324
 what happens when a contract changes,
 
-162
-00:09:14,376 --> 00:09:18,352
+158
+00:08:49,324 --> 00:08:53,299
 and how to tell when a bundle
 is really one promise.
 
-163
-00:09:18,352 --> 00:09:19,429
+159
+00:08:53,299 --> 00:08:54,376
 See you there.

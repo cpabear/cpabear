@@ -7,7 +7,7 @@
 (() => {
   if (window.MEASURING) return; // build.mjs sizes the boards with everything in its final place
   const FAINT = 0.22;
-  const SECRET = ".hl, mark > i, .struck > i, .mk, .abc.on, .bx, .blocks i, .strip *, .stop, .stop *, .ans .sub, .title, .title *";
+  const SECRET = ".hl, .lit, mark > i, .struck > i, .mk, .abc.on, .bx, .blocks i, .strip *, .stop, .stop *, .ans .sub, .title, .title *";
   const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
   const enter = {
     rise: (el, t, d) => tl.fromTo(el, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: d || 0.55 }, t),
@@ -15,6 +15,7 @@
     fade: (el, t, d) => tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: d || 0.45, ease: "none" }, t),
     pop: (el, t, d) => tl.fromTo(el, { opacity: 0, scale: 0.75 }, { opacity: 1, scale: 1, duration: d || 0.5, ease: "back.out(1.6)" }, t),
     grow: (el, t, d) => tl.fromTo(el, { scaleX: 0 }, { scaleX: 1, duration: d || 0.55, ease: "power2.inOut" }, t),
+    under: (el, t, d) => tl.fromTo(el, { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: d || 0.4, ease: "power2.inOut" }, t),
     sweep: (el, t, d) => tl.fromTo(el, { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: d || 0.7, ease: "power2.inOut" }, t),
     up: (el, t, d) => tl.fromTo(el, { scaleY: 0 }, { scaleY: 1, duration: d || 0.6, ease: "power2.out" }, t),
     drop: (el, t, d) => tl.fromTo(el, { opacity: 0, y: -46 }, { opacity: 1, y: 0, duration: d || 0.55 }, t),
@@ -83,8 +84,8 @@
     });
   }
   // Gray text on a highlight is hard to read, so it darkens as the highlight comes.
-  for (const el of document.querySelectorAll(".hl[data-t]:not(rect), mark > i[data-t]")) {
-    const lit = el.matches("mark > i") ? [el.nextElementSibling] : [...el.closest("tr, .te, .dl").querySelectorAll("td, th, span, .sub, .q")];
+  for (const el of document.querySelectorAll(".lit[data-t], mark > i[data-t]")) {
+    const lit = el.matches("mark > i") ? [el.nextElementSibling] : [el, ...el.querySelectorAll("span")];
     for (const part of lit) if (getComputedStyle(part).color === "rgb(96, 103, 112)") enter.ink(part, Number(el.dataset.t) + 0.1);
   }
   for (const el of document.querySelectorAll("[data-out]")) tl.to(el, { opacity: 0, duration: Number(el.dataset.outd) || 0.26, ease: "power1.in" }, Number(el.dataset.out));

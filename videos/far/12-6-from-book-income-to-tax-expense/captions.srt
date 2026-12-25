@@ -1,0 +1,539 @@
+1
+00:00:00,600 --> 00:00:05,137
+It's the end of December, and
+Polar Co. is closing its books.
+
+2
+00:00:05,137 --> 00:00:09,857
+Someone asks a simple question:
+how much tax do we have this year?
+
+3
+00:00:09,857 --> 00:00:12,177
+And there are four good answers.
+
+4
+00:00:12,177 --> 00:00:14,737
+There's the tax that Polar still owes.
+
+5
+00:00:14,737 --> 00:00:18,257
+There's tax that it will save
+later, on its bad debts.
+
+6
+00:00:18,257 --> 00:00:20,897
+There's the expense on
+the income statement.
+
+7
+00:00:20,897 --> 00:00:24,097
+And there's tax that's
+waiting on an investment.
+
+8
+00:00:24,257 --> 00:00:28,577
+The exam gives you the same facts,
+and asks for any one of them.
+
+9
+00:00:28,577 --> 00:00:30,417
+So let's work all four.
+
+10
+00:00:30,417 --> 00:00:31,937
+You know the rules already.
+
+11
+00:00:31,937 --> 00:00:33,654
+This is practice.
+
+12
+00:00:34,354 --> 00:00:35,611
+Problem 1.
+
+13
+00:00:35,851 --> 00:00:39,611
+Polar's book income is $500,000.
+
+14
+00:00:39,611 --> 00:00:44,091
+That includes $20,000 of
+interest on municipal bonds.
+
+15
+00:00:44,091 --> 00:00:49,011
+Tax depreciation is $100,000
+more than the books show.
+
+16
+00:00:49,011 --> 00:00:54,731
+And the books have $20,000 of credit
+losses that Polar can't deduct yet.
+
+17
+00:00:54,731 --> 00:00:59,199
+The tax rate is 21%, and Polar has already
+
+18
+00:00:59,199 --> 00:01:02,171
+paid $70,000 in estimated taxes.
+
+19
+00:01:02,171 --> 00:01:04,731
+How much does it owe at year-end?
+
+20
+00:01:04,731 --> 00:01:07,093
+Stop the video here, and work it out.
+
+21
+00:01:15,793 --> 00:01:19,612
+Start with the books, and
+walk over to the tax return.
+
+22
+00:01:19,612 --> 00:01:22,692
+Book income is $500,000.
+
+23
+00:01:22,692 --> 00:01:26,412
+The bond interest is never
+taxed, so take it out.
+
+24
+00:01:26,412 --> 00:01:30,050
+The extra depreciation is a
+real deduction this year,
+
+25
+00:01:30,050 --> 00:01:31,612
+so take that out, too.
+
+26
+00:01:31,612 --> 00:01:35,612
+The credit losses aren't
+deductible yet, so add them back.
+
+27
+00:01:35,612 --> 00:01:39,092
+Taxable income is $400,000.
+
+28
+00:01:39,092 --> 00:01:42,572
+21% of that is $84,000.
+
+29
+00:01:42,572 --> 00:01:44,372
+That's the tax for the year.
+
+30
+00:01:44,372 --> 00:01:50,332
+Polar has already paid
+$70,000, so it owes $14,000.
+
+31
+00:01:50,332 --> 00:01:52,999
+That's what goes in current liabilities.
+
+32
+00:01:52,999 --> 00:01:58,316
+If you got $35,000, you skipped the
+walk, and taxed the book income.
+
+33
+00:01:59,016 --> 00:02:02,259
+Problem 2 is about those credit losses.
+
+34
+00:02:02,259 --> 00:02:06,419
+Polar's allowance was
+$40,000 on January 1.
+
+35
+00:02:06,419 --> 00:02:12,659
+It recorded $50,000 of expense, and
+it wrote off $30,000 of accounts.
+
+36
+00:02:12,659 --> 00:02:16,899
+For taxes, a bad debt counts
+only when it's written off.
+
+37
+00:02:16,899 --> 00:02:19,299
+The rate is 21%.
+
+38
+00:02:19,299 --> 00:02:22,979
+What's the deferred tax
+asset on December 31?
+
+39
+00:02:22,979 --> 00:02:25,444
+Stop the video here, and work it out.
+
+40
+00:02:34,144 --> 00:02:35,888
+Put it in a T account.
+
+41
+00:02:35,888 --> 00:02:38,608
+It opens at $40,000.
+
+42
+00:02:38,608 --> 00:02:41,488
+Add the expense, and
+take out the write-offs.
+
+43
+00:02:41,488 --> 00:02:46,848
+The difference between those two is
+the $20,000 that you saw in problem 1.
+
+44
+00:02:46,848 --> 00:02:49,968
+The allowance ends at $60,000.
+
+45
+00:02:49,968 --> 00:02:53,568
+That's what Polar has
+expensed, but hasn't deducted.
+
+46
+00:02:53,568 --> 00:02:56,288
+So that's what will save tax later.
+
+47
+00:02:56,288 --> 00:03:03,088
+21% of $60,000 is $12,600,
+and that's the answer.
+
+48
+00:03:03,088 --> 00:03:07,408
+If you used the expense, you got $10,500.
+
+49
+00:03:07,408 --> 00:03:10,315
+But some of that expense was
+already deducted this year,
+
+50
+00:03:10,315 --> 00:03:11,968
+through the write-offs.
+
+51
+00:03:11,968 --> 00:03:15,008
+Now, one more thing,
+because we'll need it.
+
+52
+00:03:15,008 --> 00:03:19,208
+Last year, the same asset was $8,400.
+
+53
+00:03:19,208 --> 00:03:22,931
+So it went up by $4,200 this year.
+
+54
+00:03:23,631 --> 00:03:24,571
+Problem 3.
+
+55
+00:03:24,571 --> 00:03:28,251
+Now you have everything
+for the income statement.
+
+56
+00:03:28,251 --> 00:03:32,411
+The current tax is
+$84,000, from problem 1.
+
+57
+00:03:32,411 --> 00:03:35,454
+The deferred tax liability on the
+
+58
+00:03:35,454 --> 00:03:39,691
+depreciation went from $21,000 to $42,000.
+
+59
+00:03:39,691 --> 00:03:42,171
+And the asset is the
+one that you just did.
+
+60
+00:03:42,171 --> 00:03:46,811
+It went from $8,400 to $12,600.
+
+61
+00:03:46,971 --> 00:03:50,331
+What's Polar's total income tax expense?
+
+62
+00:03:50,331 --> 00:03:52,923
+Stop the video here, and work it out.
+
+63
+00:04:01,623 --> 00:04:05,383
+Start with the current tax, $84,000.
+
+64
+00:04:05,383 --> 00:04:08,863
+The liability went up by $21,000.
+
+65
+00:04:08,863 --> 00:04:12,863
+That's more tax to come,
+so it adds to the expense.
+
+66
+00:04:12,863 --> 00:04:16,023
+The asset went up by $4,200.
+
+67
+00:04:16,023 --> 00:04:20,823
+That's tax that Polar will save,
+so it takes away from the expense.
+
+68
+00:04:20,823 --> 00:04:24,583
+The total is $100,800.
+
+69
+00:04:24,583 --> 00:04:27,543
+And there's a check
+that takes ten seconds.
+
+70
+00:04:27,543 --> 00:04:31,903
+Start with book income, and take
+out only what is never taxed.
+
+71
+00:04:31,903 --> 00:04:34,903
+That leaves $480,000.
+
+72
+00:04:34,903 --> 00:04:38,823
+21% of that is $100,800.
+
+73
+00:04:38,823 --> 00:04:40,103
+It matches.
+
+74
+00:04:40,103 --> 00:04:47,063
+If you got $113,400, you put in the
+whole balances, and not the changes.
+
+75
+00:04:47,063 --> 00:04:50,517
+Last year's part already went
+through last year's expense.
+
+76
+00:04:51,217 --> 00:04:54,121
+The last problem is a year later.
+
+77
+00:04:54,361 --> 00:04:57,001
+Polar buys 30% of Koala Corp.
+
+78
+00:04:57,001 --> 00:05:00,441
+on January 1, and uses the equity method.
+
+79
+00:05:00,681 --> 00:05:07,241
+In that year, Koala earns $200,000,
+and pays $50,000 in dividends.
+
+80
+00:05:07,401 --> 00:05:12,441
+The rate is still 21%, and there's
+no special deduction for dividends.
+
+81
+00:05:12,761 --> 00:05:17,241
+What deferred tax liability does
+Polar report for this investment?
+
+82
+00:05:17,481 --> 00:05:19,901
+Stop the video here, and work it out.
+
+83
+00:05:28,601 --> 00:05:31,318
+The equity method puts
+Polar's share of the
+
+84
+00:05:31,318 --> 00:05:33,699
+earnings in the books, right away.
+
+85
+00:05:33,699 --> 00:05:39,299
+That's 30% of $200,000, or $60,000.
+
+86
+00:05:39,299 --> 00:05:42,019
+The tax return waits for the cash.
+
+87
+00:05:42,019 --> 00:05:45,939
+Polar's share of the dividends is $15,000.
+
+88
+00:05:45,939 --> 00:05:50,899
+So $45,000 is in the books,
+and hasn't been taxed yet.
+
+89
+00:05:50,899 --> 00:05:54,659
+It'll be taxed later, and
+that makes it a liability.
+
+90
+00:05:54,659 --> 00:06:01,219
+Take 21% of $45,000, and you get $9,450.
+
+91
+00:06:01,219 --> 00:06:06,819
+If you got $12,600, you
+used the whole $60,000.
+
+92
+00:06:06,819 --> 00:06:10,398
+But the dividends are already
+on this year's tax return.
+
+93
+00:06:11,098 --> 00:06:13,898
+So here are the four, side by side.
+
+94
+00:06:14,058 --> 00:06:18,618
+What's still owed comes from
+taxable income, less the payments.
+
+95
+00:06:18,618 --> 00:06:22,625
+A deferred tax balance comes from
+what's left at the end of the year,
+
+96
+00:06:22,625 --> 00:06:24,858
+and not from the year's expense.
+
+97
+00:06:25,018 --> 00:06:27,249
+Total expense is the current tax,
+
+98
+00:06:27,249 --> 00:06:30,618
+plus or minus the changes
+in those balances.
+
+99
+00:06:30,618 --> 00:06:32,862
+And for an equity method investment,
+
+100
+00:06:32,862 --> 00:06:35,931
+tax the earnings that
+haven't been paid out.
+
+101
+00:06:36,631 --> 00:06:38,621
+One more, from the book.
+
+102
+00:06:38,621 --> 00:06:41,661
+This time, the answer is a rate.
+
+103
+00:06:41,821 --> 00:06:44,430
+Stop the video here, and work it out.
+
+104
+00:06:53,130 --> 00:06:57,173
+The question wants total
+expense, over book income.
+
+105
+00:06:57,173 --> 00:06:59,973
+And you have a shortcut for total expense.
+
+106
+00:07:00,133 --> 00:07:05,413
+Start with $1,000,000, take out the
+bond interest, and add the fines back.
+
+107
+00:07:05,573 --> 00:07:10,373
+$950,000 will be taxed,
+in one year or another.
+
+108
+00:07:10,373 --> 00:07:15,573
+At 21%, that's $199,500.
+
+109
+00:07:15,573 --> 00:07:21,733
+Divide it by the $1,000,000, and
+the effective rate is 19.95%.
+
+110
+00:07:21,733 --> 00:07:23,093
+And did you notice?
+
+111
+00:07:23,093 --> 00:07:25,653
+The depreciation never came up.
+
+112
+00:07:25,653 --> 00:07:30,453
+It moves tax from one year to another,
+but it doesn't change the total.
+
+113
+00:07:30,453 --> 00:07:35,653
+If you got 18.27%, you
+used only the current tax.
+
+114
+00:07:35,653 --> 00:07:41,413
+19.74% deducts the fines, and
+nobody gets to deduct a fine.
+
+115
+00:07:41,413 --> 00:07:46,668
+And 21% is the rate in the law,
+before the two permanent differences.
+
+116
+00:07:47,368 --> 00:07:50,408
+One year, and four different numbers.
+
+117
+00:07:50,408 --> 00:07:54,391
+The chapter, with practice
+questions and simulations,
+
+118
+00:07:54,391 --> 00:07:56,568
+is free on cpabear.com.
+
+119
+00:07:56,568 --> 00:07:59,768
+In the next video, nothing goes to plan.
+
+120
+00:07:59,768 --> 00:08:05,928
+There's a new tax rate, a loss, some
+doubt, and an audit that never comes.
+
+121
+00:08:05,928 --> 00:08:07,031
+See you there.

@@ -100,10 +100,12 @@ const inline = (text, time = null) => {
     .replace(/\[(g|q):(.+?)\]/g, '<span class="$1">$2</span>')
     .replace(/ \/\/ /g, "<br />");
 };
+/** The marker under the words of a row that lights up, one cell after another from the left. */
+const under = (html, when, place = 0) => (when === undefined || !html ? html : `<span class="lit"${fx(when + place * 0.12, "under", 0.4)}>${html}</span>`);
 /** "Text ;; smaller text", the first part bold unless it is told not to be. */
-const pair = (text, { bold = true, time = null } = {}) => {
+const pair = (text, { bold = true, time = null, lit, place } = {}) => {
   const [main, ...subs] = text.split(/\s*;;\s*/);
-  const first = main ? (bold ? `<b>${inline(main, time)}</b>` : inline(main, time)) : "";
+  const first = under(main ? (bold ? `<b>${inline(main, time)}</b>` : inline(main, time)) : "", lit, place);
   return first + subs.map((sub) => {
     const [t, rest] = takeCue(sub);
     return `<span class="sub"${t === null ? "" : fx(t)}>${inline(rest, t ?? time)}</span>`;
@@ -156,8 +158,7 @@ const table = (args, items, start, kind) => {
     const f = item.flags;
     const names = Object.keys(f).filter((k) => ["total", "double", "label", "quiet"].includes(k));
     if (n === items.length - 1) names.push("last");
-    const lit = f.hl;
-    const paint = lit === undefined ? "" : `<i class="hl"${fx(lit === true ? times[n] + 0.45 : lit, "grow", 0.45)}></i>`;
+    const lit = f.hl === true ? times[n] + 0.45 : f.hl;
     const body = Array.from({ length: columns }, (_, c) => {
       let raw = own[c] ?? "";
       const indent = c === 0 ? /^>+/.exec(raw)?.[0].length ?? 0 : 0;
@@ -165,8 +166,8 @@ const table = (args, items, start, kind) => {
       const left = raw.startsWith("<");
       let [t, rest] = takeCue(left ? raw.slice(1).trim() : raw);
       if (plain[c]) rest = rest.replaceAll("**", "");
-      const inner = `<span${t === null ? "" : `${fx(t)} style="display:inline-block"`}>${pair(rest, { bold: false, time: t ?? times[n] })}</span>`;
-      return `<td${left || !onRight[c] ? ' class="l"' : ""}${indent ? ` style="padding-left:${0.2 + indent * 1.1}em"` : ""}>${c === 0 ? paint : ""}${rest || kind === "st" ? inner : ""}</td>`;
+      const inner = `<span${t === null ? "" : `${fx(t)} style="display:inline-block"`}>${pair(rest, { bold: false, time: t ?? times[n], lit, place: c })}</span>`;
+      return `<td${left || !onRight[c] ? ' class="l"' : ""}${indent ? ` style="padding-left:${0.2 + indent * 1.1}em"` : ""}>${rest || kind === "st" ? inner : ""}</td>`;
     }).join("");
     return `<tr class="${names.join(" ")}"${fx(times[n], kind === "st" ? "fade" : "left")}>${body}</tr>`;
   });
@@ -297,9 +298,9 @@ const BLOCKS = {
     return `<div class="jr"><table><thead><tr${fx(t, "fade")}><th>${inline(args)}</th><th>Debit</th><th>Credit</th></tr></thead><tbody>${items.map((item, n) => {
       const m = /^(Dr|Cr)\.? (.*?)\s*\|\s*(.*)$/.exec(item.rest);
       if (!m) return fail(`${scene.id}: a journal line should read "Dr Account | amount": ${item.rest}`), "";
-      const amount = `<td>${inline(m[3], times[n])}</td>`;
-      const lit = item.flags.hl;
-      return `<tr class="${m[1] === "Cr" ? "cr" : ""}${n === items.length - 1 ? " last" : ""}"${fx(times[n], "left")}><td>${lit ? `<i class="hl"${fx(lit === true ? times[n] + 0.5 : lit, "grow", 0.45)}></i>` : ""}${inline(m[2])}</td>${m[1] === "Dr" ? `${amount}<td></td>` : `<td></td>${amount}`}</tr>`;
+      const lit = item.flags.hl === true ? times[n] + 0.5 : item.flags.hl;
+      const amount = `<td>${under(inline(m[3], times[n]), lit, 1)}</td>`;
+      return `<tr class="${m[1] === "Cr" ? "cr" : ""}${n === items.length - 1 ? " last" : ""}"${fx(times[n], "left")}><td>${under(inline(m[2]), lit)}</td>${m[1] === "Dr" ? `${amount}<td></td>` : `<td></td>${amount}`}</tr>`;
     }).join("")}</tbody></table></div>`;
   },
   tacct: (args, items, t) => {
@@ -313,7 +314,8 @@ const BLOCKS = {
       const f = { ...item.flags, ...flags };
       const [label, amount] = cells(rest);
       const [ta, value] = takeCue(amount ?? "");
-      return `<div class="te${f.total ? " total" : ""}"${fx(times[n])}>${f.hl ? `<i class="hl"${fx(f.hl === true ? times[n] + 0.4 : f.hl, "grow", 0.4)}></i>` : ""}<span>${inline(label)}</span><span${ta === null ? "" : fx(ta)}>${inline(value, times[n])}</span></div>`;
+      const lit = f.hl === true ? times[n] + 0.4 : f.hl;
+      return `<div class="te${f.total ? " total" : ""}"${fx(times[n])}><span>${under(inline(label), lit)}</span><span${ta === null ? "" : fx(ta)}>${under(inline(value, times[n]), lit, 1)}</span></div>`;
     }).join("");
     return `<div class="ta"><div class="cap"${fx(t)}>${pair(args, { bold: false })}</div><div class="side">${side("left")}</div><div class="side">${side("right")}</div></div>`;
   },
@@ -322,9 +324,9 @@ const BLOCKS = {
     const [title, sub] = args.split(/\s*;;\s*/);
     return `<div class="doc"${fx(t)}>${title ? `<h3>${inline(title)}</h3>` : ""}${sub ? `<div class="sub">${inline(sub)}</div>` : ""}${items.map((item, n) => {
       const f = item.flags;
-      const lit = f.hl;
+      const lit = f.hl === true ? times[n] + 0.4 : f.hl;
       const own = cells(item.rest);
-      return `<div class="dl${f.total ? " total" : ""}${f.label ? " label" : ""}"${fx(times[n], "fade")}>${lit === undefined ? "" : `<i class="hl"${fx(lit === true ? times[n] + 0.4 : lit, "grow", 0.45)}></i>`}${own.map((c) => { const [tc, r] = takeCue(c); return `<span${tc === null ? "" : fx(tc)}>${inline(r, times[n])}</span>`; }).join("")}</div>`;
+      return `<div class="dl${f.total ? " total" : ""}${f.label ? " label" : ""}"${fx(times[n], "fade")}>${own.map((c, place) => { const [tc, r] = takeCue(c); return `<span${tc === null ? "" : fx(tc)}>${under(inline(r, times[n]), lit, place)}</span>`; }).join("")}</div>`;
     }).join("")}</div>`;
   },
   stack: (args, items, t, width) => {
@@ -837,7 +839,7 @@ const ruler = await browser.newPage({ viewport: { width: 1920, height: 1080 } })
 await ruler.addInitScript(() => (window.MEASURING = true));
 await ruler.goto(`file://${page}`);
 await ruler.evaluate(() => document.fonts.ready);
-await ruler.addStyleTag({ content: ".hl, mark > i { display: none !important; }" }); // a highlight reaches past its text on purpose
+await ruler.addStyleTag({ content: ".hl, mark > i { display: none !important; } .lit { margin: 0 !important; padding: 0 !important; }" }); // a highlight reaches past its text on purpose
 const ROOMY = 200; // a board with this many pixels to spare gets a wave as its separator
 const sizes = await ruler.evaluate((ROOMY) => {
   const result = {};

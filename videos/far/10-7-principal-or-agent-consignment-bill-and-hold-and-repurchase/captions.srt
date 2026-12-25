@@ -476,110 +476,120 @@ it back, there's no sale.
 It's a lease or a loan.
 
 107
-00:05:50,740 --> 00:05:52,977
+00:05:50,740 --> 00:05:52,980
 Now you try one from the book.
 
 108
-00:05:52,977 --> 00:05:57,697
-Cub Entertainment sells tickets, and
-it does it in two different ways.
+00:05:52,980 --> 00:05:55,490
+Panda Industries sells equipment online,
 
 109
-00:05:57,697 --> 00:06:02,017
-Take them one at a time, and
-ask who controls the tickets.
+00:05:55,490 --> 00:05:59,380
+and a supplier ships some of
+it straight to the customer.
 
 110
-00:06:02,017 --> 00:06:04,631
-Stop the video here, and work it out.
+00:05:59,620 --> 00:06:02,980
+Look for the fact that
+shows Panda is in control.
 
 111
-00:06:13,331 --> 00:06:16,190
-The listed tickets
-belong to other sellers,
+00:06:02,980 --> 00:06:05,454
+Stop the video here, and work it out.
 
 112
-00:06:16,190 --> 00:06:18,574
-and those sellers set the prices.
+00:06:14,154 --> 00:06:16,808
+Panda is the principal if it controls the
 
 113
-00:06:18,574 --> 00:06:22,174
-Cub never controls them, so it's an agent.
+00:06:16,808 --> 00:06:19,340
+equipment before the customer does.
 
 114
-00:06:22,334 --> 00:06:29,214
-Its revenue is 15% of
-$500,000, which is $75,000.
+00:06:19,340 --> 00:06:21,740
+So go back to the three signs.
 
 115
-00:06:29,214 --> 00:06:31,454
-The concert tickets are different.
+00:06:21,740 --> 00:06:24,380
+Does it have to get the
+goods to the customer?
 
 116
-00:06:31,454 --> 00:06:36,094
-Cub bought them, it couldn't return
-them, and it set the prices.
+00:06:24,380 --> 00:06:27,020
+Is it stuck with them if they don't sell?
 
 117
-00:06:36,094 --> 00:06:41,214
-It's the principal, so it
-reports the full $200,000.
+00:06:27,020 --> 00:06:29,100
+And does it set the price?
 
 118
-00:06:41,214 --> 00:06:45,294
-Together, that's $275,000.
+00:06:29,340 --> 00:06:33,287
+One of the choices says that
+Panda alone sets the prices,
 
 119
-00:06:45,854 --> 00:06:47,854
-Now the wrong answers.
+00:06:33,287 --> 00:06:35,740
+and that's a sign of control.
 
 120
-00:06:47,854 --> 00:06:54,414
-$125,000 counts only the $50,000
-profit on the concert tickets.
+00:06:35,740 --> 00:06:37,580
+Now the wrong answers.
 
 121
-00:06:54,414 --> 00:07:00,494
-Cub should report the full price,
-and show the $150,000 as a cost.
+00:06:37,580 --> 00:06:40,620
+Collecting the full
+price tells you nothing.
 
 122
-00:07:00,494 --> 00:07:04,334
-$550,000 has them switched.
+00:06:40,620 --> 00:06:42,998
+An agent often takes the customer's money,
 
 123
-00:07:04,334 --> 00:07:08,002
-And $700,000 is everything
-that customers paid,
+00:06:42,998 --> 00:06:45,580
+and then sends the supplier its share.
 
 124
-00:07:08,002 --> 00:07:11,916
-but most of that belongs
-to the other sellers.
+00:06:45,580 --> 00:06:50,980
+A fixed 12% of each sale is a commission,
+and that's how you pay an agent.
 
 125
-00:07:12,617 --> 00:07:14,768
-That's who controls the goods.
+00:06:50,980 --> 00:06:53,867
+And if the supplier handles
+the returns and repairs,
 
 126
-00:07:14,768 --> 00:07:17,615
-The full chapter is free on cpabear.com,
+00:06:53,867 --> 00:06:56,940
+the supplier is the one who
+answers to the customer.
 
 127
-00:07:17,615 --> 00:07:21,088
+00:06:56,940 --> 00:06:59,469
+That makes Panda look like an agent, too.
+
+128
+00:07:00,169 --> 00:07:02,321
+That's who controls the goods.
+
+129
+00:07:02,321 --> 00:07:05,167
+The full chapter is free on cpabear.com,
+
+130
+00:07:05,167 --> 00:07:08,641
 along with practice
 questions and simulations.
 
-128
-00:07:21,088 --> 00:07:25,942
+131
+00:07:08,641 --> 00:07:13,495
 In the next video, we'll look at
 what you still owe after a sale:
 
-129
-00:07:25,942 --> 00:07:30,288
+132
+00:07:13,495 --> 00:07:17,841
 returns, warranties, and gift
 cards that nobody ever uses.
 
-130
-00:07:30,288 --> 00:07:31,305
+133
+00:07:17,841 --> 00:07:18,857
 See you there.

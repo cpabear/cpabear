@@ -544,122 +544,122 @@ Add them up, and there's our $196,000.
 All of it is with donor restrictions.
 
 123
-00:06:53,656 --> 00:06:55,816
+00:06:53,656 --> 00:06:55,896
 Now you try one from the book.
 
 124
-00:06:55,816 --> 00:06:58,863
-Bruin Community Foundation gets a pledge,
+00:06:55,896 --> 00:07:00,774
+In December, a donor gives Polar
+University some cash for scholarships,
 
 125
-00:06:58,863 --> 00:07:02,376
-a promise with an "if"
-in it, and some cash.
+00:07:00,774 --> 00:07:02,856
+and they're for next year.
 
 126
-00:07:02,376 --> 00:07:04,441
-Read the last line closely,
+00:07:02,856 --> 00:07:05,976
+Ask your two questions,
+and keep them apart.
 
 127
-00:07:04,441 --> 00:07:08,136
-because it asks for only
-one class of net assets.
-
-128
-00:07:08,136 --> 00:07:10,508
+00:07:05,976 --> 00:07:08,621
 Stop the video here, and work it out.
 
+128
+00:07:17,321 --> 00:07:18,888
+Is there a condition?
+
 129
-00:07:19,208 --> 00:07:23,713
-The $80,000 pledge has no
-condition, so it's revenue now,
+00:07:19,048 --> 00:07:21,208
+No, the question says so.
 
 130
-00:07:23,713 --> 00:07:28,000
-less the 5% that Bruin
-doesn't expect to collect.
+00:07:21,208 --> 00:07:23,691
+So it's revenue now, in Year 1,
 
 131
-00:07:28,000 --> 00:07:30,480
-That's $76,000.
+00:07:23,691 --> 00:07:27,928
+even though the students
+don't enroll until Year 2.
 
 132
-00:07:30,480 --> 00:07:33,712
-And the cash isn't due
-until March of Year 2,
+00:07:27,928 --> 00:07:29,608
+Is there a restriction?
 
 133
-00:07:33,712 --> 00:07:36,240
-so it's with donor restrictions.
+00:07:29,608 --> 00:07:30,328
+Yes.
 
 134
-00:07:36,240 --> 00:07:40,720
-The next promise depends on a
-match, and the donor can walk away.
+00:07:30,328 --> 00:07:32,488
+The money is for scholarships.
 
 135
-00:07:40,720 --> 00:07:44,000
-That's conditional, so it's zero for now.
+00:07:32,488 --> 00:07:37,368
+So it goes in the class with donor
+restrictions, and that's the answer.
 
 136
-00:07:44,160 --> 00:07:49,200
-The $30,000 of cash is revenue,
-but the donor didn't restrict it.
+00:07:37,368 --> 00:07:42,248
+In Year 2, when Polar awards the
+scholarships, it releases the money.
 
 137
-00:07:49,200 --> 00:07:51,440
-So it goes in the other class.
-
-138
-00:07:51,440 --> 00:07:54,560
-The answer is $76,000.
-
-139
-00:07:55,120 --> 00:07:57,360
+00:07:42,808 --> 00:07:44,648
 Now the wrong answers.
 
+138
+00:07:44,648 --> 00:07:48,911
+A liability is for money that
+Polar might have to give back,
+
+139
+00:07:48,911 --> 00:07:51,208
+and there's no condition here.
+
 140
-00:07:57,360 --> 00:08:01,920
-Zero says that a pledge with no
-stated purpose has no restriction.
+00:07:51,208 --> 00:07:54,888
+Without donor restrictions
+ignores what the donor said.
 
 141
-00:08:01,920 --> 00:08:04,240
-The wait is the restriction.
+00:07:54,888 --> 00:07:56,808
+And in the notes only?
 
 142
-00:08:04,240 --> 00:08:08,480
-$80,000 is the face amount, before the 5%.
+00:07:56,808 --> 00:08:00,328
+That's for a conditional promise
+that nobody has met yet.
 
 143
-00:08:08,480 --> 00:08:14,700
-And $126,000 counts the matching promise
-before anybody has met the match.
+00:08:00,328 --> 00:08:03,198
+This is cash, and there's
+nothing left to meet.
 
 144
-00:08:15,400 --> 00:08:20,907
+00:08:03,898 --> 00:08:09,405
 So ask two questions: is there a
 condition, and is there a restriction?
 
 145
-00:08:21,067 --> 00:08:23,951
+00:08:09,565 --> 00:08:12,449
 The full chapter is free on cpabear.com,
 
 146
-00:08:23,951 --> 00:08:27,467
+00:08:12,449 --> 00:08:15,965
 along with practice
 questions and simulations.
 
 147
-00:08:27,467 --> 00:08:32,302
+00:08:15,965 --> 00:08:20,801
 In the next video, the gifts are time,
 canned food, and a free warehouse,
 
 148
-00:08:32,302 --> 00:08:36,507
+00:08:20,801 --> 00:08:25,005
 and then a check that isn't
 meant for the charity at all.
 
 149
-00:08:36,507 --> 00:08:37,539
+00:08:25,005 --> 00:08:26,038
 See you there.

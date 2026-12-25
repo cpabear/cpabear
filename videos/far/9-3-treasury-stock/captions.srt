@@ -531,138 +531,124 @@ falls by the cash you paid,
 and there's never a gain or a loss.
 
 118
-00:07:16,703 --> 00:07:18,222
+00:07:16,703 --> 00:07:18,142
 Now you try one.
 
 119
-00:07:18,222 --> 00:07:20,142
+00:07:18,302 --> 00:07:20,222
 This question is from the book.
 
 120
-00:07:20,382 --> 00:07:25,436
-Bear Co. buys back 3,000 of its
-shares and sells them again in two
+00:07:20,462 --> 00:07:23,176
+Bear Co. buys back some of its shares,
 
 121
-00:07:25,436 --> 00:07:28,702
-batches, one above cost and one below.
+00:07:23,176 --> 00:07:26,302
+and later it sells half of them again.
 
 122
-00:07:28,862 --> 00:07:31,582
-How much comes out of retained earnings?
+00:07:26,302 --> 00:07:29,022
+This time, it's the par value method.
 
 123
-00:07:31,582 --> 00:07:34,062
-You won't need every number they give you.
+00:07:29,262 --> 00:07:33,982
+So ask yourself which of those
+days touches retained earnings.
 
 124
-00:07:34,062 --> 00:07:36,383
+00:07:33,982 --> 00:07:36,402
 Stop the video here, and work it out.
 
 125
-00:07:45,083 --> 00:07:50,900
-Bear uses the cost method, so the
-number that matters is the $40 it paid.
+00:07:45,102 --> 00:07:46,766
+Under the par value method,
 
 126
-00:07:50,900 --> 00:07:56,580
-The $10 par and the $25 issue price
-are only there to distract you.
+00:07:46,766 --> 00:07:50,791
+retained earnings takes its
+charge on the day of the buyback.
 
 127
-00:07:56,580 --> 00:08:00,620
-The first 1,000 shares sell at $46.
+00:07:51,031 --> 00:07:54,151
+Bear issued each share for $18.
 
 128
-00:08:00,620 --> 00:08:06,900
-That's $6 above cost, so $6,000
-goes into APIC from treasury stock.
+00:07:54,151 --> 00:07:56,608
+It pays $25 to get one back,
 
 129
-00:08:06,900 --> 00:08:10,300
-The other 2,000 sell at $35.
-
-130
-00:08:10,300 --> 00:08:15,860
-That's $5 below cost, so
-Bear is $10,000 short.
-
-131
-00:08:15,860 --> 00:08:20,340
-The APIC covers $6,000 of
-it, and then it's empty.
-
-132
-00:08:20,340 --> 00:08:24,260
-The last $4,000 comes out
+00:07:56,608 --> 00:08:00,871
+so the other $7 comes out
 of retained earnings.
 
+130
+00:08:00,871 --> 00:08:06,391
+And it bought back 2,000 of
+them, so that's $14,000.
+
+131
+00:08:06,391 --> 00:08:10,151
+The later sale at $30 is like a new issue.
+
+132
+00:08:10,151 --> 00:08:15,431
+Everything above par goes to APIC,
+and retained earnings doesn't move.
+
 133
-00:08:24,740 --> 00:08:26,500
+00:08:15,431 --> 00:08:17,591
 Now the wrong answers.
 
 134
-00:08:26,740 --> 00:08:30,426
-Zero takes the whole shortfall
-from the original APIC,
+00:08:17,591 --> 00:08:23,271
+$0 is the cost method, where a buyback
+never touches retained earnings.
 
 135
-00:08:30,426 --> 00:08:32,180
-and that's off limits.
+00:08:23,271 --> 00:08:28,196
+$7,000 counts only the 1,000
+shares that Bear still holds,
 
 136
-00:08:32,180 --> 00:08:35,084
-$10,000 goes straight to retained earnings
+00:08:28,196 --> 00:08:31,111
+but the charge was for all 2,000.
 
 137
-00:08:35,084 --> 00:08:37,700
-and skips the treasury stock APIC.
+00:08:31,111 --> 00:08:37,671
+And $9,000 treats the sale at $30 as
+a $5,000 gain, and takes that off.
 
 138
-00:08:37,700 --> 00:08:43,684
-And $45,000 is the par value
-method: $15 above the issue price,
+00:08:37,671 --> 00:08:40,836
+A company doesn't have a
+gain on its own shares.
 
 139
-00:08:43,684 --> 00:08:45,700
-times 3,000 shares.
-
-140
-00:08:45,700 --> 00:08:48,900
-The math is fine, but
-it's the wrong method.
-
-141
-00:08:49,060 --> 00:08:52,567
-So before you touch a
-number, find the method.
-
-142
-00:08:53,267 --> 00:08:55,263
+00:08:41,536 --> 00:08:43,532
 That's treasury stock.
 
-143
-00:08:55,263 --> 00:08:58,022
+140
+00:08:43,532 --> 00:08:46,291
 The full chapter is free on cpabear.com,
 
-144
-00:08:58,022 --> 00:09:02,598
+141
+00:08:46,291 --> 00:08:50,867
 along with practice questions and
 a simulation that takes a company
 
-145
-00:09:02,598 --> 00:09:05,503
+142
+00:08:50,867 --> 00:08:53,772
 through a whole year of equity entries.
 
-146
-00:09:05,503 --> 00:09:10,265
+143
+00:08:53,772 --> 00:08:58,534
 In the next video, the company gives
 something back to its stockholders:
 
-147
-00:09:10,265 --> 00:09:12,703
+144
+00:08:58,534 --> 00:09:00,972
 cash, property, or more stock.
 
-148
-00:09:12,703 --> 00:09:13,785
+145
+00:09:00,972 --> 00:09:02,053
 See you there.

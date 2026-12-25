@@ -446,115 +446,124 @@ And joint costs can be split only if
 the activity passes all three tests.
 
 100
-00:05:58,835 --> 00:06:00,913
+00:05:58,835 --> 00:06:01,067
 Now you try one from the book.
 
 101
-00:06:00,913 --> 00:06:03,343
-It's a mailing, it does two jobs,
+00:06:01,067 --> 00:06:03,493
+An animal shelter mails a brochure,
 
 102
-00:06:03,343 --> 00:06:06,593
-and there's a percentage in the question.
+00:06:03,493 --> 00:06:07,547
+and it wants to call part of
+the cost a program expense.
 
 103
-00:06:06,593 --> 00:06:10,273
-Before you use the percentage,
-check the three tests.
+00:06:07,547 --> 00:06:10,027
+One of these facts won't let it.
 
 104
-00:06:10,273 --> 00:06:12,813
-Stop the video here, and work it out.
+00:06:10,027 --> 00:06:12,987
+Hold each one up against the three tests.
 
 105
-00:06:21,513 --> 00:06:23,247
-Run the three tests.
+00:06:12,987 --> 00:06:15,514
+Stop the video here, and work it out.
 
 106
-00:06:23,247 --> 00:06:27,527
-The letter asks parents to read
-to their children every day.
+00:06:24,214 --> 00:06:26,606
+Look for the fact that fails a test.
 
 107
-00:06:27,527 --> 00:06:31,407
-That can pass the purpose test,
-and the content test, too.
+00:06:26,606 --> 00:06:28,286
+It's the last one.
 
 108
-00:06:31,407 --> 00:06:33,647
-But look at the audience.
+00:06:28,286 --> 00:06:32,459
+If the only thing the brochure
+asks people to do is send money,
 
 109
-00:06:33,647 --> 00:06:38,180
-Bruin picked these people only because
-they'd given to similar charities,
+00:06:32,459 --> 00:06:36,286
+then it never asks for anything
+that helps the animals.
 
 110
-00:06:38,180 --> 00:06:40,567
-not because they have young children.
+00:06:36,286 --> 00:06:41,086
+That fails the purpose test,
+and it fails the content test.
 
 111
-00:06:40,567 --> 00:06:44,127
-That fails, and one failure is enough.
+00:06:41,246 --> 00:06:43,646
+It doesn't matter who got the brochure,
 
 112
-00:06:44,127 --> 00:06:47,087
-So none of it is a program expense.
+00:06:43,646 --> 00:06:46,526
+because failing one test is enough.
 
 113
-00:06:47,087 --> 00:06:50,847
-All $90,000 is fundraising.
+00:06:46,526 --> 00:06:49,006
+All of the cost is fundraising.
 
 114
-00:06:50,847 --> 00:06:52,847
-Now the wrong answers.
+00:06:49,006 --> 00:06:51,086
+The other three facts are fine.
 
 115
-00:06:52,847 --> 00:06:55,724
-$36,000 takes 40% of the cost,
+00:06:51,086 --> 00:06:54,657
+People who just adopted a pet
+can use advice about pets,
 
 116
-00:06:55,724 --> 00:06:59,887
-and that's right only
-if the mailing passes.
+00:06:54,657 --> 00:06:56,526
+so that's a good audience.
 
 117
-00:06:59,887 --> 00:07:05,927
-$54,000 takes the other 60%, which
-isn't even the educational part.
+00:06:56,526 --> 00:07:00,419
+Asking readers to have their pets
+spayed or neutered is an action that
 
 118
-00:07:05,927 --> 00:07:09,277
-And $90,000 calls the
-whole mailing a program,
+00:07:00,419 --> 00:07:01,646
+helps the mission.
 
 119
-00:07:09,277 --> 00:07:12,101
-even though it asks for donations.
+00:07:01,646 --> 00:07:04,766
+And a reply card for donations is allowed.
 
 120
-00:07:12,801 --> 00:07:17,260
+00:07:04,766 --> 00:07:08,446
+A mailing that does two
+jobs always asks for money.
+
+121
+00:07:08,446 --> 00:07:11,458
+It just can't be the
+only thing it asks for.
+
+122
+00:07:12,158 --> 00:07:16,617
 So that's how one mailing can move
 the number donors care about.
 
-121
-00:07:17,260 --> 00:07:20,050
+123
+00:07:16,617 --> 00:07:19,406
 The full chapter is free on cpabear.com,
 
-122
-00:07:20,050 --> 00:07:23,660
+124
+00:07:19,406 --> 00:07:23,017
 along with practice
 questions and simulations.
 
-123
-00:07:23,660 --> 00:07:27,907
+125
+00:07:23,017 --> 00:07:27,263
 In the next video, we'll take a trial
 balance that balances perfectly,
 
-124
-00:07:27,907 --> 00:07:30,460
+126
+00:07:27,263 --> 00:07:29,817
 and find eight things wrong with it.
 
-125
-00:07:30,460 --> 00:07:31,544
+127
+00:07:29,817 --> 00:07:30,900
 See you there.

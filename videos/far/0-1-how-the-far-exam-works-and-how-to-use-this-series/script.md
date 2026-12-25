@@ -85,18 +85,18 @@ So what's a simulation? A multiple-choice question gives you a few facts and fou
 # The exam covers three areas
 [left 42]
 svg h=640
-<g data-at="a1" data-fx="fade"><path d="M334.9 10.0A310 310 0 0 1 583.6 498.3L466.3 413.0A165 165 0 0 0 334.9 155.1Z" style="fill:var(--line)" />
-<text x="542" y="212" text-anchor="middle" font-weight="600">Area I</text><text x="542" y="254" text-anchor="middle">30-40%</text></g>
-<g data-at="a2" data-fx="fade"><path d="M577.9 506.1A310 310 0 0 1 36.7 420.4L174.6 375.6A165 165 0 0 0 460.6 420.9Z" style="fill:var(--line)" />
-<text x="293" y="555" text-anchor="middle" font-weight="600">Area II</text><text x="293" y="597" text-anchor="middle">30-40%</text></g>
-<g data-at="a3" data-fx="fade"><path d="M33.7 411.2A310 310 0 0 1 325.1 10.0L325.1 155.1A165 165 0 0 0 171.6 366.3Z" style="fill:var(--line)" />
-<text x="138" y="180" text-anchor="middle" font-weight="600">Area III</text><text x="138" y="222" text-anchor="middle">25-35%</text></g>
-<g data-at="none"><text x="330" y="310" text-anchor="middle" font-weight="600">None of them</text><text x="330" y="356" text-anchor="middle" font-weight="600">is small</text></g>
+<g data-at="a1" data-fx="fade"><path d="M316.0 8.0A312 312 0 0 1 566.7 500.1L427.6 399.0A140 140 0 0 0 316.0 180.1Z" style="fill:var(--text)" />
+<text x="513" y="209" text-anchor="middle" font-weight="600" style="fill:#ffffff">Area I</text><text x="513" y="253" text-anchor="middle" style="fill:#ffffff">30-40%</text></g>
+<g data-at="a2" data-fx="fade"><path d="M562.0 506.6A312 312 0 0 1 16.5 420.2L180.1 367.0A140 140 0 0 0 422.9 405.5Z" style="fill:var(--text)" />
+<text x="277" y="535" text-anchor="middle" font-weight="600" style="fill:#ffffff">Area II</text><text x="277" y="579" text-anchor="middle" style="fill:#ffffff">30-40%</text></g>
+<g data-at="a3" data-fx="fade"><path d="M14.1 412.6A312 312 0 0 1 308.0 8.0L308.0 180.1A140 140 0 0 0 177.7 359.4Z" style="fill:var(--text)" />
+<text x="129" y="179" text-anchor="middle" font-weight="600" style="fill:#ffffff">Area III</text><text x="129" y="223" text-anchor="middle" style="fill:#ffffff">25-35%</text></g>
 [right]
 list plain
 - @a1 Area I: Financial reporting ;; The statements, not-for-profits, governments, public companies
 - @a2 Area II: Balance sheet accounts ;; Cash, inventory, equipment, investments, debt, equity
 - @a3 Area III: Transactions ;; Revenue, leases, income taxes, error corrections
+text @none None of them is small.
 ```
 
 What's on it? The AICPA, which writes the exam, publishes a blueprint of it. This series follows the one for 2027, and it splits FAR into three areas. [a1] The first is financial reporting. That's the statements themselves, along with not-for-profits, state and local governments, and public companies. It's 30 to 40% of the exam. [a2] The second takes the accounts on a balance sheet one at a time: cash, inventory, equipment, investments, debt, and equity. That's another 30 to 40%. [a3] And the third is transactions, such as revenue, leases, and income taxes. That's 25 to 35%. [none] So there's no small area that you can afford to skip. Give each topic time to match its weight. Three weeks on governments, and no time left for revenue, would be a bad trade.

@@ -507,114 +507,102 @@ And a board vote never
 makes money restricted.
 
 113
-00:06:46,128 --> 00:06:48,128
+00:06:46,128 --> 00:06:48,368
 Now you try one from the book.
 
 114
-00:06:48,128 --> 00:06:52,426
-It's a pledge again, but this one
-is paid in three installments,
+00:06:48,368 --> 00:06:53,608
+Another bookkeeper made four errors,
+and you've seen all four kinds.
 
 115
-00:06:52,426 --> 00:06:54,688
-so you'll need an annuity factor.
+00:06:53,608 --> 00:06:58,048
+This time, you only want to know
+which one changes the total.
 
 116
-00:06:54,688 --> 00:06:56,248
-They give you two of them.
-
-117
-00:06:56,248 --> 00:06:57,568
-Pick carefully.
-
-118
-00:06:57,568 --> 00:07:00,099
+00:06:58,048 --> 00:07:00,574
 Stop the video here, and work it out.
 
+117
+00:07:09,274 --> 00:07:12,856
+Moving money between classes
+can't change the total,
+
+118
+00:07:12,856 --> 00:07:16,474
+so look for the error
+that isn't about a class.
+
 119
-00:07:08,799 --> 00:07:11,999
-Each installment is $80,000,
+00:07:16,474 --> 00:07:20,634
+The board's reserve goes back to the
+class without donor restrictions.
 
 120
-00:07:11,999 --> 00:07:15,999
-but Grizzly expects to
-collect only 95% of it.
+00:07:20,634 --> 00:07:22,554
+The total stays the same.
 
 121
-00:07:15,999 --> 00:07:19,359
-That's $76,000 a year.
+00:07:22,714 --> 00:07:26,474
+The endowment gift goes to the
+class with donor restrictions.
 
 122
-00:07:19,359 --> 00:07:20,719
-Now the factor.
+00:07:26,474 --> 00:07:28,954
+Again, the total stays the same.
 
 123
-00:07:20,719 --> 00:07:25,399
-The first payment comes a year from
-now, so it's an ordinary annuity,
+00:07:29,114 --> 00:07:33,034
+The release takes money out of one
+class, and puts it in the other.
 
 124
-00:07:25,399 --> 00:07:29,359
-and the factor is 2.673012.
+00:07:33,034 --> 00:07:34,634
+It's the same story.
 
 125
-00:07:29,359 --> 00:07:34,479
-Multiply, and you get $203,149.
+00:07:34,634 --> 00:07:36,542
+But the grant is conditional,
 
 126
-00:07:34,479 --> 00:07:36,319
-Now the wrong answers.
+00:07:36,542 --> 00:07:40,074
+so the money that came in
+early isn't revenue at all.
 
 127
-00:07:36,319 --> 00:07:40,557
-$201,841 discounts the
-full payments first,
+00:07:40,074 --> 00:07:42,234
+It's a refundable advance.
 
 128
-00:07:40,557 --> 00:07:46,319
-and then takes off the whole
-$12,000 that it won't collect.
+00:07:42,394 --> 00:07:46,548
+Liabilities go up, and
+total net assets go down.
 
 129
-00:07:46,319 --> 00:07:48,159
-That's the wrong order.
-
-130
-00:07:48,159 --> 00:07:54,639
-$213,841 forgets about the 5% completely.
-
-131
-00:07:54,639 --> 00:07:58,674
-And $215,338 uses the annuity due factor,
-
-132
-00:07:58,674 --> 00:08:02,436
-as if the first payment came today.
-
-133
-00:08:03,136 --> 00:08:06,083
+00:07:47,248 --> 00:07:50,195
 That's the whole statement, fixed.
 
-134
-00:08:06,083 --> 00:08:10,077
+130
+00:07:50,195 --> 00:07:54,189
 The chapter on cpabear.com
 works through a bigger one,
 
-135
-00:08:10,077 --> 00:08:13,843
+131
+00:07:54,189 --> 00:07:57,955
 with the entry for every
 mistake, and it's free.
 
-136
-00:08:13,843 --> 00:08:17,676
+132
+00:07:57,955 --> 00:08:01,787
 In the next video, a college gets
 two checks for the same building,
 
-137
-00:08:17,676 --> 00:08:21,523
+133
+00:08:01,787 --> 00:08:05,635
 and they land in different parts
 of the statement of cash flows.
 
-138
-00:08:21,523 --> 00:08:22,596
+134
+00:08:05,635 --> 00:08:06,708
 See you there.

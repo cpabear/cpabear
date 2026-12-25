@@ -457,118 +457,118 @@ year, or a grace period in which
 it'll probably fix the problem.
 
 103
-00:06:14,852 --> 00:06:16,524
+00:06:14,852 --> 00:06:17,009
 Now you try one from the book.
 
 104
-00:06:16,524 --> 00:06:21,356
-Kodiak's agreement asks for times
-interest earned of at least 3,
+00:06:17,009 --> 00:06:20,564
+Sloth Security wants to know
+its times interest earned,
 
 105
-00:06:21,356 --> 00:06:24,284
-and it tells you how to define it.
+00:06:20,564 --> 00:06:23,249
+which is the ratio that Bear failed.
 
 106
-00:06:24,444 --> 00:06:28,924
-The question gives you more numbers
-than you need, so choose carefully.
+00:06:23,409 --> 00:06:27,009
+You get four numbers, and
+you don't need all of them.
 
 107
-00:06:29,084 --> 00:06:31,483
+00:06:27,009 --> 00:06:29,400
 Stop the video here, and work it out.
 
 108
-00:06:40,183 --> 00:06:43,849
-The agreement says earnings
-before interest and taxes,
+00:06:38,100 --> 00:06:41,298
+You need earnings before
+interest and taxes,
 
 109
-00:06:43,849 --> 00:06:46,622
-and the question gives you net income.
+00:06:41,298 --> 00:06:43,700
+so build it up from net income.
 
 110
-00:06:46,622 --> 00:06:48,142
-So build it.
+00:06:43,700 --> 00:06:46,340
+That's $210,000.
 
 111
-00:06:48,142 --> 00:06:51,662
-Net income is $180,000.
+00:06:46,340 --> 00:06:49,860
+Add back the income tax, $70,000.
 
 112
-00:06:51,662 --> 00:06:55,182
-Add back the income tax, $60,000.
+00:06:49,860 --> 00:06:52,980
+Add back the interest, $40,000.
 
 113
-00:06:55,182 --> 00:06:58,382
-Add back the interest, $80,000.
-
-114
-00:06:58,382 --> 00:07:01,262
+00:06:52,980 --> 00:06:55,940
 That's $320,000.
 
+114
+00:06:55,940 --> 00:06:58,740
+Divide by the interest, and you get 8.
+
 115
-00:07:01,262 --> 00:07:04,142
-Divide by the interest, and you get 4.
+00:06:58,740 --> 00:07:03,140
+If a lender asked Sloth for at
+least 3, it would pass easily.
 
 116
-00:07:04,142 --> 00:07:08,302
-The minimum is 3, so Kodiak passes.
-
-117
-00:07:08,302 --> 00:07:10,062
+00:07:03,700 --> 00:07:05,700
 Now the wrong answers.
 
+117
+00:07:05,700 --> 00:07:09,780
+5.25 uses net income as it is.
+
 118
-00:07:10,062 --> 00:07:16,222
-2.25 uses net income as it is, and
-Kodiak would look like it failed.
+00:07:09,780 --> 00:07:13,380
+7 adds back the tax, but not the interest.
 
 119
-00:07:16,222 --> 00:07:19,742
-3 adds back the tax, but not the interest.
+00:07:13,380 --> 00:07:17,380
+And 8.75 adds back depreciation, too.
 
 120
-00:07:19,742 --> 00:07:24,062
-And 3.25 adds back the
-interest, but not the tax.
+00:07:17,380 --> 00:07:21,380
+Depreciation isn't interest,
+and it isn't a tax.
 
 121
-00:07:24,062 --> 00:07:28,222
-The dividends and the current ratio
-are only there to distract you.
+00:07:21,380 --> 00:07:23,905
+It's a regular expense, so it stays in,
 
 122
-00:07:28,222 --> 00:07:30,086
-This covenant doesn't use them.
+00:07:23,905 --> 00:07:27,208
+unless the loan agreement
+says something else.
 
 123
-00:07:30,786 --> 00:07:35,947
+00:07:27,908 --> 00:07:33,070
 That's debt covenants, and that's the
 end of the unit on long-term debt.
 
 124
-00:07:35,947 --> 00:07:38,659
+00:07:33,070 --> 00:07:35,782
 The full chapter is free on cpabear.com,
 
 125
-00:07:38,659 --> 00:07:43,091
+00:07:35,782 --> 00:07:40,213
 along with practice questions and
 a simulation with a whole credit
 
 126
-00:07:43,091 --> 00:07:44,387
+00:07:40,213 --> 00:07:41,510
 agreement to check.
 
 127
-00:07:44,387 --> 00:07:48,218
+00:07:41,510 --> 00:07:45,340
 In the next video, we'll
 move from lenders to owners,
 
 128
-00:07:48,218 --> 00:07:49,787
+00:07:45,340 --> 00:07:46,910
 and issue some stock.
 
 129
-00:07:49,787 --> 00:07:50,786
+00:07:46,910 --> 00:07:47,909
 See you there.

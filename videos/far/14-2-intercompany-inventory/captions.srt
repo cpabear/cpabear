@@ -465,118 +465,122 @@ When the subsidiary sold,
 the other owners share it.
 
 105
-00:06:13,866 --> 00:06:16,023
+00:06:13,866 --> 00:06:15,915
 Now you try one from the book.
 
 106
-00:06:16,023 --> 00:06:21,383
-Bear Co. sells goods to Polar Co.,
-and Polar still has some of them.
+00:06:16,155 --> 00:06:19,486
+Polar Co. sells goods to
+its parent, Bear Co.,
 
 107
-00:06:21,543 --> 00:06:24,263
-You want the group's cost of goods sold.
+00:06:19,486 --> 00:06:22,155
+and Bear still has some of them.
 
 108
-00:06:24,263 --> 00:06:26,423
-Take the two steps in order.
+00:06:22,395 --> 00:06:25,355
+You want what those goods cost the group.
 
 109
-00:06:26,423 --> 00:06:28,962
-Stop the video here, and work it out.
+00:06:25,355 --> 00:06:27,713
+Check what the 20% is a percentage of,
 
 110
-00:06:37,662 --> 00:06:43,262
-Start with both companies,
-$600,000 and $400,000.
+00:06:27,713 --> 00:06:30,955
+and don't use a number
+just because it's there.
 
 111
-00:06:43,262 --> 00:06:45,662
-That's a million dollars.
+00:06:31,195 --> 00:06:33,550
+Stop the video here, and work it out.
 
 112
-00:06:45,662 --> 00:06:50,862
-Step 1: take out the whole sale, $150,000.
+00:06:42,250 --> 00:06:47,410
+Bear carries the goods at
+what it paid Polar, $90,000.
 
 113
-00:06:50,862 --> 00:06:53,822
-Step 2: the profit on the shelf.
+00:06:47,410 --> 00:06:51,530
+Polar earns a gross margin
+of 20% on its sales.
 
 114
-00:06:53,822 --> 00:07:00,150
-Bear made $50,000 on the sale, and
-Polar still has 30% of the goods,
+00:06:51,530 --> 00:06:57,250
+That's a percentage of the price,
+so take 20% of the $90,000.
 
 115
-00:07:00,150 --> 00:07:03,102
-so $15,000 hasn't been earned.
+00:06:57,250 --> 00:07:01,370
+$18,000 is profit that the
+group hasn't earned yet.
 
 116
-00:07:03,102 --> 00:07:03,902
-Add it.
+00:07:01,370 --> 00:07:06,170
+Take it out, and the goods
+cost the group $72,000.
 
 117
-00:07:03,902 --> 00:07:07,022
-That's $865,000.
-
-118
-00:07:07,502 --> 00:07:09,422
+00:07:06,170 --> 00:07:08,090
 Now the wrong answers.
 
+118
+00:07:08,090 --> 00:07:15,450
+$75,000 divides by 1.2, and that's
+for a markup of 20% on cost.
+
 119
-00:07:09,422 --> 00:07:13,721
-$900,000 adds back all
-$50,000 of the profit,
+00:07:15,450 --> 00:07:23,690
+$77,400 takes out only 70% of the
+profit, because Bear owns 70% of Polar.
 
 120
-00:07:13,721 --> 00:07:18,942
-but 70% of the goods are gone,
-and that profit is real.
+00:07:23,690 --> 00:07:25,770
+But all of it has to come out.
 
 121
-00:07:18,942 --> 00:07:24,142
-A million dollars takes out nothing,
-as if the group could sell to itself.
+00:07:25,770 --> 00:07:28,730
+The percentage only
+decides who gives it up.
 
 122
-00:07:24,142 --> 00:07:29,902
-And $1,015,000 does step
-2, but forgets step 1.
+00:07:28,730 --> 00:07:33,050
+And $90,000 leaves Polar's
+profit in the inventory.
 
 123
-00:07:29,902 --> 00:07:32,382
-The 80% was there to tempt you.
+00:07:33,050 --> 00:07:35,930
+The $300,000 of sales for the year?
 
 124
-00:07:32,382 --> 00:07:34,252
-It doesn't change anything here.
+00:07:35,930 --> 00:07:37,204
+You didn't need it.
 
 125
-00:07:34,952 --> 00:07:37,352
+00:07:37,904 --> 00:07:40,304
 That's intercompany inventory.
 
 126
-00:07:37,352 --> 00:07:40,235
+00:07:40,304 --> 00:07:43,187
 The full chapter is free on cpabear.com,
 
 127
-00:07:40,235 --> 00:07:43,540
+00:07:43,187 --> 00:07:46,492
 along with practice
 questions and a simulation
 
 128
-00:07:43,540 --> 00:07:46,312
+00:07:46,492 --> 00:07:49,264
 with sales going in both directions.
 
 129
-00:07:46,312 --> 00:07:50,254
+00:07:49,264 --> 00:07:53,206
 In the next video, the thing they
 sell each other is a machine,
 
 130
-00:07:50,254 --> 00:07:52,712
+00:07:53,206 --> 00:07:55,664
 and it stays in the group for years.
 
 131
-00:07:52,712 --> 00:07:53,775
+00:07:55,664 --> 00:07:56,727
 See you there.

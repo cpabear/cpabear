@@ -559,133 +559,129 @@ and the gain is the old debt minus
 the fair value of the new one.
 
 124
-00:07:35,396 --> 00:07:37,624
+00:07:35,396 --> 00:07:37,796
 Now you try one from the book.
 
 125
-00:07:37,624 --> 00:07:39,774
-Grizzly's lender lowers its rate,
+00:07:37,796 --> 00:07:39,861
+Panda Industries is in trouble,
 
 126
-00:07:39,774 --> 00:07:43,784
-and the question gives you two
-values for the new payments.
+00:07:39,861 --> 00:07:43,876
+and its bank takes some land
+and calls the debt settled.
 
 127
-00:07:43,784 --> 00:07:48,024
-Ask the two questions in order, and
-you'll know which value to use.
+00:07:44,116 --> 00:07:46,596
+There are two gains hiding in there.
 
 128
-00:07:48,024 --> 00:07:50,564
-Stop the video here, and work it out.
+00:07:46,756 --> 00:07:50,676
+Read the last sentence, and make sure
+that you give them the right one.
 
 129
-00:07:59,264 --> 00:08:02,784
-First, is Grizzly in financial difficulty?
+00:07:50,676 --> 00:07:53,046
+Stop the video here, and work it out.
 
 130
-00:08:02,784 --> 00:08:05,115
-The question says that it isn't,
+00:08:01,746 --> 00:08:06,602
+Panda is in financial difficulty,
+and it's giving up an asset,
 
 131
-00:08:05,115 --> 00:08:08,304
-so this isn't a troubled
-debt restructuring.
+00:08:06,602 --> 00:08:08,577
+so use the fair value.
 
 132
-00:08:08,304 --> 00:08:10,384
-Now the 10% test.
+00:08:08,577 --> 00:08:10,417
+Start with what it owes.
 
 133
-00:08:10,384 --> 00:08:14,510
-The note was issued at par,
-so at the original 9%,
+00:08:10,417 --> 00:08:18,737
+The note is $600,000, and there's
+$60,000 of interest, so that's $660,000.
 
 134
-00:08:14,510 --> 00:08:17,664
-the old payments are worth $1 million.
+00:08:18,737 --> 00:08:23,057
+The land is on Panda's books at $350,000.
 
 135
-00:08:17,664 --> 00:08:23,224
-At the same 9%, the new
-ones are worth $919,000.
+00:08:23,057 --> 00:08:27,937
+First, bring it up to its
+fair value of $480,000.
 
 136
-00:08:23,224 --> 00:08:26,064
-They differ by $81,000.
+00:08:27,937 --> 00:08:31,777
+That's a $130,000 gain on the land.
 
 137
-00:08:26,064 --> 00:08:29,984
-That's 8.1%, and it's under the line.
+00:08:31,777 --> 00:08:35,937
+Then compare that $480,000 with the debt.
 
 138
-00:08:29,984 --> 00:08:34,144
-So this is a modification,
-and the gain is zero.
+00:08:35,937 --> 00:08:40,257
+The other $180,000 is the
+gain on restructuring,
 
 139
-00:08:34,144 --> 00:08:35,984
-Now the wrong answers.
+00:08:40,257 --> 00:08:42,257
+and that's the one they asked for.
 
 140
-00:08:35,984 --> 00:08:39,143
-$17,000 uses the fair value of the note,
+00:08:42,737 --> 00:08:44,497
+Now the wrong answers.
 
 141
-00:08:39,143 --> 00:08:42,304
-which only matters in an extinguishment.
+00:08:44,657 --> 00:08:49,537
+$120,000 leaves out the
+$60,000 of interest.
 
 142
-00:08:42,304 --> 00:08:45,424
-$81,000 is the difference in the test.
+00:08:49,537 --> 00:08:52,577
+Panda owed that, too, and now it doesn't.
 
 143
-00:08:45,424 --> 00:08:49,304
-It tells you which path to
-take, and it isn't a gain.
+00:08:52,737 --> 00:08:57,857
+$130,000 is a real gain, but
+it's the one on the land.
 
 144
-00:08:49,304 --> 00:08:53,836
-And $100,000 is the interest
-that Grizzly will save,
+00:08:57,857 --> 00:09:01,737
+And $310,000 adds the two together.
 
 145
-00:08:53,836 --> 00:08:56,224
-2.5% a year for four years.
+00:09:01,737 --> 00:09:04,811
+They're reported separately,
+so keep them apart.
 
 146
-00:08:56,224 --> 00:09:00,175
-It shows up as lower interest
-expense, one year at a time.
-
-147
-00:09:00,875 --> 00:09:03,195
+00:09:05,511 --> 00:09:07,831
 That's how to sort out a change in debt.
 
-148
-00:09:03,195 --> 00:09:05,921
+147
+00:09:07,831 --> 00:09:10,557
 The full chapter is free on cpabear.com,
 
-149
-00:09:05,921 --> 00:09:10,839
+148
+00:09:10,557 --> 00:09:15,475
 along with practice questions and a
 simulation that puts several of these
 
-150
-00:09:10,839 --> 00:09:12,475
+149
+00:09:15,475 --> 00:09:17,111
 changes side by side.
 
-151
-00:09:12,475 --> 00:09:16,395
+150
+00:09:17,111 --> 00:09:21,031
 In the next video, we'll look at
 the promises that come with a loan,
 
-152
-00:09:16,395 --> 00:09:20,795
+151
+00:09:21,031 --> 00:09:25,431
 and what happens when a company
 breaks one without missing a payment.
 
-153
-00:09:20,795 --> 00:09:21,841
+152
+00:09:25,431 --> 00:09:26,477
 See you there.

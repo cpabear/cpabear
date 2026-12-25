@@ -16,7 +16,7 @@
 
 :root {
   --text: #1c1e21; --quiet: #606770; --line: #dadde1; --track: #ebedf0;
---green: #00ab4f; --green-text: #007f38; --tint: #d3ffd9;
+--green: #00ab4f; --green-text: #007f38; --tint: #d3ffd9; --marker: #b4f7c1;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { background: #ffffff; }
@@ -141,7 +141,9 @@ tbody td { border-bottom: 1px solid var(--line); } tbody tr:last-child td { bord
 tr.total td, tr.double td { font-weight: 600; border-top: 2px solid var(--text); } tr.double td, tbody tr.double.last td { border-bottom: 6px double var(--text); }
 tr:has(+ tr.total) td, tr:has(+ tr.double) td { border-bottom: 0; }
 tr.label td { font-weight: 600; } tr.quiet td { color: var(--quiet); }
-tr .hl { position: absolute; inset: 0 -0.4em; z-index: -1; background: var(--tint); transform-origin: left center; }
+/* A row that lights up: a marker under its words, clear of the table's lines. --low is how far the marker's foot sits above the bottom of the letters' box, which puts it 0.06em under the baseline in either typeface. */
+.lit { --low: 0.18em; margin: 0 -0.14em; padding: 0 0.14em; background: linear-gradient(0deg, transparent var(--low), var(--marker) var(--low) calc(var(--low) + 0.41em), transparent 0) no-repeat left; }
+.doc .lit { --low: 0.275em; }
 td .sub { display: block; }
 .cap { margin-bottom: 0.5em; font-weight: 600; }
 .cap .sub { display: inline; margin-left: 0.5em; }
@@ -155,14 +157,13 @@ td .sub { display: block; }
 .ta .side { padding: 0.5em 0.9em 0.3em 0; } .ta .side + .side { padding: 0.5em 0 0.3em 0.9em; border-left: 3px solid var(--text); }
 .ta .te { position: relative; display: flex; justify-content: space-between; gap: 0.6em; padding: 0.25em 0; }
 .ta .te > span:first-child { color: var(--quiet); } .ta .te.total { margin-top: 0.3em; padding-top: 0.4em; border-top: 2px solid var(--text); font-weight: 600; } .ta .te.total > span:first-child { color: inherit; }
-.ta .te .hl { position: absolute; inset: 0 -0.3em; z-index: -1; background: var(--tint); border-radius: 0.2em; }
 .recap { grid-template-columns: max-content 1fr 1fr; } .recap.wide { grid-template-columns: max-content 1fr; }
 .recap b { font-weight: inherit; } /* the two columns are enough to tell a step from its result */
 
 /* A paper document, the one thing with an outline, for when the lesson is what a document says */
 .doc { position: relative; z-index: 0; padding: 1.1em 1.3em; border-radius: 8px; box-shadow: 0 6px 34px rgb(28 30 33 / 14%); font-family: "Source Serif 4", serif; background: #ffffff; }
 .doc h3 { font-size: 1em; } .doc h3 + .sub, .doc h3:last-of-type { margin-bottom: 0.5em; } .doc h3:has(+ .sub) { margin-bottom: 0; }
-.doc .dl { position: relative; display: flex; justify-content: space-between; gap: 1em; padding: 0.25em 0; } .doc .dl .hl { position: absolute; inset: 0 -0.35em; z-index: -1; background: var(--tint); border-radius: 0.2em; transform-origin: left center; } .doc .dl.total { border-top: 2px solid var(--text); font-weight: 600; } .doc .dl.label { font-weight: 600; }
+.doc .dl { position: relative; display: flex; justify-content: space-between; gap: 1em; padding: 0.25em 0; } .doc .dl.total { border-top: 2px solid var(--text); font-weight: 600; } .doc .dl.label { font-weight: 600; }
 
 /* Charts */
 .stk .bar { position: relative; height: 76px; margin-top: 0.45em; } .stk .bar:first-child { margin-top: 0; }

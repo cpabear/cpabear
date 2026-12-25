@@ -136,7 +136,7 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 | `list numbers` | Steps or tests in order, set as a table. When every item has a second part (`- @a Allocate the price ;; A share for each promise`), those stand in a column of their own, so give one to all or to none |
 | `cards` | Two to four columns, each with an icon: `- @a :landmark: Bank ;; Lends $500,000`. `join=+` puts a sign between them. Keep each to a few words |
 | `buckets` | Two or three columns, with a thin line between them, each with a heading and items: `- @a Operating ;; Day to day`, then `  - @b Wages paid` indented two spaces |
-| `table Item \| Year 1 \| Year 2` | A table. The first cell heads the first column. Columns of amounts line up on the right by themselves. `tight` brings the rows closer. Rows: `- @a Cost \| $400 \| @b $300`. Flags: `(total)`, `(double)`, `(label)`, `(quiet)`, `(hl)` or `(hl@cue)` to light a row |
+| `table Item \| Year 1 \| Year 2` | A table. The first cell heads the first column. Columns of amounts line up on the right by themselves. `tight` brings the rows closer. Rows: `- @a Cost \| $400 \| @b $300`. Flags: `(total)`, `(double)`, `(label)`, `(quiet)`, `(hl)` or `(hl@cue)` to run a green marker under a row's words |
 | `statement Polar Co. ;; Balance sheet \| Year 2 \| Year 1` | A financial statement, with the same rows. `>` indents a line |
 | `journal June 30, Year 1` | A journal entry: `- @a Dr Cash \| 500`, `- @b Cr Notes payable \| 500` |
 | `tacct Allowance` | A T account: `- @a left Write-offs \| 300`, `- @b right (total) Ending balance \| 900` |

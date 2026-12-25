@@ -509,136 +509,130 @@ retained earnings, net of tax.
 And this year's income is never touched.
 
 112
-00:06:22,665 --> 00:06:24,618
+00:06:22,665 --> 00:06:24,261
 Now you try one from the book.
 
 113
-00:06:24,618 --> 00:06:29,299
-Polar Co. finds two errors
-in Year 3: one from Year 1,
+00:06:24,261 --> 00:06:30,501
+Bear Co. misses some goods in its
+count, and nobody ever finds out.
 
 114
-00:06:29,299 --> 00:06:32,338
-and one from the end of Year 2.
+00:06:30,501 --> 00:06:34,661
+Follow the mistake through both
+years, one line at a time.
 
 115
-00:06:32,498 --> 00:06:35,858
-For each one, ask whether
-it has reversed yet.
-
-116
-00:06:36,018 --> 00:06:38,543
+00:06:34,661 --> 00:06:37,200
 Stop the video here, and work it out.
 
+116
+00:06:45,900 --> 00:06:50,220
+Bear left $15,000 of
+goods out of its count.
+
 117
-00:06:47,243 --> 00:06:49,224
-Take them one at a time.
+00:06:50,220 --> 00:06:54,220
+So ending inventory in Year 1 is too low.
 
 118
-00:06:49,224 --> 00:06:54,371
-The $50,000 of missing depreciation
-won't reverse until the equipment is
+00:06:54,220 --> 00:06:58,380
+The missing goods end up in cost
+of goods sold, which is too high,
 
 119
-00:06:54,371 --> 00:06:57,944
-gone, so retained earnings
-is still too high.
+00:06:58,380 --> 00:07:00,940
+and net income is too low.
 
 120
-00:06:58,104 --> 00:07:04,344
-Take out 25% for tax, and that's $37,500.
+00:07:00,940 --> 00:07:04,037
+Now Year 2 starts with that same count,
 
 121
-00:07:04,344 --> 00:07:05,864
-Now the inventory.
+00:07:04,037 --> 00:07:07,260
+so its beginning inventory is too low.
 
 122
-00:07:05,864 --> 00:07:09,638
-It was $20,000 too high
-at the end of Year 2,
+00:07:07,260 --> 00:07:10,060
+The count at the end of Year 2 is right.
 
 123
-00:07:09,638 --> 00:07:12,424
-so Year 2's income was too high.
+00:07:10,060 --> 00:07:15,011
+That makes cost of goods sold too
+low, and net income too high,
 
 124
-00:07:12,424 --> 00:07:13,944
-Has it reversed?
+00:07:15,011 --> 00:07:17,340
+by the same $15,000.
 
 125
-00:07:13,944 --> 00:07:14,984
-Not yet.
+00:07:17,340 --> 00:07:20,860
+So it's understated, and then overstated.
 
 126
-00:07:14,984 --> 00:07:19,544
-That happens when Year 3 closes,
-and we're at the start of Year 3.
-
-127
-00:07:19,544 --> 00:07:24,264
-So it counts, too: $15,000 after tax.
-
-128
-00:07:24,264 --> 00:07:28,104
-Together, that's $52,500.
-
-129
-00:07:28,104 --> 00:07:30,024
+00:07:21,420 --> 00:07:23,180
 Now the wrong answers.
 
+127
+00:07:23,180 --> 00:07:25,100
+The first one is backward.
+
+128
+00:07:25,100 --> 00:07:28,140
+It's what you'd get from
+a count that's too high.
+
+129
+00:07:28,140 --> 00:07:33,221
+No effect in Year 2 forgets that one
+year's ending inventory is the next
+
 130
-00:07:30,024 --> 00:07:34,664
-$22,500 has the inventory error backward.
+00:07:33,221 --> 00:07:35,260
+year's beginning inventory.
 
 131
-00:07:34,664 --> 00:07:39,064
-It adds $15,000 back, when
-it should take it off.
+00:07:35,260 --> 00:07:38,220
+And understated twice misses the turn.
 
 132
-00:07:39,064 --> 00:07:45,704
-$37,500 leaves the inventory out,
-as if it had already reversed.
+00:07:38,220 --> 00:07:40,540
+The error reverses in Year 2.
 
 133
-00:07:45,704 --> 00:07:48,444
-And $70,000 is right before tax,
+00:07:40,540 --> 00:07:42,089
+It doesn't happen again.
 
 134
-00:07:48,444 --> 00:07:53,079
-but a prior period adjustment
-is always net of tax.
-
-135
-00:07:53,779 --> 00:07:55,859
+00:07:42,789 --> 00:07:44,869
 That's how you correct an error.
 
-136
-00:07:55,859 --> 00:07:58,422
+135
+00:07:44,869 --> 00:07:47,433
 The full chapter is free on cpabear.com,
 
-137
-00:07:58,422 --> 00:08:02,925
+136
+00:07:47,433 --> 00:07:51,935
 along with practice questions and a
 simulation with the entries and the
 
-138
-00:08:02,925 --> 00:08:05,139
+137
+00:07:51,935 --> 00:07:54,149
 restated balance to work out.
 
-139
-00:08:05,139 --> 00:08:09,732
+138
+00:07:54,149 --> 00:07:58,743
 In the next video, the year is over,
 the statements aren't out yet,
 
-140
-00:08:09,732 --> 00:08:11,459
+139
+00:07:58,743 --> 00:08:00,469
 and something happens.
 
-141
-00:08:11,459 --> 00:08:12,579
+140
+00:08:00,469 --> 00:08:01,589
 Does it count?
 
-142
-00:08:12,739 --> 00:08:13,774
+141
+00:08:01,749 --> 00:08:02,784
 See you there.

@@ -49,11 +49,16 @@ Sloth installs alarms and watches over buildings at night. At the end of the yea
 ```screen
 # Net income travels the farthest
 svg h=560
-<rect class="hl" data-at="a" data-hide="1" x="-12" y="175" width="504" height="50" rx="8" style="fill:var(--tint)" />
-<rect class="hl" data-at="b" data-hide="1" x="588" y="67" width="504" height="50" rx="8" style="fill:var(--tint)" />
-<rect class="hl" data-at="c" data-hide="1" x="1188" y="67" width="504" height="50" rx="8" style="fill:var(--tint)" />
-<rect class="hl" data-at="d" data-hide="1" x="-12" y="397" width="504" height="50" rx="8" style="fill:var(--tint)" />
-<rect class="hl" data-at="e" data-hide="1" x="1188" y="451" width="504" height="50" rx="8" style="fill:var(--tint)" />
+<rect class="hl" data-at="a" data-fx="sweep" data-hide="1" x="-5" y="199.4" width="201" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="a" data-fx="sweep" data-hide="1" x="363.5" y="199.4" width="121.5" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="b" data-fx="sweep" data-hide="1" x="595" y="91.4" width="201" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="b" data-fx="sweep" data-hide="1" x="963.5" y="91.4" width="121.5" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="c" data-fx="sweep" data-hide="1" x="1195" y="91.4" width="201" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="c" data-fx="sweep" data-hide="1" x="1563.5" y="91.4" width="121.5" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="d" data-fx="sweep" data-hide="1" x="-5" y="421.4" width="201" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="d" data-fx="sweep" data-hide="1" x="363.5" y="421.4" width="121.5" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="e" data-fx="sweep" data-hide="1" x="1195" y="475.4" width="310.7" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="e" data-fx="sweep" data-hide="1" x="1554.6" y="475.4" width="130.5" height="14.8" style="fill:var(--marker)" />
 <path data-at="b" data-fx="fade" data-hide="1" d="M492 200H540V92H588" style="fill:none;stroke:var(--green);stroke-width:4" />
 <path data-at="c" data-fx="fade" data-hide="1" d="M1092 92H1188" style="fill:none;stroke:var(--green);stroke-width:4" />
 <path data-at="d" data-fx="fade" data-hide="1" d="M430 225V385" style="fill:none;stroke:var(--green);stroke-width:4" />
@@ -100,9 +105,12 @@ The first link is net income. [a] Sloth earned $18,000. That's the last line of 
 ```screen
 # OCI goes to its own line
 svg h=560
-<rect class="hl" data-at="f" data-hide="1" x="588" y="121" width="504" height="50" rx="8" style="fill:var(--tint)" />
-<rect class="hl" data-at="g" data-hide="1" x="1188" y="121" width="504" height="50" rx="8" style="fill:var(--tint)" />
-<rect class="hl" data-at="h" data-hide="1" x="1188" y="505" width="504" height="50" rx="8" style="fill:var(--tint)" />
+<rect class="hl" data-at="f" data-fx="sweep" data-hide="1" x="595" y="145.4" width="72.5" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="f" data-fx="sweep" data-hide="1" x="984.6" y="145.4" width="100.5" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="g" data-fx="sweep" data-hide="1" x="1195" y="145.4" width="72.5" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="g" data-fx="sweep" data-hide="1" x="1584.6" y="145.4" width="100.5" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="h" data-fx="sweep" data-hide="1" x="1195" y="529.4" width="95.7" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="h" data-fx="sweep" data-hide="1" x="1577.8" y="529.4" width="107.2" height="14.8" style="fill:var(--marker)" />
 <path data-at="g" data-fx="fade" data-hide="1" d="M1092 146H1188" style="fill:none;stroke:var(--green);stroke-width:4" />
 <path data-at="h" data-fx="fade" data-hide="1" d="M1650 238V385" style="fill:none;stroke:var(--green);stroke-width:4" />
 <g><text x="0" y="36" font-weight="600">Income statement</text><line x1="0" y1="56" x2="480" y2="56" style="stroke:var(--text);stroke-width:3" />
@@ -147,8 +155,10 @@ The second link is other comprehensive income, or OCI. A few gains and losses by
 ```screen
 # Cash has to land on the balance sheet
 svg h=560
-<rect class="hl" data-at="i" data-hide="1" x="-12" y="505" width="504" height="50" rx="8" style="fill:var(--tint)" />
-<rect class="hl" data-at="j" data-hide="1" x="1188" y="397" width="504" height="50" rx="8" style="fill:var(--tint)" />
+<rect class="hl" data-at="i" data-fx="sweep" data-hide="1" x="-5" y="529.4" width="214.5" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="i" data-fx="sweep" data-hide="1" x="357.3" y="529.4" width="127.8" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="j" data-fx="sweep" data-hide="1" x="1195" y="421.4" width="95.4" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="j" data-fx="sweep" data-hide="1" x="1557.3" y="421.4" width="127.8" height="14.8" style="fill:var(--marker)" />
 <path data-at="j" data-fx="fade" data-hide="1" d="M492 530H840V422H1188" style="fill:none;stroke:var(--green);stroke-width:4" />
 <g><text x="0" y="36" font-weight="600">Income statement</text><line x1="0" y1="56" x2="480" y2="56" style="stroke:var(--text);stroke-width:3" />
 <text x="0" y="104">Revenues</text><text x="480" y="104" text-anchor="end">120,000</text>
@@ -227,22 +237,32 @@ Now you can clean up the coffee. [k1] Retained earnings started at $28,000. [k2]
 ```screen
 # Three links hold the set together
 svg h=560
-<rect class="hl" data-at="l1" data-hide="1" x="-12" y="175" width="504" height="50" rx="8" style="fill:var(--tint)" />
-<rect class="hl" data-at="l1" data-hide="1" x="588" y="67" width="504" height="50" rx="8" style="fill:var(--tint)" />
-<rect class="hl" data-at="l1" data-hide="1" x="1188" y="67" width="504" height="50" rx="8" style="fill:var(--tint)" />
-<rect class="hl" data-at="l1" data-hide="1" x="-12" y="397" width="504" height="50" rx="8" style="fill:var(--tint)" />
-<rect class="hl" data-at="l1" data-hide="1" x="1188" y="451" width="504" height="50" rx="8" style="fill:var(--tint)" />
+<rect class="hl" data-at="l1" data-fx="sweep" data-hide="1" x="-5" y="199.4" width="201" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="l1" data-fx="sweep" data-hide="1" x="363.5" y="199.4" width="121.5" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="l1" data-fx="sweep" data-hide="1" x="595" y="91.4" width="201" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="l1" data-fx="sweep" data-hide="1" x="963.5" y="91.4" width="121.5" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="l1" data-fx="sweep" data-hide="1" x="1195" y="91.4" width="201" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="l1" data-fx="sweep" data-hide="1" x="1563.5" y="91.4" width="121.5" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="l1" data-fx="sweep" data-hide="1" x="-5" y="421.4" width="201" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="l1" data-fx="sweep" data-hide="1" x="363.5" y="421.4" width="121.5" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="l1" data-fx="sweep" data-hide="1" x="1195" y="475.4" width="310.7" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="l1" data-fx="sweep" data-hide="1" x="1554.6" y="475.4" width="130.5" height="14.8" style="fill:var(--marker)" />
 <path data-at="l1" data-fx="fade" data-hide="1" d="M492 200H540V92H588" style="fill:none;stroke:var(--green);stroke-width:4" />
 <path data-at="l1" data-fx="fade" data-hide="1" d="M1092 92H1188" style="fill:none;stroke:var(--green);stroke-width:4" />
 <path data-at="l1" data-fx="fade" data-hide="1" d="M430 225V385" style="fill:none;stroke:var(--green);stroke-width:4" />
 <path data-at="l1" data-fx="fade" data-hide="1" d="M1650 238V385" style="fill:none;stroke:var(--green);stroke-width:4" />
-<rect class="hl" data-at="l2" data-hide="1" x="588" y="121" width="504" height="50" rx="8" style="fill:var(--tint)" />
-<rect class="hl" data-at="l2" data-hide="1" x="1188" y="121" width="504" height="50" rx="8" style="fill:var(--tint)" />
-<rect class="hl" data-at="l2" data-hide="1" x="1188" y="505" width="504" height="50" rx="8" style="fill:var(--tint)" />
+<rect class="hl" data-at="l2" data-fx="sweep" data-hide="1" x="595" y="145.4" width="72.5" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="l2" data-fx="sweep" data-hide="1" x="984.6" y="145.4" width="100.5" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="l2" data-fx="sweep" data-hide="1" x="1195" y="145.4" width="72.5" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="l2" data-fx="sweep" data-hide="1" x="1584.6" y="145.4" width="100.5" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="l2" data-fx="sweep" data-hide="1" x="1195" y="529.4" width="95.7" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="l2" data-fx="sweep" data-hide="1" x="1577.8" y="529.4" width="107.2" height="14.8" style="fill:var(--marker)" />
 <path data-at="l2" data-fx="fade" data-hide="1" d="M1092 146H1188" style="fill:none;stroke:var(--green);stroke-width:4" />
 <path data-at="l2" data-fx="fade" data-hide="1" d="M1650 238V385" style="fill:none;stroke:var(--green);stroke-width:4" />
-<rect class="hl" data-at="l3" data-hide="1" x="-12" y="505" width="504" height="50" rx="8" style="fill:var(--tint)" />
-<rect class="hl" data-at="l3" data-hide="1" x="1188" y="397" width="504" height="50" rx="8" style="fill:var(--tint)" />
+<rect class="hl" data-at="l3" data-fx="sweep" data-hide="1" x="-5" y="529.4" width="214.5" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="l3" data-fx="sweep" data-hide="1" x="357.3" y="529.4" width="127.8" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="l3" data-fx="sweep" data-hide="1" x="1195" y="421.4" width="95.4" height="14.8" style="fill:var(--marker)" />
+<rect class="hl" data-at="l3" data-fx="sweep" data-hide="1" x="1557.3" y="421.4" width="127.8" height="14.8" style="fill:var(--marker)" />
 <path data-at="l3" data-fx="fade" data-hide="1" d="M492 530H840V422H1188" style="fill:none;stroke:var(--green);stroke-width:4" />
 <g><text x="0" y="36" font-weight="600">Income statement</text><line x1="0" y1="56" x2="480" y2="56" style="stroke:var(--text);stroke-width:3" />
 <text x="0" y="104">Revenues</text><text x="480" y="104" text-anchor="end">120,000</text>

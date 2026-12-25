@@ -631,126 +631,105 @@ And a change in reporting
 entity goes back.
 
 143
-00:07:38,027 --> 00:07:40,420
+00:07:38,027 --> 00:07:40,261
 Now you try one from the book.
 
 144
-00:07:40,420 --> 00:07:44,855
-Bear Co. switches a piece of equipment
-from double-declining balance to
+00:07:40,261 --> 00:07:43,861
+Bear Co. makes four
+changes in the same year.
 
 145
-00:07:44,855 --> 00:07:46,980
-straight-line, two years in.
+00:07:44,021 --> 00:07:48,421
+Say forward or back for each of
+them, and see which one is left.
 
 146
-00:07:47,220 --> 00:07:49,780
-Watch for a number that you don't need.
-
-147
-00:07:49,780 --> 00:07:52,124
+00:07:48,581 --> 00:07:50,955
 Stop the video here, and work it out.
 
+147
+00:07:59,655 --> 00:08:01,542
+Take them one at a time.
+
 148
-00:08:00,824 --> 00:08:04,698
-It's a depreciation method,
-so it goes forward.
+00:08:01,702 --> 00:08:05,382
+FIFO to weighted average
+is a change in principle.
 
 149
-00:08:04,698 --> 00:08:07,018
-First, find the book value.
+00:08:05,382 --> 00:08:09,062
+It isn't a change to
+LIFO, so it goes back.
 
 150
-00:08:07,018 --> 00:08:10,538
-The equipment cost $250,000.
+00:08:09,062 --> 00:08:12,502
+Consolidated statements in
+place of individual ones?
 
 151
-00:08:10,538 --> 00:08:16,618
-Double the straight-line rate
-is 20%, so Year 1 is $50,000.
+00:08:12,502 --> 00:08:16,342
+That's a change in reporting
+entity, and it goes back, too.
 
 152
-00:08:16,618 --> 00:08:23,258
-Year 2 is 20% of the $200,000
-that's left, or $40,000.
+00:08:16,502 --> 00:08:19,302
+Leaving out depreciation was an error.
 
 153
-00:08:23,258 --> 00:08:26,378
-That leaves $160,000.
+00:08:19,302 --> 00:08:23,462
+The Year 1 statements were wrong,
+so Bear has to restate them.
 
 154
-00:08:26,538 --> 00:08:31,070
-Double-declining balance ignored
-the salvage value along the way,
+00:08:23,462 --> 00:08:27,062
+And then there's the
+stake that grew to 25%.
 
 155
-00:08:31,070 --> 00:08:34,778
-but straight-line doesn't,
-so take out $10,000.
+00:08:27,062 --> 00:08:29,542
+Bear is still the same reporting entity,
 
 156
-00:08:34,778 --> 00:08:39,818
-That's $150,000 to go, over
-the 8 years that are left.
+00:08:29,542 --> 00:08:32,262
+and nothing it reported before was wrong.
 
 157
-00:08:39,818 --> 00:08:43,978
-The answer is $18,750.
+00:08:32,262 --> 00:08:35,862
+So it uses the equity method
+from the day it qualifies,
 
 158
-00:08:43,978 --> 00:08:47,138
-$20,000 forgets the salvage value.
+00:08:35,862 --> 00:08:38,061
+and nothing earlier changes.
 
 159
-00:08:47,138 --> 00:08:51,258
-$24,000 is straight-line
-from the day Bear bought it.
-
-160
-00:08:51,258 --> 00:08:54,898
-That's going back, and
-this change goes forward.
-
-161
-00:08:54,898 --> 00:08:59,658
-And $32,000 keeps the old rate,
-as if nothing had changed.
-
-162
-00:08:59,658 --> 00:09:02,778
-The $170,000 fair value?
-
-163
-00:09:02,778 --> 00:09:05,298
-Depreciation never uses it.
-
-164
-00:09:05,998 --> 00:09:07,758
+00:08:38,761 --> 00:08:40,521
 That's accounting changes.
 
-165
-00:09:07,758 --> 00:09:10,549
+160
+00:08:40,521 --> 00:08:43,312
 The full chapter is free on cpabear.com,
 
-166
-00:09:10,549 --> 00:09:15,381
+161
+00:08:43,312 --> 00:08:48,144
 along with practice questions and a
 simulation that has you classify a
 
-167
-00:09:15,381 --> 00:09:17,118
+162
+00:08:48,144 --> 00:08:49,881
 whole list of changes.
 
-168
-00:09:17,118 --> 00:09:20,893
+163
+00:08:49,881 --> 00:08:53,656
 In the next video, the old
 statements really were wrong,
 
-169
-00:09:20,893 --> 00:09:25,278
+164
+00:08:53,656 --> 00:08:58,041
 and we'll trace a mistake through
 two years of income and equity.
 
-170
-00:09:25,278 --> 00:09:26,362
+165
+00:08:58,041 --> 00:08:59,125
 See you there.

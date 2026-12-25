@@ -503,108 +503,118 @@ the same three dates.
 Only the gains and losses switch sides.
 
 116
-00:06:24,535 --> 00:06:26,771
+00:06:24,535 --> 00:06:26,451
 Now you try one from the book.
 
 117
-00:06:26,771 --> 00:06:27,851
-Kodiak Corp.
+00:06:26,691 --> 00:06:31,580
+Bear Co. has a receivable in
+euros and a payable in euros,
 
 118
-00:06:27,851 --> 00:06:32,771
-sold some parts to a customer in
-Switzerland, and it'll be paid in francs.
+00:06:31,580 --> 00:06:33,731
+and the euro gets weaker.
 
 119
-00:06:32,771 --> 00:06:35,171
-You want the receivable at year-end.
+00:06:33,731 --> 00:06:37,171
+There aren't any amounts, so
+make some up if it helps.
 
 120
-00:06:35,171 --> 00:06:38,771
-There are four rates in the
-table, and you need one.
-
-121
-00:06:38,771 --> 00:06:41,215
+00:06:37,171 --> 00:06:39,659
 Stop the video here, and work it out.
 
+121
+00:06:48,359 --> 00:06:49,631
+Let's make up some numbers.
+
 122
-00:06:49,915 --> 00:06:58,233
-Kodiak recorded the receivable at
-$1.10, so it started at $440,000.
+00:06:49,631 --> 00:06:54,863
+Say that both of them
+are for 100,000 euros,
 
 123
-00:06:58,233 --> 00:07:03,393
-But it's a monetary item, and the
-question asks about December 31.
+00:06:54,863 --> 00:06:59,671
+and a euro goes from $1.20 down to $1.10.
 
 124
-00:07:03,393 --> 00:07:08,433
-So use the spot rate on that day, $1.15.
+00:06:59,671 --> 00:07:03,631
+The receivable was worth $120,000.
 
 125
-00:07:08,433 --> 00:07:11,353
-That's $460,000.
+00:07:03,631 --> 00:07:06,991
+Now it's worth $110,000.
 
 126
-00:07:11,353 --> 00:07:15,593
-And the $20,000 increase
-is a gain in Year 1.
+00:07:06,991 --> 00:07:11,471
+Bear is going to get fewer
+dollars, so that's a loss.
 
 127
-00:07:16,153 --> 00:07:20,873
-Each wrong answer is a wrong
-date, or a wrong kind of rate.
+00:07:11,471 --> 00:07:18,351
+The payable starts at $120,000,
+too, and it goes down to $110,000.
 
 128
-00:07:20,873 --> 00:07:24,953
-$440,000 never moves the receivable.
+00:07:18,351 --> 00:07:22,951
+But this time, Bear pays fewer
+dollars, and that's a gain.
 
 129
-00:07:24,953 --> 00:07:30,273
-$448,000 uses the day it
-was collected, in February.
+00:07:22,951 --> 00:07:25,631
+So it's a loss, and then a gain.
 
 130
-00:07:30,273 --> 00:07:33,988
-Kodiak did know that rate when
-it issued its statements,
+00:07:26,191 --> 00:07:27,871
+Now the wrong answers.
 
 131
-00:07:33,988 --> 00:07:37,913
-but the change happened in Year
-2, so it belongs in Year 2.
+00:07:27,871 --> 00:07:30,991
+A loss on both has the payable wrong.
 
 132
-00:07:37,913 --> 00:07:42,139
-And $464,000 uses the forward rate.
+00:07:30,991 --> 00:07:34,191
+A gain on both has the receivable wrong.
 
 133
-00:07:42,839 --> 00:07:44,802
-That's foreign currency.
+00:07:34,191 --> 00:07:36,677
+If the two are in the same currency,
 
 134
-00:07:44,802 --> 00:07:47,623
-The full chapter is free on cpabear.com,
+00:07:36,677 --> 00:07:39,311
+they always go in opposite directions.
 
 135
-00:07:47,623 --> 00:07:52,508
+00:07:39,311 --> 00:07:43,387
+And the last one is what you'd get
+if the euro had become stronger.
+
+136
+00:07:44,087 --> 00:07:46,049
+That's foreign currency.
+
+137
+00:07:46,049 --> 00:07:48,870
+The full chapter is free on cpabear.com,
+
+138
+00:07:48,870 --> 00:07:53,755
 along with practice questions and a
 simulation with a purchase in yen,
 
-136
-00:07:52,508 --> 00:07:55,362
+139
+00:07:53,755 --> 00:07:56,609
 a sale in pounds, and a loan in euros.
 
-137
-00:07:55,362 --> 00:07:59,596
+140
+00:07:56,609 --> 00:08:00,843
 In the next video, the company isn't
 trying to make a profit at all,
 
-138
-00:07:59,596 --> 00:08:01,922
+141
+00:08:00,843 --> 00:08:03,169
 and its statements look different.
 
-139
-00:08:01,922 --> 00:08:02,999
+142
+00:08:03,169 --> 00:08:04,246
 See you there.

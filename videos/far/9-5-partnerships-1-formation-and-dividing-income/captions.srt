@@ -602,125 +602,112 @@ They have nothing to do
 with dividing the income.
 
 135
-00:07:59,819 --> 00:08:01,979
+00:07:59,819 --> 00:08:02,209
 Now you try one from the book.
 
 136
-00:08:01,979 --> 00:08:06,299
-Bear and Polar have an agreement
-a lot like the one you just saw.
+00:08:02,209 --> 00:08:06,285
+Grizzly and Panda are starting
+another partnership, and this time,
 
 137
-00:08:06,299 --> 00:08:09,452
-Set up a schedule, take
-it one layer at a time,
+00:08:06,285 --> 00:08:08,449
+Grizzly puts in the property.
 
 138
-00:08:09,452 --> 00:08:12,859
-and watch out for a number
-that you don't need.
+00:08:08,689 --> 00:08:10,695
+Look at what comes along with it,
 
 139
-00:08:12,859 --> 00:08:15,345
-Stop the video here, and work it out.
+00:08:10,695 --> 00:08:13,729
+and at which of the
+numbers belong to Grizzly.
 
 140
-00:08:24,045 --> 00:08:25,076
-Start at the top.
+00:08:13,729 --> 00:08:16,088
+Stop the video here, and work it out.
 
 141
-00:08:25,076 --> 00:08:31,276
-Salaries are $30,000 for
-Bear, and $20,000 for Polar.
+00:08:24,788 --> 00:08:27,068
+It works like the building you saw.
 
 142
-00:08:31,276 --> 00:08:38,556
-Interest is 10% of their beginning
-capital, so that's $10,000 and $6,000.
+00:08:27,068 --> 00:08:31,908
+Record the land at its fair
+value today, $250,000.
 
 143
-00:08:38,556 --> 00:08:42,756
-Together, the allowances come to $66,000.
+00:08:31,908 --> 00:08:37,028
+The $140,000 that Grizzly paid
+for it years ago doesn't matter.
 
 144
-00:08:42,756 --> 00:08:46,561
-But the partnership earned only $50,000,
+00:08:37,028 --> 00:08:40,503
+The partnership takes over
+the $90,000 mortgage,
 
 145
-00:08:46,561 --> 00:08:49,756
-so there's a shortfall of $16,000.
+00:08:40,503 --> 00:08:43,535
+so that part isn't Grizzly's contribution.
 
 146
-00:08:49,756 --> 00:08:54,796
-Polar's share of that is 40%, or $6,400.
+00:08:43,535 --> 00:08:47,788
+The rest is, and it's $160,000.
 
 147
-00:08:54,796 --> 00:09:03,316
-$20,000, plus $6,000,
-minus $6,400, is $19,600.
+00:08:47,788 --> 00:08:50,519
+You don't need Panda's cash and inventory,
 
 148
-00:09:03,316 --> 00:09:04,596
-And the withdrawals?
+00:08:50,519 --> 00:08:53,028
+because they go into Panda's capital.
 
 149
-00:09:04,596 --> 00:09:05,796
-You don't need them.
-
-150
-00:09:05,796 --> 00:09:08,676
-They come out of capital,
-not out of income.
-
-151
-00:09:09,156 --> 00:09:10,916
+00:08:53,028 --> 00:08:54,868
 Now the wrong answers.
 
+150
+00:08:54,868 --> 00:09:00,228
+$50,000 takes off the mortgage,
+but it starts from the old cost.
+
+151
+00:09:00,228 --> 00:09:05,428
+$140,000 is just the old
+cost, with nothing taken off.
+
 152
-00:09:11,076 --> 00:09:16,996
-$20,000 is just 40% of the income,
-with no allowances at all.
+00:09:05,428 --> 00:09:09,255
+And $250,000 has the
+right value for the land,
 
 153
-00:09:16,996 --> 00:09:19,212
-$25,000 is an equal split,
+00:09:09,255 --> 00:09:14,296
+but it forgets that the
+partnership now owes the $90,000.
 
 154
-00:09:19,212 --> 00:09:23,476
-and that's only for an
-agreement that says nothing.
-
-155
-00:09:23,476 --> 00:09:27,596
-And $26,000 is Polar's
-salary and interest.
-
-156
-00:09:27,596 --> 00:09:29,986
-It stops one layer too soon.
-
-157
-00:09:30,686 --> 00:09:33,244
+00:09:14,996 --> 00:09:17,554
 That's how partners divide their income.
 
-158
-00:09:33,244 --> 00:09:36,226
+155
+00:09:17,554 --> 00:09:20,536
 The full chapter is free on cpabear.com,
 
-159
-00:09:36,226 --> 00:09:39,724
+156
+00:09:20,536 --> 00:09:24,034
 along with practice
 questions and a simulation.
 
-160
-00:09:39,724 --> 00:09:43,818
+157
+00:09:24,034 --> 00:09:28,128
 In the next video, a new partner
 joins, another one leaves,
 
-161
-00:09:43,818 --> 00:09:46,764
+158
+00:09:28,128 --> 00:09:31,074
 and then the whole partnership shuts down.
 
-162
-00:09:46,764 --> 00:09:47,795
+159
+00:09:31,074 --> 00:09:32,104
 See you there.

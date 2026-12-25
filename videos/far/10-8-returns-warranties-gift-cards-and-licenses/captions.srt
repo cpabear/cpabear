@@ -511,104 +511,110 @@ And for licenses, a patent is revenue now,
 and a brand is revenue over time.
 
 114
-00:06:48,880 --> 00:06:51,200
+00:06:48,880 --> 00:06:50,880
 Now you try one from the book.
 
 115
-00:06:51,200 --> 00:06:55,520
-Grizzly Inc. sells merchandise,
-and some of it will come back.
+00:06:51,200 --> 00:06:56,480
+Cub Entertainment sells gift cards,
+and some of them will never be used.
 
 116
-00:06:55,520 --> 00:06:58,000
-The question gives you the cost, too.
+00:06:56,640 --> 00:07:00,960
+Before you do any math, find out
+who gets to keep that money.
 
 117
-00:06:58,000 --> 00:06:59,520
-Decide if you need it.
-
-118
-00:06:59,520 --> 00:07:01,965
+00:07:01,440 --> 00:07:03,802
 Stop the video here, and work it out.
 
+118
+00:07:12,502 --> 00:07:18,388
+Customers used $45,000 of the
+cards, so that much is revenue.
+
 119
-00:07:10,665 --> 00:07:14,665
-Grizzly sold $800,000 of merchandise.
+00:07:18,388 --> 00:07:22,468
+The other $55,000 is still a liability.
 
 120
-00:07:14,665 --> 00:07:19,865
-It expects 4% to come
-back, and that's $32,000.
+00:07:22,948 --> 00:07:24,948
+Now, what about the breakage?
 
 121
-00:07:19,865 --> 00:07:25,945
-So revenue is what it
-expects to keep, $768,000.
+00:07:24,948 --> 00:07:28,894
+If Cub could keep it, it would
+record half of the $10,000,
 
 122
-00:07:25,945 --> 00:07:29,625
-The $32,000 is a refund liability.
+00:07:28,894 --> 00:07:33,188
+because half of the cards it
+expects to be used have been used.
 
 123
-00:07:29,625 --> 00:07:35,159
-The cost matters only for the
-other entry, where 70% of $32,000,
+00:07:33,188 --> 00:07:37,188
+But here, the law sends the
+unused money to the state.
 
 124
-00:07:35,159 --> 00:07:40,185
-or $22,400, is the right of return asset.
+00:07:37,188 --> 00:07:41,748
+It was never going to be Cub's, so
+there's no breakage revenue at all.
 
 125
-00:07:40,185 --> 00:07:42,305
-Now the wrong answers.
+00:07:41,748 --> 00:07:45,668
+The answer is just $45,000.
 
 126
-00:07:42,305 --> 00:07:46,734
-$777,600 takes off the
-cost of the returns,
+00:07:45,668 --> 00:07:47,508
+Now the wrong answers.
 
 127
-00:07:46,734 --> 00:07:51,585
-but Grizzly gives back
-the price, not the cost.
+00:07:47,508 --> 00:07:53,068
+$50,000 adds that $5,000,
+as if Cub got to keep it.
 
 128
-00:07:51,585 --> 00:07:56,083
-$790,400 nets the asset
-against the liability,
+00:07:53,068 --> 00:07:55,378
+$55,000 adds all $10,000,
 
 129
-00:07:56,083 --> 00:07:59,225
-and those two never go together.
+00:07:55,378 --> 00:08:00,868
+and that's wrong even for a
+company that keeps its breakage.
 
 130
-00:07:59,225 --> 00:08:03,472
-And $800,000 ignores
-the returns completely.
+00:08:00,868 --> 00:08:04,999
+And $100,000 records the cards
+on the day they're sold,
 
 131
-00:08:04,172 --> 00:08:07,052
-That's what you still owe after a sale.
+00:08:04,999 --> 00:08:08,202
+before Cub has given anybody anything.
 
 132
-00:08:07,052 --> 00:08:09,899
-The full chapter is free on cpabear.com,
+00:08:08,902 --> 00:08:11,782
+That's what you still owe after a sale.
 
 133
-00:08:09,899 --> 00:08:13,372
+00:08:11,782 --> 00:08:14,628
+The full chapter is free on cpabear.com,
+
+134
+00:08:14,628 --> 00:08:18,102
 along with practice
 questions and simulations.
 
-134
-00:08:13,372 --> 00:08:17,136
+135
+00:08:18,102 --> 00:08:21,866
 In the next video, we'll work
 through a full simulation,
 
-135
-00:08:17,136 --> 00:08:21,772
+136
+00:08:21,866 --> 00:08:26,502
 with two long-term contracts, and
 one of them is going to lose money.
 
-136
-00:08:21,772 --> 00:08:22,806
+137
+00:08:26,502 --> 00:08:27,536
 See you there.

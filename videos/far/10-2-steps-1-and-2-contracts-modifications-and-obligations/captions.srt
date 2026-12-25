@@ -565,128 +565,122 @@ so compare it with the price
 of the added goods first.
 
 126
-00:07:00,006 --> 00:07:02,006
+00:07:00,006 --> 00:07:02,240
 Now you try one from the book.
 
 127
-00:07:02,246 --> 00:07:06,686
-Polar Co. has a customer who
-changes an order halfway through.
+00:07:02,240 --> 00:07:03,160
+Kodiak Corp.
 
 128
-00:07:06,686 --> 00:07:08,705
-You'll see three different prices,
+00:07:03,160 --> 00:07:07,040
+sells another machine, and
+it comes with a few extras.
 
 129
-00:07:08,705 --> 00:07:11,926
-and you won't need all of
-them in your calculation.
+00:07:07,040 --> 00:07:10,000
+You're counting the
+performance obligations.
 
 130
-00:07:11,926 --> 00:07:14,479
-Stop the video here, and work it out.
+00:07:10,000 --> 00:07:14,400
+So take them one at a time, and
+ask if each one is distinct.
 
 131
-00:07:23,179 --> 00:07:25,059
-Start with the added units.
+00:07:14,560 --> 00:07:17,079
+Stop the video here, and work it out.
 
 132
-00:07:25,059 --> 00:07:28,674
-They're distinct, but the price is $35,
+00:07:25,779 --> 00:07:28,371
+The machine is a promise of its own.
 
 133
-00:07:28,674 --> 00:07:32,499
-and the product sells for $45 on its own.
+00:07:28,371 --> 00:07:30,491
+The installation is routine.
 
 134
-00:07:32,499 --> 00:07:34,939
-So they're not a separate contract.
+00:07:30,491 --> 00:07:34,599
+It doesn't change the machine,
+and other companies could do it,
 
 135
-00:07:35,179 --> 00:07:40,459
-The units left are distinct from the
-ones delivered, so go prospective.
+00:07:34,599 --> 00:07:36,091
+so it's distinct, too.
 
 136
-00:07:40,459 --> 00:07:43,659
-600 units are left from the old contract.
+00:07:36,091 --> 00:07:38,091
+The same goes for the maintenance.
 
 137
-00:07:43,659 --> 00:07:47,099
-At $50, that's $30,000.
+00:07:38,091 --> 00:07:41,706
+The warranty only says that
+the machine will work,
 
 138
-00:07:47,099 --> 00:07:52,179
-Add 200 units at $35, or $7,000.
+00:07:41,706 --> 00:07:46,331
+so Kodiak accrues its cost, as
+Polar did for the phone in 10.1.
 
 139
-00:07:52,179 --> 00:07:59,259
-That's $37,000 for 800
-units, which is $46.25 each.
+00:07:46,331 --> 00:07:51,094
+And under FOB destination, Kodiak
+is moving its own machine,
 
 140
-00:07:59,259 --> 00:08:06,299
-Polar delivers 500 of them this
-year, so it records $23,125.
+00:07:51,094 --> 00:07:52,931
+so shipping is a cost.
 
 141
-00:08:06,859 --> 00:08:08,859
-Now the wrong answers.
+00:07:52,931 --> 00:07:54,411
+That leaves three.
 
 142
-00:08:08,859 --> 00:08:14,299
-$22,500 uses the $45 standalone price.
+00:07:54,411 --> 00:07:56,291
+Now the wrong answers.
 
 143
-00:08:14,299 --> 00:08:16,983
-You needed that price
-to choose the method,
+00:07:56,291 --> 00:08:01,051
+One would be right only if everything
+went into a single combined item.
 
 144
-00:08:16,983 --> 00:08:19,419
-but it isn't what the customer pays.
+00:08:01,051 --> 00:08:03,738
+Two joins the installation to the machine,
 
 145
-00:08:19,419 --> 00:08:23,259
-$22,750 is the catch-up.
+00:08:03,738 --> 00:08:07,691
+and that works only when the
+installation changes the machine.
 
 146
-00:08:23,259 --> 00:08:27,739
-That's for work that isn't distinct,
-and each of these units is.
+00:08:07,691 --> 00:08:12,493
+And four counts the warranty, or
+the shipping, as one more promise.
 
 147
-00:08:27,739 --> 00:08:30,644
-And $25,000 keeps the old $50 price,
-
-148
-00:08:30,644 --> 00:08:34,576
-as if the new units were
-a separate contract.
-
-149
-00:08:35,276 --> 00:08:37,351
+00:08:13,193 --> 00:08:15,267
 That's steps one and two.
 
-150
-00:08:37,351 --> 00:08:40,197
+148
+00:08:15,267 --> 00:08:18,114
 The full chapter is free on cpabear.com,
 
-151
-00:08:40,197 --> 00:08:43,671
+149
+00:08:18,114 --> 00:08:21,587
 along with practice
 questions and simulations.
 
-152
-00:08:43,671 --> 00:08:48,275
+150
+00:08:21,587 --> 00:08:26,192
 In the next video, we'll take one
 contract with bonuses, rebates,
 
-153
-00:08:48,275 --> 00:08:52,871
+151
+00:08:26,192 --> 00:08:30,787
 and a payment going the wrong
 way, and find its real price.
 
-154
-00:08:52,871 --> 00:08:53,872
+152
+00:08:30,787 --> 00:08:31,788
 See you there.
