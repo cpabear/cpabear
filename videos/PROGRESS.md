@@ -88,7 +88,22 @@ Running it again costs nothing for what is already voiced. Take a video's row ou
 
 Another 28 changed only on screen, so they need no voice, but they have to be built and rendered again: 2.2, 2.3, 2.9, 2.11, 4.2, 4.4, 5.5, 6.6, 7.1, 8.2, 8.3, 8.7, 9.1, 10.1, 10.7, 10.9, 11.2, 11.7, 12.2, 12.3, 12.4, 12.7, 13.1, 14.2, 15.1, 15.2, 15.3, and 15.5.
 
-In every section, a script with no `captions.srt` beside it has never been voiced.
+## To voice for the first time
+
+These scripts are written but have never been voiced: they have no `captions.srt` beside them. Voice a script only after somebody else has checked it, since a changed word is paid for twice.
+
+| Section | Checked | Videos | Which | Credits, about |
+|---|---|---:|---|---:|
+| AUD | Yes | 34 | 9.1 to 9.3, 9.5, 10.1, 10.3 to 10.7, 12.1 to 12.7, 13.2 to 13.6, 14.1 to 14.4, 15.1 to 15.8 | 51,000 |
+| REG | Yes | 74 | 0.1, 1.1 to 1.6, 2.1 to 2.9, 3.1 to 3.8, 3.10, 4.1 to 4.5, 5.1 to 5.6, 6.1, 6.3 to 6.8, 7.1 to 7.4, 8.1 to 8.9, 10.2 to 10.6, 11.1, 11.4 to 11.8, 12.1 to 12.7 | 114,000 |
+| REG | No | 21 | 9.1 to 9.9, 13.1 to 13.8, 14.1 to 14.4 | 31,000 |
+| BAR | No | 17 | 0.1, 1.1 to 1.3, 2.1 to 2.5, 3.1, 3.3 to 3.5, 5.1 to 5.4 | 27,000 |
+
+This voices the checked ones that have no captions yet, and stops at the first one that there are not enough credits for. Run it again to go on from there:
+
+```bash
+for video in videos/aud/*/ videos/reg/{0..8}-*/ videos/reg/{10..12}-*/; do [ -f $video/captions.srt ] || .venv/bin/python videos/narrate.py $video || break; done
+```
 
 ## Who has what
 
