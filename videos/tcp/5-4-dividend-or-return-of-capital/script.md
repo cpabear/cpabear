@@ -24,18 +24,18 @@ Morgan owns all of the stock of Grizzly Inc. On June 30, Grizzly sends her a che
 
 ```screen
 # The check fills three layers, in order
-svg h=560
-<text x="0" y="48" font-weight="600">Morgan's check</text><text class="ax" x="0" y="94">$100,000</text>
+svg h=545
+<text x="0" y="40" font-weight="500">Morgan's check</text><text class="ax" x="0" y="84">$100,000</text>
 <bar x="600" y="10" width="1080" class="gray" />
-<g data-at="e"><text x="0" y="198" font-weight="600">1. Grizzly's E&amp;P</text><text class="ax" x="0" y="244">It has $60,000</text></g>
+<g data-at="e"><text x="0" y="190" font-weight="500">1. Grizzly's E&amp;P</text><text class="ax" x="0" y="234">It has $60,000</text></g>
 <bar x="600" y="160" width="642" class="green" data-at="d" />
-<g data-at="d+0.4"><text x="1274" y="208" font-weight="600">$60,000</text><text class="ax" x="1274" y="254">Dividend</text></g>
-<g data-at="b"><text x="0" y="348" font-weight="600">2. Her stock basis</text><text class="ax" x="0" y="394">She has $30,000</text></g>
+<g data-at="d+0.4"><text x="1274" y="190" font-weight="500">$60,000</text><text class="ax" x="1274" y="234">Dividend</text></g>
+<g data-at="b"><text x="0" y="340" font-weight="500">2. Her stock basis</text><text class="ax" x="0" y="384">She has $30,000</text></g>
 <bar x="1254" y="310" width="318" class="gray" data-at="r" />
-<g data-at="r+0.4"><text x="1222" y="358" text-anchor="end" font-weight="600">$30,000</text><text class="ax" x="1222" y="404" text-anchor="end">Return of capital</text></g>
-<g data-at="l"><text x="0" y="498" font-weight="600">3. Whatever is left</text><text class="ax" x="0" y="544">There is no limit</text></g>
+<g data-at="r+0.4"><text x="1222" y="340" text-anchor="end" font-weight="500">$30,000</text><text class="ax" x="1222" y="384" text-anchor="end">Return of capital</text></g>
+<g data-at="l"><text x="0" y="490" font-weight="500">3. Whatever is left</text><text class="ax" x="0" y="534">There is no limit</text></g>
 <bar x="1584" y="460" width="96" class="dark" data-at="g" />
-<g data-at="g+0.4"><text x="1552" y="508" text-anchor="end" font-weight="600">$10,000</text><text class="ax" x="1552" y="554" text-anchor="end">Capital gain</text></g>
+<g data-at="g+0.4"><text x="1552" y="490" text-anchor="end" font-weight="500">$10,000</text><text class="ax" x="1552" y="534" text-anchor="end">Capital gain</text></g>
 ```
 
 Think of the money as filling three layers, and you can't start one until the one before it is full. [e] The first is Grizzly's earnings and profits. You'll see it written as {E&P|E and P}. It's a rough measure of what the company can really afford to pay its owners, and we worked one out in the last video. Here, it's $60,000. [d] So the first $60,000 of the check is a dividend. [b] The second layer belongs to Morgan. It's her basis in the stock, and that's $30,000. [r] So the next $30,000 is just her own money coming back to her. It's called a return of capital. [l] And the third layer is whatever's left. [g] That's $10,000, and it's a capital gain.
@@ -79,14 +79,14 @@ svg h=500
 <text data-at="m2+0.4" x="262" y="251">$20,000 accumulated</text>
 <column x="0" y="158" width="230" height="18" class="gray" data-at="m3" />
 <text data-at="m3+0.4" class="ax" x="262" y="180">$4,000 of basis</text>
-<g data-at="mar"><text x="0" y="450" font-weight="600">March 31: $40,000</text></g><text data-at="pm" class="ax" x="0" y="496">40% of the year's total</text>
+<g data-at="mar"><text x="0" y="450" font-weight="500">March 31: $40,000</text></g><text data-at="pm" class="ax" x="0" y="496">40% of the year's total</text>
 <column x="900" y="254" width="230" height="144" class="green" data-at="s1" />
 <text data-at="s1+0.4" x="1162" y="338">$24,000 current</text>
 <column x="900" y="92" width="230" height="156" class="gray" data-at="s2" />
 <text data-at="s2+0.4" class="ax" x="1162" y="182">$26,000 of basis</text>
 <column x="900" y="26" width="230" height="60" class="dark" data-at="s3" />
 <text data-at="s3+0.4" class="ax" x="1162" y="68">$10,000 gain</text>
-<g data-at="sep"><text x="900" y="450" font-weight="600">September 30: $60,000</text></g><text data-at="ps" class="ax" x="900" y="496">The other 60%</text>
+<g data-at="sep"><text x="900" y="450" font-weight="500">September 30: $60,000</text></g><text data-at="ps" class="ax" x="900" y="496">The other 60%</text>
 --- @who
 # It matters when the stock changes hands
 table | March 31 | September 30
@@ -115,7 +115,7 @@ Now let's change the balances. Say that Grizzly lost money for years. [old] It s
 
 ```screen
 # This year's loss counts, but only up to the check
-chart h=380 x=0..12 y=0..60000:20000 $ xt="0 January 1, 3 March 31, 12 December 31" right=110
+chart h=380 x=0..12 y=0..60000:20000 $ xt="0 January 1, 3 March 31, 12 December 31" right=150
 - @st dot gray 0,50000 at=0.35,55000 ;; $50,000
 - @line line gray 0,50000 12,10000
 - @m dot green 3,40000 at=3.3,46500 ;; $40,000 on the day of the check

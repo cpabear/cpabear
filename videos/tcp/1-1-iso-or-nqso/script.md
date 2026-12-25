@@ -42,16 +42,16 @@ Every option has three dates. [g] The first is the grant. On April 1, 2025, Kodi
 ```screen
 # With an NQSO, the bargain element is wages
 svg h=372
-<g data-at="n1"><icon name="mail" x="400" y="0" size="52" /><text x="400" y="104" text-anchor="middle" font-weight="600">Grant</text><text class="ax" x="400" y="150" text-anchor="middle">April 2025</text></g>
-<g data-at="n2"><icon name="hand-coins" x="991" y="0" size="52" /><text x="991" y="104" text-anchor="middle" font-weight="600">Exercise</text><text class="ax" x="991" y="150" text-anchor="middle">October 2026</text></g>
-<g data-at="n3"><icon name="banknote" x="1450" y="0" size="52" /><text x="1450" y="104" text-anchor="middle" font-weight="600">Sale</text><text class="ax" x="1450" y="150" text-anchor="middle">December 2027</text></g>
-<text x="0" y="243" font-weight="600">NQSO</text>
+<g data-at="n1"><icon name="mail" x="400" y="10" size="46" /><text class="sm" x="400" y="104" text-anchor="middle" font-weight="500">Grant</text><text class="ax sm" x="400" y="148" text-anchor="middle">April 2025</text></g>
+<g data-at="n2"><icon name="hand-coins" x="991" y="10" size="46" /><text class="sm" x="991" y="104" text-anchor="middle" font-weight="500">Exercise</text><text class="ax sm" x="991" y="148" text-anchor="middle">October 2026</text></g>
+<g data-at="n3"><icon name="banknote" x="1450" y="10" size="46" /><text class="sm" x="1450" y="104" text-anchor="middle" font-weight="500">Sale</text><text class="ax sm" x="1450" y="148" text-anchor="middle">December 2027</text></g>
+<text class="sm" x="0" y="243" font-weight="500">NQSO</text>
 <trail y="230" stops="n1 400, n2 991, n3 1450" />
-<rect data-at="w" data-fx="sweep" data-hide="1" x="832.1" y="291.4" width="317.8" height="14.8" fill="var(--marker)" />
-<g data-at="n1+0.6"><text x="400" y="304" text-anchor="middle">Nothing</text></g>
-<g data-at="w"><text x="991" y="304" text-anchor="middle">$40,000 of wages</text></g>
-<text data-at="cash" class="ax" x="991" y="356" text-anchor="middle">Before she sells anything</text>
-<g data-at="lt"><text x="1450" y="304" text-anchor="middle">$30,000 long-term gain</text></g>
+<rect data-at="w" data-fx="sweep" data-hide="1" x="847.5" y="292.2" width="287.0" height="13.6" fill="var(--marker)" />
+<g data-at="n1+0.6"><text class="sm" x="400" y="304" text-anchor="middle">Nothing</text></g>
+<g data-at="w"><text class="sm" x="991" y="304" text-anchor="middle">$40,000 of wages</text></g>
+<text data-at="cash" class="ax sm" x="991" y="356" text-anchor="middle">Before she sells anything</text>
+<g data-at="lt"><text class="sm" x="1450" y="304" text-anchor="middle">$30,000 long-term gain</text></g>
 [left 50]
 note @kod Kodiak deducts $40,000 ;; In the same year as her wages
 [right]
@@ -65,20 +65,21 @@ Start with the simple one. It's called a nonqualified stock option, or {NQSO|N Q
 ```screen
 # With an ISO, regular tax waits for the sale
 svg h=600
-<g><icon name="mail" x="400" y="0" size="52" /><text x="400" y="104" text-anchor="middle" font-weight="600">Grant</text><text class="ax" x="400" y="150" text-anchor="middle">April 2025</text></g>
-<g><icon name="hand-coins" x="991" y="0" size="52" /><text x="991" y="104" text-anchor="middle" font-weight="600">Exercise</text><text class="ax" x="991" y="150" text-anchor="middle">October 2026</text></g>
-<g><icon name="banknote" x="1450" y="0" size="52" /><text x="1450" y="104" text-anchor="middle" font-weight="600">Sale</text><text class="ax" x="1450" y="150" text-anchor="middle">December 2027</text></g>
-<text x="0" y="243" font-weight="600">NQSO</text><path d="M400 230H1450" stroke="var(--text)" stroke-width="4" />
-<circle cx="400" cy="230" r="8" fill="var(--text)" /><text x="400" y="304" text-anchor="middle">Nothing</text>
-<circle cx="991" cy="230" r="8" fill="var(--text)" /><text x="991" y="304" text-anchor="middle">$40,000 of wages</text>
-<circle cx="1450" cy="230" r="8" fill="var(--text)" /><text x="1450" y="304" text-anchor="middle">$30,000 long-term gain</text>
-<g data-at="i0"><text x="0" y="463" font-weight="600">ISO</text></g>
+<g><icon name="mail" x="400" y="10" size="46" /><text class="sm" x="400" y="104" text-anchor="middle" font-weight="500">Grant</text><text class="ax sm" x="400" y="148" text-anchor="middle">April 2025</text></g>
+<g><icon name="hand-coins" x="991" y="10" size="46" /><text class="sm" x="991" y="104" text-anchor="middle" font-weight="500">Exercise</text><text class="ax sm" x="991" y="148" text-anchor="middle">October 2026</text></g>
+<g><icon name="banknote" x="1450" y="10" size="46" /><text class="sm" x="1450" y="104" text-anchor="middle" font-weight="500">Sale</text><text class="ax sm" x="1450" y="148" text-anchor="middle">December 2027</text></g>
+<text class="sm" x="0" y="243" font-weight="500">NQSO</text>
+<trail y="230" stops="start 400, start 991, start 1450" />
+<text class="sm" x="400" y="304" text-anchor="middle">Nothing</text>
+<text class="sm" x="991" y="304" text-anchor="middle">$40,000 of wages</text>
+<text class="sm" x="1450" y="304" text-anchor="middle">$30,000 long-term gain</text>
+<g data-at="i0"><text class="sm" x="0" y="463" font-weight="500">ISO</text></g>
 <trail y="450" stops="i1 400, i2 991, i3 1450" />
-<rect data-at="mark" data-fx="sweep" data-hide="1" x="1246.8" y="513.4" width="406.4" height="14.8" fill="var(--marker)" />
-<g data-at="i1"><text x="400" y="526" text-anchor="middle">Nothing</text></g>
-<g data-at="i2"><text x="991" y="526" text-anchor="middle">No regular tax</text></g>
-<text data-at="amt" class="ax" x="991" y="582" text-anchor="middle">But the AMT counts $40,000</text>
-<g data-at="i3"><text x="1450" y="526" text-anchor="middle">$70,000 long-term gain</text></g>
+<rect data-at="mark" data-fx="sweep" data-hide="1" x="1266.6" y="514.2" width="366.8" height="13.6" fill="var(--marker)" />
+<g data-at="i1"><text class="sm" x="400" y="526" text-anchor="middle">Nothing</text></g>
+<g data-at="i2"><text class="sm" x="991" y="526" text-anchor="middle">No regular tax</text></g>
+<text data-at="amt" class="ax sm" x="991" y="582" text-anchor="middle">But the AMT counts $40,000</text>
+<g data-at="i3"><text class="sm" x="1450" y="526" text-anchor="middle">$70,000 long-term gain</text></g>
 ```
 
 [i0] The second kind is an incentive stock option, or {ISO|I S O}. Same shares, same three dates. [i1] At the grant, nothing. [i2] And when she exercises, nothing again. No wages, and no regular income tax. Everything waits for the sale. Her basis is just the $10 that she paid, because nothing's been taxed yet. [i3] So the gain is $70 a share, and all $70,000 of it is long-term. [mark] The $40,000 that was wages on the first path is capital gain on this one. That's what makes an {ISO|I S O} worth having. [amt] But there's one catch, and it comes at exercise. The alternative minimum tax does count the $40,000, in the year that she buys. It's a second way to figure her tax, and she could owe more because of it. We'll work that out two videos from now.

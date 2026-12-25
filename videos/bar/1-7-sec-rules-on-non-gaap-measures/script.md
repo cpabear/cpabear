@@ -15,7 +15,7 @@ svg h=736
 <rect x="0" y="0" width="780" height="732" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="40" y="56" class="ax">ADT, first quarter of 2018</text>
 <path class="gr" d="M40 80H740" />
-<text data-at="head" data-fx="fade" x="40" y="146" font-weight="600" style="font-size:40px">Adjusted EBITDA up 7%</text>
+<text data-at="head" data-fx="fade" x="40" y="146" font-weight="500" style="font-size:40px">Adjusted EBITDA up 7%</text>
 <g data-at="nine+0.00" data-fx="fade"><circle cx="48" cy="191.5" r="5" fill="var(--quiet)" /><rect x="70" y="188" width="560" height="7" rx="3.5" fill="var(--track)" /></g>
 <g data-at="nine+0.12" data-fx="fade"><circle cx="48" cy="215.5" r="5" fill="var(--quiet)" /><rect x="70" y="212" width="470" height="7" rx="3.5" fill="var(--track)" /></g>
 <g data-at="nine+0.24" data-fx="fade"><circle cx="48" cy="239.5" r="5" fill="var(--quiet)" /><rect x="70" y="236" width="610" height="7" rx="3.5" fill="var(--track)" /></g>
@@ -34,10 +34,10 @@ svg h=736
 <rect x="40" y="669" width="700" height="7" rx="3.5" fill="var(--track)" /><rect x="40" y="687" width="500" height="7" rx="3.5" fill="var(--track)" />
 <rect data-at="six" data-fx="sweep" data-hide="1" x="40" y="669" width="700" height="7" rx="3.5" fill="var(--green)" /><rect data-at="six+0.2" data-fx="sweep" data-hide="1" x="40" y="687" width="500" height="7" rx="3.5" fill="var(--green)" />
 </g>
-<g data-at="head" data-fx="fade"><text x="860" y="122" font-weight="600">The headline</text><text x="860" y="168" class="ax">Adjusted EBITDA, and no net loss</text></g>
-<g data-at="nine+0.6" data-fx="fade"><text x="860" y="272" font-weight="600">Nine highlights</text><text x="860" y="318" class="ax">No net loss here either</text></g>
-<g data-at="two+0.4" data-fx="fade"><text x="860" y="478" font-weight="600">Second paragraph</text><text x="860" y="524" class="ax">Net loss of $157 million, up from $141 million</text></g>
-<g data-at="six+0.4" data-fx="fade"><text x="860" y="674" font-weight="600">Sixth paragraph</text><text x="860" y="720" class="ax">The net loss again</text></g>
+<g data-at="head" data-fx="fade"><text x="860" y="122" font-weight="500">The headline</text><text x="860" y="168" class="ax">Adjusted EBITDA, and no net loss</text></g>
+<g data-at="nine+0.6" data-fx="fade"><text x="860" y="272" font-weight="500">Nine highlights</text><text x="860" y="318" class="ax">No net loss here either</text></g>
+<g data-at="two+0.4" data-fx="fade"><text x="860" y="478" font-weight="500">Second paragraph</text><text x="860" y="524" class="ax">Net loss of $157 million, up from $141 million</text></g>
+<g data-at="six+0.4" data-fx="fade"><text x="860" y="674" font-weight="500">Sixth paragraph</text><text x="860" y="720" class="ax">The net loss again</text></g>
 --- @sec
 # What did the SEC object to?
 [left 50]
@@ -62,10 +62,10 @@ svg h=736
 <text x="40" y="56" class="ax">Polar Inc.</text>
 <text x="740" y="56" text-anchor="end" class="ax">Draft</text>
 <path class="gr" d="M40 80H740" />
-<g data-at="hd" data-fx="fade"><text x="40" y="146" font-weight="600" style="font-size:40px">Polar Reports Record</text><text x="40" y="196" font-weight="600" style="font-size:40px">EBITDA of $39 Million</text><text x="40" y="274">EBITDA</text><text x="740" y="274" text-anchor="end">$39 million</text></g>
+<g data-at="hd" data-fx="fade"><text x="40" y="146" font-weight="500" style="font-size:40px">Polar Reports Record</text><text x="40" y="196" font-weight="500" style="font-size:40px">EBITDA of $39 Million</text><text x="40" y="274">EBITDA</text><text x="740" y="274" text-anchor="end">$39 million</text></g>
 <g data-at="fc" data-fx="fade"><text x="40" y="332">Free cash flow per share</text><text x="740" y="332" text-anchor="end">$1.10</text></g>
 <rect x="40" y="372" width="700" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="392" width="560" height="7" rx="3.5" fill="var(--line)" />
-<g data-at="out" data-fx="fade"><text x="40" y="460" font-weight="600">Not included</text><text x="40" y="516">One-time restructuring charge</text><text x="740" y="516" text-anchor="end">$5 million</text><text x="40" y="572">Advertising</text><text x="740" y="572" text-anchor="end">$4 million</text></g>
+<g data-at="out" data-fx="fade"><text x="40" y="460" font-weight="500">Not included</text><text x="40" y="516">One-time restructuring charge</text><text x="740" y="516" text-anchor="end">$5 million</text><text x="40" y="572">Advertising</text><text x="740" y="572" text-anchor="end">$4 million</text></g>
 <rect x="40" y="610" width="700" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="630" width="430" height="7" rx="3.5" fill="var(--line)" />
 <g data-at="ni" data-fx="fade"><text x="40" y="700">Net income</text><text x="740" y="700" text-anchor="end">$9 million</text></g>
 </g>
@@ -83,16 +83,16 @@ Here's a draft from Polar Inc., a public company. The same words will go in its 
 svg h=736
 <g style="font-family:'Source Serif 4',serif;font-size:34px">
 <rect x="0" y="0" width="780" height="732" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="mark" data-fx="sweep" data-hide="1" x="34.4" y="132.0" width="413.4" height="16.4" fill="var(--marker)" /><rect data-at="mark+0.3" data-fx="sweep" data-hide="1" x="34.4" y="182.0" width="424.1" height="16.4" fill="var(--marker)" /><rect data-at="low" data-fx="sweep" data-hide="1" x="35.2" y="688.1" width="190.9" height="13.9" fill="var(--marker)" />
+<rect data-at="mark" data-fx="sweep" data-hide="1" x="34.4" y="132.0" width="409.3" height="16.4" fill="var(--marker)" /><rect data-at="mark+0.3" data-fx="sweep" data-hide="1" x="34.4" y="182.0" width="421.2" height="16.4" fill="var(--marker)" /><rect data-at="low" data-fx="sweep" data-hide="1" x="35.2" y="688.1" width="190.9" height="13.9" fill="var(--marker)" />
 <text x="40" y="56" class="ax">Polar Inc.</text>
 <text x="740" y="56" text-anchor="end" class="ax">Draft</text>
 <path class="gr" d="M40 80H740" />
-<text x="40" y="146" font-weight="600" style="font-size:40px">Polar Reports Record</text>
-<text x="40" y="196" font-weight="600" style="font-size:40px">EBITDA of $39 Million</text>
+<text x="40" y="146" font-weight="500" style="font-size:40px">Polar Reports Record</text>
+<text x="40" y="196" font-weight="500" style="font-size:40px">EBITDA of $39 Million</text>
 <text x="40" y="274">EBITDA</text><text x="740" y="274" text-anchor="end">$39 million</text>
 <text x="40" y="332">Free cash flow per share</text><text x="740" y="332" text-anchor="end">$1.10</text>
 <rect x="40" y="372" width="700" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="392" width="560" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="460" font-weight="600">Not included</text>
+<text x="40" y="460" font-weight="500">Not included</text>
 <text x="40" y="516">One-time restructuring charge</text><text x="740" y="516" text-anchor="end">$5 million</text>
 <text x="40" y="572">Advertising</text><text x="740" y="572" text-anchor="end">$4 million</text>
 <rect x="40" y="610" width="700" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="630" width="430" height="7" rx="3.5" fill="var(--line)" />
@@ -137,12 +137,12 @@ svg h=736
 <text x="40" y="56" class="ax">Polar Inc.</text>
 <text x="740" y="56" text-anchor="end" class="ax">Draft</text>
 <path class="gr" d="M40 80H740" />
-<text x="40" y="146" font-weight="600" style="font-size:40px">Polar Reports Net Income</text>
-<text x="40" y="196" font-weight="600" style="font-size:40px">of $9 Million</text>
+<text x="40" y="146" font-weight="500" style="font-size:40px">Polar Reports Net Income</text>
+<text x="40" y="196" font-weight="500" style="font-size:40px">of $9 Million</text>
 <text x="40" y="274">Adjusted EBITDA</text><text x="740" y="274" text-anchor="end">$39 million</text>
 <text x="40" y="332">Free cash flow per share</text><text x="740" y="332" text-anchor="end">$1.10</text>
 <rect x="40" y="372" width="700" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="392" width="560" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="460" font-weight="600">Not included</text>
+<text x="40" y="460" font-weight="500">Not included</text>
 <text x="40" y="516">One-time restructuring charge</text><text x="740" y="516" text-anchor="end">$5 million</text>
 <text x="40" y="572">Advertising</text><text x="740" y="572" text-anchor="end">$4 million</text>
 <rect x="40" y="610" width="700" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="630" width="430" height="7" rx="3.5" fill="var(--line)" />
@@ -208,8 +208,8 @@ svg h=736
 <rect x="0" y="0" width="780" height="732" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="40" y="56" class="ax">Polar Inc.</text>
 <path class="gr" d="M40 80H740" />
-<rect data-at="a" data-fx="sweep" data-hide="1" x="35.0" y="127.4" width="665.1" height="14.8" fill="var(--marker)" />
-<text x="40" y="140" font-weight="600" style="font-size:36px">Polar Reports Net Income of $9 Million</text>
+<rect data-at="a" data-fx="sweep" data-hide="1" x="35.0" y="127.4" width="660.5" height="14.8" fill="var(--marker)" />
+<text x="40" y="140" font-weight="500" style="font-size:36px">Polar Reports Net Income of $9 Million</text>
 <text x="40" y="204">Cash flow from operations</text><text x="740" y="204" text-anchor="end">$19 million</text>
 <text x="40" y="254">Free cash flow</text><text x="740" y="254" text-anchor="end">$11 million</text>
 <text x="40" y="332" class="ax">In millions</text>
@@ -218,7 +218,7 @@ svg h=736
 <g data-at="b+0.8" data-fx="fade"><text x="40" y="484">Depreciation and amortization</text><text x="740" y="484" text-anchor="end">14</text></g>
 <g data-at="c" data-fx="fade"><text x="40" y="534">Restructuring charge</text><text x="740" y="534" text-anchor="end">5</text></g>
 <g data-at="d" data-fx="fade"><text x="40" y="584">Gain on the warehouse</text><text x="740" y="584" text-anchor="end">(6)</text></g>
-<g data-at="e" data-fx="fade"><path d="M40 606H740" stroke="var(--text)" stroke-width="2" /><text x="40" y="646" font-weight="600">Adjusted EBITDA</text><text x="740" y="646" text-anchor="end" font-weight="600">$29</text></g>
+<g data-at="e" data-fx="fade"><path d="M40 606H740" stroke="var(--text)" stroke-width="2" /><text x="40" y="646" font-weight="500">Adjusted EBITDA</text><text x="740" y="646" text-anchor="end" font-weight="500">$29</text></g>
 <g data-at="f" data-fx="fade"><text x="40" y="704">Why it helps investors:</text><rect x="415" y="693" width="325" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" /></g>
 </g>
 [right]

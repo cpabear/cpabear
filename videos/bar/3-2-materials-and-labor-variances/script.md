@@ -42,7 +42,7 @@ svg h=640
 <path d="M86 568H1394.0" stroke="var(--text)" stroke-width="3" />
 <text data-at="p" data-fx="fade" x="70" y="209" text-anchor="end">$5</text>
 <text data-at="q" data-fx="fade" x="1066.0" y="620" text-anchor="end">300 pounds</text>
-<g data-at="r+0.5" data-fx="fade"><text x="1100.0" y="344" text-anchor="start" font-weight="600">What it should cost</text><text x="1100.0" y="390" text-anchor="start" class="ax">300 × $5 = $1,500</text></g>
+<g data-at="r+0.5" data-fx="fade"><text x="1100.0" y="344" text-anchor="start" font-weight="500">What it should cost</text><text x="1100.0" y="390" text-anchor="start" class="ax">300 × $5 = $1,500</text></g>
 --- @over
 # Panda spent $660 too much, in two strips
 svg h=580
@@ -54,8 +54,8 @@ svg h=580
 <text data-at="up" data-fx="fade" x="70" y="127" text-anchor="end">$6</text>
 <text data-at="over" data-fx="fade" x="1066.0" y="564" text-anchor="end">300</text>
 <text data-at="over" data-fx="fade" x="1252.0" y="564" text-anchor="middle">360</text>
-<g data-at="q1" data-fx="fade"><text x="1292.0" y="312" text-anchor="start" font-weight="600">Quantity variance</text><text x="1292.0" y="358" text-anchor="start" class="ax">60 × $5 = $300 U</text></g>
-<text data-at="p1" data-fx="fade" x="100" y="82"><tspan font-weight="600">Price variance</tspan><tspan dx="14" class="ax">360 × $1 = $360 U</tspan></text>
+<g data-at="q1" data-fx="fade"><text x="1292.0" y="312" text-anchor="start" font-weight="500">Quantity variance</text><text x="1292.0" y="358" text-anchor="start" class="ax">60 × $5 = $300 U</text></g>
+<text data-at="p1" data-fx="fade" x="100" y="82"><tspan font-weight="500">Price variance</tspan><tspan dx="14" class="ax">360 × $1 = $360 U</tspan></text>
 text @sum $300 + $360 = $660, with **nothing left over**
 ```
 
@@ -75,9 +75,9 @@ svg h=640
 <text x="70" y="135" text-anchor="end">$6</text>
 <text x="1066.0" y="620" text-anchor="end">300</text>
 <text x="1252.0" y="620" text-anchor="middle">360</text>
-<g data-at="c+0.4" data-fx="fade"><text x="1292.0" y="155.0" text-anchor="start" font-weight="600">The corner</text><text x="1292.0" y="201.0" text-anchor="start" class="ax">60 × $1 = $60</text></g>
-<g data-at="shop" data-fx="fade"><text x="1292.0" y="373.6" text-anchor="start" font-weight="600">The workshop</text><text x="1292.0" y="419.6" text-anchor="start" class="ax">Decides the pounds</text></g>
-<text data-at="buyer" data-fx="fade" x="100" y="90"><tspan font-weight="600">The buyer</tspan><tspan dx="14" class="ax">Agrees to the price</tspan></text>
+<g data-at="c+0.4" data-fx="fade"><text x="1292.0" y="155.0" text-anchor="start" font-weight="500">The corner</text><text x="1292.0" y="201.0" text-anchor="start" class="ax">60 × $1 = $60</text></g>
+<g data-at="shop" data-fx="fade"><text x="1292.0" y="373.6" text-anchor="start" font-weight="500">The workshop</text><text x="1292.0" y="419.6" text-anchor="start" class="ax">Decides the pounds</text></g>
+<text data-at="buyer" data-fx="fade" x="100" y="90"><tspan font-weight="500">The buyer</tspan><tspan dx="14" class="ax">Agrees to the price</tspan></text>
 --- @trap
 # So the quantity variance uses the standard price
 table For the quantity variance | Total
@@ -103,7 +103,7 @@ svg h=500
 <text x="70" y="95" text-anchor="end">$6</text>
 <text x="1258.0" y="484" text-anchor="end">360 used</text>
 <text data-at="buy" data-fx="fade" x="1350.0" y="484" text-anchor="start">400 bought</text>
-<g data-at="buy+0.4" data-fx="fade"><text x="1410.0" y="279.2" text-anchor="start" font-weight="600">40 pounds</text><text x="1410.0" y="325.2" text-anchor="start" class="ax">In the storeroom</text></g>
+<g data-at="buy+0.4" data-fx="fade"><text x="1410.0" y="279.2" text-anchor="start" font-weight="500">40 pounds</text><text x="1410.0" y="325.2" text-anchor="start" class="ax">In the storeroom</text></g>
 [left 50]
 note @use At use ;; 360 × $1 = $360
 [right]
@@ -144,8 +144,8 @@ svg h=570
 <text data-at="rt" data-fx="fade" x="70" y="183" text-anchor="end">$15</text>
 <text x="1066.0" y="554" text-anchor="end">50 hours</text>
 <text data-at="e" data-fx="fade" x="1252.0" y="554" text-anchor="middle">60 hours</text>
-<g data-at="e+0.5" data-fx="fade"><text x="1292.0" y="302" text-anchor="start" font-weight="600">Efficiency variance</text><text x="1292.0" y="348" text-anchor="start" class="ax">10 × $18 = $180 U</text></g>
-<text data-at="rt+0.6" data-fx="fade" x="100" y="72"><tspan font-weight="600">Rate variance</tspan><tspan dx="14" class="ax">60 × $3 = $180 F</tspan></text>
+<g data-at="e+0.5" data-fx="fade"><text x="1292.0" y="302" text-anchor="start" font-weight="500">Efficiency variance</text><text x="1292.0" y="348" text-anchor="start" class="ax">10 × $18 = $180 U</text></g>
+<text data-at="rt+0.6" data-fx="fade" x="100" y="72"><tspan font-weight="500">Rate variance</tspan><tspan dx="14" class="ax">60 × $3 = $180 F</tspan></text>
 [left 50]
 text @net $180 U and $180 F come to **$0**
 [right]

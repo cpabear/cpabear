@@ -1116,7 +1116,6 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "Interest that rises and a swap receipt that rises with it, adding up to one flat line over an AOCI account",
-    "question": "MCQ-BAR-01602",
     "chapter": "Derivatives and Hedge Accounting",
     "sources": [
       "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#cash-flow-hedges",

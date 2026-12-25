@@ -9,10 +9,10 @@ bear: hourglass
 
 ```screen
 # The contracts ended, but the cost did not
-[left 50]
+[left 46]
 image fueling 4:3 ;; An airport worker in a yellow vest fueling a parked plane, checking the meter on the hose
 [right]
-table Southwest Airlines | June 30, 2025
+table Southwest, June 30, 2025
 - @a Fuel hedges | Ended
 - @b Still in AOCI | About $209 million
 - @c To fuel expense | Through 2027
@@ -45,8 +45,8 @@ Here's Polar Inc. [amt] On January 1, it borrows $2,000,000 for two years. The r
 chart h=600 x=3..5 y=0..120000:40000 $ xt="3 SOFR at 3%, 4 4%, 5 5%" right=40
 - @hi area gray 4,80000 5,100000 5,80000 4,80000
 - @lo area gray 3,60000 4,80000 3,80000 3,60000
-- @int line dark 3,60000 5,100000 at=3.05,40000 ;; Interest on the loan
-- @net line green 3,80000 5,80000 at=4.1,64000 ;; What Polar pays in all
+- @int line dark 3,60000 5,100000 at=3.5,108000 ;; Interest on the loan
+- @net line green 3,80000 5,80000 at=3.98,64000 ;; What Polar pays in all
 [right]
 list plain
 - @pay Polar pays 4% ;; Fixed, on $2,000,000
@@ -85,7 +85,7 @@ Now here's the accounting problem. [reset] On December 31, {SOFR|so-fer} resets 
 
 ```screen
 # In Year 1, the gain skips earnings
-[left 58]
+[left 60]
 journal December 31, Year 1
 - @dr Dr Interest rate swap | 19,000
 - @cr Cr Other comprehensive income | 19,000
@@ -124,19 +124,21 @@ Now you do Year 2. The loan is still $2,000,000. [f1] The rate is 5%. [f2] The s
 # The swap settles, but AOCI does not clear itself
 [left 50]
 tacct Interest rate swap
-- @b1 left January 1 | 19,000
-- @u1 left Up in value | 1,000
-- @s1 right Cash received | 20,000
-- @z1 left (total) December 31 | 0
+- @b1 left Start | 19,000
+- @u1 left Up | 1,000
+- @s1 right Cash | 20,000
+- @z1 left (total) End | 0
 [right]
 tacct AOCI
-- @b2 right January 1 | 19,000
-- @u2 right Up in value | 1,000
-- @r1 left To interest expense | 20,000
-- @z2 right (total) December 31 | 0
+- @b2 right Start | 19,000
+- @u2 right Up | 1,000
+- @r1 left Out | 20,000
+- @z2 right (total) End | 0
+[full]
+text @still Settling the swap leaves **$20,000** in AOCI
 --- @ent
 # It goes where the interest goes
-[left 58]
+[left 60]
 journal December 31, Year 2
 - @e1 Dr Other comprehensive income | 20,000
 - @e2 Cr Interest expense | 20,000
@@ -147,7 +149,7 @@ table Interest expense | Year 2
 - (total) @i3 For the year | $80,000
 ```
 
-Let's go through it. [b1] The swap starts at $19,000, [b2] and so does AOCI. [u1] The swap goes up by one more thousand, [u2] and that goes to OCI, too. [s1] Then the bank pays. 5% less 4%, on $2,000,000, is $20,000 in cash. [z1] And the swap is gone. But look at the other account. AOCI still has $20,000 in it. Settling the swap doesn't clear it, and that's the step that people forget. So what does? The interest. [r1] Year 2's interest is an expense now, so the gain can stop waiting, [z2] and AOCI goes to zero. [ent] Here's that entry. [e1] Debit OCI for $20,000, [e2] and credit interest expense. Not a gain. It goes on the same line as the thing that it was hedging. [i1] The loan cost $100,000. [i2] Take off the $20,000, [i3] and interest expense is $80,000.
+Let's go through it. [b1] The swap starts at $19,000, [b2] and so does AOCI. [u1] The swap goes up by one more thousand, [u2] and that goes to OCI, too. [s1] Then the bank pays. 5% less 4%, on $2,000,000, is $20,000 in cash. [z1] And the swap is gone. But look at the other account. [still] There's still $20,000 in AOCI. The cash didn't clear it, and that's the step that people forget. So what does? The interest. [r1] Year 2's interest is an expense now, so the gain can stop waiting, [z2] and AOCI goes to zero. [ent] Here's that entry. [e1] Debit OCI for $20,000, [e2] and credit interest expense. Not a gain. It goes on the same line as the thing that it was hedging. [i1] The loan cost $100,000. [i2] Take off the $20,000, [i3] and interest expense is $80,000.
 
 ## One flat line (flat)
 
@@ -161,14 +163,14 @@ svg h=640
 <path d="M200 392H1340" stroke="var(--text)" stroke-width="3" />
 <text x="430" y="446" text-anchor="middle">Year 1</text>
 <text x="1110" y="446" text-anchor="middle">Year 2</text>
-<text data-at="c1" data-fx="fade" x="176" y="121" text-anchor="end" font-weight="600">$80,000</text>
-<g data-at="hat" data-fx="fade"><text x="1370" y="66" font-weight="600">$20,000</text><text x="1370" y="112" class="ax">Out of AOCI</text></g>
-<text x="0" y="560" font-weight="600">AOCI</text>
+<text data-at="c1" data-fx="fade" x="176" y="121" text-anchor="end" font-weight="500">$80,000</text>
+<g data-at="hat" data-fx="fade"><text x="1370" y="66" font-weight="500">$20,000</text><text x="1370" y="112" class="ax">Out of AOCI</text></g>
+<text x="0" y="560" font-weight="500">AOCI</text>
 <trail y="546" stops="t1 280, t2 620, t3 960, t4 1260" />
-<text data-at="t1" data-fx="fade" x="280" y="612" text-anchor="middle">$0</text>
-<text data-at="t2" data-fx="fade" x="620" y="612" text-anchor="middle">$19,000</text>
-<text data-at="t3" data-fx="fade" x="960" y="612" text-anchor="middle">$20,000</text>
-<text data-at="t4" data-fx="fade" x="1260" y="612" text-anchor="middle">$0</text>
+<text class="sm" data-at="t1" data-fx="fade" x="280" y="612" text-anchor="middle">$0</text>
+<text class="sm" data-at="t2" data-fx="fade" x="620" y="612" text-anchor="middle">$19,000</text>
+<text class="sm" data-at="t3" data-fx="fade" x="960" y="612" text-anchor="middle">$20,000</text>
+<text class="sm" data-at="t4" data-fx="fade" x="1260" y="612" text-anchor="middle">$0</text>
 ```
 
 Here are both years together. [c1] $80,000 of interest in Year 1. [c2] $100,000 in Year 2, [hat] less the $20,000 that was waiting. [line] And there's your flat line. [t1] Underneath it, AOCI starts with nothing. [t2] It holds $19,000 at the end of Year 1, [t3] and $20,000 by the end of Year 2. [t4] Then the interest arrives, and it lets go.
@@ -186,6 +188,8 @@ table Panda's copper
 stack max=100000 The $100,000 gain
 - @s green 60000 $60,000 ;; To cost of goods sold
 - @w gray 40000 $40,000 ;; Still waiting
+[full]
+note @no Not $2,000,000 ;; The cost is the price that Panda paid
 --- @rule
 # Ask when the hedged item reaches earnings
 table What was hedged | The amount leaves AOCI
@@ -196,7 +200,7 @@ table What was hedged | The amount leaves AOCI
 text @sw Southwest's $209 million is waiting for the fuel
 ```
 
-With interest, the wait ends when the interest is recorded. What if you hedge something that you're going to buy? Panda Industries hedges a purchase of copper. [g] By the day that it buys, the hedge has gained $100,000, and that's in AOCI. [p] Panda pays $2,100,000 for the copper, [inv] and that's what goes into inventory. The gain doesn't come off the cost. And it doesn't go to earnings yet, because buying copper isn't an expense. [s] By December, Panda has sold the products that used 60% of it. So 60% of the gain, $60,000, goes to cost of goods sold. [w] The other $40,000 keeps waiting. [rule] So always ask the same question. When does the hedged item reach earnings? [r1] For a loan, it's as the interest is recorded. [r2] For inventory, it's as you sell it. [r3] For equipment, it's as you depreciate it. [r4] And if the purchase probably won't happen at all, there's nothing left to wait for, so the amount goes to earnings right away. [sw] So back to Southwest. Ending the contract didn't empty AOCI. That $209 million is a loss, and it's waiting for the fuel.
+With interest, the wait ends when the interest is recorded. What if you hedge something that you're going to buy? Panda Industries hedges a purchase of copper. [g] By the day that it buys, the hedge has gained $100,000, and that's in AOCI. [p] Panda pays $2,100,000 for the copper, [inv] and that's what goes into inventory. [no] The gain doesn't come off the cost. And it doesn't go to earnings yet, because buying copper isn't an expense. [s] By December, Panda has sold the products that used 60% of it. So 60% of the gain, $60,000, goes to cost of goods sold. [w] The other $40,000 keeps waiting. [rule] So always ask the same question. When does the hedged item reach earnings? [r1] For a loan, it's as the interest is recorded. [r2] For inventory, it's as you sell it. [r3] For equipment, it's as you depreciate it. [r4] And if the purchase probably won't happen at all, there's nothing left to wait for, so the amount goes to earnings right away. [sw] So back to Southwest. Ending the contract didn't empty AOCI. That $209 million is a loss, and it's waiting for the fuel.
 
 ## The five things to remember (recap)
 
@@ -207,10 +211,10 @@ recap
 - @k2 The swap | @k2b At fair value on the balance sheet
 - @k3 Its gain or loss | @k3b To OCI, not to earnings
 - @k4 The loan | @k4b No adjustment
-- @k5 Out of AOCI | @k5b When the hedged item reaches earnings
+- @k5 Out of AOCI | @k5b With the hedged item, on the same line
 ```
 
-Let's put it together. [k1] In a cash flow hedge, what moves is the payments, [k1b] not the value. [k2] The swap is on the balance sheet [k2b] at fair value, like any derivative. [k3] Its gain or loss [k3b] goes to OCI. [k4] The loan [k4b] doesn't get adjusted. [k5] And the amount comes out of AOCI [k5b] when the hedged item reaches earnings, on the same line.
+Let's put it together. [k1] In a cash flow hedge, what moves is the payments, [k1b] not the value. [k2] The swap is on the balance sheet [k2b] at fair value, like any derivative. [k3] Its gain or loss [k3b] goes to OCI. [k4] The loan [k4b] doesn't get adjusted. [k5] And the amount comes out of AOCI [k5b] when the hedged item reaches earnings, and it goes on the same line.
 
 ## Where to go next (outro)
 
