@@ -106,10 +106,10 @@ What is written, checked by somebody other than its writer, and looked at on its
 
 | No. | Video | Written | Checked | Sheets |
 |---|---|---|---|---|
-| 9.1 | C corporation or pass-through: one year's tax |  |  |  |
-| 9.2 | The same land, two entities |  |  |  |
+| 9.1 | C corporation or pass-through: one year's tax | Yes | Yes | Yes |
+| 9.2 | The same land, two entities | Yes | Yes | Yes |
 | 9.3 | One liquidation, three entities | Yes | Yes | Yes |
-| 9.4 | Simulation: sell the stock or the assets |  |  |  |
+| 9.4 | Simulation: sell the stock or the assets | Yes | Yes | Yes |
 
 ## 10. Planning for companies and their owners
 
@@ -179,3 +179,8 @@ Points in the chapters that look wrong, shorter questions that test the same poi
 - **2.3 and 2.5** say "say he's in the 24% bracket" about Miles, whose income in 2.1 would put him in the 22% bracket. In the same way, Walt itemizes in 2.4, and "this time" does not in 2.7.
 - **2.2 and 2.6** have no picture to make.
 - **2.3:** the answer board has small text (36px), because the four choices are long.
+- **9.1** gives Tara's rates (35%, 18.8%, and the full 20% deduction) as facts. They fit one real person: she is single, with other income, and the boatyard pays its crew enough wages. It runs 10.2 minutes.
+- **9.1** uses a $70,000 salary and $10,710 of payroll tax, the same numbers as REG 13.7. It does no harm, but a new pair would make the two examples look less alike.
+- **9.4** goes a little past the simulation. It says that a small state tax on the company could flip the $9,144 lead (a rate of about 0.55% does), and that the buyer deducts $108,000 of goodwill a year. It runs 10.9 minutes.
+- **9.4** has no picture to make. It uses a screenshot of its simulation.
+- **Kit:** stacked `columns` print "$0" for an empty value in the middle, and a `flow` with five questions runs past the page. Both were worked around.
