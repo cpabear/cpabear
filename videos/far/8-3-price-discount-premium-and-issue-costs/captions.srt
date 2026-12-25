@@ -1,0 +1,563 @@
+1
+00:00:00,600 --> 00:00:04,433
+Grizzly Inc. needs money,
+so it sells bonds.
+
+2
+00:00:04,433 --> 00:00:10,793
+They promise to pay back $500,000,
+in five years, with interest at 8%,
+
+3
+00:00:10,793 --> 00:00:12,433
+paid twice a year.
+
+4
+00:00:12,433 --> 00:00:16,793
+So you'd expect investors
+to pay $500,000 for them.
+
+5
+00:00:16,793 --> 00:00:22,193
+They pay $461,391.
+
+6
+00:00:22,193 --> 00:00:25,753
+Nobody made a mistake,
+and nobody got a favor.
+
+7
+00:00:25,753 --> 00:00:30,433
+So where did the other $38,609 go?
+
+8
+00:00:30,433 --> 00:00:34,089
+In this video, you'll learn
+what sets the price of a bond,
+
+9
+00:00:34,089 --> 00:00:38,765
+how to work it out, and what the
+costs of selling it do to the books.
+
+10
+00:00:39,465 --> 00:00:44,329
+A bond is a loan that's cut into
+pieces, usually $1,000 each,
+
+11
+00:00:44,329 --> 00:00:47,547
+so that many investors can lend at once.
+
+12
+00:00:47,547 --> 00:00:49,707
+And it makes two promises.
+
+13
+00:00:49,707 --> 00:00:53,427
+The first is interest,
+which is called a coupon.
+
+14
+00:00:53,427 --> 00:01:00,987
+$500,000, times 8%, for half a
+year, is $20,000, every six months.
+
+15
+00:01:00,987 --> 00:01:03,547
+The second is the face value.
+
+16
+00:01:03,547 --> 00:01:07,307
+$500,000, once, at the end.
+
+17
+00:01:07,307 --> 00:01:11,107
+Both promises are fixed on the
+day the bonds are printed.
+
+18
+00:01:11,107 --> 00:01:15,867
+Whatever happens in the market after
+that, Grizzly pays the same cash.
+
+19
+00:01:15,867 --> 00:01:19,627
+Bonds come in different kinds,
+and you should know the names.
+
+20
+00:01:19,627 --> 00:01:23,547
+A debenture has nothing behind
+it but the company's word.
+
+21
+00:01:23,547 --> 00:01:26,107
+A secured bond has collateral.
+
+22
+00:01:26,107 --> 00:01:28,987
+A convertible bond can turn into stock.
+
+23
+00:01:28,987 --> 00:01:31,787
+A callable bond can be paid off early.
+
+24
+00:01:31,787 --> 00:01:37,493
+And a zero-coupon bond makes only one
+promise: the face value, at the end.
+
+25
+00:01:38,193 --> 00:01:41,073
+If the cash can't change,
+then the price has to.
+
+26
+00:01:41,073 --> 00:01:42,673
+Think of a seesaw.
+
+27
+00:01:42,673 --> 00:01:46,833
+On one side is the coupon rate,
+which is what the bond pays.
+
+28
+00:01:46,833 --> 00:01:48,966
+On the other is the market rate,
+
+29
+00:01:48,966 --> 00:01:52,233
+which is what investors
+can get on similar bonds.
+
+30
+00:01:52,233 --> 00:01:55,233
+If they're the same, the seesaw is level.
+
+31
+00:01:55,233 --> 00:01:58,673
+Investors pay face value,
+and that's called par.
+
+32
+00:01:58,673 --> 00:02:03,729
+Now say that the market wants
+10%, like it did for Grizzly.
+
+33
+00:02:03,729 --> 00:02:07,873
+Who would lend at 8%
+when they could get 10%?
+
+34
+00:02:07,873 --> 00:02:10,241
+Nobody, at full price.
+
+35
+00:02:10,241 --> 00:02:14,856
+So the price has to come down
+until investors earn their 10%.
+
+36
+00:02:14,856 --> 00:02:16,533
+That's a discount.
+
+37
+00:02:16,533 --> 00:02:21,793
+And if the market only pays 6%,
+everybody wants an 8% bond.
+
+38
+00:02:21,793 --> 00:02:26,193
+They'll pay extra to get it, and
+the bonds sell at a premium.
+
+39
+00:02:26,193 --> 00:02:29,608
+So when the market rate goes
+up, the price goes down.
+
+40
+00:02:30,308 --> 00:02:31,882
+How far down?
+
+41
+00:02:32,042 --> 00:02:36,922
+The price is the present value of
+both promises, at the market rate.
+
+42
+00:02:36,922 --> 00:02:43,322
+Interest comes twice a year, so 10%
+becomes 5% a period, for ten periods.
+
+43
+00:02:43,562 --> 00:02:49,322
+The face value comes once, at the
+end, so use the present value of $1.
+
+44
+00:02:49,322 --> 00:02:53,242
+It's worth about $307,000 today.
+
+45
+00:02:53,242 --> 00:02:58,602
+The coupons are ten equal payments,
+so use the ordinary annuity factor.
+
+46
+00:02:58,602 --> 00:03:02,042
+That's about $154,000.
+
+47
+00:03:02,042 --> 00:03:07,962
+Add them up, and the price is $461,391.
+
+48
+00:03:08,602 --> 00:03:11,482
+Now watch how the two
+rates split the work.
+
+49
+00:03:11,482 --> 00:03:14,682
+The coupon rate tells you
+how big the payments are.
+
+50
+00:03:14,682 --> 00:03:17,002
+The market rate discounts them.
+
+51
+00:03:17,002 --> 00:03:21,322
+If you discount at the coupon rate,
+you'll always get face value.
+
+52
+00:03:21,322 --> 00:03:24,798
+So if the two rates differ, and
+your price comes out at face,
+
+53
+00:03:24,798 --> 00:03:26,487
+you used the wrong one.
+
+54
+00:03:27,187 --> 00:03:29,347
+Here's how that looks on the books.
+
+55
+00:03:29,347 --> 00:03:32,067
+Debit cash for what Grizzly received.
+
+56
+00:03:32,067 --> 00:03:37,027
+Credit bonds payable for the face
+value, always the face value.
+
+57
+00:03:37,027 --> 00:03:41,427
+And the difference goes to a discount,
+which is subtracted from the bonds.
+
+58
+00:03:41,427 --> 00:03:46,587
+So on the balance sheet, take the
+$500,000, subtract the discount,
+
+59
+00:03:46,587 --> 00:03:51,107
+and you get $461,391.
+
+60
+00:03:51,107 --> 00:03:53,507
+That's called the carrying value.
+
+61
+00:03:53,507 --> 00:04:01,707
+If the market rate had been 6% instead,
+investors would've paid $542,651.
+
+62
+00:04:01,707 --> 00:04:06,969
+Bonds payable would still be $500,000,
+but the extra would be a premium,
+
+63
+00:04:06,969 --> 00:04:09,107
+and a premium is added.
+
+64
+00:04:09,107 --> 00:04:13,107
+From there, the carrying value
+moves a little every period.
+
+65
+00:04:13,107 --> 00:04:16,547
+A discount shrinks, so the
+carrying value climbs.
+
+66
+00:04:16,547 --> 00:04:20,387
+A premium shrinks, too, so
+the carrying value falls.
+
+67
+00:04:20,387 --> 00:04:24,226
+Either way, it reaches the face
+value on the day the bonds are due,
+
+68
+00:04:24,226 --> 00:04:26,707
+because that's what Grizzly has to pay.
+
+69
+00:04:26,707 --> 00:04:29,198
+The next video shows
+you how it gets there.
+
+70
+00:04:29,898 --> 00:04:31,174
+One more number.
+
+71
+00:04:31,334 --> 00:04:33,414
+Selling bonds isn't free.
+
+72
+00:04:33,414 --> 00:04:37,254
+There are lawyers, accountants,
+and underwriters to pay.
+
+73
+00:04:37,494 --> 00:04:40,854
+Say that they cost Grizzly $12,000.
+
+74
+00:04:40,854 --> 00:04:42,214
+Where does that go?
+
+75
+00:04:42,214 --> 00:04:43,894
+It isn't an asset.
+
+76
+00:04:43,894 --> 00:04:46,214
+It isn't an expense today, either.
+
+77
+00:04:46,214 --> 00:04:49,574
+It comes off the debt,
+just like the discount.
+
+78
+00:04:49,734 --> 00:04:53,494
+So start with the face, $500,000.
+
+79
+00:04:53,494 --> 00:04:55,094
+Take off the discount.
+
+80
+00:04:55,094 --> 00:04:56,934
+Take off the issue costs.
+
+81
+00:04:56,934 --> 00:05:03,414
+And the bonds go on the
+balance sheet at $449,391.
+
+82
+00:05:03,414 --> 00:05:05,574
+That makes sense if you think about it.
+
+83
+00:05:05,574 --> 00:05:10,134
+After those fees, that's all the
+cash that Grizzly really got.
+
+84
+00:05:10,134 --> 00:05:12,694
+Now look at what that
+does to the interest.
+
+85
+00:05:12,694 --> 00:05:18,194
+Grizzly keeps less, but it still
+pays back the same $700,000:
+
+86
+00:05:18,194 --> 00:05:20,854
+ten coupons, and the face.
+
+87
+00:05:20,854 --> 00:05:23,254
+So the borrowing costs more.
+
+88
+00:05:23,254 --> 00:05:29,014
+The effective rate goes from
+5% a period to about 5.33%,
+
+89
+00:05:29,014 --> 00:05:33,414
+and the interest expense goes up with
+it, starting with the first period.
+
+90
+00:05:33,414 --> 00:05:37,738
+In other words, the issue costs become
+interest expense over the life of
+
+91
+00:05:37,738 --> 00:05:40,922
+the bonds, the same way
+that the discount does.
+
+92
+00:05:41,622 --> 00:05:43,296
+Here it is on one screen.
+
+93
+00:05:43,296 --> 00:05:47,456
+If the bond pays less than the
+market, it sells at a discount.
+
+94
+00:05:47,456 --> 00:05:50,496
+If it pays more, it sells at a premium.
+
+95
+00:05:50,496 --> 00:05:53,818
+The price is the present
+value of the face,
+
+96
+00:05:53,818 --> 00:05:56,336
+plus the present value of the coupons,
+
+97
+00:05:56,336 --> 00:05:59,376
+discounted at the market
+rate for one period.
+
+98
+00:05:59,376 --> 00:06:01,970
+And issue costs come off the debt.
+
+99
+00:06:02,670 --> 00:06:04,985
+Now you try one from the book.
+
+100
+00:06:04,985 --> 00:06:09,785
+Panda's bonds pay 10%, and
+the market rate is 8%.
+
+101
+00:06:09,785 --> 00:06:11,824
+Before you calculate anything,
+
+102
+00:06:11,824 --> 00:06:15,825
+decide whether the price should
+be above or below the face.
+
+103
+00:06:15,825 --> 00:06:17,745
+Then pick your factors.
+
+104
+00:06:17,745 --> 00:06:20,067
+Stop the video here, and work it out.
+
+105
+00:06:28,767 --> 00:06:31,707
+These bonds pay more than the market,
+
+106
+00:06:31,707 --> 00:06:34,927
+so the price has to be above $200,000.
+
+107
+00:06:34,927 --> 00:06:38,047
+That rules out one
+answer before you start.
+
+108
+00:06:38,047 --> 00:06:43,567
+Interest is paid twice a year,
+so use 4%, for ten periods.
+
+109
+00:06:43,567 --> 00:06:46,527
+The face is $200,000.
+
+110
+00:06:46,527 --> 00:06:53,487
+Times the present value
+of $1, that's $135,113.
+
+111
+00:06:53,487 --> 00:07:00,767
+Each coupon is $200,000, times
+10%, for half a year, or $10,000.
+
+112
+00:07:00,767 --> 00:07:06,687
+Times the ordinary annuity
+factor, that's $81,109.
+
+113
+00:07:06,687 --> 00:07:12,927
+Together, Panda receives $216,222.
+
+114
+00:07:12,927 --> 00:07:14,687
+Now the wrong answers.
+
+115
+00:07:14,687 --> 00:07:19,327
+$200,000 is the price only
+when the two rates match.
+
+116
+00:07:19,327 --> 00:07:25,420
+$215,971 treats the bonds as
+if they paid once a year,
+
+117
+00:07:25,420 --> 00:07:28,287
+at 8% for five periods.
+
+118
+00:07:28,287 --> 00:07:34,607
+And $219,466 uses the annuity due factor.
+
+119
+00:07:34,607 --> 00:07:38,695
+Bond interest is paid at the end
+of each period, not at the start.
+
+120
+00:07:39,395 --> 00:07:41,395
+That's the price of a bond.
+
+121
+00:07:41,395 --> 00:07:46,595
+The full chapter is free on cpabear.com,
+along with practice questions.
+
+122
+00:07:46,595 --> 00:07:49,969
+In the next video, we'll
+take this same Grizzly bond,
+
+123
+00:07:49,969 --> 00:07:53,395
+and follow its interest
+expense one line at a time.
+
+124
+00:07:53,395 --> 00:07:54,412
+See you there.
