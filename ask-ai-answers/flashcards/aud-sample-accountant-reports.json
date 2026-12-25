@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sample-accountant-reports.compilation-departure-effects.card-matters.v1",
+          "id": "aud-sample-accountant-reports.compilation-departure-effects.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the accountant had to calculate every effect, the lowest-priced service would turn into a costly one the moment that something was wrong. Owners might then avoid mentioning problems, or give up on having a CPA at all.\n\nThere is a price, and the reader pays it. A lender who sees \"not determined\" cannot adjust the numbers and has to ask Cub, or cut the loan. That is better than guessing. The real harm comes when the sentence is left off: a lender who reads about a departure with no amount may assume that it is small, when the truth is that nobody has looked.",
+          "text": "If the accountant had to calculate every effect, the lowest-priced service would turn into a costly one the moment that something was wrong. Owners might then avoid mentioning problems, or give up on having a CPA at all.\n\nThere is a price, and the reader pays it. A lender who sees \"not determined\" cannot adjust the numbers and must ask the company, or cut the loan. That is better than guessing. The real harm comes when the sentence is left off: a lender who reads about a departure with no amount may assume that it is small, when the truth is that nobody has looked.",
           "followups": [
             "What should a lender do with such a report?",
             "Who decides whether the departure is material?",
             "Can the accountant withdraw instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-accountant-reports.compilation-departure-effects.card-plain": 2,
         "aud-sample-accountant-reports.compilation-departure-effects.card-example": 1,
-        "aud-sample-accountant-reports.compilation-departure-effects.card-matters": 1
+        "aud-sample-accountant-reports.compilation-departure-effects.card-matters": 2
       }
     },
     {
@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sample-accountant-reports.review-report-conclusion-place.card-matters.v1",
+          "id": "aud-sample-accountant-reports.review-report-conclusion-place.card-matters.v2",
           "preset": "card-matters",
-          "text": "Busy readers skim the top. In an audit report, that works, because a qualified or adverse opinion is right there. In a review report, a \"Qualified Conclusion\" sits near the bottom, after three paragraphs that read the same for every company. A banker who skims Koala's report the way she skims audits could miss that inventory is misstated.\n\nFor the CPA, order is a matter of using the right model. A review report that opens with its conclusion, in the style of an audit, invites the reader to think that it is one, before the sentence that explains the difference.",
+          "text": "Busy readers skim the top. In an audit report, that works, because a qualified or adverse opinion is right there. In a review report, a \"Qualified Conclusion\" sits near the bottom, after three paragraphs that read the same for every company. A banker who skims both reports the same way could miss that inventory is misstated.\n\nFor the CPA, order is a matter of using the right model. A review report that opens with its conclusion, in the style of an audit, invites the reader to think that it is one, before the sentence that explains the difference.",
           "followups": [
             "What comes right before a qualified conclusion?",
             "Why does an audit report start with the opinion?",
             "How long is a typical review report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-accountant-reports.review-report-conclusion-place.card-plain": 2,
         "aud-sample-accountant-reports.review-report-conclusion-place.card-example": 1,
-        "aud-sample-accountant-reports.review-report-conclusion-place.card-matters": 1
+        "aud-sample-accountant-reports.review-report-conclusion-place.card-matters": 2
       }
     },
     {
@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sample-accountant-reports.qualified-conclusion-wording.card-matters.v1",
+          "id": "aud-sample-accountant-reports.qualified-conclusion-wording.card-matters.v2",
           "preset": "card-matters",
-          "text": "Readers need to know both how bad and what. A lender who sees only the word \"qualified\" might refuse the loan over something that would not bother it. One who reads the basis section can add $1.1 million to Grizzly's debts, run its ratios again, and decide.\n\nThe phrase does a job for the CPA too. \"We are not aware of any material modifications\", with no exception, would be false, because the CPA is aware of one. Burying the lease in a note and leaving the conclusion untouched would put the firm's signature under a sentence that it knew to be wrong.",
+          "text": "Readers need to know both how bad and what. Suppose that a company left a $1.1 million lease liability off its balance sheet. A lender who sees only the word \"qualified\" might refuse the loan over something that would not bother it. One who reads the basis section can add the $1.1 million to the company's debts, run its ratios again, and decide.\n\nThe phrase does a job for the CPA too. \"We are not aware of any material modifications\", with no exception, would be false, because the CPA is aware of one.",
           "followups": [
             "What makes a departure pervasive?",
             "Is there such a thing as a review disclaimer?",
             "Who should be told before the report is modified?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-accountant-reports.qualified-conclusion-wording.card-plain": 1,
         "aud-sample-accountant-reports.qualified-conclusion-wording.card-example": 2,
-        "aud-sample-accountant-reports.qualified-conclusion-wording.card-matters": 1
+        "aud-sample-accountant-reports.qualified-conclusion-wording.card-matters": 2
       }
     },
     {
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sample-accountant-reports.going-concern-by-engagement.card-matters.v1",
+          "id": "aud-sample-accountant-reports.going-concern-by-engagement.card-matters.v2",
           "preset": "card-matters",
-          "text": "Someone about to pay a deposit for next year's delivery wants to know whether the company will be around to make it. With a compilation, silence in the report means nothing at all: the accountant was not obliged to mention the note. A customer who takes that silence for good news could lose the deposit.\n\nWith a review, silence means more, so leaving the section out by mistake does more damage. And soft wording does the most. \"May\" and \"if\" give the owners something to point to when they tell worried suppliers that the accountant was not really concerned.",
+          "text": "Someone about to pay a deposit for next year's delivery wants to know whether the company will be around to make it. With a compilation, silence in the report means nothing at all: the accountant was not obliged to mention the doubt. A customer who takes that silence for good news could lose the deposit.\n\nWith a review, silence means more, so leaving the section out by mistake does more damage. Soft wording hurts too. \"May\" and \"if\" give the owners something to point to when they tell worried suppliers that the accountant was not really concerned.",
           "followups": [
             "Does the section change the conclusion?",
             "What does the accountant look at in the notes?",
             "When is an emphasis paragraph optional in a review?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-accountant-reports.going-concern-by-engagement.card-plain": 2,
         "aud-sample-accountant-reports.going-concern-by-engagement.card-example": 1,
-        "aud-sample-accountant-reports.going-concern-by-engagement.card-matters": 1
+        "aud-sample-accountant-reports.going-concern-by-engagement.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sample-accountant-reports.forecast-opinion-coverage.card-matters.v1",
+          "id": "aud-sample-accountant-reports.forecast-opinion-coverage.card-matters.v2",
           "preset": "card-matters",
-          "text": "A lender who hears \"the CPA examined the forecast\" may lend as if the $12 million were already in the bank. The opinion's two points, and the warning beside them, tell it that it still carries the risk of the future.\n\nFor the CPA, a careless sentence is costly. \"In our opinion, the forecast results are fairly stated\" would come close to a promise, and every missed target would become a claim against the firm. Leaving out the second point is no better: a report on layout alone would bless a neat page of wishful numbers.",
+          "text": "A lender who hears \"the CPA examined the forecast\" may lend as if the forecast sales were already in the bank. The opinion's two points, and the warning beside them, tell it that it still carries the risk of the future.\n\nFor the CPA, a careless sentence is costly. \"In our opinion, the forecast results are fairly stated\" would come close to a promise, and every missed target would become a claim against the firm. Leaving out the second point is no better: a report on layout alone would bless a neat page of wishful numbers.",
           "followups": [
             "Who may use a report on a forecast?",
             "What does compiling a forecast involve?",
             "Are the assumptions listed in the report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-accountant-reports.forecast-opinion-coverage.card-plain": 2,
         "aud-sample-accountant-reports.forecast-opinion-coverage.card-example": 2,
-        "aud-sample-accountant-reports.forecast-opinion-coverage.card-matters": 1
+        "aud-sample-accountant-reports.forecast-opinion-coverage.card-matters": 2
       }
     },
     {

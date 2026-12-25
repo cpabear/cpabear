@@ -1440,22 +1440,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-matters.v1",
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-matters.v2",
           "preset": "card-matters",
-          "text": "An auditor who learned the AICPA list and brings it to a government audit will be looking for the wrong things. Nobody will ask about an ideological cause, because no line in that list prompts the question, and an audit report on a disputed program may be shaped by one person's politics.\n\nThe structural threat is even easier to miss, since it does not come from any person's behavior. Taxpayers read a report that praises a department and are never told that the department's head controls the auditor's job.",
+          "text": "An auditor who learned the AICPA list and brings it to a government audit will miss two of the seven. Nobody will ask about an ideological cause, because no line in that list prompts the question, and an audit report on a disputed program may be shaped by one person's politics.\n\nThe structural threat is even easier to miss, since it does not come from any person's behavior. Taxpayers read a report that praises a department and are never told that the department's head controls the auditor's job.",
           "followups": [
             "How do bias and structural threats differ?",
             "Which independence periods apply under GAGAS?",
             "What if a threat cannot be reduced enough?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-plain": 1,
         "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-example": 1,
-        "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-matters": 1
+        "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-matters": 2
       }
     },
     {
@@ -1534,22 +1534,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.structural-threat-safeguards.card-matters.v1",
+          "id": "aud-sec-pcaob-and-other-independence-rules.structural-threat-safeguards.card-matters.v2",
           "preset": "card-matters",
           "text": "Without such protection, bad news about a government tends to stay inside it. The auditor finds that a contractor was overpaid by $2,000,000, the official who approved it controls the auditor's job, and the finding becomes a mild suggestion on page 40. Taxpayers go on paying the contractor.\n\nAn auditor cannot repair this with careful workpapers or a second reviewer, because both work for the same boss. Looking at who can hire and fire the audit head, before relying on the office's reports, tells a legislator or a grant agency how freely that office is able to speak.",
           "followups": [
-            "Can the auditor's own procedures cure a structural threat?",
+            "How does a structural threat differ from a bias threat?",
             "Which GAGAS threats match the AICPA Code?",
             "How does GAGAS treat independence in appearance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sec-pcaob-and-other-independence-rules.structural-threat-safeguards.card-plain": 1,
         "aud-sec-pcaob-and-other-independence-rules.structural-threat-safeguards.card-example": 1,
-        "aud-sec-pcaob-and-other-independence-rules.structural-threat-safeguards.card-matters": 1
+        "aud-sec-pcaob-and-other-independence-rules.structural-threat-safeguards.card-matters": 2
       }
     },
     {
@@ -1863,22 +1863,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-matters.v1",
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-matters.v2",
           "preset": "card-matters",
-          "text": "Employers sometimes need to change plan auditors, because the old one was slow, costly, or not very good. Without this exception, the workers would be stuck with whoever was already there, since few other large firms could pass the look-back test.\n\nWhat spoils it is eagerness. A firm wins the job, somebody requests last year's files and starts planning, and only then does the firm ask its partners about their holdings. The first piece of planning has closed the window, the relief is gone, and the employer has to start its search again with a filing deadline getting closer.",
+          "text": "Employers sometimes need to change plan auditors, because the old one was slow, costly, or not very good. Without this exception, the workers could be stuck with whoever was already there, since partners at many firms have owned the sponsor's stock.\n\nWhat spoils it is eagerness. A firm wins the job, somebody requests last year's files and starts planning, and only then does the firm ask its partners about their holdings. The first piece of planning has closed the window, the relief is gone, and the employer has to start its search again with a filing deadline getting closer.",
           "followups": [
             "What counts as a publicly traded security here?",
             "Why do the DOL rules look back at all?",
             "Would the AICPA Code need such an exception?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-plain": 1,
         "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-example": 1,
-        "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-matters": 1
+        "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-matters": 2
       }
     }
   ]

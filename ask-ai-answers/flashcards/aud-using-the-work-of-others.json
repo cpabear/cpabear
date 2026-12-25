@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-using-the-work-of-others.management-vs-auditor-specialist.card-matters.v1",
+          "id": "aud-using-the-work-of-others.management-vs-auditor-specialist.card-matters.v2",
           "preset": "card-matters",
-          "text": "An impressive report on an expert's letterhead can stop people from asking who paid for it. If the auditor treats the client's appraiser as though the appraiser were on the audit side, management's own number is being used to support itself, and an inflated building stays on the balance sheet for the bank to lend against.\n\nThe opposite mistake is trusting the firm's own expert blindly. An appraiser with a stake in the client is no more use than the client's. Knowing which role each one plays tells the auditor what the work is worth as evidence, and what still needs an independent look.",
+          "text": "An impressive report on an expert's letterhead can stop people from asking who paid for it. If the auditor treats the client's actuary as though the actuary were on the audit side, management's own number is being used to support itself, and a pension liability that is too low goes to the bank unquestioned.\n\nThe opposite mistake is trusting the firm's own expert blindly. An appraiser with a stake in the client is no more use than the client's own expert. Knowing which role each one plays tells the auditor what the work is worth as evidence, and what still needs an independent look.",
           "followups": [
             "What threatens a specialist's objectivity?",
             "What does the auditor test in management's specialist's work?",
             "Which standards cover each kind of specialist?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-using-the-work-of-others.management-vs-auditor-specialist.card-plain": 1,
         "aud-using-the-work-of-others.management-vs-auditor-specialist.card-example": 1,
-        "aud-using-the-work-of-others.management-vs-auditor-specialist.card-matters": 1
+        "aud-using-the-work-of-others.management-vs-auditor-specialist.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-using-the-work-of-others.component-performance-materiality.card-matters.v1",
+          "id": "aud-using-the-work-of-others.component-performance-materiality.card-matters.v2",
           "preset": "card-matters",
           "text": "Each component auditor sees only one piece. If the local limit is too loose, everyone can report honestly that nothing large was found, and the consolidated profit can still be materially wrong. No single file would show it.\n\nShareholders own the group, not the pieces, so the total is the number they are hurt by. The error would also be hard to defend afterward: the group auditor picked limits that made it likely. A lower component amount costs more testing in each place, and buys a fair chance that the leftovers, once combined, stay under what would matter to an investor.",
           "followups": [
-            "What is aggregation risk?",
+            "Who sets component performance materiality?",
             "How are uncorrected component misstatements reported upward?",
             "Does having more components increase aggregation risk?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-using-the-work-of-others.component-performance-materiality.card-plain": 1,
         "aud-using-the-work-of-others.component-performance-materiality.card-example": 1,
-        "aud-using-the-work-of-others.component-performance-materiality.card-matters": 1
+        "aud-using-the-work-of-others.component-performance-materiality.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-using-the-work-of-others.effect-on-group-report.card-matters.v1",
+          "id": "aud-using-the-work-of-others.effect-on-group-report.card-matters.v2",
           "preset": "card-matters",
           "text": "A lender reading the group report assumes that the firm that signed it stands behind all of it. If a different firm audited a fifth of the assets and the report stays silent although the signing auditor never supervised that work, the lender has been misled about whom to rely on, and whom to hold to account if the subsidiary's numbers fail.\n\nSaying too much misleads as well. Mentioning a supervised component auditor suggests that responsibility is shared when it is not. Tying the wording to the approach actually used keeps the report honest about who checked what.",
           "followups": [
-            "Whose report supports the opinion on the referred-to part?",
+            "When may the group report name the other auditor?",
             "Does the group auditor check the other firm anyway?",
             "What does the PCAOB call this approach?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-using-the-work-of-others.effect-on-group-report.card-plain": 1,
         "aud-using-the-work-of-others.effect-on-group-report.card-example": 1,
-        "aud-using-the-work-of-others.effect-on-group-report.card-matters": 1
+        "aud-using-the-work-of-others.effect-on-group-report.card-matters": 2
       }
     },
     {

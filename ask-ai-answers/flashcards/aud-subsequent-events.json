@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-subsequent-events.duty-after-report-date.card-matters.v1",
+          "id": "aud-subsequent-events.duty-after-report-date.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the duty to search never ended, an auditor would be answerable for everything that happened to every past client, and no one could price or finish an audit. The end date makes the promise a definite one.\n\nReaders need to know that promise has a limit. Someone who buys a private company in August on the strength of a report dated March 5 is relying on work that stopped five months earlier. Whatever happened from April on, the buyer has to find out alone, unless a fact reached the auditor and called for action.",
+          "text": "If the duty to search never ended, an auditor would be answerable for everything that happened to every past client, and no one could price or finish an audit. The end date makes the promise a definite one.\n\nReaders need to know that promise has a limit. Someone who buys a private company in August on the strength of a report dated March 5 is relying on work that stopped five months earlier. Whatever happened after March 5, the buyer has to find out alone, unless a fact reached the auditor and called for action.",
           "followups": [
             "Why does the 1933 Act extend the search?",
             "Do facts found by chance have to be investigated?",
             "Can the auditor choose a later report date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.duty-after-report-date.card-plain": 1,
         "aud-subsequent-events.duty-after-report-date.card-example": 1,
-        "aud-subsequent-events.duty-after-report-date.card-matters": 1
+        "aud-subsequent-events.duty-after-report-date.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-subsequent-events.dual-dating.card-matters.v1",
+          "id": "aud-subsequent-events.dual-dating.card-matters.v2",
           "preset": "card-matters",
-          "text": "The date decides who answers for whatever went unnoticed. An auditor who retypes the later date because it looks tidier has promised twelve more days of searching. If a big lawsuit was filed in those days and nobody asked, investors can point to the date on the report and say the auditor should have known.\n\nReaders gain from the distinction as well. A dual date tells a lender exactly which part of the statements is fresher than the rest, so it does not assume that everything was checked again.",
+          "text": "The date decides who answers for whatever went unnoticed. An auditor who retypes the later date because it looks tidier has promised that the search ran through that day. If a big lawsuit was filed between the two dates and nobody asked, investors can point to the date on the report and say the auditor should have known.\n\nReaders gain from the distinction as well. A dual date tells a lender exactly which part of the statements is fresher than the rest, so it does not assume that everything was checked again.",
           "followups": [
             "Is a single later date ever the better choice?",
             "Does dual dating weaken the opinion?",
             "Can a report carry more than one later date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.dual-dating.card-plain": 1,
         "aud-subsequent-events.dual-dating.card-example": 1,
-        "aud-subsequent-events.dual-dating.card-matters": 1
+        "aud-subsequent-events.dual-dating.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-subsequent-events.registration-statement-date.card-matters.v1",
+          "id": "aud-subsequent-events.registration-statement-date.card-matters.v2",
           "preset": "card-matters",
           "text": "People who buy shares in an offering hand over money on the strength of one document, often having never followed the company before. If a major customer left in April and the audited statements inside are dated February, they pay a price that the company's own managers know is too high.\n\nThe law gives those buyers a claim against the auditor as well as the company. An auditor who let its work rest on the February date would have no reasonable investigation to point to, only a report that was true when signed and misleading when used.",
           "followups": [
-            "How close to the effective date must the work run?",
+            "Which law makes the auditor liable here?",
             "What is a reasonable investigation?",
             "Why does the report date not protect the auditor here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.registration-statement-date.card-plain": 1,
         "aud-subsequent-events.registration-statement-date.card-example": 1,
-        "aud-subsequent-events.registration-statement-date.card-matters": 1
+        "aud-subsequent-events.registration-statement-date.card-matters": 2
       }
     }
   ]

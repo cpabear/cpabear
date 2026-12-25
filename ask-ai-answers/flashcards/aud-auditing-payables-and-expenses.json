@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-auditing-payables-and-expenses.search-for-unrecorded-liabilities.card-matters.v1",
+          "id": "aud-auditing-payables-and-expenses.search-for-unrecorded-liabilities.card-matters.v2",
           "preset": "card-matters",
           "text": "Leaving a bill in a drawer takes no skill. There is no false document and no fake customer, just silence, and both profit and debt look better. That is what makes it the favorite trick of a company in trouble.\n\nSuppliers ship to it on credit, and a bank renews its loan, because the balance sheet shows so little owed. When the bills surface, they are the ones left waiting. An auditor who tested only the recorded payables would have found every one of them genuine. The search is what gives the opinion any meaning about what is not there.",
           "followups": [
             "Why is existence less of a concern for payables?",
-            "Whom does the auditor ask besides management?",
+            "Does every January payment point to an unrecorded liability?",
             "How do vendor statements add to the search?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-payables-and-expenses.search-for-unrecorded-liabilities.card-plain": 1,
         "aud-auditing-payables-and-expenses.search-for-unrecorded-liabilities.card-example": 1,
-        "aud-auditing-payables-and-expenses.search-for-unrecorded-liabilities.card-matters": 1
+        "aud-auditing-payables-and-expenses.search-for-unrecorded-liabilities.card-matters": 2
       }
     },
     {

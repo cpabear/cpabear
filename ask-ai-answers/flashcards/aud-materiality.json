@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-materiality.qualitative-factors.card-matters.v1",
+          "id": "aud-materiality.qualitative-factors.card-matters.v2",
           "preset": "card-matters",
-          "text": "A pure numbers test can be gamed. A manager who knows that the auditor ignores anything under $200,000 can take $150,000 and use it exactly where it counts, to meet a forecast or earn a bonus, and expect to hear \"immaterial.\"\n\nLooking at what an error does closes that door. Without it, a bank would go on lending to a company that has already broken its loan terms, and shareholders would pay bonuses for a target that was missed. In both cases the auditor would have known the facts and let them pass.",
+          "text": "A pure numbers test can be gamed. A manager who knows that the auditor ignores anything under $200,000 can overstate income by $150,000 exactly where it counts, to meet a forecast or earn a bonus, and expect to hear \"immaterial.\"\n\nLooking at what an error does closes that door. Without it, a bank would go on lending to a company that has already broken its loan terms, and shareholders would pay bonuses for a target that was missed. In both cases the auditor would have known the facts and let them pass.",
           "followups": [
             "How does management bias fit in here?",
             "Do these factors change planning materiality?",
             "What does the auditor do with a small illegal act?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-materiality.qualitative-factors.card-plain": 1,
         "aud-materiality.qualitative-factors.card-example": 1,
-        "aud-materiality.qualitative-factors.card-matters": 1
+        "aud-materiality.qualitative-factors.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-materiality.ranking-materiality-amounts.card-matters.v1",
+          "id": "aud-materiality.ranking-materiality-amounts.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each amount answers its own question: how much is too much, how hard should we look, what can we ignore? Mix up the order and the answers stop making sense. If clearly trivial crept up near performance materiality, the auditor would be throwing away errors of $200,000 without adding them up, and four of them could sink the statements unseen.\n\nManagement would like that, since fewer errors on the list means fewer corrections. The people who pay for it are the investors, who are told that all known errors were considered.",
+          "text": "Each amount answers its own question: how much is too much, how hard should we look, what can we ignore? Mix up the order and the answers stop making sense. If clearly trivial crept up near performance materiality, the auditor would be throwing away errors almost that large without adding them up, and a few of them could pass overall materiality unseen.\n\nManagement would like that, since fewer errors on the list means fewer corrections. The people who pay for it are the investors, who are told that all known errors were considered.",
           "followups": [
             "Who decides what is clearly trivial?",
             "Do all these amounts move when materiality changes?",
             "Which of these amounts must be documented?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-materiality.ranking-materiality-amounts.card-plain": 1,
         "aud-materiality.ranking-materiality-amounts.card-example": 1,
-        "aud-materiality.ranking-materiality-amounts.card-matters": 1
+        "aud-materiality.ranking-materiality-amounts.card-matters": 2
       }
     },
     {

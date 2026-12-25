@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-communication-with-management-and-governance.oral-communication-documentation.card-matters.v1",
+          "id": "aud-communication-with-management-and-governance.oral-communication-documentation.card-matters.v2",
           "preset": "card-matters",
           "text": "Spoken warnings fade. A director who heard \"there may be an issue with revenue timing\" in March may honestly remember by October that everything was fine. If the company later restates its results, the board says that it was never told, and the auditor says that it was.\n\nWriting puts the size of the problem in front of every director, including the ones who missed the meeting. And where speech was enough, a dated note keeps the auditor from being blamed for a silence that never happened. The shareholders gain most, because a board that has understood the warning can act on it.",
           "followups": [
             "Why are control deficiencies treated more strictly?",
-            "What does the auditor's note need to include?",
+            "What counts as a significant finding from the audit?",
             "Does the board have to reply?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-communication-with-management-and-governance.oral-communication-documentation.card-plain": 1,
         "aud-communication-with-management-and-governance.oral-communication-documentation.card-example": 1,
-        "aud-communication-with-management-and-governance.oral-communication-documentation.card-matters": 1
+        "aud-communication-with-management-and-governance.oral-communication-documentation.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-communication-with-management-and-governance.severity-without-misstatement.card-matters.v1",
+          "id": "aud-communication-with-management-and-governance.severity-without-misstatement.card-matters.v2",
           "preset": "card-matters",
-          "text": "Waiting for a loss gets the order backward: the purpose of reporting a weakness is to close it first. If an auditor says \"we found no errors, so the controls are fine,\" the board leaves the treasurer's access as it is, and next year's treasurer sends $4 million abroad.\n\nManagement often argues the point this way, because \"nothing went wrong\" sounds persuasive. An auditor who gives in leaves the directors, and the investors behind them, thinking that they are protected by a control when they have only been fortunate.",
+          "text": "Waiting for a loss gets the order backward: the purpose of reporting a weakness is to close it first. Suppose a treasurer can wire money alone. If the auditor says \"we found no errors, so the controls are fine,\" the board changes nothing, and next year's treasurer sends $4 million abroad.\n\nManagement often argues the point this way, because \"nothing went wrong\" sounds persuasive. An auditor who gives in leaves the directors, and the investors behind them, thinking that they are protected by a control when they have only been fortunate.",
           "followups": [
             "What are the factors that affect likelihood?",
             "What if a compensating control exists?",
             "Is a found misstatement ever an indicator?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-communication-with-management-and-governance.severity-without-misstatement.card-plain": 1,
         "aud-communication-with-management-and-governance.severity-without-misstatement.card-example": 1,
-        "aud-communication-with-management-and-governance.severity-without-misstatement.card-matters": 1
+        "aud-communication-with-management-and-governance.severity-without-misstatement.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-communication-with-management-and-governance.corrected-material-misstatement.card-matters.v1",
+          "id": "aud-communication-with-management-and-governance.corrected-material-misstatement.card-matters.v2",
           "preset": "card-matters",
-          "text": "Companies like this argument, because a corrected error seems to have cost nothing. If the auditor accepts it, the board gets clean statements and no hint that they were three days from being wrong by $750,000.\n\nThe next victim is whoever relies on numbers that no auditor checks: the bank reading a quarterly report, the directors setting a bonus from monthly profit. The auditor is also not meant to be one of the company's controls. A company that leans on the audit to catch its mistakes has no net for the other eleven months.",
+          "text": "Companies like to argue that a corrected error has cost nothing. If the auditor accepts that, the board gets clean statements and no hint that they were three days from being wrong by $750,000.\n\nThe next victim is whoever relies on numbers that no auditor checks: the bank reading a quarterly report, the directors setting a bonus from monthly profit. The auditor is also not meant to be one of the company's controls. A company that leans on the audit to catch its mistakes has no net for the other eleven months.",
           "followups": [
             "What does an auditor say in the written communication?",
             "Is an indicator the same as a conclusion?",
             "How severe must the weakness be to report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-communication-with-management-and-governance.corrected-material-misstatement.card-plain": 1,
         "aud-communication-with-management-and-governance.corrected-material-misstatement.card-example": 1,
-        "aud-communication-with-management-and-governance.corrected-material-misstatement.card-matters": 1
+        "aud-communication-with-management-and-governance.corrected-material-misstatement.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-communication-with-management-and-governance.remediated-deficiencies.card-matters.v1",
+          "id": "aud-communication-with-management-and-governance.remediated-deficiencies.card-matters.v2",
           "preset": "card-matters",
-          "text": "A letter that dropped fixed items would let management clean up in December and tell the board nothing about the ten months when former employees could change the ledger. Somebody may have used that access, and only a board that knows about it will think to ask.\n\nDropping repeated items would be worse. An unreviewed bank account could stay that way for years, mentioned once and then never again. When $500,000 goes missing, the directors would honestly say that they thought it had been dealt with. The repeat tells them that it was not.",
+          "text": "Suppose former employees could still change the ledger for ten months, and management fixed that in December. A letter that dropped fixed items would tell the board nothing. Somebody may have used that access, and only a board that knows about it will think to ask.\n\nDropping repeated items would be worse. An unreviewed bank account could stay that way for years, mentioned once and then never again. When $500,000 goes missing, the directors would honestly say that they thought it had been dealt with. The repeat tells them that it was not.",
           "followups": [
-            "What counts as remediated?",
-            "Does an oral discussion satisfy the requirement?",
+            "What must the letter say about each deficiency?",
+            "How soon must the board receive the letter?",
             "Who receives the written communication?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-communication-with-management-and-governance.remediated-deficiencies.card-plain": 1,
         "aud-communication-with-management-and-governance.remediated-deficiencies.card-example": 1,
-        "aud-communication-with-management-and-governance.remediated-deficiencies.card-matters": 1
+        "aud-communication-with-management-and-governance.remediated-deficiencies.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-communication-with-management-and-governance.management-response.card-matters.v1",
+          "id": "aud-communication-with-management-and-governance.management-response.card-matters.v2",
           "preset": "card-matters",
-          "text": "A confident reply can undo a warning. If directors believe that the auditor has confirmed the fix, they stop asking about it. Suppose access was never limited: a clerk changes one supplier's bank details, $180,000 goes to a stranger, and the board says, \"But the auditors said it was fixed.\"\n\nThe disclaimer keeps the question alive and puts it to the right people. The rule against waiting matters as well. If a promise could delay the letter, management could promise for months, and the board would not know that there was anything to follow up.",
+          "text": "A confident reply can undo a warning. If directors believe that the auditor has confirmed the fix, they stop asking. Suppose management promised to limit access and never did: a clerk changes one supplier's bank details, $180,000 goes to a stranger, and the board says, \"But the auditors said it was fixed.\"\n\nThe disclaimer keeps the question alive and puts it to the right people. The rule against waiting matters too. If a promise could delay the letter, management could promise for months, and the board would not know there was anything to follow up.",
           "followups": [
-            "Is the disclaiming paragraph required?",
+            "What does the disclaiming paragraph say?",
             "What is the deadline for the auditor's letter?",
             "Who is responsible for fixing the deficiency?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-communication-with-management-and-governance.management-response.card-plain": 1,
         "aud-communication-with-management-and-governance.management-response.card-example": 1,
-        "aud-communication-with-management-and-governance.management-response.card-matters": 1
+        "aud-communication-with-management-and-governance.management-response.card-matters": 2
       }
     },
     {

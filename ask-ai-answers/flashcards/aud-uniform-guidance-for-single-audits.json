@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-matters.v1",
+          "id": "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-matters.v2",
           "preset": "card-matters",
-          "text": "Call a subrecipient a contractor, and nobody is watching. The county does not monitor how Cub picks its participants, Cub does not count the money toward an audit, and $700,000 of federal funds goes through with no one checking whether the people it helped were eligible. When the federal agency finds out, it turns to the county.\n\nCall a contractor a subrecipient, and a small software seller is buried in rules that have nothing to do with its business. It may raise its price or walk away. The program pays for that, and gets no better control over anything.",
+          "text": "Suppose that a county pays a nonprofit $700,000 of federal money to run a job program. Call the nonprofit a contractor, and nobody is watching. The county does not monitor how it picks participants, it does not count the money toward an audit, and no one checks whether the people it helped were eligible. When the federal agency finds out, it turns to the county.\n\nCall a contractor a subrecipient, and a small software seller is buried in rules that have nothing to do with its business. It may raise its price or walk away.",
           "followups": [
             "What are the signs of a contractor?",
             "Where do payments to subrecipients appear on the SEFA?",
             "Which compliance requirement covers monitoring?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-plain": 2,
         "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-example": 1,
-        "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-matters": 1
+        "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-matters": 2
       }
     },
     {
@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.program-specific-audit.card-matters.v1",
+          "id": "aud-uniform-guidance-for-single-audits.program-specific-audit.card-matters.v2",
           "preset": "card-matters",
-          "text": "For a small charity, the difference may be a good part of a yearly salary. An election that it did not know about means paying for an audit of its whole organization when the government only needed a look at one grant.\n\nChoosing it wrongly costs more. Suppose that Polar Theater forgets the $15,000 and sends in a program-specific audit. It is the wrong kind, so the requirement has not been met. The full audit has to be done anyway, after the deadline, and the theater pays for both while it explains to two agencies why its audit is late.",
+          "text": "For a small charity, the difference may be a good part of a yearly salary. An election that it did not know about means paying for an audit of its whole organization when the government only needed a look at one grant.\n\nChoosing it wrongly costs more. Suppose that a theater forgets $15,000 that it spent under a second program, and sends in a program-specific audit. It is the wrong kind, so the requirement has not been met. The full audit has to be done anyway, after the deadline, and the theater pays for both.",
           "followups": [
             "What is the deadline for the audit?",
             "Why do research programs have stricter conditions?",
             "Who checks that the right audit was done?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.program-specific-audit.card-plain": 1,
         "aud-uniform-guidance-for-single-audits.program-specific-audit.card-example": 1,
-        "aud-uniform-guidance-for-single-audits.program-specific-audit.card-matters": 1
+        "aud-uniform-guidance-for-single-audits.program-specific-audit.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.match-compliance-requirement.card-matters.v1",
+          "id": "aud-uniform-guidance-for-single-audits.match-compliance-requirement.card-matters.v2",
           "preset": "card-matters",
-          "text": "The heading decides what gets fixed. If a late laptop is written up as an unallowable cost, the city will tell staff not to buy laptops. The real trouble was that nobody watched the end date, so in the next grant the July bills go through again.\n\nIt also affects whether the matter is reported. Questioned costs are added up for each type of requirement in a program. Put a late cost under the wrong type, and neither heading may reach the reporting limit, though the late costs taken together would have. The agency never hears about them.",
+          "text": "The heading decides what gets fixed. Suppose that a city charges a grant for a laptop bought after the grant ended. If that is written up as an unallowable cost, the city will tell staff not to buy laptops. The real trouble was that nobody watched the end date, so the next grant will have late bills too.\n\nIt also affects whether the matter is reported. Questioned costs are added up for each type of requirement in a program. Split the late costs between two types, and neither may reach the reporting limit.",
           "followups": [
             "What is the reporting limit for each type?",
             "Which types are tested most often?",
             "What are special tests and provisions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.match-compliance-requirement.card-plain": 1,
         "aud-uniform-guidance-for-single-audits.match-compliance-requirement.card-example": 1,
-        "aud-uniform-guidance-for-single-audits.match-compliance-requirement.card-matters": 1
+        "aud-uniform-guidance-for-single-audits.match-compliance-requirement.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.single-audit-reports.card-matters.v1",
+          "id": "aud-uniform-guidance-for-single-audits.single-audit-reports.card-matters.v2",
           "preset": "card-matters",
-          "text": "A federal grants officer reads for one thing: did my program follow the rules? If the reports ran together, a clean opinion on the statements could be taken as a clean opinion on the program, and $210,000 of misused research money would go unasked about.\n\nThe auditor faces the reverse risk. If its wording on controls sounded like an opinion, it would be answering for every control in the university, when it tested a small part of them. Sorting the reports into verdicts and descriptions keeps each reader from leaning on something that was never offered.",
+          "text": "A federal grants officer reads for one thing: did my program follow the rules? If the reports ran together, a clean opinion on the statements could be taken as a clean opinion on the program, and nobody would ask about grant money that was misused.\n\nThe auditor faces the reverse risk. If its wording on controls sounded like an opinion, it would be answering for every control in the organization, when it tested a small part of them. Sorting the reports into verdicts and descriptions keeps each reader from leaning on something that was never offered.",
           "followups": [
             "Which of these reports come from GAGAS?",
             "What is in the schedule of findings?",
             "How does a corporate audit's reporting compare?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.single-audit-reports.card-plain": 2,
         "aud-uniform-guidance-for-single-audits.single-audit-reports.card-example": 1,
-        "aud-uniform-guidance-for-single-audits.single-audit-reports.card-matters": 1
+        "aud-uniform-guidance-for-single-audits.single-audit-reports.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.major-program-materiality.card-matters.v1",
+          "id": "aud-uniform-guidance-for-single-audits.major-program-materiality.card-matters.v2",
           "preset": "card-matters",
-          "text": "Judge the $65,000 against the whole city, and it disappears. The agency that funds the senior center reads \"complied in all material respects\" and pays for next year's repairs too. Small programs would never get an honest opinion, because in a big enough city nothing they did could matter.\n\nSpreading the bad news too widely is unfair in another way. If one program's problem modified the opinion on housing, a housing agency might freeze money for tenants over repairs at a senior center. Keeping the opinions separate lets each agency act on its own program.",
+          "text": "Suppose that a city's senior center program spends $65,000 of its $400,000 on repairs that the grant does not allow. Judge the $65,000 against the whole city, and it disappears. The agency that funds the center reads \"complied in all material respects\" and pays for next year's repairs too.\n\nSpreading the bad news too widely is unfair in another way. If one program's problem modified the opinion on housing, a housing agency might freeze money for tenants over repairs at a senior center. Keeping the opinions separate lets each agency act on its own program.",
           "followups": [
             "What is a direct and material requirement?",
             "Does the finding affect low-risk status next year?",
             "Can several small breaches add up within a program?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.major-program-materiality.card-plain": 1,
         "aud-uniform-guidance-for-single-audits.major-program-materiality.card-example": 1,
-        "aud-uniform-guidance-for-single-audits.major-program-materiality.card-matters": 1
+        "aud-uniform-guidance-for-single-audits.major-program-materiality.card-matters": 2
       }
     },
     {

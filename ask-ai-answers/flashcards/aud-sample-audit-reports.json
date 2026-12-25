@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sample-audit-reports.effects-vs-possible-effects.card-matters.v1",
+          "id": "aud-sample-audit-reports.effects-vs-possible-effects.card-matters.v2",
           "preset": "card-matters",
-          "text": "A banker does different things with the two messages. Given known effects, the banker can correct the figures: take the error out of income and rerun the ratios. Given possible effects, there is nothing to subtract, only a balance to treat with caution or to ask management about.\n\nSwap the words and one of them is misled. \"Effects\" where nothing was examined accuses the client of an error no one found. \"Possible effects\" where the auditor holds the invoices in hand understates a known misstatement, and a lender who later learns of it will ask the auditor why the report was so gentle.",
+          "text": "A banker does different things with the two messages. Given known effects, the banker can correct the figures: take the error out of income and rerun the ratios. Given possible effects, there is nothing to subtract, only a balance to treat with caution or to ask management about.\n\nSwap the words and the banker is misled. \"Effects\" where nothing was examined accuses the client of an error no one found. \"Possible effects\" where the auditor holds the invoices in hand understates a known misstatement, and a lender who later learns of it will ask the auditor why the report was so gentle.",
           "followups": [
             "Must the auditor quantify known effects?",
             "Why can't the opinion mention the limitation itself?",
             "Which signal words identify each opinion type?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-audit-reports.effects-vs-possible-effects.card-plain": 1,
         "aud-sample-audit-reports.effects-vs-possible-effects.card-example": 1,
-        "aud-sample-audit-reports.effects-vs-possible-effects.card-matters": 1
+        "aud-sample-audit-reports.effects-vs-possible-effects.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sample-audit-reports.disclaimer-opening-words.card-matters.v1",
+          "id": "aud-sample-audit-reports.disclaimer-opening-words.card-matters.v2",
           "preset": "card-matters",
           "text": "Many people read only the first line of an audit report. \"We have audited\" at the top of a disclaimer would let a borrower tell a bank, truthfully, that its statements \"come with an audit report,\" and a hurried loan officer might not read on.\n\nThe wording also protects the CPA. A firm that says it audited statements it could not examine has claimed to have done the work, and a lender who loses money can point to that claim. For the same reason, an issuer's disclaimer leaves out the description of audit procedures: listing work performed could overshadow the message that there is no opinion.",
           "followups": [
-            "Why is the description of procedures left out?",
+            "When does a scope limitation call for a disclaimer?",
             "Does a disclaimer still state the firm's independence?",
             "Do critical audit matters apply to a disclaimer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-audit-reports.disclaimer-opening-words.card-plain": 1,
         "aud-sample-audit-reports.disclaimer-opening-words.card-example": 1,
-        "aud-sample-audit-reports.disclaimer-opening-words.card-matters": 1
+        "aud-sample-audit-reports.disclaimer-opening-words.card-matters": 2
       }
     },
     {

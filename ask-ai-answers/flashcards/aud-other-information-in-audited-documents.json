@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-other-information-in-audited-documents.uncorrected-other-information.card-matters.v1",
+          "id": "aud-other-information-in-audited-documents.uncorrected-other-information.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the auditor stayed silent, a supplier could read \"all bank debt repaid\", extend credit, and learn later that a bank stands ahead of it. The true figure was in the balance sheet all along, but few people read page 30 to check page 2.\n\nThere is a second reason to take it seriously. Management has just shown that it will publish something it knows to be false. Much of an audit rests on what the same people say in inquiries and in the representation letter. An auditor who shrugs at the letter is ignoring evidence about the honesty behind every other answer.",
+          "text": "If the auditor stayed silent, a supplier could read in the CEO's letter that all bank debt was repaid, extend credit, and learn later that a bank stands ahead of it. The balance sheet showed the loan all along, but few people read page 30 to check page 2.\n\nThere is a second reason to act. Management has just shown that it will publish something it knows to be false. Much of an audit rests on what the same people say in inquiries and the representation letter. An auditor who shrugs at this is ignoring evidence about the honesty behind every other answer.",
           "followups": [
             "How does doubt about integrity affect the audit?",
             "What if the misstatement is small?",
             "Who are those charged with governance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-other-information-in-audited-documents.uncorrected-other-information.card-plain": 2,
         "aud-other-information-in-audited-documents.uncorrected-other-information.card-example": 2,
-        "aud-other-information-in-audited-documents.uncorrected-other-information.card-matters": 1
+        "aud-other-information-in-audited-documents.uncorrected-other-information.card-matters": 2
       }
     },
     {

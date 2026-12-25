@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-data-analytics.etl-stages.card-matters.v1",
+          "id": "aud-audit-data-analytics.etl-stages.card-matters.v2",
           "preset": "card-matters",
-          "text": "By the time a chart appears, the data has been touched three times, and any error made on the way is invisible in the picture. A field that was cut off at ten characters during loading turns \"$1,250,000.00\" into \"$1,250,000\", or into something far smaller, and nobody looking at a tidy graph would suspect it.\n\nKnowing the three stages tells the auditor where to check: totals after the extract, a log during the transformation, a record count after loading. Skip one, and the client may be asked to explain \"misstatements\" that the audit team made itself.",
+          "text": "By the time a chart appears, the data has been touched three times, and any error made on the way is invisible in the picture. A field that was cut off at six characters during loading turns \"1250000\" into \"125000\", a tenth of the amount, and nobody looking at a tidy graph would suspect it.\n\nKnowing the three stages tells the auditor where to check: totals after the extract, a log during the transformation, a record count after loading. Skip one, and the client may be asked to explain \"misstatements\" that the audit team made itself.",
           "followups": [
             "Who should perform the transformation?",
             "Why must each change be documented?",
             "Is ETL needed for unstructured data?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-data-analytics.etl-stages.card-plain": 2,
         "aud-audit-data-analytics.etl-stages.card-example": 1,
-        "aud-audit-data-analytics.etl-stages.card-matters": 1
+        "aud-audit-data-analytics.etl-stages.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-data-analytics.flagged-items-steps.card-matters.v1",
+          "id": "aud-audit-data-analytics.flagged-items-steps.card-matters.v2",
           "preset": "card-matters",
-          "text": "Analytics can turn up hundreds of odd items in an afternoon, and the list itself starts to feel like a result. If the team clears it by asking the client to explain them all, a real misstatement goes out with the typing errors, since \"timing\" sounds as good for one as for the other.\n\nIf the team stops at the flagged amount, it corrects $420,000 and leaves the cause running. Next December the warehouse will do it again, and the bank will get another set of figures with January's sales in them. The flags are where the audit work begins.",
+          "text": "Analytics can turn up hundreds of odd items in an afternoon, and the list itself starts to feel like a result. If the team clears it by asking the client to explain them all, a real misstatement goes out with the typing errors, since \"timing\" sounds as good for one as for the other.\n\nSay that some flags are January shipments recorded in December. If the team only corrects those, the cause keeps running. Next December it will happen again, and the bank will get more figures with January's sales in them. The flags are where the audit work begins.",
           "followups": [
             "How should cleared items be documented?",
             "When does the analysis itself give enough evidence?",
             "Does PCAOB guidance address items not flagged?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-data-analytics.flagged-items-steps.card-plain": 2,
         "aud-audit-data-analytics.flagged-items-steps.card-example": 1,
-        "aud-audit-data-analytics.flagged-items-steps.card-matters": 1
+        "aud-audit-data-analytics.flagged-items-steps.card-matters": 2
       }
     }
   ]

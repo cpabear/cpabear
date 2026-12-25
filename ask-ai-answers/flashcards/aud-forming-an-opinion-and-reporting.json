@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-forming-an-opinion-and-reporting.first-year-split-opinions.card-matters.v1",
+          "id": "aud-forming-an-opinion-and-reporting.first-year-split-opinions.card-matters.v2",
           "preset": "card-matters",
           "text": "Forcing one answer onto everything would waste good evidence or hide a gap. A disclaimer on all of the statements would tell the bank that nothing is known, though the closing balance sheet is solid and is what the bank lends against. A clean opinion on all of them would tell investors that the profit figure had been checked when it had not.\n\nSplitting the opinion lets a growing company use its first audit. The balance sheet can support a loan now, and next year, with a verified opening balance, the income statement can earn a clean opinion too.",
           "followups": [
-            "How is this different from a piecemeal opinion?",
+            "Why are piecemeal opinions not allowed?",
             "Why is opening inventory the usual cause?",
             "Can other opening balances cause a split?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-forming-an-opinion-and-reporting.first-year-split-opinions.card-plain": 1,
         "aud-forming-an-opinion-and-reporting.first-year-split-opinions.card-example": 1,
-        "aud-forming-an-opinion-and-reporting.first-year-split-opinions.card-matters": 1
+        "aud-forming-an-opinion-and-reporting.first-year-split-opinions.card-matters": 2
       }
     },
     {
@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-forming-an-opinion-and-reporting.piecemeal-opinion.card-matters.v1",
+          "id": "aud-forming-an-opinion-and-reporting.piecemeal-opinion.card-matters.v2",
           "preset": "card-matters",
           "text": "A company with an adverse opinion badly needs something good to show its bank. Given one clean sentence, it would quote that sentence. The loan officer might read \"cash and equipment are fairly stated\" and lend, never taking in that the auditor had said the statements as a whole mislead.\n\nThe rule also protects the meaning of the severe opinions. They are supposed to end the conversation about relying on these statements. If they came with a list of exceptions, readers would start treating \"not fairly presented\" as a mixed review.",
           "followups": [
             "What counts as an element of the statements?",
             "When may a separate report on one element be issued?",
-            "Does this rule cover adverse opinions and disclaimers alike?"
+            "May each statement in a first audit get its own opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-forming-an-opinion-and-reporting.piecemeal-opinion.card-plain": 1,
         "aud-forming-an-opinion-and-reporting.piecemeal-opinion.card-example": 1,
-        "aud-forming-an-opinion-and-reporting.piecemeal-opinion.card-matters": 1
+        "aud-forming-an-opinion-and-reporting.piecemeal-opinion.card-matters": 2
       }
     },
     {
@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-forming-an-opinion-and-reporting.single-statement-engagement.card-matters.v1",
+          "id": "aud-forming-an-opinion-and-reporting.single-statement-engagement.card-matters.v2",
           "preset": "card-matters",
-          "text": "Treating a narrow request as a scope limitation would punish people for asking for only what they need. The buyer would receive a qualified opinion or a disclaimer on a perfectly sound balance sheet, take fright, and lower its price or walk away.\n\nThe mistake can run the other way too. If an auditor accepts \"we only need the balance sheet\" as a reason not to see the sales records, it may miss sales recorded early that inflate receivables. The report may cover one statement, but the evidence behind it has to come from wherever it lies.",
+          "text": "Treating a narrow request as a scope limitation would punish people for asking for only what they need. Someone buying the company would receive a qualified opinion or a disclaimer on a sound balance sheet, take fright, and lower the price or walk away.\n\nThe mistake can run the other way. If an auditor accepts \"we only need the balance sheet\" as a reason not to see the sales records, it may miss sales recorded early that inflate receivables. The report may cover one statement, but the evidence behind it has to come from wherever it lies.",
           "followups": [
             "Why would someone want only one statement audited?",
             "Can the income statement be audited alone?",
             "What happens if a problem is found outside the balance sheet?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-forming-an-opinion-and-reporting.single-statement-engagement.card-plain": 1,
         "aud-forming-an-opinion-and-reporting.single-statement-engagement.card-example": 1,
-        "aud-forming-an-opinion-and-reporting.single-statement-engagement.card-matters": 1
+        "aud-forming-an-opinion-and-reporting.single-statement-engagement.card-matters": 2
       }
     },
     {

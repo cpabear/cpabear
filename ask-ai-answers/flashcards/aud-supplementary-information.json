@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-supplementary-information.omitted-mda.card-matters.v1",
+          "id": "aud-supplementary-information.omitted-mda.card-matters.v2",
           "preset": "card-matters",
           "text": "A qualified opinion can cost a city real money. Lenders and rating agencies read it as a problem with the accounts, and borrowing may cost more. If the accounts are right and only a narrative is missing, taxpayers would pay for an error in the auditor's report.\n\nSaying nothing would hurt others. The MD&A is where management explains, in ordinary words, why the year went as it did. A council member who never sees one should be told that the rules call for it, so that somebody can ask why it is not there.",
           "followups": [
-            "Can any RSI problem lead to a qualified opinion?",
+            "What other RSI problems must the report describe?",
             "What belongs in the MD&A category besides the MD&A?",
             "What if the city refuses to explain the omission?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-supplementary-information.omitted-mda.card-plain": 1,
         "aud-supplementary-information.omitted-mda.card-example": 1,
-        "aud-supplementary-information.omitted-mda.card-matters": 1
+        "aud-supplementary-information.omitted-mda.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-matters.v1",
+          "id": "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-matters.v2",
           "preset": "card-matters",
-          "text": "A reader who knows only one system misreads the other. A municipal bond analyst used to seeing the paragraph every year may take its absence in a public company's report as a slip, or as a sign that the reserve figures were audited along with the rest. They were not.\n\nFor the auditor, each habit is a trap. Leave the paragraph out of a city's clean report, and the report is incomplete under AICPA standards. Stay quiet about a public company's missing disclosure, and investors never learn of a gap the PCAOB says they must be told about.",
+          "text": "A reader who knows only one system misreads the other. A municipal bond analyst used to seeing the paragraph every year may take its absence in a public company's report as a slip, or as a sign that the supplementary figures were audited along with the rest. They were not.\n\nFor the auditor, each habit is a trap. Leave the paragraph out of a city's clean report, and the report is incomplete under AICPA standards. Stay quiet about a public company's missing disclosure, and investors never learn of a gap the PCAOB says they must be told about.",
           "followups": [
             "What does a nonissuer's RSI paragraph say?",
             "Are the limited procedures the same for both?",
             "Does an exception ever change the opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-plain": 1,
         "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-example": 1,
-        "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-matters": 1
+        "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-supplementary-information.in-relation-to-conditions.card-matters.v1",
+          "id": "aud-supplementary-information.in-relation-to-conditions.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each condition closes off a way to dress up unaudited figures. Imagine a company whose auditor disclaimed an opinion because the sales records were lost. It then asks for a report on a neat schedule of sales by region. If the auditor could say \"fairly stated in relation to the statements as a whole,\" a lender would hold a good report on part of something nobody could audit.\n\nA schedule from a separate database, or for a different quarter, creates the same false comfort. The franchisor or bank relying on it would believe that audit work stood behind numbers that no audit touched.",
+          "text": "Each condition closes off a way to dress up unaudited figures. Imagine a company whose auditor disclaimed an opinion because the sales records were lost. It then asks for a report on a neat schedule of sales by region. If the auditor could say \"fairly stated in relation to the statements as a whole,\" a lender would hold a good report on part of something nobody could audit.\n\nA schedule from a separate database, or for a different quarter, creates the same false comfort. A lender relying on it would believe that audit work stood behind numbers that no audit touched.",
           "followups": [
             "How do PCAOB standards treat an adverse opinion here?",
             "Can the auditor withdraw from the schedule engagement?",
             "What does management represent when statements aren't attached?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-supplementary-information.in-relation-to-conditions.card-plain": 1,
         "aud-supplementary-information.in-relation-to-conditions.card-example": 1,
-        "aud-supplementary-information.in-relation-to-conditions.card-matters": 1
+        "aud-supplementary-information.in-relation-to-conditions.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-supplementary-information.where-supplementary-is-reported.card-matters.v1",
+          "id": "aud-supplementary-information.where-supplementary-is-reported.card-matters.v2",
           "preset": "card-matters",
-          "text": "Put the paragraph in the main report and hand over the schedule without that report, and the franchisor has a page of figures with no auditor's word attached. Issue a bare separate report that does not mention the audit, and the franchisor cannot tell whether the statements behind the figures got a clean opinion or a qualified one.\n\nThat second gap can hide bad news. If revenue recognition was the reason for a qualification, a schedule of revenue is where it matters most. Tying the separate report to the audit report keeps a company from passing along the schedule and leaving out the warning.",
+          "text": "Suppose that a restaurant owes its franchisor a schedule of revenue. Put the paragraph in the main report and hand over the schedule alone, and the franchisor has figures with no auditor's word attached. Issue a separate report that does not mention the audit, and the franchisor cannot tell whether the statements got a clean opinion or a qualified one.\n\nThat second gap can hide bad news. If revenue recognition was the reason for a qualification, a schedule of revenue is where it matters most. Tying the separate report to the audit report keeps the warning attached.",
           "followups": [
             "How does a qualification carry over to the schedule?",
             "Can the separate report be dated before the audit report?",
             "Why is an other-matter paragraph used?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-supplementary-information.where-supplementary-is-reported.card-plain": 1,
         "aud-supplementary-information.where-supplementary-is-reported.card-example": 1,
-        "aud-supplementary-information.where-supplementary-is-reported.card-matters": 1
+        "aud-supplementary-information.where-supplementary-is-reported.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-supplementary-information.misstated-supplementary-information.card-matters.v1",
+          "id": "aud-supplementary-information.misstated-supplementary-information.card-matters.v2",
           "preset": "card-matters",
-          "text": "Schedules like these are often made for one decision: whether to fund a product, keep a store, or buy a division. An investor who sees tents earning money puts cash into tents. The company's total income was right all along, so nothing in the statements would have warned the investor.\n\nA clean report on the schedule would make the auditor part of that mistake. Withholding a separate report denies management the piece of paper it wanted to show. In the main report, the description gives the reader the correct figure to work with.",
+          "text": "Schedules like these are often made for one decision: to fund a product, keep a store, or buy a division. If a schedule charges some of one product's costs to another, an investor may put money into a product that loses it. The company's total income is right, so nothing in the statements warns the investor.\n\nA clean report on the schedule would make the auditor part of that mistake. Withholding a separate report denies management the paper it wanted to show. In the main report, the description tells readers what is wrong.",
           "followups": [
             "What materiality decides whether the schedule is misstated?",
             "Does the same apply to misstated RSI?",
             "What does management represent about the schedule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-supplementary-information.misstated-supplementary-information.card-plain": 1,
         "aud-supplementary-information.misstated-supplementary-information.card-example": 1,
-        "aud-supplementary-information.misstated-supplementary-information.card-matters": 1
+        "aud-supplementary-information.misstated-supplementary-information.card-matters": 2
       }
     },
     {

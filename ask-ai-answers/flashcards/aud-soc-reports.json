@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-soc-reports.four-parties.card-matters.v1",
+          "id": "aud-soc-reports.four-parties.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each name carries duties, so mixing them up assigns work to the wrong party. If the user auditor assumes that the service auditor has checked Polar's own reconciliations, nobody has: the service auditor looked only at the provider. If the company believes that the provider's CPA watches over its payroll, it may stop reviewing the register.\n\nThe error then falls in the space between them. A payroll file with ghost employees goes in, is processed perfectly, and comes out as a wrong expense. The user auditor answers for the opinion on those statements, and \"the other firm looked at it\" is no defense.",
+          "text": "Each name carries duties, so mixing them up assigns work to the wrong party. If the user auditor assumes that the service auditor has checked the company's reconciliations, nobody has: the service auditor looked only at the provider. If the company believes that the provider's CPA watches over its payroll, it may stop reviewing the register.\n\nThe error then falls in the space between them. A payroll file with ghost employees goes in, is processed perfectly, and comes out as a wrong expense. The user auditor answers for the opinion on those statements, and \"the other firm looked at it\" is no defense.",
           "followups": [
             "What must the user entity do itself?",
             "Who tests the user entity's controls?",
             "Can the user auditor share responsibility with the service auditor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-soc-reports.four-parties.card-plain": 1,
         "aud-soc-reports.four-parties.card-example": 1,
-        "aud-soc-reports.four-parties.card-matters": 1
+        "aud-soc-reports.four-parties.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-soc-reports.type-1-reliance.card-matters.v1",
+          "id": "aud-soc-reports.type-1-reliance.card-matters.v2",
           "preset": "card-matters",
           "text": "Lowering control risk is a trade: the auditor gives up some direct checking in return for evidence that a control works. With a Type 1 report the auditor gives up the checking and receives nothing. If the processor stopped approving rate changes in March, no test anywhere in the audit would show it.\n\nThe misstatement could be large, since payroll errors repeat every pay period. The shareholders then hold statements with a wrong expense, and an inspector who opens the file finds reliance on controls that no one ever tested.",
           "followups": [
             "How does a Type 2 report describe its tests?",
             "What happens to substantive testing at maximum control risk?",
-            "Does a clean Type 1 opinion mean controls worked?"
+            "What period should a Type 2 report cover?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-soc-reports.type-1-reliance.card-plain": 1,
         "aud-soc-reports.type-1-reliance.card-example": 1,
-        "aud-soc-reports.type-1-reliance.card-matters": 1
+        "aud-soc-reports.type-1-reliance.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-soc-reports.using-soc-1-steps.card-matters.v1",
+          "id": "aud-soc-reports.using-soc-1-steps.card-matters.v2",
           "preset": "card-matters",
           "text": "The easy mistake with a SOC report is to stop early. The opinion is near the front, it says the controls worked, and the report goes in the file. Steps 3, 5, and 6 are where trouble hides: a report that ends in June, one that covers a different product, or one that assumes a reconciliation the client never does.\n\nAny of those leaves a hole in the evidence while the file looks complete. The user auditor signs the opinion alone, so an investor who loses money on misstated loan income will look to that firm, not to the author of the report.",
           "followups": [
             "Where in the report are the user's controls listed?",
             "Who is responsible for finding the gap period?",
-            "Can a report cover the wrong service?"
+            "What should the auditor check about the service auditor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-soc-reports.using-soc-1-steps.card-plain": 1,
         "aud-soc-reports.using-soc-1-steps.card-example": 1,
-        "aud-soc-reports.using-soc-1-steps.card-matters": 1
+        "aud-soc-reports.using-soc-1-steps.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-soc-reports.user-auditor-and-deviations.card-matters.v1",
+          "id": "aud-soc-reports.user-auditor-and-deviations.card-matters.v2",
           "preset": "card-matters",
-          "text": "The risk assessment belongs to the user auditor, and so do its consequences. Suppose that it keeps control risk low because \"the opinion was clean\", while the custodian's price review was skipped for a quarter. It tests few prices. An investment carried $500,000 too high passes through, and the fund's investors buy in at an inflated value.\n\nReading the deviations takes an hour. It also points the extra work to the right place, the months, locations, or transactions where the control failed, instead of spreading it thinly over the whole year.",
+          "text": "The risk assessment belongs to the user auditor, and so do its consequences. Suppose that a fund's auditor keeps control risk low because \"the opinion was clean\", while the custodian that prices the fund's investments skipped its review for a quarter. The auditor tests few prices. An investment carried $500,000 too high passes through, and investors buy in at an inflated value.\n\nReading the deviations takes an hour. It also points the extra work to the months, locations, or transactions where the control failed, instead of spreading it thinly over the whole year.",
           "followups": [
             "How does the auditor document this evaluation?",
             "Does reduced reliance raise control risk?",
             "What if deviations affect a control nobody relies on?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-soc-reports.user-auditor-and-deviations.card-plain": 1,
         "aud-soc-reports.user-auditor-and-deviations.card-example": 1,
-        "aud-soc-reports.user-auditor-and-deviations.card-matters": 1
+        "aud-soc-reports.user-auditor-and-deviations.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-soc-reports.inclusive-vs-carve-out.card-matters.v1",
+          "id": "aud-soc-reports.inclusive-vs-carve-out.card-matters.v2",
           "preset": "card-matters",
-          "text": "Under a carve-out, the opinion can be clean while the place where the data actually sits was never examined. A reader who misses the paragraph believes that the whole chain was tested. If the data center lets outsiders change files, wrong claims or pay amounts flow through a well-controlled processor into the client's expense.\n\nThe user auditor needs to know the edge of its evidence. With the method identified, it can go after the missing part. Without that, it learns of the gap when something breaks, after the opinion has gone out to lenders.",
+          "text": "Suppose that a payroll processor keeps its files at another company's data center. Under a carve-out, the opinion can be clean while the data center was never examined. A reader who misses this believes that the whole chain was tested. If the data center lets outsiders change files, wrong pay amounts flow through a well-controlled processor into the client's expense.\n\nThe user auditor needs to know the edge of its evidence. With the method identified, it can go after the missing part. Without that, it learns of the gap when something breaks.",
           "followups": [
             "Which method is less work for the user auditor?",
             "What evidence fills the gap under a carve-out?",
             "Who decides which method the report uses?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-soc-reports.inclusive-vs-carve-out.card-plain": 1,
         "aud-soc-reports.inclusive-vs-carve-out.card-example": 1,
-        "aud-soc-reports.inclusive-vs-carve-out.card-matters": 1
+        "aud-soc-reports.inclusive-vs-carve-out.card-matters": 2
       }
     },
     {
@@ -1252,22 +1252,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-soc-reports.referring-to-service-auditor.card-matters.v1",
+          "id": "aud-soc-reports.referring-to-service-auditor.card-matters.v2",
           "preset": "card-matters",
-          "text": "An investor who loses money needs to know whose opinion they relied on. If the report spread the responsibility over two firms, each could point at the other, and the service auditor never agreed to answer for Kodiak's statements. It examined a processor for many customers and has not seen Kodiak's books.\n\nThe rule also stops a quiet kind of warning. An auditor who is uneasy about the processor's report cannot hint at it by naming the other firm in a clean opinion. It has to get more evidence or modify the opinion, so that readers get a clear answer.",
+          "text": "An investor who loses money needs to know whose opinion they relied on. If the report spread the responsibility over two firms, each could point at the other, and the service auditor never agreed to answer for the statements. It examined a processor for many customers and never saw this client's books.\n\nThe rule also stops a quiet kind of warning. An auditor who is uneasy about the processor's report cannot hint at it by naming the other firm in a clean opinion. It has to get more evidence or modify the opinion, so that readers get a clear answer.",
           "followups": [
             "When can a group auditor divide responsibility?",
             "What should an uneasy user auditor do instead?",
             "Does a reference count as a qualification?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-soc-reports.referring-to-service-auditor.card-plain": 1,
         "aud-soc-reports.referring-to-service-auditor.card-example": 1,
-        "aud-soc-reports.referring-to-service-auditor.card-matters": 1
+        "aud-soc-reports.referring-to-service-auditor.card-matters": 2
       }
     }
   ]

@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-matters.v1",
+          "id": "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose the CFO overrides controls to polish the results. If the auditor reports the weakness only to management, it goes to the very person causing it, and nothing happens. The audit committee can fire the CFO, but only if it knows.\n\nLeaving management out of the small items hurts too. Ten minor gaps that nobody lists stay open, and two of them may combine into something serious next year. \"In writing\" matters for a plain reason: after a restatement, everyone's memory of a hallway conversation is different, and shareholders ask who knew.",
+          "text": "Suppose the CFO overrides controls to polish the results. If the auditor reports the weakness only to management, it goes to the very person causing it, and nothing happens. The audit committee can press for action, but only if it knows.\n\nLeaving management out of the small items hurts too. Ten minor gaps that nobody lists stay open, and two of them may combine into something serious next year. \"In writing\" matters for a plain reason: after a restatement, everyone's memory of a hallway conversation is different, and shareholders ask who knew.",
           "followups": [
-            "When must material weaknesses be communicated?",
+            "What makes a deficiency significant?",
             "What if the committee's oversight is ineffective?",
             "Can the auditor report that nothing minor was found?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-plain": 1,
         "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-example": 2,
-        "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-matters": 1
+        "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-reporting-on-internal-control.icfr-opinion-choices.card-matters.v1",
+          "id": "aud-reporting-on-internal-control.icfr-opinion-choices.card-matters.v2",
           "preset": "card-matters",
-          "text": "If a qualified opinion existed, it would become the standard request. \"Effective, except for revenue\" sounds mild, and a shareholder might read past it, though revenue is where most frauds begin. An all-or-nothing answer cannot be softened.\n\nPutting a significant deficiency into the public report would do harm the other way, frightening investors over a problem that could not cause a material misstatement. Disclaiming when the auditor has in fact found a material weakness hides a known answer behind \"we couldn't say.\" Each wrong choice gives investors a wrong picture of how far to trust next quarter's numbers.",
+          "text": "If a qualified opinion existed, it would become the standard request. \"Effective, except for revenue\" sounds mild, and a shareholder might read past it, though revenue is where most frauds begin. An all-or-nothing answer cannot be softened.\n\nPutting a significant deficiency into the public report would do harm the other way, frightening investors over a problem less severe than a material weakness. Disclaiming when the auditor has in fact found a material weakness hides a known answer behind \"we couldn't say.\" Each wrong choice gives investors a wrong picture of how far to trust next quarter's numbers.",
           "followups": [
             "Why can a financial statement opinion be qualified?",
-            "Who learns about significant deficiencies?",
+            "What separates a significant deficiency from a material weakness?",
             "What if there is a weakness and a scope limitation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-internal-control.icfr-opinion-choices.card-plain": 1,
         "aud-reporting-on-internal-control.icfr-opinion-choices.card-example": 1,
-        "aud-reporting-on-internal-control.icfr-opinion-choices.card-matters": 1
+        "aud-reporting-on-internal-control.icfr-opinion-choices.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-reporting-on-internal-control.inherent-limitations-section.card-matters.v1",
+          "id": "aud-reporting-on-internal-control.inherent-limitations-section.card-matters.v2",
           "preset": "card-matters",
           "text": "An investor who sees \"effective internal control\" may hear \"no fraud possible,\" and may keep holding the shares through a merger that doubles the company's size and strains every system it has. The two warnings are there to correct both ideas in the same document that raises them.\n\nThey protect the auditor only so far. They cover collusion that slipped past good controls. They do not excuse a firm that failed to test a control it should have, so a loss caused by an obvious hole is still the firm's to explain.",
           "followups": [
-            "Does an \"effective\" opinion rule out fraud?",
+            "On what date does the ICFR opinion speak?",
             "What does the Basis for Opinion section say?",
             "Does management's report carry the same warnings?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-internal-control.inherent-limitations-section.card-plain": 1,
         "aud-reporting-on-internal-control.inherent-limitations-section.card-example": 1,
-        "aud-reporting-on-internal-control.inherent-limitations-section.card-matters": 1
+        "aud-reporting-on-internal-control.inherent-limitations-section.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-reporting-on-internal-control.management-report-elements.card-matters.v1",
+          "id": "aud-reporting-on-internal-control.management-report-elements.card-matters.v2",
           "preset": "card-matters",
-          "text": "Vague comfort is what this list prevents. A chief executive who writes \"we take controls seriously\" has promised nothing, and shareholders who lose money on a restatement have no statement to hold anyone to. A dated conclusion under a named framework can be tested, and can be wrong.\n\nFor smaller public companies it matters even more, because no auditor opines on their ICFR. Management's four, or rather three, sentences are all that investors get. If one is missing, nobody outside the company is likely to notice, unless the SEC does.",
+          "text": "Vague comfort is what this list prevents. A chief executive who writes \"we take controls seriously\" has promised nothing, and shareholders who lose money on a restatement have no statement to hold anyone to. A dated conclusion under a named framework can be tested, and can be wrong.\n\nFor smaller public companies it matters even more, because no auditor opines on their ICFR. The fourth element drops out, and management's other three are all that investors get. If one is missing, nobody outside the company is likely to notice, unless the SEC does.",
           "followups": [
             "Does the auditor's opinion use the same framework?",
             "What does the auditor say about management's report?",
             "Can management call ICFR effective with a weakness?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-internal-control.management-report-elements.card-plain": 1,
         "aud-reporting-on-internal-control.management-report-elements.card-example": 2,
-        "aud-reporting-on-internal-control.management-report-elements.card-matters": 1
+        "aud-reporting-on-internal-control.management-report-elements.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-reporting-on-internal-control.adverse-icfr-clean-statements.card-matters.v1",
+          "id": "aud-reporting-on-internal-control.adverse-icfr-clean-statements.card-matters.v2",
           "preset": "card-matters",
-          "text": "Mixing the two up misleads investors in either direction. If every control weakness led to a qualified opinion on the statements, a company with sound numbers would be treated as if its income were in doubt, and its lenders might call loans over an error that doesn't exist.\n\nThe opposite costs more. A clean opinion on the statements can lull a reader into skipping the adverse opinion beside it. That opinion is about next quarter's figures, which come out without an audit from the same weak process. An investor should trust this year's audited numbers and be careful with the next ones.",
+          "text": "Mixing the two up misleads investors in either direction. If every control weakness led to a qualified opinion on the statements, a company with sound numbers would be treated as if its income were in doubt, and its lenders might call loans over an error that doesn't exist.\n\nThe opposite costs more. A clean opinion on the statements can lull a reader into skipping the adverse opinion beside it. That opinion is a warning about next quarter's figures, which may come, unaudited, from the same weak process. An investor should trust this year's audited numbers and be careful with the next ones.",
           "followups": [
             "How common is this pair of opinions?",
             "When could both opinions be adverse?",
             "What does the auditor change in its procedures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-internal-control.adverse-icfr-clean-statements.card-plain": 1,
         "aud-reporting-on-internal-control.adverse-icfr-clean-statements.card-example": 1,
-        "aud-reporting-on-internal-control.adverse-icfr-clean-statements.card-matters": 1
+        "aud-reporting-on-internal-control.adverse-icfr-clean-statements.card-matters": 2
       }
     },
     {

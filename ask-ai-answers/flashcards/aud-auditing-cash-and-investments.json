@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-matters.v1",
+          "id": "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-matters.v2",
           "preset": "card-matters",
           "text": "The $430,000 is a prediction. The auditor compares it with the cash receipts journal, and a gap is a lead. If the journal shows only $410,000, then $20,000 went into the company's bank account and nobody recorded it.\n\nGet the timing adjustments wrong and the test fails both ways: the auditor chases a difference that does not exist, or accepts books that are missing receipts. Deposits nobody recorded are a sign of an employee passing money through the account, and the company's owner is the one whose sales or collections have vanished from the records.",
           "followups": [
             "What usually matches an unrecorded receipt?",
-            "Which journal is this compared with?",
+            "How are December disbursements per books computed?",
             "When is a proof of cash worth the effort?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-plain": 1,
         "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-steps": 1,
-        "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-matters": 1
+        "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-matters": 2
       }
     },
     {

@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-going-concern.look-ahead-government.card-matters.v1",
+          "id": "aud-going-concern.look-ahead-government.card-matters.v2",
           "preset": "card-matters",
           "text": "People tend to assume that a government cannot run out of money, so few readers look for the warning. Bondholders, retirees owed pensions, and employees depend on cities and districts that sometimes do fail to pay.\n\nUsing the business rule here would give the wrong end date. Ignoring the \"already known\" part does more harm: a district could report no concern while its officials hold a letter saying that its main funding stops in month thirteen. Investors who bought its bonds would have a fair complaint that everyone in the building knew.",
           "followups": [
-            "Do governments follow FASB or GASB here?",
+            "How does the period differ for a business under GAAP?",
             "What is the period for a public company's auditor?",
             "Does \"already known\" require extra procedures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.look-ahead-government.card-plain": 1,
         "aud-going-concern.look-ahead-government.card-example": 1,
-        "aud-going-concern.look-ahead-government.card-matters": 1
+        "aud-going-concern.look-ahead-government.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-going-concern.conditions-in-the-aggregate.card-matters.v1",
+          "id": "aud-going-concern.conditions-in-the-aggregate.card-matters.v2",
           "preset": "card-matters",
           "text": "Treating a default as automatic would put a frightening label on companies with a clerical slip or a short-lived dispute, and suppliers who read \"substantial doubt\" could cause the failure themselves by refusing to ship.\n\nTreating each condition as harmless by itself fails in the other direction, and it is how real collapses are missed. A loss can be explained, a lost customer replaced, a loan extended. If the auditor clears them one at a time, no single one sets off the alarm, and creditors are never told that all three are due in the same year.",
           "followups": [
             "Who evaluates the conditions first?",
-            "Can several small conditions add up to substantial doubt?",
-            "Do management's plans come before or after this step?"
+            "What kinds of conditions raise substantial doubt?",
+            "When do management's plans remove the doubt?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.conditions-in-the-aggregate.card-plain": 1,
         "aud-going-concern.conditions-in-the-aggregate.card-example": 1,
-        "aud-going-concern.conditions-in-the-aggregate.card-matters": 1
+        "aud-going-concern.conditions-in-the-aggregate.card-matters": 2
       }
     },
     {

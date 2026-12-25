@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-reliability-of-data-and-information.completeness-tests.card-matters.v1",
+          "id": "aud-reliability-of-data-and-information.completeness-tests.card-matters.v2",
           "preset": "card-matters",
-          "text": "A missing record does not announce itself. Totals may still agree if the ledger was built from the same incomplete file, or if one error hides another. So a store owner who pockets cash by voiding invoices, or a company that keeps December's returns out of the data, gets past an auditor who checks only the totals.\n\nWhat slips through is usually income or debts that nobody recorded, and that hurts whoever relies on the balance: a tax agency, a partner sharing profits, a lender. A jump in the numbers is often the only sign.",
+          "text": "A missing record does not announce itself. Totals may still agree if the ledger was built from the same incomplete file, or if one error hides another. So a store owner who pockets cash by voiding invoices, or a company that keeps December's returns out of the data, gets past an auditor who checks only the totals.\n\nWhat slips through is usually income or debts that nobody recorded, and that hurts whoever relies on the balance: a tax agency, a partner sharing profits, a lender. A skipped document number is often the only sign.",
           "followups": [
             "What if documents are not prenumbered?",
             "How should the auditor follow up a gap?",
             "Which assertion do these tests support?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reliability-of-data-and-information.completeness-tests.card-plain": 1,
         "aud-reliability-of-data-and-information.completeness-tests.card-example": 1,
-        "aud-reliability-of-data-and-information.completeness-tests.card-matters": 1
+        "aud-reliability-of-data-and-information.completeness-tests.card-matters": 2
       }
     },
     {

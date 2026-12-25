@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-review-of-interim-financial-information.form-10-q-review-timing.card-matters.v1",
+          "id": "aud-review-of-interim-financial-information.form-10-q-review-timing.card-matters.v2",
           "preset": "card-matters",
-          "text": "Stock prices move within minutes of a quarterly report. If a company booked $20 million of sales a quarter too early and nobody outside looked until the year-end audit, people would have bought shares at the wrong price for nine months. A correction in February does not give them their money back.\n\nReviewing first puts a knowledgeable outsider between the draft and the market. It also changes the year-end conversation. A disputed accounting method comes up in April, when it can still be fixed quietly, rather than after three quarters have been reported on it.",
+          "text": "Stock prices move within minutes of a quarterly report. If a company booked $20 million of fake sales in its first quarter and nobody outside looked until the year-end audit, people would have bought shares at the wrong price for months. A correction in February does not give them their money back.\n\nReviewing first puts a knowledgeable outsider between the draft and the market. It also changes the year-end conversation. A disputed accounting method comes up in April, when it can still be fixed quietly, rather than after three quarters have been reported on it.",
           "followups": [
             "How do quarterly reviews affect the annual audit?",
             "Can a review miss a material misstatement?",
             "What happens if an error is found after filing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-review-of-interim-financial-information.form-10-q-review-timing.card-plain": 1,
         "aud-review-of-interim-financial-information.form-10-q-review-timing.card-example": 1,
-        "aud-review-of-interim-financial-information.form-10-q-review-timing.card-matters": 1
+        "aud-review-of-interim-financial-information.form-10-q-review-timing.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-review-of-interim-financial-information.review-report-date.card-matters.v1",
+          "id": "aud-review-of-interim-financial-information.review-report-date.card-matters.v2",
           "preset": "card-matters",
-          "text": "A date that is too early claims less than was done, and the reader may ignore news that the auditor had in fact considered. A date that is too late is worse. It says that the auditor was still alert on a day when its staff had already moved on to another client.\n\nIf a customer owing $2 million went bankrupt in between, readers would think that the auditor knew and saw no problem. The auditor would then be answering for a week in which it did no work, because of a date on a page.",
+          "text": "A date that is too early claims less than was done, and the reader may think the auditor missed news it had considered. A date that is too late is worse. It says that the auditor was still alert on a day when its staff had already moved on to another client.\n\nIf a customer owing $2 million went bankrupt in between, readers would think that the auditor knew and saw no problem. The auditor would then be answering for a week in which it did no work, because of a date on a page.",
           "followups": [
             "What later events does the auditor ask about?",
             "Who decides when the procedures are complete?",
             "Can the report be dated before representations arrive?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-review-of-interim-financial-information.review-report-date.card-plain": 1,
         "aud-review-of-interim-financial-information.review-report-date.card-example": 1,
-        "aud-review-of-interim-financial-information.review-report-date.card-matters": 1
+        "aud-review-of-interim-financial-information.review-report-date.card-matters": 2
       }
     },
     {

@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.pps-expected-misstatement.card-matters.v1",
+          "id": "aud-sampling-for-substantive-tests.pps-expected-misstatement.card-matters.v2",
           "preset": "card-matters",
-          "text": "A sample planned as though the books were perfect has no room for a single surprise. Basic precision alone uses up all of tolerable misstatement, so the first small error pushes the result over the limit, even when the balance is fine.\n\nThe auditor then has to go back for more items near the deadline, or argue about an adjustment that may not be needed. The client pays for both. Testing 90 items at the start instead of 65 costs a little, and it buys a sample that can absorb the errors that past audits say are likely and still end in a conclusion.",
+          "text": "A sample planned as though the books were perfect has no room for a single surprise. Its allowance for sampling risk already uses up all of tolerable misstatement, so the first small error pushes the result over the limit, even when the balance is fine.\n\nThe auditor then has to go back for more items near the deadline, or argue about an adjustment that may not be needed. Expecting no errors would give $3,000,000 × 3.00 ÷ $140,000, or about 65 items. Testing 90 at the start costs a little more, and the sample can absorb the errors that past audits say are likely.",
           "followups": [
             "What is basic precision?",
             "When is it reasonable to expect no misstatements?",
             "Can expected misstatement be too high for sampling?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sampling-for-substantive-tests.pps-expected-misstatement.card-plain": 1,
         "aud-sampling-for-substantive-tests.pps-expected-misstatement.card-steps": 1,
-        "aud-sampling-for-substantive-tests.pps-expected-misstatement.card-matters": 1
+        "aud-sampling-for-substantive-tests.pps-expected-misstatement.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.projection-computation.card-matters.v1",
+          "id": "aud-sampling-for-substantive-tests.projection-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two errors found add up to $3,000, and that is what a client would like to correct and forget. The estimate for the account is $7,000, more than twice as much. If tolerable misstatement were $75,000, the gap might look harmless, but each error also raises the upper limit, and small ones near the line decide whether the balance can be accepted.\n\nAn auditor who carries only $3,000 to the summary of misstatements understates the problem when all the accounts are added together. Shareholders could then be told that total errors are immaterial when the evidence points the other way.",
+          "text": "The two errors found add up to $3,000, and that is what a client would like to correct and forget. The estimate for the account is $7,000, more than twice as much. The auditor accepts a balance only when the projection plus an allowance for sampling risk stays within tolerable misstatement, so starting from $3,000 could pass a balance that should fail.\n\nAn auditor who carries only $3,000 to the summary of misstatements also understates the problem when all the accounts are added together. Shareholders could then be told that total errors are immaterial when the evidence points the other way.",
           "followups": [
             "What is the summary of misstatements?",
             "How does the client respond to a projected error?",
             "What if both errors were understatements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sampling-for-substantive-tests.projection-computation.card-plain": 1,
         "aud-sampling-for-substantive-tests.projection-computation.card-steps": 1,
-        "aud-sampling-for-substantive-tests.projection-computation.card-matters": 1
+        "aud-sampling-for-substantive-tests.projection-computation.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.upper-misstatement-limit.card-matters.v1",
+          "id": "aud-sampling-for-substantive-tests.upper-misstatement-limit.card-matters.v2",
           "preset": "card-matters",
-          "text": "A client who hears \"we project $5,000 of error\" may say, \"That is nothing, so sign the report.\" The $5,000 is only the middle of the story. The true figure could reasonably be as high as $38,550, and that is the number that has to be acceptable to people who will rely on the balance.\n\nAn auditor who compares only the projection with the tolerable amount would accept almost anything, including balances where the evidence is far too thin. If receivables turn out to be materially overstated, lenders lose, and the audit file shows that the warning was one calculation away.",
+          "text": "A client who hears \"we project $5,000 of error\" may say, \"That is nothing, so sign the report.\" The $5,000 is only an estimate. With $30,000 of basic precision and a $3,550 incremental allowance, the true figure could be as high as $5,000 + $30,000 + $3,550 = $38,550, and that total must be acceptable.\n\nAn auditor who compares only the projection with the tolerable amount would accept almost anything, including balances where the evidence is far too thin. If receivables turn out to be materially overstated, lenders lose, and the audit file shows that the warning was one calculation away.",
           "followups": [
             "What does the auditor do if the limit is exceeded?",
             "Which part of the limit is usually the largest?",
             "Does a nonstatistical sample have an upper limit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sampling-for-substantive-tests.upper-misstatement-limit.card-plain": 1,
         "aud-sampling-for-substantive-tests.upper-misstatement-limit.card-example": 1,
-        "aud-sampling-for-substantive-tests.upper-misstatement-limit.card-matters": 1
+        "aud-sampling-for-substantive-tests.upper-misstatement-limit.card-matters": 2
       }
     },
     {
@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.isolated-looking-misstatement.card-matters.v1",
+          "id": "aud-sampling-for-substantive-tests.isolated-looking-misstatement.card-matters.v2",
           "preset": "card-matters",
-          "text": "A believable story is the cheapest way to make a misstatement disappear. If auditors could leave out whatever seemed unusual, clients would supply a reason for each error, and the projected total would drift toward zero while the real errors stayed in the account.\n\nTaking a $4,000 error out of the sample can remove $24,000 from the estimate, enough to turn a warning into a pass. The people misled are those who use the statements, and they never hear the story about the crate. The Auditing Standards Board chose a firm rule because \"isolated\" would mean something different to every auditor who used it.",
+          "text": "A believable story is the cheapest way to make a misstatement disappear. If auditors could leave out whatever seemed unusual, clients would supply a reason for each error, and the projected total would drift toward zero while the real errors stayed in the account.\n\nIf the sample covers a sixth of the account, dropping a $4,000 error takes $4,000 × 6 = $24,000 off the estimate, enough to turn a warning into a pass. The users of the statements never hear the story. The Auditing Standards Board chose a firm rule because \"isolated\" would mean something different to every auditor who used it.",
           "followups": [
             "How does the auditor document the cause of an error?",
             "What if several errors share the same cause?",
             "What happens to the projected amount afterward?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sampling-for-substantive-tests.isolated-looking-misstatement.card-plain": 1,
         "aud-sampling-for-substantive-tests.isolated-looking-misstatement.card-example": 1,
-        "aud-sampling-for-substantive-tests.isolated-looking-misstatement.card-matters": 1
+        "aud-sampling-for-substantive-tests.isolated-looking-misstatement.card-matters": 2
       }
     }
   ]

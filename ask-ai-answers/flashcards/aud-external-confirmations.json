@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-external-confirmations.positive-vs-negative.card-matters.v1",
+          "id": "aud-external-confirmations.positive-vs-negative.card-matters.v2",
           "preset": "card-matters",
-          "text": "A stack of 2,000 letters with almost no complaints looks impressive, and that is the danger. If the auditor counts silence as 1,988 confirmed balances, overstated receivables can sit in plain sight, because customers rarely write in, even when the amount is wrong, and least of all when the error is in their favor.\n\nThe report then assures a lender that the receivables are good on evidence that nobody may have read. Knowing which form produced the evidence tells the auditor how much weight it can bear, and when to spend the time to chase actual answers.",
+          "text": "Sending 2,000 letters and getting 12 complaints looks impressive, and that is the danger. If the auditor counts the other 1,988 as confirmed balances, overstated receivables can sit in plain sight, because customers rarely write in, even when the amount is wrong, and least of all when the error is in their favor.\n\nThe report then assures a lender that the receivables are good on evidence that nobody may have read. Knowing which form produced the evidence tells the auditor how much weight it can bear, and when to spend the time to chase actual answers.",
           "followups": [
             "Why would customers ignore an error in their favor?",
             "How does risk affect the choice of form?",
             "Which positive form is the most reliable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.positive-vs-negative.card-plain": 1,
         "aud-external-confirmations.positive-vs-negative.card-example": 1,
-        "aud-external-confirmations.positive-vs-negative.card-matters": 1
+        "aud-external-confirmations.positive-vs-negative.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-external-confirmations.oral-response.card-matters.v1",
+          "id": "aud-external-confirmations.oral-response.card-matters.v2",
           "preset": "card-matters",
-          "text": "Anyone can pick up a phone. A fraudulent sales manager can have a friend call the auditor as \"accounts payable at the customer\", and there will be no address, signature, or message to examine afterward.\n\nIf the auditor ticks the balance off as confirmed, the file claims stronger evidence than it holds. A reviewer or an inspector cannot retrace it, and if the $64,000 turns out to be fictitious, the auditor cannot show who said otherwise. Treating the call as a prompt to get something in writing costs a day or two and leaves evidence that can be checked.",
+          "text": "Anyone can pick up a phone. A fraudulent sales manager can have a friend call the auditor as \"accounts payable at the customer\", and there will be no address, signature, or message to examine afterward.\n\nIf the auditor ticks the balance off as confirmed, the file claims stronger evidence than it holds. A reviewer or an inspector cannot retrace it, and if the balance turns out to be fictitious, the auditor cannot show who said otherwise. Treating the call as a prompt to get something in writing costs a day or two and leaves evidence that can be checked.",
           "followups": [
             "What makes a written response reliable?",
             "Could the caller be someone inside the client?",
             "Which alternative procedures come after a nonresponse?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-external-confirmations.oral-response.card-plain": 1,
         "aud-external-confirmations.oral-response.card-example": 1,
-        "aud-external-confirmations.oral-response.card-matters": 1
+        "aud-external-confirmations.oral-response.card-matters": 2
       }
     },
     {

@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-evidence.sufficiency-vs-appropriateness.card-matters.v1",
+          "id": "aud-audit-evidence.sufficiency-vs-appropriateness.card-matters.v2",
           "preset": "card-matters",
           "text": "An audit file can be thick and still be empty. If the auditor judges its work by volume, it can fill binders with the client's own printouts and feel safe signing. The weakness shows only when a fictitious customer turns up, and every one of those pages traces back to the employee who made it up.\n\nAsking the two questions separately shows what is missing. \"Not enough\" means test more items. \"Not good enough\" means get a different kind of evidence, since more of the same would only cost the client money.",
           "followups": [
-            "What are the two parts of appropriateness?",
+            "Can evidence be reliable but not relevant?",
             "When does higher risk call for more evidence?",
             "What happens if neither can be achieved?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-evidence.sufficiency-vs-appropriateness.card-plain": 1,
         "aud-audit-evidence.sufficiency-vs-appropriateness.card-example": 1,
-        "aud-audit-evidence.sufficiency-vs-appropriateness.card-matters": 1
+        "aud-audit-evidence.sufficiency-vs-appropriateness.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-evidence.rank-cash-evidence.card-matters.v1",
+          "id": "aud-audit-evidence.rank-cash-evidence.card-matters.v2",
           "preset": "card-matters",
           "text": "Cash looks like the easiest balance to audit, and invented cash has been behind some very large frauds. The method is simple: the company shows the auditor a bank statement that it made itself. Anyone who accepts the statement because \"it came from the bank\" has checked the forger's work against the forger's work.\n\nLenders and shareholders pay for that. They believe in money that is not there, and the company runs out of real cash soon after. Getting the answer straight from the bank costs a form and a short wait.",
           "followups": [
             "Must the auditor always confirm cash?",
-            "What controls the auditor's confirmation process?",
+            "How does the auditor keep control of a confirmation?",
             "How would the ranking change with strong controls?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-evidence.rank-cash-evidence.card-plain": 1,
         "aud-audit-evidence.rank-cash-evidence.card-example": 1,
-        "aud-audit-evidence.rank-cash-evidence.card-matters": 1
+        "aud-audit-evidence.rank-cash-evidence.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-evidence.recalculation-vs-reperformance.card-matters.v1",
+          "id": "aud-audit-evidence.recalculation-vs-reperformance.card-matters.v2",
           "preset": "card-matters",
-          "text": "Perfect arithmetic on wrong inputs still gives a wrong number. An auditor who re-adds a column and writes \"reperformed\" in the file claims far more than was done. The matching, the judgment, and the approvals behind the column were never tested.\n\nIf the team then relies on that control and reduces its other tests, the gap spreads. Duplicate payments or checks left on a list for months can go on, and a reviewer reading the file has no way to see it, because the word used was the wrong one.",
+          "text": "Perfect arithmetic on wrong inputs still gives a wrong number. An auditor who re-adds a column and writes \"reperformed\" in the file claims far more than was done. The matching, the judgment, and the approvals behind the column were never tested.\n\nIf the team then relies on the client's controls over that column and reduces its other tests, the gap spreads. Duplicate payments can go on for months, and a reviewer reading the file has no way to see it, because the word used was the wrong one.",
           "followups": [
             "Which gives stronger evidence about a control?",
             "What can recalculation be used for on its own?",
             "How should the auditor document each procedure?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-evidence.recalculation-vs-reperformance.card-plain": 1,
         "aud-audit-evidence.recalculation-vs-reperformance.card-example": 1,
-        "aud-audit-evidence.recalculation-vs-reperformance.card-matters": 1
+        "aud-audit-evidence.recalculation-vs-reperformance.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-evidence.inquiry-alone.card-matters.v1",
+          "id": "aud-audit-evidence.inquiry-alone.card-matters.v2",
           "preset": "card-matters",
           "text": "Side agreements are made to be kept from the accountants and the auditors. If the auditor writes down \"per controller, all sales are final\" and moves on, sales that customers can undo go in as earned revenue. Profit looks strong in December, and the returns arrive in February, after investors have bought shares at the higher price.\n\nAfterward the file would show a single line of conversation behind the largest number in the statements. Reading a few contracts takes an hour or two and leaves something that can be shown to anyone.",
           "followups": [
             "What procedures usually corroborate an inquiry?",
-            "Whom outside accounting should the auditor ask?",
+            "How should an auditor phrase questions in an interview?",
             "Does a representation letter fix weak inquiry evidence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-evidence.inquiry-alone.card-plain": 1,
         "aud-audit-evidence.inquiry-alone.card-example": 1,
-        "aud-audit-evidence.inquiry-alone.card-matters": 1
+        "aud-audit-evidence.inquiry-alone.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-evidence.means-of-selecting-items.card-matters.v1",
+          "id": "aud-audit-evidence.means-of-selecting-items.card-matters.v2",
           "preset": "card-matters",
-          "text": "Testing the biggest items is efficient, and it gives a dangerous sense of being finished. If 25 large balances are clean, $6 million of small ones may still hold invented customers, and a person inventing customers knows to keep them small.\n\nAn auditor who treats the clean 25 as a sample of the whole reports on accounts it never touched. Naming the method keeps the conclusion honest: these balances were checked, those were estimated, and the rest still needs evidence. The reader of the opinion is relying on all $10 million.",
+          "text": "Testing the biggest items is efficient, and it gives a dangerous sense of being finished. If the 25 largest balances, $4 million of $10 million, are clean, the other $6 million may still hold invented customers, and whoever invents customers keeps them small.\n\nAn auditor who treats the clean 25 as a sample of the whole reports on accounts it never touched. Naming the method keeps the conclusion honest: these balances were checked, those were estimated, and the rest still needs evidence. The reader of the opinion is relying on all $10 million.",
           "followups": [
             "How does the auditor project a sample's errors?",
             "What makes an item worth selecting specifically?",
             "Does analytics software change these choices?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-evidence.means-of-selecting-items.card-plain": 1,
         "aud-audit-evidence.means-of-selecting-items.card-example": 1,
-        "aud-audit-evidence.means-of-selecting-items.card-matters": 1
+        "aud-audit-evidence.means-of-selecting-items.card-matters": 2
       }
     },
     {

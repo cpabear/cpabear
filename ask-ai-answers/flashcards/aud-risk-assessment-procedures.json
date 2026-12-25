@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-risk-assessment-procedures.absent-team-members.card-matters.v1",
+          "id": "aud-risk-assessment-procedures.absent-team-members.card-matters.v2",
           "preset": "card-matters",
-          "text": "The people who miss the meeting are often the ones who do the most testing: new staff, seasonal help, a team at a distant branch. If nobody makes sure that they hear about the risks, they work from a checklist and treat a warning sign as an oddity.\n\nLeaving it to chance also means that each person assumes somebody else passed it on. Giving the decision to the partner settles who answers for it. Otherwise a staff member accepts a \"missing\" invoice from the very manager the team suspected in September, and a fraud goes on for another year.",
+          "text": "The people who miss the meeting are often the ones who do the most testing: new staff, seasonal help, a team at a distant branch. If nobody makes sure that they hear about the risks, they work from a checklist and treat a warning sign as an oddity.\n\nLeaving it to chance also means that each person assumes somebody else passed it on. Giving the decision to the partner settles who answers for it. Otherwise a staff member accepts an odd invoice from the very manager the team suspected in September, and a fraud goes on for another year.",
           "followups": [
             "Why the partner and not the senior?",
             "How else does the partner direct the team?",
             "Is one meeting enough for the whole audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-risk-assessment-procedures.absent-team-members.card-plain": 1,
         "aud-risk-assessment-procedures.absent-team-members.card-example": 1,
-        "aud-risk-assessment-procedures.absent-team-members.card-matters": 1
+        "aud-risk-assessment-procedures.absent-team-members.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-risk-assessment-procedures.audit-risk-model.card-matters.v1",
+          "id": "aud-risk-assessment-procedures.audit-risk-model.card-matters.v2",
           "preset": "card-matters",
-          "text": "The model turns a vague feeling (\"this client worries me\") into a decision about work. If the first two risks are high, it says that the auditor must accept less chance of missing something, so it must test more, later, and better. It also works the other way: where risk is low, extra testing adds cost and little safety.\n\nAn auditor who ignores the link gives every client the same audit. The safe client overpays. The risky one gets the same 30 items as everybody else, and its lenders carry a risk that the model would have pointed out.",
+          "text": "The model turns a vague feeling (\"this client worries me\") into a decision about work. If the first two risks are high, it says that the auditor must accept less chance of missing something, so it must test more items, closer to year-end, with stronger procedures. Where risk is low, extra testing adds cost and little safety.\n\nAn auditor who ignores the link gives every client the same audit. The safe client overpays. The risky one gets the same 30 items as everybody else, and its lenders carry a risk that the model would have pointed out.",
           "followups": [
             "What happens if control risk is at the maximum?",
             "Can a high inherent risk be offset by controls?",
             "How does materiality relate to the model?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-risk-assessment-procedures.audit-risk-model.card-plain": 1,
         "aud-risk-assessment-procedures.audit-risk-model.card-example": 1,
-        "aud-risk-assessment-procedures.audit-risk-model.card-matters": 1
+        "aud-risk-assessment-procedures.audit-risk-model.card-matters": 2
       }
     },
     {
@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-risk-assessment-procedures.significant-risk-definition.card-matters.v1",
+          "id": "aud-risk-assessment-procedures.significant-risk-definition.card-matters.v2",
           "preset": "card-matters",
           "text": "The label sets off real work: a look at the controls, tests designed for that risk, and no relying on last year's control tests. A risk that should have it and does not gets ordinary treatment, and nobody notices, because an ordinary file looks complete.\n\nThe list exists because judgment fails in predictable ways. Few auditors want to write that a client they have known for years might be cheating. Having the rule say it for them means that the work gets done, and that shareholders are not depending on whether the partner felt suspicious.",
           "followups": [
-            "What are the three extra requirements?",
+            "When does a significant risk require tests of details?",
             "How is the spectrum of inherent risk used?",
             "Must significant risks be communicated to governance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-risk-assessment-procedures.significant-risk-definition.card-plain": 1,
         "aud-risk-assessment-procedures.significant-risk-definition.card-example": 2,
-        "aud-risk-assessment-procedures.significant-risk-definition.card-matters": 1
+        "aud-risk-assessment-procedures.significant-risk-definition.card-matters": 2
       }
     },
     {
@@ -1440,22 +1440,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-risk-assessment-procedures.compute-audit-risk.card-matters.v1",
+          "id": "aud-risk-assessment-procedures.compute-audit-risk.card-matters.v2",
           "preset": "card-matters",
-          "text": "Working it out shows where the safety comes from. In this case the company's own checks and the auditor's tests bring a danger of 80% down to 4%, and if either gives way, the result moves at once. Had the auditor credited controls that did not work, control risk would really be 100%, and audit risk would be 8%: twice the chance of a wrong opinion.\n\nNobody measures these risks to the percent. But the arithmetic makes the cost of an untested assumption visible before the report goes to the people who will lend on it.",
+          "text": "Working it out shows where the safety comes from. In this case the company's own checks and the auditor's tests bring a danger of 80% down to 4%, and if either gives way, the result moves at once. Had the auditor credited controls that did not work, control risk would really be 100%, and audit risk would be 80% × 100% × 10% = 8%: twice the chance of a wrong opinion.\n\nNobody measures these risks to the percent. But the arithmetic makes the cost of an untested assumption visible before the report goes to lenders.",
           "followups": [
-            "How was the 8% computed?",
-            "What should the auditor do if it is too high?",
+            "Which of the three risks can the auditor change?",
+            "What should the auditor do if audit risk is too high?",
             "Can the model be used without percentages?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-risk-assessment-procedures.compute-audit-risk.card-plain": 1,
         "aud-risk-assessment-procedures.compute-audit-risk.card-steps": 1,
-        "aud-risk-assessment-procedures.compute-audit-risk.card-matters": 1
+        "aud-risk-assessment-procedures.compute-audit-risk.card-matters": 2
       }
     },
     {

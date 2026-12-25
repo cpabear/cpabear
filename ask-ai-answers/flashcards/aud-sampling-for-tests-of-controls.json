@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sampling-for-tests-of-controls.control-changes-midyear.card-matters.v1",
+          "id": "aud-sampling-for-tests-of-controls.control-changes-midyear.card-matters.v2",
           "preset": "card-matters",
-          "text": "A single sample across the whole year blends a weak control with a strong one and describes neither. Suppose people missed 8% of matches early on and the system misses none. The mixed rate could come in under the limit, and the auditor would rely on a control that was failing for half the year.\n\nUnmatched invoices from those months may include bills for goods that never arrived, already paid with the owners' money. New systems also tend to be sold as the fix, so management's enthusiasm about the last six months can draw attention away from the first six.",
+          "text": "A single sample across the whole year blends a weak control with a strong one and describes neither. Suppose people skipped 8% of approvals early on and the system skips none. The mixed rate could come in under the limit, and the auditor would rely on a control that was failing for half the year.\n\nUnapproved invoices from those months may include bills for goods that never arrived, already paid with the owners' money. New systems also tend to be sold as the fix, so management's enthusiasm about the last six months can draw attention away from the first six.",
           "followups": [
             "How does the auditor learn that a control changed?",
             "When is a change too small to split the population?",
             "Is the switch itself a risk to test?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sampling-for-tests-of-controls.control-changes-midyear.card-plain": 1,
         "aud-sampling-for-tests-of-controls.control-changes-midyear.card-example": 1,
-        "aud-sampling-for-tests-of-controls.control-changes-midyear.card-matters": 1
+        "aud-sampling-for-tests-of-controls.control-changes-midyear.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sampling-for-tests-of-controls.sample-size-factors.card-matters.v1",
+          "id": "aud-sampling-for-tests-of-controls.sample-size-factors.card-matters.v2",
           "preset": "card-matters",
-          "text": "Mix up one direction and the sample comes out wrong in a costly way. An auditor who remembers last year's 2% failure rate but plans for zero may test 59 items and find one deviation. The control then fails the test, when a properly sized sample of 181 could have absorbed a few misses and supported it.\n\nThe opposite slip is worse. Shrinking the sample while planning heavier reliance leaves the auditor leaning on a control backed by almost no evidence, and the errors it lets through end up in numbers that a bank is counting on.",
+          "text": "Mix up one direction and the sample comes out wrong in a costly way. At 95% confidence and a 5% tolerable rate, the tables call for 59 items if no deviations are expected and 181 if 2% are. An auditor who plans for zero after a year with 2% failures may find one deviation in 59, and the control fails the test. A sample of 181 could have absorbed a few misses.\n\nThe opposite slip is worse. Shrinking the sample while planning heavier reliance leaves the auditor leaning on a control backed by almost no evidence.",
           "followups": [
             "Which factor has the largest effect?",
             "What if the needed sample is too expensive?",
             "Do the same factors apply to tests of details?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sampling-for-tests-of-controls.sample-size-factors.card-plain": 1,
         "aud-sampling-for-tests-of-controls.sample-size-factors.card-example": 1,
-        "aud-sampling-for-tests-of-controls.sample-size-factors.card-matters": 1
+        "aud-sampling-for-tests-of-controls.sample-size-factors.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sampling-for-tests-of-controls.testing-more-items.card-matters.v1",
+          "id": "aud-sampling-for-tests-of-controls.testing-more-items.card-matters.v2",
           "preset": "card-matters",
-          "text": "Dropping a bad first sample is the audit version of retaking a photo until everyone smiles. The picture is real and says nothing about how the family gets along.\n\nWhen it happens, the file shows a clean test of 90 items and no trace of the 60 that failed. The auditor cuts other work, and the reviewer has no reason to object. If unapproved invoices then turn out to be padded or fake, the company has lost money, and the firm has a worse problem than an error in judgment, because results were left out. Combining everything keeps the evidence and the auditor honest.",
+          "text": "Dropping a bad first sample is the audit version of retaking a photo until everyone smiles. The picture is real and says nothing about how the family gets along.\n\nThe file then shows a clean test of 90 items and no trace of the first 60, which failed. The auditor cuts other work, and the reviewer has no reason to object. If unapproved invoices then turn out to be padded or fake, the company has lost money, and the firm has a worse problem than an error in judgment, because results were left out. Combining everything keeps the evidence and the auditor honest.",
           "followups": [
             "What belongs in the documentation of an extended sample?",
             "Does the same rule apply to tests of details?",
             "Can deviations ever be excluded from the count?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sampling-for-tests-of-controls.testing-more-items.card-plain": 1,
         "aud-sampling-for-tests-of-controls.testing-more-items.card-example": 1,
-        "aud-sampling-for-tests-of-controls.testing-more-items.card-matters": 1
+        "aud-sampling-for-tests-of-controls.testing-more-items.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sampling-for-tests-of-controls.discovery-sampling.card-matters.v1",
+          "id": "aud-sampling-for-tests-of-controls.discovery-sampling.card-matters.v2",
           "preset": "card-matters",
-          "text": "One unauthorized wire can empty an account. Tested in the usual way, that wire would be 1 failure in 150, a rate well under most limits, and the control would pass. The method that suits routine approvals would file away the one item that mattered.\n\nDiscovery sampling is built so that a single find changes everything. The company gets a chance to stop the losses while there is still money left to protect. It also keeps the auditor's claims modest: a clean result says \"rarer than 2%\", and owners who hear \"no fraud exists\" are being told more than the evidence shows.",
+          "text": "One unauthorized wire can empty an account. Tested in the usual way, that wire would be 1 failure in 150, a rate well under most limits, and the control would pass. The method that suits routine approvals would file away the one item that mattered.\n\nDiscovery sampling is built so that a single find changes everything. The company gets a chance to stop the losses while there is still money left to protect. It also keeps the auditor's claims modest: a clean result means \"rare\", not \"none\", and owners who hear \"no fraud exists\" are being told more than the evidence shows.",
           "followups": [
             "Which other events suit discovery sampling?",
             "How does the critical rate differ from the tolerable rate?",
             "What happens to the audit after one is found?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sampling-for-tests-of-controls.discovery-sampling.card-plain": 1,
         "aud-sampling-for-tests-of-controls.discovery-sampling.card-example": 1,
-        "aud-sampling-for-tests-of-controls.discovery-sampling.card-matters": 1
+        "aud-sampling-for-tests-of-controls.discovery-sampling.card-matters": 2
       }
     }
   ]
