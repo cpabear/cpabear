@@ -63,7 +63,7 @@ chart h=640 x=0..12 y=-400000..1000000:200000 $ xt="0 March 15, 4 July 15, 8 Nov
 - @l2 line green 8,340000 8,-60000
 - @l3 line green 8,-60000 12,-340000 dur=1.6
 - @beg dot dark 0,900000 at=0.25,960000 ;; $900,000
-- @due dot dark 8,340000 at=8.25,400000 ;; The loan comes due
+- @due dot dark 8,340000 at=8.25,500000 ;; The loan comes due
 - @short dot green 12,-340000 at=9.1,-370000 ;; $340,000 short
 ```
 
@@ -134,7 +134,7 @@ table What we conclude | Our opinion
 - @e4 It cannot stay in business | Adverse, if the statements say it can
 ```
 
-So say that the doubt is still there. What goes in the report? [clean] Here's the surprise. If Koala's note explains the problem properly, our opinion isn't modified. The numbers are right, and the readers have been told. We add a separate section, with its own heading, that points to the note. [d2] And it has to use two phrases: [words] "substantial doubt," and "going concern." [must] No softer words, like "it may be unable to continue if it doesn't find a lender." [d3] For a public company, it's a paragraph right after the opinion, and the opinion is just as clean. [ends] Then there are the other endings. [e1] That was the first one. [e2] If the doubt is real, and the note doesn't say so, that breaks GAAP, and the opinion is qualified or adverse. [e3] If the plans take the doubt away, there's no section. But we still check the note, because it has to describe the problem, and the plan that solved it. [e4] And if Koala can't stay in business at all, but its statements act as if it can, that's adverse.
+So say that the doubt is still there. What goes in the report? [clean] Here's the surprise. If Koala's note explains the problem properly, [d3] our opinion isn't modified. The numbers are right, and the readers have been told. We add a separate section, with its own heading, that points to the note. [d2] And it has to use two phrases: [words] "substantial doubt," and "going concern." [must] No softer words, like "it may be unable to continue if it doesn't find a lender." For a public company, it's a paragraph right after the opinion, and the opinion is just as clean. [ends] Then there are the other endings. [e1] That was the first one. [e2] If the doubt is real, and the note doesn't say so, that breaks GAAP, and the opinion is qualified or adverse. [e3] If the plans take the doubt away, there's no section. But we still check the note, because it has to describe the problem, and the plan that solved it. [e4] And if Koala can't stay in business at all, but its statements act as if it can, that's adverse.
 
 ## The whole thing (recap)
 

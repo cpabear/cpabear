@@ -183,6 +183,7 @@ list
 - (v) @v1 Is the control designed well?
 - (v) @v2 Is somebody using it?
 - (x) @x1 Did it work all year? ;; That takes a test of controls
+note @x1+13.5 One exception, under AICPA standards ;; Some automated controls, if the general IT controls work
 ```
 
 One more thing before you try this. We walked one sale. What can we really say? [v1] We can say whether the control is designed well. [v2] We can say whether somebody is using it. [x1] But we can't say that it worked all year. If you watch a supervisor check one report in October, that tells you nothing about March. To rely on it, you'd have to test it, and that's a different job. There's one exception, for some automated controls, and it only works if the company's general {IT|I T} controls are good.

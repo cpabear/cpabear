@@ -347,7 +347,7 @@ Stand-back requirement: what to evaluate
 
 Whether it is still appropriate to conclude that **material** classes of transactions, balances, and disclosures **not identified as significant** are not significant. This guards against an overlooked risk.
 
-The auditor must perform substantive procedures for every material item either way.
+Substantive procedures are required only for **significant** items, so one wrongly left off could go untested.
 
 ## detection-risk-inverse
 title: RMM and detection risk

@@ -1321,7 +1321,7 @@ export const simulations: TbsQuestion[] = [
               "Because PC-2 operated effectively, the other payroll controls need not be tested.",
             ],
             "delete",
-            "A test of controls shows whether a control worked; it does not show that an amount is fairly stated. Effective controls can reduce substantive procedures for a material account but never eliminate them, and each control the team relies on must be tested on its own. The sentence and both alternatives are wrong, so it is deleted.",
+            "A test of controls shows whether a control worked; it does not show that an amount is fairly stated. Effective controls can reduce substantive procedures for a significant account but never eliminate them, and each control the team relies on must be tested on its own. The sentence and both alternatives are wrong, so it is deleted.",
           ),
         ),
         rp(

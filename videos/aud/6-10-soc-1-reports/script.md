@@ -1,7 +1,7 @@
 ---
 number: 6.10
 title: SOC 1 reports: relying on // someone else's controls
-subtitle: How to audit a company that isn't your client
+subtitle: How to check on a company that isn't your client
 bear: guest
 question: MCQ-AUD-00432
 links: SOC Reports: the chapter, practice questions, and a simulation
@@ -56,7 +56,7 @@ svg h=400
 <g data-at="s2+0.6" data-fx="fade"><text x="634" y="296" class="ax">Specified parties</text></g>
 <g data-at="s3" data-fx="fade"><text x="1212" y="92" font-weight="500">SOC 3</text></g>
 <g data-at="s3" data-fx="fade"><text x="1212" y="168">The same as SOC 2,</text></g>
-<g data-at="s3" data-fx="fade"><text x="1212" y="216">without the tests</text></g>
+<g data-at="s3" data-fx="fade"><text x="1212" y="216">without test details</text></g>
 <g data-at="s3+0.6" data-fx="fade"><text x="1212" y="296" class="ax">Anybody</text></g>
 ```
 
@@ -87,7 +87,7 @@ Now look at the front page, because it comes in two types. [t1] A Type 1 is a ph
 # The report stops before Grizzly's year does
 svg h=440
 <g data-at="rep" data-fx="fade"><text x="0" y="40" font-weight="500">What Paw's CPA tested</text></g>
-<g data-at="rep" data-fx="sweep"><bar x="0" y="64" width="1336" class="green" lines="90" /></g>
+<g data-at="rep" data-fx="sweep"><bar x="0" y="64" width="1336" class="dark" lines="90" /></g>
 <g data-at="gap" data-fx="sweep"><bar x="1344" y="64" width="336" class="hatch" lines="23" /></g>
 <g data-at="gap" data-fx="fade"><text x="1344" y="40" font-weight="500">Nobody</text></g>
 <g data-at="rep" data-fx="fade"><text x="0" y="184" class="ax">October 1, Year 1</text></g>
@@ -118,6 +118,7 @@ doc Bridge letter ;; Paw Tickets, October 1 to December 31
 [right]
 note @chk Who examined it? ;; Nobody
 note @inq What is it worth? ;; As much as an answer to a question
+note @inq+11 What else? ;; Test Grizzly's own monthly check
 ```
 
 Paw knows about this problem, so it sends a bridge letter. Some people call it a gap letter. [l1] It says that there've been no significant changes since September 30, [l2] and that Paw doesn't know of any deficiencies. That helps, and it's worth asking for. [l3] But look at who signed it. [who] It isn't the CPA. It's Paw's own management. [chk] No CPA has examined it, and there's no opinion in it. [inq] So treat it like any other answer to a question. It's a good start, and it isn't enough alone when we're leaning on Paw this much. So we go back to Grizzly. Every month, somebody there compares Paw's statement with the tickets that were scanned at the door. We test that comparison, for October, November, and December. If the gap were short, and we weren't relying on Paw very much, the letter and a look at Grizzly's own reviews might be enough.

@@ -180,6 +180,7 @@ flow
 - @m1 Is it a clean opinion? | @m1y Yes > Leave the expert out
 - @m2 Does it help to explain the problem? | @m2n No > Leave the expert out
 - @m3 (end) You may mention it, and say that you are still responsible
+note @m3+5.5 Issuer (PCAOB) ;; A critical audit matter can mention the expert, even in a clean opinion
 ```
 
 So do you put your appraiser in the audit report? It feels like the honest thing to do. [m1] But if your opinion is clean, [m1y] you leave it out. A reader might think that something's wrong, or that the appraiser is responsible for part of the opinion. [m2] If your opinion isn't clean, and it helps to explain why, then you may mention it. [m2n] Otherwise, you don't. [m3] And if you do, you have to say that it doesn't reduce your responsibility. It never does. Not with Quinn, and not with the appraiser. The opinion's yours.

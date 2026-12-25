@@ -66,7 +66,7 @@ svg h=450
 <rect x="0" y="0" width="500" height="420" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect x="590" y="0" width="500" height="420" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect x="1180" y="0" width="500" height="420" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="bad" data-fx="sweep" x="1215" y="166" width="188" height="15" fill="var(--marker)" />
+<rect data-at="bad" data-fx="sweep" x="1215.5" y="166" width="175.9" height="15" fill="var(--marker)" />
 <g style="font-family:'Source Serif 4',serif">
 <g data-at="po" data-fx="fade"><text x="40" y="72" font-weight="500">Purchase order</text><path class="gr" d="M40 106H460" /><text x="40" y="180">100 chairs</text></g>
 <g data-at="rr" data-fx="fade"><text x="630" y="72" font-weight="500">Receiving report</text><path class="gr" d="M630 106H1050" /><text x="630" y="180">100 chairs</text></g>

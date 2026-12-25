@@ -28,7 +28,7 @@ Cub Entertainment runs movie theaters. [a] We've just finished auditing its Year
 svg h=640
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="686" height="620" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="em+0.4" data-fx="sweep" x="35.5" y="390.8" width="302.8" height="13.1" fill="var(--marker)" />
+<rect data-at="em+0.4" data-fx="sweep" x="35.5" y="390.8" width="297.8" height="13.1" fill="var(--marker)" />
 <rect data-at="om+0.4" data-fx="sweep" x="35.5" y="442.8" width="204.8" height="13.1" fill="var(--marker)" />
 <text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text><path class="gr" d="M40 68H646" />
 <text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
@@ -56,9 +56,9 @@ Cub is a nonissuer, so we follow the AICPA. Its report has the usual sections, a
 svg h=260
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="1680" height="244" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="n1+0.4" data-fx="sweep" x="51.5" y="63.4" width="339.4" height="14.7" fill="var(--marker)" />
-<rect data-at="n2+0.4" data-fx="sweep" x="51.5" y="127.4" width="862.6" height="14.7" fill="var(--marker)" />
-<rect data-at="n3+0.4" data-fx="sweep" x="685.9" y="183.4" width="935.3" height="14.7" fill="var(--marker)" />
+<rect data-at="n1+0.4" data-fx="sweep" x="51.5" y="63.4" width="335" height="14.7" fill="var(--marker)" />
+<rect data-at="n2+0.4" data-fx="sweep" x="51.5" y="127.4" width="845.7" height="14.7" fill="var(--marker)" />
+<rect data-at="n3+0.4" data-fx="sweep" x="673" y="183.4" width="915.4" height="14.7" fill="var(--marker)" />
 <text x="56" y="76" font-weight="500" style="font-size:36px">Emphasis of Matter</text>
 <text x="56" y="140" style="font-size:36px">As discussed in Note 15 to the financial statements, the Company's largest theater was</text>
 <text x="56" y="196" style="font-size:36px">destroyed by fire in February, Year 3. Our opinion is not modified with respect to this matter.</text>
@@ -98,9 +98,9 @@ svg h=250
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="1680" height="236" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect data-at="om" data-fx="sweep" x="51.5" y="59.4" width="229.1" height="14.7" fill="var(--marker)" />
-<rect data-at="o1+0.4" data-fx="sweep" x="864.0" y="123.4" width="249.2" height="14.7" fill="var(--marker)" />
-<rect data-at="o1+1.8" data-fx="sweep" x="51.5" y="179.4" width="288.6" height="14.7" fill="var(--marker)" />
-<rect data-at="o1+2.8" data-fx="sweep" x="575.6" y="179.4" width="347.8" height="14.7" fill="var(--marker)" />
+<rect data-at="o1+0.4" data-fx="sweep" x="855.1" y="123.4" width="245.2" height="14.7" fill="var(--marker)" />
+<rect data-at="o1+1.8" data-fx="sweep" x="51.5" y="179.4" width="280.1" height="14.7" fill="var(--marker)" />
+<rect data-at="o1+2.8" data-fx="sweep" x="566.1" y="179.4" width="345.3" height="14.7" fill="var(--marker)" />
 <text x="56" y="72" font-weight="500" style="font-size:36px">Other Matter</text>
 <text x="56" y="136" style="font-size:36px">The Year 1 financial statements were audited by other auditors, whose report dated</text>
 <text x="56" y="192" style="font-size:36px">March 10, Year 2, expressed an unmodified opinion on those statements.</text>
@@ -134,7 +134,7 @@ Two more belong here, and they're both about our report. [r1] Sometimes a report
 # If the note is missing, a paragraph cannot replace it
 svg h=400
 <g style="font-family:'Source Serif 4',serif;font-size:32px"><rect x="4" y="0" width="800" height="384" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="g+0.4" data-fx="sweep" x="43.5" y="52.8" width="325.8" height="13.1" fill="var(--marker)" />
+<rect data-at="g+0.4" data-fx="sweep" x="43.5" y="52.8" width="319.6" height="13.1" fill="var(--marker)" />
 <text x="48" y="64" font-weight="500">Note 9: Legal Matters</text>
 <text x="48" y="110">A former partner has sued the Company for</text>
 <text x="48" y="152">$6 million. The outcome is uncertain...</text>
@@ -142,7 +142,7 @@ svg h=400
 <text data-at="g+1.4" data-fx="fade" x="48" y="280">As discussed in Note 9...</text>
 <text data-at="g+1.4" data-fx="fade" x="48" y="322">Our opinion is not modified...</text>
 <rect x="876" y="0" width="800" height="384" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="bq+0.4" data-fx="sweep" x="915.5" y="222.8" width="416.3" height="13.1" fill="var(--marker)" />
+<rect data-at="bq+0.4" data-fx="sweep" x="915.5" y="222.8" width="412" height="13.1" fill="var(--marker)" />
 <text x="920" y="64" font-weight="500">Note 9: Income Taxes</text>
 <text x="920" y="110">The effective tax rate...</text>
 <text x="920" y="152">(Nothing about the lawsuit)</text>
@@ -188,9 +188,9 @@ countdown
 # Each one has a place on the page
 svg h=720
 <g style="font-family:'Source Serif 4',serif;font-size:32px"><rect x="0" y="0" width="600" height="706" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="a4+0.3" data-fx="sweep" x="39.5" y="48.8" width="475.3" height="13.1" fill="var(--marker)" />
-<rect data-at="a3+0.3" data-fx="sweep" x="39.5" y="161.8" width="407.2" height="13.1" fill="var(--marker)" />
-<rect data-at="a1+0.3" data-fx="sweep" x="39.5" y="274.8" width="302.8" height="13.1" fill="var(--marker)" />
+<rect data-at="a4+0.3" data-fx="sweep" x="39.5" y="48.8" width="467.7" height="13.1" fill="var(--marker)" />
+<rect data-at="a3+0.3" data-fx="sweep" x="39.5" y="161.8" width="399.3" height="13.1" fill="var(--marker)" />
+<rect data-at="a1+0.3" data-fx="sweep" x="39.5" y="274.8" width="297.8" height="13.1" fill="var(--marker)" />
 <rect data-at="a2+0.3" data-fx="sweep" x="39.5" y="500.8" width="204.8" height="13.1" fill="var(--marker)" />
 <rect data-at="a5+0.3" data-fx="sweep" x="39.5" y="613.8" width="288.8" height="13.1" fill="var(--marker)" />
 <text x="44" y="60" font-weight="500">Opinion, and Basis for Opinion</text><rect x="44" y="82" width="512" height="7" rx="3.5" fill="var(--line)" /><rect x="44" y="100" width="439" height="7" rx="3.5" fill="var(--line)" />

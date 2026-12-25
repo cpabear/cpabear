@@ -386,7 +386,7 @@ Rule 3523 bars tax services to a person in a financial reporting oversight role 
 
 ## PCAOB Ethics: EI 1000 {/* #pcaob-ethics-ei-1000 */}
 
-The PCAOB's ethics requirements for integrity and objectivity are being updated alongside its new quality control standard. **EI 1000**, *Integrity and Objectivity*, replaces the PCAOB's interim ethics standard (ET 102) on December 15, 2026, the same day QC 1000 takes effect. It requires firm personnel to act with integrity and objectivity, avoid conflicts of interest, and neither misrepresent facts, knowingly or recklessly, nor subordinate their judgment to others. EI 1000 is expected to be eligible for testing from January 1, 2027.
+The PCAOB's ethics requirements for integrity and objectivity were updated alongside its new quality control standard. **EI 1000**, *Integrity and Objectivity*, replaced the PCAOB's interim ethics standard (ET 102) on December 15, 2026, the same day QC 1000 took effect. It requires firm personnel to act with integrity and objectivity, avoid conflicts of interest, and neither misrepresent facts, knowingly or recklessly, nor subordinate their judgment to others. EI 1000 is expected to be eligible for testing from January 1, 2027.
 
 ---
 
@@ -572,7 +572,7 @@ State boards license CPAs and may impose independence rules beyond those of the 
 | Partner rotation | Lead and engagement quality review partners 5 years on, 5 off; other audit partners 7 on, 2 off |
 | Employment cooling-off | One year before a former team member can take a financial reporting oversight role at the issuer |
 | PCAOB tax rules | No confidential or aggressive tax position transactions; no tax services for people in financial reporting oversight roles (directors excepted) |
-| EI 1000 | Replaces ET 102 on December 15, 2026; expected to be testable January 1, 2027 |
+| EI 1000 | Replaced ET 102 on December 15, 2026; expected to be testable January 1, 2027 |
 | GAO | Conceptual framework plus strict documentation and limits on nonaudit services |
 | DOL | Applies during the period covered by the financial statements, reaches every partner in the firm, and prohibits maintaining the plan's records |
 

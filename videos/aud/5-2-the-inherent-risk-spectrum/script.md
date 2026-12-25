@@ -179,10 +179,10 @@ doc Material, but not significant ;; Koala Inc., planning file
 - (hl@new) @l3 Customer deposits | $1.3 million
 [right]
 note @ask Is that still right? ;; @new Deposits moved to a new system in October
-note @any Either way ;; @every Every material item gets some substantive work
+note @any If it is significant ;; @every Some substantive work, always
 ```
 
-There's one last step, and it's easy to forget. You've decided which accounts are significant. That's a lower bar than a significant risk. It only takes a reasonable chance of a material mistake. Now stand back, and look at the big ones that you left off. Take each one, and ask again. [ask] Are we still sure? [l1] Payroll. Yes. [l2] Insurance. Yes. [l3] Customer deposits, $1.3 million. Hold on. [new] Koala moved those to a new system in October. That's change, and we walked right past it. So we take another look. [any] And even when the answer is yes, you aren't finished with an account. [every] Every material class of transactions, balance, and disclosure gets some substantive procedures, however low the risk is.
+There's one last step, and it's easy to forget. You've decided which accounts are significant. That's a lower bar than a significant risk. It only takes a reasonable chance of a material mistake. Now stand back, and look at the big ones that you left off. Take each one, and ask again. [ask] Are we still sure? [l1] Payroll. Yes. [l2] Insurance. Yes. [l3] Customer deposits, $1.3 million. Hold on. [new] Koala moved those to a new system in October. That's change, and we walked right past it. So we take another look. [any] And if we do call it significant, we can't lean on the controls alone. [every] Every significant class of transactions, balance, and disclosure gets some substantive procedures, however good the controls are.
 
 ## Before you answer (recap)
 

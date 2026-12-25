@@ -139,7 +139,7 @@ list
 
 ```screen
 strip 5
-strip done 4 January
+strip done 4 Jan and Feb
 # Three checks before we sign
 [left 50]
 list numbers

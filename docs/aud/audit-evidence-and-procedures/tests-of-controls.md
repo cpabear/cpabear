@@ -352,7 +352,7 @@ Under SAS 145, the auditor assesses inherent risk and control risk **separately*
 
 **Example:** The auditor tests Bear Co.'s three-way match (purchase order, receiving report, and vendor invoice) on a sample of 50 purchases and finds no deviations. Control risk for the occurrence of purchases and existence of accounts payable is assessed as low, so the auditor vouches a smaller sample of recorded disbursements than it otherwise would.
 
-Even with excellent controls, substantive procedures can be reduced but never eliminated for material classes of transactions, account balances, and disclosures. The [Risk Assessment Procedures](../audit-planning-and-risk-assessment/risk-assessment-procedures.md) chapter shows how control risk fits into the audit risk model.
+Even with excellent controls, substantive procedures can be reduced but never eliminated for the relevant assertions of significant classes of transactions, account balances, and disclosures. The [Risk Assessment Procedures](../audit-planning-and-risk-assessment/risk-assessment-procedures.md) chapter shows how control risk fits into the audit risk model.
 
 <MultipleChoice id="MCQ-AUD-00501">
 
@@ -473,18 +473,18 @@ Under AU-C 330, the auditor may use evidence from a prior audit about a control 
 
 <MultipleChoice id="MCQ-AUD-00506">
 
-Honeycomb & Hollow LLP tests Grizzly Inc.'s controls over cash disbursements, finds no deviations, and assesses control risk for the occurrence of disbursements as low. Inherent risk for that assertion is moderate, and disbursements are material to Grizzly's financial statements. How do these results affect Honeycomb's substantive procedures for the occurrence of disbursements?
+Honeycomb & Hollow LLP tests Grizzly Inc.'s controls over cash disbursements, finds no deviations, and assesses control risk for the occurrence of disbursements as low. Inherent risk for that assertion is moderate, and disbursements are a significant class of transactions. How do these results affect Honeycomb's substantive procedures for the occurrence of disbursements?
 
 - They may be omitted, because the controls operated effectively
-  > Substantive procedures can be reduced but never eliminated for a material class of transactions, however effective the controls.
+  > Substantive procedures can be reduced but never eliminated for a relevant assertion of a significant class of transactions, however effective the controls.
 - They are unchanged, because control risk does not affect substantive work
   > Control risk and the needed amount of substantive testing move in the same direction. Low control risk lowers the risk of material misstatement and allows less substantive work.
 - [o] They may be reduced in nature, timing, or extent, but not eliminated
-  > Effective controls support control risk below the maximum, so substantive procedures may be reduced, but some are always performed for a material class of transactions.
+  > Effective controls support control risk below the maximum, so substantive procedures may be reduced, but some are always performed for a relevant assertion of a significant class of transactions.
 - They must be expanded, because inherent risk is moderate
   > Moderate inherent risk combined with low control risk gives a risk of material misstatement below inherent risk, which calls for less substantive work than a substantive approach would, not more.
 
-Under SAS 145, the auditor assesses inherent risk and control risk separately. Tests of controls with no deviations support control risk below the maximum, here low, so the risk of material misstatement for the occurrence of disbursements is lower than the moderate inherent risk alone would make it. Substantive procedures may then be reduced in nature, timing, or extent, for example by vouching a smaller sample of disbursements. They cannot be eliminated, because disbursements are material, and substantive procedures are required for every material class of transactions, account balance, and disclosure.
+Under SAS 145, the auditor assesses inherent risk and control risk separately. Tests of controls with no deviations support control risk below the maximum, here low, so the risk of material misstatement for the occurrence of disbursements is lower than the moderate inherent risk alone would make it. Substantive procedures may then be reduced in nature, timing, or extent, for example by vouching a smaller sample of disbursements. They cannot be eliminated, because substantive procedures are required for each relevant assertion of each significant class of transactions, account balance, and disclosure, whatever the assessed risk.
 
 </MultipleChoice>
 

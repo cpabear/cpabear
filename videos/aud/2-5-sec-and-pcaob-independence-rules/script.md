@@ -3,6 +3,7 @@ number: 2.5
 title: What the SEC and PCAOB add // for public companies
 subtitle: The same firm, the same work, and new rules
 bear: rocket
+links: SEC, PCAOB, and Other Independence Rules: the chapter, practice questions, and a simulation
 question: MCQ-AUD-00057
 ---
 
@@ -97,8 +98,8 @@ columns h=360 $
 - @m2 green The missed work | 40,000
 [right]
 list ticks
-- @t1 Nobody saw it as nonaudit work at the start
 - @t2 It's within 5% of the year's fees
+- @t1 Nobody saw it as nonaudit work at the start
 - @t3 The committee approves it before the audit ends
 ```
 

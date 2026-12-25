@@ -82,7 +82,7 @@ svg h=744
 <text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
 <text x="40" y="184" font-weight="500">Opinion</text>
 <rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
-<rect data-at="bas+0.3" data-fx="sweep" x="35.5" y="282.8" width="270.0" height="13.1" fill="var(--marker)" />
+<rect data-at="bas+0.3" data-fx="sweep" x="35.5" y="282.8" width="265.9" height="13.1" fill="var(--marker)" />
 <text data-at="bas" data-fx="fade" x="40" y="294" font-weight="500">Basis for Opinion</text>
 <rect data-at="bas" data-fx="fade" x="40" y="322" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" /><rect data-at="bas" data-fx="fade" x="40" y="340" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" />
 </g>
@@ -110,7 +110,7 @@ svg h=744
 <rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
 <text x="40" y="294" font-weight="500">Basis for Opinion</text>
 <rect x="40" y="322" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="340" width="520" height="7" rx="3.5" fill="var(--line)" />
-<g data-at="gap" data-fx="fade"><text x="40" y="404" font-weight="500" class="ax">Only when it applies</text><path d="M43 436H646M43 454H560" fill="none" stroke="#c9ced4" stroke-width="7" stroke-linecap="round" stroke-dasharray="0.1 15" /></g>
+<g data-at="gap" data-fx="fade"><text x="40" y="404" font-weight="500" class="ax">Only when it applies</text><path d="M43 436H646M43 454H560" fill="none" stroke="var(--ahead)" stroke-width="7" stroke-linecap="round" stroke-dasharray="0.1 15" /></g>
 </g>
 [right]
 table Section | When it appears
@@ -137,8 +137,8 @@ svg h=744
 <rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
 <text x="40" y="294" font-weight="500">Basis for Opinion</text>
 <rect x="40" y="322" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="340" width="520" height="7" rx="3.5" fill="var(--line)" />
-<rect data-at="mg+0.3" data-fx="sweep" x="35.5" y="392.8" width="493.3" height="13.1" fill="var(--marker)" />
-<rect data-at="mg+0.3" data-fx="sweep" x="35.5" y="430.8" width="434.6" height="13.1" fill="var(--marker)" />
+<rect data-at="mg+0.3" data-fx="sweep" x="35.5" y="392.8" width="485.7" height="13.1" fill="var(--marker)" />
+<rect data-at="mg+0.3" data-fx="sweep" x="35.5" y="430.8" width="427.9" height="13.1" fill="var(--marker)" />
 <text data-at="mg" data-fx="fade" x="40" y="404" font-weight="500">Responsibilities of Management</text>
 <text data-at="mg" data-fx="fade" x="40" y="442" font-weight="500">for the Financial Statements</text>
 <rect data-at="mg" data-fx="fade" x="40" y="470" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" /><rect data-at="mg" data-fx="fade" x="40" y="488" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" />
@@ -170,8 +170,8 @@ svg h=744
 <text x="40" y="404" font-weight="500">Responsibilities of Management</text>
 <text x="40" y="442" font-weight="500">for the Financial Statements</text>
 <rect x="40" y="470" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="488" width="520" height="7" rx="3.5" fill="var(--line)" />
-<rect data-at="aud+0.3" data-fx="sweep" x="35.5" y="540.8" width="503.0" height="13.1" fill="var(--marker)" />
-<rect data-at="aud+0.3" data-fx="sweep" x="35.5" y="578.8" width="510.1" height="13.1" fill="var(--marker)" />
+<rect data-at="aud+0.3" data-fx="sweep" x="35.5" y="540.8" width="494.2" height="13.1" fill="var(--marker)" />
+<rect data-at="aud+0.3" data-fx="sweep" x="35.5" y="578.8" width="502.6" height="13.1" fill="var(--marker)" />
 <text data-at="aud" data-fx="fade" x="40" y="552" font-weight="500">Auditor's Responsibilities for the</text>
 <text data-at="aud" data-fx="fade" x="40" y="590" font-weight="500">Audit of the Financial Statements</text>
 <rect data-at="aud" data-fx="fade" x="40" y="618" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" /><rect data-at="aud" data-fx="fade" x="40" y="636" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" />

@@ -1368,14 +1368,14 @@ export const simulations: TbsQuestion[] = [
         rp(
           segment(
             "prepaid",
-            "Prepaid expenses: because no risk of material misstatement was identified, no substantive procedures are planned.",
+            "Prepaid expenses: because no risk of material misstatement was identified, we will not consider the balance again.",
             [
-              "Prepaid expenses: although no risk of material misstatement was identified, the balance of $640,000 is material, so we will perform substantive procedures on it.",
-              "Prepaid expenses: because no risk was identified, we will test the controls over prepaid expenses instead of performing substantive procedures.",
-              "Prepaid expenses: because no risk was identified, we will obtain a written representation from management about the balance instead of performing procedures.",
+              "Prepaid expenses: although no risk of material misstatement was identified, the balance of $640,000 is material, so we will evaluate whether that conclusion is still appropriate.",
+              "Prepaid expenses: because the balance of $640,000 is material, we will treat it as a significant risk and perform tests of details.",
+              "Prepaid expenses: because no risk was identified, we will obtain a written representation from management about the balance instead of considering it again.",
             ],
-            "Prepaid expenses: although no risk of material misstatement was identified, the balance of $640,000 is material, so we will perform substantive procedures on it.",
-            "Whatever the assessed risks, the auditor designs and performs substantive procedures for each material class of transactions, account balance and disclosure. Prepaid expenses of $640,000 exceed materiality of $400,000, so some substantive work is required.",
+            "Prepaid expenses: although no risk of material misstatement was identified, the balance of $640,000 is material, so we will evaluate whether that conclusion is still appropriate.",
+            "This is the stand-back requirement. For each material class of transactions, account balance and disclosure that was not identified as significant, the auditor evaluates whether that conclusion is still appropriate. Prepaid expenses of $640,000 exceed materiality of $400,000, so the balance needs that second look. Size alone does not make it a significant risk, and a representation is not an evaluation.",
           ),
         ),
       ),

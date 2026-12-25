@@ -159,7 +159,7 @@ recap
 - @r1 Whose is it? | The terms, and the agreements
 - @r2 Is it there? | Confirm it, or go and look
 - @r3 Is the letter enough? | Not if the holder is related
-- @r4 What is it worth? | Cost, or net realizable value
+- @r4 What is it worth? | Cost, or net realizable value if lower
 ```
 
 [r1] So first, ask whose it is. For a truck, look at the terms. For a shop, look at the agreement. [r2] Then ask if it's there. Write to whoever's holding it, or go and look. [r3] If that's somebody close to the company, or it's a lot of inventory, do more than write. [r4] And then ask what it's worth, because owning it doesn't mean that anyone will buy it.

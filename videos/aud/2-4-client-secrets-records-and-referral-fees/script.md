@@ -3,6 +3,7 @@ number: 2.4
 title: Client secrets, client records, // and referral fees
 subtitle: What a bakery can ask of its accountants
 bear: guest
+links: Code of Professional Conduct: the chapter, practice questions, and a simulation
 question: MCQ-AUD-00028
 ---
 

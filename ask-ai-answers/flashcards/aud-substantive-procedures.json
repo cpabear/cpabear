@@ -6,9 +6,9 @@
       "hash": "b4ec00841149",
       "answers": [
         {
-          "id": "aud-substantive-procedures.purpose-of-substantive-procedures.card-detail.v2",
+          "id": "aud-substantive-procedures.purpose-of-substantive-procedures.card-detail.v3",
           "preset": "card-detail",
-          "text": "The two kinds of tests answer different questions, and an auditor needs to know which one a given step answers.\n\n**Substantive procedures** ask whether an amount or a disclosure is right. The result is stated in dollars: this sale is recorded $27,000 too high. \"At the assertion level\" means that each test looks for one kind of error. Confirming a receivable tests whether it exists. Searching payments after year-end tests whether a liability was left out. No single test covers everything about an account.\n\n**Tests of controls** ask whether a safeguard operated. The result is stated as a rate of deviation: 2 of 40 invoices lacked the required match. A deviation does not mean that an amount is wrong, and a wrong amount can sit on an invoice that carries every signature.\n\nThey are linked through risk. If controls prove effective, the auditor may assess risk lower and do less substantive work. If they do not, substantive work grows.\n\nThey also differ in whether they are required. Substantive procedures are performed in every audit for each material class of transactions, account balance, and disclosure. Tests of controls are performed when the auditor plans to rely on controls, when substantive procedures alone cannot provide enough evidence, and in an integrated audit of an issuer.\n\nOn the exam, look at what the step examines. \"Inspected invoices for the manager's approval\" tests a control. \"Compared the invoiced price with the contract\" tests an amount.",
+          "text": "The two kinds of tests answer different questions, and an auditor needs to know which one a given step answers.\n\n**Substantive procedures** ask whether an amount or a disclosure is right. The result is stated in dollars: this sale is recorded $27,000 too high. \"At the assertion level\" means that each test looks for one kind of error. Confirming a receivable tests whether it exists. Searching payments after year-end tests whether a liability was left out. No single test covers everything about an account.\n\n**Tests of controls** ask whether a safeguard operated. The result is stated as a rate of deviation: 2 of 40 invoices lacked the required match. A deviation does not mean that an amount is wrong, and a wrong amount can sit on an invoice that carries every signature.\n\nThey are linked through risk. If controls prove effective, the auditor may assess risk lower and do less substantive work. If they do not, substantive work grows.\n\nThey also differ in whether they are required. Substantive procedures are performed in every audit for each relevant assertion of each significant class of transactions, account balance, and disclosure. Tests of controls are performed when the auditor plans to rely on controls, when substantive procedures alone cannot provide enough evidence, and in an integrated audit of an issuer.\n\nOn the exam, look at what the step examines. \"Inspected invoices for the manager's approval\" tests a control. \"Compared the invoiced price with the contract\" tests an amount.",
           "followups": [
             "What are the two kinds of substantive procedures?",
             "Can strong controls remove the need for substantive work?",
@@ -46,17 +46,17 @@
         "aud-substantive-procedures.purpose-of-substantive-procedures.card-plain": 2,
         "aud-substantive-procedures.purpose-of-substantive-procedures.card-example": 2,
         "aud-substantive-procedures.purpose-of-substantive-procedures.card-matters": 3,
-        "aud-substantive-procedures.purpose-of-substantive-procedures.card-detail": 2
+        "aud-substantive-procedures.purpose-of-substantive-procedures.card-detail": 3
       }
     },
     {
       "question": "aud-substantive-procedures.skipping-substantive-procedures",
-      "hash": "809ce40f1914",
+      "hash": "3712e51da7f1",
       "answers": [
         {
-          "id": "aud-substantive-procedures.skipping-substantive-procedures.card-detail.v2",
+          "id": "aud-substantive-procedures.skipping-substantive-procedures.card-detail.v3",
           "preset": "card-detail",
-          "text": "Both reasons come down to the same point: strong controls lower the risk of a misstatement, but they never bring it to zero.\n\n**The assessment is a judgment.** The auditor decides that controls are good after testing samples and talking to people. The sample may have missed the failures, or the people may have described the process as it should work. If the judgment is wrong and no one looks at the numbers, nothing will show it.\n\n**Controls have inherent limitations.** People make mistakes, employees can work together to get around a check, and senior management can override a control that applies to everyone else. No amount of testing the control removes that risk.\n\nSo the rule is firm. Whatever the assessed risk, the auditor performs substantive procedures for the relevant assertions of each **material** class of transactions, account balance, and disclosure. PCAOB standards say the same about each relevant assertion of each **significant** account and disclosure.\n\nWhat strong controls do allow is less work: smaller samples, more analytical procedures, or some testing at an interim date.\n\nThe word \"material\" matters. The rule does not require substantive work on every small balance.\n\nOne wrong choice says that substantive procedures may be omitted when control risk is assessed as low. Another says that tests of controls may be omitted in every audit. An exam question may want you to know which of the two is always required.",
+          "text": "Both reasons come down to the same point: strong controls lower the risk of a misstatement, but they never bring it to zero.\n\n**The assessment is a judgment.** The auditor decides that controls are good after testing samples and talking to people. The sample may have missed the failures, or the people may have described the process as it should work. If the judgment is wrong and no one looks at the numbers, nothing will show it.\n\n**Controls have inherent limitations.** People make mistakes, employees can work together to get around a check, and senior management can override a control that applies to everyone else. No amount of testing the control removes that risk.\n\nSo the rule is firm. Whatever the assessed risk, the auditor performs substantive procedures for each relevant assertion of each **significant** class of transactions, account balance, and disclosure. PCAOB standards say the same about significant accounts and disclosures.\n\nWhat strong controls do allow is less work: smaller samples, more analytical procedures, or some testing at an interim date.\n\nThe word \"significant\" matters. An account is significant when at least one of its assertions has an identified risk of material misstatement. Size alone does not bring it under the rule.\n\nOne wrong choice says that substantive procedures may be omitted when control risk is assessed as low. Another says that tests of controls may be omitted in every audit. An exam question may want you to know which of the two is always required.",
           "followups": [
             "What does a significant risk add to this requirement?",
             "What two closing steps apply in every audit?",
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.skipping-substantive-procedures.card-example.v2",
+          "id": "aud-substantive-procedures.skipping-substantive-procedures.card-example.v3",
           "preset": "card-example",
-          "text": "Polar Inc. has $22,000,000 of inventory and the best controls its auditor has seen. The auditor tests them, finds them effective, and assesses control risk as low.\n\n1. **Can it skip inventory?** No. Inventory is material.\n2. **Can it do less?** Yes. It makes 30 test counts at the physical count instead of 90, and checks prices for 25 items instead of 80.\n3. **What does it find?** One pump is listed at $4,100, but its invoice shows $1,400. The purchasing manager had raised the price in December, using a senior login that skips the usual approval.\n\nEvery control worked as designed. None of them applied to that person. The low-risk assessment was reasonable, and it took a direct test to find the error.\n\n**Change one fact.** Suppose Polar's prepaid expenses are $15,000, far below what could matter to a reader. The auditor is not required to perform substantive procedures on that balance, because it is not material. The rule covers material balances, not every line in the ledger.",
+          "text": "Polar Inc. has $22,000,000 of inventory and the best controls its auditor has seen. The auditor tests them, finds them effective, and assesses control risk as low.\n\n1. **Can it skip inventory?** No. Inventory is a significant account, and its existence is one of the relevant assertions.\n2. **Can it do less?** Yes. It makes 30 test counts at the physical count instead of 90, and checks prices for 25 items instead of 80.\n3. **What does it find?** One pump is listed at $4,100, but its invoice shows $1,400. The purchasing manager had raised the price in December, using a senior login that skips the usual approval.\n\nEvery control worked as designed. None of them applied to that person. The low-risk assessment was reasonable, and it took a direct test to find the error.\n\n**Change one fact.** Suppose Polar's prepaid expenses are $15,000, far below what could matter to a reader. The auditor finds no risk of material misstatement in that balance, so it is not a significant account and no substantive procedure is required. The rule covers significant accounts, not every line in the ledger.",
           "followups": [
             "What does the pump error suggest about the price controls?",
             "How would the auditor project the pump's misstatement?",
@@ -78,7 +78,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-substantive-procedures.skipping-substantive-procedures.card-matters.v2",
+          "id": "aud-substantive-procedures.skipping-substantive-procedures.card-matters.v3",
           "preset": "card-matters",
           "text": "The most damaging misstatements often come from people who can overrule the controls. Substantive work is the check that senior management does not run.\n\nSuppose Grizzly Inc. has excellent sales controls, tested and effective. Its chief executive is $2,500,000 short of a profit target and tells the controller to record a sale to a friendly company. The controller enters it with all the usual documents. The auditor, impressed by the system, performs no substantive procedures on revenue.\n\n- The false sale looks like every other sale in the records.\n- Revenue, receivables, and income before tax are overstated by $2,500,000.\n- Shareholders buy at a price based on a target that was never met.\n\nOne confirmation to that customer, or one look for a delivery record, could have exposed it.\n\nThe rule also protects auditors from their own mistakes. Risk is often assessed months before year-end, on the basis of samples and interviews. If that judgment was too kind, a modest amount of direct testing gives a second chance to find out before the report is signed. An audit that rests entirely on one judgment has no second chance.",
           "followups": [
@@ -92,9 +92,9 @@
       ],
       "versions": {
         "aud-substantive-procedures.skipping-substantive-procedures.card-plain": 1,
-        "aud-substantive-procedures.skipping-substantive-procedures.card-example": 2,
-        "aud-substantive-procedures.skipping-substantive-procedures.card-matters": 2,
-        "aud-substantive-procedures.skipping-substantive-procedures.card-detail": 2
+        "aud-substantive-procedures.skipping-substantive-procedures.card-example": 3,
+        "aud-substantive-procedures.skipping-substantive-procedures.card-matters": 3,
+        "aud-substantive-procedures.skipping-substantive-procedures.card-detail": 3
       }
     },
     {

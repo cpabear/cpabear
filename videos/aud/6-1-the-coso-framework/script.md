@@ -269,7 +269,7 @@ svg h=560
 <path d="M0 524H470" stroke="var(--text)" stroke-width="5" />
 [right]
 table Each part must be |
-- @pre Present | In the design
+- @pre Present | Designed, and in place
 - @fun Functioning | Working as designed
 - @tog Working with the rest | All five at once
 note @maj A major deficiency ;; Not effective until it is fixed

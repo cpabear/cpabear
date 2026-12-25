@@ -3,6 +3,7 @@ number: 13.6
 title: Reporting on internal control: // one weakness is enough
 subtitle: Two opinions on one company, and why they can differ
 bear: isc
+links: Reporting on Internal Control: the chapter, practice questions, and a simulation
 question: MCQ-AUD-01015
 ---
 
@@ -107,9 +108,9 @@ svg h=560
 <text x="48" y="302" style="font-size:32px">financial position of the Company...</text>
 <rect x="48" y="356" width="712" height="7" rx="3.5" fill="var(--line)" /><rect x="48" y="374" width="611" height="7" rx="3.5" fill="var(--line)" />
 <rect x="876" y="0" width="800" height="536" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="c1x" data-fx="sweep" x="915.5" y="290.8" width="434.9" height="13.1" fill="var(--marker)" />
-<rect data-at="c2x" data-fx="sweep" x="915.5" y="398.8" width="319.1" height="13.1" fill="var(--marker)" />
-<rect data-at="c2x+0.8" data-fx="sweep" x="1133.5" y="442.8" width="355.4" height="13.1" fill="var(--marker)" />
+<rect data-at="c1x" data-fx="sweep" x="915.5" y="290.8" width="427.5" height="13.1" fill="var(--marker)" />
+<rect data-at="c2x" data-fx="sweep" x="915.5" y="398.8" width="314.5" height="13.1" fill="var(--marker)" />
+<rect data-at="c2x+0.8" data-fx="sweep" x="1130" y="442.8" width="345.7" height="13.1" fill="var(--marker)" />
 <text x="1276" y="52" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text><path class="gr" d="M920 72H1632" />
 <text x="920" y="124" font-weight="500">Opinion on Internal Control</text>
 <text x="920" y="166" font-weight="500">over Financial Reporting</text>
@@ -218,4 +219,4 @@ There's a material weakness on December 31, and both sides agree that it's there
 
 ## Where to go next (outro)
 
-So keep the two questions apart, and one weakness won't confuse you. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on all of it. [next] In the next video, there are two years of statements on the page, and one report has to cover them both, even if somebody else audited last year. [date] See you there.
+So keep the two questions apart, and one weakness won't confuse you. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, there are two years of statements on the page, and one report has to cover them both, even if somebody else audited last year. [date] See you there.
