@@ -1600,10 +1600,10 @@ const propertyMemo: TbsQuestion = {
       rfields(
         ["To:", "Iolanthe Merrick"],
         ["From:", "Coldharbour & Ellerby CPAs"],
-        ["Date:", "December 18, 2026"],
+        ["Date:", "March 18, 2027"],
         ["Subject:", "Your 2026 property transactions (DRAFT)"],
       ),
-      rp("You asked how your three property transactions this year will be taxed. Our comments follow."),
+      rp("You asked how your three property transactions in 2026 will be taxed. Our comments follow."),
       rp(
         "**Exchange of the duplex.** The duplex and the retail building are both real property held for investment or rental, so the exchange qualifies under section 1031. ",
         segment(
