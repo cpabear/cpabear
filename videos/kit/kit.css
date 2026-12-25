@@ -2,7 +2,8 @@
    (light mode).
 
    A screen has two sizes of text: 60px for its heading and its large figures,
-   and 44px for everything else, so what is less important is gray, not small.
+   and 44px for the text, so what is less important is gray, not small. Labels
+   on a drawing, and the gray line that gives its units, are 36px.
    build.mjs sets --k to 0.82 on a board that is too full for that, which takes
    all of its text to 36px together. Only the steps along the top and the
    footer are smaller (28px). Text sits on the page itself: no filled or
@@ -21,12 +22,12 @@
 body { background: #ffffff; }
 #root {
   position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #ffffff; color: var(--text);
-  font-family: "Inter", sans-serif; font-size: 44px; line-height: 1.35; letter-spacing: -0.012em;
+  font-family: "Inter", sans-serif; font-size: 44px; line-height: 1.35; letter-spacing: -0.005em;
 }
 b, h1, h2, h3, th { font-weight: 600; }
 em, i { font-style: normal; }
 .clip, .board { position: absolute; inset: 0; } .board { isolation: isolate; } /* so that highlights sit under the text and over the page */
-.head { position: absolute; left: 120px; right: 120px; top: 84px; font-size: 60px; font-weight: 600; letter-spacing: -0.025em; line-height: 1.15; }
+.head { position: absolute; left: 120px; right: 120px; top: 84px; font-size: 60px; font-weight: 600; letter-spacing: -0.015em; line-height: 1.15; }
 .body { position: absolute; left: 120px; right: 120px; top: 212px; bottom: 124px; display: flex; flex-direction: column; gap: 1.5em; font-size: calc(44px * var(--k, 1)); }
 .body > *, .col > * { flex-shrink: 0; }
 .headless .body { top: 120px; }
@@ -60,24 +61,24 @@ mark > span { position: relative; }
 .footer img { height: 48px; }
 .title { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: #ffffff; }
 .title img { height: 300px; }
-.title h1 { max-width: 1600px; margin-top: 40px; font-size: 112px; letter-spacing: -0.04em; line-height: 1.08; text-wrap: balance; }
+.title h1 { max-width: 1600px; margin-top: 40px; font-size: 112px; letter-spacing: -0.026em; line-height: 1.08; text-wrap: balance; }
 .title p { max-width: 1500px; margin-top: 28px; color: var(--quiet); }
 .outro .logo { position: absolute; left: 120px; top: 140px; height: 150px; }
 .outro .art { position: absolute; right: 80px; top: 130px; width: 800px; }
 .outro .links { position: absolute; left: 120px; top: 410px; width: 800px; }
-.outro .links b { display: block; font-size: 60px; letter-spacing: -0.025em; line-height: 1.15; }
+.outro .links b { display: block; font-size: 60px; letter-spacing: -0.015em; line-height: 1.15; }
 .outro .links span { display: block; margin-top: 18px; }
 .outro .next { position: absolute; left: 120px; top: 730px; width: 1680px; }
 .outro .next span { display: block; color: var(--quiet); } .outro .next b { display: block; margin-top: 6px; }
 .outro .date { position: absolute; left: 120px; top: 996px; font-size: 28px; color: var(--quiet); }
 
 /* Statements and notes */
-.big { font-size: calc(60em / 44); font-weight: 600; letter-spacing: -0.03em; line-height: 1.25; text-wrap: balance; }
+.big { font-size: calc(60em / 44); font-weight: 600; letter-spacing: -0.015em; line-height: 1.25; text-wrap: balance; }
 .headless .big { text-align: center; } .headless .row .big { text-align: left; }
-.big .sub { display: block; margin-top: 0.5em; font-size: calc(44em / 60); letter-spacing: -0.012em; }
-.eq { font-size: calc(60em / 44); letter-spacing: -0.03em; line-height: 1.25; }
+.big .sub { display: block; margin-top: 0.5em; font-size: calc(44em / 60); letter-spacing: -0.005em; }
+.eq { font-size: calc(60em / 44); letter-spacing: -0.015em; line-height: 1.25; }
 .eq > span { display: inline-block; margin-right: 0.28em; }
-.eq .sub { display: block; font-size: calc(44em / 60); letter-spacing: -0.012em; }
+.eq .sub { display: block; font-size: calc(44em / 60); letter-spacing: -0.005em; }
 .headless .eq { text-align: center; }
 .note b { display: block; }
 
@@ -174,10 +175,10 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 
 /* Decisions: text and lines, with no boxes */
 .flow { display: flex; flex-direction: column; }
-.gate { position: relative; display: grid; grid-template-columns: 1fr 200px 0.8fr; align-items: center; gap: 0.8em; }
+.gate { position: relative; display: grid; grid-template-columns: 1fr var(--wire, 200px) 0.8fr; align-items: center; gap: 0.8em; }
 .gate .qbox b, .gate .out b, .gend b { display: block; } .gate .sub, .gend .sub { display: block; }
 .gate .qbox, .gate .out, .gend { line-height: 1.3; }
-.gate .wire { position: relative; height: 3px; background: var(--text); } .gate .wire span { position: absolute; left: 0; right: 0; bottom: 6px; text-align: center; line-height: 1.2; }
+.gate .wire { position: relative; height: 3px; background: var(--text); } .gate .wire span { position: absolute; left: 0; right: 0; bottom: 6px; text-align: center; line-height: 1.2; white-space: nowrap; }
 .gate .wire::after, .down::after { content: ""; position: absolute; border: solid var(--text); border-width: 0 3px 3px 0; width: 16px; height: 16px; }
 .gate .wire::after { right: 0; top: -7px; transform: rotate(-45deg); }
 .down { position: relative; width: 3px; height: 1.9em; margin: 0.35em 0 0.5em 1.6em; background: var(--text); } .down::after { left: -7px; bottom: 1px; transform: rotate(45deg); } .down span { position: absolute; left: 26px; top: 50%; transform: translateY(-54%); line-height: 1.2; }
@@ -187,18 +188,18 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 .tk { position: relative; display: flex; gap: 1em; align-items: flex-start; padding-top: 2.1em; }
 .tk > .tn { position: relative; }
 .tk > .tn > .wv { position: absolute; left: 50%; top: -1em; width: 3px; height: 0.75em; margin-left: -1.5px; background: #8d949e; }
-.tk > .tn > .wh { position: absolute; top: -1em; height: 3px; background: #8d949e; left: -0.5em; right: -0.5em; } .tk > .tn:first-child > .wh { left: 50%; } .tk > .tn:last-child > .wh { right: 50%; } .tk > .tn:only-child > .wh { display: none; }
+.tk > .tn > .wh { position: absolute; top: -1em; height: 3px; background: #8d949e; left: -0.5em; right: -0.5em; } .tk > .stem + .tn > .wh { left: 50%; } .tk > .tn:last-child > .wh { right: 50%; } .tk > .stem + .tn:last-child > .wh { display: none; }
 .tk > .stem { position: absolute; left: 50%; top: 0.3em; width: 3px; height: 0.8em; margin-left: -1.5px; background: #8d949e; }
 
 /* The practice question and its answer */
 .qlabel { position: absolute; left: 120px; top: 72px; display: flex; align-items: baseline; gap: 24px; font-size: 28px; } .qlabel b { color: var(--green-text); } .qlabel span { color: var(--quiet); }
-.qgrid { position: absolute; left: 120px; right: 120px; top: 146px; bottom: 124px; display: grid; gap: 120px; font-size: calc(44px * var(--k, 1)); line-height: 1.42; letter-spacing: -0.01em; }
+.qgrid { position: absolute; left: 120px; right: 120px; top: 146px; bottom: 124px; display: grid; gap: 120px; font-size: calc(44px * var(--k, 1)); line-height: 1.42; letter-spacing: -0.004em; }
 .stem p + p, .stem table + p { margin-top: 0.8em; } .stem table { width: auto; min-width: 70%; margin: 0.8em 0; } .stem th, .stem td { padding: 0.25em 0.6em; } .stem th:first-child, .stem td:first-child { padding-left: 0; } .stem ul { padding-left: 1.1em; margin: 0.6em 0; }
 .stem .c { text-align: center; } .stem .l { text-align: left; }
 .choices { display: flex; flex-direction: column; gap: 0.9em; } .choices > div { display: flex; gap: 0.6em; align-items: flex-start; } .choices i { flex: none; width: 1.1em; height: 1.1em; margin-top: 0.16em; border: 3px solid #8d949e; border-radius: 50%; }
 .qright { position: relative; }
 .stop { position: absolute; left: 0; bottom: 0; height: 150px; display: flex; align-items: center; gap: 32px; } .stop .dial { position: relative; width: 150px; height: 150px; flex: none; } .stop svg { width: 150px; height: 150px; transform: rotate(-90deg); } .stop circle { fill: none; stroke-width: 13; }
-.stop .n { position: absolute; inset: 0; display: grid; place-items: center; font-size: 60px; font-weight: 600; letter-spacing: -0.03em; } .stop b { display: block; } .stop p span { color: var(--quiet); }
+.stop .n { position: absolute; inset: 0; display: grid; place-items: center; font-size: 60px; font-weight: 600; letter-spacing: -0.015em; } .stop b { display: block; } .stop p span { color: var(--quiet); }
 .answers { display: flex; flex-direction: column; gap: 0.75em; }
 .ans { position: relative; padding-left: 1.95em; } 
 .ans .ring { position: absolute; left: 0.1em; top: 0.15em; width: 1.05em; height: 1.05em; border: 3px solid #8d949e; border-radius: 50%; } .ans .mk { position: absolute; left: 0; top: 0.05em; }
@@ -208,3 +209,4 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 .shot { position: relative; align-self: center; border-radius: 10px; overflow: hidden; box-shadow: 0 6px 34px rgb(28 30 33 / 14%); } .shot img { display: block; width: 100%; } .shot .bx { position: absolute; border: 6px solid var(--green); border-radius: 10px; } .shot .bx.fillbx { border: 0; background: rgb(0 171 79 / 18%); }
 .art { align-self: center; display: block; }
 .eq .q { margin-left: 1.2em; }
+.plot, .legend, .tl, svg.line, .stk .seg, .blocks + *, .wire span, .down span, .label { font-size: calc(36px * max(var(--k, 1), 0.89)); }

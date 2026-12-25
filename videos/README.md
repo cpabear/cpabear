@@ -50,7 +50,7 @@ node videos/render.mjs 2-7-the-indirect-method
 - **Open with a question the viewer cannot answer yet,** in the first 20 seconds, and answer it by the end.
 - **Say it the way a good teacher would,** out loud, to one person. Short sentences, contractions, plain words before the technical ones. Never read a slide aloud: the screen shows the numbers and the names, and the voice says why.
 - **Show the numbers move.** Nearly every screen has a picture of the idea: a timeline, a bar that splits, a bridge, a T account, a schedule that fills in, a document with the clue marked. A list of sentences is the last choice.
-- **Keep every screen plain.** Two sizes of text, one for the heading and one for all the rest, so what matters less is gray, not smaller. No filled or outlined boxes around text. Leave room around everything: when a screen is full, cut words or split it in two.
+- **Keep every screen plain.** One size of text under the heading, so what matters less is gray, not smaller. Only the labels on a drawing are a step down. No filled or outlined boxes around text. Leave room around everything: when a screen is full, cut words or split it in two.
 - **Never leave the screen mostly blank while the voice talks.** What is coming is shown faded from the start and wakes up as the voice reaches it. Highlights, marks, and answers the viewer should work out first stay hidden until then.
 - **Something changes every 10 seconds or so,** at the word it belongs to.
 - **Black, gray, and one green.** Green marks the one thing the screen is about: a part of a bar, a line, a highlighted word, the right answer. Everything else is neutral, told apart by its label and its place. Most screens need green once, and some not at all.
@@ -107,7 +107,7 @@ Here's the entry. [dr] Debit interest expense for the full $23,070. [cr1] Credit
 
 ### The screen
 
-A board is a heading and some blocks. Most scenes have one or two boards, and most boards have two or three blocks. Text is 44px. A board that is too full for that is set at 36px, and the build says so: use that for schedules and long tables, and cut or split the others.
+A board is a heading and some blocks. Most scenes have one or two boards, and most boards have two or three blocks. Text is 44px, and the labels on a drawing are 36px. A board that is too full for that is set at 36px, and the build says so: use that for schedules and long tables, and cut or split the others.
 
 - `# Heading` says the point of the board in a few words, on one line.
 - `--- @cue` clears the board and starts another at that cue.
@@ -119,7 +119,7 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 
 | Block | What it draws |
 |---|---|
-| `big`, `text`, `small`, `cap` | A line of text: large, normal, gray (for units and asides), or the bold name of the thing under it |
+| `big`, `text`, `small`, `cap` | A line of text: large, normal, small and gray (for units and asides), or the bold name of the thing under it |
 | `eq $800 ÷ $2,000 \| @c **= 40%**` | A computation in large figures, a part at a time |
 | `note Heading ;; text` | A remark: a trap, a mistake to avoid, a rule of thumb. One a board at most |
 | `list` | `- item`. `list ticks`, `list numbers`, `list plain`, and `tight`. `(v)`, `(x)`, or `(!)` in front of an item gives it a mark, `(v@cue)` at a cue |
@@ -136,7 +136,7 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 | `chart h=600 x=0..24 y=0..1800:600 $ xt="0 Day one, 24 Month 24"` | A line chart: `- @a line green 0,720 24,1800 at=4,1500 ;; Revenue`. Also `area`, `dot`, `hline`, and `vline`. Without `at`, a label goes at the end of its line; `at` puts it anywhere clear of the lines |
 | `timeline 0..12` | `- @a 3 March 31 ;; Paid $500` puts an event at 3, `3 ^` above the line. `- @b span green 3..9 Service` is a bar over it. Events take a few words each, and `w=300` sets how wide one is |
 | `blocks 24 ;; Month 1 \| Month 24` | Equal boxes that fill: `- @a green 3` |
-| `flow` | Questions in order: `- @a Is it probable? ;; note \| No > Disclose it`, and last `- @b (end) Record it` |
+| `flow` | Questions in order: `- @a Is it probable? ;; note \| No > Disclose it`, and a third part names the way on when it is not Yes or No. Last, `- @b (end) Record it` |
 | `tree` | `- @a Investments`, with branches indented two spaces a level |
 | `recap` | Numbered lines with results: `- @a Expense \| @a Carrying value × market rate` |
 | `answers` | The question's choices, one line each in any order: `- @a $82,125 ;; why it is right or what it missed`. A long choice can end in `...` |

@@ -170,7 +170,7 @@ const scaleOf = (text) => {
   const [low, high] = range.split("..").map(Number);
   return { low, high, by: Number(by) || (high - low) / 4 };
 };
-const EM = 44, LINE = 54; // the size of the text on a drawing, and its line height
+const EM = 36, LINE = 44; // the size of the labels on a drawing, and their line height
 /** About how wide a text is, for the room that a drawing leaves it. */
 const wideOf = (text) => text.replace(/@[a-z]\w*([+-][\d.]+)?!?|\*\*|==|~~/g, "").length * EM * 0.54;
 /** How many lines a text takes in a width. */
@@ -187,7 +187,7 @@ const BLOCKS = {
   big: (args, items, t) => `<div class="big"${fx(t)}>${pair(args, { bold: false, time: t })}</div>`,
   text: (args, items, t) => `<div class="text"${fx(t)}>${pair(args, { bold: false, time: t })}</div>`,
   cap: (args, items, t) => `<div class="cap"${fx(t)}>${pair(args, { bold: false, time: t })}</div>`,
-  small: (args, items, t) => `<div class="sub"${fx(t)}>${inline(args, t)}</div>`,
+  small: (args, items, t) => `<div class="sub label"${fx(t)}>${inline(args, t)}</div>`,
   eq: (args, items, t) => {
     const parts = cells(args).map((part) => takeCue(part));
     return `<div class="eq">${parts.map(([time, rest], n) => `<span${fx(time ?? t + n * 0.15)}>${pair(rest, { bold: false, time: time ?? t })}</span>`).join("")}</div>`;
@@ -450,18 +450,19 @@ const BLOCKS = {
     return `<div class="tl" style="height:${axis + 26 + 5 + lines.down}px;width:${px(width)}">${html}</div>`;
   },
   flow: (args, items, t) => {
-    // - @q1 Is it probable? ;; note | No > Disclose it ;; note   and at the end   - (end) green Accrue it
+    // - @q1 Is it probable? ;; note | No > Disclose it ;; note | Yes   and at the end   - (end) Accrue it
     const times = step(items, t, 0.4);
-    return `<div class="flow">${items.map((item, n) => {
+    const wire = Math.max(200, ...items.map((item) => wideOf(/^(.*?)\s*>/.exec(cells(item.rest)[1] ?? "")?.[1] ?? "") + 60));
+    return `<div class="flow" style="--wire:${px(wire)}">${items.map((item, n) => {
       const last = n === items.length - 1;
       if (item.flags.end) return `<div class="gend"${fx(times[n])}>${pair(item.rest)}</div>`;
-      const [question, side] = cells(item.rest);
+      const [question, side, onward] = cells(item.rest);
       const [ts, answer] = takeCue(side ?? "");
-      const m = /^(\w[\w ]*?)\s*>\s*(.*)$/.exec(answer);
+      const m = /^(.+?)\s*>\s*(.*)$/.exec(answer);
       const result = m && take(m[2]);
       const when = ts ?? times[n] + 0.9;
       const down = item.flags.down === undefined ? times[n + 1] : item.flags.down;
-      return `<div class="gate"><div class="qbox"${fx(times[n])}>${pair(question, { bold: false })}</div>${m ? `<div class="wire"${fx(when, "fade")}><span>${escape(m[1])}</span></div><div class="out"${fx(when + 0.15, "left")}>${pair(result.rest, { bold: false })}</div>` : ""}</div>${last ? "" : `<div class="down"${fx(typeof down === "number" ? down - 0.1 : when, "fade")}><span>${m ? (/^no/i.test(m[1]) ? "Yes" : "No") : ""}</span></div>`}`;
+      return `<div class="gate"><div class="qbox"${fx(times[n])}>${pair(question, { bold: false })}</div>${m ? `<div class="wire"${fx(when, "fade")}><span>${escape(m[1])}</span></div><div class="out"${fx(when + 0.15, "left")}>${pair(result.rest, { bold: false })}</div>` : ""}</div>${last ? "" : `<div class="down"${fx(typeof down === "number" ? down - 0.1 : when, "fade")}><span>${onward ?? (m ? (/^yes/i.test(m[1]) ? "No" : "Yes") : "")}</span></div>`}`;
     }).join("")}</div>`;
   },
   tree: (args, items, t) => {
