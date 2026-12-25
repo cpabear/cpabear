@@ -52,7 +52,7 @@ table The piece | Amount | Tax at 15%
 note @z Her stock basis is now $0 ;; So that $30,000 is taxed when she sells
 ```
 
-What does that do to her tax? Say that her rate is 15% for dividends, and for long-term gains, too. [t1] The dividend costs her [x1] $9,000. [t2] The return of capital costs [x2] nothing. [t3] And the gain costs [x3] $1,500. She's had the stock for years, so it's long-term. [t] That's $10,500. If the whole check had been a dividend, she'd owe $15,000. [z] But don't think of that $30,000 as free. It came out of her basis, and her basis is now zero. So when she sells the stock someday, her gain will be $30,000 bigger.
+What does that do to her tax? Say that her rate is 15% for dividends, and for long-term gains, too. [t1] [x1] The dividend costs her $9,000. [t2] [x2] The return of capital costs nothing. [t3] [x3] And the gain costs $1,500. She's had the stock for years, so it's long-term. [t] That's $10,500. If the whole check had been a dividend, she'd owe $15,000. [z] But don't think of that $30,000 as free. It came out of her basis, and her basis is now zero. So when she sells the stock someday, her gain will be $30,000 bigger.
 
 ## Two balances (two)
 
@@ -134,10 +134,10 @@ table Current E&P | Accumulated E&P | The most that can be a dividend
 - @c2 Positive | Deficit | @d2 Current only
 - @c3 Deficit | Positive | @d3 The net, on the date of the check
 - @c4 Deficit | Deficit | @d4 Nothing
-text @then Next is ==@bas her basis==, and then ==@gn a capital gain==
+text @then Next is ==@bas the owner's basis==, and then ==@gn a capital gain==
 ```
 
-So before you cut up a check, look at the two balances. [c1] If they're both positive, [d1] you use both, and current goes first. [c2] If only this year is positive, [d2] you use this year, and forget about the old deficit. [c3] If this year is the one that's negative, [d3] you net them, as of the date of the check. [c4] And if they're both negative, [d4] nothing is a dividend. [then] Whatever's left goes to [bas] the owner's basis, until that's gone. [gn] Then the rest is gain.
+So before you cut up a check, look at the two balances. [c1] If they're both positive, [d1] you use both, and current goes first. [c2] If only this year is positive, [d2] you use this year, and forget about the old deficit. [c3] If this year is the one that's negative, [d3] you net them, as of the date of the check. [c4] And if they're both negative, [d4] nothing is a dividend. [then] Whatever's left goes to [bas] the owner's basis, until that's gone. And [gn] the rest is gain.
 
 ## One from the book (question)
 
@@ -148,9 +148,9 @@ Here's one from the practice set. This time it's Bear Co., and the owner is Dana
 ```screen
 # By June 30, half of the loss has happened
 [left 54]
-table Bear's E&P | June 30, 2026
+table Bear's E&P | June 30
 - @a1 Accumulated | $100,000
-- @a2 Half of the $80,000 loss | (40,000)
+- @a2 Half of the loss | (40,000)
 - (total) @a3 Available | $60,000
 text @a4 The other $30,000 comes out of basis
 [right]

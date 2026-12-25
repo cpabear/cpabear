@@ -110,7 +110,7 @@ svg h=744
 <rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
 <text x="40" y="294" font-weight="500">Basis for Opinion</text>
 <rect x="40" y="322" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="340" width="520" height="7" rx="3.5" fill="var(--line)" />
-<g data-at="gap" data-fx="fade"><path d="M23 380H663V468H23Z" fill="none" stroke="var(--green)" stroke-width="4" stroke-dasharray="16 12" /><text x="343" y="435" text-anchor="middle" class="ax">Only when it applies</text></g>
+<g data-at="gap" data-fx="fade"><text x="40" y="404" font-weight="500" class="ax">Only when it applies</text><path d="M43 436H646M43 454H560" fill="none" stroke="#c9ced4" stroke-width="7" stroke-linecap="round" stroke-dasharray="0.1 15" /></g>
 </g>
 [right]
 table Section | When it appears
