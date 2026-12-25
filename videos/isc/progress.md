@@ -1,0 +1,19 @@
+# ISC scripts: what is written and checked
+
+One row for each unit of [the plan](plan.md). "Written" means that the script builds with nothing to fix, and "Checked" that somebody other than its writer has checked it against the chapter and that its contact sheets have been looked at. All of it is drafts: nothing is voiced yet.
+
+| Unit | Videos | Written | Checked |
+|---|---:|---|---|
+| 0. Start here | 1 | All | All |
+| 1. Infrastructure, the cloud, and ERP systems | 6 |  |  |
+| 2. Availability | 5 | 2.2 | 2.2 |
+| 3. Change management | 5 |  |  |
+| 4. Data and databases | 4 |  |  |
+| 5. SQL and combined data | 5 | 5.2 | 5.2 |
+| 6. Business processes | 4 |  |  |
+| 7. Laws and frameworks | 6 |  |  |
+| 8. Threats and attacks | 5 |  |  |
+| 9. Defenses, and how to test them | 10 | 9.3, 9.4 | 9.3, 9.4 |
+| 10. Confidentiality, privacy, and incident response | 9 |  |  |
+| 11. Planning a SOC engagement | 9 | 11.8 | 11.8 |
+| 12. Testing and reporting in a SOC engagement | 9 |  |  |
