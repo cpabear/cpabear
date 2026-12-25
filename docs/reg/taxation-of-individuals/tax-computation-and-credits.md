@@ -251,7 +251,7 @@ Mia's tentative credit is 2 × \$2,200 = \$4,400, but she owes no tax, so the no
 
 ### Child and Dependent Care Credit {/* #child-and-dependent-care-credit */}
 
-This nonrefundable credit covers care for a child under 13, or a disabled spouse or dependent, so that the taxpayer (and spouse) can work or look for work. Eligible expenses are capped at **\$3,000** for one qualifying individual or **\$6,000** for two or more, cannot exceed the earned income of the lower-earning spouse, and are reduced by any excluded employer-provided dependent care assistance.
+This nonrefundable credit covers care for a child under 13, or a disabled spouse or dependent, so that the taxpayer (and spouse) can work or look for work. Eligible expenses are capped at **\$3,000** for one qualifying individual or **\$6,000** for two or more, and any excluded employer-provided dependent care assistance lowers that cap dollar for dollar. They also cannot exceed the earned income of the lower-earning spouse.
 
 Starting in 2026, OBBBA raised the credit rate. The rate is **50%** for AGI of \$15,000 or less. It drops 1 percentage point for each \$2,000 (or part) of AGI above \$15,000 until it reaches **35%**, and stays at 35% until AGI reaches \$75,000 (\$150,000 MFJ). Above that, it drops 1 point for each \$2,000 (\$4,000 MFJ) of additional AGI, but never below **20%**. These amounts are statutory. The maximum credit is therefore \$1,500 for one qualifying individual and \$3,000 for two or more.
 
