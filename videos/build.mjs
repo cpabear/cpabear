@@ -629,23 +629,37 @@ const BLOCKS = {
     // All of it is light gray until black runs along it to reach each dot at its cue.
     // <road y="80" from="166" to="1514" around="840" data-at="truck" />, the same chevrons between two places, with room
     // around what stands on it (around="840 1200" for two). A darker wave keeps running along it. class="green" draws a
-    // green one over it at its cue.
+    // green one over it at its cue. curve="250 250 360 250 340 110 480 110", in place of y, from, and to, bends it: where
+    // it starts, the two points that pull it, and where it ends, as in an SVG path's C.
     let arrows = 0, trails = 0, roads = 0;
+    const along = (p) => { // small chevrons along a curve, about 25 px apart, each turned the way it runs
+      const spot = (t) => [0, 1].map((i) => (1 - t) ** 3 * p[i] + 3 * (1 - t) ** 2 * t * p[2 + i] + 3 * (1 - t) * t ** 2 * p[4 + i] + t ** 3 * p[6 + i]);
+      const spots = Array.from({ length: 401 }, (_, k) => spot(k / 400)), far = [0];
+      spots.slice(1).forEach((q, k) => far.push(far[k] + Math.hypot(q[0] - spots[k][0], q[1] - spots[k][1])));
+      const n = Math.round(far[400] / 24.6);
+      return Array.from({ length: n + 1 }, (_, k) => {
+        const i = Math.min(Math.max(far.findIndex((f) => f >= (far[400] * k) / n - 1e-6), 1), 399), [x, y] = spots[k === 0 ? 0 : k === n ? 400 : i];
+        const turn = Math.atan2(spots[i + 1][1] - spots[i - 1][1], spots[i + 1][0] - spots[i - 1][0]);
+        const point = (dx, dy) => `${+(x + dx * Math.cos(turn) - dy * Math.sin(turn)).toFixed(1)} ${+(y + dx * Math.sin(turn) + dy * Math.cos(turn)).toFixed(1)}`;
+        return `M${point(-3.8, -7)}L${point(3.8, 0)}L${point(-3.8, 7)}`;
+      }).join("");
+    };
     const withRoads = drawn.replace(/<road\b([^>]*?)\/>/g, (_, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
-      const [y, from, to, green] = [+a.y, +a.from, +a.to, a.class === "green"], cue = /^(\w+)([+-][\d.]+)?$/.exec(a["data-at"] ?? "");
-      if (![y, from, to].every(Number.isFinite) || !cue) return fail(`${scene.id}: a road needs y, from, to, and data-at`), "";
+      const bend = a.curve?.split(/[\s,]+/).map(Number), [y, from, to, green] = [...(bend?.length === 8 ? [bend[1], bend[0], bend[6]] : [+a.y, +a.from, +a.to]), a.class === "green"], cue = /^(\w+)([+-][\d.]+)?$/.exec(a["data-at"] ?? "");
+      if (![y, from, to].every(Number.isFinite) || !cue) return fail(`${scene.id}: a road needs y, from, and to, or a curve of eight numbers, and data-at`), "";
       const way = Math.sign(to - from), stands = (a.around ?? "").split(/[\s,]+/).filter(Boolean).map(Number), n = Math.round(Math.abs(to - from) / 24.6), step = (to - from) / n;
-      const d = Array.from({ length: n + 1 }, (_, k) => from + step * k).filter((x) => stands.every((s) => Math.abs(x - s) >= 104))
+      const d = bend ? along(bend) : Array.from({ length: n + 1 }, (_, k) => from + step * k).filter((x) => stands.every((s) => Math.abs(x - s) >= 104))
         .map((x) => `M${+(x - way * 3.8).toFixed(1)} ${y - 7}L${+(x + way * 3.8).toFixed(1)} ${y}L${+(x - way * 3.8).toFixed(1)} ${y + 7}`).join("");
       const id = `${scene.id}-road-${++roads}`, wide = 420, when = (later) => `data-at="${cue[1]}+${+(Number(cue[2] ?? 0) + later).toFixed(2)}"`.replace("+-", "-");
-      const row = (color) => `<path d="${d}" fill="none" stroke="var(--${color})" stroke-width="2.5" />`, room = `maskUnits="userSpaceOnUse" x="${Math.min(from, to) - 12}" y="${y - 12}" width="${Math.abs(to - from) + 24}" height="24"`;
+      const row = (color) => `<path d="${d}" fill="none" stroke="var(--${color})" stroke-width="2.5" />`, [top, tall] = bend ? [Math.min(y, bend[7]) - 12, Math.abs(bend[7] - y) + 24] : [y - 12, 24];
+      const room = `maskUnits="userSpaceOnUse" x="${Math.min(from, to) - 12}" y="${top}" width="${Math.abs(to - from) + 24}" height="${tall}"`;
       const start = way > 0 ? from - wide : from; // the wave starts just before the road and leaves at its end
       return (green
-        ? `<mask id="${id}-in" ${room}><path d="M${from - way * 12} ${y}H${to + way * 12}" stroke="#fff" stroke-width="24" pathLength="1000" stroke-dasharray="1000" ${when(0)} data-fx="draw" data-d="1.1" data-hide="1" /></mask><g mask="url(#${id}-in)">${row("green")}</g>`
+        ? `<mask id="${id}-in" ${room}><path d="${bend ? `M${bend.slice(0, 2).join(" ")}C${bend.slice(2).join(" ")}` : `M${from - way * 12} ${y}H${to + way * 12}`}"${bend ? ` fill="none" stroke-linecap="round"` : ""} stroke="#fff" stroke-width="24" pathLength="1000" stroke-dasharray="1000" ${when(0)} data-fx="draw" data-d="1.1" data-hide="1" /></mask><g mask="url(#${id}-in)">${row("green")}</g>`
         : `<g ${when(0)} data-fx="fade">${row("road")}</g>`)
         + `<linearGradient id="${id}-soft"><stop offset="0" stop-color="#fff" stop-opacity="0" /><stop offset="0.5" stop-color="#fff" /><stop offset="1" stop-color="#fff" stop-opacity="0" /></linearGradient>`
-        + `<mask id="${id}" ${room}><rect x="${start}" y="${y - 12}" width="${wide}" height="24" fill="url(#${id}-soft)" ${when(green ? 1.2 : 0.7)} data-fx="pass" data-run="${to - from + way * wide}" data-hide="1" /></mask><g mask="url(#${id})">${row(green ? "green-text" : "quiet")}</g>`;
+        + `<mask id="${id}" ${room}><rect x="${start}" y="${top}" width="${wide}" height="${tall}" fill="url(#${id}-soft)" ${when(green ? 1.2 : 0.7)} data-fx="pass" data-run="${to - from + way * wide}" data-hide="1" /></mask><g mask="url(#${id})">${row(green ? "green-text" : "quiet")}</g>`;
     });
     const withArrows = withRoads.replace(/<trail\b([^>]*?)\/>/g, (_, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));

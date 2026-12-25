@@ -119,11 +119,11 @@ svg h=560
 <text x="1370" y="38" text-anchor="middle" style="font-weight: 500">With donor restrictions</text>
 <path class="gr" d="M0 68H1680" fill="none" />
 <g data-at="e1"><text x="0" y="152" style="font-weight: 500">Endowment</text><text x="0" y="198" class="ax">A gift to keep forever</text></g>
-<g data-at="e2"><text x="1010" y="142" text-anchor="middle">$150,000</text><path d="M650 170H1370M1352 156L1370 170L1352 184" fill="none" style="stroke:var(--text);stroke-width:4;stroke-linecap:round;stroke-linejoin:round" /></g>
+<road y="170" from="650" to="1370" data-at="e2" /><g data-at="e2"><text x="1010" y="128" text-anchor="middle">$150,000</text></g>
 <g data-at="t1"><text x="0" y="312" style="font-weight: 500">Truck</text><text x="0" y="358" class="ax">In service since May</text></g>
-<g data-at="t2"><text x="1010" y="302" text-anchor="middle">$50,000</text><path d="M1370 330H650M668 316L650 330L668 344" fill="none" style="stroke:var(--text);stroke-width:4;stroke-linecap:round;stroke-linejoin:round" /></g>
+<road y="330" from="1370" to="650" data-at="t2" /><g data-at="t2"><text x="1010" y="288" text-anchor="middle">$50,000</text></g>
 <g data-at="b1"><text x="0" y="472" style="font-weight: 500">Land reserve</text><text x="0" y="518" class="ax">Set aside by the board</text></g>
-<g data-at="b2"><text x="1010" y="462" text-anchor="middle">$75,000</text><path d="M1370 490H650M668 476L650 490L668 504" fill="none" style="stroke:var(--text);stroke-width:4;stroke-linecap:round;stroke-linejoin:round" /></g>
+<road y="490" from="1370" to="650" data-at="b2" /><g data-at="b2"><text x="1010" y="448" text-anchor="middle">$75,000</text></g>
 ```
 
 The last three don't change the total. They just put money in the right class. [e1] A family gave $150,000 in cash as a permanent endowment, and the bookkeeper recorded it without donor restrictions. [e2] Move it over. The cash needs its own line, too, because the center can't spend it. [t1] Then the truck. A donor once gave $50,000 to buy a truck, and in May the center bought one for $60,000 and put it to work. The bookkeeper recorded the truck, but not the release. [t2] So move the donor's $50,000 back, and only the $50,000. The other $10,000 was never restricted. [b1] And the board set aside $75,000 to buy more land. The bookkeeper moved that to the restricted class, [b2] so move it right back. A board isn't a donor.
