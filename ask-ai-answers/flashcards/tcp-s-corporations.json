@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-s-corporations.stock-basis-computation.card-matters.v1",
+          "id": "tcp-s-corporations.stock-basis-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Deducting the full $10,000 claims $4,000 too much, which at a 24% rate, say, is $960 of tax plus interest and possibly a penalty. The K-1 will not warn anyone. It shows a $10,000 loss and says nothing about basis, because the corporation does not track it.\n\nThe opposite slip costs the shareholder quietly. The suspended $4,000 is a deduction already paid for, and it appears on no document but the shareholder's own basis schedule. If that is not carried to next year, the deduction is lost.",
+          "text": "Deducting the full $10,000 claims $4,000 too much, which at a 24% rate, say, is $960 of tax plus interest and possibly a penalty. The K-1 will not warn anyone. It shows a $10,000 loss and says nothing about basis, because the corporation does not track it.\n\nThe opposite slip costs the shareholder quietly. The suspended $4,000 can be deducted once new income or cash restores basis, but it appears on no document except the shareholder's own basis schedule. If that is not carried to next year, the deduction is lost.",
           "followups": [
             "Which form shows the suspended $4,000?",
             "Who is responsible for tracking stock basis?",
             "Do the at-risk rules apply after this limit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-s-corporations.stock-basis-computation.card-plain": 1,
         "tcp-s-corporations.stock-basis-computation.card-steps": 1,
-        "tcp-s-corporations.stock-basis-computation.card-matters": 1
+        "tcp-s-corporations.stock-basis-computation.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-s-corporations.contributed-property-with-a-liability.card-matters.v1",
+          "id": "tcp-s-corporations.contributed-property-with-a-liability.card-matters.v2",
           "preset": "card-matters",
           "text": "Forgetting the $25,000 overstates the owner's stock basis, and the error shows up in the years that go badly. With a $50,000 loss, the owner may deduct $35,000 on this contribution, not $50,000. The extra $15,000 would be disallowed later, with interest.\n\nIt surprises people who come from partnerships. A partner who contributes the same equipment keeps basis for the share of the debt they still carry as a partner. In an S corporation the debt is simply gone from the owner's basis, even if the owner still guarantees it.",
           "followups": [
             "How could the owner restore the lost basis?",
-            "Does guaranteeing the liability help the owner?",
+            "What if the liability were more than the equipment's basis?",
             "How does a partnership contribution compare?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-s-corporations.contributed-property-with-a-liability.card-plain": 1,
         "tcp-s-corporations.contributed-property-with-a-liability.card-steps": 1,
-        "tcp-s-corporations.contributed-property-with-a-liability.card-matters": 1
+        "tcp-s-corporations.contributed-property-with-a-liability.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-s-corporations.liability-above-basis.card-matters.v1",
+          "id": "tcp-s-corporations.liability-above-basis.card-matters.v2",
           "preset": "card-matters",
           "text": "Jordan owes tax and has received no money to pay it. At a 24% rate, say, the $12,000 gain costs $2,880. Many owners who move equipment into a new corporation do not see it coming, because they think of it as putting their own property into their own company.\n\nIt is avoidable if someone checks first. Contributing $12,000 of cash along with the equipment raises the total basis to $42,000, equal to the debt, and the gain disappears. The zero basis also matters: until Jordan builds some, losses are suspended and a cash distribution can be taxed.",
           "followups": [
-            "Why does the added cash eliminate the gain?",
+            "What if the liability were only $25,000?",
             "Would lending to Bear Co. help with losses?",
             "How would the result differ for a partnership?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-s-corporations.liability-above-basis.card-plain": 1,
         "tcp-s-corporations.liability-above-basis.card-steps": 1,
-        "tcp-s-corporations.liability-above-basis.card-matters": 1
+        "tcp-s-corporations.liability-above-basis.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-s-corporations.partial-loan-repayment.card-matters.v1",
+          "id": "tcp-s-corporations.partial-loan-repayment.card-matters.v2",
           "preset": "card-matters",
-          "text": "Timing can erase this tax. If the shareholder's share of the company's net income for the year of repayment were $20,000, debt basis would be back to $50,000 just before the payment, and none of it would be taxed. The same $20,000 paid in a year with no income costs tax on $8,000, or $1,200 at a 15% rate.\n\nReporting nothing is the common error, since getting back part of your own loan does not feel like income. The return is then short by $8,000, and the leftover basis is overstated as well, so later repayments go wrong too.",
+          "text": "Timing can erase this tax. If the shareholder's share of the company's net income for the year of repayment were $20,000, debt basis would be back to $50,000 just before the payment, and none of it would be taxed. The same $20,000 paid in a year with no income costs tax on $8,000, or $1,200 at a 15% rate.\n\nReporting nothing is the common error, since getting back part of your own loan does not feel like income. The return is short by $8,000, and leftover basis comes out $10,000 instead of $18,000, so later repayments go wrong too.",
           "followups": [
             "Does a repayment require filing Form 7203?",
             "How does net income restore debt basis?",
             "Could the company distribute cash instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-s-corporations.partial-loan-repayment.card-plain": 1,
         "tcp-s-corporations.partial-loan-repayment.card-steps": 1,
-        "tcp-s-corporations.partial-loan-repayment.card-matters": 1
+        "tcp-s-corporations.partial-loan-repayment.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-s-corporations.aaa-vs-aep.card-matters.v1",
+          "id": "tcp-s-corporations.aaa-vs-aep.card-matters.v2",
           "preset": "card-matters",
-          "text": "On the company's books the two are usually one number, retained earnings. An owner who sees $120,000 of retained earnings and takes $90,000 may believe it was all taxed on past K-1s. If $20,000 of it came from the C years, that part is a dividend, and leaving it off the return understates income by $20,000.\n\nThe records are the weak point. Accumulated E&P comes from tax returns filed before the election, perhaps by another firm. If nobody can produce it, neither the owner nor the preparer can support calling a large distribution tax-free.",
+          "text": "On the company's books the two are usually one number, retained earnings. An owner who sees $120,000 of retained earnings and takes $90,000 may believe it was all taxed on past K-1s. If AAA is only $70,000, the other $20,000 is a C year dividend, and leaving it off the return understates income by $20,000.\n\nThe records are the weak point. Accumulated E&P comes from tax returns filed before the election, perhaps by another firm. If nobody can produce it, neither the owner nor the preparer can support calling a large distribution tax-free.",
           "followups": [
             "How is accumulated E&P computed for the C years?",
             "What reduces AAA besides distributions?",
             "Why might a company want to clear out its E&P?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-s-corporations.aaa-vs-aep.card-plain": 1,
         "tcp-s-corporations.aaa-vs-aep.card-example": 1,
-        "tcp-s-corporations.aaa-vs-aep.card-matters": 1
+        "tcp-s-corporations.aaa-vs-aep.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-s-corporations.aaa-and-basis-computation.card-matters.v1",
+          "id": "tcp-s-corporations.aaa-and-basis-computation.card-matters.v2",
           "preset": "card-matters",
           "text": "If the company has old C corporation earnings, the gap between $40,000 and $69,000 is where the dividends hide. A distribution of $60,000 is within basis, but only $40,000 of it comes from AAA. The next dollars are a dividend until accumulated E&P runs out. An owner who plans around $69,000 will be taxed on money they expected to be free.\n\nIf the company has no such earnings, AAA changes nothing, and basis alone decides. So the first thing to ask about any S corporation is whether it was ever a C corporation.",
           "followups": [
-            "What if there is no accumulated E&P?",
+            "Would a loan have been better than the contribution?",
             "Which schedule reports AAA and OAA?",
             "Does each shareholder have a separate AAA?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-s-corporations.aaa-and-basis-computation.card-plain": 1,
         "tcp-s-corporations.aaa-and-basis-computation.card-steps": 1,
-        "tcp-s-corporations.aaa-and-basis-computation.card-matters": 1
+        "tcp-s-corporations.aaa-and-basis-computation.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-s-corporations.appreciated-property-distribution.card-matters.v1",
+          "id": "tcp-s-corporations.appreciated-property-distribution.card-matters.v2",
           "preset": "card-matters",
           "text": "The shareholder receives land and a tax bill, and no cash. At a 15% rate, the $50,000 gain costs $7,500, for moving a property from their own company to their own name. An owner who expects it to be free, as it often would be from a partnership, may find out only when the K-1 arrives.\n\nThis is why advisers warn against putting real estate into an S corporation. Getting it in is easy, and getting it out triggers tax on every dollar of growth, even though nobody has sold anything.",
           "followups": [
-            "What happens if loss property is distributed?",
+            "What if the company had accumulated E&P?",
             "Would waiting for a liquidation avoid the gain?",
             "Which records prove the land's fair market value?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-s-corporations.appreciated-property-distribution.card-plain": 1,
         "tcp-s-corporations.appreciated-property-distribution.card-steps": 1,
-        "tcp-s-corporations.appreciated-property-distribution.card-matters": 1
+        "tcp-s-corporations.appreciated-property-distribution.card-matters": 2
       }
     },
     {
@@ -1346,22 +1346,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-s-corporations.sellers-basis-on-sale.card-matters.v1",
+          "id": "tcp-s-corporations.sellers-basis-on-sale.card-matters.v2",
           "preset": "card-matters",
           "text": "Skip the update and the seller pays tax twice on the same money, once as income on the K-1 and again as gain. Here the gain would be $20,000 too high, or $3,000 at a 15% rate.\n\nIt is an easy step to miss, because the final K-1 arrives months after the closing. A seller who computed the gain from their own records at the time of the sale has to redo it once the K-1 comes. The sale also requires Form 7203 with the return, which shows the adjusted basis the gain is measured from.",
           "followups": [
-            "Which form supports the seller's basis?",
+            "Would closing the books change the seller's gain?",
             "How does the buyer adjust basis after the purchase?",
             "What happens to the seller's suspended losses?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-s-corporations.sellers-basis-on-sale.card-plain": 1,
         "tcp-s-corporations.sellers-basis-on-sale.card-steps": 1,
-        "tcp-s-corporations.sellers-basis-on-sale.card-matters": 1
+        "tcp-s-corporations.sellers-basis-on-sale.card-matters": 2
       }
     },
     {

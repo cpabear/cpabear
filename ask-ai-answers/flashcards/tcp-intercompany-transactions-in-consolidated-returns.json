@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-vs-outside-dividends.card-matters.v1",
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-vs-outside-dividends.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two mistakes are common, and both cost real tax. One is to exclude the member's dividend and also claim a dividends-received deduction on it, which deducts income that was never reported. The other is to exclude a dividend from a 79%-owned company because the parent plainly controls it. On $50,000, that leaves $17,500 of taxable income off the return.\n\nSkipping the basis reduction shows up later. If the parent excludes $50,000 and keeps its old basis, it understates its gain by $50,000 when it sells the subsidiary's stock.",
+          "text": "Two mistakes are common. One is to exclude the member's dividend and also claim a dividends-received deduction on it, which deducts income that was never reported. The other is to exclude a dividend from a 79%-owned company because the parent controls it. On $50,000, with a 65% DRD, that leaves 35% × $50,000 = $17,500 off the return.\n\nSkipping the basis reduction shows up later. If the parent excludes $50,000 and keeps its old basis, it understates its gain by $50,000 when it sells the subsidiary's stock.",
           "followups": [
             "What else changes the parent's basis in the stock?",
             "Does an excluded dividend count in the deduction's limit?",
             "What if the member distributes land instead of cash?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-intercompany-transactions-in-consolidated-returns.intercompany-vs-outside-dividends.card-plain": 1,
         "tcp-intercompany-transactions-in-consolidated-returns.intercompany-vs-outside-dividends.card-example": 1,
-        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-vs-outside-dividends.card-matters": 1
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-vs-outside-dividends.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-matters.v1",
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-matters.v2",
           "preset": "card-matters",
           "text": "A group can move property to the member that will use it without paying tax to do so. Paid to an outside shareholder, the same dividend would cost the subsidiary 21% × $30,000 = $6,300 at once, with no cash from the land to pay it.\n\nThe bookkeeping has to follow, though. The parent now shows the land at $90,000. If it sells at that price and its own records show no gain, the subsidiary's $30,000 will be missed unless someone has kept the schedule. And forgetting to lower the stock basis hides $90,000 of gain when the subsidiary is sold.",
           "followups": [
             "What happens to the gain if the subsidiary is sold?",
-            "How is a loss on distributed property treated?",
+            "Does the parent claim a DRD on the distribution?",
             "Is a cash dividend between members treated differently?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-plain": 1,
         "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-steps": 1,
-        "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-matters": 1
+        "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-matters.v1",
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-matters.v2",
           "preset": "card-matters",
           "text": "This figure decides the gain when the subsidiary is sold. At a price of $500,000, the parent's gain is $51,000. Forget the allocated tax and use $470,000, and the gain shrinks to $30,000, which understates tax by 21% × $21,000 = $4,410. Forget the adjustments altogether and use $400,000, and the parent pays tax on $49,000 that was already taxed.\n\nEach year's figure builds on the last, so one missed adjustment stays in the basis until the stock is sold, and several can compound.",
           "followups": [
-            "Do these adjustments apply every year?",
+            "How does a subsidiary's loss change this basis?",
             "What happens if basis becomes negative?",
             "Does the parent's basis change if it owns 85%?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-plain": 1,
         "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-steps": 1,
-        "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-matters": 1
+        "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-intercompany-transactions-in-consolidated-returns.excess-loss-account.card-matters.v1",
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.excess-loss-account.card-matters.v2",
           "preset": "card-matters",
           "text": "Selling a failed subsidiary sounds like a loss, and with an excess loss account it can produce a tax bill instead. With a $150,000 account, the parent has $150,000 of income even if it gives the stock away, and owes $31,500 at 21% with no sale proceeds to pay it.\n\nManagers who do not know the account exists may dispose of the company at the worst time. The figure belongs in the decision beforehand: contributing capital, or waiting for the subsidiary to earn income, moves basis back toward zero before the stock leaves.",
           "followups": [
-            "How do capital contributions affect stock basis?",
-            "Can large dividends create an excess loss account?",
+            "How is the gain figured if the stock is sold?",
+            "Does a dividend that takes basis below zero cost tax now?",
             "Who pays the tax when the account is triggered?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-intercompany-transactions-in-consolidated-returns.excess-loss-account.card-plain": 1,
         "tcp-intercompany-transactions-in-consolidated-returns.excess-loss-account.card-example": 1,
-        "tcp-intercompany-transactions-in-consolidated-returns.excess-loss-account.card-matters": 1
+        "tcp-intercompany-transactions-in-consolidated-returns.excess-loss-account.card-matters": 2
       }
     }
   ]

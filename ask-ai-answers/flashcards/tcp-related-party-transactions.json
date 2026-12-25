@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-related-party-transactions.partner-partnership-sales.card-matters.v1",
+          "id": "tcp-related-party-transactions.partner-partnership-sales.card-matters.v2",
           "preset": "card-matters",
           "text": "A partner who sells appreciated land to a development partnership may be counting on a 15% rate and face 35% instead. On a $500,000 gain, that is $100,000 more in tax, enough to change the price the partner should have asked for.\n\nSince the test turns on the partnership's use of the land, the partner's own long holding period does not help. An owner who sees this early may bring in other partners or sell to someone else. Whoever prepares the return has to look past the sale contract to the ownership percentages, including a spouse's, a sibling's, or a child's interest.",
           "followups": [
             "How is a partner's percentage measured?",
             "How does Section 1239 overlap with this rule?",
-            "What if two partnerships have the same owners?"
+            "What if the partner owns exactly 50%?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.partner-partnership-sales.card-plain": 1,
         "tcp-related-party-transactions.partner-partnership-sales.card-example": 1,
-        "tcp-related-party-transactions.partner-partnership-sales.card-matters": 1
+        "tcp-related-party-transactions.partner-partnership-sales.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-related-party-transactions.later-sale-small-gain.card-matters.v1",
+          "id": "tcp-related-party-transactions.later-sale-small-gain.card-matters.v2",
           "preset": "card-matters",
           "text": "Together, the owner and the company really lost $10,000: land with a $100,000 basis was finally sold for $90,000. No one will ever deduct it. If the shareholder had sold straight to the outsider at $90,000, that $10,000 would have been an allowable loss.\n\nA preparer can go wrong in either direction. Report the $15,000 gain, and at 21% Kodiak pays $3,150 it does not owe. Report a $10,000 loss, and Kodiak claims a deduction the law bars. The shareholder's old basis is the missing piece, so it should be written into Kodiak's file when Kodiak buys the land.",
           "followups": [
-            "How would a direct sale have been taxed?",
+            "What if Kodiak had resold the land for $110,000?",
             "Does the rule apply to stock as well as land?",
             "How would Kodiak's own loss be treated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.later-sale-small-gain.card-plain": 1,
         "tcp-related-party-transactions.later-sale-small-gain.card-steps": 1,
-        "tcp-related-party-transactions.later-sale-small-gain.card-matters": 1
+        "tcp-related-party-transactions.later-sale-small-gain.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-related-party-transactions.gift-demand-loan.card-matters.v1",
+          "id": "tcp-related-party-transactions.gift-demand-loan.card-matters.v2",
           "preset": "card-matters",
           "text": "The parent has two things to report and may know about neither: $4,500 of income that never arrived and a $4,500 gift. At a 32% rate, the extra income costs $1,440 a year for as long as the loan is outstanding.\n\nThe gift is often covered by the annual exclusion, unless other gifts to the same child that year have used it up. Then it needs a gift tax return. For a family that wants to help a child buy a house, charging the full federal rate and making a separate cash gift each year can reach the same place with cleaner records.",
           "followups": [
-            "When can the child deduct the interest?",
+            "Would a loan under $100,000 change the imputed amount?",
             "What records should support a family loan?",
             "What if the child buys investments with it?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.gift-demand-loan.card-plain": 1,
         "tcp-related-party-transactions.gift-demand-loan.card-steps": 1,
-        "tcp-related-party-transactions.gift-demand-loan.card-matters": 1
+        "tcp-related-party-transactions.gift-demand-loan.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-related-party-transactions.de-minimis-loan-exception.card-matters.v1",
+          "id": "tcp-related-party-transactions.de-minimis-loan-exception.card-matters.v2",
           "preset": "card-matters",
           "text": "The exception spares ordinary families from tracking tiny amounts. At a 4% rate, the forgone interest on $10,000 is $400 a year, not worth anyone's trouble.\n\nTrouble starts when people remember \"$10,000\" and forget the rest. A parent who makes three $8,000 loans to one child has $24,000 outstanding and is over the line. A business owner who takes $9,000 from the company, repays it in December, and takes it again in January invites the question of tax avoidance. Adding up the balance between the same two people once a year is enough to know where a client stands.",
           "followups": [
-            "What if tax avoidance is a main purpose?",
+            "Is there a separate limit for loans up to $100,000?",
             "Does the limit apply to seller-financed sales?",
             "How do I treat a loan slightly above the line?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.de-minimis-loan-exception.card-plain": 1,
         "tcp-related-party-transactions.de-minimis-loan-exception.card-example": 1,
-        "tcp-related-party-transactions.de-minimis-loan-exception.card-matters": 1
+        "tcp-related-party-transactions.de-minimis-loan-exception.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-related-party-transactions.gift-loan-investment-income-cap.card-matters.v1",
+          "id": "tcp-related-party-transactions.gift-loan-investment-income-cap.card-matters.v2",
           "preset": "card-matters",
           "text": "For a parent in the 32% bracket, the cap saves 32% × $3,200 = $1,024 this year. A preparer who applies the general rule without asking about the child's income would have the parent pay tax on interest nobody received and the law does not ask for.\n\nThe answer can change every year. If the child's savings bring in $4,000 of net investment income next year, all $3,200 is imputed. Raising the balance above $100,000 ends the cap altogether, so a parent who has lent $95,000 should think before adding $10,000 more. Ask for the child's figures and the loan balance each year.",
           "followups": [
-            "How large can the loan be for the cap?",
+            "Does the cap cover a loan to an employee?",
             "What if the loan were only $8,000?",
             "How does the $10,000 exception fit with this one?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.gift-loan-investment-income-cap.card-plain": 1,
         "tcp-related-party-transactions.gift-loan-investment-income-cap.card-steps": 1,
-        "tcp-related-party-transactions.gift-loan-investment-income-cap.card-matters": 1
+        "tcp-related-party-transactions.gift-loan-investment-income-cap.card-matters": 2
       }
     },
     {
@@ -1158,22 +1158,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-related-party-transactions.family-bargain-sale.card-matters.v1",
+          "id": "tcp-related-party-transactions.family-bargain-sale.card-matters.v2",
           "preset": "card-matters",
           "text": "A family that sells at a \"friendly price\" may report only the sale. The $60,000 gift is more than the annual exclusion covers, so the parent needs a gift tax return, even if no tax is due. Without an appraisal, the family also has little to show if the IRS says the land was worth $200,000.\n\nThe other cost falls on the child. A child who believes the basis is the $160,000 value will leave $60,000 of gain off the return on a later sale. Handing over the parent's basis records and the appraisal with the deed answers both questions in advance.",
           "followups": [
             "What basis limits the child's loss later?",
-            "Can the parent ever deduct a loss on such a sale?",
+            "How would a bargain sale to a charity differ?",
             "What happens if the child later sells below $100,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-related-party-transactions.family-bargain-sale.card-plain": 1,
         "tcp-related-party-transactions.family-bargain-sale.card-steps": 2,
-        "tcp-related-party-transactions.family-bargain-sale.card-matters": 1
+        "tcp-related-party-transactions.family-bargain-sale.card-matters": 2
       }
     }
   ]

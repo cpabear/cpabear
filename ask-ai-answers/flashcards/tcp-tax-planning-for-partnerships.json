@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-matters.v2",
           "preset": "card-matters",
           "text": "Pat bought in at today's value and gets write-offs based on yesterday's cost. At a 24% rate, being $5,000 short means 24% × $5,000 = $1,200 more tax a year than Pat had planned on, while Sam puts off tax on a gain that is Sam's own.\n\nAn investor who compares two deals by their yearly deductions will get this one wrong unless somebody asks for the tax basis of what the other partner is bringing. Once the gap is known, Pat can ask for the remedial method or a lower price. After the agreement is signed, there is little to bargain with.",
           "followups": [
             "How does a curative allocation work?",
             "What happens when the equipment is sold?",
-            "Why can't a partnership just allocate more depreciation?"
+            "How would the remedial method treat this equipment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-plain": 1,
         "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-steps": 1,
-        "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-matters": 1
+        "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.selling-loss-property-first.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.selling-loss-property-first.card-matters.v2",
           "preset": "card-matters",
           "text": "The order of two ordinary steps decides whether a loss is worth something this year. For a $30,000 loss at 20%, that is $6,000 now, compared with $6,000 whenever the partnership gets around to selling, or nothing if the partner sold the land to their own partnership.\n\nContributing gives up control as well as time. The other partners may want to keep the land for ten years, and the contributor cannot make them sell. Once the deed is in the partnership's name, the simple choice is gone.",
           "followups": [
             "Who gets the loss if the partnership later sells?",
             "Would the loss still be a capital loss inside?",
-            "What does Section 704(c) do with this loss?"
+            "What if the partner owns only 40%?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.selling-loss-property-first.card-plain": 1,
         "tcp-tax-planning-for-partnerships.selling-loss-property-first.card-example": 1,
-        "tcp-tax-planning-for-partnerships.selling-loss-property-first.card-matters": 1
+        "tcp-tax-planning-for-partnerships.selling-loss-property-first.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-matters.v2",
           "preset": "card-matters",
           "text": "If Sam reports the $15,000 as an ordinary loss, at a 24% rate it saves $3,600 at once. As a capital loss with no gains to use it on, only $3,000 is deductible this year, saving $720. The return claims $2,880 too much, and Sam will have to give it back with interest.\n\nThe honest comparison is with doing nothing fancy. Had Sam sold the land to an outsider and contributed $50,000 of cash, the result would have been the same $15,000 capital loss, two years sooner. The trip through the partnership gained nothing and cost time.",
           "followups": [
             "What other property keeps its character this way?",
             "What limits a capital loss for an individual?",
-            "Can other partners use any of the $15,000?"
+            "What if the partnership sold the land after six years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-plain": 1,
         "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-steps": 1,
-        "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-matters": 1
+        "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.installment-sale-of-interest.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.installment-sale-of-interest.card-matters.v2",
           "preset": "card-matters",
           "text": "A small down payment can fail to cover the first year's tax. A partner leaving a cash-method practice might take 10% down, expecting to owe tax on 10% of the gain, and then find that all of the receivables' income is due in April.\n\nThe time to fix it is while the terms are open. The seller can ask for enough cash at closing to pay the tax on the hot assets and let the rest run over time. After signing, the buyer has no reason to pay faster, and the seller may have to borrow to pay tax on money they have not received.",
           "followups": [
-            "Which assets count as hot on a sale?",
+            "How much of each payment is capital gain?",
             "When is installment reporting a poor choice?",
             "Could collecting receivables before the sale help?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.installment-sale-of-interest.card-plain": 1,
         "tcp-tax-planning-for-partnerships.installment-sale-of-interest.card-example": 1,
-        "tcp-tax-planning-for-partnerships.installment-sale-of-interest.card-matters": 1
+        "tcp-tax-planning-for-partnerships.installment-sale-of-interest.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.retirement-payment-categories.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.retirement-payment-categories.card-matters.v2",
           "preset": "card-matters",
-          "text": "Every dollar moved between the two categories helps one side and costs the other. For $100,000 at a 35% ordinary rate and a 20% capital rate, the retiring partner pays $35,000 under one and $20,000 under the other, while the remaining partners either save $35,000 or save nothing.\n\nSo this belongs in the negotiation, not in the tax return. A retiree who agrees to \"$250,000\" without asking how it is divided may keep far less than expected. An agreement that says what each payment is for leaves both sides with the same story when the IRS asks.",
+          "text": "Every dollar moved between the two categories helps one side and costs the other. On $100,000 with no basis left, a 736(a) payment costs the retiree 35%, or $35,000, and can save the other partners $35,000. A 736(b) payment costs 20%, or $20,000, and saves them nothing.\n\nSo this belongs in the negotiation, not in the tax return. A retiree who agrees to \"$250,000\" without asking how it is divided may keep far less than expected. An agreement that says what each payment is for leaves both sides with the same story when the IRS asks.",
           "followups": [
             "Does the partnership agreement control the goodwill split?",
             "How would a sale to another partner be taxed?",
             "Do these rules cover a deceased partner's estate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.retirement-payment-categories.card-plain": 1,
         "tcp-tax-planning-for-partnerships.retirement-payment-categories.card-example": 1,
-        "tcp-tax-planning-for-partnerships.retirement-payment-categories.card-matters": 1
+        "tcp-tax-planning-for-partnerships.retirement-payment-categories.card-matters": 2
       }
     },
     {

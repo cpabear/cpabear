@@ -1581,22 +1581,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.foreign-housing-exclusion.card-matters.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.foreign-housing-exclusion.card-matters.v2",
           "preset": "card-matters",
           "text": "At a 24% rate, an $18,200 exclusion saves 24% × $18,200 = $4,368, on top of the regular exclusion. Many people abroad never claim it, because they think of rent as a personal cost.\n\nIt also shows how much a housing decision really costs. In a city with no higher limit, rent above $39,000 comes entirely out of the employee's pocket, with no tax help. That is useful to know before signing a lease or negotiating a housing allowance with the employer.\n\nAnd the IRS sets higher limits for listed high-cost cities, so using the standard cap for one of those shortchanges the client.",
           "followups": [
             "Does buying a home abroad qualify?",
             "Is an employer's housing allowance taxable?",
-            "How does a self-employed person claim this?"
+            "Which is figured first, housing or the regular exclusion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-individual-compliance-and-tax-planning.foreign-housing-exclusion.card-plain": 1,
         "tcp-individual-compliance-and-tax-planning.foreign-housing-exclusion.card-steps": 1,
-        "tcp-individual-compliance-and-tax-planning.foreign-housing-exclusion.card-matters": 1
+        "tcp-individual-compliance-and-tax-planning.foreign-housing-exclusion.card-matters": 2
       }
     }
   ]

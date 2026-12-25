@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-matters.v1",
+          "id": "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-matters.v2",
           "preset": "card-matters",
           "text": "The group decides the rate on a gain and whether a loss helps at all. For an individual with no capital gains, a $50,000 loss saves tax on the whole $50,000 this year if it is ordinary, but on only $3,000 if it is capital. Put a machine on the capital list by mistake, and the client waits years for a deduction that was available at once.\n\nErrors in the other direction cost the client later. Calling inventory profit a capital gain understates the tax, and the difference comes due with interest. So the first question about any sale is what the owner used the asset for.",
           "followups": [
             "How is land held for investment classified?",
-            "What happens to business property held under a year?",
+            "How does recapture change a Section 1231 gain?",
             "Can the same asset change groups?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-plain": 2,
         "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-example": 1,
-        "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-matters": 1
+        "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-matters": 2
       }
     },
     {
@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-matters.v1",
+          "id": "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-matters.v2",
           "preset": "card-matters",
-          "text": "One day costs the owner the chance of long-term rates on $4,000. If the ordinary rate is 32% and the long-term rate is 15%, that is 17% × $4,000 = $680 of extra tax for selling on the anniversary.\n\nThe loss can go further. A Section 1231 gain could have been netted with Section 1231 losses from other sales, and this gain cannot join that netting at all. Businesses that replace vehicles every year should check the purchase date before they sign the sale. For the preparer, a van with one year between its dates deserves a second look, since software may split the gain automatically.",
+          "text": "One day costs the owner the chance of long-term rates on $4,000. If the ordinary rate is 32% and the long-term rate is 15%, that is 17% × $4,000 = $680 of extra tax for selling on the anniversary.\n\nThe cost grows if the owner has unused capital losses. They could absorb a net Section 1231 gain in full, but only $3,000 a year of ordinary income. Businesses that replace vehicles every year should check the purchase date before they sign the sale. For the preparer, a van with one year between its dates deserves a second look, since software may split the gain automatically.",
           "followups": [
             "When does Section 1231 treatment begin?",
             "Would a loss on the van be better off here?",
             "How do short-held assets affect the lookback?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-plain": 1,
         "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-steps": 1,
-        "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-matters": 1
+        "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-matters": 2
       }
     },
     {
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-matters.v1",
+          "id": "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-matters.v2",
           "preset": "card-matters",
           "text": "The freelancer owes income tax and self-employment tax on $6,000, although only $4,500 is left. Someone paid largely in digital assets during a falling market can owe more tax than the coins are now worth, because the income was fixed on the day of payment.\n\nThe loss helps, but slowly: it offsets capital gains plus $3,000 a year of other income, and it never lowers self-employment tax. The practical defense is to sell enough on the day of payment to cover the tax. For the preparer, the day's market value has to be documented, since it sets both the income and the basis.",
           "followups": [
             "Are digital assets tracked wallet by wallet?",
             "What if the freelancer spends the ether instead?",
-            "How are losses on digital assets limited?"
+            "When does the ether's holding period start?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-plain": 1,
         "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-steps": 1,
-        "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-matters": 1
+        "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-matters.v1",
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-matters.v2",
           "preset": "card-matters",
           "text": "A preparer who applies recapture by habit might report $35,000 of ordinary income on a sale that lost money. At a 32% rate, that is $11,200 of tax on income that does not exist, plus the lost benefit of the $4,000 deduction.\n\nThe $4,000 has consequences too. If it is the year's only Section 1231 item, it is fully deductible against other income, but it stays on record: for the next 5 years, up to $4,000 of a Section 1231 gain would be ordinary. Note it in the client's permanent file.",
           "followups": [
-            "What does the lookback do with this loss?",
+            "What if the equipment had sold for more than its cost?",
             "Why is this not a capital loss?",
             "Which part of Form 4797 reports it?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-plain": 1,
         "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-steps": 1,
-        "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-matters": 1
+        "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-matters": 2
       }
     },
     {
@@ -1299,22 +1299,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.worthless-subsidiary-stock.card-matters.v1",
+          "id": "tcp-gains-and-losses-on-asset-disposition.worthless-subsidiary-stock.card-matters.v2",
           "preset": "card-matters",
           "text": "For a corporation, this is often the difference between a deduction and none. A capital loss offsets only capital gains, and any excess lasts just 5 years into the future. A parent with a $1,000,000 loss and no gains may never use it, which costs $210,000 of tax savings at a 21% rate.\n\nSince ownership is measured by both voting power and value, a parent holding 78% has a reason to look at its position while the subsidiary is still alive. The receipts test covers all of the subsidiary's years, so its history should be checked early, before anyone promises the board an ordinary deduction.",
           "followups": [
-            "How far forward does a corporate capital loss carry?",
+            "Can the capital loss be carried back to earlier years?",
             "When is a subsidiary's stock considered worthless?",
             "Can Section 1244 help a corporate shareholder?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.worthless-subsidiary-stock.card-plain": 1,
         "tcp-gains-and-losses-on-asset-disposition.worthless-subsidiary-stock.card-example": 1,
-        "tcp-gains-and-losses-on-asset-disposition.worthless-subsidiary-stock.card-matters": 1
+        "tcp-gains-and-losses-on-asset-disposition.worthless-subsidiary-stock.card-matters": 2
       }
     },
     {

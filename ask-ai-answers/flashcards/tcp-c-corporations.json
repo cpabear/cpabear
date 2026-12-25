@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-c-corporations.section-351-basis-formulas.card-matters.v1",
+          "id": "tcp-c-corporations.section-351-basis-formulas.card-matters.v2",
           "preset": "card-matters",
-          "text": "A basis error made on the day of formation sleeps until something is sold, often many years later. If Mira's stock is recorded at its $160,000 value when the right figure is $50,000, a later sale leaves out $110,000 of gain, and the IRS will ask for the original papers.\n\nIt is costly in the other direction too. An owner who forgets to add the gain already taxed at formation pays tax on it twice. The corporation has its own stake: its basis sets the depreciation it may deduct each year. Both figures are easiest to work out, and prove, when the exchange takes place.",
+          "text": "A basis error made on the day of formation sleeps until something is sold, often many years later. If stock is recorded at its $160,000 value when the right figure is $50,000, a later sale leaves out $110,000 of gain, and the IRS will ask for the original papers.\n\nIt is costly in the other direction too. An owner who forgets to add the gain already taxed at formation pays tax on it twice. The corporation has its own stake: its basis sets the depreciation it may deduct each year. Both figures are easiest to work out, and prove, when the exchange takes place.",
           "followups": [
             "What records should be kept from the formation?",
             "How does boot spread over several assets?",
             "Does the holding period carry over too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-c-corporations.section-351-basis-formulas.card-plain": 2,
         "tcp-c-corporations.section-351-basis-formulas.card-example": 1,
-        "tcp-c-corporations.section-351-basis-formulas.card-matters": 1
+        "tcp-c-corporations.section-351-basis-formulas.card-matters": 2
       }
     },
     {
@@ -1252,22 +1252,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-c-corporations.constructive-dividends.card-matters.v1",
+          "id": "tcp-c-corporations.constructive-dividends.card-matters.v2",
           "preset": "card-matters",
           "text": "Profit paid as salary is taxed once, and profit paid as a dividend is taxed twice, so owners are tempted to call everything salary. When the IRS recharacterizes $75,000, Grizzly loses the deduction and owes $15,750 more, and the owner is taxed on the $15,000 of personal expenses that never appeared on a return. Penalties may follow, particularly for private bills entered as travel.\n\nA preparer sees these items in the ledger before anyone else does. Asking what a vacation charge is doing there, and what supports the salary, is much cheaper before the return is filed than after.",
           "followups": [
             "What evidence supports a high salary?",
-            "Is a bargain sale to a shareholder treated this way?",
+            "How is an interest-free loan to a shareholder treated?",
             "Does this problem arise in S corporations?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-c-corporations.constructive-dividends.card-plain": 1,
         "tcp-c-corporations.constructive-dividends.card-steps": 1,
-        "tcp-c-corporations.constructive-dividends.card-matters": 1
+        "tcp-c-corporations.constructive-dividends.card-matters": 2
       }
     },
     {
@@ -1299,22 +1299,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-c-corporations.liquidating-vs-nonliquidating.card-matters.v1",
+          "id": "tcp-c-corporations.liquidating-vs-nonliquidating.card-matters.v2",
           "preset": "card-matters",
-          "text": "For the owner, the difference is how much gets taxed. In a liquidation, stock basis comes back first, so $20,000 of a $35,000 payment is free of tax. In an ordinary distribution from a company with enough E&P, all $35,000 is taxed, and the owner's basis just sits there.\n\nFor the company, it decides the fate of its losses. Handing out a losing asset a year before closing wastes the loss, while the same asset handed out as part of the complete liquidation can offset gains on the others. Owners who are winding down should settle the plan before property starts to leave.",
+          "text": "For the owner, the difference is how much gets taxed. In a liquidation, stock basis comes back first, so an owner with $20,000 of basis who receives $35,000 is taxed on $15,000. In an ordinary distribution from a company with enough E&P, all $35,000 is taxed.\n\nFor the company, it decides the fate of its losses. Handing out a losing asset a year before closing wastes the loss, while the same asset handed out as part of the complete liquidation can offset gains on the others. Owners who are winding down should settle the plan before property starts to leave.",
           "followups": [
             "Is the gain on a liquidation long-term?",
             "Does the corporation still pay tax on its gains?",
             "How are debts handled in a liquidation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-c-corporations.liquidating-vs-nonliquidating.card-plain": 1,
         "tcp-c-corporations.liquidating-vs-nonliquidating.card-example": 1,
-        "tcp-c-corporations.liquidating-vs-nonliquidating.card-matters": 1
+        "tcp-c-corporations.liquidating-vs-nonliquidating.card-matters": 2
       }
     },
     {
@@ -1440,22 +1440,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-c-corporations.section-332-subsidiary-liquidation.card-matters.v1",
+          "id": "tcp-c-corporations.section-332-subsidiary-liquidation.card-matters.v2",
           "preset": "card-matters",
           "text": "At 80% ownership there is no tax. Just under it, both the subsidiary and the parent can be taxed on the full growth in value. A parent at 78% that plans to absorb a subsidiary should look at buying a little more stock before it starts.\n\nThe rule can also work against the parent. If it paid $1,000,000 for stock in a company whose assets are now worth $400,000, a tax-free liquidation means that the $600,000 loss on the stock is never recognized. It vanishes with the shares. A parent in that position may prefer a sale to an outsider.",
           "followups": [
             "Must the parent own 80% for the whole process?",
             "How does this compare with filing a consolidated return?",
-            "Does E&P move to the parent as well?"
+            "How is the liquidation taxed if an individual owns the stock?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-c-corporations.section-332-subsidiary-liquidation.card-plain": 1,
         "tcp-c-corporations.section-332-subsidiary-liquidation.card-example": 1,
-        "tcp-c-corporations.section-332-subsidiary-liquidation.card-matters": 1
+        "tcp-c-corporations.section-332-subsidiary-liquidation.card-matters": 2
       }
     },
     {
@@ -1487,22 +1487,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-c-corporations.liquidation-with-mortgage.card-matters.v1",
+          "id": "tcp-c-corporations.liquidation-with-mortgage.card-matters.v2",
           "preset": "card-matters",
-          "text": "The corporation owes 21% × $120,000 = $25,200, and here its only asset is a building. If nothing is set aside, the IRS can look to the shareholder who received the property. So the tax has to be planned for before the deed is handed over.\n\nThe basis is worth protecting too. A shareholder who records $210,000 instead of $300,000 takes less depreciation every year and shows $90,000 of extra gain on a later sale, which is $13,500 at a 15% rate, for a debt they have already paid.",
+          "text": "The corporation owes 21% × $120,000 = $25,200, and here its only asset is a building. If nothing is set aside, the IRS can look to the shareholder who received the property. So the tax has to be planned for before the deed is handed over.\n\nThe basis is worth protecting too. A shareholder who records $210,000 instead of $300,000 gives up $90,000 of basis, through smaller depreciation deductions or a larger gain on a later sale. At a 15% rate, that is $13,500 of extra tax.",
           "followups": [
             "How does tax paid by the corporation change the shareholder's gain?",
             "Could the corporation pay off the mortgage first?",
             "Is the shareholder's gain affected by E&P?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-c-corporations.liquidation-with-mortgage.card-plain": 1,
         "tcp-c-corporations.liquidation-with-mortgage.card-steps": 1,
-        "tcp-c-corporations.liquidation-with-mortgage.card-matters": 1
+        "tcp-c-corporations.liquidation-with-mortgage.card-matters": 2
       }
     },
     {
@@ -1534,22 +1534,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-c-corporations.below-market-loan.card-matters.v1",
+          "id": "tcp-c-corporations.below-market-loan.card-matters.v2",
           "preset": "card-matters",
           "text": "A \"free\" loan costs tax every year it is outstanding. On $100,000 at 5%, the company pays $1,050 on interest it never received, and the owner pays $750 on a dividend they never saw, at a 15% rate. Forget to report it for several years, and the bill arrives all at once with interest.\n\nThe cure is to charge the applicable federal rate and actually collect it. That leaves the company with the same interest income but takes away the dividend. It also helps show that the loan is real, since an advance with no interest and no repayments may be called a dividend in full.",
           "followups": [
-            "When would the whole loan be a dividend?",
+            "What features show that a loan is real debt?",
             "Is there an exception for small loans?",
             "Does the rule apply to loans from shareholders?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-c-corporations.below-market-loan.card-plain": 1,
         "tcp-c-corporations.below-market-loan.card-example": 1,
-        "tcp-c-corporations.below-market-loan.card-matters": 1
+        "tcp-c-corporations.below-market-loan.card-matters": 2
       }
     },
     {
@@ -1722,22 +1722,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-c-corporations.income-sourcing.card-matters.v1",
+          "id": "tcp-c-corporations.income-sourcing.card-matters.v2",
           "preset": "card-matters",
           "text": "For a foreign company, source decides whether the United States can tax the money at all. A U.S. company that pays a $100,000 royalty for a patent used here must withhold $30,000, unless a treaty lowers the rate. If it decides wrongly that the royalty is foreign and sends the full amount, the IRS can collect the $30,000 from the payer.\n\nFor a U.S. company, everything is taxed anyway, but source sets how much foreign tax it can credit. Income labeled U.S. source by mistake shrinks the limit, and the company pays tax twice on the same earnings.",
           "followups": [
-            "How does source affect the foreign tax credit?",
-            "Who is responsible for withholding the tax?",
+            "How is the foreign tax credit limit computed?",
+            "When is a foreign company taxed on its net income?",
             "Can a treaty change the source of income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-c-corporations.income-sourcing.card-plain": 1,
         "tcp-c-corporations.income-sourcing.card-example": 1,
-        "tcp-c-corporations.income-sourcing.card-matters": 1
+        "tcp-c-corporations.income-sourcing.card-matters": 2
       }
     },
     {
@@ -1910,22 +1910,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-c-corporations.branch-profits-tax.card-matters.v1",
+          "id": "tcp-c-corporations.branch-profits-tax.card-matters.v2",
           "preset": "card-matters",
-          "text": "A foreign company that budgets only for the 21% tax is short by $237,000 on every million it earns and takes home. That can turn a good U.S. operation into a poor one.\n\nThe tax rewards leaving the money here. If the branch puts all $790,000 into U.S. equipment and stock, the second tax is zero for the year, though it is only put off: when the investment is later withdrawn, the base goes up. And because a treaty may lower the rate, the country the company operates from can matter as much as how well it does.",
+          "text": "A foreign company that budgets only for the 21% tax is short by $237,000 on every million it earns and takes home. That can turn a good U.S. operation into a poor one.\n\nThe tax rewards leaving the money here. If the branch puts all $790,000 into U.S. equipment and inventory, the second tax is zero for the year, though it is only put off: when the investment is later withdrawn, the base goes up. And because a treaty may lower the rate, the country the company operates from can matter as much as how well it does.",
           "followups": [
             "Would a U.S. subsidiary cost less?",
             "Can the second tax be avoided for good?",
             "Does the tax apply to FDAP income too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-c-corporations.branch-profits-tax.card-plain": 2,
         "tcp-c-corporations.branch-profits-tax.card-steps": 1,
-        "tcp-c-corporations.branch-profits-tax.card-matters": 1
+        "tcp-c-corporations.branch-profits-tax.card-matters": 2
       }
     },
     {
@@ -2051,22 +2051,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-c-corporations.foreign-dividend-drd.card-matters.v1",
+          "id": "tcp-c-corporations.foreign-dividend-drd.card-matters.v2",
           "preset": "card-matters",
-          "text": "A few weeks can cost the whole deduction. A company that sells its shares after holding them for 350 days loses the 100% deduction on a dividend received along the way, and on $50,000 that is $10,500 of tax. The holding period should be checked before a sale is scheduled.\n\nThe other error is claiming too much. A preparer who takes the deduction and also credits the $5,000 withheld abroad has used the same dividend twice, and the credit will be taken back. For companies with large foreign dividends, the withholding tax is a real cost, so the treaty rate matters.",
+          "text": "A few weeks can cost the whole deduction. A company that sells its shares after holding them for 350 days loses the 100% deduction on a dividend received along the way, and on $50,000 that is $10,500 of tax. The holding period should be checked before a sale is scheduled.\n\nThe other error is claiming too much. A preparer who takes the deduction and also credits the tax withheld abroad has used the same dividend twice, and the credit will be taken back. For companies with large foreign dividends, the withholding tax is a real cost, so the treaty rate matters.",
           "followups": [
-            "How is the 731-day period counted?",
+            "What DRD applies to a foreign dividend that fails the tests?",
             "Does the deduction apply to Subpart F income?",
             "Is the dividend included in E&P?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-c-corporations.foreign-dividend-drd.card-plain": 1,
         "tcp-c-corporations.foreign-dividend-drd.card-example": 1,
-        "tcp-c-corporations.foreign-dividend-drd.card-matters": 1
+        "tcp-c-corporations.foreign-dividend-drd.card-matters": 2
       }
     },
     {
@@ -2098,22 +2098,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-c-corporations.cfc-definition.card-matters.v1",
+          "id": "tcp-c-corporations.cfc-definition.card-matters.v2",
           "preset": "card-matters",
           "text": "The owners can owe tax on money they have never seen. Someone with 30% of a CFC that earns $1,000,000 of Subpart F income reports $300,000, whether or not the company sends a cent, and has to find the tax elsewhere. An agreement among the owners that the company will pay out at least enough to cover it can prevent a real hardship.\n\nStatus can change without the company doing anything, since one owner's purchase from another may be enough. An adviser who asks only \"do you control it?\" will miss the 15% holder who controls nothing and is taxed all the same.",
           "followups": [
             "Are the earnings taxed again when paid out?",
-            "Does an individual get the 40% deduction?",
+            "How much of its tested income can a C corporation deduct?",
             "What if the company was a CFC for part of the year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-c-corporations.cfc-definition.card-plain": 1,
         "tcp-c-corporations.cfc-definition.card-example": 1,
-        "tcp-c-corporations.cfc-definition.card-matters": 1
+        "tcp-c-corporations.cfc-definition.card-matters": 2
       }
     },
     {
