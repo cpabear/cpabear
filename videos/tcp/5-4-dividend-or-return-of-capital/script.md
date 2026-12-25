@@ -72,21 +72,22 @@ Now open up that first layer. There are really two balances in there. [cur] Curr
 
 ```screen
 # Two checks, and the same $60,000 of E&P
-svg h=500
+svg h=508
+<path d="M0 399.5H1680" stroke="var(--text)" stroke-width="3" />
 <column x="0" y="302" width="230" height="96" class="green" data-at="m1" />
 <text data-at="m1+0.4" x="262" y="362">$16,000 current</text>
 <column x="0" y="182" width="230" height="114" class="green" data-at="m2" />
 <text data-at="m2+0.4" x="262" y="251">$20,000 accumulated</text>
 <column x="0" y="158" width="230" height="18" class="gray" data-at="m3" />
 <text data-at="m3+0.4" class="ax" x="262" y="180">$4,000 of basis</text>
-<g data-at="mar"><text x="0" y="450" font-weight="500">March 31: $40,000</text></g><text data-at="pm" class="ax" x="0" y="496">40% of the year's total</text>
+<g data-at="mar"><text x="0" y="458" font-weight="500">March 31: $40,000</text></g><text data-at="pm" class="ax" x="0" y="504">40% of the year's total</text>
 <column x="900" y="254" width="230" height="144" class="green" data-at="s1" />
 <text data-at="s1+0.4" x="1162" y="338">$24,000 current</text>
 <column x="900" y="92" width="230" height="156" class="gray" data-at="s2" />
 <text data-at="s2+0.4" class="ax" x="1162" y="182">$26,000 of basis</text>
 <column x="900" y="26" width="230" height="60" class="dark" data-at="s3" />
 <text data-at="s3+0.4" class="ax" x="1162" y="68">$10,000 gain</text>
-<g data-at="sep"><text x="900" y="450" font-weight="500">September 30: $60,000</text></g><text data-at="ps" class="ax" x="900" y="496">The other 60%</text>
+<g data-at="sep"><text x="900" y="458" font-weight="500">September 30: $60,000</text></g><text data-at="ps" class="ax" x="900" y="504">The other 60%</text>
 --- @who
 # It matters when the stock changes hands
 table | March 31 | September 30
