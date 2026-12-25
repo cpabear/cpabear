@@ -3,45 +3,45 @@
   "hash": "6b4a98d99f5b",
   "answers": [
     {
-      "id": "TBS-FAR-00019.tbs-concept.v1",
+      "id": "TBS-FAR-00019.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Income tax basis statements measure items the way the tax return does, but must not pass for GAAP statements.\n\n- **Method and measures.** Follow the return's accounting method, depreciation, and bad debt write-offs. With no book and tax differences, there are no deferred taxes.\n- **Titles.** Use titles that name the basis, not GAAP titles.\n- **All transactions.** Tax-exempt income and nondeductible expenses still appear.\n- **Disclosure.** Say the basis differs from GAAP and how. The dollar effects need not be quantified, and no cash flow statement is required.\n\nHalberd's notes should match its own return under these rules. See [Income Tax Basis](/far/specialized-reporting/modified-cash-basis#income-tax-basis).",
+      "text": "Income tax basis statements report a company's activity the way its own tax return measures it. They are cheaper than GAAP statements and tie to the return, which is often all that a bank or an owner needs. In exchange, they must never be mistaken for GAAP statements.\n\n- **The return sets the measurements.** Use the accounting method, depreciation, and bad debt deductions on the return, not the GAAP versions. If the statements measure an item as the return does, no timing difference between them is left to defer.\n- **All activity still appears.** Some items never enter taxable income. They are real transactions, so leaving them out would hide part of what happened. They are often shown on separate lines or disclosed.\n- **Titles name the basis.** Titles that readers associate with GAAP are avoided, and the basis is added in parentheses.\n- **The note explains the basis.** It says that the basis is not GAAP and describes how it differs. The dollar effect of the differences need not be given.\n- **Fewer statements.** The package needs the equivalents of a balance sheet and an income statement, and an explanation of changes in equity. A statement of cash flows is not required.\n\nA lender or an owner may accept this basis, but that does not turn it into GAAP or make it an IRS requirement.\n\nTest each sentence of the note in two ways: does it match the way Halberd files, and does it say or imply GAAP? A sentence can fail either test, and some pass both. See [Income Tax Basis](/far/specialized-reporting/modified-cash-basis#income-tax-basis).",
       "followups": [
-        "What is a special purpose framework?",
-        "Why are GAAP statement titles avoided?",
-        "How is tax-exempt interest reported on this basis?"
+        "What other special purpose frameworks are there?",
+        "How is rent received in advance reported on this basis?",
+        "When is a lawsuit loss reported on the tax basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00019.tbs-steps.v2",
+      "id": "TBS-FAR-00019.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Titles (\"balance sheet\", \"income statement\").** These are GAAP titles, and statements on another basis must not look like GAAP statements. Choose the titles that name the basis: \"statement of assets, liabilities, and stockholders' equity (income tax basis)\" and \"statement of revenues and expenses (income tax basis)\".\n2. **Method (\"the cash method\").** The email and Form 1120 show accrual: \"the accrual method of accounting that the Company uses for federal income tax purposes\".\n3. **\"which is a basis\".** Keep the original text, since this is a basis other than GAAP.\n4. **\"A statement of cash flows\".** This basis does not require one, and the controller will not include one. Choose \"A statement of cash flows is not required under this basis and is not presented.\"\n5. **\"Depreciation is computed\".** Depreciation on this basis is the tax depreciation on the return, not a straight-line amount. Choose \"Depreciation is computed using the methods and recovery periods allowed for federal income tax purposes, including bonus depreciation.\"\n6. **\"Accounts receivable are reported\".** Tax law allows a bad debt deduction only when a specific account is written off, so there is no allowance. Choose \"Bad debts are deducted when specific accounts are determined to be uncollectible and are written off; no allowance is recorded.\"\n7. **\"Deferred income tax\".** The statements measure items as the return does, so no temporary differences arise. Choose Delete the text.\n8. **\"Interest on municipal bonds\".** The statements still report every transaction, even one that never reaches taxable income. Choose \"Interest on municipal bonds is included in revenues, and fines and penalties are included in expenses, although neither affects taxable income.\"\n9. **\"The effects of these differences\".** Keep the original text, \"have not been quantified\", because quantifying is not required.",
+      "text": "1. **\"balance sheet\".** This title suggests GAAP. Choose **\"statement of assets, liabilities, and stockholders' equity (income tax basis)\"**. \"Statement of financial position\" is a GAAP title too, and \"arising from cash transactions\" describes the cash basis.\n2. **\"income statement\".** For the same reason, choose **\"statement of revenues and expenses (income tax basis)\"**. A statement of cash receipts and disbursements belongs to the cash basis.\n3. **\"the cash method of accounting ...\"** The controller's email and the checkbox in the Tax Return Data both say accrual, and the statements follow the return. Choose **\"the accrual method of accounting that the Company uses for federal income tax purposes\"**.\n4. **\"which is a basis of accounting other than ...\"** The note must say that the basis is not GAAP, so keep the **original text**. The bank accepts this basis by contract. The IRS sets no rule for statements given to lenders.\n5. **\"A statement of cash flows is required ...\"** No special purpose framework requires one, and the email says that none will be included. Choose **\"A statement of cash flows is not required under this basis and is not presented.\"** A lender's use of the statements does not change that.\n6. **\"Depreciation is computed by the straight-line method ...\"** That is the GAAP approach. The return uses MACRS with bonus depreciation, so choose **\"Depreciation is computed using the methods and recovery periods allowed for federal income tax purposes, including bonus depreciation.\"**\n7. **\"Accounts receivable are reported net of an allowance ...\"** An allowance for expected losses is GAAP. The return deducts $18,400 of specific write-offs, and the email says there is no allowance. Choose **\"Bad debts are deducted when specific accounts are determined to be uncollectible and are written off; no allowance is recorded.\"** The receivables themselves are still reported, since Halberd is on the accrual method.\n8. **\"Deferred income tax assets and liabilities ...\"** The statements carry assets and liabilities at their tax amounts, so no temporary differences exist. No version of the sentence can be true, so choose **[Delete Text]**. The sentence before it, on tax currently payable, already covers the subject.\n9. **\"Interest on municipal bonds is left out ...\"** The $6,200 of interest was earned and the $1,500 penalty was paid, so both belong in the statements. Choose **\"Interest on municipal bonds is included in revenues, and fines and penalties are included in expenses, although neither affects taxable income.\"** They are revenue and expense, not adjustments of retained earnings.\n10. **\"The effects of these differences ...\"** The note must describe the differences but need not quantify them. Keep the **original text**. No reconciliation to GAAP is needed.",
       "followups": [
         "What if Halberd filed its return on the cash method?",
-        "How does tax depreciation differ from GAAP depreciation?",
-        "How would cash basis titles differ?"
+        "What would GAAP depreciation be based on instead?",
+        "How would GAAP report Halberd's warranty costs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00019.tbs-exhibits.v1",
+      "id": "TBS-FAR-00019.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Email from Controller.** Check the passages on the method, cash flows, depreciation, receivables, and tax-exempt and nondeductible items against these facts. Note the entity type, the accounting method, and which statements the package will contain.\n\n**Loan Agreement Excerpt.** Section 6.1(a) says which bases the bank accepts. Use it for the basis of presentation passages, and notice that it asks for a review. It sets no detail for depreciation, receivables, or taxes.\n\n**Tax Return Data.** Use the method checkbox for the method passage, and the depreciation and bad debt rows for those policies. The Schedule M-1 rows show items on the books that are not on the return. Decide how the statements should treat them. The dollar amounts themselves change no wording.",
+      "text": "**Email from Controller.** This gives the facts to hold against the draft note, one bullet at a time.\n\n- **Opening paragraph.** It names the basis and the reason Halberd may use it.\n- **Form and method.** The type of entity and the accounting method bear on the basis of presentation, the receivables, and the income taxes.\n- **Equipment.** Set this beside the draft's depreciation sentence.\n- **Bad debts and warranty costs.** The first is for the receivables sentence. The second matches a sentence in the draft that is not underlined, so it changes no answer.\n- **Municipal bond interest and the penalty.** Decide whether something that stays out of taxable income also stays out of the statements.\n- **What the package holds.** Compare it with what the draft says about statements presented and required.\n\n**Loan Agreement Excerpt.** This tells you why Halberd may give the bank statements on another basis, and that they will be reviewed.\n\n- **The two bases allowed.** Use the wording to judge the sentences on what this basis is and who requires it.\n- **What it leaves out.** It names no particular statements or notes, so it cannot be the reason for one. The 120-day deadline changes no answer.\n\n**Tax Return Data.** This is the best evidence of how the return measures each item.\n\n- **Method of accounting.** Compare it with the method the draft claims.\n- **Depreciation and bad debts.** The descriptions tell you which method produced each figure. The amounts themselves do not appear in the note.\n- **Schedule M-1 rows.** These are items on the books that the return leaves out. Read them with the matching bullet in the email. Then consider whether any other difference remains between the statements and the return that would call for deferred taxes.",
       "followups": [
-        "How should statement titles read on a tax basis?",
-        "What must the basis of presentation note say?",
-        "What is Schedule M-1 used for?"
+        "What titles do cash basis statements use?",
+        "What must the notes say about a special purpose framework?",
+        "How are changes in equity shown on this basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00019.tbs-concept": 1,
-    "TBS-FAR-00019.tbs-steps": 2,
-    "TBS-FAR-00019.tbs-exhibits": 1
+    "TBS-FAR-00019.tbs-concept": 2,
+    "TBS-FAR-00019.tbs-steps": 3,
+    "TBS-FAR-00019.tbs-exhibits": 2
   }
 }

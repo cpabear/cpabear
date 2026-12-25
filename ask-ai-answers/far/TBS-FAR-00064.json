@@ -3,45 +3,45 @@
   "hash": "dc504a42292a",
   "answers": [
     {
-      "id": "TBS-FAR-00064.tbs-concept.v2",
+      "id": "TBS-FAR-00064.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Bonds are carried at their present value at the market yield on the issue date, and the effective interest method moves that amount toward face.\n\n- **Interest.** Expense equals the opening carrying amount times the periodic yield. The difference from the coupon amortizes premium or discount.\n- **Early retirement.** Compare the cash paid with the carrying amount removed, including its share of premium.\n- **Amended loan.** Discount the old and new cash flows at the original rate. If the two present values differ by less than 10%, it is a modification, and the old loan continues.\n- **Fees in a modification.** Lender fees reduce the carrying amount. Third-party fees are expensed.\n\nCresswell's debentures were issued above face, and its amendment needs the 10% test. See [Modification or Extinguishment](/far/liabilities/long-term-liabilities-and-bonds#modification-or-extinguishment).",
+      "text": "Debt is measured with the market rate on the day it is issued, and that rate stays with it for life. It sets the price, each period's interest, and the starting point for judging any later change.\n\n- **Issue price.** Add the present value of the face amount and of the coupons, both at the market yield. A coupon rate above the yield makes investors pay more than face. A rate below it makes them pay less.\n- **Interest expense.** Multiply the opening carrying amount by the period's yield. The difference from the cash coupon amortizes the premium or discount, so the carrying amount moves toward face.\n- **Early retirement.** Compare the cash paid with the net carrying amount removed. When only part of an issue is retired, take only that part's share of the face amount and of the premium or discount.\n- **New terms for an existing loan.** For a borrower that is not in financial difficulty, discount the new cash flows at the loan's original rate. Include fees paid to the lender, because they are part of what the lender receives. If the result differs from the present value of the old cash flows by 10% or more, the old loan is extinguished and the new one is recorded at fair value. If not, it is a modification, and the old loan continues.\n- **Fees.** In a modification, lender fees adjust the loan's carrying amount, and costs paid to third parties are expensed. In an extinguishment, lender fees enter the gain or loss, and third-party costs become issue costs of the new loan.\n\nFor Cresswell, compare the coupon rate with the yield, note what it paid for the called debentures, and see who received each fee. See [Modification or Extinguishment](/far/liabilities/long-term-liabilities-and-bonds#modification-or-extinguishment).",
       "followups": [
-        "Why do bonds sell at a premium?",
-        "What happens if the terms are substantially different?",
-        "How are debt issue costs presented?"
+        "What makes a debt change a troubled debt restructuring?",
+        "How would debt issue costs change interest expense?",
+        "What if bonds are called between interest dates?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00064.tbs-steps.v2",
+      "id": "TBS-FAR-00064.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Proceeds (B2).** The coupon is $4,000,000 × 8% × 6 ÷ 12 = $160,000 each half-year. Discount at 3% for 20 half-years: $4,000,000 × 0.553676 = $2,214,704, and the $160,000 coupon × 14.877475 = $2,380,396. The total is $4,595,100.\n2. **First interest (B3).** Expense uses the market yield, not the coupon rate, so it is $4,595,100 × 3% = $137,853.\n3. **Year 1 carrying amount (B4).** Premium amortization is $160,000 - $137,853 = $22,147, leaving $4,572,953. The next half expenses $137,189 and amortizes $22,811, leaving $4,550,142.\n4. **June 30, Year 3 (B5).** Repeat for three periods. Carrying amounts are $4,526,646, $4,502,445 and then $4,477,518.\n5. **Call (B6 and entry 1).** Half the carrying amount is $2,238,759, which is $2,000,000 of face amount and $238,759 of premium. Cash paid at the 102% call price is $2,040,000, so the gain is $198,759.\n\n```journal\nDr. Bonds payable[l] 2,000,000\nDr. Premium on bonds payable[l] 238,759\nCr. Cash[a] 2,040,000\nCr. Gain on extinguishment of debt[g] 198,759\n```\n\n6. **10% test (second table, B2).** The new interest is $5,000,000 × 5% = $250,000 a year. Discount it and the principal at the original 7% for six years, then add the $50,000 lender fee: $1,191,635 + $3,331,710 + $50,000 = $4,573,345.\n7. **Accounting (third table, B2).** The loan was borrowed at par, so its old cash flows at 7% are worth $5,000,000. The change is ($5,000,000 - $4,573,345) ÷ $5,000,000 = 8.5%, under 10%, so choose Modification: continue the old loan and apply a new effective rate.\n8. **New carrying amount (second table, B3).** In a modification the old loan stays, and the lender fee reduces it: $5,000,000 - $50,000 = $4,950,000.\n9. **Fees (entry 2).** The lender fee is deferred as a discount, and counsel's fee, paid to a third party, is expensed. Debit Discount on note payable $50,000 and Professional fees expense $20,000, and credit Cash $70,000.",
+      "text": "1. **Proceeds (first table, B2).** The Bond Indenture Summary gives a coupon of $4,000,000 × 8% × 6/12 = $160,000 each half-year for 20 half-years. Discount at the 3% yield. Face: $4,000,000 × 0.553676 = $2,214,704. Coupons: $160,000 × 14.877475 = $2,380,396. The total is **$4,595,100**. The 4% factors would discount at the coupon rate and give back the face amount.\n2. **First interest expense (B3).** Expense follows the yield: $4,595,100 × 3% = **$137,853**.\n3. **Carrying amount, end of Year 1 (B4).** The first half amortizes $160,000 - $137,853 = $22,147 of premium, leaving $4,572,953. The second half's expense is $4,572,953 × 3% = $137,189, and its amortization is $160,000 - $137,189 = $22,811, leaving **$4,550,142**.\n4. **Carrying amount, June 30, Year 3 (B5).** Repeat for three half-years. Interest of $136,504, $135,799, and $135,073 amortizes $23,496, $24,201, and $24,927. The balance goes to $4,526,646, then $4,502,445, then **$4,477,518**.\n5. **Gain on the call (B6).** Half the issue was called, so half the carrying amount goes: $4,477,518 ÷ 2 = $2,238,759. Cresswell paid $2,000,000 × 102% = $2,040,000. The gain is $2,238,759 - $2,040,000 = **$198,759**. The market price of 104 is not what it paid.\n6. **The call (entry 1).** The premium on the called half is $2,238,759 - $2,000,000 = $238,759:\n\n```journal\nJul 1, Year 3\nDr. Bonds payable[l] 2,000,000\nDr. Premium on bonds payable[l] 238,759\nCr. Cash[a] 2,040,000\nCr. Gain on extinguishment of debt[g] 198,759\n```\n\n7. **Amended cash flows (second table, B2).** The Term Loan Amendment gives new interest of $5,000,000 × 5% = $250,000 for six years. Use the original 7% rate: $250,000 × 4.766540 = $1,191,635, and $5,000,000 × 0.666342 = $3,331,710. Add the $50,000 fee paid to the lender: **$4,573,345**. Counsel's $20,000 stays out, because the lender does not receive it.\n8. **Accounting (third table, B2).** The loan was borrowed at par, so its old cash flows at 7% are worth $5,000,000. The change is ($5,000,000 - $4,573,345) ÷ $5,000,000 = 8.5%, under 10%. Choose **Modification: continue the old loan and apply a new effective rate**. Subtracting the fee instead of adding it would show 10.5% and the wrong answer.\n9. **Carrying amount (second table, B3).** The lender's fee works like a discount: $5,000,000 - $50,000 = **$4,950,000**.\n10. **Fees (entry 2).** Defer the lender's fee and expense counsel's:\n\n```journal\nJan 1, Year 3\nDr. Discount on note payable[cl] 50,000\nDr. Professional fees expense[x] 20,000\nCr. Cash[a] 70,000\n```",
       "followups": [
-        "Why is the market price of 104 ignored?",
-        "Why does the lender fee enter the 10% test?",
-        "How is the fee amortized after a modification?"
+        "How are the remaining debentures accounted for after the call?",
+        "What if the difference had been 10% or more?",
+        "Where is the gain on the call reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00064.tbs-exhibits.v2",
+      "id": "TBS-FAR-00064.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Bond Indenture Summary.** Face, stated rate, market yield and payment dates drive the first four debenture rows. The call price, call date and amount called drive the gain or loss and entry 1. The traded price is not what Cresswell paid.\n\n**Term Loan Amendment.** Use the before and after terms for the 10% test and the accounting choice. Note who received each fee, because that decides entry 2. The last paragraph bears on whether this is a troubled restructuring.\n\n**Present Value Factors.** Pick the factors at the market yield for the debenture price. For the loan, use the loan's original rate and the periods left to the new maturity.",
+      "text": "**Bond Indenture Summary.** This gives everything for the first table and the first entry.\n\n- **Face, stated rate, and payment dates.** They give the cash coupon and the number of half-years.\n- **Market yield at issue.** Choose between this and the stated rate for the price, and then for each period's interest expense.\n- **Debt issue costs.** There are none, so the carrying amount is only face and premium or discount.\n- **Optional redemption.** It gives the price Cresswell can pay to retire the debentures early, as a percentage of the face amount called.\n- **The paragraph below the table.** It says how much was called, and that interest had just been recorded, so no accrued interest enters the entry. It also gives a trading price. Decide which price measures what Cresswell paid.\n\n**Term Loan Amendment.** This is for the second and third tables and the second entry.\n\n- **Terms before and after.** The new rate and maturity set the amended cash flows. The old rate and maturity describe what was given up. Decide which rate discounts both.\n- **Issued at par.** This tells you the loan's original effective rate, and what its old cash flows are worth today.\n- **The two fees.** Ask of each one who received it. That decides whether it enters the 10% test and how it is recorded.\n- **Profitable, in compliance, able to borrow elsewhere.** Together with the task's own statement, this rules out a troubled debt restructuring.\n- **The 5% market rate.** It would measure a new loan at fair value. Consider whether you need that before using it.\n\n**Present Value Factors.** The table has more rows than you need. For the debentures, match the row to the yield for each half-year and the number of half-years. For the loan, match it to the rate the test requires and the years left under the new terms. Use the single-sum column for principal and the annuity column for interest.",
       "followups": [
-        "What does the 10% test compare?",
-        "How is interest computed under the effective interest method?",
-        "What is a troubled debt restructuring?"
+        "How is a premium shown on the balance sheet?",
+        "Why does interest expense fall on a premium bond?",
+        "When is debt considered extinguished?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00064.tbs-concept": 2,
-    "TBS-FAR-00064.tbs-steps": 2,
-    "TBS-FAR-00064.tbs-exhibits": 2
+    "TBS-FAR-00064.tbs-concept": 3,
+    "TBS-FAR-00064.tbs-steps": 3,
+    "TBS-FAR-00064.tbs-exhibits": 3
   }
 }

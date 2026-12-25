@@ -3,45 +3,45 @@
   "hash": "05c01cbe2134",
   "answers": [
     {
-      "id": "TBS-FAR-00053.tbs-concept.v1",
+      "id": "TBS-FAR-00053.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A not-for-profit splits net assets into two classes, with and without donor restrictions. Only donors create restrictions.\n\n- **With donor restrictions.** This holds gifts limited by purpose or time, including perpetual endowments and their unappropriated returns.\n- **Board designations.** Amounts the board sets aside stay without donor restrictions, because the board can reverse its choice.\n- **Conditional promises.** A barrier plus a right of release or return means no revenue yet. Cash received early is a liability.\n- **Limited cash.** Cash a donor limits to long-term purposes is shown apart from cash for current use.\n\nHere, ask who limited each amount, and whether the limit has ended. See [What the Statement Must Show](/far/specialized-reporting/nfp-statement-of-financial-position#what-the-statement-must-show).",
+      "text": "A not-for-profit has no owners, so its net assets are sorted by a different question: has a donor limited how or when the resources may be used? There are two classes, with and without donor restrictions, and only a donor or the law can put an amount in the first.\n\n- **Purpose, time, and perpetual restrictions.** All three belong in the class with donor restrictions. A promise payable in a later period carries an implied time restriction, whatever its purpose.\n- **Endowment return.** Gains and losses on a donor's endowment stay in the donor-restricted class. A gain leaves it when the board appropriates it and any purpose is met.\n- **Underwater funds.** A donor's endowment is underwater when its fair value is below the amount that must be maintained. The notes disclose by how much.\n- **Board designations.** The board can reverse its own decision, so the amount stays without donor restrictions, shown as designated.\n- **Gifts for long-lived assets.** The restriction ends when the asset is placed in service, unless the donor says how long it must be used.\n- **Conditional promises.** A barrier together with a right of return or release means no revenue yet. Cash already received may have to go back, and a promise not yet paid is only disclosed.\n- **Cash for long-term purposes.** Cash that a donor limits to a long-term purpose is reported apart from cash for current use, even if it sits in the same bank account.\n\nFor each of Larkfield's items, ask who set the limit, whether it is still in force at year-end, and whether the amount is an unconditional gift at all. See [What the Statement Must Show](/far/specialized-reporting/nfp-statement-of-financial-position#what-the-statement-must-show).",
       "followups": [
-        "What is an underwater endowment?",
-        "How is a quasi-endowment different from a true endowment?",
-        "When does a restriction on a building gift expire?"
+        "How does a term endowment differ from a permanent one?",
+        "When are membership dues a liability?",
+        "How are donated land and buildings measured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00053.tbs-steps.v2",
+      "id": "TBS-FAR-00053.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Cash (B2).** From the Development Office Notes, the $100,000 Pruitt gift is for a permanent endowment, so remove it from current cash: $418,000 - $100,000 = $318,000.\n2. **Board-designated (B4).** The board reserve fund can be spent by board vote, so report its $268,000 fair value here.\n3. **With donor restrictions (B5).** Add the Ferris and Lindqvist funds at fair value, the Pruitt gift, the unspent Abernathy gift, and the Corwin pledge: $684,000 + $371,000 + $100,000 + $45,000 + $60,000 = $1,260,000.\n4. **Undesignated (B3).** Subtract both other amounts from total net assets: $2,294,000 - $1,260,000 - $268,000 = $766,000.\n5. **Underwater (B6).** The Lindqvist fund is the only donor fund worth less than its required gift. The shortfall is $400,000 - $371,000 = $29,000.\n6. **Endowment gain and loss (second table, B2, B3).** Unappropriated gains and underwater losses both stay in Net assets with donor restrictions.\n7. **Merriam (second table, B4, B5).** The matching requirement and right of release make the grant conditional. The advance is a Liability. The rest is Not recognized; disclosed in the notes.\n8. **Van and pledge (second table, B6, B7).** The van was placed in service with no required period of use, so that gift is in Net assets without donor restrictions, undesignated. The Corwin pledge is due next year, which implies a time restriction: Net assets with donor restrictions.",
+      "text": "1. **Cash and cash equivalents (first table, B2).** The Development Office Notes say that the $100,000 Pruitt gift is for a permanent endowment, though it is still in the operating account. Report it separately: $418,000 - $100,000 = **$318,000**. The $45,000 left from Abernathy stays in, because it is for a program Larkfield runs now.\n2. **Board-designated endowment (B4).** The board can spend the reserve fund by majority vote, so it is not donor-restricted. Use its fair value in the Endowment Report, **$268,000**, not the $250,000 first transferred.\n3. **Net assets with donor restrictions (B5).** Add what donors still limit: the Ferris fund, the Lindqvist fund, the Pruitt gift, the unspent Abernathy gift ($120,000 - $75,000 = $45,000), and the Corwin pledge. $684,000 + $371,000 + $100,000 + $45,000 + $60,000 = **$1,260,000**.\n4. **Undesignated (B3).** What is left of total net assets: $2,294,000 - $1,260,000 - $268,000 = **$766,000**.\n5. **Underwater amount (B6).** Lindqvist's gift must be held in perpetuity, and its value is $400,000 - $371,000 = **$29,000** below the gift. Ferris is above its gift, and the board reserve is not a donor's fund. The Ferris gain does not offset the shortfall.\n6. **The $84,000 Ferris gain (second table, B2).** Return stays restricted until it is appropriated and spent on scholarships. The $30,000 that was is already out of the fund. Choose **Net assets with donor restrictions**.\n7. **The $29,000 Lindqvist shortfall (B3).** The loss reduces the class that holds the fund, so choose **Net assets with donor restrictions**. Larkfield does not make it up from other net assets.\n8. **Merriam's $40,000 advance (B4).** The match is a barrier, and the advance must go back if it is not met. Only $35,000 of $150,000 has been raised, so choose **Liability**.\n9. **Merriam's other $60,000 (B5).** A conditional promise is not recorded until the barrier is overcome, but its amount and conditions are disclosed. Choose **Not recognized; disclosed in the notes**.\n10. **Book van gift (B6).** The van was placed in service in May, and the donor set no period of use, so the $50,000 was released. Choose **Net assets without donor restrictions, undesignated**.\n11. **Corwin pledge (B7).** It is unconditional but not payable until June, Year 3, which implies a time restriction. Choose **Net assets with donor restrictions**. \"Temporarily restricted\" is no longer a class.",
       "followups": [
-        "Why is the Abernathy balance still in current cash?",
-        "What happens when Larkfield meets the matching requirement?",
-        "How would the volunteers' hours qualify as revenue?"
+        "What entry follows if Larkfield meets Merriam's match?",
+        "What if the van's donor had required five years of use?",
+        "Which Larkfield assets are available for general spending?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00053.tbs-exhibits.v1",
+      "id": "TBS-FAR-00053.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Year-End Balances.** Use cash and total net assets for the first table. The balances are already correctly measured, so only their presentation is open.\n\n**Endowment Report.** This is for the board-designated and underwater rows and the two fund items. For each fund, note who set the terms, then compare the original amount with fair value. The appropriation note matters for the Ferris fund.\n\n**Development Office Notes.** Use these for cash, donor-restricted net assets, and the second table. For each gift, look for a purpose or time limit, a barrier, and what has been spent or placed in service. Decide whether the volunteer hours affect any amount.",
+      "text": "**Year-End Balances.** The balances are correctly measured, so the work is in how they are presented. Two of them matter most.\n\n- **Cash and cash equivalents.** This is one bank account. Check the gift notes to see whether all of it is free for current use.\n- **Total net assets.** This is the total that the three net asset rows must add up to, so one row can be found by subtraction.\n- **Property, prepaid expenses, and the note payable.** They change no answer.\n\n**Endowment Report.** This is for the endowment amounts and the first two rows of the second table. For each fund, read three things.\n\n- **Terms.** Who set them, a donor or the board? That decides the class. Whether the return has a purpose decides what must happen before it is released.\n- **Original amount and fair value.** Decide which one goes on the statement. Then compare the two for the note on underwater funds, after asking which funds that note covers.\n- **The paragraph below the table.** It says what was appropriated and spent, and that fair values are after the spending. Use it to avoid counting that amount twice.\n\n**Development Office Notes.** Each numbered note needs its own test.\n\n- **Pruitt and Abernathy.** Both left cash in the operating account. Ask whether each donor's purpose is long-term or part of current programs, and how much is unspent.\n- **Corwin Bank.** Compare the date it is payable with the balance sheet date.\n- **Merriam Foundation.** Look for a barrier, a right of return or release, and progress to date. Treat the money received and the money still promised as separate questions.\n- **Book van.** Note the date it went into service and whether the donor said anything about use. The $58,000 cost is not the amount of the gift.\n- **Volunteers.** The hours have no line in either table, so they change no answer.",
       "followups": [
-        "What makes a restriction donor-imposed?",
-        "How is a conditional promise reported?",
-        "What is a board-designated endowment?"
+        "What counts as a barrier in a donor's promise?",
+        "What do the notes disclose about underwater endowments?",
+        "How should assets be ordered on the statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00053.tbs-concept": 1,
-    "TBS-FAR-00053.tbs-steps": 2,
-    "TBS-FAR-00053.tbs-exhibits": 1
+    "TBS-FAR-00053.tbs-concept": 2,
+    "TBS-FAR-00053.tbs-steps": 3,
+    "TBS-FAR-00053.tbs-exhibits": 2
   }
 }

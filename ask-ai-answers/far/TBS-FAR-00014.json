@@ -3,45 +3,45 @@
   "hash": "7a698042d69f",
   "answers": [
     {
-      "id": "TBS-FAR-00014.tbs-concept.v2",
+      "id": "TBS-FAR-00014.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A not-for-profit classifies cash flows like a business, except that gifts donors restrict to long-term purposes are financing inflows.\n\n- **Long-term restrictions.** Cash for an endowment or for buying long-lived assets is financing. Buying the asset is still investing.\n- **Other gifts.** Unrestricted gifts, gifts restricted to programs, and board-designated gifts are operating.\n- **Donated securities.** The cash from selling them is operating if the donor set no restriction, the not-for-profit set no limits on selling them, and they are sold almost immediately.\n- **Noncash gifts.** A donated building is disclosed, not shown as a cash flow.\n\nUnder the indirect method, operating cash starts from the change in net assets and removes noncash items and financing gifts. Here, each gift's donor terms decide its class. See [Statement of Cash Flows](/far/specialized-reporting/not-for-profit-accounting#statement-of-cash-flows).",
+      "text": "A not-for-profit classifies cash flows as a business does, with one addition. Money that donors tie to long-term purposes is treated like long-term capital, because it is not there to run the organization day to day.\n\n- **Financing.** Cash that a donor restricts to an endowment, or to buying or building a long-lived asset, belongs here, along with borrowing and repaying principal.\n- **Operating.** Other gifts belong here: those with no restriction, those limited to current programs, and those that only the board has set aside. Interest paid is operating too.\n- **Investing.** Buying equipment and buying or selling investments belong here, whatever the source of the money.\n- **Donated securities.** If the entity puts no limits on selling them and sells almost at once, the cash is classed as if the donor had given cash.\n- **Gifts of property.** No cash moves, so a donated building or piece of equipment is disclosed as a noncash investing and financing activity.\n\nUnder the indirect method, operating cash starts with the change in total net assets. Add back noncash expenses. Take out gains, noncash gifts, and gifts that belong in financing. Then adjust for changes in operating assets and liabilities.\n\nThe balance sheet makes a similar cut. Cash that donors limit to long-term purposes is reported apart from cash and cash equivalents for current use.\n\nFor each of Juniper Ridge's gifts, look at who set the limit and whether the purpose is long-term. See [Statement of Cash Flows](/far/specialized-reporting/not-for-profit-accounting#statement-of-cash-flows).",
       "followups": [
-        "What if donated securities are restricted to an endowment?",
-        "Why are donated buildings disclosed rather than reported as cash?",
-        "Where is interest paid reported?"
+        "How are donated crypto assets that are sold at once classified?",
+        "What if donated securities are kept as investments?",
+        "Can a not-for-profit use the direct method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00014.tbs-steps.v2",
+      "id": "TBS-FAR-00014.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Endowment and pianos (first table, B2, B4).** The Controller's Notes show donors restricted the Lindgren gift to an endowment and the Ellery gift to pianos. Both are Financing activities.\n2. **Whitley and Hargrove (B3, B6).** Whitley limits cash to a program season, and only the board set Hargrove's gift aside. Both are Operating activities.\n3. **Piano purchase (B5).** Buying equipment is Investing activities, even though a restricted gift paid for it.\n4. **Annex (B7).** No cash moved: Noncash investing and financing activity (disclosed).\n5. **Donated shares (B8).** They were unrestricted and sold within days, so the cash is Operating activities.\n6. **Operating cash (second table, B2).** Start with the $1,180,000 change in net assets and add $145,000 depreciation. Remove the $62,000 of unrealized gains, which brought in no cash, and the $18,000 realized gain, whose cash is part of the investing sale proceeds. Remove the gifts that are financing or noncash: $250,000, $120,000, and $600,000. Then subtract the $25,000 receivable increase, and add the $12,000 payables increase, $4,000 prepaid decrease, and $9,000 advance tuition increase. The result is $275,000.\n7. **Financing cash (B3).** Add the two long-term gifts and subtract mortgage principal: $250,000 + $120,000 - $80,000 = $290,000.\n8. **Cash for current use (B4).** From total cash, remove the endowment gift and the unspent piano money: $750,000 - $250,000 - $25,000 = $475,000.",
+      "text": "1. **Lindgren gift (first table, B2).** The Controller's Notes say that the donor gave it for a permanent endowment. Choose **Financing activities**, although the cash has not been invested.\n2. **Whitley Trust gift (B3).** It is limited to next season's program, not to an endowment or a long-lived asset. Choose **Operating activities**.\n3. **Ellery gift (B4).** The donor restricted it to pianos, which are long-lived assets. Choose **Financing activities**, for the whole $120,000.\n4. **Purchase of the pianos (B5).** Buying equipment is **Investing activities**. The gift that paid for it was a separate cash flow.\n5. **Hargrove gift (B6).** Only the board tied it to the recital hall, and the board can change its mind. Choose **Operating activities**.\n6. **Annex building (B7).** No cash moved, so choose **Noncash investing and financing activity (disclosed)**.\n7. **Donated shares (B8).** They had no restriction, Juniper Ridge sets no limits on selling, and they were sold in three days. Choose **Operating activities**, as if the donor had given cash.\n8. **Operating cash (second table, B2).** Work from the $1,180,000 change in total net assets.\n   - Add depreciation: $1,180,000 + $145,000 = $1,325,000.\n   - Take out the unrealized and realized gains: $1,325,000 - $62,000 - $18,000 = $1,245,000. The realized gain is already inside the $180,000 of sale proceeds in investing.\n   - Take out the endowment gift, the piano gift, and the annex: $1,245,000 - $250,000 - $120,000 - $600,000 = $275,000.\n   - Adjust for the Selected Balances. Tuition receivable rose $25,000, payables rose $12,000, prepaid expenses fell $4,000, and tuition received in advance rose $9,000: $275,000 - $25,000 + $12,000 + $4,000 + $9,000 = **$275,000**. These four changes cancel out.\n   - The donated shares need no adjustment. Their $30,000 of revenue brought in $30,000 of operating cash.\n9. **Financing cash (B3).** Add the two long-term gifts and subtract the mortgage principal: $250,000 + $120,000 - $80,000 = **$290,000**. The $58,000 of interest is operating.\n10. **Cash and cash equivalents (B4).** From all cash, take out the endowment gift and what is left for the third piano, $120,000 - $95,000 = $25,000: $750,000 - $250,000 - $25,000 = **$475,000**. The Whitley and Hargrove cash stays in.",
       "followups": [
-        "Why do the donated shares need no operating adjustment?",
-        "Why does the Whitley cash stay in cash equivalents?",
-        "Why is the donated building subtracted in operating activities?"
+        "What is net cash used in investing activities?",
+        "What if the shares had been held for a year?",
+        "What if the donor had restricted the shares to an endowment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00014.tbs-exhibits.v2",
+      "id": "TBS-FAR-00014.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Statement of Activities.** Take the change in net assets as your starting point for operating cash. The note below it separates cash investment income from gains and gives depreciation and interest paid. Decide which of those involve no cash or belong outside operations.\n\n**Controller's Notes.** The gifts and the piano purchase match the rows in the first table. For every gift, ask whether a donor, or only the board, limited it, and to what purpose. For the donated shares, note how soon they were sold and any limits on selling. For the second table, decide which section the mortgage principal payments belong to. The August sale and the purchases of investments are investing cash flows, and no amount asks for that total.\n\n**Selected Balances.** Use the changes in receivables, prepaids, payables, and advance tuition for operating cash. The cash line is where the last amount starts. Investments and equipment balances can be skipped.",
+      "text": "**Statement of Activities.** This is the starting point for operating cash.\n\n- **Change in net assets.** Choose among the three columns. The reconciliation covers the organization as a whole.\n- **The note below the statement.** It splits investment return into cash income and gains, and gives depreciation. Decide which amounts brought in or used no operating cash. Mortgage interest was paid in cash, so consider whether it needs any adjustment.\n- **Nonfinancial assets.** This line has its own place in the statement because no cash came with it. Find the gift in the notes.\n\n**Controller's Notes.** These cover every row of the first table, in date order.\n\n- **Cash gifts.** For each, ask whether the donor or the board set the limit, and whether the purpose is a current program, a long-lived asset, or an endowment.\n- **Pianos.** The gift and the purchase are two cash flows, so classify each by itself. Note what is left over at year-end.\n- **Donated shares.** Look for a donor restriction, limits on selling, and the number of days they were held.\n- **August 20.** The sale shows how the realized gain arose. No amount asks for investing cash, so the proceeds and the purchases of investments are not needed.\n- **Mortgage.** Decide where principal belongs, and keep it apart from interest.\n\n**Selected Balances.** Use the changes for some lines and a single balance for one.\n\n- **Tuition receivable, prepaid expenses, payables, and tuition received in advance.** Take the change in each and decide whether it raised or lowered cash.\n- **Cash in all bank accounts.** The last amount starts here. Go back to the notes for cash that donors limited to long-term purposes.\n- **Investments, buildings, and the mortgage.** Their balances only confirm transactions already described.",
       "followups": [
-        "Which restrictions make a gift a financing inflow?",
-        "How does the indirect method treat noncash gifts?",
-        "What cash is shown apart from cash equivalents?"
+        "What makes a purpose long-term for cash flow reporting?",
+        "How does a business's statement of cash flows compare?",
+        "How are losses on investments treated in the reconciliation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00014.tbs-concept": 2,
-    "TBS-FAR-00014.tbs-steps": 2,
-    "TBS-FAR-00014.tbs-exhibits": 2
+    "TBS-FAR-00014.tbs-concept": 3,
+    "TBS-FAR-00014.tbs-steps": 3,
+    "TBS-FAR-00014.tbs-exhibits": 3
   }
 }

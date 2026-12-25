@@ -3,45 +3,45 @@
   "hash": "7271adb7a97c",
   "answers": [
     {
-      "id": "TBS-FAR-00037.tbs-concept.v2",
+      "id": "TBS-FAR-00037.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Under the effective interest method, interest expense is the bonds' carrying amount times the market rate at issue.\n\n- **Expense.** Multiply the carrying amount at the start of the period by the half-year market rate.\n- **Discount.** When expense exceeds the cash coupon, the difference amortizes the discount and raises the carrying amount. Expense therefore grows each period.\n- **Straight-line.** It spreads the discount evenly, so it amortizes too much early on. A material difference must be corrected.\n- **Corrections.** An error found before a year's books are closed is corrected in that year's own accounts.\n\nWhitcombe used straight-line in Year 1, and it has not yet closed that year's books. See [Amortizing a Discount or Premium](/far/liabilities/long-term-liabilities-and-bonds#amortizing-a-discount-or-premium).",
+      "text": "The effective interest method charges a borrower the same rate on what it owes in every period. Investors who paid less than face value for a bond earn more than the coupon, because they also collect the discount at maturity. That extra return is a cost of borrowing, so it goes to interest expense over the life of the bonds.\n\n- **Interest expense.** Multiply the carrying amount at the start of the period by the market rate at issue. That rate never changes, even if market rates do later. With semiannual interest, use half the yearly rate for each half-year.\n- **Discount amortization.** Cash interest is face value times the stated rate. The amount by which expense exceeds the cash amortizes the discount and raises the carrying amount. The next period starts from that larger amount, so its expense is larger too.\n- **Straight-line method.** It takes the same slice of discount every period. For a discount bond, that is too much early on and too little later. GAAP allows it only when the results are not materially different.\n- **Correcting an error.** What to adjust depends on when the error is found. While a year's books are open, the company fixes that year's own accounts. An error found after the statements were issued is corrected through opening retained earnings.\n\nThree facts matter most for Whitcombe: the yield when the bonds were issued, what the auditor concluded about the difference between the two methods, and whether Year 1 has been closed. See [Amortizing a Discount or Premium](/far/liabilities/long-term-liabilities-and-bonds#amortizing-a-discount-or-premium).",
       "followups": [
-        "Why is the bond issued at a discount?",
-        "When is straight-line amortization acceptable?",
-        "How are errors in closed years corrected?"
+        "How does interest expense change on a premium bond?",
+        "How do debt issue costs affect the effective rate?",
+        "How is a bond's issue price computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00037.tbs-steps.v1",
+      "id": "TBS-FAR-00037.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **First half of Year 1 (B2).** The Bond Terms and Closing Statement gives a 4% half-year yield, so expense is $2,650,431 × 4% = $106,017. The excess over the $90,000 coupon, $16,017, raises the carrying amount to $2,666,448.\n2. **Second half (B3, B4).** Expense is $2,666,448 × 4% = $106,658. Adding the $16,658 amortization gives a year-end carrying amount of $2,683,106.\n3. **Year 2 (B5, B6).** The first half is $2,683,106 × 4% = $107,324, raising the balance to $2,700,430. The second is $108,017, for total expense of $215,341. The year-end balance is $2,700,430 + $18,017 = $2,718,447.\n4. **Correction (entry 1).** The draft recorded $223,696 of Year 1 expense, but the correct total is $212,675. Debit Discount on bonds payable and credit Interest expense for $11,021.\n5. **June 30, Year 2 payment (entry 2).** Expense is the $107,324 first-half figure. Cash paid is the $90,000 coupon, and the difference amortizes the discount.\n\n```journal\nDr. Interest expense[x] 107,324\nCr. Discount on bonds payable[cl] 17,324\nCr. Cash[a] 90,000\n```",
+      "text": "1. **Cash interest, used throughout.** The Bond Terms and Closing Statement gives a 6% coupon on $3,000,000, paid twice a year: $3,000,000 × 6% × 6/12 = $90,000. The market yield for each half-year is 4%.\n2. **First half of Year 1 (B2).** The carrying amount starts at the proceeds, not at face value: $2,650,431 × 4% = **$106,017**. The excess over the coupon, $106,017 - $90,000 = $16,017, amortizes the discount. The carrying amount becomes $2,650,431 + $16,017 = $2,666,448.\n3. **Second half of Year 1 (B3).** Apply the same 4% to the new balance: $2,666,448 × 4% = **$106,658**.\n4. **Carrying amount, end of Year 1 (B4).** Amortization is $106,658 - $90,000 = $16,658, so the balance is $2,666,448 + $16,658 = **$2,683,106**. The draft shows $2,694,127, because straight-line amortizes a discount too fast at the start.\n5. **Year 2 interest expense (B5).** Work each half on its own. The first is $2,683,106 × 4% = $107,324, which raises the balance by $17,324 to $2,700,430. The second is $2,700,430 × 4% = $108,017. Together they are **$215,341**. Taking 8% of the opening balance would miss the growth at midyear.\n6. **Carrying amount, end of Year 2 (B6).** Add the second half's amortization: $2,700,430 + ($108,017 - $90,000) = **$2,718,447**.\n7. **Correction (entry 1).** The Draft Amortization Schedule was posted with $223,696 of interest expense. The right amount is $106,017 + $106,658 = $212,675, so expense is too high by $223,696 - $212,675 = $11,021. The discount was amortized by the same amount too much, so put it back:\n\n```journal\nDec 31, Year 1\nDr. Discount on bonds payable[cl] 11,021\nCr. Interest expense[x] 11,021\n```\n\nThe Year 1 books are still open, so the credit goes to interest expense, not to retained earnings. Cash is not touched, because the coupons were paid and recorded correctly.\n\n8. **Payment on June 30, Year 2 (entry 2).** Expense is the $107,324 from the first half of Year 2, cash is the $90,000 coupon, and the $17,324 difference amortizes the discount. Nothing goes to interest payable, because the period ends on the payment date:\n\n```journal\nJun 30, Year 2\nDr. Interest expense[x] 107,324\nCr. Discount on bonds payable[cl] 17,324\nCr. Cash[a] 90,000\n```",
       "followups": [
-        "Why does interest expense rise each period?",
-        "Why is the correction not to retained earnings?",
-        "What is the carrying amount at maturity?"
+        "What would the carrying amount be at maturity?",
+        "What if the interest dates did not match year-end?",
+        "What if Whitcombe redeemed the bonds at 102 in Year 6?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00037.tbs-exhibits.v2",
+      "id": "TBS-FAR-00037.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Bond Terms and Closing Statement.** Use the proceeds as the starting carrying amount, the 6% rate for the cash coupon, and the market yield for expense. Halve both annual rates. Decide whether the redemption option affects anything here.\n\n**Draft Amortization Schedule.** This shows what was posted, so compare it with your effective interest figures for entry 1. Its interest expense and discount amortization are the amounts in the ledger.\n\n**Email from Engagement Senior.** It sets the method, asks for Year 2 amounts, and says the Year 1 difference is material. Check whether Year 1 has been closed, because that decides which accounts entry 1 uses.",
+      "text": "**Bond Terms and Closing Statement.** This gives everything the effective interest schedule needs.\n\n- **Proceeds received.** This is the carrying amount on the first day. With no debt issue costs, nothing is taken off it.\n- **Face amount and stated rate.** Together they give the cash paid on each interest date, which is the same every time. Remember to take half a year's interest.\n- **Market yield at issue.** This is the rate for interest expense. The table also states it for each half-year, so use that figure on the balance at the start of each period.\n- **Issue and maturity dates.** The bonds were issued on the first day of the fiscal year, so interest periods and fiscal years line up. Consider whether that leaves any interest to accrue at year-end.\n- **Optional redemption.** It cannot be used until after Year 5, so it changes no answer.\n\n**Draft Amortization Schedule.** This shows what is already in the ledger. It is the starting point for the first entry, not a source for the response table.\n\n- **Year 1 total row.** Set its interest expense and discount amortization beside the totals from your own schedule. The two differences should agree with each other.\n- **Carrying amount column.** Use the last figure as a check: the ledger balance, adjusted by your entry, should equal your December 31 figure.\n- **Cash interest column.** Check whether it needs any correction before you decide which accounts belong in the entry.\n\n**Email from Engagement Senior.** This explains why the work is needed.\n\n- **Materiality.** The conclusion decides whether the straight-line amounts may stand.\n- **Timing.** The email asks for the change before the books are closed. Read that with the task's statement about Whitcombe's Year 1 books and statements, and use both to decide which accounts the correction touches.\n- **Year 2 amounts.** The request is the reason for the last two rows of the table. Carry your schedule forward two more half-years, rounding each amount as the task says.",
       "followups": [
-        "How does the effective interest method work?",
-        "How are bond discounts shown on the balance sheet?",
-        "How is an interest payment on discount bonds recorded?"
+        "How are unamortized issue costs shown on the balance sheet?",
+        "When is interest accrued at year-end on bonds?",
+        "How are bonds issued between interest dates recorded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00037.tbs-concept": 2,
-    "TBS-FAR-00037.tbs-steps": 1,
-    "TBS-FAR-00037.tbs-exhibits": 2
+    "TBS-FAR-00037.tbs-concept": 3,
+    "TBS-FAR-00037.tbs-steps": 2,
+    "TBS-FAR-00037.tbs-exhibits": 3
   }
 }
