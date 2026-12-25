@@ -1,6 +1,6 @@
 # Progress on the TCP series
 
-What is written, checked by somebody other than its writer, and looked at on its contact sheets. No video here is voiced or rendered yet: these are drafts.
+What is written, checked by somebody other than its writer, and looked at on its contact sheets. Five videos are voiced: 1.1, 5.4, 9.3, 12.2, and 12.3. The other 74 are drafts, and [PROGRESS.md](../PROGRESS.md) says how to voice them.
 
 ## 0. Start here
 
