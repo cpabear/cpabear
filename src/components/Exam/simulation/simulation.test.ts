@@ -2,8 +2,9 @@ import { describe, expect, it } from "vitest";
 
 import { formatNumber, parseEntry } from "./format";
 import {
-  PANE_WIDTH,
-  WORKSPACE_TOP,
+  BOOK_PANE,
+  EXAM_PANE,
+  bottomMargin,
   cascadeRect,
   clampPosition,
   popoverSide,
@@ -189,10 +190,34 @@ describe("exhibit window layout", () => {
     const small = { width: 1366, height: 768 };
     const area = workspace(small);
     expect(area).toEqual({ left: 539, top: 312, width: 820, height: 446 });
-    expect(area.left).toBeLessThan(PANE_WIDTH);
-    expect(area.top).toBeGreaterThan(WORKSPACE_TOP);
+    expect(area.left).toBeLessThan(EXAM_PANE.right);
+    expect(area.top).toBeGreaterThan(EXAM_PANE.top);
     expect(cascadeRect(0, small)).toEqual({ left: 539, top: 312, width: 820, height: null });
     expect(tileRects(2, small).map((r) => r.left)).toEqual([539, 949]);
+  });
+
+  it("starts the workspace at the card's own margin in the book's look", () => {
+    const room = { width: 1920, height: 1024 };
+    expect(workspace(room, BOOK_PANE)).toEqual({ left: 1012, top: 12, width: 901, height: 1002 });
+    expect(cascadeRect(1, room, BOOK_PANE)).toEqual({ left: 1047, top: 47, width: 820, height: null });
+    expect(tileRects(1, room, BOOK_PANE)).toEqual([workspace(room, BOOK_PANE)]);
+  });
+
+  it("leaves a gap between tiled windows in the book's look", () => {
+    const [first, second, third] = tileRects(3, { width: 1920, height: 1024 }, BOOK_PANE);
+    expect(second.left - (first.left + first.width)).toBe(8);
+    expect(third.top - (first.top + first.height)).toBe(8);
+    expect(second.left + second.width).toBe(1913);
+    expect([second, third].map((r) => r.top + r.height)).toEqual([1014, 1014]);
+  });
+
+  it("keeps the card's foot clear in the book's look, when windows lie over the task", () => {
+    const laptop = { width: 1440, height: 844 };
+    const area = workspace(laptop, BOOK_PANE);
+    expect(area.left).toBeLessThan(BOOK_PANE.right);
+    expect(area.top + area.height).toBe(844 - 66);
+    expect(bottomMargin(laptop, BOOK_PANE)).toBe(66);
+    expect(bottomMargin(laptop)).toBe(10);
   });
 
   it("keeps a window on the smallest screen the exam is laid out for", () => {

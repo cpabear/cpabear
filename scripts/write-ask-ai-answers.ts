@@ -355,7 +355,7 @@ type Job = {
 /** The presets a question gets, as the panel offers them. */
 function presetsFor(id: string, question: Question): SavedPreset[] {
   if (question.kind === "flashcard") {
-    return flashcardPresets({ turned: true, calculation: question.calculation });
+    return flashcardPresets(question.calculation);
   }
   if (question.kind === "simulation") return SIMULATION_PRESETS;
   const calculation = isCalculationChoices(question.choices.map((choice) => choice.text));

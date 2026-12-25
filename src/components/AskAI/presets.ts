@@ -92,8 +92,8 @@ export const SIMULATION_PRESETS: SimulationPreset[] = [
  *  numbers, or only on the rest. */
 export type FlashcardPreset = Omit<Preset, "when"> & { when?: "calculation" | "words" };
 
-// Each card gets three, once it is turned over: all of them would give away
-// the answer of a card that is still face up.
+// Each card gets three, whichever side is up. Their answers give the back of
+// the card away, which the panel says while the card is face up.
 export const FLASHCARD_PRESETS: FlashcardPreset[] = [
   {
     id: "card-detail",
@@ -123,21 +123,12 @@ export const FLASHCARD_PRESETS: FlashcardPreset[] = [
   },
 ];
 
-/** What decides which presets a flashcard gets. */
-export type CardFacts = {
-  /** Whether it is turned over, with its answer showing. */
-  turned: boolean;
-  /** Whether it is worked with numbers (isCalculationCard). */
-  calculation: boolean;
-};
-
-/** A flashcard's presets, in order. */
-export function flashcardPresets({ turned, calculation }: CardFacts): FlashcardPreset[] {
-  return turned
-    ? FLASHCARD_PRESETS.filter(
-        (preset) => !preset.when || (preset.when === "calculation") === calculation,
-      )
-    : [];
+/** A flashcard's presets, in order. `calculation` says whether it is worked
+ *  with numbers (isCalculationCard). */
+export function flashcardPresets(calculation: boolean): FlashcardPreset[] {
+  return FLASHCARD_PRESETS.filter(
+    (preset) => !preset.when || (preset.when === "calculation") === calculation,
+  );
 }
 
 const FIGURE = /\d+(?:,\d{3})*(?:\.\d+)?/g;

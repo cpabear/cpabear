@@ -1,0 +1,1342 @@
+/*
+ * The exam view in the book's look, the default: one bar at the top
+ * (components/Bar.tsx), and under it the question on a card, in Inter and the
+ * book's quiet grays. It is set over the CPA exam's look: exam.css and
+ * simulation.css lay everything out, and this changes how it looks.
+ *
+ * Every selector starts with both of the root's classes, so that a rule here
+ * wins over the one it answers whichever stylesheet the page loads last. That
+ * includes the ones for phones, which are here again at the end.
+ *
+ * The keys of the calculator and everything in the spreadsheet are the exam's in
+ * both looks: only the frames of their windows change.
+ */
+.exam.exam--book {
+  --book-ink: #1f2937;
+  --book-quiet: #6b7280;
+  --book-rule: #e3e6e8;
+  --book-fill: #f5f7f8;
+  --book-shadow: 0 0 0 1px rgb(17 24 39 / 0.05), 0 1px 3px rgb(17 24 39 / 0.09);
+
+  /* The exam's colors, as this look has them: its teal is the ink, and its
+     orange, on what is hovered or open, the book's link color. */
+  --exam-teal: var(--book-ink);
+  --exam-teal-dark: #111827;
+  --exam-orange: var(--exam-book-link);
+  --exam-orange-dark: var(--book-ink);
+  --exam-orange-deep: #111827;
+  --exam-rust: var(--book-ink);
+  --exam-page: #f1f3f4;
+  --exam-red: var(--cpab-wrong);
+  --exam-condensed: var(--exam-book-font);
+  --exam-focus: 2px solid var(--exam-book-link);
+
+  /* For the book's components in a question, such as a journal entry. */
+  --ifm-font-family-base: var(--exam-book-font);
+  --ifm-font-color-base: #111827;
+  --ifm-color-primary: var(--exam-book-link);
+
+  color: #111827;
+  font-family: var(--exam-book-font);
+  letter-spacing: -0.01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+.exam.exam--book :is(b, strong, th) {
+  font-weight: 600;
+}
+
+/* A solid action: Try again, and Confirm. */
+.exam.exam--book .exam-button {
+  height: 34px;
+  padding: 0 14px;
+  border-radius: 6px;
+  background: var(--book-ink);
+  font: 500 14px/34px var(--exam-book-font);
+  letter-spacing: inherit;
+  text-transform: none;
+  box-shadow: none;
+}
+
+@media (hover: hover) {
+  .exam.exam--book .exam-button:hover {
+    background: #374151;
+  }
+}
+
+/* ---- Question numbers ------------------------------------------------- */
+
+.exam.exam--book .exam-pager {
+  font-variant-numeric: tabular-nums;
+}
+
+.exam.exam--book .exam-pager:not(.exam-pager--rows) {
+  align-items: center;
+  height: 42px;
+  padding: 2px 0 0;
+}
+
+.exam.exam--book .exam-pager--rows {
+  padding: 9px 0 8px;
+}
+
+.exam.exam--book .exam-pager__item {
+  justify-content: center;
+}
+
+.exam.exam--book .exam-pager .exam-pager__link {
+  min-width: 26px;
+  padding: 0 4px;
+  border-radius: 6px;
+  color: var(--book-ink);
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: 0;
+  text-align: center;
+}
+
+.exam.exam--book .exam-pager .exam-pager__link--attempted {
+  color: #666d7a;
+  font-weight: 400;
+}
+
+@media (hover: hover) {
+  .exam.exam--book
+    .exam-pager
+    .exam-pager__link:not(.exam-pager__link--current, .exam-pager__link--flagged):hover {
+    background: #e2e6e9;
+  }
+}
+
+/* A number with a reminder is marked as with a highlighter, in place of the flag. */
+.exam.exam--book .exam-pager .exam-pager__link--flagged {
+  background: var(--cpab-highlight);
+  color: #1c1e21;
+}
+
+.exam.exam--book .exam-pager .exam-pager__link--current {
+  background: var(--book-ink);
+  color: #fff;
+  font-weight: 500;
+}
+
+.exam.exam--book .exam-pager .exam-pager__link--current.exam-pager__link--flagged {
+  color: var(--cpab-highlight);
+}
+
+.exam.exam--book .exam-pager__flag {
+  display: none;
+}
+
+/* ---- The question card ------------------------------------------------ */
+
+.exam.exam--book .exam-card {
+  margin-bottom: 12px;
+  border-left: 0;
+  border-radius: 8px;
+  box-shadow: var(--book-shadow);
+}
+
+.exam--book .exam-card__head {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+  height: 52px;
+  padding: 0 24px;
+}
+
+.exam--book .exam-card__name {
+  font-weight: 600;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.exam--book .exam-card__name span {
+  margin-left: 1px;
+  color: var(--book-quiet);
+  font-weight: 400;
+}
+
+.exam.exam--book .exam-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: var(--book-quiet);
+}
+
+.exam--book .exam-mark svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.75;
+}
+
+@media (hover: hover) {
+  .exam.exam--book .exam-mark:hover {
+    background: var(--book-fill);
+    color: var(--book-ink);
+  }
+}
+
+.exam.exam--book .exam-mark--set {
+  color: #1c1e21;
+}
+
+.exam--book .exam-mark--set svg {
+  fill: var(--cpab-highlight);
+}
+
+.exam.exam--book .exam-ask {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 34px;
+  margin: 0 -10px 0 auto;
+  padding: 0 10px;
+  border-radius: 6px;
+  color: var(--exam-book-link);
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.exam--book .exam-ask img {
+  width: 19px;
+  height: auto;
+}
+
+@media (hover: hover) {
+  .exam.exam--book .exam-ask:hover {
+    background: var(--book-fill);
+  }
+}
+
+.exam.exam--book .exam-card__body {
+  padding: 0 24px 0 9px;
+}
+
+.exam.exam--book .exam-card__loading {
+  margin: 14px 0 0 68px;
+  color: var(--book-quiet);
+}
+
+.exam.exam--book .exam-card__footer {
+  gap: 10px;
+  height: 60px;
+  padding: 0 24px;
+}
+
+.exam.exam--book .exam-card--tbs .exam-card__footer {
+  height: 52px;
+}
+
+.exam.exam--book .exam-step {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 34px;
+  padding: 0 8px;
+  border-radius: 6px;
+  color: #374151;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.exam--book .exam-step svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.75;
+}
+
+@media (hover: hover) {
+  .exam.exam--book .exam-step:not(:disabled):hover {
+    background: var(--book-fill);
+    color: #111827;
+  }
+}
+
+.exam.exam--book .exam-step:disabled {
+  color: #b6bcc4;
+}
+
+.exam.exam--book .exam-card__retry {
+  right: 24px;
+  bottom: auto;
+}
+
+/* ---- Multiple choice -------------------------------------------------- */
+
+.exam.exam--book .exam-mcq {
+  font-family: var(--exam-book-font);
+  font-size: calc(16px * var(--cpab-text-scale));
+  line-height: 1.6;
+  letter-spacing: -0.01em;
+  word-spacing: normal;
+}
+
+.exam.exam--book .exam-mcq__stem {
+  max-width: 820px;
+  margin: 14px 0 0 68px;
+}
+
+.exam.exam--book .exam-prose :is(th, td) {
+  padding-block: 5px;
+}
+
+.exam.exam--book :is(.exam-note, .exam-explanation) .exam-prose :is(th, td) {
+  padding-block: 8px;
+}
+
+.exam.exam--book .exam-prose a {
+  color: var(--exam-book-link);
+}
+
+.exam.exam--book .exam-prose :is(pre, pre code, pre span) {
+  font: calc(13.5px * var(--cpab-text-scale)) / 1.55 var(--ifm-font-family-monospace);
+}
+
+/* The first row of choices stays where it is once the rows gain their padding. */
+.exam.exam--book .exam-mcq__options {
+  margin-left: 66px;
+  padding-top: 26px;
+}
+
+.exam.exam--book .exam-mcq--answered .exam-mcq__options {
+  padding-top: 14px;
+}
+
+.exam.exam--book .exam-mcq__radio {
+  margin-top: calc(12.5px * var(--cpab-text-scale) - 6.5px);
+}
+
+/* The book's ring from the start, in the place its mark will have. */
+.exam.exam--book .exam-mcq__radio input {
+  position: absolute;
+  inset: calc(50% - 8px);
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1.5px #8b929d;
+  appearance: none;
+}
+
+@media (hover: hover) {
+  .exam.exam--book .exam-mcq:not(.exam-mcq--answered) .exam-mcq__option:hover input {
+    box-shadow: inset 0 0 0 1.5px var(--cpab-link-accent);
+  }
+
+  .exam.exam--book .exam-mcq:not(.exam-mcq--answered) .exam-mcq__option label:hover {
+    color: var(--exam-book-link);
+  }
+}
+
+.exam.exam--book .exam-explanation {
+  margin-left: 68px;
+}
+
+/* ---- Tool windows ----------------------------------------------------- */
+
+.exam.exam--book .exam-window {
+  border: 0;
+  border-radius: 8px;
+  box-shadow:
+    0 0 0 1px rgb(17 24 39 / 0.08),
+    0 8px 24px rgb(17 24 39 / 0.16);
+}
+
+.exam.exam--book .exam-window__titlebar {
+  align-items: center;
+  gap: 6px;
+  border-bottom: 1px solid #e8ebed;
+  border-radius: 8px 8px 0 0;
+  background: #fff;
+  color: #111827;
+}
+
+.exam.exam--book .exam-window__title {
+  margin: 0;
+  padding-left: 14px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* A drawn x (lucide's) in place of the character. */
+.exam.exam--book .exam-window .exam-window__close {
+  position: relative;
+  width: 28px;
+  height: 28px;
+  margin: 0 6px 0 auto;
+  border-radius: 50%;
+  background: none;
+  color: #4b5563;
+  font-size: 0;
+}
+
+.exam.exam--book .exam-window .exam-window__close::after {
+  position: absolute;
+  inset: calc(50% - 9px);
+  background: currentColor;
+  content: "";
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.75' stroke-linecap='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}
+
+@media (hover: hover) {
+  .exam.exam--book .exam-window .exam-window__close:hover {
+    background: #eef1f3;
+    color: #111827;
+  }
+}
+
+/* The spreadsheet's way out keeps its name, which says that nothing is lost. */
+.exam.exam--book .exam-window .exam-window__save {
+  height: 28px;
+  margin: 0 6px 0 auto;
+  padding: 0 10px;
+  border-radius: 6px;
+  background: none;
+  color: #374151;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 28px;
+  text-transform: none;
+}
+
+@media (hover: hover) {
+  .exam.exam--book .exam-window .exam-window__save:hover {
+    background: #eef1f3;
+    color: #111827;
+  }
+}
+
+.exam.exam--book .exam-window__sizer--se {
+  background: linear-gradient(
+    135deg,
+    transparent 0 50%,
+    #9ca3af 50% 56%,
+    transparent 56% 68%,
+    #9ca3af 68% 74%,
+    transparent 74%
+  );
+}
+
+.exam.exam--book .ss {
+  letter-spacing: normal;
+  border-radius: 0 0 6px 6px;
+}
+
+.exam.exam--book .exam-window--calculator {
+  top: 54px;
+  left: calc(100cqw - 455px);
+}
+
+/* The keys keep the exam's colors and typefaces. */
+.exam.exam--book .exam-calc {
+  --exam-teal: #043a4e;
+  --exam-condensed: "Roboto Condensed", "Arial Narrow", sans-serif;
+
+  border-radius: 0 0 8px 8px;
+  font-family: Roboto, Arial, sans-serif;
+  letter-spacing: normal;
+}
+
+.exam.exam--book .exam-calc b {
+  font-weight: 700;
+}
+
+/* ---- Help ------------------------------------------------------------- */
+
+.exam.exam--book .exam-window--help {
+  top: 12px;
+  right: 12px;
+  width: 860px;
+  max-width: calc(100cqw - 24px);
+  height: min(720px, 100cqh - 24px);
+}
+
+.exam.exam--book .exam-help {
+  font-family: var(--exam-book-font);
+}
+
+.exam.exam--book .exam-help__topics {
+  width: 232px;
+  margin: 12px 0 12px 12px;
+  padding: 6px;
+  border-radius: 6px;
+  background: var(--book-fill);
+  font-size: 14px;
+}
+
+.exam.exam--book .exam-help__topics button {
+  padding: 7px 10px;
+  border: 0;
+  border-radius: 6px;
+  color: #374151;
+  line-height: 18px;
+}
+
+@media (hover: hover) {
+  .exam.exam--book .exam-help__topics button:hover {
+    color: #111827;
+    text-decoration: none;
+  }
+}
+
+.exam.exam--book .exam-help__topics button[aria-current] {
+  background: #fff;
+  color: #111827;
+  font-weight: 500;
+  text-decoration: none;
+  box-shadow: 0 1px 2px rgb(17 24 39 / 0.1);
+}
+
+.exam.exam--book .exam-help__topic {
+  padding: 16px 24px 28px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.exam.exam--book .exam-help__topic h2 {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+.exam.exam--book .exam-help__topic :is(p, ul) {
+  margin: 12px 0;
+}
+
+.exam.exam--book .exam-help__topic ul {
+  padding-left: 22px;
+}
+
+.exam.exam--book .exam-help__topic li + li {
+  margin-top: 6px;
+}
+
+.exam.exam--book .exam-help__back {
+  color: var(--exam-book-link);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* ---- Overview --------------------------------------------------------- */
+
+.exam.exam--book .exam-backdrop--light {
+  background: rgb(17 24 39 / 0.18);
+}
+
+.exam.exam--book .exam-backdrop--heavy {
+  background: rgb(17 24 39 / 0.32);
+}
+
+.exam.exam--book .exam-overview {
+  top: 12px;
+  left: max(12px, 50% - 380px);
+  width: 760px;
+  max-width: calc(100cqw - 24px);
+  max-height: calc(100cqh - 24px);
+}
+
+.exam.exam--book .exam-overview__body {
+  padding: 6px 8px 8px;
+}
+
+.exam.exam--book .exam-overview__row {
+  gap: 8px;
+  align-items: center;
+  padding: 0 14px 0 6px;
+  border-radius: 6px;
+  color: #111827;
+  font-size: 14px;
+}
+
+.exam.exam--book .exam-overview__row :is(.exam-overview__number, .exam-overview__text) {
+  padding-top: 0;
+  background: none;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 36px;
+}
+
+.exam.exam--book .exam-overview__number {
+  width: 48px;
+  padding: 0;
+}
+
+.exam.exam--book .exam-overview__digits {
+  min-width: 26px;
+  padding: 0 5px;
+  border-radius: 6px;
+  color: var(--book-ink);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  line-height: 24px;
+  text-align: center;
+}
+
+.exam.exam--book .exam-overview__text {
+  padding: 0;
+}
+
+/* As in the numbers over the question: quieter once answered, lit by a
+   reminder, and dark for the one on the screen. */
+.exam.exam--book .exam-overview__row--attempted :is(.exam-overview__digits, .exam-overview__text) {
+  color: #666d7a;
+  font-weight: 400;
+}
+
+.exam.exam--book .exam-overview__row--flagged .exam-overview__digits {
+  background: var(--cpab-highlight);
+  color: #1c1e21;
+}
+
+.exam.exam--book .exam-overview__row--current .exam-overview__digits {
+  background: var(--book-ink);
+  color: #fff;
+}
+
+.exam.exam--book .exam-overview__row--current.exam-overview__row--flagged .exam-overview__digits {
+  color: var(--cpab-highlight);
+}
+
+.exam.exam--book .exam-overview__flag {
+  display: none;
+}
+
+@media (hover: hover) {
+  .exam.exam--book .exam-overview__row:hover {
+    background: var(--book-fill);
+  }
+
+  .exam.exam--book .exam-overview__row:hover .exam-overview__text {
+    text-decoration: none;
+  }
+}
+
+/* ---- Simulations ------------------------------------------------------ */
+
+.exam.exam--book .exam-items--tbs > nav {
+  width: 1016px;
+}
+
+.exam.exam--book .exam-card.exam-card--tbs {
+  margin: 0 0 12px 12px;
+}
+
+.exam.exam--book .exam-sim {
+  margin: 0 12px;
+}
+
+.exam.exam--book .exam-sim {
+  font-size: 15.5px;
+  line-height: 1.55;
+}
+
+.exam.exam--book :is(.exam-sim__task, .exam-exhibit__body) {
+  font-size: calc(15.5px * var(--cpab-text-scale));
+  line-height: 1.55;
+}
+
+.exam.exam--book :is(.exam-doc__fields, .exam-doc__table) th {
+  font-weight: 600;
+}
+
+.exam.exam--book .exam-doc__table :is(th, td) {
+  border-color: #b8bdc4;
+}
+
+.exam.exam--book .exam-doc__table th {
+  line-height: 1.4;
+}
+
+.exam.exam--book .exam-doc__table.exam-key tbody th {
+  font-weight: 400;
+}
+
+.exam.exam--book .exam-doc :is(.exam-key__score, .exam-key__answer),
+.exam.exam--book .exam-key__journal h3 {
+  font-weight: 600;
+}
+
+.exam.exam--book .exam-key__mark--right {
+  color: var(--cpab-right);
+}
+
+.exam.exam--book .exam-exhibits {
+  --exam-sim-bar: var(--book-fill);
+
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 6px;
+}
+
+.exam.exam--book .exam-exhibits__title {
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: none;
+}
+
+.exam.exam--book .exam-exhibits__tools {
+  top: 10px;
+  right: 14px;
+  align-items: center;
+}
+
+.exam.exam--book .exam-exhibits__tool {
+  margin: 0;
+}
+
+.exam.exam--book .exam-exhibits__tool svg {
+  width: 18px;
+  height: 18px;
+}
+
+.exam.exam--book .exam-exhibits__tool--close {
+  width: auto;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.exam.exam--book .exam-exhibits__tool:disabled {
+  color: #b6bcc4;
+}
+
+.exam.exam--book .exam-exhibits__link {
+  line-height: 20px;
+}
+
+.exam.exam--book .exam-exhibits__link svg {
+  width: 13px;
+  margin-right: 7px;
+}
+
+.exam.exam--book .exam-exhibits__link span {
+  text-underline-offset: 0.15em;
+}
+
+.exam.exam--book .exam-sim__workspace {
+  display: none;
+}
+
+.exam.exam--book .exam-exhibit__body {
+  padding: 16px 20px 4px;
+}
+
+.exam.exam--book .exam-exhibit__edge--se {
+  padding: 0 3px 3px 0;
+  color: #9ca3af;
+}
+
+/* ---- Responses -------------------------------------------------------- */
+
+.exam.exam--book :is(.exam-grid, .exam-journal__table) {
+  line-height: 1.4;
+}
+
+.exam.exam--book :is(.exam-grid, .exam-journal__table) :is(th, td) {
+  border-color: #b8bdc4;
+}
+
+.exam.exam--book .exam-grid :is(.exam-grid__letters > *, .exam-grid__number) {
+  color: var(--book-quiet);
+  font-style: normal;
+  font-size: calc(13px * var(--cpab-text-scale));
+}
+
+.exam.exam--book .exam-grid .exam-grid__head,
+.exam.exam--book .exam-journal__table th {
+  background: #eef1f3;
+  font-weight: 600;
+}
+
+@media (hover: hover) {
+  .exam.exam--book .exam-cell__button:not(:disabled):hover::after {
+    background: rgb(17 24 39 / 0.05);
+    box-shadow: none;
+  }
+}
+
+.exam.exam--book .exam-cell__hint {
+  color: var(--book-quiet);
+  font-style: normal;
+  font-size: 14px;
+}
+
+.exam.exam--book .exam-cell--active {
+  background: #eef1f3;
+  box-shadow: inset 0 0 0 1.5px var(--exam-book-link);
+}
+
+.exam.exam--book .exam-journal__none {
+  padding-block: 0;
+  border-color: #b8bdc4;
+}
+
+/* In line with its table, which the exam's is not. */
+@container exam (min-width: 1010.1px) and (min-height: 500.1px) {
+  .exam.exam--book .exam-journal__none {
+    min-height: 34px;
+    margin-left: 8px;
+  }
+}
+
+.exam.exam--book :is(.exam-optionlist, .exam-review, .exam-journal) input {
+  accent-color: var(--exam-book-link);
+}
+
+/* Reset, Cancel, and Accept, at the foot of what a response opens. */
+.exam.exam--book .exam-actions {
+  align-items: center;
+  background: none;
+  font-family: var(--exam-book-font);
+  letter-spacing: -0.01em;
+  text-transform: none;
+}
+
+.exam.exam--book .exam-actions--large {
+  height: 56px;
+  padding: 0 12px;
+  border-top: 1px solid #e8ebed;
+}
+
+.exam.exam--book .exam-actions--medium {
+  height: 46px;
+  padding: 0 8px;
+  border-top: 1px solid #e8ebed;
+}
+
+.exam.exam--book .exam-actions--small {
+  margin-top: 8px;
+  padding: 0;
+  border-top: 0;
+}
+
+.exam.exam--book .exam-actions .exam-actions__left,
+.exam.exam--book .exam-actions .exam-actions__right {
+  align-items: center;
+}
+
+.exam.exam--book .exam-actions button {
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 32px;
+  letter-spacing: inherit;
+  text-transform: none;
+}
+
+.exam.exam--book .exam-actions--small button {
+  height: 28px;
+  padding: 0 8px;
+  font-size: 13px;
+  line-height: 28px;
+}
+
+.exam.exam--book .exam-actions :is(.exam-actions__reset, .exam-actions__cancel) {
+  background: none;
+  color: #374151;
+  text-decoration: none;
+}
+
+.exam.exam--book .exam-actions .exam-actions__left button {
+  margin-left: -4px;
+}
+
+@media (hover: hover) {
+  .exam.exam--book .exam-actions :is(.exam-actions__reset, .exam-actions__cancel):not(:disabled):hover {
+    background: #eef1f3;
+    color: #111827;
+  }
+}
+
+.exam.exam--book .exam-actions .exam-actions__accept {
+  background: var(--book-ink);
+}
+
+@media (hover: hover) {
+  .exam.exam--book .exam-actions .exam-actions__accept:not(:disabled):hover {
+    background: #374151;
+  }
+}
+
+.exam.exam--book .exam-actions .exam-actions__bubble {
+  border-radius: 6px;
+  background: var(--book-ink);
+  font: 400 13px/18px var(--exam-book-font);
+}
+
+.exam.exam--book .exam-actions .exam-actions__bubble::before {
+  border-right-color: var(--book-ink);
+}
+
+/* The list of options, in the middle of the room, which has no toolbar in it. */
+.exam.exam--book .exam-optionlist {
+  top: 50%;
+  max-height: calc(100cqh - 24px);
+  border: 0;
+  border-radius: 8px;
+  box-shadow:
+    0 0 0 1px rgb(17 24 39 / 0.08),
+    0 8px 24px rgb(17 24 39 / 0.2);
+  font-size: calc(15px * var(--cpab-text-scale));
+  line-height: 1.5;
+}
+
+.exam.exam--book .exam-optionlist__titlebar {
+  height: 44px;
+  padding: 0 16px;
+  border-bottom: 1px solid #e8ebed;
+  border-radius: 8px 8px 0 0;
+  background: #fff;
+  color: #111827;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 43px;
+}
+
+.exam.exam--book .exam-optionlist__options {
+  margin: 14px 16px 0;
+  padding-bottom: 14px;
+}
+
+.exam.exam--book .exam-optionlist__option input {
+  margin: calc(11.5px * var(--cpab-text-scale) - 6.5px) 9px 0 0;
+}
+
+.exam.exam--book .exam-numeric {
+  width: 224px;
+  padding: 10px;
+  border: 0;
+  border-radius: 8px;
+  box-shadow:
+    0 0 0 1px rgb(17 24 39 / 0.1),
+    0 8px 24px rgb(17 24 39 / 0.2);
+}
+
+.exam.exam--book .exam-numeric__arrow {
+  display: none;
+}
+
+.exam.exam--book .exam-numeric__input {
+  height: 34px;
+  margin-bottom: 8px;
+  padding: 0 9px;
+  border: 1px solid #b8bdc4;
+  border-radius: 6px;
+}
+
+.exam.exam--book .exam-numeric__input:focus {
+  border-color: var(--exam-book-link);
+  outline: 0;
+  box-shadow: 0 0 0 1px var(--exam-book-link);
+}
+
+.exam.exam--book .exam-numeric__formatted {
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: var(--book-fill);
+}
+
+.exam.exam--book .exam-numeric__caption {
+  color: var(--book-quiet);
+  font-size: 12px;
+  line-height: 16px;
+  text-transform: none;
+}
+
+/* A draft to correct. What can be changed is in the link color. */
+.exam.exam--book .exam-review {
+  padding: 10px 16px;
+  border-color: #d5d9de;
+  border-radius: 6px;
+}
+
+.exam.exam--book .exam-review__segment {
+  color: var(--exam-book-link);
+}
+
+@media (hover: hover) {
+  .exam.exam--book .exam-review__segment:not(.exam-review__segment--open):hover {
+    color: var(--book-ink);
+  }
+}
+
+.exam.exam--book .exam-review__segment--answered {
+  font-weight: 600;
+}
+
+.exam.exam--book .exam-review__panel {
+  margin: 8px 0;
+  border-color: #d5d9de;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgb(17 24 39 / 0.08);
+  color: #111827;
+}
+
+.exam.exam--book .exam-review__panel-title {
+  padding: 8px 12px;
+  border-bottom: 1px solid #e8ebed;
+  border-radius: 8px 8px 0 0;
+  background: none;
+  color: #111827;
+  font-weight: 600;
+  font-size: calc(14px * var(--cpab-text-scale));
+  font-style: normal;
+}
+
+.exam.exam--book .exam-review__panel-title:focus-visible {
+  outline: 2px solid var(--exam-book-link);
+}
+
+/* The question asked before a journal entry is thrown away. */
+.exam.exam--book .exam-confirm {
+  width: 420px;
+  padding: 20px 24px;
+  border: 0;
+  border-radius: 8px;
+  box-shadow: 0 16px 40px rgb(17 24 39 / 0.24);
+}
+
+.exam.exam--book .exam-confirm .exam-confirm__body {
+  padding: 0;
+}
+
+.exam.exam--book .exam-confirm .exam-confirm__heading {
+  margin: 0 0 8px;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  color: #111827;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.exam.exam--book .exam-confirm .exam-confirm__body p {
+  margin: 0 0 6px;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.exam.exam--book .exam-confirm .exam-confirm__actions {
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  height: auto;
+  padding: 14px 0 0;
+  border: 0;
+  background: none;
+}
+
+.exam.exam--book .exam-confirm .exam-confirm__actions .exam-confirm__cancel {
+  height: 34px;
+  margin: 0;
+  padding: 0 12px;
+  border-radius: 6px;
+  color: #374151;
+  font: 500 14px/34px var(--exam-book-font);
+  letter-spacing: inherit;
+  text-decoration: none;
+  text-transform: none;
+}
+
+@media (hover: hover) {
+  .exam.exam--book .exam-confirm .exam-confirm__actions .exam-confirm__cancel:hover {
+    background: #eef1f3;
+  }
+}
+
+.exam.exam--book .exam-highlight-menu {
+  padding: 4px;
+  border: 0;
+  border-radius: 8px;
+  box-shadow:
+    0 0 0 1px rgb(17 24 39 / 0.08),
+    0 8px 24px rgb(17 24 39 / 0.16);
+}
+
+.exam.exam--book .exam-highlight-menu button {
+  border: 0;
+  border-radius: 5px;
+  color: #111827;
+}
+
+@media (hover: hover) {
+  .exam.exam--book .exam-highlight-menu button:is(:hover, :focus-visible) {
+    background: #eef1f3;
+  }
+}
+
+/* ---- Touch screens ---------------------------------------------------- */
+
+@media (pointer: coarse) {
+  .exam.exam--book .exam-pager:is(.exam-pager, .exam-pager--rows) {
+    height: 44px;
+    padding: 0 8px;
+  }
+
+  /* The room between the numbers takes taps too. */
+  .exam.exam--book .exam-pager .exam-pager__link {
+    position: relative;
+    min-width: 32px;
+    margin: 0 2px;
+    padding: 0 6px;
+    font-size: 14.5px;
+    line-height: 32px;
+  }
+
+  .exam.exam--book .exam-pager__link::before {
+    position: absolute;
+    inset: -6px -2px;
+    content: "";
+  }
+
+  .exam.exam--book .exam-mark {
+    width: 40px;
+    height: 40px;
+  }
+
+  .exam.exam--book :is(.exam-ask, .exam-step) {
+    height: 44px;
+  }
+
+  .exam.exam--book .exam-button,
+  .exam.exam--book .exam-confirm .exam-confirm__actions .exam-confirm__cancel {
+    height: 40px;
+    line-height: 40px;
+  }
+
+  .exam.exam--book .exam-window .exam-window__close {
+    width: 36px;
+    height: 36px;
+    margin-right: 2px;
+  }
+
+  .exam.exam--book .exam-window .exam-window__save {
+    height: 36px;
+    line-height: 36px;
+  }
+
+  .exam.exam--book .exam-overview__row :is(.exam-overview__number, .exam-overview__text) {
+    line-height: 44px;
+  }
+
+  .exam.exam--book .exam-help__topics button {
+    padding-block: 11px;
+  }
+
+  .exam.exam--book .exam-actions button {
+    height: 40px;
+    line-height: 40px;
+  }
+
+  .exam.exam--book .exam-actions--small button {
+    height: 36px;
+    line-height: 36px;
+  }
+}
+
+/* ---- Screens narrower than the task ------------------------------------ */
+
+@container exam (max-width: 1010px) or (max-height: 500px) {
+  .exam.exam--book .exam-items--tbs > nav {
+    width: 100%;
+  }
+
+  .exam.exam--book .exam-card.exam-card--tbs {
+    margin: 0 12px 12px;
+  }
+
+  .exam.exam--book .exam-exhibits__links {
+    row-gap: 2px;
+  }
+}
+
+/* ---- Phones ------------------------------------------------------------ */
+
+/* Either way up. */
+@container exam (max-width: 700px) or (max-height: 500px) {
+  .exam.exam--book .exam-window--calculator {
+    border-radius: 0;
+  }
+
+  .exam.exam--book .exam-window--calculator :is(.exam-window__titlebar, .exam-calc) {
+    border-radius: 0;
+  }
+
+  .exam.exam--book .exam-window--calculator .exam-window__title {
+    margin: 0;
+  }
+
+  .exam.exam--book .exam-calc__fold {
+    height: 26px;
+    margin: 0;
+    padding: 0 10px;
+    border: 0;
+    border-radius: 6px;
+    background: #eef1f3;
+    color: #374151;
+    font-size: 13px;
+    font-weight: 500;
+  }
+
+  .exam.exam--book .exam-calc__fold[aria-expanded="true"] {
+    background: var(--book-ink);
+    color: #fff;
+  }
+
+  .exam.exam--book .exam-card.exam-card--tbs {
+    margin: 0;
+  }
+
+  .exam--book .exam-card--tbs .exam-card__head {
+    padding: 0 16px;
+  }
+
+  .exam.exam--book .exam-sim {
+    margin: 0;
+  }
+
+  /* Windows start above the numbers' squares, so none shows over a title bar. */
+  .exam.exam--book :is(.exam-window--help, .exam-overview) {
+    top: 4px;
+    height: auto;
+    max-height: calc(100cqh - 12px);
+  }
+
+  .exam.exam--book .exam-window--help {
+    height: calc(100cqh - 12px);
+  }
+
+  .exam.exam--book .exam-window.exam-exhibit {
+    top: 4px !important;
+    max-height: calc(100cqh - 12px) !important;
+  }
+
+  .exam.exam--book .exam-exhibits {
+    padding: 8px 16px;
+    border-radius: 0;
+  }
+
+  .exam.exam--book .exam-sim__task {
+    padding: 14px 16px 0;
+  }
+
+  .exam.exam--book .exam-optionlist {
+    max-height: calc(100cqh - 16px);
+  }
+
+  .exam.exam--book .exam-optionlist__option input {
+    margin-top: 0;
+  }
+
+  .exam.exam--book .exam-numeric {
+    width: 264px;
+  }
+}
+
+@container exam (max-width: 700px) {
+  .exam.exam--book .exam-card {
+    margin: 0;
+    border-radius: 0;
+    box-shadow: 0 -1px 0 var(--book-rule);
+  }
+
+  .exam--book .exam-card__head {
+    height: 50px;
+    padding: 0 16px;
+  }
+
+  .exam.exam--book .exam-card__body {
+    padding: 0 16px;
+  }
+
+  .exam.exam--book .exam-card__loading {
+    margin: 6px 0 0;
+  }
+
+  /* Previous and Next at the two ends, with Try again between them. */
+  .exam.exam--book .exam-card .exam-card__footer {
+    height: 54px;
+    padding: 0 8px;
+    border-top: 1px solid var(--book-rule);
+  }
+
+  .exam--book .exam-step + .exam-step {
+    order: 2;
+  }
+
+  .exam.exam--book .exam-mcq__stem {
+    max-width: none;
+    margin: 6px 0 0;
+  }
+
+  .exam.exam--book .exam-mcq__options,
+  .exam.exam--book .exam-mcq--answered .exam-mcq__options {
+    margin-left: 0;
+    padding-top: 20px;
+  }
+
+  .exam.exam--book .exam-mcq__radio {
+    margin-top: calc(13px * var(--cpab-text-scale) + 1px);
+  }
+
+  .exam.exam--book .exam-mcq--answered .exam-mcq__option {
+    margin: 0 -16px;
+    padding: 2px 16px 12px;
+  }
+
+  .exam.exam--book .exam-explanation {
+    margin-left: 0;
+  }
+
+  .exam.exam--book .exam-window--calculator {
+    top: auto;
+    left: 0;
+    box-shadow: 0 -1px 0 var(--book-rule), 0 -4px 16px rgb(17 24 39 / 0.08);
+  }
+
+  .exam.exam--book .exam-window--help {
+    right: 8px;
+    width: calc(100cqw - 16px);
+    max-width: none;
+  }
+
+  .exam.exam--book .exam-help__topics {
+    width: auto;
+    margin: 12px;
+  }
+
+  .exam.exam--book .exam-help__topics button {
+    font-size: 16px;
+  }
+
+  .exam.exam--book .exam-help__topic {
+    font-size: 16px;
+  }
+
+  .exam.exam--book .exam-overview {
+    left: 8px;
+    max-width: calc(100cqw - 16px);
+  }
+
+  .exam.exam--book .exam-overview__row {
+    padding-right: 10px;
+  }
+}
+
+/* On its side, the calculator is at the right of the question. */
+@container exam (max-height: 500px) and (min-width: 520px) {
+  .exam.exam--book .exam-window--calculator {
+    top: auto;
+    left: auto;
+    box-shadow: -1px 0 0 var(--book-rule), -4px 0 16px rgb(17 24 39 / 0.08);
+  }
+}

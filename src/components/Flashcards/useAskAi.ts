@@ -1,15 +1,15 @@
 import { useEffect } from "react";
 import { setAskScreen } from "@site/src/components/AskAI/screen";
 import { onLeaveToSignIn } from "@site/src/components/AskAI/store";
-import { keepWork, takeWork } from "@site/src/components/Practice/keptWork";
+import { keepWork, useKeptWork } from "@site/src/components/Practice/keptWork";
 import type { StudyCard } from "./session";
 
 const PIECE = "flashcard";
 
 /** The card that was turned over when the reader left to sign in to Ask AI,
  *  once they are back. */
-export function takeTurned(): string | null {
-  return takeWork<string>(PIECE);
+export function useKeptTurned(): string | null {
+  return useKeptWork<string>(PIECE);
 }
 
 /**

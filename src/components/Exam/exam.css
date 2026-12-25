@@ -1,5 +1,6 @@
 /*
- * The exam interface. Dimensions are in px on purpose: the screen this follows
+ * The exam interface in the CPA exam's look. book.css sets the book's look, the
+ * default, over it. Dimensions are in px on purpose: the screen this follows
  * is a fixed desktop layout, and every number here was measured against it at
  * 1920x1080. It keeps that layout on tablets, and the end of the file
  * rearranges it for phones, which the exam itself does not run on.
@@ -12,14 +13,27 @@
  * (github.com/cpabear/testbank).
  */
 
+/* The window, in place of the site: the bar of the book's look, if it has that,
+   over the exam's room. */
+.exam-screen {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+}
+
+.exam-screen[hidden] {
+  display: none;
+}
+
 /*
- * The room the exam has: the window, less the Ask AI panel beside it
- * (custom.css). The floating windows are placed in it, and the container
+ * The room the exam has: the window, less the bar over it and the Ask AI panel
+ * beside it (custom.css). The floating windows are placed in it, and the container
  * queries and the cqw and cqh units below measure it, as screen.ts does.
  */
 .exam-frame {
   position: relative;
-  height: 100dvh;
+  flex: 1;
+  min-height: 0;
   overflow: clip;
   contain: layout;
   container: exam / size;
@@ -28,10 +42,6 @@
      reset.css gives the exam others under the same names. */
   --exam-book-link: var(--ifm-color-primary);
   --exam-book-font: var(--ifm-font-family-base);
-}
-
-.exam-frame[hidden] {
-  display: none;
 }
 
 .exam {
@@ -75,7 +85,7 @@
 }
 
 .exam :focus-visible {
-  outline: 1px dotted var(--exam-teal);
+  outline: var(--exam-focus, 1px dotted var(--exam-teal));
   outline-offset: 1px;
 }
 
@@ -112,7 +122,7 @@
   flex: none;
   height: 38px;
   /* Room for the buttons at the right: a long title gives way to them. */
-  padding-right: 310px;
+  padding-right: 346px;
   background: var(--exam-teal);
   color: var(--exam-muted);
   font-family: var(--exam-condensed);
@@ -175,6 +185,28 @@
   right: 5px;
   display: flex;
   gap: 14px;
+}
+
+/* The settings, where the reader picks this look or the book's. */
+.exam .exam-ribbon__settings {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 2px;
+  color: #fff;
+}
+
+.exam-ribbon__settings svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.75;
+}
+
+.exam .exam-ribbon__settings:hover {
+  background: #fff;
+  color: var(--exam-teal);
 }
 
 /* The way to the book's own design. Quieter than the button beside it, which the exam has too. */
@@ -307,18 +339,19 @@
   padding-right: 12px;
 }
 
-/* Ask AI, at the right end of the toolbar, apart from the exam's own tools. */
+/* Ask AI, at the right end of the toolbar, apart from the exam's own tools:
+   between a hairline at its left and the edge of the screen. */
 .exam-tools--ask {
   justify-content: flex-end;
-  padding-right: 12px;
 }
 
 .exam .exam-tool--ask {
-  width: 82px;
+  width: 94px;
 }
 
 .exam .exam-tool.exam-tool--ask {
   margin-left: 0;
+  border-right: 0;
 }
 
 .exam-tool svg {
@@ -594,10 +627,17 @@
 
 /* ---- Multiple choice -------------------------------------------------- */
 
+/*
+ * What a question says follows the reader's text size, here and in the
+ * simulations: its sizes are the exam's times --cpab-text-scale (custom.css),
+ * and a radio's margin keeps it on the first line of its choice. The bar, the
+ * tools, their windows, and the column the text runs in keep their sizes.
+ */
+
 .exam-mcq {
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 16px;
-  line-height: 18.67px;
+  font-size: calc(16px * var(--cpab-text-scale));
+  line-height: calc(18.67px * var(--cpab-text-scale));
   letter-spacing: -0.26px;
   word-spacing: 0.25px;
 }
@@ -663,7 +703,7 @@
 .exam-prose pre span {
   background: none !important;
   color: #000 !important;
-  font: 14px/19px "Courier New", Courier, monospace;
+  font: calc(14px * var(--cpab-text-scale)) / calc(19px * var(--cpab-text-scale)) "Courier New", Courier, monospace;
   font-style: normal !important;
   letter-spacing: 0;
 }
@@ -709,7 +749,7 @@
   flex: none;
   width: 13px;
   height: 13px;
-  margin: 3px 25.5px 0 0;
+  margin: calc(9.5px * var(--cpab-text-scale) - 6.5px) 25.5px 0 0;
 }
 
 .exam-mcq__radio input {
@@ -844,7 +884,7 @@
   max-width: 777px;
   margin-top: 6px;
   color: #374151;
-  font: 14.7px/1.6 var(--exam-book-font);
+  font: calc(14.7px * var(--cpab-text-scale)) / 1.6 var(--exam-book-font);
   letter-spacing: normal;
   word-spacing: normal;
 }
@@ -920,7 +960,7 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   margin: 8px 0 24px 102px;
   padding-right: 24px;
   color: #374151;
-  font: 15.2px/1.7 var(--exam-book-font);
+  font: calc(15.2px * var(--cpab-text-scale)) / 1.7 var(--exam-book-font);
   letter-spacing: normal;
   word-spacing: normal;
 }
@@ -929,7 +969,7 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   margin: 0 0 8px;
   color: #6b7280;
   font-weight: 500;
-  font-size: 14px;
+  font-size: calc(14px * var(--cpab-text-scale));
 }
 
 .exam-explanation .exam-prose > :not(:first-child) {
@@ -939,7 +979,7 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
 .exam-explanation__source {
   margin: 20px 0 0;
   color: #6b7280;
-  font-size: 13px;
+  font-size: calc(13px * var(--cpab-text-scale));
 }
 
 :is(.exam-note, .exam-explanation) :is(b, strong, th) {
@@ -1819,6 +1859,11 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
     margin-right: 8px;
   }
 
+  .exam .exam-ribbon__settings {
+    width: 28px;
+    height: 28px;
+  }
+
   .exam .exam-ribbon__view,
   .exam .exam-ribbon__close {
     height: 28px;
@@ -1940,7 +1985,7 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   }
 
   .exam-mcq {
-    line-height: 21px;
+    line-height: calc(21px * var(--cpab-text-scale));
     letter-spacing: normal;
     word-spacing: normal;
   }
@@ -1970,7 +2015,7 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   .exam-mcq__radio {
     width: 18px;
     height: 18px;
-    margin: 11px 10px 0 0;
+    margin: calc(10px * var(--cpab-text-scale) + 1px) 10px 0 0;
   }
 
   .exam-mcq__option label {

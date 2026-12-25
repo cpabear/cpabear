@@ -9,7 +9,10 @@ import {
   useState,
 } from "react";
 
+import { type ExamTool, useExamLook, useExamTools } from "@site/src/components/Practice/settings";
 import { noteAnswer } from "@site/src/components/SiteData/collect";
+import { Bar } from "./components/Bar";
+import { CardFoot, CardHead } from "./components/BookCard";
 import { CalculatorWindow } from "./components/Calculator";
 import { FloatingWindow } from "./components/FloatingWindow";
 import { HeaderRibbon } from "./components/HeaderRibbon";
@@ -17,6 +20,7 @@ import { HelpWindow } from "./components/HelpWindow";
 import { ItemPager } from "./components/ItemPager";
 import { McqItem } from "./components/McqItem";
 import { Overview } from "./components/Overview";
+import { Settings } from "./components/Settings";
 import { Toolbar } from "./components/Toolbar";
 import { ArrowIcon, BookmarkIcon } from "./icons";
 import { examFrame, useSmallScreen } from "./screen";
@@ -25,11 +29,13 @@ import { SimulationItem } from "./simulation/SimulationItem";
 import { scoreSimulation, simulationAttempted } from "./simulation/responses";
 import type { ResponseChanges } from "./simulation/types";
 import type { Exam, Question } from "./types";
-import { attachmentOf, takeTest, useAskAi } from "./useAskAi";
+import { attachmentOf, useAskAi, useKeptTest } from "./useAskAi";
+import { useLightMode } from "./useLightMode";
 
 import "./fonts.css";
 import "./reset.css";
 import "./exam.css";
+import "./book.css";
 
 /** Loaded on first use: most questions are answered without it. */
 const SpreadsheetWindow = lazy(() => import("./spreadsheet/ui/SpreadsheetWindow"));
@@ -97,30 +103,45 @@ interface ExamShellProps {
 }
 
 /**
- * A practice test laid out like the exam's own screen, with multiple-choice
- * questions and task-based simulations. It came from the test bank
- * (github.com/cpabear/testbank, app/exam). Here the reader practices one
- * question at a time: picking a choice shows the result, a simulation's answer
- * is one of its exhibits, and there is nothing to submit.
+ * A practice test, with multiple-choice questions and task-based simulations.
+ * The reader practices one question at a time: picking a choice shows the
+ * result, a simulation's answer is one of its exhibits, and there is nothing to
+ * submit.
+ *
+ * It has two looks. The book's, the default, has one bar over the question's
+ * card (book.css). The CPA exam's is laid out like the exam's own screen
+ * (exam.css), with its ribbon, its toolbar, and a clock. It came from the test
+ * bank (github.com/cpabear/testbank, app/exam), and the book's look is set over
+ * it: the tools, the simulations, and everything the test keeps are the same,
+ * so the reader can go from one look to the other in the middle of a question.
  */
 export default function ExamShell(props: ExamShellProps) {
   const { exam, visible, questionOf, onQuestionChange, onResult, onClose } = props;
+  const look = useExamLook();
+  const bookLook = look === "book";
   const reducer = useMemo(() => sessionReducer(exam), [exam]);
   // Back from signing in to Ask AI, the test goes on where the reader left it.
-  const [kept] = useState(() => takeTest(exam));
+  const kept = useKeptTest(exam);
   const [session, dispatch] = useReducer(
     reducer,
     undefined,
     () => kept?.session ?? initialSession(exam, props.startAt),
   );
-  const [calculatorOpen, setCalculatorOpen] = useState(false);
-  const [helpOpen, setHelpOpen] = useState(false);
+  // A tool that the reader has hidden from the book look's bar has no window
+  // either. One left open comes back, as it was, with its button.
+  const isShown = useExamTools();
+  const hasTool = (tool: ExamTool) => !bookLook || isShown(tool);
+  const [calculator, setCalculatorOpen] = useState(false);
+  const calculatorOpen = calculator && hasTool("calculator");
+  const [help, setHelpOpen] = useState(false);
+  const helpOpen = help && hasTool("help");
   // The spreadsheet stays mounted once opened, so that closing it keeps its contents.
   const [spreadsheet, setSpreadsheet] = useState<"unused" | "open" | "closed">("unused");
   // A phone has no room for it beside a question. A window made that small only
   // hides it, contents and all.
   const small = useSmallScreen();
-  const spreadsheetOpen = spreadsheet === "open" && !small;
+  const hasSpreadsheet = !small && hasTool("spreadsheet");
+  const spreadsheetOpen = spreadsheet === "open" && hasSpreadsheet;
   // The floating windows, from back to front: the one pressed comes to the
   // front, and the others keep their order.
   const [stack, setStack] = useState<WindowKey[]>([]);
@@ -134,6 +155,19 @@ export default function ExamShell(props: ExamShellProps) {
     [],
   );
   const [overviewOpen, setOverviewOpen] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
+  const gear = useRef<HTMLButtonElement>(null);
+  const settings = {
+    open: settingsOpen,
+    onOpen: () => {
+      setOverviewOpen(false);
+      setSettingsOpen(true);
+    },
+    gear,
+  };
+  // The settings are light in both looks, so that they stay as they are when the
+  // reader goes from one to the other.
+  useLightMode(visible && (bookLook || settingsOpen));
   const shell = useRef<HTMLDivElement>(null);
   const card = useRef<HTMLElement>(null);
 
@@ -151,14 +185,19 @@ export default function ExamShell(props: ExamShellProps) {
     return task?.kind === "tbs" && simulationAttempted(task, responses);
   };
 
-  // The clock stops while a result shows: the exam shows none, so the time
-  // spent reading an explanation is not exam time. At 0:00 it stays there, and
-  // the reader can go on.
+  // The clock is only in the CPA exam's look, and runs only there. It stops
+  // while a result shows: the exam shows none, so the time spent reading an
+  // explanation is not exam time. At 0:00 it stays there, and the reader can go
+  // on.
   const remaining = useCountdown(
     kept?.secondsLeft ?? exam.durationSeconds,
-    visible && !answered,
+    visible && !answered && !bookLook,
   );
-  useEffect(() => onQuestionChange(item.id), [item.id, onQuestionChange]);
+  // Coming back from the study view counts too, where the reader may have gone
+  // on to another question.
+  useEffect(() => {
+    if (visible) onQuestionChange(item.id);
+  }, [item.id, visible, onQuestionChange]);
 
   useAskAi({ exam, visible, session, question, questionOf, secondsLeft: remaining });
 
@@ -222,6 +261,24 @@ export default function ExamShell(props: ExamShellProps) {
     return WINDOW_Z + (index < 0 ? shown.length : index);
   };
 
+  // Opening another tool, or going to the study view, closes the Overview in the
+  // book's look, whose bar stays in reach over it.
+  const toggleCalculator = () => {
+    setOverviewOpen(false);
+    setCalculatorOpen((open) => !open);
+    raise(["calculator"]);
+  };
+  const toggleSpreadsheet = () => {
+    setOverviewOpen(false);
+    setSpreadsheet((now) => (now === "open" ? "closed" : "open"));
+    raise(["spreadsheet"]);
+  };
+  const toggleHelp = () => {
+    setOverviewOpen(false);
+    setHelpOpen((open) => !open);
+    raise(["help"]);
+  };
+
   const itemArrows = (placement: "top" | "bottom") => (
     <>
       <button
@@ -260,157 +317,217 @@ export default function ExamShell(props: ExamShellProps) {
     </>
   );
 
+  const retryLabel =
+    question?.kind === "tbs"
+      ? "Start Over"
+      : selected === question?.answer
+        ? "Reset Question"
+        : "Try Again";
   const retry = answered && (
     <button type="button" className="exam-button exam-card__retry" onClick={tryAgain}>
-      {question?.kind === "tbs"
-        ? "Start Over"
-        : selected === question?.answer
-          ? "Reset Question"
-          : "Try Again"}
+      {retryLabel}
     </button>
   );
 
-  // The frame is the room the exam has beside the Ask AI panel (screen.ts).
+  const top = bookLook ? null : (
+    <>
+      <HeaderRibbon
+        title={exam.title}
+        // As in the exam, this leaves at once, without asking.
+        onClose={onClose}
+        settings={settings}
+        onSwitchView={props.onSwitchView}
+      />
+      <Toolbar
+        secondsRemaining={remaining}
+        calculatorOpen={calculatorOpen}
+        spreadsheetOpen={spreadsheetOpen}
+        overviewOpen={overviewOpen}
+        helpOpen={helpOpen}
+        onToggleCalculator={toggleCalculator}
+        onToggleSpreadsheet={toggleSpreadsheet}
+        hasSpreadsheet={hasSpreadsheet}
+        onOpenOverview={() => setOverviewOpen(true)}
+        onToggleHelp={toggleHelp}
+      />
+    </>
+  );
+
+  // The frame is the room the exam has under the bar and beside the Ask AI
+  // panel (screen.ts).
   return (
-    <div ref={examFrame} className="exam-frame" hidden={!visible}>
-      <div ref={shell} className={`exam${calculatorOpen ? " exam--calculator" : ""}`}>
-        <HeaderRibbon
+    <div className="exam-screen" hidden={!visible}>
+      {bookLook && (
+        <Bar
           title={exam.title}
-          // As in the exam, this leaves at once, without asking.
+          tools={{
+            calculator: hasTool("calculator")
+              ? { pressed: calculatorOpen, onClick: toggleCalculator }
+              : null,
+            spreadsheet: hasSpreadsheet
+              ? { pressed: spreadsheetOpen, onClick: toggleSpreadsheet }
+              : null,
+            overview: hasTool("overview")
+              ? { pressed: overviewOpen, onClick: () => setOverviewOpen((open) => !open) }
+              : null,
+            help: hasTool("help") ? { pressed: helpOpen, onClick: toggleHelp } : null,
+          }}
+          settings={settings}
+          onSwitchView={() => {
+            setOverviewOpen(false);
+            props.onSwitchView();
+          }}
           onClose={onClose}
-          onSwitchView={props.onSwitchView}
         />
-        <Toolbar
-          secondsRemaining={remaining}
-          calculatorOpen={calculatorOpen}
-          spreadsheetOpen={spreadsheetOpen}
-          overviewOpen={overviewOpen}
-          helpOpen={helpOpen}
-          onToggleCalculator={() => {
-            setCalculatorOpen((open) => !open);
-            raise(["calculator"]);
-          }}
-          onToggleSpreadsheet={() => {
-            setSpreadsheet((now) => (now === "open" ? "closed" : "open"));
-            raise(["spreadsheet"]);
-          }}
-          hasSpreadsheet={!small}
-          onOpenOverview={() => setOverviewOpen(true)}
-          onToggleHelp={() => {
-            setHelpOpen((open) => !open);
-            raise(["help"]);
-          }}
-        />
-
-        <main className={`exam-items${item.kind === "tbs" ? " exam-items--tbs" : ""}`}>
-          <ItemPager
-            items={exam.items}
-            itemIndex={session.itemIndex}
-            isAttempted={isAttempted}
-            hasReminder={hasReminder}
-            onGoTo={goTo}
-          />
-          <section
-            ref={card}
-            className={`exam-card${item.kind === "tbs" ? " exam-card--tbs" : ""}`}
-            aria-label={`Question ${session.itemIndex + 1}`}
-          >
-            <div className="exam-card__nav">{itemArrows("top")}</div>
-            {visited.map((id) => {
-              const task = questionOf(id);
-              return (
-                task?.kind === "tbs" && (
-                  <SimulationItem
-                    // Starting over clears its windows and highlights too.
-                    key={`${id} ${session.restarts[id] ?? 0}`}
-                    question={task}
-                    active={id === item.id}
-                    responses={session.responses[id]}
-                    onRespond={respond}
-                    exhibitZ={(exhibitId) => zIndex(exhibitKey(id, exhibitId))}
-                    onRaiseExhibits={(exhibitIds) =>
-                      raise(exhibitIds.map((exhibitId) => exhibitKey(id, exhibitId)))
-                    }
-                    onReveal={reveal}
-                    footer={
-                      <>
-                        {itemArrows("bottom")}
-                        {retry}
-                      </>
-                    }
-                  />
-                )
-              );
-            })}
-            {question?.kind !== "tbs" && (
-              <>
-                {/* Keyed, so that each question opens scrolled to its top. */}
-                <div key={item.id} className="exam-card__body">
-                  {question ? (
-                    <McqItem
-                      question={question}
-                      attachment={attachmentOf(question, session.itemIndex + 1)}
-                      selected={selected}
-                      onSelect={(choiceId) => pick(item.id, choiceId)}
-                    />
-                  ) : (
-                    <p className="exam-card__loading" role="status">
-                      {props.failed ? "This question could not be loaded. Try reloading the page." : "Loading"}
-                    </p>
-                  )}
-                </div>
-                <div className="exam-card__footer">
-                  {itemArrows("bottom")}
-                  {retry}
-                </div>
-              </>
-            )}
-          </section>
-        </main>
-
-        <CalculatorWindow
-          open={calculatorOpen}
-          zIndex={zIndex("calculator")}
-          onActivate={() => raise(["calculator"])}
-          onClose={() => setCalculatorOpen(false)}
-        />
-
-        {spreadsheet !== "unused" && (
-          // The spreadsheet's window sets its own z-index; this layer gives it its place among the others.
-          <div className="exam-layer" style={{ zIndex: zIndex("spreadsheet") }}>
-            <Suspense fallback={null}>
-              <SpreadsheetWindow
-                open={visible && spreadsheetOpen}
-                front={shown[shown.length - 1] === "spreadsheet"}
-                onActivate={() => raise(["spreadsheet"])}
-                onClose={() => setSpreadsheet("closed")}
-              />
-            </Suspense>
-          </div>
-        )}
-
-        <FloatingWindow
-          title="Help"
-          className="exam-window--help"
-          open={helpOpen}
-          zIndex={zIndex("help")}
-          onActivate={() => raise(["help"])}
-          onClose={() => setHelpOpen(false)}
+      )}
+      <div ref={examFrame} className="exam-frame">
+        <div
+          ref={shell}
+          className={`exam${bookLook ? " exam--book" : ""}${calculatorOpen ? " exam--calculator" : ""}`}
         >
-          <HelpWindow />
-        </FloatingWindow>
+          {top}
 
-        {overviewOpen && (
-          <Overview
-            items={exam.items}
-            itemIndex={session.itemIndex}
-            isAttempted={isAttempted}
-            hasReminder={hasReminder}
-            onGoTo={goTo}
-            onClose={() => setOverviewOpen(false)}
+          <main className={`exam-items${item.kind === "tbs" ? " exam-items--tbs" : ""}`}>
+            <ItemPager
+              items={exam.items}
+              itemIndex={session.itemIndex}
+              isAttempted={isAttempted}
+              hasReminder={hasReminder}
+              onGoTo={goTo}
+            />
+            <section
+              ref={card}
+              className={`exam-card${item.kind === "tbs" ? " exam-card--tbs" : ""}`}
+              aria-label={`Question ${session.itemIndex + 1}`}
+            >
+              {bookLook ? (
+                <CardHead
+                  number={session.itemIndex + 1}
+                  total={exam.items.length}
+                  reminder={hasReminder(item.id)}
+                  onToggleReminder={() => dispatch({ type: "toggleReminder", questionId: item.id })}
+                />
+              ) : (
+                <div className="exam-card__nav">{itemArrows("top")}</div>
+              )}
+              {visited.map((id) => {
+                const task = questionOf(id);
+                return (
+                  task?.kind === "tbs" && (
+                    <SimulationItem
+                      // Starting over clears its windows and highlights too.
+                      key={`${id} ${session.restarts[id] ?? 0}`}
+                      question={task}
+                      active={id === item.id}
+                      responses={session.responses[id]}
+                      onRespond={respond}
+                      exhibitZ={(exhibitId) => zIndex(exhibitKey(id, exhibitId))}
+                      onRaiseExhibits={(exhibitIds) =>
+                        raise(exhibitIds.map((exhibitId) => exhibitKey(id, exhibitId)))
+                      }
+                      onReveal={reveal}
+                      footer={
+                        bookLook ? null : (
+                          <>
+                            {itemArrows("bottom")}
+                            {retry}
+                          </>
+                        )
+                      }
+                    />
+                  )
+                );
+              })}
+              {question?.kind !== "tbs" && (
+                <>
+                  {/* Keyed, so that each question opens scrolled to its top. */}
+                  <div key={item.id} className="exam-card__body">
+                    {question ? (
+                      <McqItem
+                        question={question}
+                        attachment={attachmentOf(question, session.itemIndex + 1)}
+                        selected={selected}
+                        onSelect={(choiceId) => pick(item.id, choiceId)}
+                      />
+                    ) : (
+                      <p className="exam-card__loading" role="status">
+                        {props.failed ? "This question could not be loaded. Try reloading the page." : "Loading"}
+                      </p>
+                    )}
+                  </div>
+                  {!bookLook && (
+                    <div className="exam-card__footer">
+                      {itemArrows("bottom")}
+                      {retry}
+                    </div>
+                  )}
+                </>
+              )}
+              {bookLook && (
+                <CardFoot
+                  onPrevious={session.itemIndex > 0 ? () => goTo(session.itemIndex - 1) : null}
+                  onNext={session.itemIndex < lastIndex ? () => goTo(session.itemIndex + 1) : null}
+                  // The labels are the CPA exam look's too, which sets them in capitals.
+                  retry={
+                    answered
+                      ? { label: retryLabel[0] + retryLabel.slice(1).toLowerCase(), onClick: tryAgain }
+                      : null
+                  }
+                />
+              )}
+            </section>
+          </main>
+
+          <CalculatorWindow
+            open={calculatorOpen}
+            zIndex={zIndex("calculator")}
+            onActivate={() => raise(["calculator"])}
+            onClose={() => setCalculatorOpen(false)}
           />
-        )}
+
+          {spreadsheet !== "unused" && (
+            // The spreadsheet's window sets its own z-index; this layer gives it its place among the others.
+            <div className="exam-layer" style={{ zIndex: zIndex("spreadsheet") }}>
+              <Suspense fallback={null}>
+                <SpreadsheetWindow
+                  open={visible && spreadsheetOpen}
+                  front={shown[shown.length - 1] === "spreadsheet"}
+                  onActivate={() => raise(["spreadsheet"])}
+                  onClose={() => setSpreadsheet("closed")}
+                />
+              </Suspense>
+            </div>
+          )}
+
+          <FloatingWindow
+            title="Help"
+            className="exam-window--help"
+            open={helpOpen}
+            zIndex={zIndex("help")}
+            onActivate={() => raise(["help"])}
+            onClose={() => setHelpOpen(false)}
+          >
+            <HelpWindow />
+          </FloatingWindow>
+
+          {overviewOpen && (
+            <Overview
+              items={exam.items}
+              itemIndex={session.itemIndex}
+              isAttempted={isAttempted}
+              hasReminder={hasReminder}
+              onGoTo={goTo}
+              onClose={() => setOverviewOpen(false)}
+              bookLook={bookLook}
+            />
+          )}
+        </div>
       </div>
+      <Settings
+        open={visible && settingsOpen}
+        onClose={() => setSettingsOpen(false)}
+        gear={gear}
+      />
     </div>
   );
 }

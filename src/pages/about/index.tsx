@@ -67,8 +67,8 @@ export default function About(): React.JSX.Element {
             </Item>
             <Item to="/practice" name="Practice">
               More than {questions} multiple-choice questions and {simulations} task-based
-              simulations, drawn from any chapters you pick, on a screen laid out like the exam's.
-              Every answer has an explanation.
+              simulations, drawn from any chapters you pick, one at a time with the exam's tools or
+              all on one page. Every answer has an explanation.
             </Item>
             <Item to="/flashcards" name="Flashcards">
               The key ideas of every chapter as short questions and answers.

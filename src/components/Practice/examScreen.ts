@@ -1,7 +1,52 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { useHistory, useLocation } from "@docusaurus/router";
 import useIsBrowser from "@docusaurus/useIsBrowser";
 import useIsomorphicLayoutEffect from "@docusaurus/useIsomorphicLayoutEffect";
-import { showExam, usePracticeView } from "./settings";
+import {
+  getPracticeView,
+  setPracticeView,
+  showExam,
+  usePracticeView,
+  type PracticeView,
+} from "./settings";
+
+// Changing views on a practice page is a step in the browser's history, on the
+// same address, so Back returns to the view before it. Each step keeps the view
+// it showed in its state, where the script in the head (docusaurus.config.ts)
+// looks for it too.
+
+type ViewState = { practiceView?: PracticeView } | undefined;
+
+/** Changes the view of the practice page the reader is on. */
+export function useSwitchView(): (view: PracticeView) => void {
+  const history = useHistory();
+  return useCallback(
+    (practiceView) => {
+      // Not the router's own location: a session changes the # without it.
+      const { pathname, search, hash } = window.location;
+      history.push({ pathname, search, hash, state: { practiceView } });
+    },
+    [history],
+  );
+}
+
+/** Shows the view that the step the reader is on has, or gives a new step the
+ *  view it opened in. */
+function useViewOfStep(): void {
+  const location = useLocation<ViewState>();
+  useEffect(() => {
+    const kept = location.state?.practiceView;
+    if (kept) {
+      if (kept !== getPracticeView()) setPracticeView(kept);
+      return;
+    }
+    const step = window.history.state;
+    // The reader may be on another step by now.
+    if (step?.key !== location.key) return;
+    const state = { ...step?.state, practiceView: getPracticeView() };
+    window.history.replaceState({ ...step, state }, "");
+  }, [location]);
+}
 
 /**
  * Whether a practice page shows its questions on the exam's screen, which
@@ -23,6 +68,7 @@ export function useExamScreen({
   showQuestion: (id: string) => void;
 }) {
   const isBrowser = useIsBrowser();
+  useViewOfStep();
   const examView = usePracticeView() === "exam" && (loading || hasTest);
   const shown = examView && hasTest;
   const [opened, setOpened] = useState(false);

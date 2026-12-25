@@ -10,14 +10,20 @@ interface ModalProps {
    * a decision box can be backed out of with the keyboard.
    */
   onEscape?: () => void;
+  /** What a click outside it does: nothing without it, as in the exam. */
+  onClickOutside?: () => void;
   children: ReactNode;
 }
 
-/**
- * A dialog that blocks the page until it is answered or closed with one of its
- * own buttons. A click outside it does nothing.
- */
-export function Modal({ label, className, backdrop = "light", onEscape, children }: ModalProps) {
+/** A dialog that blocks the page until it is answered or closed. */
+export function Modal({
+  label,
+  className,
+  backdrop = "light",
+  onEscape,
+  onClickOutside,
+  children,
+}: ModalProps) {
   const dialogRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -35,6 +41,9 @@ export function Modal({ label, className, backdrop = "light", onEscape, children
       // A press on the backdrop must not take focus, and the keyboard, away from the dialog.
       onMouseDown={(event) => {
         if (event.target === event.currentTarget) event.preventDefault();
+      }}
+      onClick={(event) => {
+        if (event.target === event.currentTarget) onClickOutside?.();
       }}
     >
       <div

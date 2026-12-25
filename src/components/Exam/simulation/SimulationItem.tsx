@@ -8,6 +8,7 @@ import {
   useState,
 } from "react";
 
+import { useExamLook } from "@site/src/components/Practice/settings";
 import { type Area, examArea } from "../screen";
 import { AnswerKey } from "./AnswerKey";
 import { DocBlocks } from "./DocBlocks";
@@ -20,7 +21,14 @@ import { OptionListDialog } from "./OptionListDialog";
 import { ResponseGrid } from "./ResponseGrid";
 import { type Control, SimulationContext, type SimulationContextValue } from "./context";
 import type { Span } from "./highlight";
-import { type Rect, type Viewport, cascadeRect, tileRects } from "./layout";
+import {
+  BOOK_PANE,
+  EXAM_PANE,
+  type Rect,
+  type Viewport,
+  cascadeRect,
+  tileRects,
+} from "./layout";
 import type { DocBlock, ResponseChanges, Responses, TbsBlock, TbsQuestion } from "./types";
 
 import "./simulation.css";
@@ -65,7 +73,8 @@ interface SimulationItemProps {
   onRaiseExhibits: (exhibitIds: string[]) => void;
   /** The reader has opened the correct answer. */
   onReveal: (questionId: string) => void;
-  /** Set under the task, at the end of what scrolls. */
+  /** Set under the task, at the end of what scrolls. Null in the book's look,
+   *  whose card has it at its foot. */
   footer: ReactNode;
 }
 
@@ -78,6 +87,7 @@ export function SimulationItem(props: SimulationItemProps) {
   const { question, active, onRaiseExhibits } = props;
   const responses = props.responses ?? NO_RESPONSES;
   const { onRespond } = props;
+  const pane = useExamLook() === "book" ? BOOK_PANE : EXAM_PANE;
   const respond = useCallback(
     (changes: ResponseChanges) => onRespond(question.id, changes),
     [onRespond, question.id],
@@ -141,9 +151,9 @@ export function SimulationItem(props: SimulationItemProps) {
       if (open) return [...now.filter((w) => w !== open), open];
       // The first step of the cascade that no window is sitting on.
       const room = examArea();
-      let rect = cascadeRect(now.length, room);
+      let rect = cascadeRect(now.length, room, pane);
       for (let step = 0; step < now.length; step++) {
-        const free = cascadeRect(step, room);
+        const free = cascadeRect(step, room, pane);
         if (!now.some((w) => w.rect.left === free.left && w.rect.top === free.top)) {
           rect = free;
           break;
@@ -178,8 +188,8 @@ export function SimulationItem(props: SimulationItemProps) {
           links={links}
           open={windows.map((w) => w.id)}
           onOpen={openExhibit}
-          onCascade={() => arrange((i, _count, room) => cascadeRect(i, room))}
-          onTile={() => arrange((i, count, room) => tileRects(count, room)[i])}
+          onCascade={() => arrange((i, _count, room) => cascadeRect(i, room, pane))}
+          onTile={() => arrange((i, count, room) => tileRects(count, room, pane)[i])}
           onCloseAll={() => setWindows([])}
         />
 
@@ -213,7 +223,7 @@ export function SimulationItem(props: SimulationItemProps) {
               return <JournalEntry key={i} journal={section} number={journals} />;
             })}
           </div>
-          {active && <div className="exam-sim__footer">{props.footer}</div>}
+          {active && props.footer && <div className="exam-sim__footer">{props.footer}</div>}
         </div>
 
         {control?.kind === "options" && (
@@ -251,6 +261,7 @@ export function SimulationItem(props: SimulationItemProps) {
               title={exhibit ? exhibit.title : "Correct Answer"}
               rect={windows[depth].rect}
               room={windows[depth].room}
+              pane={pane}
               zIndex={props.exhibitZ(link.id)}
               onChange={(rect) =>
                 setWindows((now) => now.map((w) => (w.id === link.id ? { ...w, rect, room: examArea() } : w)))
