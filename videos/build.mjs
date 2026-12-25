@@ -171,6 +171,7 @@ const scaleOf = (text) => {
   return { low, high, by: Number(by) || (high - low) / 4 };
 };
 const EM = 36, LINE = 44; // the size of the labels on a drawing, and their line height
+const GAP = 26; // between an axis and its labels
 /** About how wide a text is, for the room that a drawing leaves it. */
 const wideOf = (text) => text.replace(/@[a-z]\w*([+-][\d.]+)?!?|\*\*|==|~~/g, "").length * EM * 0.54;
 /** How many lines a text takes in a width. */
@@ -321,9 +322,9 @@ const BLOCKS = {
         if (!quiet) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(stacked ? LINE + 8 + room - base - tall / 2 - LINE / 2 : room - tall)}"${fx(when + 0.35, "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
         if (stacked) base += tall;
       });
-      html += `<div class="lab" style="left:${px(n * slot)};width:${px(slot)};top:${px(height + 12)}"${fx(times[n], "fade")}>${inline(d.own[0])}</div>`;
+      html += `<div class="lab" style="left:${px(n * slot)};width:${px(slot)};top:${px(height + GAP)}"${fx(times[n], "fade")}>${inline(d.own[0])}</div>`;
     });
-    return `${series.length ? `<div class="legend"${fx(t, "fade")}>${series.map((s) => `<span><i style="background:${FILLS[s.color]}"></i>${inline(s.label)}</span>`).join("")}</div>` : ""}<div class="plot" style="height:${height + 12 + LINE * Number(o.lines ?? Math.max(...data.map((d) => linesIn(d.own[0], slot))))}px;width:${px(width)}">${html}<div class="base" style="top:${height}px"${fx(t, "fade")}></div></div>`;
+    return `${series.length ? `<div class="legend"${fx(t, "fade")}>${series.map((s) => `<span><i style="background:${FILLS[s.color]}"></i>${inline(s.label)}</span>`).join("")}</div>` : ""}<div class="plot" style="height:${height + GAP + LINE * Number(o.lines ?? Math.max(...data.map((d) => linesIn(d.own[0], slot))))}px;width:${px(width)}">${html}<div class="base" style="top:${height}px"${fx(t, "fade")}></div></div>`;
   },
   bridge: (args, items, t, width) => {
     // bridge h=520 $, then: - @a (start) Net income | 500, - Depreciation | +80, - (total) Cash | 640
@@ -353,10 +354,10 @@ const BLOCKS = {
       const color = b.color ?? (b.whole ? "gray" : b.value < 0 ? "dark" : "green");
       html += `<div class="brbar" style="left:${px(n * slot + slot * 0.13)};width:${px(slot * 0.74)};top:${px(upper)};height:${px(tall)};background:${FILLS[color]};transform-origin:center ${b.value < 0 && !b.whole ? "top" : "bottom"}"${fx(times[n], "up")}></div>`;
       html += `<div class="val" style="left:${px(n * slot)};width:${px(slot)};top:${px(upper - LINE - 2)}"${fx(times[n] + 0.3, "fade")}>${b.whole ? money(b.value, sign) : `${b.value < 0 ? "-" : "+"}${money(Math.abs(b.value), sign)}`}</div>`;
-      html += `<div class="lab" style="left:${px(n * slot + 6)};width:${px(slot - 12)};top:${px(height + 12)}"${fx(times[n], "fade")}>${inline(b.label)}</div>`;
+      html += `<div class="lab" style="left:${px(n * slot + 6)};width:${px(slot - 12)};top:${px(height + GAP)}"${fx(times[n], "fade")}>${inline(b.label)}</div>`;
       if (n < bars.length - 1) html += `<div class="link" style="left:${px(n * slot + slot * 0.87)};width:${px(slot * 0.26)};top:${px(y(b.to))}"${fx(times[n + 1], "fade")}></div>`;
     });
-    return `<div class="plot" style="height:${height + 12 + LINE * Number(o.lines ?? Math.max(...bars.map((b) => linesIn(b.label, slot - 12))))}px;width:${px(width)}">${html}<div class="base" style="top:${px(y(Math.max(low, 0)))}"${fx(t, "fade")}></div></div>`;
+    return `<div class="plot" style="height:${height + GAP + LINE * Number(o.lines ?? Math.max(...bars.map((b) => linesIn(b.label, slot - 12))))}px;width:${px(width)}">${html}<div class="base" style="top:${px(y(Math.max(low, 0)))}"${fx(t, "fade")}></div></div>`;
   },
   chart: (args, items, t, width) => {
     // chart h=560 x=0..24 y=0..1800:600 $ xt="0 Day one, 12 Month 12, 24 Month 24"
@@ -425,7 +426,7 @@ const BLOCKS = {
     const spans = items.filter((i) => /^span\b/.test(i.rest));
     const rows = Math.max(0, ...spans.map((s) => Number(options(s.rest)[0].row ?? 1)));
     const bar = 76;
-    const axis = lines.up + rows * (bar + 10) + 16;
+    const axis = lines.up + rows * (bar + 10) + 26;
     const times = step(items, t + 0.5, 0.25);
     let html = `<div class="axis" style="top:${axis}px"${fx(t, "grow", 0.8)}></div>`;
     items.forEach((item, n) => {
@@ -445,9 +446,9 @@ const BLOCKS = {
       const left = Math.min(Math.max(x - w / 2, 0), width - w);
       const align = left === 0 && x < w / 2 - 20 ? "left" : left === width - w && x > left + w / 2 + 20 ? "right" : "center";
       html += `<div class="tick" style="left:${px(x - 2.5)};top:${axis - 13}px;height:31px"${fx(times[n], "fade")}></div>`;
-      html += `<div class="ev" style="left:${px(left)};width:${w}px;text-align:${align};${m[2] ? `bottom:${lines.down + 26 + 5 + rows * (bar + 10) + 6}px` : `top:${axis + 28}px`}"${fx(times[n])}>${pair(body, { time: times[n] })}</div>`;
+      html += `<div class="ev" style="left:${px(left)};width:${w}px;text-align:${align};${m[2] ? `bottom:${lines.down + 41 + rows * (bar + 10) + 16}px` : `top:${axis + 38}px`}"${fx(times[n])}>${pair(body, { time: times[n] })}</div>`;
     });
-    return `<div class="tl" style="height:${axis + 26 + 5 + lines.down}px;width:${px(width)}">${html}</div>`;
+    return `<div class="tl" style="height:${axis + 41 + lines.down}px;width:${px(width)}">${html}</div>`;
   },
   flow: (args, items, t) => {
     // - @q1 Is it probable? ;; note | No > Disclose it ;; note | Yes   and at the end   - (end) Accrue it

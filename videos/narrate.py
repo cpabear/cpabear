@@ -1,10 +1,13 @@
 """Voices a video's script and times it.
 
-    python videos/narrate.py videos/far/2-7-the-indirect-method
+    python videos/narrate.py videos/far/2-7-the-indirect-method [--draft]
 
 Reads script.md in the video's folder, voices it, writes captions.srt beside it,
 and runs build.mjs, which lays out the screens to the narration's times. The
 narration and the composition go to videos/build/, which git ignores.
+
+With --draft, a sentence that has not been voiced yet is timed by its length and
+left silent, so the screens can be worked out in seconds before the voice runs.
 
 See videos/README.md for the script's format and for the setup.
 """
@@ -40,10 +43,14 @@ CAPTION_LENGTH = 74  # characters in one caption, over two lines
 SPOKEN = {
     "cpabear.com": "CPA bear dot com", "Co.'s": "Company's", "Co.": "Company", "Inc.'s": "Ink's", "Inc.": "Ink", "U.S.": "U S", "vs.": "versus",
     "GAAP": "gap", "FASB": "fazbee", "GASB": "gazbee", "GAGAS": "gay gas", "FAR": "far", "CECL": "seesul", "FIFO": "fye-foe", "LIFO": "lye-foe",
+    "OPEB": "oh-peb", "EBITDA": "ee-bit-dah", "COGS": "cogs", "FICA": "fye-ka", "COSO": "coh-so",
     "APIC": "eigh pick", "PP&E": "P P and E", "MD&A": "M D and eigh", "R&D": "R and D", "10-K": "ten K", "10-Q": "ten Q", "8-K": "eight K",
 }
 # Short forms that are read a letter at a time. "eigh" is what the voice needs for A.
-LETTERS = "AFS|AICPA|ALS|AOCI|ARO|ASC|ASU|CIP|EPS|IPO|NAV|OCI|PCAOB|ROA|ROE|ROI|ROU"
+LETTERS = (
+    "ABO|ACFR|AFS|AICPA|ALS|AOCI|ARO|ASC|ASU|AVCO|CEO|CFO|CIP|CPA|DTA|DTL|EPS|FOB|FV|HTM|IFRS|IPO|IRS|LCM|LCNRV|LLC|LLP|MCQ|NAV|NCI|NFP|NOL|NRV|OCI|"
+    "PBO|PCAOB|PV|ROA|ROE|ROI|ROU|RSI|SEC|TBS|TCJA|VIE|WIP"
+)
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
 # After a dollar amount and one of these, "a $500 gain" is "a five hundred dollar gain".
 THINGS = (
@@ -112,6 +119,11 @@ def say(text: str) -> str:
     return text.replace('"', "")
 
 
+def unsure(text: str) -> list[str]:
+    """Short forms in capitals that nothing above says how to read."""
+    return [w for w in dict.fromkeys(re.findall(r"(?<![\w&-])[A-Z][A-Z&]+(?:-[A-Z\d]+)?(?![\w&])", re.sub(r"\{[^}]*\}", "", text))) if w not in SPOKEN and not re.fullmatch(LETTERS, w) and w != "US"]
+
+
 def read_script(path: Path) -> list[dict]:
     """Each scene's ID and its narration, split at cues and sentence ends."""
     scenes = []
@@ -173,7 +185,11 @@ def sentences(parts):
 
 
 class Voice:
-    def __init__(self):
+    def __init__(self, draft: bool):
+        self.guessed = 0
+        self.kokoro = None
+        if draft:
+            return
         self.kokoro = Kokoro(str(MODELS / "kokoro-timed.onnx"), str(MODELS / "voices-v1.0.bin"))
         # The model reports how long each sound lasts, under a name that
         # kokoro-onnx does not look for.
@@ -188,6 +204,10 @@ class Voice:
         if kept.exists():
             saved = np.load(kept)
             return saved["clip"], saved["starts"].tolist()
+        if not self.kokoro:
+            self.guessed += 1
+            seconds = lambda pieces: 0.0555 * len(" ".join(pieces))
+            return np.zeros(int(seconds(spoken) * RATE), dtype=np.float32), [seconds(spoken[:n]) if n else 0.0 for n in range(len(spoken))]
         phonemes = [self.kokoro.tokenizer.phonemize(text, "en-us").strip() for text in spoken]
         joined = " ".join(phonemes)
         style = self.kokoro.get_voice_style(VOICE)
@@ -260,15 +280,16 @@ def save(audio, path: Path):
     raw.unlink()
 
 
-def main(folder: Path):
+def main(folder: Path, draft: bool):
     folder = folder.resolve()
     scenes = read_script(folder / "script.md")
     out = Path(__file__).parent / "build" / folder.name
     out.mkdir(parents=True, exist_ok=True)
     MODELS.mkdir(parents=True, exist_ok=True)
     turn = open(MODELS / "voice.lock", "w")  # the voice uses every core, so take turns
-    fcntl.flock(turn, fcntl.LOCK_EX)
-    voice = Voice()
+    if not draft:
+        fcntl.flock(turn, fcntl.LOCK_EX)
+    voice = Voice(draft)
     track, now, captions, cues, spans = [], 0.0, [], {}, []
 
     def silence(seconds):
@@ -305,7 +326,8 @@ def main(folder: Path):
 
     fcntl.flock(turn, fcntl.LOCK_UN)
     audio = np.concatenate(track)
-    save(audio, out / "narration.wav")
+    if not voice.guessed:
+        save(audio, out / "narration.wav")
 
     # Scenes change in the middle of the gap between them, on a whole frame.
     total = round(np.ceil(len(audio) / RATE / FRAME) * FRAME, 3)
@@ -326,9 +348,12 @@ def main(folder: Path):
     (folder / "captions.srt").write_text("\n".join(srt))
 
     print(" ".join(f"{name} {start:.0f}s" for name, (start, _) in timing.items()))
-    print(f"total {total / 60:.2f} min, {len(captions)} captions")
+    print(f"total {total / 60:.2f} min, {len(captions)} captions" + (f" (a draft: {voice.guessed} sentences not voiced yet)" if voice.guessed else ""))
+    strange = unsure(" ".join(value for scene in scenes for kind, value in scene["parts"] if kind == "text"))
+    if strange:
+        print(f"note: the voice may misread {', '.join(strange)}; write it as {{{strange[0]}|how it sounds}}, or add it to narrate.py")
     raise SystemExit(subprocess.run(["node", str(Path(__file__).with_name("build.mjs")), str(folder), "--sheet"]).returncode)
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]))
+    main(Path([a for a in sys.argv[1:] if a != "--draft"][0]), "--draft" in sys.argv)

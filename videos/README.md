@@ -24,13 +24,19 @@ python -m venv .venv && .venv/bin/pip install -r videos/requirements.txt
 mkdir -p ~/.cache/cpabear-videos && cd ~/.cache/cpabear-videos && curl -L -o kokoro-timed.onnx https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX-timestamped/resolve/main/onnx/model.onnx && curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin && curl -L -o gsap.min.js https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js
 ```
 
-After each change to the narration:
+While you write, build a draft. It guesses how long each sentence takes instead of voicing it, so it needs a few seconds:
+
+```bash
+.venv/bin/python videos/narrate.py videos/far/2-7-the-indirect-method --draft
+```
+
+Once the script and its screens are done, voice it. Leave out `--draft`:
 
 ```bash
 .venv/bin/python videos/narrate.py videos/far/2-7-the-indirect-method
 ```
 
-This voices the script on your own machine, with the open Kokoro voice, and then builds the video. It keeps each sentence it has voiced, so a new video takes about two minutes and a second run takes seconds. After a change to the screens alone, build it again without the voice:
+This runs on your own machine, with the open Kokoro voice, and then builds the video. It keeps each sentence it has voiced, so a new video takes about two minutes and a second run takes seconds. After a change to the screens alone, build it again without the voice:
 
 ```bash
 node videos/build.mjs videos/far/2-7-the-indirect-method --sheet
