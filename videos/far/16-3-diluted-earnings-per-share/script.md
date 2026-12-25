@@ -22,7 +22,7 @@ table tight Who else could have shares | How many
 - @p Preferred shareholders, by converting their stock | 40,000
 ```
 
-You own one share of Grizzly Inc. [now] It has 225,000 common shares, and this year, each one earned $4. But look at who else could become a shareholder. [e] Its employees hold options to buy 25,000 shares. [c] Its bondholders can trade their bonds for 60,000. [p] And its preferred shareholders can trade theirs for 40,000. Suppose that they all do it. How low could your $4 go? [title] In this video, you'll work out diluted earnings per share, one security at a time. And you'll see why one of these three gets left out.
+You own one share of Grizzly Inc., [now] and it has 225,000 of them. This year, each one earned $4. But look at who else could become a shareholder. [e] Its employees hold options to buy 25,000 shares. [c] Its bondholders can trade their bonds for 60,000. [p] And its preferred shareholders can trade theirs for 40,000. Suppose that they all do it. How low could your $4 go? [title] In this video, you'll work out diluted earnings per share, one security at a time. And you'll see why one of these three gets left out.
 
 ## Two questions for each security (idea)
 
@@ -104,7 +104,7 @@ table | Income ÷ shares | For each new share
 - @r3 3. Preferred | $150,000 ÷ 40,000 | @r3n $3.75
 ```
 
-Here's what we have so far, [o] for the options [b] and the bonds. [p] The last one is the preferred stock, and it works the same way. If it had been common stock all year, there'd be no preferred dividends. [p1] So put the $150,000 back, [p2] and add 40,000 shares. [notax] This time there's no tax step, because preferred dividends aren't deductible. That's a favorite wrong answer, so watch for it. [per] Now, before you add anything, put them in order. Divide the income by the shares. It tells you how much income each new share brings with it. [r1] The options bring in shares, and no income at all. [r1n] Zero. [r2] The bonds bring [r2n] $1.50 for each new share. [r3] And the preferred brings [r3n] $3.75. The less a share brings, the more it cuts EPS. So start with the lowest.
+Here's what we have so far, [o] for the options [b] and the bonds. [p] The last one is the preferred stock, and it works the same way. If it had been common stock all year, there'd be no preferred dividends. [p1] So put the $150,000 back, [p2] and add 40,000 shares. [notax] This time there's no tax step, because preferred dividends aren't deductible. Taxing them anyway is a favorite wrong answer, so watch for it. [per] Now, before you add anything, put them in order. Divide the income by the shares. It tells you how much income each new share brings with it. [r1] The options bring in shares, and no income at all. [r1n] Zero. [r2] The bonds bring [r2n] $1.50 for each new share. [r3] And the preferred brings [r3n] $3.75. The less a share brings, the more it cuts EPS. So start with the lowest.
 
 ## Add them one at a time (steps)
 

@@ -105,7 +105,7 @@ timeline 4.5..9.5 pad=30
 text @nov Only the landlord can let her go, by agreeing to a **novation**
 ```
 
-There's one way to end up in front of the wall, even with a corporation. You can sign too early. [p1] Say that in May, Nina signs a lease for the corporation that they're planning. It doesn't exist yet. Somebody who does that is called a promoter, [s1] and she's personally liable on that lease. [p2] In June, they file the articles, and now there's a corporation. Does that let her off? No. It doesn't even make the corporation liable. [p3] That happens in July, when the board adopts the lease. [s2] So now the landlord has two people to go after, and Nina's still one of them. [nov] She's only free if the landlord agrees to let the corporation take her place, and that's called a novation.
+Here's one way to end up in front of the wall, even with a corporation. You can sign too early. [p1] Say that in May, Nina signs a lease for the corporation that they're planning. It doesn't exist yet. Somebody who does that is called a promoter, [s1] and she's personally liable on that lease. [p2] In June, they file the articles, and now there's a corporation. Does that let her off? No. It doesn't even make the corporation liable. [p3] That happens in July, when the board adopts the lease. [s2] So now the landlord has two people to go after, and Nina's still one of them. [nov] She's only free if the landlord agrees to let the corporation take her place, and that's called a novation.
 
 ## A wall with a gap (llp)
 

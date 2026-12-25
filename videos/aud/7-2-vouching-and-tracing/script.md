@@ -155,7 +155,7 @@ table At Polar | What could go wrong | So the auditor
 - @pay Accounts payable | @pay1 Bills get left out | @pay2! Traces from the receiving reports
 ```
 
-How do you know which one to use? Ask what you're worried about. [sales] Take sales. A company that wants to look better would like them to be higher. [sales1] So you worry about sales that never happened. Which way do you go? [pause 1.5] [sales2] You vouch, starting from the sales in the journal. [pay] Now take accounts payable. Nobody makes up a bill that they'd have to pay. [pay1] You worry about the ones that somebody left out. [pay2] So you start at the receiving dock, with the reports of what came in, and you trace those to the purchases journal. If you started from the list of payables, a missing bill would never come up.
+How do you know which one to use? Ask what you're worried about. [sales] Take sales. A company that wants to look better would like them to be higher. [sales1] So you worry about sales that never happened. Which way do you go? [pause 1.5] [sales2] You vouch, starting from the sales in the journal. [pay] Now take accounts payable. A company like that has no reason to make up bills. [pay1] You worry about the ones that somebody left out. [pay2] So you start at the receiving dock, with the reports of what came in, and you trace those to the purchases journal. If you started from the list of payables, a missing bill would never come up.
 
 ## Three tests (sort)
 

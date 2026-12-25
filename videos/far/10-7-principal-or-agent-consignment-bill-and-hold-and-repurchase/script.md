@@ -95,7 +95,7 @@ stack @r3 max=55 Bought back for the same or more, $55,000 ;; @r4b A financing a
 table tight | For less | For the same, or more
 - @w1 Grizzly must buy it back ;; A forward | Lease | Financing
 - @w2 Grizzly may buy it back ;; A call option | Lease | Financing
-- @w3 The customer may make it ;; A put option | Lease, if they have a // strong reason to use it | Financing, if it is above // the expected market value
+- @w3 Customer may require it ;; A put option | Lease, if they have a // strong reason to use it | Financing, if it is above // the expected market value
 text @w4 If the customer probably will not use the put, it is **a sale with a right of return**
 ```
 

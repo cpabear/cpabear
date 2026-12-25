@@ -1,11 +1,11 @@
 {
   "question": "MCQ-AUD-00255",
-  "hash": "bfc3ae7825a7",
+  "hash": "6d46cc0ae869",
   "answers": [
     {
-      "id": "MCQ-AUD-00255.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00255.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is tests of details, such as vouching late sales to shipping records. A fraud risk is always a significant risk, and in an issuer audit AS 2301 requires tests of details for every significant risk, even when the auditor relies on controls.\n\n**No substantive procedures, since the controls were found effective.** Effective controls never remove the need for substantive procedures on a material class of transactions, and a significant risk calls for substantive procedures that respond specifically to it.\n\n**Tests of details, such as vouching late sales to shipping records.** This is the answer. The risk is that sales recorded in the last two weeks did not occur, and vouching those recorded sales to shipping records tests exactly that. Grizzly is an issuer, so tests of details are required even though the shipping and billing controls operate effectively and the auditor relies on them.\n\n**Substantive analytical procedures alone, since controls are relied on.** In an issuer audit, substantive analytical procedures alone are not enough for a significant risk. Tests of details are required whether or not the auditor relies on controls.\n\n**Tests of details only if the auditor had chosen not to test controls.** That is the AICPA rule for a nonissuer, which requires tests of details when the response to a significant risk is substantive procedures only. The PCAOB requires them for every significant risk, and Grizzly is an issuer.\n\nBecause the auditor relies on the shipping and billing controls, it also had to test them in the current period, which it did.",
+      "text": "The answer is tests of details, such as vouching late sales to shipping records. A fraud risk is always a significant risk, and in an issuer audit AS 2301 requires tests of details for every significant risk, even when the auditor relies on controls.\n\n**No substantive procedures, since the controls were found effective.** Effective controls never remove the need for substantive procedures on a relevant assertion of a significant account, and a significant risk calls for substantive procedures that respond specifically to it.\n\n**Tests of details, such as vouching late sales to shipping records.** This is the answer. The risk is that sales recorded in the last two weeks did not occur, and vouching those recorded sales to shipping records tests exactly that. Grizzly is an issuer, so tests of details are required even though the shipping and billing controls operate effectively and the auditor relies on them.\n\n**Substantive analytical procedures alone, since controls are relied on.** In an issuer audit, substantive analytical procedures alone are not enough for a significant risk. Tests of details are required whether or not the auditor relies on controls.\n\n**Tests of details only if the auditor had chosen not to test controls.** That is the AICPA rule for a nonissuer, which requires tests of details when the response to a significant risk is substantive procedures only. The PCAOB requires them for every significant risk, and Grizzly is an issuer.\n\nBecause the auditor relies on the shipping and billing controls, it also had to test them in the current period, which it did.",
       "followups": [
         "What else does every significant risk require?",
         "Which risks are always treated as significant?",
@@ -15,7 +15,7 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00255.mcq-concept.v3",
+      "id": "MCQ-AUD-00255.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "This question tests how the significant risk requirements differ between issuer and nonissuer audits.\n\nStart with the classification. Fraud risks must always be treated as significant risks, and PCAOB AS 2110 also treats every fraud risk as significant. So Grizzly's risk that late-year sales did not occur is a significant risk.\n\nEvery significant risk carries extra requirements: the auditor evaluates the design and implementation of the related controls, performs substantive procedures that respond specifically to the risk, and tests in the current period any controls it relies on. Then the two sets of standards part ways on tests of details:\n\n| Standards | Tests of details required for a significant risk |\n|---|---|\n| AICPA (nonissuers) | When the response is substantive procedures only |\n| PCAOB, AS 2301 (issuers) | Always, even when the auditor also tests and relies on controls |\n\nGrizzly is an issuer. Its auditor tested the shipping and billing controls, found them effective, and relies on them, which under AICPA standards would not by itself call for tests of details. The PCAOB rule is stricter. The response must include tests of details aimed at the risk, such as vouching late-year sales to shipping records. See [Significant Risks](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#significant-risks).",
       "followups": [
@@ -28,8 +28,8 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00255.mcq-explain-choices": 3,
-    "MCQ-AUD-00255.mcq-concept": 3,
+    "MCQ-AUD-00255.mcq-explain-choices": 4,
+    "MCQ-AUD-00255.mcq-concept": 4,
     "MCQ-AUD-00255.mcq-remember": 1
   }
 }

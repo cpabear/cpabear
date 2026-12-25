@@ -40,7 +40,7 @@ table | AGI of $80,000 | AGI of $60,000
 text @both A lower ==@both floor== helps you, and a lower ceiling can hurt
 ```
 
-Here's the way down a tax return. [g] You start with gross income. [adj] First, the adjustments come off, and that gets you to [agi] adjusted gross income, or AGI. [ded] Only then do you take the standard deduction, or itemized deductions, [ded2] whichever is larger. [ti] So Nell can have both. She takes her adjustments up here, and her standard deduction down there. People call the adjustments above the line, and AGI is the line. [why] And AGI does more than sit in the middle. Later limits are a percentage of it. Say that adjustments take somebody from $80,000 to $60,000. [fl] Medical costs count only above 7.5% of AGI, [fl2] so that floor drops, and that's good. [ce] But cash gifts to charity have a ceiling of 60%, [ce2] and that drops, too. [both] So a lower AGI usually helps, but not every time.
+Here's the way down a tax return. [g] You start with gross income. [adj] First, the adjustments come off, and that gets you to [agi] adjusted gross income, or AGI. [ded] Only then do you take the standard deduction, or itemized deductions, [ded2] whichever is larger. [ti] So Nell can have both. She takes her adjustments up here, and her standard deduction down there. People call the adjustments above the line, and AGI is the line. The newer deductions for tips and overtime come off below it, even if you don't itemize. [why] And AGI does more than sit in the middle. Later limits are a percentage of it. Say that adjustments take somebody from $80,000 to $60,000. [fl] Medical costs count only above 7.5% of AGI, [fl2] so that floor drops, and that's good. [ce] But cash gifts to charity have a ceiling of 60%, [ce2] and that drops, too. [both] So a lower AGI usually helps, but not every time.
 
 ## Two with a cap (caps)
 
@@ -59,7 +59,7 @@ table | Yes | No
 - @s Loan interest | @s1 The person who owes it ;; On a loan for college costs | @s2 Married, but filing separately ;; Or somebody's dependent
 ```
 
-Let's open the shoebox. [sup] Nell spent $600 on supplies. For 2026, the cap is $350 for each teacher, [cap] so that much is an adjustment. [rest] Starting in 2026, the other $250 is an itemized deduction. Nell doesn't itemize, so it does nothing for her. [loan] Next, the student loans. The most that anybody can deduct is $2,500 a year, [max] and that's what she gets. [lost] The other $600 is just gone. That deduction also phases out at higher incomes, and Nell's below that. [who] The exam likes to change who's asking. [e] For the supplies, [e1] you need a teacher, a counselor, a principal, or an aide, from kindergarten through high school, with at least 900 hours. [e2] A football coach who doesn't teach gets no adjustment, and has to itemize. [s] For the loan, [s1] it's the person who owes it. [s2] But it's a hard no if you're married and file separately, or if somebody else claims you as a dependent.
+Let's open the shoebox. [sup] Nell spent $600 on supplies. For 2026, the cap is $350 for each teacher, [cap] so that much is an adjustment. [rest] Starting in 2026, the other $250 is an itemized deduction. Nell doesn't itemize, so it does nothing for her. [loan] Next, the student loans. The most that anybody can deduct is $2,500 a year, [max] and that's what she gets. [lost] The other $600 is just gone. That deduction also phases out at higher incomes, and Nell's below that. [who] The exam likes to change who's asking. [e] For the supplies, [e1] you need a teacher, a counselor, a principal, or an aide, from kindergarten through high school, with at least 900 hours. A newer law adds people who teach younger children, and the chapter covers it. [e2] A football coach who doesn't teach gets no adjustment, and has to itemize. [s] For the loan, [s1] it's the person who owes it. [s2] But it's a hard no if you're married and file separately, or if somebody else claims you as a dependent.
 
 ## The date on the decree (alimony)
 
@@ -112,7 +112,7 @@ table Otto's SEP | Amount
 - (total) @s4 The most he can put in: 20% | $11,152
 ```
 
-[pr] Nell also tutors on weekends, and she makes $20,000. [se] That costs her $2,826 of self-employment tax, [half] and half of it comes off as an adjustment. Her brother, [otto] Otto, works for himself full time, so he gets two more. One is his health insurance. He pays $500 a month. In September, his wife starts a job with a plan that he could join. He doesn't join it, and keeps his own. [ok] For the first eight months, [ok2] he deducts all of it, $4,000. [no] From September on, [no2] he gets nothing, because he could have joined. It doesn't matter that he didn't. And the deduction can't be more than his business makes. [sep] The other one is a retirement plan, and here, it's a {SEP|sep}. The rule says 25% of pay. But when it's your own business, [s1] you start with the profit, [s2] take off half of the self-employment tax, [s3] and use 20% of what's left. [s4] For Otto, that's $11,152.
+[pr] Nell also tutors on weekends, and she makes $20,000. [se] That costs her $2,826 of self-employment tax, [half] and half of it comes off as an adjustment. Her brother, [otto] Otto, works for himself full time, so he gets two more. One is his health insurance. He pays $500 a month. In September, his wife starts a job with a health plan that her employer helps to pay for, and he could join it. He doesn't join it, and keeps his own. [ok] For the first eight months, [ok2] he deducts all of it, $4,000. [no] From September on, [no2] he gets nothing, because he could have joined. It doesn't matter that he didn't. And the deduction can't be more than his business makes. [sep] The other one is a retirement plan, and here, it's a {SEP|sep}. The rule says 25% of pay. But when it's your own business, [s1] you start with the profit, [s2] take off half of the self-employment tax, [s3] and use 20% of what's left. [s4] For Otto, that's $11,152. It's still 25%, but of what he has left after he puts it in.
 
 ## What is on the list, and what is not (off)
 
@@ -148,7 +148,7 @@ Now put it together. [f0] With her salary, her tutoring, and her interest, Nell 
 ## From gross income to AGI (bridge)
 
 ```screen
-# The shoebox was worth $16,400
+# Her adjustments add up to $16,400
 bridge h=470 min=56000 max=78000 $
 - @b0 (start) Gross income | 77000
 - @b1 Alimony | -12000
@@ -160,7 +160,7 @@ bridge h=470 min=56000 max=78000 $
 small @b0 The bars start at $56,000.
 ```
 
-[b0] Start at $77,000. [b1] The alimony takes off $12,000. That's $1,000 a month, without the child support. [b2] The student loan stops at $2,500. [b3] Half of the self-employment tax is $1,413. [b4] The supplies stop at $350, [b5] and the bank's penalty comes off in full. The hiring fair isn't here at all. [b6] That leaves AGI of $60,600. So the shoebox was worth $16,400, and she still gets her whole standard deduction after this.
+[b0] Start at $77,000. [b1] The alimony takes off $12,000. That's $1,000 a month, without the child support. [b2] The student loan stops at $2,500. [b3] Half of the self-employment tax is $1,413. [b4] The supplies stop at $350, [b5] and the bank's penalty comes off in full. The hiring fair isn't here at all. [b6] That leaves AGI of $60,600. So her adjustments add up to $16,400, and most of that was in the shoebox. She still gets her whole standard deduction after this.
 
 ## The list on one screen (recap)
 
@@ -186,7 +186,7 @@ Here's one from the book. It gives you four costs, and only one of them is an ad
 # Ask who still gets each one
 [left 46]
 table The cost | Who still gets it
-- @a Business travel | Nobody
+- @a Business travel | Almost nobody ;; A few, such as reservists
 - @b Moving | The military ;; Some intelligence jobs
 - @c Alimony | Decrees before 2019
 - @d A bank's penalty | Everybody
@@ -198,7 +198,7 @@ answers
 - @ok Interest forfeited on an early...
 ```
 
-Take them one at a time. [a] An employee who pays for business trips, and isn't paid back, [x1] gets nothing. It isn't an adjustment, and it isn't an itemized deduction. [b] Moving costs are only for active-duty military, and some intelligence workers. [x2] This person has a private-sector job, so that's out. [c] Alimony depends on the date, and it has to be before 2019. [x3] This decree is from 2021, so there's no deduction for the one who pays, and no income for the one who gets it. [d] That leaves the interest that a bank keeps when you cash in a {CD|C D} early. [ok] That's an adjustment for anybody, whether they itemize or not.
+Take them one at a time. [a] An ordinary employee who pays for business trips, and isn't paid back, [x1] gets nothing. It isn't an adjustment, and it isn't an itemized deduction. [b] Moving costs are only for active-duty military, and some intelligence workers. [x2] This person has a private-sector job, so that's out. [c] Alimony depends on the date, and it has to be before 2019. [x3] This decree is from 2021, so there's no deduction for the one who pays, and no income for the one who gets it. [d] That leaves the interest that a bank keeps when you cash in a {CD|C D} early. [ok] That's an adjustment for anybody, whether they itemize or not.
 
 ## Where to go next (outro)
 

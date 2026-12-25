@@ -124,7 +124,7 @@ table Koala gives | Basis | Value | It counts for
 text @then Then use the **floor and the cap**
 ```
 
-So far, Koala gave cash. When it gives property, there's one step before all of that. How much does the gift count for? Pretend that Koala sold it. [s] A sale of stock that it held for three years would be a long-term gain. [s2] So the stock counts for its full value, and nobody ever pays tax on the growth. [i] A sale of inventory would be ordinary income. [i2] So inventory counts only for its basis, or its value, if that's lower. The same goes for stock held for a year or less. [p] And there's one exception. If Koala gives a painting, or another thing that you can touch, and the charity uses it for something outside its mission, [p2] it counts only for its basis. [then] Once you have that number, the floor and the cap work the same way.
+So far, Koala gave cash. When it gives property, there's one step before all of that. How much does the gift count for? Pretend that Koala sold it. [s] A sale of stock that it held for three years would be a long-term gain. [s2] So the stock counts for its full value, and nobody ever pays tax on the growth. [i] A sale of inventory would be ordinary income. [i2] So inventory counts only for its basis, or its value, if that's lower. The same goes for stock held for a year or less. [p] But be careful with a painting. If Koala gives one, or another thing that you can touch, and the charity uses it for something outside its mission, [p2] it counts only for its basis. [then] Once you have that number, the floor and the cap work the same way.
 
 ## Coats for a shelter (coats)
 

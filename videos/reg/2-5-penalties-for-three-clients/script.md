@@ -10,7 +10,7 @@ links: This simulation, more like it, and the chapter
 ## One line in an exhibit (hook)
 
 ```screen
-# One line in this exhibit is worth $1,680
+# One line in this exhibit decides the penalty
 [left 58]
 doc Orrin Vance ;; From the examination report
 - @a Tax on the return | $93,000
@@ -19,10 +19,10 @@ doc Orrin Vance ;; From the examination report
 [right]
 table The penalty |
 - @m If you miss it | $0
-- @s If you see it | $1,680
+- @s If you see it | More than $0
 ```
 
-Orrin Vance filed on time. [a] His return showed $93,000 of tax. [b] The IRS looked at it, and the correct tax was $104,000. Does he owe a penalty? It comes down to [c] one short line in the exhibit. It says that he [c2] claimed the QBI deduction. [m] If you read past it, your answer is zero. [s] If you see it, your answer is $1,680. A lot of simulations are like that. The math is easy, and the reading is where the points are. [title] Let's work the whole simulation, with three clients, and seven amounts to fill in.
+Orrin Vance filed on time. [a] His return showed $93,000 of tax. [b] The IRS looked at it, and the correct tax was $104,000. Does he owe a penalty? It comes down to [c] one short line in the exhibit. It says that he [c2] claimed the QBI deduction. [m] If you read past it, your answer is zero. [s] If you see it, there's a penalty, and you'll work out how much. A lot of simulations are like that. The math is easy, and the reading is where the points are. [title] Let's work the whole simulation, with three clients, and seven amounts to fill in.
 
 ## What is on the screen (view)
 

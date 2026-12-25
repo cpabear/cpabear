@@ -22,14 +22,14 @@ Ivy is a CPA, and she prepared the financial statements for Panda Industries. [i
 ## What did she know? (knew)
 
 ```screen
-# Before Ivy started, what had Panda told her?
+# When Ivy did the work, what had Panda told her?
 table | What Panda said | How she knew them
 - @b Polar Bank | "It's for a loan from Polar Bank" | @b2 By name
 - @g Grizzly | "We'll show it to a few investors" | @g2 As one of a group
 - @k Koala | Nothing | @k2 Not at all
 ```
 
-In the last video, the client sued. That's simple, because the client has a contract. These three don't. And a financial statement travels. Panda can hand out copies to anybody, and Ivy may never hear about it. So a court has to draw a line somewhere, and it asks one question. Before Ivy did the work, what did she know? [b] Panda had told her that the statements were for a loan from Polar Bank. [b2] So she knew the bank by name. [g] Panda had also said that it would show them to a few investors, but not which ones. [g2] So she knew that there'd be a small group, and Grizzly turned out to be in it. [k] About Koala, she knew [k2] nothing at all.
+In the last video, the client sued. That's simple, because the client has a contract. The law calls that privity, and these three don't have it. And a financial statement travels. Panda can hand out copies to anybody, and Ivy may never hear about it. So a court has to draw a line somewhere, and it asks one question. When Ivy did the work, what did she know? [b] Panda had told her that the statements were for a loan from Polar Bank. [b2] So she knew the bank by name. [g] Panda had also said that it would show them to a few investors, but not which ones. [g2] So she knew that there'd be a small group, and Grizzly turned out to be in it. [k] About Koala, she knew [k2] nothing at all.
 
 ## The case with 32 copies (ultramares)
 
@@ -79,16 +79,16 @@ Let's put money on it. It's the same mistake, and the same three losers. [u] In 
 ## When did she find out? (when)
 
 ```screen
-# What counts is what she knew before the work
+# What counts is what she knew when she finished
 timeline 0..10 pad=80
 - @a 1 March 1 ;; Panda names the bank
-- @w span green 2..5 Ivy does the work
-- @d 5 March 20 ;; She's done
-- @k 8 April 10 ;; She hears about Koala
+- @w span green 2..4.4 Ivy does the work
+- @d 4.4 March 20 ;; She's done
+- @k 8.2 April 10 ;; She hears about Koala
 text @n Hearing about it later ==@n2 does not put Koala in the circle==
 ```
 
-Here's a small change that the exam likes. [a] Panda names the bank on March 1. [w] Ivy does the work, [d] and she's done on March 20. [k] Then, in April, Panda mentions that it's also giving a copy to Koala. Now she's heard of Koala. Does that change anything? [n] In a Restatement state, it doesn't. The question is what she knew when she took on the work, because that's when she could decide how careful to be, and what to charge. [n2] So read the dates, and don't count what she heard after the work was done.
+Here's a small change that the exam likes. [a] Panda names the bank on March 1. [w] Ivy does the work, [d] and she's done on March 20. [k] Then, in April, Panda mentions that it's also giving a copy to Koala. Now she's heard of Koala. Does that change anything? [n] In a Restatement state, it doesn't. The question is what she knew when she finished the work and handed it over, because until then, she could still decide how careful to be. [n2] So read the dates, and don't count what she heard after the work was done.
 
 ## The door that was left open (fraud)
 
@@ -123,11 +123,11 @@ recap
 - @r1 Ultramares | @r1b Known by name, and for a purpose
 - @r2 Restatement, in most states | @r2b Known, even as a group
 - @r3 Foreseeable, in a few | @r3b Anyone she could expect
-- @r4 When she has to know it | @r4b Before the work
+- @r4 When she has to know it | @r4b Before the work is done
 - @r5 Fraud, or gross negligence | @r5b Anyone who relied on it
 ```
 
-Here it is on one screen. [r1] Under Ultramares, [r1b] she has to know who it is, and what it's for. [r2] Under the Restatement, in most states, [r2b] a known group is enough. [r3] In a few states, [r3b] it's anyone that she could expect. [r4] What counts is what she knew [r4b] before the work. [r5] And with fraud, or gross negligence, [r5b] it's anyone who reasonably relied on it.
+Here it is on one screen. [r1] Under Ultramares, [r1b] she has to know who it is, and what it's for. [r2] Under the Restatement, in most states, [r2b] a known group is enough. [r3] In a few states, [r3b] it's anyone that she could expect. [r4] What counts is what she knew [r4b] before the work was done. [r5] And with fraud, or gross negligence, [r5b] it's anyone who reasonably relied on it.
 
 ## Your turn (question)
 

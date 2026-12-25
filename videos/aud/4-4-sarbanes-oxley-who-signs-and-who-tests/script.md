@@ -3,6 +3,7 @@ number: 4.4
 title: Sarbanes-Oxley: who signs, // who watches, who tests
 subtitle: Six sections of one law, each pinned to a person
 bear: high-five
+links: Understanding the Entity and Its Environment: the chapter, practice questions, and a simulation
 question: MCQ-AUD-00215
 ---
 

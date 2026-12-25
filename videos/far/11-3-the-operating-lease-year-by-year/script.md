@@ -153,7 +153,7 @@ table Lease cost for Year 3 | Amount
 note @m4 Front-loaded from here on ;; Year 4's interest is lower, and so is Year 4's cost
 ```
 
-One thing can break the pattern. Go back to the level rent. [two] After two years, both balances are $53,460. Then Panda parks the truck for good. Its lease is tested on its own, and it fails the impairment test. [fv] The asset is worth only $30,000, [loss] so Panda writes it down, and records a loss of $23,460. [li] But it still owes every payment, so the liability doesn't move. [next] From here on, there's no plug. [m1] The asset is amortized straight-line over the three years left. That's $10,000. [m2] Add the interest on the liability, $3,208, [m3] and the Year 3 cost is $13,208. [m4] In Year 4, Panda will owe less, so the interest is lower, and so is the cost. It isn't flat anymore.
+One thing can break the pattern. Go back to the level rent. [two] After two years, both balances are $53,460. Then Panda loses most of the work that it leased the truck for. The lease is tested on its own, and it fails the impairment test. [fv] The asset is worth only $30,000, [loss] so Panda writes it down, and records a loss of $23,460. [li] But it still owes every payment, so the liability doesn't move. [next] From here on, there's no plug. [m1] The asset is amortized straight-line over the three years left. That's $10,000. [m2] Add the interest on the liability, $3,208, [m3] and the Year 3 cost is $13,208. [m4] In Year 4, Panda will owe less, so the interest is lower, and so is the cost. It isn't flat anymore.
 
 ## The whole thing on one screen (recap)
 

@@ -24,7 +24,7 @@ columns h=470 $
 small @ask Depreciation expense for the first year
 ```
 
-[cost] Panda Industries buys a machine for $100,000. [life] It'll last five years, [salv] and then Panda expects to sell it for $10,000. [ask] So how much depreciation goes in the first year? [o1] It could be $18,000. [o2] It could be $30,000. [o3] Or it could be $40,000. All three are right. [title] In this video, we'll run this one machine through every method on the exam, put them on one chart, and see how they lead to the same place.
+[cost] Panda Industries buys a machine for $100,000. [life] It'll last five years, [salv] and then Panda expects to sell it for $10,000. [ask] So how much depreciation goes in the first year? [o1] It could be $18,000. [o2] It could be $30,000. [o3] Or it could be $40,000. All three are right. [title] In this video, we'll run this one machine through the main methods, put them on one chart, and see how they lead to the same place.
 
 ## What depreciation is (what)
 

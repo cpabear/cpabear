@@ -261,14 +261,14 @@ The basis of property acquired from a decedent is generally its **FMV at the dat
 
 <MultipleChoice id="MCQ-REG-00272">
 
-Jordan's mother bought land as an investment for \$400,000. When she died in 2026, the land was worth \$250,000, and the executor did not elect the alternative valuation date. Jordan inherited the land and sold it two months later to an unrelated buyer for \$250,000. How is the \$150,000 decline in the land's value treated for income tax purposes?
+Jordan's mother bought land as an investment for \$400,000. When she died in 2026, the land was worth \$250,000, and the executor did not elect the alternate valuation date. Jordan inherited the land and sold it two months later to an unrelated buyer for \$250,000. How is the \$150,000 decline in the land's value treated for income tax purposes?
 
 - [o] No one may deduct it, because Jordan's basis is the \$250,000 value at death.
   > Inherited property takes a basis equal to its value at death, so the basis steps down to \$250,000, and a sale at that price produces no loss.
 - Jordan deducts it as a long-term capital loss in the year he sells the land.
   > This uses his mother's \$400,000 cost as Jordan's basis, the carryover rule for gifts. An heir's basis is the value at the date of death.
-- Jordan may deduct it only if the executor elects the alternative valuation date.
-  > The alternative valuation date can lower the estate's value, its estate tax, and the heir's basis, but it never turns a decline in value into an income tax deduction.
+- Jordan may deduct it only if the executor elects the alternate valuation date.
+  > The alternate valuation date can lower the estate's value, its estate tax, and the heir's basis, but it never turns a decline in value into an income tax deduction.
 - His mother's final return deducts it as a capital loss in the year of her death.
   > Death is not a sale or exchange, so the decline is not a realized loss on the decedent's final return. It disappears when the basis steps down.
 
@@ -276,26 +276,26 @@ Property acquired from a decedent takes a basis equal to its fair market value a
 
 </MultipleChoice>
 
-### Alternative Valuation Date {/* #alternative-valuation-date */}
+### Alternate Valuation Date {/* #alternative-valuation-date */}
 
-The executor may elect the **alternative valuation date** for the estate, but only if the election reduces **both** the value of the gross estate **and** the estate tax. The election applies to all of the estate's property. Each asset is then valued at the earlier of **6 months after death** or the date it is distributed or sold.
+The executor may elect the **alternate valuation date** for the estate, but only if the election reduces **both** the value of the gross estate **and** the estate tax. The election applies to all of the estate's property. Each asset is then valued at the earlier of **6 months after death** or the date it is distributed or sold.
 
-> **Example:** An asset is worth \$100,000 at the date of death and \$90,000 six months later, and it is still in the estate. If the executor validly elects the alternative valuation date, the heir's basis is **\$90,000**.
+> **Example:** An asset is worth \$100,000 at the date of death and \$90,000 six months later, and it is still in the estate. If the executor validly elects the alternate valuation date, the heir's basis is **\$90,000**.
 
 <MultipleChoice id="MCQ-REG-00273">
 
-When Jamie's aunt died, she owned stock she had bought for \$40,000. The stock was worth \$100,000 at her death. The executor distributed the stock to Jamie 4 months after the date of death, when it was worth \$92,000. Six months after the date of death, it was worth \$85,000. The executor validly elected the alternative valuation date for the estate. What is Jamie's basis in the stock?
+When Jamie's aunt died, she owned stock she had bought for \$40,000. The stock was worth \$100,000 at her death. The executor distributed the stock to Jamie 4 months after the date of death, when it was worth \$92,000. Six months after the date of death, it was worth \$85,000. The executor validly elected the alternate valuation date for the estate. What is Jamie's basis in the stock?
 
 - \$40,000
   > This is the aunt's cost, the carryover basis that applies to gifts. Property acquired from a decedent takes a basis equal to its value for estate tax purposes.
 - \$85,000
   > This is the value 6 months after death. That date applies only to property the estate still holds then; this stock was distributed earlier.
 - [o] \$92,000
-  > With the alternative valuation date elected, property distributed within 6 months after death is valued on the date of distribution.
+  > With the alternate valuation date elected, property distributed within 6 months after death is valued on the date of distribution.
 - \$100,000
-  > This is the value at the date of death, which would be Jamie's basis without the election. The executor elected the alternative valuation date.
+  > This is the value at the date of death, which would be Jamie's basis without the election. The executor elected the alternate valuation date.
 
-Inherited property generally takes a basis equal to its fair market value at the date of death. When the executor elects the alternative valuation date, every asset in the estate is valued instead at the earlier of 6 months after death or the date it is distributed or sold. Jamie received the stock 4 months after death, when it was worth \$92,000, so that is her basis. The aunt's \$40,000 cost does not matter, and Jamie's holding period is long-term.
+Inherited property generally takes a basis equal to its fair market value at the date of death. When the executor elects the alternate valuation date, every asset in the estate is valued instead at the earlier of 6 months after death or the date it is distributed or sold. Jamie received the stock 4 months after death, when it was worth \$92,000, so that is her basis. The aunt's \$40,000 cost does not matter, and Jamie's holding period is long-term.
 
 </MultipleChoice>
 
@@ -309,7 +309,7 @@ The FMV rule does not apply to **income in respect of a decedent (IRD)**: amount
 
 | Feature | Gifted Property | Inherited Property |
 |---|---|---|
-| **Basis** | Donor's basis (carryover) | FMV at death (or alternative valuation date) |
+| **Basis** | Donor's basis (carryover) | FMV at death (or alternate valuation date) |
 | **Built-in loss** | Dual basis rule: FMV at gift date for losses | Lost permanently (step-down) |
 | **Holding period** | Tacks on when the donor's basis is used | Always long-term |
 
@@ -346,7 +346,7 @@ When a married couple owns property as **joint tenants with right of survivorshi
 
 <MultipleChoice id="MCQ-REG-00275">
 
-In 2016, Chris and his wife, Pat, bought land as an investment for \$300,000 and took title as joint tenants with right of survivorship. Chris provided all of the purchase money. Pat died in 2026, when the land was worth \$500,000, and the executor did not elect the alternative valuation date. They did not live in a community property state. What is Chris's basis in the land after Pat's death?
+In 2016, Chris and his wife, Pat, bought land as an investment for \$300,000 and took title as joint tenants with right of survivorship. Chris provided all of the purchase money. Pat died in 2026, when the land was worth \$500,000, and the executor did not elect the alternate valuation date. They did not live in a community property state. What is Chris's basis in the land after Pat's death?
 
 - \$250,000
   > This counts only the half inherited from Pat, at its value at death. Chris also keeps his own half, with a basis of half the original cost.
@@ -363,14 +363,14 @@ When spouses own property as joint tenants with right of survivorship, half of i
 
 <MultipleChoice id="MCQ-REG-00276">
 
-Dana and her husband lived in Texas, a community property state, and owned shares of Kodiak Corp. stock as community property. They had bought the shares for \$80,000. Her husband died in 2026, when the shares were worth \$200,000, and left his half to Dana. The executor did not elect the alternative valuation date; six months after the death, the shares were worth \$190,000. What is Dana's basis in the shares?
+Dana and her husband lived in Texas, a community property state, and owned shares of Kodiak Corp. stock as community property. They had bought the shares for \$80,000. Her husband died in 2026, when the shares were worth \$200,000, and left his half to Dana. The executor did not elect the alternate valuation date; six months after the death, the shares were worth \$190,000. What is Dana's basis in the shares?
 
 - \$80,000
   > This keeps the original cost, the carryover rule for gifts. Property acquired from a decedent takes a basis equal to its value at death.
 - \$140,000
   > This steps up only her husband's half, the rule for spouses who own property as joint tenants. Community property steps up both halves.
 - \$190,000
-  > This uses the value six months after death. That value applies only if the executor elects the alternative valuation date, and this executor did not.
+  > This uses the value six months after death. That value applies only if the executor elects the alternate valuation date, and this executor did not.
 - [o] \$200,000
   > Both halves of community property take a basis equal to their value at the first spouse's death, when at least half is included in that spouse's estate.
 

@@ -1,6 +1,6 @@
 # Where the series stands
 
-As of December 25, 2026. All 561 scripts are written and checked, and what is left is the voice. The counts take in the reviews of FAR, REG, and AUD and the rest of ISC and TCP ([#103](https://github.com/cpabear/cpabear/pull/103) to [#107](https://github.com/cpabear/cpabear/pull/107)), so until those are merged, some of these scripts are not here yet.
+As of December 25, 2026. All 561 scripts are written and checked, and what is left is the voice.
 
 | Section | Scripts | Voiced | Never voiced | Voice again | Credits, about |
 |---|---:|---:|---:|---:|---:|

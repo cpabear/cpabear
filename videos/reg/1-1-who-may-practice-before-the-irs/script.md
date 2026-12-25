@@ -41,7 +41,7 @@ There are two questions here, and people mix them up. [p] The first one is, may 
 # May you speak for any client?
 flow
 - @c A CPA, attorney, or enrolled agent? | @cy Yes > @cy2 Nora: any client, any matter
-- @a In the IRS's yearly program? | @ay Yes > @ay2 Omar: only the exam
+- @a In the Annual Filing Season Program? | @ay Yes > @ay2 Omar: only the exam
 - @j (end) Jess: only prepares returns
 --- @far
 # How far can each one go with Mia?
@@ -54,7 +54,7 @@ timeline 0..12 pad=60
 note @signed And only for a return that he prepared and signed ;; Last year's return came from somebody else, so he can't help with it
 ```
 
-[c] Start with the ones who can do everything: a CPA, an attorney, or an enrolled agent, who usually got there by passing an IRS exam. [cy] That's Nora. [cy2] She can represent any client, on any matter. [a] If you're none of those, there's a program that the IRS runs, with classes to take every year. [ay] Omar does it. [ay2] So he gets a little. [j] And Jess hasn't done the program. She can prepare returns all day, but she can't represent anybody. [far] So how far does Omar get? [e] A case starts with the examination. [ap] If you don't agree, it can go to Appeals. [co] And at some point, the IRS wants its money. [nl] Nora can go with Mia the whole way. [ol] Omar can talk to the revenue agent who's doing the exam, or to customer service, and then he has to stop. [signed] And that's only because he prepared and signed the return. If the IRS asks about a year that somebody else prepared, he can't help at all.
+[c] Start with the ones who can do everything: a CPA, an attorney, or an enrolled agent, who usually got there by passing a test that the IRS gives. [cy] That's Nora. [cy2] She can represent any client, on any matter. [a] If you're none of those, there's the IRS's Annual Filing Season Program, with classes to take every year. [ay] Omar does it. [ay2] So he gets a little. [j] And Jess hasn't done the program. She can prepare returns all day, but she can't represent a client. [far] So how far does Omar get? [e] A case starts with the examination. [ap] If you don't agree, it can go to Appeals. [co] And at some point, the IRS wants its money. [nl] Nora can go with Mia the whole way. [ol] Omar can talk to the revenue agent who's doing the exam, or to customer service, and then he has to stop. [signed] And that's only because he prepared and signed the return. If the IRS asks about a year that somebody else prepared, he can't help at all.
 
 ## Why Ruth can go (family)
 
@@ -133,13 +133,13 @@ Now put the two questions side by side. [n] On Sunday, Nora does her brother's r
 # Ask which of the two it is
 recap
 - @r1 CPA, attorney, enrolled agent | @r1b Any client, any matter
-- @r2 In the yearly program | @r2b The exam, for a return they signed
+- @r2 Annual Filing Season Program | @r2b The exam, for a return they signed
 - @r3 Family, officer, employee | @r3b May represent that taxpayer
 - @r4 Paid for a substantial portion | @r4b A tax return preparer
 - @r5 Free, typing, employer, fiduciary | @r5b Not a preparer
 ```
 
-Here it is on one screen. [r1] A CPA, an attorney, or an enrolled agent [r1b] can represent any client, on any matter. [r2] Somebody in the yearly program [r2b] stops at the exam, and has to have signed the return. [r3] Family, officers, and full-time employees [r3b] can represent the taxpayer that they belong to. [r4] The other question is about pay. If you're paid to do a substantial portion of a return, [r4b] you're a preparer, and it doesn't matter who signs. [r5] Unless you're one of the four [r5b] who never are.
+Here it is on one screen. [r1] A CPA, an attorney, or an enrolled agent [r1b] can represent any client, on any matter. [r2] Somebody in the Annual Filing Season Program [r2b] stops at the exam, and has to have prepared and signed the return. [r3] Family, officers, and full-time employees [r3b] can represent the taxpayer that they belong to. [r4] The other question is about pay. If you're paid to do a substantial portion of a return, [r4b] you're a preparer, and it doesn't matter who signs. [r5] Unless you're one of the four [r5b] who never are.
 
 ## One from the book (question)
 

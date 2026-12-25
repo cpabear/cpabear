@@ -675,10 +675,10 @@
     },
     {
       "question": "reg-determination-of-basis.alternative-valuation-date",
-      "hash": "cf69e0fc8dc6",
+      "hash": "7d31430c3da4",
       "answers": [
         {
-          "id": "reg-determination-of-basis.alternative-valuation-date.card-detail.v2",
+          "id": "reg-determination-of-basis.alternative-valuation-date.card-detail.v3",
           "preset": "card-detail",
           "text": "Estate tax is charged on the value of everything a person leaves. If markets fall soon after the death, the estate could owe tax on value that no longer exists. The election gives the executor a second date to use.\n\n**Two conditions, both required.** The election must reduce the *gross estate* and it must reduce the *estate tax*. An estate too small to owe estate tax can never meet the second one.\n\n**Why both.** The value used for the estate also becomes the heirs' basis. Without the conditions, an executor of a small estate could pick a later, higher value, owe no estate tax anyway, and give the heirs a larger basis for nothing.\n\n**All or nothing.** The election covers every asset in the estate. The executor cannot use the later value for what fell and the earlier value for what rose.\n\n**Which later date.** Six months after death is the general one. An asset that leaves the estate sooner, by sale or by distribution to an heir, is valued on the day it leaves.\n\n**The trap to watch for** gives three values: at death, on the date an heir received the asset in month four, and at six months. With a valid election, use the month-four value for that asset. If the question does not say that the executor made a valid election, use the value at death.",
           "followups": [
@@ -690,7 +690,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-determination-of-basis.alternative-valuation-date.card-example.v2",
+          "id": "reg-determination-of-basis.alternative-valuation-date.card-example.v3",
           "preset": "card-example",
           "text": "An estate that owes estate tax holds two assets on the date of death: stock worth $9,000,000 and an office building worth $11,000,000. The executor sells the stock in month two for its value then, $8,600,000. Six months after the death, the building is worth $10,000,000.\n\n1. **Value at death:** $9,000,000 + $11,000,000 = $20,000,000.\n2. **Value under the election.** The stock is valued on the day it was sold, and the building at six months: $8,600,000 + $10,000,000 = $18,600,000.\n3. **Test.** The gross estate falls, and so does the estate tax, so the executor **may elect**.\n4. **Heirs' basis in the building:** **$10,000,000**.\n\nWhat the stock is worth at six months makes no difference, because it had already been sold.\n\n**Change one fact.** Suppose the building had risen to $12,000,000. The total would be $20,600,000, more than at death, so the election is not allowed. The building's basis would be $11,000,000.",
           "followups": [
@@ -702,7 +702,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-determination-of-basis.alternative-valuation-date.card-matters.v4",
+          "id": "reg-determination-of-basis.alternative-valuation-date.card-matters.v5",
           "preset": "card-matters",
           "text": "The election trades one tax for another, and an executor should look at both sides before making it.\n\nSuppose a taxable estate falls by $1,000,000 in the six months after a death. The estate tax rate is 40%.\n\n- **For the estate:** tax falls by $400,000.\n- **For the heirs:** their basis is $1,000,000 lower. If the property recovers and they sell it, they have $1,000,000 more gain. At a 20% rate, that is $200,000 of income tax, and only when they sell.\n\nThe family is ahead by at least $200,000, so an executor who misses the election costs it real money.\n\nAn easy error is using the later value when the election is not available. Suppose an estate of $3,000,000 owes no estate tax. By month six, the property is worth $3,400,000, and the executor tells the heirs to use that as their basis. They sell for $3,400,000 and report no gain. The basis is really $3,000,000, so $400,000 of gain is missing. At a 15% rate, the heirs owe $60,000 plus interest, because of a choice the executor had no right to make.",
           "followups": [
@@ -716,9 +716,9 @@
       ],
       "versions": {
         "reg-determination-of-basis.alternative-valuation-date.card-plain": 2,
-        "reg-determination-of-basis.alternative-valuation-date.card-example": 2,
-        "reg-determination-of-basis.alternative-valuation-date.card-matters": 4,
-        "reg-determination-of-basis.alternative-valuation-date.card-detail": 2
+        "reg-determination-of-basis.alternative-valuation-date.card-example": 3,
+        "reg-determination-of-basis.alternative-valuation-date.card-matters": 5,
+        "reg-determination-of-basis.alternative-valuation-date.card-detail": 3
       }
     },
     {

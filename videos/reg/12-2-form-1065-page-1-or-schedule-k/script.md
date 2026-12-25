@@ -34,7 +34,7 @@ svg h=310
 text @due Due **March 15**, a month before the partners' own returns
 ```
 
-A partnership files Form 1065, but it usually pays no federal income tax. The partners do. So the return's whole job is to pass things on. [p1] Page 1 takes the everyday business, and nets it into one number, called ordinary business income. [k] Schedule K has that number, and everything that didn't go into it. [k1] Then each partner gets a Schedule K-1, with a share of every item, [own] and puts those on a return of their own. [due] That's why it's due early. A partnership with a calendar year files by March 15, so the partners get their K-1s in time.
+A partnership files Form 1065, but it usually pays no federal income tax. The partners do. So the return's whole job is to pass things on. [p1] Page 1 takes the everyday business, and nets it into one number, called ordinary business income. [k] Schedule K has that number, and everything that didn't go into it. [k1] Then each partner gets a Schedule K-1, with a share of every item, [own] and puts those on a return of their own. [due] That's why it's due early. A partnership with a calendar year files by March 15, so the partners get their K-1s in time. If it needs longer, it can ask for six more months.
 
 ## One gain, two partners (why)
 
@@ -62,7 +62,7 @@ table | Page 1 | Schedule K
 note @no Nobody can deduct a fine, or a ticket to a game ;; Report it on Schedule K, so each partner's basis goes down
 ```
 
-Most lines are easy. Sales, wages, and rent are the same for everybody, so they go on page 1. But the exam likes the ones that look alike. [d] Take depreciation. [d1] Regular depreciation goes on page 1, and so does bonus depreciation, because no partner has a limit on it. [d2] But Section 179 does have limits, and each partner has to check them again. So that one's separate. [s] Or say that Cub sells an old truck at a gain. [s1] The gain up to the depreciation it took is ordinary income, on page 1. [s2] Anything above the original cost is Section 1231 gain, and partners net that on their own. [m] With meals, [m1] half is a deduction, [m2] and the other half is nobody's. [no] The same goes for a fine, or tickets to a game. No partner can deduct those, so they aren't on page 1, and they aren't passed on as deductions. Schedule K lists them as nondeductible expenses, because they still bring down each partner's basis.
+Most lines are easy. Sales, wages, and the rent on the shop are the same for everybody, so they go on page 1. But the exam likes the ones that look alike. [d] Take depreciation. [d1] Regular depreciation goes on page 1, and so does bonus depreciation, because no partner has a limit on it. [d2] But Section 179 does have limits, and each partner has to check them again. So that one's separate. [s] Or say that Cub sells an old truck at a gain. [s1] The gain up to the depreciation it took is ordinary income, on page 1. [s2] Anything above the original cost is Section 1231 gain, and partners net that on their own. [m] With meals, [m1] half is a deduction, [m2] and the other half is nobody's. [no] The same goes for a fine, or tickets to a game. No partner can deduct those, so they aren't on page 1, and they aren't passed on as deductions. Schedule K lists them as nondeductible expenses, because they still bring down each partner's basis.
 
 ## Cub's whole year (try)
 

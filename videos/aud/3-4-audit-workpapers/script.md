@@ -3,6 +3,7 @@ number: 3.4
 title: Workpapers: could a // stranger follow your work?
 subtitle: One thin page, rebuilt line by line
 bear: knitting
+links: Engagement Documentation: the chapter, practice questions, and a simulation
 question: MCQ-AUD-01316
 ---
 
@@ -120,7 +121,7 @@ svg h=744
 <text data-at="found" x="838" y="520" text-anchor="end">Take out $55,000</text>
 </g>
 [right]
-note @fork The forklift ;; It came in January, so it is not a Year 1 purchase
+note @fork The forklift ;; It became Grizzly's on delivery, in January
 note @found What happened to it? ;; The file shows the problem, and how it ended
 ```
 

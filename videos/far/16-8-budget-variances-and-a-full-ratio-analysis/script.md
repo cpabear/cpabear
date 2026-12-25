@@ -85,7 +85,7 @@ list
 note @d A variance tells you where to look ;; @d1 It doesn't tell you why.
 ```
 
-Before you write anything down, there are three traps. [a] Advertising has a favorable variance. Is that good? It raised this year's income, so the label is right. [a1] But if Grizzly stopped advertising, it may lose customers later. Favorable is about income, not about good management. [b] Next, look at the two expense lines together. They're only $5,000 over, and that sounds fine. [b1] But one variance is hiding the other. When you add them up, you lose the problem. [c] And last, look at the budget. [c1] If nobody could've met it, the variances don't mean much. [d] So a variance tells you where to look. [d1] It doesn't tell you why. For that, you need more evidence.
+Before you write anything down, there are three traps. [a] Advertising has a favorable variance. Is that good? It raised this year's income, so the label is right. [a1] But if Grizzly cut its advertising, it may lose customers later. Favorable is about income, not about good management. [b] Next, look at the two expense lines together. They're only $5,000 over, and that sounds fine. [b1] But one variance is hiding the other. When you add them up, you lose the problem. [c] And last, look at the budget. [c1] If nobody could've met it, the variances don't mean much. [d] So a variance tells you where to look. [d1] It doesn't tell you why. For that, you need more evidence.
 
 ## Can it pay its bills? (bills)
 

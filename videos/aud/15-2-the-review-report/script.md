@@ -17,7 +17,7 @@ svg h=430
 <g style="font-family:'Source Serif 4',serif;font-size:36px">
 <rect x="0" y="0" width="811" height="420" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="48" y="76" font-weight="500" style="font-size:36px">Accountant's Conclusion</text>
-<rect data-at="q2" data-fx="sweep" x="520.6" y="137.4" width="218.3" height="14.8" fill="var(--marker)" /><rect data-at="q2" data-fx="sweep" x="43" y="187.4" width="466.3" height="14.8" fill="var(--marker)" />
+<rect data-at="q2" data-fx="sweep" x="514" y="137.4" width="214.2" height="14.8" fill="var(--marker)" /><rect data-at="q2" data-fx="sweep" x="43.5" y="187.4" width="461.1" height="14.8" fill="var(--marker)" />
 <text data-at="q1" data-fx="fade" x="48" y="150" style="font-size:36px">Based on our review, we are not aware of</text>
 <text data-at="q1" data-fx="fade" x="48" y="200" style="font-size:36px">any material modifications that should be</text>
 <text data-at="q1" data-fx="fade" x="48" y="250" style="font-size:36px">made to the accompanying financial</text>
@@ -66,10 +66,10 @@ svg h=700
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="790" height="690" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect x="890" y="0" width="790" height="690" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="ti" data-fx="sweep" x="77.7" y="48.8" width="203.4" height="13.1" fill="var(--marker)" />
+<rect data-at="ti" data-fx="sweep" x="82.5" y="48.8" width="200.7" height="13.1" fill="var(--marker)" />
 <text x="395" y="60" text-anchor="middle" font-weight="500">Independent Accountant's Review Report</text>
 <path class="gr" d="M40 90H750" />
-<rect data-at="sc+0.3" data-fx="sweep" x="68.7" y="134.8" width="605" height="13.1" fill="var(--marker)" />
+<rect data-at="sc+0.3" data-fx="sweep" x="67.7" y="134.8" width="594.6" height="13.1" fill="var(--marker)" />
 <text data-at="sc" data-fx="fade" x="40" y="146">... substantially less in scope than an audit...</text>
 <rect data-at="sc" data-fx="fade" x="40" y="174" width="710" height="7" rx="3.5" fill="var(--line)" /><rect data-at="sc" data-fx="fade" x="40" y="192" width="610.6" height="7" rx="3.5" fill="var(--line)" />
 <text data-at="mg" data-fx="fade" x="40" y="264" font-weight="500">Management's Responsibility for the</text>
@@ -77,10 +77,10 @@ svg h=700
 <rect data-at="mg" data-fx="fade" x="40" y="334" width="710" height="7" rx="3.5" fill="var(--line)" /><rect data-at="mg" data-fx="fade" x="40" y="352" width="610.6" height="7" rx="3.5" fill="var(--line)" />
 <text data-at="ar" data-fx="fade" x="40" y="424" font-weight="500">Accountant's Responsibility</text>
 <rect data-at="ar" data-fx="fade" x="40" y="452" width="710" height="7" rx="3.5" fill="var(--line)" /><rect data-at="ar" data-fx="fade" x="40" y="470" width="610.6" height="7" rx="3.5" fill="var(--line)" />
-<rect data-at="last+0.3" data-fx="sweep" x="35.5" y="530.8" width="382.1" height="13.1" fill="var(--marker)" />
+<rect data-at="last+0.3" data-fx="sweep" x="35.5" y="530.8" width="376.3" height="13.1" fill="var(--marker)" />
 <text data-at="last" data-fx="fade" x="40" y="542" font-weight="500">Accountant's Conclusion</text>
 <rect data-at="last" data-fx="fade" x="40" y="570" width="710" height="7" rx="3.5" fill="var(--ahead)" /><rect data-at="last" data-fx="fade" x="40" y="588" width="610.6" height="7" rx="3.5" fill="var(--ahead)" />
-<rect data-at="ti" data-fx="sweep" x="1056" y="48.8" width="203.4" height="13.1" fill="var(--marker)" />
+<rect data-at="ti" data-fx="sweep" x="1059.5" y="48.8" width="200.7" height="13.1" fill="var(--marker)" />
 <text x="1285" y="60" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
 <path class="gr" d="M930 90H1640" />
 <rect data-at="last-1.3" data-fx="sweep" x="925.5" y="134.8" width="132.7" height="13.1" fill="var(--marker)" />
@@ -109,14 +109,14 @@ svg h=390
 <rect x="890" y="0" width="790" height="380" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="40" y="70" font-weight="500" style="font-size:36px">The review</text>
 <path class="gr" d="M40 102H750" />
-<rect data-at="rv+0.3" data-fx="sweep" x="450.2" y="153.4" width="280.7" height="14.8" fill="var(--marker)" /><rect data-at="rv+0.3" data-fx="sweep" x="35" y="203.4" width="466.3" height="14.8" fill="var(--marker)" />
+<rect data-at="rv+0.3" data-fx="sweep" x="444.7" y="153.4" width="275.5" height="14.8" fill="var(--marker)" /><rect data-at="rv+0.3" data-fx="sweep" x="35.5" y="203.4" width="461.1" height="14.8" fill="var(--marker)" />
 <text data-at="rv" data-fx="fade" x="40" y="166" style="font-size:36px">Based on our review, we are not aware of</text>
 <text data-at="rv" data-fx="fade" x="40" y="216" style="font-size:36px">any material modifications that should be</text>
 <text data-at="rv" data-fx="fade" x="40" y="266" style="font-size:36px">made to the accompanying financial</text>
 <text data-at="rv" data-fx="fade" x="40" y="316" style="font-size:36px">statements...</text>
 <text x="930" y="70" font-weight="500" style="font-size:36px">The audit</text>
 <path class="gr" d="M930 102H1640" />
-<rect data-at="op+0.3" data-fx="sweep" x="1276.4" y="203.4" width="338.9" height="14.8" fill="var(--marker)" /><rect data-at="op+0.3" data-fx="sweep" x="925" y="253.4" width="302.2" height="14.8" fill="var(--marker)" />
+<rect data-at="op+0.3" data-fx="sweep" x="1274.1" y="203.4" width="332.2" height="14.8" fill="var(--marker)" /><rect data-at="op+0.3" data-fx="sweep" x="925.5" y="253.4" width="296.1" height="14.8" fill="var(--marker)" />
 <text data-at="op" data-fx="fade" x="930" y="166" style="font-size:36px">In our opinion, the accompanying</text>
 <text data-at="op" data-fx="fade" x="930" y="216" style="font-size:36px">financial statements present fairly, in all</text>
 <text data-at="op" data-fx="fade" x="930" y="266" style="font-size:36px">material respects, the financial position</text>
@@ -173,10 +173,10 @@ svg h=650
 <rect x="40" y="124" width="762" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="142" width="655.3" height="7" rx="3.5" fill="var(--line)" />
 <text data-at="bs" data-fx="fade" x="40" y="214" font-weight="500">Basis for Qualified Conclusion</text>
 <text data-at="bs" data-fx="fade" x="40" y="264">...inventory cost consist of material, labor, and</text>
-<text data-at="bs" data-fx="fade" x="40" y="306">overhead... is stated... at material and labor cost</text>
-<text data-at="bs" data-fx="fade" x="40" y="348">only...</text>
+<text data-at="bs" data-fx="fade" x="40" y="306">overhead... is stated... at material and labor</text>
+<text data-at="bs" data-fx="fade" x="40" y="348">cost only...</text>
 <text data-at="qc" data-fx="fade" x="40" y="418" font-weight="500">Qualified Conclusion</text>
-<rect data-at="ex" data-fx="sweep" x="353.8" y="456.8" width="397.2" height="13.1" fill="var(--marker)" /><rect data-at="ex" data-fx="sweep" x="35.5" y="498.8" width="265.9" height="13.1" fill="var(--marker)" />
+<rect data-at="ex" data-fx="sweep" x="348.4" y="456.8" width="391.6" height="13.1" fill="var(--marker)" /><rect data-at="ex" data-fx="sweep" x="35.5" y="498.8" width="265.9" height="13.1" fill="var(--marker)" />
 <text data-at="qc" data-fx="fade" x="40" y="468">Based on our review, except for the effect of the</text>
 <text data-at="qc" data-fx="fade" x="40" y="510">matter described in the Basis for Qualified</text>
 <text data-at="qc" data-fx="fade" x="40" y="552">Conclusion paragraph, we are not aware of any</text>

@@ -197,7 +197,7 @@ Now you try one from the book. Another bookkeeper made four errors, and you've s
 ```screen
 # Only the grant changes the total
 [left 50]
-table fit The fix | Changes the | Total
+table fit The fix | What changes | The total
 - @t1 Board's reserve | Class | Same
 - @t2 Endowment gift | Class | Same
 - @t3 Release | Class | Same

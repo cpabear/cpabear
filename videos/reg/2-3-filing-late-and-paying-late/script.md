@@ -63,11 +63,11 @@ eq 0.5% | @m × 3 months | @b × $10,000 | @r = $150
 note @cap Where it stops ;; At 25% of the unpaid tax
 [right]
 table tight It can change |
-- @lev After a notice of levy | 1%
+- @lev After a notice of intent to levy | 1%
 - @ins On a payment plan | 0.25%
 ```
 
-Paying late is the slow one. It's half of one percent a month. So for Nora, that's half a percent, [m] times three months, [b] times $10,000. [r] That's $150, and since she filed on time, it's all she pays, apart from interest. [cap] It keeps on growing until it reaches 25% of the unpaid tax. Two things can change the rate. [lev] If the IRS sends a notice that it's about to take her property, the rate doubles to 1%. [ins] And if she filed on time and sets up a payment plan with the IRS, it drops to a quarter of a percent.
+Paying late is the slow one. It's half of one percent a month. So for Nora, that's half a percent, [m] times three months, [b] times $10,000. [r] That's $150, and since she filed on time, it's the only one of the two that she pays. Interest is extra. [cap] It keeps on growing until it reaches 25% of the unpaid tax. Two things can change the rate. [lev] If the IRS sends a notice that it's about to take her property, the rate doubles to 1%. [ins] And if she filed on time and sets up a payment plan with the IRS, it drops to a quarter of a percent.
 
 ## Filing late is fast (file)
 

@@ -118,12 +118,12 @@ That was all with nobody at fault. A party that breaks the contract can end up w
 # If the buyer picks it up, ask who is selling
 timeline 0..10 pad=60
 - @one 0 June 1 ;; Contract
-- @ready 3 June 3 ;; "It's ready"
-- @burn 5 June 4 ;; Fire
+- @ready 4 June 3 ;; "It's ready"
+- @burn 6 June 4 ;; Fire
 - @come 10 June 6 ;; Pickup
 - @mer span row=2 gray 0..10 Polar sells: Polar's risk until pickup
-- @ava span row=1 gray 0..3 Ava sells: her risk
-- @avab span row=1 green 3..10 Grizzly's risk, once the sofa is ready
+- @ava span row=1 gray 0..4 Ava sells: her risk
+- @avab span row=1 green 4..10 Grizzly's risk, once the sofa is ready
 table The seller | The risk passes when
 - @mer2 A ==@van merchant==, like Polar | @mer2 The buyer **receives** the goods
 - @ava2 Not a merchant, like Ava | @ava2 The seller **makes them available**

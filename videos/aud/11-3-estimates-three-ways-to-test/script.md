@@ -28,9 +28,9 @@ Bear Co. sells electric heaters. [sold] It has 100,000 of them out there under a
 ```screen
 # How much of a guess is it?
 table | Heater warranty | Private company shares
-- @un Can you measure it? | <Years of claims to go on | <No market price
-- @co Is it complicated? | <One line of math | <A long model
-- @ju Is it judgment? | <Two numbers | <Almost all of it
+- @un Estimation uncertainty | <Years of claims to go on | <No market price
+- @co Complexity | <One line of math | <A long model
+- @ju Subjectivity | <Two numbers | <Almost all of it
 - (total) @ri Inherent risk | [q:Lower] | Higher
 ```
 

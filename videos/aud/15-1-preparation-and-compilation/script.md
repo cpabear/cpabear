@@ -1,6 +1,6 @@
 ---
 number: 15.1
-title: Preparation and compilation: // no assurance, // two reports or none
+title: Preparation and compilation: // no assurance, // a report or none
 subtitle: How the reader finds out that nobody checked
 bear: journal
 question: MCQ-AUD-01152
@@ -56,7 +56,7 @@ svg h=690
 <path class="gr" d="M530 372H670" />
 <text x="40" y="416" font-weight="500">Total assets</text><text x="670" y="416" text-anchor="end" font-weight="500">$800,000</text>
 <path class="gr" d="M40 540H670" />
-<rect data-at="leg+0.3" data-fx="sweep" x="35.5" y="582.8" width="386.1" height="13.1" fill="var(--marker)" />
+<rect data-at="leg+0.3" data-fx="sweep" x="35.5" y="582.8" width="380.1" height="13.1" fill="var(--marker)" />
 <text data-at="leg" data-fx="fade" x="40" y="594">No assurance is provided on these</text>
 <text data-at="leg" data-fx="fade" x="40" y="636">financial statements.</text>
 </g>
@@ -99,7 +99,7 @@ svg h=740
 <text data-at="s3" data-fx="fade" x="40" y="288">We did not audit or review... nor were we</text>
 <text data-at="s3" data-fx="fade" x="40" y="330">required to... verify... the information</text>
 <text data-at="s3" data-fx="fade" x="40" y="372">provided by management.</text>
-<rect data-at="s4+0.3" data-fx="sweep" x="89.5" y="414.8" width="429.2" height="13.1" fill="var(--marker)" /><rect data-at="s4+0.3" data-fx="sweep" x="35.5" y="456.8" width="589" height="13.1" fill="var(--marker)" />
+<rect data-at="s4+0.3" data-fx="sweep" x="88.7" y="414.8" width="422.1" height="13.1" fill="var(--marker)" /><rect data-at="s4+0.3" data-fx="sweep" x="35.5" y="456.8" width="579.7" height="13.1" fill="var(--marker)" />
 <text data-at="s4" data-fx="fade" x="40" y="426">We do not express an opinion, a</text>
 <text data-at="s4" data-fx="fade" x="40" y="468">conclusion, nor provide any assurance on</text>
 <text data-at="s4" data-fx="fade" x="40" y="510">these financial statements.</text>
@@ -129,14 +129,14 @@ svg h=640
 <rect x="40" y="130" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="148" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="166" width="610.6" height="7" rx="3.5" fill="var(--line)" />
 <text x="40" y="258">No assurance is provided on these financial</text>
 <text x="40" y="300">statements.</text>
-<rect data-at="om1+0.3" data-fx="sweep" x="35.5" y="360.8" width="427.7" height="13.1" fill="var(--marker)" /><rect data-at="om1+0.3" data-fx="sweep" x="468.6" y="444.8" width="253.7" height="13.1" fill="var(--marker)" />
+<rect data-at="om1+0.3" data-fx="sweep" x="35.5" y="360.8" width="420.4" height="13.1" fill="var(--marker)" /><rect data-at="om1+0.3" data-fx="sweep" x="461.2" y="444.8" width="249.7" height="13.1" fill="var(--marker)" />
 <text data-at="om1" data-fx="fade" x="40" y="372">Substantially all disclosures required by</text>
 <text data-at="om1" data-fx="fade" x="40" y="414">accounting principles generally accepted in</text>
 <text data-at="om1" data-fx="fade" x="40" y="456">the United States of America are not included.</text>
 <text x="930" y="60" font-weight="500">The compilation report</text>
 <path class="gr" d="M930 90H1640" />
 <rect x="930" y="130" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="930" y="148" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="930" y="166" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="930" y="184" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="930" y="202" width="610.6" height="7" rx="3.5" fill="var(--line)" />
-<rect data-at="om2+0.3" data-fx="sweep" x="1340.7" y="280.8" width="281.2" height="13.1" fill="var(--marker)" /><rect data-at="om2+0.3" data-fx="sweep" x="925.5" y="322.8" width="279.4" height="13.1" fill="var(--marker)" />
+<rect data-at="om2+0.3" data-fx="sweep" x="1334.1" y="280.8" width="276.7" height="13.1" fill="var(--marker)" /><rect data-at="om2+0.3" data-fx="sweep" x="925.5" y="322.8" width="274.6" height="13.1" fill="var(--marker)" />
 <text data-at="om2" data-fx="fade" x="930" y="292">Management has elected to omit substantially</text>
 <text data-at="om2" data-fx="fade" x="930" y="334">all the disclosures required by accounting</text>
 <text data-at="om2" data-fx="fade" x="930" y="376">principles generally accepted in the United</text>
@@ -163,7 +163,7 @@ svg h=640
 <rect x="930" y="130" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="930" y="148" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="930" y="166" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="930" y="184" width="710" height="7" rx="3.5" fill="var(--line)" /><rect x="930" y="202" width="610.6" height="7" rx="3.5" fill="var(--line)" />
 <text x="930" y="292" class="ax">Management has elected to omit substantially</text>
 <text x="930" y="334" class="ax">all the disclosures...</text>
-<rect data-at="sp2+0.3" data-fx="sweep" x="925.5" y="398.8" width="366.9" height="13.1" fill="var(--marker)" />
+<rect data-at="sp2+0.3" data-fx="sweep" x="925.5" y="398.8" width="361.4" height="13.1" fill="var(--marker)" />
 <text data-at="sp2" data-fx="fade" x="930" y="410">We are not independent with respect to Panda</text>
 <text data-at="sp2" data-fx="fade" x="930" y="452">Industries.</text>
 </g>

@@ -48,11 +48,11 @@ Here's the correct tax, $80,000. [shown] $60,000 of it was on the return, [miss]
 flow
 - @a Was the taxpayer careless? | Yes > @a1 20%
 - @b Is the missing tax large enough? | Yes > @b1 20%
-- @c (end) No accuracy penalty
+- @c (end) Usually, no accuracy penalty
 note @once If both are true ;; It's still 20%, not 40%
 ```
 
-There are two common ways to end up with that 20%. [a] The first is to be careless, and the exam calls that negligence. Losing your records [a1] is a good example, so Hal's already there. [b] The second doesn't ask about carelessness at all. It only asks if the missing tax is [b1] large enough. [once] If both are true, you don't add them up. It's still 20%. [c] And if neither one is true, there's no accuracy penalty, even though the tax was wrong.
+There are two common ways to end up with that 20%. [a] The first is to be careless, and the exam calls that negligence. Losing your records [a1] is a good example, so Hal's already there. [b] The second doesn't ask about carelessness at all. It only asks if the missing tax is [b1] large enough. [once] If both are true, you don't add them up. It's still 20%. [c] And if neither one is true, there's usually no accuracy penalty, even though the tax was wrong.
 
 ## How large is large enough? (large)
 

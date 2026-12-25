@@ -1,10 +1,11 @@
 ---
 number: 7.1
-title: Accrued liabilities: // wages, vacation, bonuses, self-insurance
+title: Accrued liabilities: // wages, vacation, // bonuses, self-insurance
 subtitle: What a company owes before any bill arrives
 bear: tcp
 strip: Wages | Bonus | Vacation | Medical claims
 question: MCQ-FAR-00327
+links: Current Liabilities: the chapter, practice questions, and simulations
 ---
 
 ## No bills in the mail (hook)

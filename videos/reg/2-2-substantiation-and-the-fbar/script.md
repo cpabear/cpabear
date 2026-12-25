@@ -50,7 +50,7 @@ table If she has | She needs
 - @d Donated property claimed at over $5,000 | Usually, an appraisal
 ```
 
-How much paper does she need? There are a few amounts to know. [a] For a hotel, she needs a receipt, whatever it cost. [b] For her other travel costs, a receipt starts at $75. So she doesn't need one for a $12 sandwich, but she still writes it down. [c] If she gives $250 or more to a charity, a canceled check isn't enough. She needs a letter from the charity, and she needs it in time, not three years later when somebody asks. [d] And if she donates property, like old cameras, and claims more than $5,000, then in most cases, she also needs an appraisal.
+How much paper does she need? There are a few amounts to know. [a] For a hotel, she needs a receipt, whatever it cost. [b] For her other travel costs, a receipt starts at $75. So she doesn't need one for a $12 sandwich, but she still writes it down. [c] If she gives $250 or more to a charity, a canceled check isn't enough. She needs a letter from the charity, and she needs it by the time she files, not three years later when somebody asks. [d] And if she donates property, like old cameras, and claims more than $5,000, then in most cases, she also needs an appraisal.
 
 ## Can the burden move? (shift)
 
@@ -129,7 +129,7 @@ So what if she just didn't know? That happened to Alexandru Bittner. He was a ci
 table Her FBAR is missing | The most it can cost
 - @a A good reason, and the balance was reported | Nothing
 - @b She did not know | $10,000 for the report
-- @c She did it on purpose | $100,000, or ==@c2 50% of the balance==
+- @c She did it on purpose | $100,000, or ==@c2 50% of the balance== if more
 text @crim Hiding an account can also be a crime
 ```
 

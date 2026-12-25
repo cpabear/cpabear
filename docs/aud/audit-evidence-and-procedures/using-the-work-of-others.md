@@ -144,7 +144,7 @@ Common examples include valuation experts (complex financial instruments, real e
 
 **Example:** Honeycomb & Hollow LLP, a CPA firm, is auditing Grizzly Inc., which holds significant commercial real estate. The engagement team lacks valuation expertise, so the firm engages an independent appraiser to develop its own estimate of the properties' fair value. The team evaluates the appraiser's credentials and any financial relationship with Grizzly, agrees on the scope of the work, and then evaluates the appraiser's methods, assumptions, and source data before comparing the estimate with management's.
 
-The auditor does **not** refer to an auditor's specialist in a report containing an **unmodified** opinion; readers might take the reference as a qualification or as a division of responsibility. A reference is allowed only in a **modified** report when it helps explain the modification, and the report must then say that the reference does not reduce the auditor's responsibility.
+The auditor does **not** refer to an auditor's specialist in a report containing an **unmodified** opinion; readers might take the reference as a qualification or as a division of responsibility. A reference is allowed only in a **modified** report when it helps explain the modification, and the report must then say that the reference does not reduce the auditor's responsibility. Those are the AICPA's rules. In an issuer's report, PCAOB standards also allow a reference to a specialist when it helps readers understand a **critical audit matter**, even though the opinion is unqualified.
 
 <MultipleChoice id="MCQ-AUD-00587">
 
@@ -377,7 +377,7 @@ Whatever work the auditor uses, the responsibility for the opinion stays with th
 
 :::danger[Common Exam Trap]
 
-Using a specialist, internal auditor, or component auditor never lets the auditor disclaim responsibility. Referring to a specialist in an **unmodified** opinion is not appropriate. The only report wording that divides responsibility is a reference to another auditor's audit of a component in a group audit.
+Using a specialist, internal auditor, or component auditor never lets the auditor disclaim responsibility. Under AICPA standards, referring to a specialist in a report with an **unmodified** opinion is not appropriate. The only report wording that divides responsibility is a reference to another auditor's audit of a component in a group audit.
 
 :::
 
@@ -406,7 +406,7 @@ Whatever work the auditor uses, it keeps sole responsibility for the opinion: it
 |---|---|
 | **Internal audit function** | Evaluate objectivity, competence, and a systematic and disciplined approach; the auditor makes all significant judgments |
 | **Direct assistance** | Permitted under AICPA and PCAOB standards; directed, supervised, and reviewed; barred from significant judgments and higher-risk areas needing more than limited judgment |
-| **Specialists** | Evaluate competence, capabilities, and objectivity; no reference in an unmodified report |
+| **Specialists** | Evaluate competence, capabilities, and objectivity; no reference in an unmodified report (AICPA) |
 | **IT auditors** | Engagement team members subject to supervision and review |
 | **SAS 149 group audits** | Risk-based; component auditors are engagement team members; component performance materiality below group performance materiality; tested starting January 1, 2027 |
 | **Making reference** | To a referred-to auditor (AICPA) or another firm (PCAOB); the only way to divide responsibility |

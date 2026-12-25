@@ -3,6 +3,7 @@ number: 4.6
 title: Materiality 2: performance materiality, // and changing your mind
 subtitle: Leave some room for what you'll never find
 bear: biplane
+links: Materiality: the chapter, practice questions, and a simulation
 question: MCQ-AUD-00226
 ---
 

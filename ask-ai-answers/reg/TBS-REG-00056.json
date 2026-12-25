@@ -3,9 +3,9 @@
   "hash": "2216f3d62709",
   "answers": [
     {
-      "id": "TBS-REG-00056.tbs-concept.v2",
+      "id": "TBS-REG-00056.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A partnership computes its income but does not pay tax on it. Each partner reports a share on his or her own return, and the K-1 delivers it in pieces, because some items have to be netted, limited, or taxed at special rates by the partner. The work is a translation: find where each piece goes, then build the return from the pieces.\n\n- **Ordinary income and guaranteed payments.** The first is the partner's share of the business's net result. The second is pay for services, set without regard to the partnership's income. Both are ordinary income from the business.\n- **Separately stated items.** Each keeps its character and goes where it would go if the partner had earned or paid it directly. A deduction with limits of its own, such as Section 179, is tested again by the partner.\n- **Self-employment tax.** A partner is not an employee, so nothing is withheld. A general partner owes the tax on business income and on pay for services, after certain business deductions, but not on investment items. The 92.35% factor stands in for the employer's half of payroll taxes. Half of the resulting tax is then deducted to reach AGI.\n- **Basis.** A partner is taxed on income as it is earned, not when cash comes out. Distributions lower basis, and they produce gain only if cash exceeds it. Tax-exempt income raises basis.\n- **Charitable contributions.** From 2026, an individual who itemizes deducts only the amount above 0.5% of AGI, so AGI has to be settled first.\n\nFor Gideon, the amounts build on one another: income from Tallgrass, then self-employment tax, then AGI, then the contribution. An error early on runs through the rest. See [Why Items Are Separately Stated](/reg/taxation-of-individuals/pass-through-entity-reporting#why-items-are-separately-stated).",
+      "text": "A partnership computes its income but does not pay tax on it. Each partner reports a share on his or her own return, and the K-1 delivers it in pieces, because some items have to be netted, limited, or taxed at special rates by the partner. The work is a translation: find where each piece goes, then build the return from the pieces.\n\n- **Ordinary income and guaranteed payments.** The first is the partner's share of the business's net result. The second is pay for services, set without regard to the partnership's income. Both are ordinary income from the business.\n- **Separately stated items.** Each keeps its character and goes where it would go if the partner had earned or paid it directly. A deduction with limits of its own, such as Section 179, is tested again by the partner.\n- **Self-employment tax.** A partner is not an employee, so nothing is withheld. A general partner owes the tax on business income and on pay for services, after certain business deductions, but not on investment items. The 92.35% factor leaves out the employer's half of payroll taxes, which an employee is never taxed on. Half of the resulting tax is then deducted to reach AGI.\n- **Basis.** A partner is taxed on income as it is earned, not when cash comes out. Distributions lower basis, and they produce gain only if cash exceeds it. Tax-exempt income raises basis.\n- **Charitable contributions.** From 2026, an individual who itemizes deducts only the amount above 0.5% of AGI, so AGI has to be settled first.\n\nFor Gideon, the amounts build on one another: income from Tallgrass, then self-employment tax, then AGI, then the contribution. An error early on runs through the rest. See [Why Items Are Separately Stated](/reg/taxation-of-individuals/pass-through-entity-reporting#why-items-are-separately-stated).",
       "followups": [
         "Are guaranteed payments part of qualified business income?",
         "What happens when a guaranteed payment exceeds the partnership's profit?",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-REG-00056.tbs-concept": 2,
+    "TBS-REG-00056.tbs-concept": 3,
     "TBS-REG-00056.tbs-steps": 3,
     "TBS-REG-00056.tbs-exhibits": 3
   }

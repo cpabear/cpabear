@@ -60,7 +60,7 @@ table A public company | Covered
 - @w4 The next five highest-paid employees ;; Expected on the exam from July 1, 2027 | After 2026
 ```
 
-[a] Polar's CEO got $1.5 million. A public company can deduct only the first million that it pays to certain people. [b] So a million comes off, [c] and the other $500,000 never does. Not this year, and not later. [who] So who are these people? [w1] The chief executive and the chief financial officer, [w2] and the three other officers who are paid the most. [w3] And once you're on the list, you never get off it. If Polar's old CEO retires and still gets paid, that pay has the same ceiling. [w4] For tax years that start after 2026, the ceiling also covers the next five highest-paid employees. That's new, so don't expect the exam to ask about it before July 1, 2027. The whole rule is only for public companies. But at any company, pay has to be reasonable for the work. If an owner takes a huge salary, the part that's too high is treated as a dividend, and a corporation can't deduct a dividend.
+[a] Polar's CEO got $1.5 million. For certain people, a public company can deduct only the first million a year, for each of them. [b] So a million comes off, [c] and the other $500,000 never does. Not this year, and not later. [who] So who are these people? [w1] The chief executive and the chief financial officer, [w2] and the three other officers who are paid the most. [w3] And once you're on the list, you never get off it. If Polar's old CEO retires and still gets paid, that pay has the same ceiling. [w4] For tax years that start after 2026, the ceiling also covers the next five highest-paid employees, and those five can change every year. That's new, so don't expect the exam to ask about it before July 1, 2027. The whole rule is only for public companies. But at any company, pay has to be reasonable for the work. If an owner takes a huge salary, the part that's too high is treated as a dividend, and a corporation can't deduct a dividend.
 
 ## When a bonus counts (bonus)
 
@@ -120,10 +120,10 @@ stack max=700000 Polar's interest: $700,000
 [left 50]
 note @c No time limit ;; It carries forward until there is room
 [right]
-note @d Small companies skip all of this ;; Average sales of $32 million or less for 3 years
+note @d Small companies skip all of this ;; Receipts average $32 million or less
 ```
 
-[a] 30% of $2 million is $600,000. Polar earned no interest of its own, so that's the limit. [b] It paid $700,000, so $100,000 is too much. [c] But it isn't gone. It carries forward to next year, and the year after that, for as long as it takes. [d] And a small company doesn't have to do any of this. If its gross receipts for the last three years average $32 million or less, there's no limit on its interest. That's the number for 2026. Polar is too big for that.
+[a] 30% of $2 million is $600,000. Polar earned no interest of its own, so that's the limit. [b] It paid $700,000, so $100,000 is too much. [c] But it isn't gone. It carries forward to next year, and the year after that, for as long as it takes. [d] And a small company doesn't have to do any of this. If its gross receipts for the three years before this one average $32 million or less, there's no limit on its interest. That's the number for 2026. Polar is too big for that.
 
 ## The rest of the million (bridge)
 
@@ -180,7 +180,7 @@ Here it is on one screen. [a] For a top officer at a public company, it's the fi
 
 ## Your turn (question)
 
-Now you try one from the book. Panda has interest from this year, and some left over from last year. It asks for what goes to next year, not for the deduction. And watch what it says about depreciation. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Panda has interest from this year, and some left over from last year. The question asks for what goes to next year, not for the deduction. And watch what it says about depreciation. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 

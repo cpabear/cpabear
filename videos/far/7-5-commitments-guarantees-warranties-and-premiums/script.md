@@ -5,6 +5,7 @@ subtitle: Four promises, and which ones are liabilities
 bear: star
 strip: Commitment | Guarantee | Warranty | Premium
 question: MCQ-FAR-01197
+links: Commitments and Warranties: the chapter, practice questions, and a simulation
 ---
 
 ## Four promises (hook)
@@ -80,7 +81,7 @@ list
 - @par Its own subsidiary: only a note
 ```
 
-Now the guarantee. [open] A supplier borrows $600,000 for three years, [pay] and Polar promises the bank that it'll pay if the supplier doesn't. The supplier is in great shape, so that'll probably never happen. So why record a liability? Because there's a second promise in there. [ready] For three years, Polar has to stand ready to pay. That one's certain, and it starts on day one. [f0] So it goes on the books right away, at its fair value. [fee] Polar isn't related to the supplier, and it charged a fee of $18,000, so that fee is the fair value. Debit cash, and credit a guarantee liability. With no fee, Polar would have to estimate it. The chance of having to pay is accounted for separately, under the credit loss rules, because it's a loan. [cols] Then time goes by. [y1] Every year that nothing happens, Polar is released from some of the risk, [y2] so the liability comes down, [y3] until it's gone. [inc] The $6,000 a year goes to income. [max] The note is a different number. It shows the most Polar could ever have to pay, $600,000. [rem] And Polar has to disclose that even if the chance is remote. [par] There's one exception to recording it, and it's for companies in the same family. When a parent guarantees its own subsidiary's debt, or the other way around, it's disclosed, but there's no liability.
+Now the guarantee. [open] A supplier borrows $600,000 for three years, [pay] and Polar promises the bank that it'll pay if the supplier doesn't. The supplier is in great shape, so that'll probably never happen. So why record a liability? Because there's a second promise in there. [ready] For three years, Polar has to stand ready to pay. That one's certain, and it starts on day one. [f0] So it goes on the books right away, at its fair value. [fee] Polar isn't related to the supplier, and it charged a fee of $18,000, so that fee is the fair value. Debit cash, and credit a guarantee liability. With no fee, Polar would have to estimate it. The chance of having to pay is accounted for separately, under the credit loss rules, because it's a loan. [cols] Then time goes by. [y1] Every year that nothing happens, Polar is released from some of the risk, [y2] so the liability comes down, [y3] until it's gone. [inc] The $6,000 a year goes to income. [max] The note is a different number. It shows the most Polar could ever have to pay, $600,000. [rem] And Polar has to disclose that even if the chance is remote. [par] There's an exception to recording it, for companies in the same family. When a parent guarantees its own subsidiary's debt, or the other way around, it's disclosed, but there's no liability.
 
 ## Two kinds of warranty (kinds)
 

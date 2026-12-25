@@ -4,6 +4,7 @@ title: Other comprehensive income // and AOCI
 subtitle: The gains that skip net income, and how they come back
 bear: camera
 question: MCQ-FAR-00068
+links: Statement of Comprehensive Income: the chapter, practice questions, and a simulation
 ---
 
 ## The same gain, twice (hook)
@@ -57,14 +58,14 @@ So what goes there? It's a short list, and there's a word to help you remember i
 ```screen
 # Net income or OCI? Say it before I do
 table Polar Co. in Year 2 | Goes to
-- @a1 Its stock went up | @b1! Net income
+- @a1 The stock it owns went up | @b1! Net income
 - @a2 Its French subsidiary's statements were // translated into dollars | @b2! **OCI**
 - @a3 It owes a supplier in yen, and the yen rose | @b3! Net income
 - @a4 An available-for-sale bond fell because // the borrower is in trouble | @b4! Net income
 - @a5 It improved its pension plan for past service | @b5! **OCI**
 ```
 
-The exam likes to put these next to items that look just like them. So here are five from Polar's second year. Say where each one goes before I do. [a1] Its stock went up. [b1] Net income. Stock isn't on the list, and neither are trading securities. [a2] It has a subsidiary in France, and translated its statements into dollars. [b2] OCI. That's the F. [a3] It owes a supplier in yen, and the yen went up. [b3] Net income. That's a transaction loss, not translation. [a4] An available-for-sale bond went down, because the borrower is in trouble. [b4] Net income. The U covers changes in price, but a credit loss doesn't get to wait. [a5] And it gave its employees better pensions for years they've already worked. [b5] OCI. That's prior service cost, the P.
+The exam likes to put these next to items that look just like them. So here are five from Polar's second year. Say where each one goes before I do. [a1] The stock it owns went up. [b1] Net income. Stock isn't on the list, and neither are trading securities. [a2] It has a subsidiary in France, and translated its statements into dollars. [b2] OCI. That's the F. [a3] It owes a supplier in yen, and the yen went up. [b3] Net income. That's a transaction loss, not translation. [a4] An available-for-sale bond went down, because the borrower is in trouble. [b4] Net income. The U covers changes in price, but a credit loss doesn't get to wait. [a5] And it gave its employees better pensions for years they've already worked. [b5] OCI. That's prior service cost, the P.
 
 ## Net of its own tax (tax)
 
@@ -172,11 +173,11 @@ recap
 - @r2 Stock, trading, credit losses | @r2b Net income
 - @r3 Tax | @r3b Follows each item into OCI
 - @r4 AOCI | @r4b The running total, in equity
-- @r5 Realized | @r5b Out of OCI, into net income
+- @r5 Realized | @r5b Out of AOCI, into net income
 - @r6 Shown in | @r6b One statement, or two in a row
 ```
 
-Here it is on one screen. [r1] Four kinds of items go to OCI. [r1b] {PUFI|Puffy}, and nothing else. [r2] Gains on stock and trading securities, and credit losses, [r2b] stay in net income. [r3] Tax [r3b] follows each item. [r4] AOCI [r4b] is the running total. [r5] When an item is realized, [r5b] it comes out of OCI and goes into net income. [r6] And you can show it [r6b] in one statement, or two in a row.
+Here it is on one screen. [r1] Four kinds of items go to OCI. [r1b] {PUFI|Puffy}, and nothing else. [r2] Gains on stock and trading securities, and credit losses, [r2b] stay in net income. [r3] Tax [r3b] follows each item. [r4] AOCI [r4b] is the running total. [r5] When an item is realized, [r5b] it comes out of AOCI and goes into net income. [r6] And you can show it [r6b] in one statement, or two in a row.
 
 ## Your turn (question)
 

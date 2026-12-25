@@ -32,7 +32,7 @@ list numbers
 text @ad An ad, a catalog, or a price list is usually ==@ad2 an invitation to talk==
 ```
 
-The courts said no. The commercial wasn't an offer, and no reasonable person could have thought that it was. That's the first test. [t1] An offer has to show that somebody means to be bound. And you don't ask what they were secretly thinking. You ask how it looks from the outside. A teenager parking a fighter jet at school looks like a joke. [t2] Second, the terms have to be definite, so that you know who's promising what. [t3] And third, the offer has to be communicated to the person who's going to accept it. [ad] That's why an ad generally isn't an offer, and neither is a catalog, or a price list. [ad2] It only invites you to come and make an offer of your own.
+The courts said no. The commercial wasn't an offer, and no reasonable person could have thought that it was. That's the first test. [t1] An offer has to show that somebody means to be bound. And you don't ask what they were secretly thinking. You ask how it looks from the outside. A teenager parking a fighter jet at school looks like a joke. [t2] Second, the terms have to be definite, so that you know who's promising what. [t3] And third, the offer has to be communicated to the person who's going to accept it. [ad] Now go back to the first test. It's why an ad generally isn't an offer, and neither is a catalog, or a price list. [ad2] It only invites you to come and make an offer of your own.
 
 ## Ava writes a letter (ava)
 
@@ -85,7 +85,7 @@ stack @f max=100 Bear's fence, on Wednesday
 text @t Once he starts, Ben gets ==@t2 a reasonable time to finish==
 ```
 
-Most offers want a promise back. [bi] Ava promises pictures, and Bear promises money. That's a bilateral contract. [un] But some offers want you to do something. [ben] Bear tells Ben, "Paint this fence by Friday, and I'll pay you $300." [ben2] Ben doesn't have to promise anything. He accepts by painting the fence, and that's a unilateral contract. [f] So on Wednesday, [done] half of the fence is done, [left] and Bear comes out and says, "Never mind." Can it do that? Ben hasn't finished, so he hasn't accepted yet. But it wouldn't be fair to stop him now, and the law agrees. [t] Once he starts, Bear has to give him [t2] a reasonable time to finish.
+Most offers want a promise back. [bi] Ava promises pictures, and Bear promises money. That's a bilateral contract. [un] But some offers want you to do something. [ben] Bear tells Ben, "Paint this fence, and I'll pay you $300." [ben2] Ben doesn't have to promise anything. He accepts by painting the fence, and that's a unilateral contract. [f] So on Wednesday, [done] half of the fence is done, [left] and Bear comes out and says, "Never mind." Can it do that? Ben hasn't finished, so he hasn't accepted yet. But it wouldn't be fair to stop him now, and the law agrees. [t] Once he starts, Bear has to give him [t2] a reasonable time to finish.
 
 ## Two dates on every letter (dates)
 
@@ -94,18 +94,18 @@ Most offers want a promise back. [bi] Ava promises pictures, and Bear promises m
 svg h=490
 <path class="gr" d="M210 120H1680M210 350H1680" />
 <text x="0" y="133" font-weight="500">Ava</text><text x="0" y="363" font-weight="500">Bear Co.</text>
-<g data-at="o1" data-fx="fade"><path d="M340 120L720 350" fill="none" stroke="var(--line)" stroke-width="6" /><circle cx="340" cy="120" r="14" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" /></g>
+<g data-at="o1" data-fx="fade"><path d="M340 120L660 350" fill="none" stroke="var(--line)" stroke-width="6" /><circle cx="340" cy="120" r="14" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" /></g>
 <g data-at="o1"><text x="340" y="34" text-anchor="middle" font-weight="500">June 2</text><text x="340" y="78" text-anchor="middle" class="ax">Offer mailed</text></g>
-<circle data-at="o2" data-fx="fade" cx="720" cy="350" r="16" fill="var(--text)" />
-<g data-at="o2"><text x="720" y="416" text-anchor="middle" font-weight="500">June 5</text><text x="720" y="460" text-anchor="middle" class="ax">Offer arrives</text></g>
-<g data-at="a2" data-fx="fade"><path d="M1140 350L1510 120" fill="none" stroke="var(--line)" stroke-width="6" /><circle cx="1510" cy="120" r="14" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" /></g>
-<circle data-at="a1" data-fx="fade" cx="1140" cy="350" r="16" fill="var(--green)" />
-<g data-at="a1"><text x="1140" y="416" text-anchor="middle" font-weight="500">June 10</text><text x="1140" y="460" text-anchor="middle" class="ax">Acceptance mailed</text></g>
+<circle data-at="o2" data-fx="fade" cx="660" cy="350" r="16" fill="var(--text)" />
+<g data-at="o2"><text x="660" y="416" text-anchor="middle" font-weight="500">June 5</text><text x="660" y="460" text-anchor="middle" class="ax">Offer arrives</text></g>
+<g data-at="a2" data-fx="fade"><path d="M1190 350L1510 120" fill="none" stroke="var(--line)" stroke-width="6" /><circle cx="1510" cy="120" r="14" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" /></g>
+<circle data-at="a1" data-fx="fade" cx="1190" cy="350" r="16" fill="var(--green)" />
+<g data-at="a1"><text x="1190" y="416" text-anchor="middle" font-weight="500">June 10</text><text x="1190" y="460" text-anchor="middle" class="ax">Acceptance mailed</text></g>
 <g data-at="a2"><text x="1510" y="34" text-anchor="middle" font-weight="500">June 13</text><text x="1510" y="78" text-anchor="middle" class="ax">Acceptance arrives</text></g>
 text @rule Everything else, even a no, counts ==@rule2 when it arrives==
 ```
 
-Let's say that Bear likes the price, and it writes back. Every letter has two dates. There's the day that you mail it, and the day that it gets there. Which one counts? [o1] Ava mailed her offer on June 2. [o2] Bear got it on June 5, and that's the day that counts, because you can't accept something that you haven't seen. [a1] On June 10, Bear mails its acceptance, [a2] and Ava gets it on June 13. When was there a contract? On June 10, when Bear dropped the letter in the box. It's called the mailbox rule. An acceptance counts when it's sent, as long as it's sent in a way that the offer allows. Ava wrote a letter, so a letter back is fine. [rule] And that's the only kind of message that works this way. Offers, revocations, rejections, and counteroffers [rule2] all have to arrive.
+Let's say that Bear likes the price, and it writes back. Every letter has two dates. There's the day that you mail it, and the day that it gets there. Which one counts? [o1] Ava mailed her offer on June 2. [o2] Bear got it on June 5, and that's the day that counts, because you can't accept something that you haven't seen. [a1] On June 10, Bear mails its acceptance, [a2] and Ava gets it on June 13. When was there a contract? On June 10, when Bear dropped the letter in the box. It's called the mailbox rule. An acceptance counts when it's sent, as long as it's sent in a way that the offer allows. Ava wrote a letter, so a letter back is fine. An offer can say that the answer has to arrive, but hers doesn't. [rule] And an acceptance is the only message that works this way. Offers, revocations, rejections, and counteroffers [rule2] all have to arrive.
 
 ## Ava changes her mind (what)
 
@@ -145,13 +145,13 @@ Here's one from the book, and this time, the letters cross in the mail. Polar of
 svg h=490
 <path class="gr" d="M210 120H1680M210 350H1680" />
 <text x="0" y="133" font-weight="500">Polar</text><text x="0" y="363" font-weight="500">Kodiak</text>
-<g data-at="r1" data-fx="fade"><path d="M560 120L1100 350" fill="none" stroke="var(--line)" stroke-width="6" /><circle cx="560" cy="120" r="14" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" /></g>
-<g data-at="r1"><text x="560" y="34" text-anchor="middle" font-weight="500">June 5</text><text x="560" y="78" text-anchor="middle" class="ax">Revocation mailed</text></g>
-<g data-at="a2" data-fx="fade"><path d="M830 350L1500 120" fill="none" stroke="var(--line)" stroke-width="6" /><circle cx="1500" cy="120" r="14" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" /></g>
-<circle data-at="r2" data-fx="fade" cx="1100" cy="350" r="16" fill="var(--text)" />
-<g data-at="r2"><text x="1080" y="416" font-weight="500">June 7</text><text x="1080" y="460" class="ax">Revocation arrives</text></g>
-<circle data-at="a1" data-fx="fade" cx="830" cy="350" r="16" fill="var(--green)" />
-<g data-at="a1"><text x="850" y="416" text-anchor="end" font-weight="500">June 6</text><text x="850" y="460" text-anchor="end" class="ax">Acceptance mailed</text></g>
+<g data-at="r1" data-fx="fade"><path d="M500 120L1000 350" fill="none" stroke="var(--line)" stroke-width="6" /><circle cx="500" cy="120" r="14" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" /></g>
+<g data-at="r1"><text x="500" y="34" text-anchor="middle" font-weight="500">June 5</text><text x="500" y="78" text-anchor="middle" class="ax">Revocation mailed</text></g>
+<g data-at="a2" data-fx="fade"><path d="M750 350L1500 120" fill="none" stroke="var(--line)" stroke-width="6" /><circle cx="1500" cy="120" r="14" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" /></g>
+<circle data-at="r2" data-fx="fade" cx="1000" cy="350" r="16" fill="var(--text)" />
+<g data-at="r2"><text x="980" y="416" font-weight="500">June 7</text><text x="980" y="460" class="ax">Revocation arrives</text></g>
+<circle data-at="a1" data-fx="fade" cx="750" cy="350" r="16" fill="var(--green)" />
+<g data-at="a1"><text x="770" y="416" text-anchor="end" font-weight="500">June 6</text><text x="770" y="460" text-anchor="end" class="ax">Acceptance mailed</text></g>
 <g data-at="a2"><text x="1500" y="34" text-anchor="middle" font-weight="500">June 9</text><text x="1500" y="78" text-anchor="middle" class="ax">Acceptance arrives</text></g>
 --- @all
 # June 6 comes before June 7
@@ -167,7 +167,7 @@ answers
 - @x3 A contract was formed on June 9... ;; An acceptance counts when it is sent
 ```
 
-[r1] Polar mailed its revocation on June 5. But a revocation has to arrive, [r2] and it didn't get to Kodiak until June 7. [a1] In between, on June 6, Kodiak mailed its acceptance, [a2] and Polar got it on June 9. Polar made its offer by mail, so Kodiak could answer by mail. And on June 6, as far as Kodiak knew, the offer was still open. [all] So June 6 beats June 7, [ok] and there's a contract on June 6. [x1] If you said June 5, you counted the revocation from the day that it was mailed. [x2] The third answer compares the two days when the letters arrived, and the acceptance doesn't go by that day. [x3] And June 9 gives you a contract, but three days late. Remember, a yes counts when you send it.
+[r1] Polar mailed its revocation on June 5. But a revocation has to arrive, [r2] and it didn't get to Kodiak until June 7. [a1] In between, on June 6, Kodiak mailed its acceptance, [a2] and Polar got it on June 9. Polar made its offer by mail, so Kodiak could answer by mail. And on June 6, the revocation hadn't arrived, so the offer was still open. [all] So June 6 beats June 7, [ok] and there's a contract on June 6. [x1] If you said June 5, you counted the revocation from the day that it was mailed. [x2] The third answer compares the two days when the letters arrived, and the acceptance doesn't go by that day. [x3] And June 9 gives you a contract, but three days late. Remember, a yes counts when you send it.
 
 ## Where to go next (outro)
 

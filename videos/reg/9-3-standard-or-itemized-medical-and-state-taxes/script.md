@@ -37,7 +37,7 @@ table Who | 2026 standard deduction
 - @m Married, filing separately ;; And the other one itemizes | @m2 $0
 ```
 
-You get a standard deduction without any receipts, and you take that, or your itemized deductions, whichever is larger. [s] For 2026, it's $16,100 for a single person, [h] $24,150 for a head of household, [j] and $32,200 for a couple who file together. [j2] So that's the number that Mina and Jon have to beat. [more] It isn't the same for everybody. [o] Jon's mother is 70 and single. At 65, you add $2,050 if you're single, or $1,650 each if you're married, and you add it again if you're blind. [o2] She gets $18,150. [d] Their son Abe is 17, and they claim him as a dependent. He gets what he earned, plus $450. [d2] He made $4,000 last summer, so it's $4,450. And with no job at all, it would be $1,350. [m] And if a couple files separately, and one of them itemizes, [m2] the other one gets nothing, and has to itemize, too.
+You get a standard deduction without any receipts, and you take that, or your itemized deductions, whichever is larger. [s] For 2026, it's $16,100 for a single person, [h] $24,150 for a head of household, [j] and $32,200 for a couple who file together. [j2] So that's the number that Mina and Jon have to beat. [more] It isn't the same for everybody. [o] Jon's mother is 70 and single. At 65, you add $2,050 if you're single, or $1,650 each if you're married, and you add it again if you're blind. [o2] She gets $18,150. Through 2028, she may also get a separate deduction of up to $6,000 for people 65 and older. That one shrinks as income rises, and you'll find it in the chapter. [d] Their son Abe is 17, and they claim him as a dependent. He gets what he earned, plus $450. [d2] He made $4,000 last summer, so it's $4,450. And with no job at all, it would be $1,350. [m] And if a couple files separately, and one of them itemizes, [m2] the other one gets nothing, and has to itemize, too.
 
 ## What counts as medical (medical)
 
@@ -122,7 +122,7 @@ Let's fill in the form. [l1] $15,900 for medical, [l2] and $12,300 for taxes. [l
 ```screen
 # The cap shrinks as income rises
 chart h=560 x=200..700 y=0..50000:10000 $ xt="200 $200, 300 $300, 400 $400, 505 $505, 606 $606, 700 $700"
-- @c1 line green 200,40400 505,40400 at=330,43500 ;; Joint: $40,400
+- @c1 line green 200,40400 505,40400 at=330,43500 ;; Single or joint: $40,400
 - @c2 line green 505,40400 606.33,10000 dur=1.6
 - @c3 line green 606.33,10000 700,10000 at=625,13000 ;; $10,000
 - @kv dot dark 565,22400 at=576,23600 ;; $22,400
@@ -141,7 +141,7 @@ table 2026 | Joint | Each, if separate
 - (total) @h5 Kent and Vivian | $22,400 | $11,200
 ```
 
-There's one more limit on taxes, and it's a favorite on the exam. All of these taxes together have a cap. [c1] For 2026, it's $40,400. Mina and Jon are far below it. But if your income is high enough, the cap gets smaller. [c2] Past $505,000, it loses 30% of every extra dollar, [c3] until it stops at $10,000. Take Kent and Vivian. They paid $52,000 of state taxes, and their income is $565,000. That's $60,000 over, and 30% of that is $18,000. [kv] So their cap is $22,400. Now change one fact. Suppose that they file separately, with half of the income and half of the taxes each. [s1] Then each of them gets this gray line. It starts lower, [s2] it falls sooner, [s3] and it stops at $5,000. [sv] And each of them can deduct $11,200. [half] It looks new, but it's the same rule, with every number cut in half. [h1] The cap is $20,200. [h2] It begins to shrink at $252,500. [h3] The percentage is still 30%, so each of them loses $9,000. [h4] The bottom is $5,000. [h5] So together, they're right where they were. The usual mistake is to cut the cap in half, and forget the other two.
+There's one more limit on taxes, and it's a favorite on the exam. All of these taxes together have a cap. [c1] For 2026, it's $40,400, for a single person or a couple. Mina and Jon are far below it. But if your income is high enough, the cap gets smaller. [c2] Past $505,000, it loses 30% of every extra dollar, [c3] until it stops at $10,000. Take Kent and Vivian. They paid $52,000 of state taxes, and their income is $565,000. That's $60,000 over, and 30% of that is $18,000. [kv] So their cap is $22,400. Now change one fact. Suppose that they file separately, with half of the income and half of the taxes each. [s1] Then each of them gets this gray line. It starts lower, [s2] it falls sooner, [s3] and it stops at $5,000. [sv] And each of them can deduct $11,200. [half] It looks new, but it's the same rule, with every number cut in half. [h1] The cap is $20,200. [h2] It begins to shrink at $252,500. [h3] The percentage is still 30%, so each of them loses $9,000. [h4] The bottom is $5,000. [h5] So together, they're right where they were. The usual mistake is to cut the cap in half, and forget the other two.
 
 ## From a bill to a deduction (recap)
 

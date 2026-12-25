@@ -171,7 +171,7 @@ Here's one from the book. Panda's bonds are available for sale, and you'll get t
 
 ```screen
 # The year's loss, or the whole loss?
-stack max=20000 The drop since Panda bought the bonds: $20,000
+stack max=20000 The drop since Panda bought the bonds, after tax: $20,000
 - @a1 gray 12000 $12,000 ;; Year 1
 - @a2 green 8000 $8,000 ;; Year 2
 table Statement | What it covers | Loss
@@ -186,7 +186,7 @@ answers
 - @x3 Statement of cash flows... ;; No cash has moved
 ```
 
-The bonds have dropped by $20,000 since Panda bought them. [a1] $12,000 of that happened in Year 1, [a2] and $8,000 in Year 2. Interest rates did it, so there's no credit loss, and none of it goes in net income. It all goes through OCI. [b1] But OCI is only this year's change, so Year 2 shows the $8,000. [c1] The running total is AOCI, the waiting room. That's a line in equity, on the balance sheet, and it has the whole $20,000. [ans] Now look at the choices. [x1] The income statement is where the loss would go for a trading security. For these bonds, it waits until Panda sells. [ok] The balance sheet is the answer. [x2] The statement of comprehensive income is the tempting one, because it does show a loss on these bonds. But it's just the $8,000 from this year. [x3] And the statement of cash flows shows cash. The price dropped, but no money went in or out.
+After tax, the bonds have dropped by $20,000 since Panda bought them. [a1] $12,000 of that happened in Year 1, [a2] and $8,000 in Year 2. Interest rates did it, so there's no credit loss, and none of it goes in net income. It all goes through OCI. [b1] But OCI is only this year's change, so Year 2 shows the $8,000. [c1] The running total is AOCI, the waiting room. That's a line in equity, on the balance sheet, and it has the whole $20,000. [ans] Now look at the choices. [x1] The income statement is where the loss would go for a trading security. For these bonds, it waits until Panda sells. [ok] The balance sheet is the answer. [x2] The statement of comprehensive income is the tempting one, because it does show a loss on these bonds. But it's just the $8,000 from this year. [x3] And the statement of cash flows shows cash. The price dropped, but no money went in or out.
 
 ## Where to go next (outro)
 

@@ -15,10 +15,10 @@ links: This simulation, more like it, and the chapter
 svg h=500
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="686" height="480" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="h1" data-fx="sweep" x="35.5" y="172.8" width="263.5" height="13.1" fill="var(--marker)" />
-<rect data-at="h2" data-fx="sweep" x="267.6" y="216.8" width="346.1" height="13.1" fill="var(--marker)" />
-<rect data-at="h2" data-fx="sweep" x="35.5" y="260.8" width="337.0" height="13.1" fill="var(--marker)" />
-<rect data-at="h3" data-fx="sweep" x="35.5" y="330.8" width="416.3" height="13.1" fill="var(--marker)" />
+<rect data-at="h1" data-fx="sweep" x="35.5" y="172.8" width="258.2" height="13.1" fill="var(--marker)" />
+<rect data-at="h2" data-fx="sweep" x="265.2" y="216.8" width="340" height="13.1" fill="var(--marker)" />
+<rect data-at="h2" data-fx="sweep" x="35.5" y="260.8" width="326.7" height="13.1" fill="var(--marker)" />
+<rect data-at="h3" data-fx="sweep" x="35.5" y="330.8" width="412" height="13.1" fill="var(--marker)" />
 <text x="343" y="50" text-anchor="middle" class="ax">Calloway Reyes LLP</text><path class="gr" d="M40 68H646" />
 <text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
 <text x="40" y="184" font-weight="500" style="font-size:32px">Adverse Opinion</text>
@@ -180,7 +180,7 @@ strip 4
 svg h=330
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="1680" height="316" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="g+0.4" data-fx="sweep" x="51.5" y="123.4" width="1199.8" height="14.7" fill="var(--marker)" />
+<rect data-at="g+0.4" data-fx="sweep" x="51.5" y="123.4" width="1175.9" height="14.7" fill="var(--marker)" />
 <text x="56" y="80" style="font-size:36px">Accounting principles generally accepted in the United States of America require that</text>
 <text x="56" y="136" style="font-size:36px">research and development costs be charged to expense when incurred.</text>
 <text x="56" y="214" style="font-size:36px">Management has not determined the effects of this departure, and accordingly we</text>
@@ -213,7 +213,7 @@ strip 4
 svg h=390
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="1680" height="372" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="q+0.5" data-fx="sweep" x="435.9" y="123.4" width="161.0" height="14.7" fill="var(--marker)" />
+<rect data-at="q+0.5" data-fx="sweep" x="432.9" y="123.4" width="159.7" height="14.7" fill="var(--marker)" />
 <text data-at="q1" data-fx="fade" x="56" y="80" style="font-size:36px">We believe that the audit evidence we have obtained is sufficient and appropriate to</text>
 <text data-at="q" data-fx="fade" x="56" y="136" style="font-size:36px">provide a basis for our qualified audit opinion.</text>
 <text x="56" y="222" font-weight="500" style="font-size:36px">Emphasis of Matter</text>
@@ -241,12 +241,12 @@ svg h=600
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="686" height="590" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect data-at="r1" data-fx="sweep" x="35.5" y="172.8" width="279.7" height="13.1" fill="var(--marker)" />
-<rect data-at="r2" data-fx="sweep" x="220.3" y="216.8" width="392.3" height="13.1" fill="var(--marker)" />
-<rect data-at="r3" data-fx="sweep" x="248.3" y="326.8" width="408.9" height="13.1" fill="var(--marker)" />
-<rect data-at="r3" data-fx="sweep" x="35.5" y="370.8" width="451.6" height="13.1" fill="var(--marker)" />
-<rect data-at="r4" data-fx="sweep" x="324.4" y="414.8" width="206.6" height="13.1" fill="var(--marker)" />
-<rect data-at="r4" data-fx="sweep" x="35.5" y="458.8" width="331.4" height="13.1" fill="var(--marker)" />
-<rect data-at="r5" data-fx="sweep" x="281.4" y="502.8" width="362.4" height="13.1" fill="var(--marker)" />
+<rect data-at="r2" data-fx="sweep" x="213.6" y="216.8" width="381.5" height="13.1" fill="var(--marker)" />
+<rect data-at="r3" data-fx="sweep" x="243.2" y="326.8" width="401.4" height="13.1" fill="var(--marker)" />
+<rect data-at="r3" data-fx="sweep" x="35.5" y="370.8" width="441.3" height="13.1" fill="var(--marker)" />
+<rect data-at="r4" data-fx="sweep" x="314.4" y="414.8" width="202.8" height="13.1" fill="var(--marker)" />
+<rect data-at="r4" data-fx="sweep" x="35.5" y="458.8" width="324.5" height="13.1" fill="var(--marker)" />
+<rect data-at="r5" data-fx="sweep" x="275.3" y="502.8" width="358.1" height="13.1" fill="var(--marker)" />
 <text x="343" y="50" text-anchor="middle" class="ax">Calloway Reyes LLP</text><path class="gr" d="M40 68H646" />
 <text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
 <text x="40" y="184" font-weight="500" style="font-size:32px">Qualified Opinion</text>

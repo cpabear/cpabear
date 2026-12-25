@@ -60,7 +60,7 @@ table What Eli signs | Is the shop bound?
 - @c2 A contract to sell the building | @c2a Only if all the partners agree
 ```
 
-Back to Eli and his beans. Every partner is an agent of the partnership, so one of them can sign for all three. But say they'd agreed on a limit. Nobody orders more than $5,000 without asking the others. Eli ordered 12. Is the shop stuck with it? Ask two questions. [q1] Is this the ordinary business of a coffee shop? [n1] If it isn't, he needs the others. But buying beans? Of course it is. [q2] And did the seller know about the limit? [n2] If it did, the shop isn't bound. But it had no idea. [bnd] So the shop is bound. A limit only protects you from people who know about it. [owe] Eli isn't off the hook, though. [c0] He broke the limit, so he owes the shop for whatever it loses. Now change a fact. [c1] Say the partners wrote the limit down, and the seller had read it. [c1a] Then it knew, and the shop doesn't have to take the beans. [c2] Or say that Eli signs a contract to sell the building. That isn't the ordinary business of a coffee shop, [c2a] so it takes the consent of all the partners, no matter what the buyer knew.
+Back to Eli and his beans. Every partner is an agent of the partnership, so one of them can sign for all three. But say they'd agreed on a limit. Nobody orders more than $5,000 without asking the others. Eli's order was $12,000. Is the shop stuck with it? Ask two questions. [q1] Is this the ordinary business of a coffee shop? [n1] If it isn't, he needs the others. But buying beans? Of course it is. [q2] And did the seller know about the limit? [n2] If it did, the shop isn't bound. But it had no idea. [bnd] So the shop is bound. A limit only protects you from people who know about it. [owe] Eli isn't off the hook, though. [c0] He broke the limit, so he owes the shop for whatever it loses. Now change a fact. [c1] Say the partners wrote the limit down, and the seller had read it. [c1a] Then it knew, and the shop doesn't have to take the beans. [c2] Or say that Eli signs a contract to sell the building. That isn't the ordinary business of a coffee shop, [c2a] so it takes the consent of all the partners, no matter what the buyer knew.
 
 ## Who has to pay (liability)
 
@@ -69,13 +69,13 @@ Back to Eli and his beans. Every partner is an agent of the partnership, so one 
 stack @s max=30000 The shop owes $30,000
 - @s1 gray 12000 $12,000 ;; All that the shop has left
 - @s2 green 18000 $18,000 ;; From Dana, Eli, or Fay
-table @each The creditor can ask | For as much as
+table @each The creditors can ask | For as much as
 - @d Dana | $18,000
 - @e Eli | $18,000
 - @f Fay | $18,000
 ```
 
-So the shop owes for the beans, and by now it owes other people, too. [s] It comes to $30,000. Who pays? [s1] The shop goes first. A creditor generally has to use up what the partnership owns, and here, that's $12,000. [s2] That leaves $18,000, and now it can go after the partners' own money. How much from each of them? You might say $6,000. [each] But the partners are jointly and severally liable. [d] That means it can ask Dana for the whole $18,000. [e] Or Eli. [f] Or Fay, who put in the least, and never saw the order. They share the loss among themselves, but that's for the three of them to sort out. The creditor doesn't have to wait.
+So the shop owes for the beans, and by now it owes other people, too. [s] It comes to $30,000. Who pays? [s1] The shop goes first. Creditors generally have to use up what the partnership owns, and here, that's $12,000. [s2] That leaves $18,000, and now they can go after the partners' own money. How much from each of them? You might say $6,000. [each] But the partners are jointly and severally liable. [d] That means they can ask Dana for the whole $18,000. [e] Or Eli. [f] Or Fay, who put in the least, and never saw the order. They share the loss among themselves, but that's for the three of them to sort out. The creditors don't have to wait.
 
 ## Coming and going (change)
 
@@ -121,7 +121,7 @@ table | Paid | Cash left
 - @p2 Dana's loan | 10,000 | 100,000
 - @p3 Dana's capital | 60,000 | 40,000
 - @p4 Eli's capital | 30,000 | 10,000
-- (total) @p5 Fay's capital | 10,000 | $0
+- @p5 Fay's capital | 10,000 | **$0**
 ```
 
 Go back to the three friends, who never brought in Gus. They all agree to stop. That's called dissolution, and now they have to wind up. They sell everything, and hand out the money. [f1] On the books, everything the shop owns is worth $180,000. [f2] It sells for 150. [f3] The shop owes $40,000 to outsiders, [f4] and $10,000 to Dana, who lent it some money. [f5] And here are the capital accounts. How much does Dana walk away with? [stop] Stop the video here, and work it out. [pause 8] [done] Before anybody gets paid, share the loss. [c1] Start with the three accounts. [c2] The shop lost $30,000 on the sale, and they split losses evenly, so each of them takes 10. [c3] That leaves 60, 30, and 10. [cash] Now hand out the cash. [p0] There's $150,000. [p1] The creditors go first. [p2] And Dana's loan is a debt, too, so she's a creditor for that $10,000. [p3] Then the partners get their capital. That's $60,000 for Dana, [p4] 30 for Eli, [p5] and 10 for Fay, and it comes out to exactly zero. So Dana gets $70,000 in all. If you got 80, you forgot her share of the loss.

@@ -3,6 +3,7 @@ number: 3.6
 title: What the audit committee // hears, and when
 subtitle: One audit, and four conversations
 bear: coffee
+links: Communications with Audit Committees: the chapter, practice questions, and a simulation
 strip: The plan | The fieldwork | The findings | The letter
 question: MCQ-AUD-01032
 ---
@@ -112,7 +113,7 @@ table What happened | The committee? | Why
 - @a1 The fight, now settled | <Yes | It shows how management thinks
 - @a2 $9,000 of errors | <Yes | Small, but not trivial
 - @a3 The clerk's theft | <Not required | Small, and not a key person
-- @a4 The control, now fixed | <Yes, in writing | It failed for most of the year
+- @a4 The control, now fixed | <Yes, in writing | It was a material weakness
 strip done 3 @a4 More than you'd think
 ```
 

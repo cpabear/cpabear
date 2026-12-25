@@ -52,7 +52,7 @@ So what happens to her when each one decides? [a] Say that the AICPA goes first,
 ## How a board decides (process)
 
 ```screen
-# The board can't take it without a hearing
+# The board has to offer her a hearing first
 svg h=250
 <trail y="124" stops="c 170, i 505, n 840, h 1175, d 1510" />
 <g data-at="c"><icon name="mail" x="170" y="40" size="46" /><text class="sm" x="170" y="188" text-anchor="middle" font-weight="500">Complaint</text></g>
@@ -67,7 +67,7 @@ list plain
 note @ct She can ask a court to review it
 ```
 
-How does the board get there? It's a government, so it can't just take a license because it's angry. [c] It starts with a complaint, and here, that's the client. [i] The board investigates. [n] If it finds something, it tells Dana what she's accused of. [h] She gets a hearing, where she can bring a lawyer and tell her side. [d] And then the board decides. [p1] It might reprimand her, or fine her, or put her on probation. [p2] It might suspend her license. [p3] Or it might revoke it. [p4] For stealing from a client, that's where it's probably going. [ct] If she thinks that the board got it wrong, she can ask a court to look at it. And she doesn't have to be convicted of anything first. Dishonesty is enough, and so is gross negligence, or breaking the board's own rules.
+How does the board get there? It's a government, so it can't just take a license because it's angry. [c] It starts with a complaint, and here, that's the client. [i] The board investigates. [n] If it finds something, it tells Dana what she's accused of. [h] She has a right to a hearing, where she can bring a lawyer and tell her side. [d] And then the board decides. [p1] It might reprimand her, or fine her, or put her on probation. [p2] It might suspend her license. [p3] Or it might revoke it. [p4] For stealing from a client, that's where it's probably going. [ct] If she thinks that the board got it wrong, she can ask a court to look at it. And she doesn't have to be convicted of anything first. Dishonesty is enough, and so is gross negligence, or breaking the board's own rules.
 
 ## Dana drives across the river (mobility)
 

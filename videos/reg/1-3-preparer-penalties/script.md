@@ -29,7 +29,7 @@ table Her position | It has to have
 note @k The penalty is for a position with less than that ;; And only if she knew, or should have known
 ```
 
-First, when is there a penalty at all? It isn't enough that the IRS said no. Good preparers lose arguments all the time. It's about how strong her position was when she took it. [q] If she says nothing about it to the IRS, she needs strong support, [q2] called substantial authority. [d] If she points it out on a form that goes with the return, [d2] a reasonable basis will do, and that's less. [s] And for a tax shelter, [s2] she has to believe that it'll probably win, whether she points it out or not. The next unit starts with that ladder. [k] For now, a position below the line is called unreasonable, and Vera pays if she knew that, or should have known. She's off the hook only if she can show reasonable cause, and good faith.
+First, when is there a penalty at all? It isn't enough that the IRS said no. Good preparers lose arguments all the time. It's about how strong her position was when she took it. [q] If she says nothing about it to the IRS, she needs strong support, [q2] called substantial authority. [d] If she points it out on a form that goes with the return, [d2] a reasonable basis will do, and that's less. [s] And for a tax shelter, [s2] she has to believe that it'll probably win, whether she points it out or not. The next unit starts with that ladder. [k] For now, a position below the line is called unreasonable, and Vera pays if she knew that, or should have known. She can still avoid the penalty, but only by showing reasonable cause, and good faith.
 
 ## She should have known (half)
 
@@ -70,7 +70,7 @@ Now make it worse. On Finn's return, she didn't misread anything. She made up a 
 chart h=560 x=0..10000 y=0..8000:2000 $ xt="0 Small fee, 10000 Large fee"
 - @v1 vline gray 2000 ;; $2,000 fee
 - @v2 vline gray 6667 ;; $6,667 fee
-- @w line gray 0,5000 6667,5000 10000,7500 at=2700,6000 ;; On purpose
+- @w line gray 0,5000 6667,5000 10000,7500 at=3800,6950 ;; On purpose
 - @s line green 0,1000 2000,1000 10000,5000 at=3000,700 ;; Should have known
 small @x The fee is along the bottom, and the penalty is up the side.
 ```

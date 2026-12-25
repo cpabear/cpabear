@@ -5,6 +5,7 @@ subtitle: One company, and a statement in two parts
 bear: coffee
 strip: Does it qualify? | Year's results | Write-down | Net of tax
 question: MCQ-FAR-01028
+links: Income Statement: the chapter, practice questions, and a simulation
 ---
 
 ## A drop that is not what it looks like (hook)

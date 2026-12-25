@@ -166,7 +166,7 @@ A lender, investor, or buyer who relies on a CPA's work may also suffer a loss. 
 | Approach | Who Can Sue the CPA for Negligence |
 |---|---|
 | **Ultramares (privity or near privity)** | Only a third party the CPA knew would rely on the work, for a particular purpose. The narrowest approach |
-| **Restatement (Second) of Torts (foreseen users)** | A person or limited group the CPA knew would receive and rely on the work, even if the CPA did not know their identity. The majority approach |
+| **Restatement (Second) of Torts (foreseen users)** | A person or limited group the CPA knew would receive and rely on the work, even if the CPA did not know their identity, in the transaction the CPA knew about or one much like it. The majority approach |
 | **Foreseeable users** | Anyone the CPA could reasonably foresee would rely on the work. The broadest approach, followed by few states |
 
 > **Example:** Kodiak Inc. tells its CPA that it will give its tax returns and financial statements to "a bank" to support a loan application, though it has not chosen the bank. First National Bank lends in reliance on the returns, which contain a negligent error. Under the Restatement approach, the bank is a foreseen user and may sue. Under Ultramares, it may not, because the CPA did not know the bank's identity or that it was the one relying.
@@ -175,7 +175,7 @@ For **fraud** or constructive fraud, these limits fall away. A CPA who commits f
 
 :::tip[Exam Tip]
 
-The **Restatement (foreseen users)** approach is the majority rule and the one most often tested. Read the facts for what the CPA knew at the time of the engagement: a specific named user, a known class of users, or only the general public.
+The **Restatement (foreseen users)** approach is the majority rule and the one most often tested. Read the facts for what the CPA knew before issuing the work: a specific named user, a known class of users, or only the general public.
 
 :::
 

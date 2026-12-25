@@ -339,12 +339,12 @@
     },
     {
       "question": "aud-coso-framework.effective-internal-control",
-      "hash": "ae6df74c3b00",
+      "hash": "43acfaf1fb35",
       "answers": [
         {
-          "id": "aud-coso-framework.effective-internal-control.card-detail.v1",
+          "id": "aud-coso-framework.effective-internal-control.card-detail.v2",
           "preset": "card-detail",
-          "text": "Effectiveness under COSO takes three tests, and each can fail while the others pass.\n\n1. **Present.** The component or principle exists in the design of the system. There is a rule that new vendors are checked before they are paid.\n2. **Functioning.** It operates as designed. Somebody checks the vendors, every time, in the way intended.\n3. **Operating together.** The components support one another. What the checker finds reaches someone who can act, risk assessment keeps the check aimed at current risks, and monitoring notices if it stops.\n\nThe requirement covers **each** component and **each relevant** principle. It is not an average. Four strong components do not outweigh one that is missing, because each supplies something that the others need. Good control activities aimed at last year's risks, for example, are precise and useless.\n\nThe word \"relevant\" leaves a little room. All seventeen principles are expected to apply to nearly every entity, and management needs a sound reason to say that one does not.\n\nA **major deficiency** means that the entity fails these tests, so management cannot conclude that control is effective.\n\nDo not mix this up with a promise about results. Effective internal control gives reasonable assurance. An error may still slip through an effective system, and correct financial statements do not prove that the system was effective.",
+          "text": "Effectiveness under COSO takes three tests, and each can fail while the others pass.\n\n1. **Present.** The component or principle is designed and in place. There is a rule that new vendors are checked before they are paid, and someone has the job of checking them.\n2. **Functioning.** It operates as designed. Somebody checks the vendors, every time, in the way intended.\n3. **Operating together.** The components support one another. What the checker finds reaches someone who can act, risk assessment keeps the check aimed at current risks, and monitoring notices if it stops.\n\nThe requirement covers **each** component and **each relevant** principle. It is not an average. Four strong components do not outweigh one that is missing, because each supplies something that the others need. Good control activities aimed at last year's risks, for example, are precise and useless.\n\nThe word \"relevant\" leaves a little room. All seventeen principles are expected to apply to nearly every entity, and management needs a sound reason to say that one does not.\n\nA **major deficiency** means that the entity fails these tests, so management cannot conclude that control is effective.\n\nDo not mix this up with a promise about results. Effective internal control gives reasonable assurance. An error may still slip through an effective system, and correct financial statements do not prove that the system was effective.",
           "followups": [
             "What are the inherent limitations of an effective system?",
             "How does an auditor decide whether a control has been implemented?",
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-coso-framework.effective-internal-control.card-example.v2",
+          "id": "aud-coso-framework.effective-internal-control.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc. has a written rule that every new vendor must be checked before the first payment.\n\n1. **Present?** The rule covers all vendors, and it names who does the check. Yes.\n2. **Functioning?** A reviewer picks 20 vendors added this year and finds that 11 were paid before anyone checked them. That is 11 ÷ 20 = 55%. No.\n\nManagement cannot point to the written rule and call the control effective.\n\n**Change one fact.** All 20 vendors were checked on time. The checker found four with no address or tax number and had nobody to tell, because Grizzly never set up a way to report such problems. All four were paid. Now the control activity is present and functioning, and it still protects nothing. The information did not travel, so the components are **not operating together**. The fix belongs in information and communication: name the person who receives the checker's findings, and stop payment until that person answers.",
+          "text": "Grizzly Inc. has a written rule that every new vendor must be checked before the first payment.\n\n1. **Present?** The rule covers all vendors, it names who does the check, and that person has been doing it. Yes.\n2. **Functioning?** A reviewer picks 20 vendors added this year and finds that 11 were paid before anyone checked them. That is 11 ÷ 20 = 55%. No.\n\nManagement cannot point to the written rule and call the control effective.\n\n**Change one fact.** All 20 vendors were checked on time. The checker found four with no address or tax number and had nobody to tell, because Grizzly never set up a way to report such problems. All four were paid. Now the control activity is present and functioning, and it still protects nothing. The information did not travel, so the components are **not operating together**. The fix belongs in information and communication: name the person who receives the checker's findings, and stop payment until that person answers.",
           "followups": [
             "What would make this a major deficiency for Grizzly?",
             "Which principle covers internal communication?",
@@ -366,7 +366,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-coso-framework.effective-internal-control.card-matters.v2",
+          "id": "aud-coso-framework.effective-internal-control.card-matters.v3",
           "preset": "card-matters",
           "text": "Executives tell investors and lenders whether their company's controls over financial reporting are effective. The definition gives the word something to mean.\n\nSuppose Polar Inc. reads \"effective\" as \"we have policies.\" Its manual requires a manager to review every large contract before revenue is recorded. The reviews are often skipped at quarter-end, when the staff are busiest. Management knows that the rule exists, does not ask whether it is followed, and reports in March that controls are effective.\n\nIn August, Polar announces that $2,000,000 of last year's revenue belonged in this year. Prior-year revenue and profit were overstated. People who bought shares in April relied on the March report, and the price falls when the correction comes out. The executives who signed the report must now explain what they had checked.\n\nThe control was present and did not function, so an honest March report would have said \"not effective.\" That would have been unwelcome news, but it would have come five months earlier, and the missing reviews might have been done.\n\nThe third test matters in the same way. A control can work perfectly and warn no one, and the investors are no better off.",
           "followups": [
@@ -380,9 +380,9 @@
       ],
       "versions": {
         "aud-coso-framework.effective-internal-control.card-plain": 1,
-        "aud-coso-framework.effective-internal-control.card-example": 2,
-        "aud-coso-framework.effective-internal-control.card-matters": 2,
-        "aud-coso-framework.effective-internal-control.card-detail": 1
+        "aud-coso-framework.effective-internal-control.card-example": 3,
+        "aud-coso-framework.effective-internal-control.card-matters": 3,
+        "aud-coso-framework.effective-internal-control.card-detail": 2
       }
     },
     {

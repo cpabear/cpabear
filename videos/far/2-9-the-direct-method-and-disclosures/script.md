@@ -4,6 +4,7 @@ title: Cash flows 4: the direct // method and disclosures
 subtitle: From each line of the income statement to cash
 bear: lantern
 strip: Customers | Suppliers | Expenses | Interest | Taxes
+links: Statement of Cash Flows: the chapter, practice questions, and simulations
 ---
 
 ## A simple question (hook)

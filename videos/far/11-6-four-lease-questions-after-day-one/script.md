@@ -166,7 +166,7 @@ strip done 4 @tot $16,000
 table tight If you got | You probably
 - @x1 $9,600 | Used the 10 years that the shelves last
 - @x2 $12,000 | Used all 8 years of the lease
-note @cc When $9,600 is right ;; The landlord is under common control with Bear, such as its own parent. Then use the life of the shelves
+note @cc When $9,600 is right ;; The landlord is under common control with Bear, such as its parent
 ```
 
 Shelves that are bolted to someone else's floor are a leasehold improvement. You amortize them over their useful life, or over what's left of the lease, whichever is shorter. [life] The shelves would last for 10 years. [st] The lease started on day one, [blt] but the shelves weren't there until Year 3. [over] And the lease ends after Year 8, [left] so only six years are left. Six is shorter. [calc] $96,000, divided by six, [tot] is $16,000 a year. [wrong] Here are the two misses. [x1] $9,600 uses the full life of the shelves, but Bear won't be there to use them. [x2] $12,000 uses all eight years of the lease, but two of those are already gone. [cc] There's one exception. Suppose the landlord is Bear's own parent company. Then the two are under common control, and Bear uses the life of the shelves, as long as it keeps using the building.
@@ -199,7 +199,7 @@ answers
 - @x3 Operating lease liabilities presented in full... ;; They have a current part, too
 ```
 
-[x1] Start with the one that's never allowed. A finance lease and an operating lease can't share a line, even if the notes explain it. [x2] The next one you just did. The current part is principal, and not the whole payment. [x3] And operating leases get split into current and noncurrent, the same as finance leases. [ok] That leaves the first one. Bear could put its finance leases in with property and equipment, as long as the notes say that they're in there.
+[x1] Start with the one that's never allowed. A finance lease and an operating lease can't share a line, even if the notes explain it. [x2] The next one you just did. The current part is principal, and not the whole payment. [x3] And operating leases get split into current and noncurrent, the same as finance leases. [ok] That leaves the first one. Grizzly could put its finance lease assets in with property and equipment, as long as the notes say that they're in there.
 
 ## Where to go next (outro)
 

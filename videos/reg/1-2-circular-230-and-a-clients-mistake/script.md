@@ -35,7 +35,7 @@ flow
 text @audit You don't have to ==@audit2 audit== your client.
 ```
 
-The rules for Nora are in Treasury {Circular 230|Circular two thirty}, which is for people who practice before the IRS. Let's start with that question she asked. Did she have to? [audit] As a rule, you don't have to [audit2] audit your client. [no] If Leo tells you what he paid for flour, [no2] you can take his word for it, and use it in good faith. [l] But you can't close your eyes. If something looks wrong, or it doesn't fit with something else you know, or a piece of it is missing, [y] you have to ask before you use it. Two vans, and one parking space? Nora has to ask.
+The rules for Nora are in Treasury {Circular 230|Circular two thirty}, which is for people who practice before the IRS. Let's start with that question she asked. Did she have to? [audit] As a rule, you don't have to [audit2] audit your client. [no] If Leo tells you what he paid for flour, [no2] you can take his word for it, and use it in good faith. [l] But you can't close your eyes. If something looks wrong, or it doesn't fit with something else you know, or a piece of it is missing, [y] you have to ask before you use it. Two leases, and only one van? Nora has to ask.
 
 ## Who does she tell? (tell)
 

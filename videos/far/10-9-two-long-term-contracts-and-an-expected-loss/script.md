@@ -1,6 +1,6 @@
 ---
 number: 10.9
-title: Simulation: two contracts // and an expected loss
+title: Simulation: // two long-term contracts // and an expected loss
 subtitle: One gets better, and one goes bad
 bear: calculator
 strip: Revenue and profit | The loss entry | The balance sheet | New facts
@@ -92,7 +92,7 @@ table | Bonus | Price, Year 1 | Price, Year 2
 text @dt Dunholme gets its bonus only if it meets the deadline
 timeline 0..12
 - @due 6 June 30: deadline
-- @fin 10.5 November: finished
+- @fin 10.5 Not before November
 ```
 
 Welcome back. Before anything else, set the price. [c] Carraway pays $8,000,000, [cb] plus a $600,000 bonus if the plant passes its tests the first time. When does the bonus count? [prob] When Gillmoor will probably earn it, and probably won't have to take that revenue back. [c1] At the end of Year 1, it couldn't say that, so the price was $8,000,000. [c2] In Year 2, the first half of the plant passed easily. Now it's probable, so the price is $8,600,000. [d] Dunholme has a bonus, too. [dt] But the work has to be finished by [due] June 30 of Year 3, [fin] and it won't be done before November. [d1] So the price was $5,000,000 in Year 1, [d2] and it still is.

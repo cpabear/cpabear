@@ -103,7 +103,7 @@ COSO: effective internal control
 
 ???
 
-Each component and each relevant principle must be **present** (it exists in the design) and **functioning** (it operates as designed), and the five components must **operate together** as an integrated system.
+Each component and each relevant principle must be **present** (it is designed and in place) and **functioning** (it operates as designed), and the five components must **operate together** as an integrated system.
 
 ## major-deficiency
 title: Major deficiency

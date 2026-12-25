@@ -3,6 +3,7 @@ number: 3.7
 title: Who checks the auditors? // Quality management
 subtitle: A system for the firm, and a second look at the audit
 bear: questions
+links: Quality Management: the chapter, practice questions, and a simulation
 question: MCQ-AUD-00157
 ---
 
@@ -24,7 +25,7 @@ Somebody opens last year's workpapers, changes the dates, and saves them as this
 ```screen
 # Quality is somebody's job at every level
 svg h=690
-<g data-at="mp"><icon name="user" x="840" y="30" size="46" /><text class="sm" x="840" y="120" text-anchor="middle">Managing partner</text><text class="sm ax" x="840" y="164" text-anchor="middle">Answers for the whole system</text></g>
+<g data-at="mp"><icon name="crown" x="840" y="30" size="46" /><text class="sm" x="840" y="120" text-anchor="middle">Managing partner</text><text class="sm ax" x="840" y="164" text-anchor="middle">Answers for the whole system</text></g>
 <g data-at="sys"><path d="M190 214H1490" stroke="var(--green)" stroke-width="6" stroke-linecap="round" fill="none" /><text class="sm" x="840" y="272" text-anchor="middle">The firm's system of quality management</text></g>
 <g data-at="ep"><icon name="user" x="520" y="362" size="46" /><text class="sm" x="520" y="452" text-anchor="middle">Engagement partner</text><text class="sm ax" x="520" y="496" text-anchor="middle">Answers for this audit</text></g>
 <g data-at="team"><path class="gr" d="M520 526V566" /><text class="sm" x="520" y="618" text-anchor="middle">The team</text><text class="sm ax" x="520" y="662" text-anchor="middle">Manager, seniors, and staff</text></g>
@@ -83,7 +84,7 @@ Now the second look. Its full name is an engagement quality review. When do you 
 [left 60]
 table tight Honey Entertainment | 
 - @y1 The company is | <Public
-- @y2 She led its audits | <Through Year 2
+- @y2 She led its audits | <Years 1 and 2
 - @y3 She wants to be | <Its reviewer
 [right]
 countdown

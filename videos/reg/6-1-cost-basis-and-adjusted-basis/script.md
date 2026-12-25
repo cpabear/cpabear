@@ -60,7 +60,7 @@ Now, she really bought two things, the land and the building. And they can't sha
 ```screen
 # After that, what goes into basis?
 table  | An improvement | A repair
-- @what What it does | @i Makes it better, or gives it a new use | @r Keeps it working as usual
+- @what What it does | @i Betters, restores, or adapts it | @r Keeps it working as usual
 - @tax What you do | @i2 Add it to basis | @r2 Deduct it now
 --- @ask
 # Which of these go into basis?
@@ -94,7 +94,7 @@ table Tess buys | Price | Deduct now | Capitalize
 - @b A bike lift | 3,200 | @b2! 0 | @b2! 3,200
 ```
 
-There's a shortcut for small things, and it's called the de minimis safe harbor. If Tess elects it for the year, and she expenses these items on her own books, too, [lim] she can deduct anything that costs up to a certain limit. A business with audited financial statements gets $5,000 an item. [lim2] Tess doesn't have those, so she gets $2,500. [a] She buys a tool cabinet for $2,400. [a2] She deducts it all. [b] Then she buys a bike lift for $3,200. How much of that can she deduct? [pause 1.2] [b2] Nothing. You can't take the first $2,500, and capitalize the rest. If an item is over the limit, all of it gets capitalized.
+There's a shortcut for small things, and it's called the de minimis safe harbor. If Tess elects it for the year, and she expenses these items on her own books, too, [lim] she can deduct anything that costs up to a certain limit. A business with audited financial statements gets $5,000 an item. [lim2] Tess doesn't have those, so she gets $2,500. [a] She buys a tool cabinet for $2,400. [a2] She deducts it all. [b] Then she buys a bike lift for $3,200. How much of that can she deduct this way? [pause 1.2] [b2] Nothing. You can't take the first $2,500, and capitalize the rest. If an item is over the limit, all of it gets capitalized.
 
 ## Down as well as up (adjusted)
 

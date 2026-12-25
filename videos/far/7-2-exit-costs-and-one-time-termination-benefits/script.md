@@ -4,6 +4,7 @@ title: Exit costs and // one-time termination benefits
 subtitle: Closing a plant, one cost at a time
 bear: biplane
 question: MCQ-FAR-00313
+links: Current Liabilities: the chapter, practice questions, and simulations
 ---
 
 ## The day the board votes (hook)
@@ -144,7 +145,7 @@ answers
 - @ok Cash received in December...
 ```
 
-Ask the same thing about all four. What's happened by December 31? The first one is the plant that opened this video. [x1] The board approved a plan, [a1] but nobody's told the workers, and nobody's canceled a contract. So it's only an intention, and Polar owes nothing. [x2] Polar expects to overhaul its trucks, [a2] but that work is in Year 2. It could sell the trucks instead, and never pay for it. [x3] The manager has signed a contract, [a3] but the salary is for work in Year 2, and none of it's been done. [ok] That leaves the cash. Customers paid in December, and they don't have their scooters yet. Polar has to deliver them, or give the money back. So it has a liability on December 31, and it's called unearned revenue.
+Ask the same thing about all four. What's happened by December 31? The first one is like the plant that opened this video, on the day the plan was approved. [x1] The board said yes, [a1] but nobody's told the workers, and nobody's canceled a contract. So it's only an intention, and Polar owes nothing. [x2] Polar expects to overhaul its trucks, [a2] but that work is in Year 2. It could sell the trucks instead, and never pay for it. [x3] The manager has signed a contract, [a3] but the salary is for work in Year 2, and none of it's been done. [ok] That leaves the cash. Customers paid in December, and they don't have their scooters yet. Polar has to deliver them, or give the money back. So it has a liability on December 31, and it's called unearned revenue.
 
 ## Where to go next (outro)
 

@@ -45,7 +45,7 @@ svg h=530
 <g data-at="f3b" data-fx="fade"><bar x="560" y="370" width="1120" class="gray" /><text x="560" y="486" font-weight="500">$100,000 <tspan font-weight="400" fill="var(--quiet)">distribution</tspan></text></g>
 ```
 
-So here's the line. If you work for your own S corporation, it has to pay you reasonable compensation for that work, before you take distributions. [f1] Ruby could take all of it as salary, [f1b] and pay the most. [f2] But let's say that a fair salary for running a gym like this one is $70,000. [f2b] Then she takes $70,000 as wages. [f2c] The other $30,000 is what she earns as the owner, so it can be a distribution. The payroll taxes are $10,710, and nobody has a problem with that. [f3] What she can't do is work all year, and take no salary. [f3b] That's what the IRS watches for.
+So here's the line. If you work for your own S corporation, it has to pay you reasonable compensation for that work, before you take distributions. [f1] Ruby could take all of it as salary, [f1b] and pay the most. [f2] But let's say that a fair salary for running a gym like this one is $70,000. [f2b] Then she takes $70,000 as wages. [f2c] The other $30,000 is what she earns as the owner, so it can be a distribution. It may get the QBI deduction, too, but we'll leave that out of this one. The payroll taxes are $10,710, and nobody has a problem with that. [f3] What she can't do is work all year, and take no salary. [f3b] That's what the IRS watches for.
 
 ## When the IRS changes it (irs)
 

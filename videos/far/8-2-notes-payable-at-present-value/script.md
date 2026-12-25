@@ -52,7 +52,7 @@ note @list A list price does not count ;; It is what the seller asks, not what b
 # Does the note pay the market rate?
 table The note pays | Record it at
 - @k1 The market rate | @k1a Its face amount
-- @k2 No interest, or far too little | @k2a The value of what Polar got, or its present value
+- @k2 No interest, or far too little | @k2a The value of what Polar got, // or the note's present value
 ```
 
 Here, the cash price made it easy. What if you don't have one? [c1] First, look for a value that you can see: what the truck is worth, or what the note itself would sell for. [c1y] Use whichever one is clearer. [list] Just don't use a list price. That's what the seller is asking, not what buyers really pay. [c2] If you can't find either one, then you impute an interest rate. That means you use the rate that an independent lender would charge Polar. [pv] Say that's 10%. The factor for two years is about 0.83, [pv2] and the note is worth the same $100,000. [rate] So the rate is the last resort, not the first. [kinds] Does every note need this? No. [k1] If a note pays the market rate, its present value is [k1a] its face amount, and there's nothing to adjust. [k2] It's when a note pays no interest, or an unreasonably low rate, [k2a] that the face amount is the wrong number.
@@ -81,12 +81,10 @@ Now the interest. Here's the one rule. Interest expense is the balance at the st
 ```screen
 # Equal payments, but not equal parts
 eq @pay $331,000 at 10% | @each [q:three payments of $133,100]
-columns h=420 $ stacked
-- (legend) green Interest
-- (legend) gray Principal
-- @y1 Year 1 | 33,100 | 100,000
-- @y2 Year 2 | 23,100 | 110,000
-- @y3 Year 3 | 12,100 | 121,000
+svg h=500
+<g data-at="y1"><text x="0" y="52" font-weight="500">Year 1</text><bar x="190" y="0" width="360" class="green" /><text x="190" y="122">$33,100 interest</text><bar x="574" y="0" width="1086" /><text x="574" y="122">$100,000 principal</text></g>
+<g data-at="y2"><text x="0" y="232" font-weight="500">Year 2</text><bar x="190" y="180" width="251" class="green" /><text x="190" y="302">$23,100</text><bar x="465" y="180" width="1195" /><text x="465" y="302">$110,000</text></g>
+<g data-at="y3"><text x="0" y="412" font-weight="500">Year 3</text><bar x="190" y="360" width="131" class="green" /><text x="190" y="482">$12,100</text><bar x="345" y="360" width="1315" /><text x="345" y="482">$121,000</text></g>
 ```
 
 Most loans don't work like that. You pay them back a little at a time, like a car loan. That's an installment note. [pay] Say that Polar also borrows $331,000 from its bank, at 10%. [each] It'll pay the bank $133,100 at the end of each year, for three years. The payments are all the same, but what's inside them changes. [y1] In Year 1, $33,100 of the payment is interest, and the rest is principal. [y2] In Year 2, the interest is smaller. [y3] And by Year 3, it's only $12,100. Why? Because each payment brings down what Polar owes, and there's less to charge interest on.

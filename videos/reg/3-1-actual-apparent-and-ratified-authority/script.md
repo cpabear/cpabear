@@ -146,7 +146,7 @@ Now let's take both sides of the triangle away. Leo signs for an oven at Koala I
 timeline 0..10 pad=90
 - @s 1 May 1 ;; Leo signs
 - @yes 5 May 5 ;; Bear says yes
-- @out 8.4 May 9 ;; Koala wants out
+- @out 9 May 9 ;; Koala wants out
 - @open span gray 1..5 Either side can walk away
 - @both span green 5..10 Both sides are bound
 table What if | Then

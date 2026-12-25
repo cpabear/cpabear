@@ -61,9 +61,10 @@ Now it's Gus's land. A few years later, he sells it to a stranger. [p] Say that 
 ```screen
 # What does Gus report at each price?
 [left 60]
-table Gus's basis is $30,000 | Report
-- @a He sells for $45,000 | ?
-- @b He sells for $25,000 | ?
+table Gus's land | Amount
+- His basis, each time | $30,000
+- @a First price | $45,000
+- @b Second price | $25,000
 - @c The loss Bea couldn't use | $20,000
 [right]
 countdown

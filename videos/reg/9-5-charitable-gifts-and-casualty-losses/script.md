@@ -38,7 +38,7 @@ flow
 note @foot A private foundation is different ;; You usually get only your cost, unless it's publicly traded stock
 ```
 
-First, how much is each gift worth? [k1] Cash is easy. [k2] The toys cost her $2,000, and they'd sell for $5,000. For these, she gets [k2b] only the $2,000. [k3] The stock cost her $9,000, and it's worth $20,000. [k3b] And here, she gets all $20,000, and nobody ever taxes the $11,000 that it went up. That looks unfair, so ask one question. [why] [q] If she sold it, would it be a long-term capital gain? [no] For the toys, no. They're inventory, so selling them makes ordinary income. Then you get the smaller number, what it cost or what it's worth. It's the same for anything that you've held for a year or less, and that includes stock. [yes] If the answer is yes, you get what it's worth today. [foot] There's one more trap. If the money goes to a private foundation, you usually get only your cost, unless it's stock that trades on an exchange.
+First, how much is each gift worth? [k1] Cash is easy. [k2] The toys cost her $2,000, and they'd sell for $5,000. For these, she gets [k2b] only the $2,000. [k3] The stock cost her $9,000, and it's worth $20,000. [k3b] And here, she gets all $20,000, and nobody ever taxes the $11,000 that it went up. That looks unfair, so ask one question. [why] [q] If she sold it, would it be a long-term capital gain? [no] For the toys, no. They're inventory, so selling them makes ordinary income. Then you get the smaller number, what it cost or what it's worth. It's the same for anything that you've held for a year or less, and that includes stock. [yes] If the answer is yes, you get what it's worth today. But if you give a painting to a charity that won't use it in its work, you get only your cost. [foot] There's one more trap. If the gift goes to a private foundation, you usually get only your cost, unless it's stock that trades on an exchange.
 
 ## How much fits this year (limits)
 
@@ -48,17 +48,17 @@ svg h=580
 <g data-at="c1" data-fx="fade"><rect x="30" y="110" width="250" height="390" fill="var(--track)" /><rect x="30" y="110" width="250" height="4" fill="var(--quiet)" /></g>
 <g data-at="c1"><text x="308" y="128" font-weight="500">$48,000</text><text class="ax" x="308" y="174">60% of AGI</text></g>
 <g data-at="c1" data-fx="fade"><column x="30" y="459" width="250" height="41" class="green" /></g>
-<text data-at="c1" x="308" y="478" font-weight="500" fill="var(--green-text)">$5,000</text>
+<text data-at="c1" x="308" y="478" font-weight="500" style="fill:var(--green-text)">$5,000</text>
 <text x="30" y="558">Cash</text>
 <g data-at="c2" data-fx="fade"><rect x="600" y="175" width="250" height="325" fill="var(--track)" /><rect x="600" y="175" width="250" height="4" fill="var(--quiet)" /></g>
 <g data-at="c2"><text x="878" y="193" font-weight="500">$40,000</text><text class="ax" x="878" y="239">50% of AGI</text></g>
 <g data-at="c2" data-fx="fade"><column x="600" y="484" width="250" height="16" class="green" /></g>
-<text data-at="c2" x="878" y="478" font-weight="500" fill="var(--green-text)">$2,000</text>
+<text data-at="c2" x="878" y="478" font-weight="500" style="fill:var(--green-text)">$2,000</text>
 <text x="600" y="558">Toys from her shop</text>
 <g data-at="c3" data-fx="fade"><rect x="1170" y="305" width="250" height="195" fill="var(--track)" /><rect x="1170" y="305" width="250" height="4" fill="var(--quiet)" /></g>
 <g data-at="c3"><text x="1448" y="323" font-weight="500">$24,000</text><text class="ax" x="1448" y="369">30% of AGI</text></g>
 <g data-at="c3" data-fx="fade"><column x="1170" y="338" width="250" height="162" class="green" /></g>
-<text data-at="c3" x="1448" y="440" font-weight="500" fill="var(--green-text)">$20,000</text>
+<text data-at="c3" x="1448" y="440" font-weight="500" style="fill:var(--green-text)">$20,000</text>
 <text x="1170" y="558">Stock held 3 years</text>
 <rect x="0" y="500" width="1680" height="4" fill="var(--text)" />
 --- @over
@@ -130,7 +130,7 @@ table | Gus
 - (total) @s5 Deduction | $14,900
 ```
 
-Now for the bad news. In May of 2027, a tornado hits Gus's house. Can he even deduct that? A personal loss counts only if it's from a disaster that the federal government declared, or, starting in 2026, certain ones that a state declared. A pipe that bursts doesn't count, and neither does a burglary. This one was declared. [f1] He paid $180,000 for the house. [f2] It lost $60,000 of its value, [f3] and the insurance paid $38,000. [f4] His AGI is $70,000. There are two small amounts to take off at the end. One is $100, and the other is 10% of AGI. [stop] Stop the video here, and work it out. [pause 8] [work] There are four steps. [s1] Take the smaller of what it lost and what he paid. That's $60,000. [s2] Take off the insurance. [s3] Take off $100 for the storm. [s4] And take off 10% of his AGI, $7,000. [s5] He deducts $14,900.
+Now for the bad news. In May of 2027, a tornado hits Gus's house. Can he even deduct that? A personal loss counts only if it's from a disaster that the federal government declared, or, starting in 2026, certain ones that a state declared. A pipe that bursts doesn't count, and neither does a burglary. This one was declared, and Gus itemizes. [f1] He paid $180,000 for the house. [f2] It lost $60,000 of its value, [f3] and the insurance paid $38,000. [f4] His AGI is $70,000. There are two small amounts to take off at the end. One is $100, and the other is 10% of AGI. [stop] Stop the video here, and work it out. [pause 8] [work] There are four steps. [s1] Take the smaller of what it lost and what he paid. That's $60,000. [s2] Take off the insurance. [s3] Take off $100 for the storm. [s4] And take off 10% of his AGI, $7,000. [s5] He deducts $14,900.
 
 ## Last year's return (prior)
 

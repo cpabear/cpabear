@@ -243,13 +243,13 @@ Honeycomb & Hollow LLP dated its report on the Year 1 financial statements of Gr
 - [o] Year-end inventory included goods already sold and shipped
   > This error existed at the report date, and had the auditor known of it then, it might have caused the auditor to revise the report. That makes it a subsequently discovered fact.
 
-Subsequently discovered facts are facts that become known to the auditor after the report date and that, had they been known at that date, might have caused the auditor to revise the report. They must have existed at the report date. An inventory overstatement in the year-end balances qualifies, so the auditor discusses it with management and determines whether the statements need revision. Events that occur after the report date, such as the fire, the lost customer, and the tariff, are not, and the auditor has no duty to search for or act on them.
+Subsequently discovered facts are facts that become known to the auditor after the report date and that, had they been known at that date, might have caused the auditor to revise the report. Once the report has been released, as it was here on March 12, the auditor must respond only to a fact that existed at the report date. An inventory overstatement in the year-end balances qualifies, so the auditor discusses it with management and determines whether the statements need revision. New events after the release, such as the fire, the lost customer, and the tariff, do not, and the auditor has no duty to search for or act on them.
 
 </MultipleChoice>
 
 ### Before the Report Is Released {/* #before-the-report-is-released */}
 
-If such a fact comes to light after the report date but **before the report release date** (the date the auditor gives the entity permission to use the report), the auditor:
+At this stage, the fact may be about year-end, or it may be a new event that the statements now have to disclose (the example under [Dual Dating](#dual-dating) is one). If such a fact comes to light after the report date but **before the report release date** (the date the auditor gives the entity permission to use the report), the auditor:
 
 1. discusses the matter with management and, when appropriate, those charged with governance;
 2. determines whether the financial statements need revision; and
@@ -303,7 +303,7 @@ If management **does not take the necessary steps** (it neither revises the stat
 
 :::warning
 
-Do not confuse this situation with ordinary subsequent events. After the report date, the auditor has no duty to search for new information. The duty to act arises only when a fact that existed at the report date **comes to the auditor's attention**.
+Do not confuse this situation with ordinary subsequent events. After the report date, the auditor has no duty to search for new information. The duty to act arises only when something **comes to the auditor's attention**: before the report is released, any fact that might have changed it, and after release, only a fact that existed at the report date.
 
 :::
 

@@ -15,9 +15,9 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00296.mcq-concept.v3",
+      "id": "MCQ-AUD-00296.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "This question tests how the COSO framework is built and which of its layers are requirements.\n\nThe framework has three layers:\n\n| Layer | Number | Role |\n|---|---|---|\n| Components | 5 | The building blocks of internal control |\n| Principles | 17 | What each component requires |\n| Points of focus | Several under each principle | Characteristics that help management judge whether a principle is present and functioning |\n\nOnly the first two layers set the test for effectiveness. Internal control is effective when each of the five components and each relevant principle is present (it exists in the design) and functioning (it operates as designed), and the five components operate together as an integrated system. Points of focus are guidance, not a checklist: management uses them to reach its judgment on each principle and may decide that some do not apply to its entity.\n\nGrizzly's management has concluded that all five components and all relevant principles are present and functioning and that the components operate together. Two points of focus under one principle do not fit its business. That is not a deficiency; it is the kind of judgment the framework leaves to management. A major deficiency, which would rule out a conclusion of effectiveness, is one that severely reduces the likelihood of achieving the entity's objectives, and nothing like that is described.\n\nSo Grizzly may still conclude that internal control is effective. See [How the Framework Is Built](/aud/internal-control/coso-framework#how-the-framework-is-built).",
+      "text": "This question tests how the COSO framework is built and which of its layers are requirements.\n\nThe framework has three layers:\n\n| Layer | Number | Role |\n|---|---|---|\n| Components | 5 | The building blocks of internal control |\n| Principles | 17 | What each component requires |\n| Points of focus | Several under each principle | Characteristics that help management judge whether a principle is present and functioning |\n\nOnly the first two layers set the test for effectiveness. Internal control is effective when each of the five components and each relevant principle is present (it is designed and in place) and functioning (it operates as designed), and the five components operate together as an integrated system. Points of focus are guidance, not a checklist: management uses them to reach its judgment on each principle and may decide that some do not apply to its entity.\n\nGrizzly's management has concluded that all five components and all relevant principles are present and functioning and that the components operate together. Two points of focus under one principle do not fit its business. That is not a deficiency; it is the kind of judgment the framework leaves to management. A major deficiency, which would rule out a conclusion of effectiveness, is one that severely reduces the likelihood of achieving the entity's objectives, and nothing like that is described.\n\nSo Grizzly may still conclude that internal control is effective. See [How the Framework Is Built](/aud/internal-control/coso-framework#how-the-framework-is-built).",
       "followups": [
         "What does \"present and functioning\" mean for a principle?",
         "Why must the five components operate together?",
@@ -29,7 +29,7 @@
   ],
   "versions": {
     "MCQ-AUD-00296.mcq-explain-choices": 4,
-    "MCQ-AUD-00296.mcq-concept": 3,
+    "MCQ-AUD-00296.mcq-concept": 4,
     "MCQ-AUD-00296.mcq-remember": 1
   }
 }

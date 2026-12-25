@@ -170,7 +170,7 @@ PMSI priority: inventory vs. equipment
 
 ???
 
-- **Inventory:** perfect **by the time the debtor receives the goods**, and **notify** the earlier secured party.
+- **Inventory:** perfect, and get **notice** to the earlier secured party, **before the debtor receives the goods**.
 - **Equipment:** perfect **within 20 days after** the debtor receives the goods. No notice is needed.
 
 ## ordinary-course-buyer

@@ -78,7 +78,7 @@ columns h=340 $ stacked
 note @share Services ;; About 26% of sales, and 40% of the gross margin
 ```
 
-Apple's statement doesn't give one number for sales. It gives two, products and services, and each one has its own cost. Look at the difference. [pr] When Apple sells $100 of products, such as iPhones and Macs, it keeps about $39 after their cost. [sv] When it sells $100 of services, such as the App Store and iCloud, it keeps about 76. [share] So services are only about a quarter of Apple's sales, but they bring in about 40% of its gross margin. You'd never see that from the total. And Apple can't leave it out. The SEC requires a separate line for any kind of revenue that's more than 10% of the total.
+Apple's statement doesn't give one number for sales. It gives two, products and services, and each one has its own cost. Look at the difference. [pr] When Apple sells $100 of products, such as iPhones and Macs, it keeps about $39 after their cost. [sv] When it sells $100 of services, such as the App Store and iCloud, it keeps about 76. [share] So services are only about a quarter of Apple's sales, but they bring in about 40% of its gross margin. You'd never see that from the total. And Apple can't leave it out. The SEC requires a separate line for each class of revenue, such as products or services, that's more than 10% of the total.
 
 ## Costco has a line that most stores don't (costco)
 

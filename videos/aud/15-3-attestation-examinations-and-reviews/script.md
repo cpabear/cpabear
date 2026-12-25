@@ -37,7 +37,7 @@ list numbers
 - @c5 Available ;; The reader can see it, too
 ```
 
-You don't have to be a carbon expert first. You need a ruler. Look at two things that Bear could say. [bad] "We care about the planet." Could you report on that? [badn] No. There's nothing to check it against, and two people could look at the same company and disagree. [good] Now this one. "We emitted 11,100 tons, measured the way that Note 1 says." [goody] That you can work with. The ruler is called the criteria, and you can't take the job unless it's a good one. [suit] So what's a good one? [c1] It's relevant to the subject. [c2] It's objective, so it doesn't push toward the answer that Bear wants. [c3] It's measurable. You and I would get about the same number. [c4] And it's complete. Those four make the criteria suitable. [c5] And they have to be available, so the people who read the report can see them, too. If only a few of them can, the report has to restrict its use to those few.
+You can bring in somebody who knows carbon. What you can't do without is a ruler. Look at two things that Bear could say. [bad] "We care about the planet." Could you report on that? [badn] No. There's nothing to check it against, and two people could look at the same company and disagree. [good] Now this one. "We emitted 11,100 tons, measured the way that Note 1 says." [goody] That you can work with. The ruler is called the criteria, and you can't take the job unless it's a good one. [suit] So what's a good one? [c1] It's relevant to the subject. [c2] It's objective, so it doesn't push toward the answer that Bear wants. [c3] It's measurable. You and I would get about the same number. [c4] And it's complete. Those four make the criteria suitable. [c5] And they have to be available, so the people who read the report can see them, too. If only a few of them can, the report has to restrict its use to those few.
 
 ## Three building blocks (blocks)
 
@@ -51,10 +51,10 @@ svg h=650
 <rect x="780" y="0" width="900" height="640" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="1230" y="60" text-anchor="middle" font-weight="500">Independent Accountant's Report</text>
 <path class="gr" d="M820 90H1640" />
-<rect data-at="sm" data-fx="sweep" x="1388.9" y="138.8" width="180.5" height="13.1" fill="var(--marker)" /><rect data-at="sm" data-fx="sweep" x="815.5" y="180.8" width="398.8" height="13.1" fill="var(--marker)" />
+<rect data-at="sm" data-fx="sweep" x="1380.3" y="138.8" width="177.7" height="13.1" fill="var(--marker)" /><rect data-at="sm" data-fx="sweep" x="815.5" y="180.8" width="392.1" height="13.1" fill="var(--marker)" />
 <text x="820" y="150">We have examined the accompanying schedule of</text>
 <text x="820" y="192">greenhouse gas emissions...</text>
-<rect data-at="ma" data-fx="sweep" x="964.4" y="240.8" width="421.2" height="13.1" fill="var(--marker)" /><rect data-at="cr" data-fx="sweep" x="1071" y="324.8" width="449.6" height="13.1" fill="var(--marker)" />
+<rect data-at="ma" data-fx="sweep" x="961.5" y="240.8" width="414.9" height="13.1" fill="var(--marker)" /><rect data-at="cr" data-fx="sweep" x="1066.9" y="324.8" width="441.6" height="13.1" fill="var(--marker)" />
 <text x="820" y="252">Bear Co.'s management is responsible for presenting</text>
 <text x="820" y="294">the schedule of greenhouse gas emissions in</text>
 <text x="820" y="336">accordance with the criteria set forth in Note 1.</text>
@@ -67,7 +67,7 @@ svg h=650
 </g>
 ```
 
-So every one of these jobs has three building blocks. [sm] First, the subject matter. That's what you're reporting on. Here, it's Bear's schedule of emissions. [ma] Next, there's somebody who's responsible for it, usually management. And management gives you a written assertion. In plain words, it says, "We measured this, and we did it by the rules." [cr] And then there are the criteria, the ruler in Note 1. Now watch how they turn into a report. It names the schedule. It says that management is responsible. It names the criteria. [op] And then it gives the answer. In our opinion, this schedule follows those criteria, in all material respects. If you've seen an audit opinion, this is the same sentence with new parts. An audit is subject matter and criteria, too: the financial statements, and GAAP.
+So a job like this has three building blocks. [sm] First, the subject matter. That's what you're reporting on. Here, it's Bear's schedule of emissions. [ma] Next, there's somebody who's responsible for it, usually management. And management gives you a written assertion. In plain words, it says, "We measured this, and we did it by the rules." [cr] And then there are the criteria, the ruler in Note 1. Now watch how they turn into a report. It names the schedule. It says that management is responsible. It names the criteria. [op] And then it gives the answer. In our opinion, this schedule follows those criteria, in all material respects. If you've seen an audit opinion, this is the same sentence with new parts. An audit is subject matter and criteria, too: the financial statements, and GAAP.
 
 ## Who does the measuring? (who)
 

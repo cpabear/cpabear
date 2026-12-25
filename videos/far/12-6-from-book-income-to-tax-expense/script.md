@@ -109,7 +109,7 @@ Put it in a T account. [l1] It opens at $40,000. [l2] Add the expense, [l3] and 
 ```screen
 strip 3
 # What is Polar's total income tax expense?
-[left 58]
+[left 66]
 table tight | Last year | This year
 - @c Current tax | | $84,000
 - @l Deferred tax liability | $21,000 | $42,000
@@ -149,7 +149,7 @@ note @miss If you got $113,400, you used the balances ;; Only the changes go in 
 strip 4
 # What deferred tax liability does Polar report?
 [left 58]
-table tight A year later
+table tight The investment
 - @o Polar's share of Koala Corp. | 30%
 - @n Koala's net income | $200,000
 - @v Dividends Koala paid | $50,000
@@ -158,7 +158,7 @@ table tight A year later
 countdown
 ```
 
-The last problem is a year later. [o] Polar buys 30% of Koala Corp. on January 1, and uses the equity method. [n] In that year, Koala earns $200,000, [v] and pays $50,000 in dividends. [r] The rate is still 21%, and there's no special deduction for dividends. What deferred tax liability does Polar report for this investment? [stop] Stop the video here, and work it out. [pause 8]
+The last problem stands on its own, so set the other three aside. [o] Suppose that on January 1, Polar bought 30% of Koala Corp., and it uses the equity method. Its tax return counts only the dividends. [n] This year, Koala earned $200,000, [v] and paid $50,000 in dividends. [r] The rate is still 21%, and there's no special deduction for dividends. What deferred tax liability does Polar report for this investment? [stop] Stop the video here, and work it out. [pause 8]
 
 ## The investment, worked (investtwo)
 

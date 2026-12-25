@@ -35,29 +35,29 @@ text @half More than ==@half+0.8 half== is gone before a person sees any of it
 ```screen
 # The more it owns, the more it deducts
 stack max=100 How much of the payer Kodiak owns
-- @r1 gray 20 50% ;; Under 20%
-- @r2 gray 60 65% ;; 20% to under 80%
-- @r3 green 20 100% ;; 80% or more
+- @r1 gray 20 Deduct 50% ;; Under 20%
+- @r2 gray 60 Deduct 65% ;; 20% to under 80%
+- @r3 green 20 Deduct 100% ;; 80% or more
 [left 50]
-note @dom Domestic payers only ;; It already paid U.S. tax
+note @dom A domestic payer ;; It already paid U.S. tax
 [right]
 note @paid Dividends received ;; Never the ones it pays out
 ```
 
-It's called the dividends-received deduction. When a corporation gets a dividend from another domestic corporation, it takes some of it back off. How much depends on how much of the payer it owns. [r1] Under 20%, it deducts half of the dividend. [r2] From 20% up to just under 80%, it's 65%. [r3] And at 80% or more, it's all of it. By then, the two are really one business, so moving the money around shouldn't cost any tax. [dom] The payer has to be a domestic corporation, because the point is that this profit has already been taxed here. [paid] And it's only for dividends that come in. The ones that a corporation pays out are never a deduction.
+It's called the dividends-received deduction. When a corporation gets a dividend from another domestic corporation, it takes some of it back off. How much depends on how much of the payer it owns. [r1] Under 20%, it deducts half of the dividend. [r2] From 20% up to just under 80%, it's 65%. [r3] And at 80% or more, it's all of it. By then, the two are really one business, so moving the money around shouldn't cost any tax. [dom] For this deduction, the payer is a domestic corporation, because the point is that this profit has already been taxed here. A dividend from a foreign one has rules of its own. [paid] And it's only for dividends that come in. An ordinary corporation can't deduct the ones that it pays out.
 
 ## Two numbers, and take the smaller (limit)
 
 ```screen
 # The deduction has a limit
-table Kodiak owns 30% of Polar | 65% of | Is
+table Kodiak owns 30% of Polar | Amount | 65% of it
 - @a The dividends | $80,000 | $52,000
 - @b Its taxable income | 70,000 | 45,500
 - (total) @c The smaller one | | $45,500
 --- @in
 # Which taxable income is it?
 table Kodiak's return | For the limit
-- @i0 Income from its business | Counted
+- @i0 Income or loss from its business | Counted
 - @i2 The dividends | Counted
 - @i1 The charitable deduction | Already taken off
 - @o1 This deduction | Not yet
@@ -65,7 +65,7 @@ table Kodiak's return | For the limit
 - @o3 A capital loss carried back | Not yet
 ```
 
-Here's how to work it out. Say that Kodiak owns 30% of Polar, and it gets $80,000 of dividends. [a] 65% of that is $52,000. But there's a limit. Take the same 65%, and use it on taxable income. [b] Kodiak has $70,000 of taxable income this year, so the limit is $45,500. [c] It takes the smaller one, $45,500. [in] Be careful about which taxable income you use. [i0] It has the income from Kodiak's business, [i2] and the dividends are still in it. [i1] The charitable deduction, from the last video, has already come off. But three other things haven't. [o1] This deduction itself, [o2] the one for an old operating loss, [o3] and any capital loss that's carried back. One more thing. The 100% rate doesn't have this limit. It's only for the 50% and the 65%.
+Here's how to work it out. Say that Kodiak owns 30% of Polar, and it gets $80,000 of dividends. [a] 65% of that is $52,000. But there's a limit. Take the same 65%, and use it on taxable income. [b] Kodiak has $70,000 of taxable income this year, so the limit is $45,500. [c] It takes the smaller one, $45,500. [in] Be careful about which taxable income you use. [i0] It has the income or the loss from Kodiak's business, [i2] and the dividends are still in it. [i1] The charitable deduction, from the last video, has already come off. But three other things haven't. [o1] This deduction itself, [o2] the one for an old operating loss, [o3] and any capital loss that's carried back. One more thing. The 100% rate doesn't have this limit. It's only for the 50% and the 65%.
 
 ## When the limit turns off (loss)
 
