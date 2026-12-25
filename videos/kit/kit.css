@@ -23,13 +23,13 @@
 body { background: #ffffff; }
 #root {
   position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #ffffff; color: var(--text);
-  font-family: "Inter", sans-serif; font-size: 44px; line-height: 1.35; letter-spacing: -0.0085em;
+  font-family: "Inter", sans-serif; font-size: 44px; line-height: 1.35; letter-spacing: -0.0103em;
 }
 /* 600 is for titles, column headings, and totals alone; black does the rest of the work */
 h1, h2, h3, th { font-weight: 600; } b { font-weight: 500; }
 em, i { font-style: normal; }
 .clip, .board { position: absolute; inset: 0; } .board { isolation: isolate; } /* so that highlights sit under the text and over the page */
-.head { position: absolute; left: 120px; right: 120px; top: 84px; font-size: 60px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; }
+.head { position: absolute; left: 120px; right: 120px; top: 84px; font-size: 60px; font-weight: 600; letter-spacing: -0.0225em; line-height: 1.15; }
 .body { position: absolute; left: 120px; right: 120px; top: 212px; bottom: 124px; display: flex; flex-direction: column; gap: 1.5em; font-size: calc(44px * var(--k, 1)); text-wrap: pretty; } /* pretty: no last line of a single word where it can be helped */
 .body > *, .col > * { flex-shrink: 0; }
 .headless .body { top: 120px; }
@@ -72,7 +72,7 @@ mark > span { position: relative; }
 .footer img { height: 48px; }
 .title { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: #ffffff; }
 .title img { height: 300px; }
-.title h1 { max-width: 1600px; margin-top: 40px; font-size: 112px; letter-spacing: -0.033em; line-height: 1.08; text-wrap: balance; }
+.title h1 { max-width: 1600px; margin-top: 40px; font-size: 112px; letter-spacing: -0.0365em; line-height: 1.08; text-wrap: balance; }
 .title p { max-width: 1500px; margin-top: 28px; color: var(--quiet); }
 .outro .logo { position: absolute; left: 120px; top: 140px; height: 150px; }
 .outro .art { position: absolute; right: 80px; top: 130px; width: 800px; }
@@ -85,8 +85,8 @@ mark > span { position: relative; }
 
 /* Statements and notes */
 .big { font-weight: 600; line-height: 1.25; text-wrap: balance; } /* the size of the other text; alone on a board, it is the title */
-.headless .big { font-size: calc(60em / 44); letter-spacing: -0.022em; text-align: center; } .headless .row .big { text-align: left; }
-.big .sub { display: block; margin-top: 0.4em; } .headless .big .sub { font-size: calc(44em / 60); letter-spacing: -0.0085em; }
+.headless .big { font-size: calc(60em / 44); letter-spacing: -0.026em; text-align: center; } .headless .row .big { text-align: left; }
+.big .sub { display: block; margin-top: 0.4em; } .headless .big .sub { font-size: calc(44em / 60); letter-spacing: -0.0103em; }
 .eq { line-height: 1.25; }
 .eq > span { display: inline-block; margin-right: 0.28em; }
 .eq .sub { display: block; }
@@ -212,7 +212,7 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 
 /* The practice question and its answer */
 .qlabel { position: absolute; left: 120px; top: 72px; display: flex; align-items: baseline; gap: 24px; font-size: 28px; } .qlabel b { color: var(--green-text); } .qlabel span { color: var(--quiet); }
-.qgrid { position: absolute; left: 120px; right: 120px; top: 146px; bottom: 124px; display: grid; gap: 120px; font-size: calc(44px * var(--k, 1)); line-height: 1.42; letter-spacing: -0.007em; }
+.qgrid { position: absolute; left: 120px; right: 120px; top: 146px; bottom: 124px; display: grid; gap: 120px; font-size: calc(44px * var(--k, 1)); line-height: 1.42; letter-spacing: -0.0085em; }
 .stem p { text-wrap: pretty; } .stem p + p, .stem table + p { margin-top: 0.8em; } .stem table { width: auto; min-width: 70%; margin: 0.8em 0; } .stem th, .stem td { padding: 0.25em 0.6em; } .stem th:first-child, .stem td:first-child { padding-left: 0; } .stem ul { padding-left: 1.1em; margin: 0.6em 0; }
 .stem .c { text-align: center; } .stem .l { text-align: left; }
 .choices { display: flex; flex-direction: column; gap: 0.9em; } .choices > div { display: flex; gap: 0.68em; align-items: flex-start; } .choices .abc { margin-top: 0.14em; }
