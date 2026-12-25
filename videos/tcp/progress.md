@@ -1,0 +1,153 @@
+# Progress on the TCP series
+
+What is written, checked by somebody other than its writer, and looked at on its contact sheets. No video here is voiced or rendered yet: these are drafts.
+
+## 0. Start here
+
+| No. | Video | Written | Checked | Sheets |
+|---|---|---|---|---|
+| 0.1 | How the TCP exam works and how to use this series | Yes | Yes | Yes |
+
+## 1. Pay in stock, children, and work abroad
+
+| No. | Video | Written | Checked | Sheets |
+|---|---|---|---|---|
+| 1.1 | ISO or NQSO: two paths to the same shares | Yes | Yes | Yes |
+| 1.2 | Restricted stock and the 83(b) bet |  |  |  |
+| 1.3 | AMT: what is added back, and the credit that comes back |  |  |  |
+| 1.4 | The kiddie tax: whose rate applies |  |  |  |
+| 1.5 | Working abroad: what is excluded and what is still taxed |  |  |  |
+| 1.6 | What an FSA, an HSA, and a 401(k) really save |  |  |  |
+
+## 2. Year-end planning for individuals
+
+| No. | Video | Written | Checked | Sheets |
+|---|---|---|---|---|
+| 2.1 | Tips, overtime, seniors, and car loans: the 2025-2028 deductions |  |  |  |
+| 2.2 | What the next dollar really costs |  |  |  |
+| 2.3 | This year or next: timing, and a change in the law |  |  |  |
+| 2.4 | Bunching: two years of deductions in one |  |  |  |
+| 2.5 | Which asset to give to charity |  |  |  |
+| 2.6 | Simulation: which losing positions to sell |  |  |  |
+| 2.7 | IRA money in December: required withdrawals, gifts, and conversions |  |  |  |
+| 2.8 | Short on estimated tax in December |  |  |  |
+| 2.9 | A year-end plan for one couple: three options compared |  |  |  |
+
+## 3. Loss limits
+
+| No. | Video | Written | Checked | Sheets |
+|---|---|---|---|---|
+| 3.1 | At risk: how much you could actually lose |  |  |  |
+| 3.2 | Do you materially participate? Hours, grouping, and real estate |  |  |  |
+| 3.3 | Netting passive activities, and the rental that turns against you |  |  |  |
+| 3.4 | Review a loss through four limits, and the NOL that is left |  |  |  |
+| 3.5 | What frees a suspended loss: a sale, a gift, or a death |  |  |  |
+
+## 4. Gifts and family finances
+
+| No. | Video | Written | Checked | Sheets |
+|---|---|---|---|---|
+| 4.1 | Which gifts count: the exclusion, splitting, and tuition |  |  |  |
+| 4.2 | The gift tax: adding up a lifetime |  |  |  |
+| 4.3 | Which property to give away |  |  |  |
+| 4.4 | Traditional or Roth: two paths to retirement |  |  |  |
+| 4.5 | What an investment pays after tax |  |  |  |
+| 4.6 | Paying for college: which dollar pays which bill |  |  |  |
+| 4.7 | Insurance, titles, and beneficiary forms |  |  |  |
+
+## 5. C corporations and their shareholders
+
+| No. | Video | Written | Checked | Sheets |
+|---|---|---|---|---|
+| 5.1 | Property for stock: Section 351 with boot and debt |  |  |  |
+| 5.2 | The 80% test, and stock for services |  |  |  |
+| 5.3 | Earnings and profits, starting from taxable income |  |  |  |
+| 5.4 | Dividend, return of capital, or gain | Yes | Yes | Yes |
+| 5.5 | Property to a shareholder, and the dividend nobody declared |  |  |  |
+| 5.6 | Loans between a company and its owner |  |  |  |
+| 5.7 | Closing a C corporation: one gain, taxed twice |  |  |  |
+| 5.8 | A net operating loss after the company is sold |  |  |  |
+
+## 6. Groups and borders
+
+| No. | Video | Written | Checked | Sheets |
+|---|---|---|---|---|
+| 6.1 | Who may file a consolidated return |  |  |  |
+| 6.2 | Sales inside the group: the matching rule |  |  |  |
+| 6.3 | Simulation: consolidated taxable income |  |  |  |
+| 6.4 | Where income comes from, and a foreign company at work here |  |  |  |
+| 6.5 | Branch or subsidiary abroad |  |  |  |
+| 6.6 | The foreign tax credit limit |  |  |  |
+
+## 7. Owners of S corporations and partnerships
+
+| No. | Video | Written | Checked | Sheets |
+|---|---|---|---|---|
+| 7.1 | Property into and out of an S corporation |  |  |  |
+| 7.2 | An owner sells midyear: who is taxed on the year |  |  |  |
+| 7.3 | Review a shareholder's Form 7203 |  |  |  |
+| 7.4 | Cash and property out of a partnership |  |  |  |
+| 7.5 | Cashing a partner out: liquidating distributions |  |  |  |
+| 7.6 | Selling a partnership interest: the gain and the hot assets |  |  |  |
+| 7.7 | The buyer's side: the Section 754 election |  |  |  |
+| 7.8 | Review a partner's basis schedule |  |  |  |
+
+## 8. Trusts and exempt organizations
+
+| No. | Video | Written | Checked | Sheets |
+|---|---|---|---|---|
+| 8.1 | Who is who in a trust, and who pays the tax |  |  |  |
+| 8.2 | From accounting income to DNI |  |  |  |
+| 8.3 | Simulation: a complex trust's distribution deduction |  |  |  |
+| 8.4 | Winning an exemption and keeping it |  |  |  |
+| 8.5 | When a charity runs a business |  |  |  |
+
+## 9. Choosing, forming, and closing an entity
+
+| No. | Video | Written | Checked | Sheets |
+|---|---|---|---|---|
+| 9.1 | C corporation or pass-through: one year's tax |  |  |  |
+| 9.2 | The same land, two entities |  |  |  |
+| 9.3 | One liquidation, three entities | Yes | Yes | Yes |
+| 9.4 | Simulation: sell the stock or the assets |  |  |  |
+
+## 10. Planning for companies and their owners
+
+| No. | Video | Written | Checked | Sheets |
+|---|---|---|---|---|
+| 10.1 | What a loss carryover is worth, and when to use it |  |  |  |
+| 10.2 | Simulation: a service team in another state |  |  |  |
+| 10.3 | A corporation's estimated tax in an uneven year |  |  |  |
+| 10.4 | Buying back shares: sale or dividend |  |  |  |
+| 10.5 | The built-in gains tax |  |  |  |
+| 10.6 | Old earnings in an S corporation: two orders for one distribution |  |  |  |
+| 10.7 | Contributed land: three ways its old gain comes back |  |  |  |
+| 10.8 | Four ways to pay a partner |  |  |  |
+
+## 11. Exchanges and conversions
+
+| No. | Video | Written | Checked | Sheets |
+|---|---|---|---|---|
+| 11.1 | Boot and mortgages in a like-kind exchange |  |  |  |
+| 11.2 | 45 days and 180 days |  |  |  |
+| 11.3 | After a fire or a condemnation |  |  |  |
+| 11.4 | Taxable or not: review four files |  |  |  |
+
+## 12. Character of gain, and related parties
+
+| No. | Video | Written | Checked | Sheets |
+|---|---|---|---|---|
+| 12.1 | Section 1231 and the five-year lookback |  |  |  |
+| 12.2 | Depreciation recapture: one asset, two prices | Yes | Yes | Yes |
+| 12.3 | Simulation: review a draft Form 4797 | Yes | Yes | Yes |
+| 12.4 | Installment sales: how much gain in each year |  |  |  |
+| 12.5 | Small business stock that fails, or soars |  |  |  |
+| 12.6 | Review a year of sales: the trade-in nobody entered |  |  |  |
+| 12.7 | Related or not: the shares you own without owning them |  |  |  |
+| 12.8 | Loans inside a family, and the interest nobody paid |  |  |  |
+
+## For the owner
+
+Points in the chapters that look wrong, shorter questions that test the same point, and things the kit could not do. Nothing here has been changed.
+
+- **0.1** shows the AICPA's 2027 target dates for scores and the July 12 to August 12 window, from the TCP introduction. They will date the video.
