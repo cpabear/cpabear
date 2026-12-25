@@ -132,22 +132,22 @@ You do this one. [s] Start with $87,500, and use 20%. [y1] What's the interest i
 # The same $28,500, at different times
 svg h=600
 <rect x="0" y="4" width="30" height="30" fill="var(--tint)" /><rect x="0" y="4" width="30" height="5" fill="var(--green)" /><text x="46" y="32">Profit</text><rect x="210" y="4" width="30" height="30" fill="var(--track)" /><rect x="210" y="4" width="30" height="5" fill="var(--quiet)" /><text x="256" y="32">Interest, at 10%</text>
-<column x="0" y="199" width="200" height="221" class="green" data-at="d1" /><text data-at="d1" x="100" y="325" text-anchor="middle" font-weight="500">$12,500</text>
+<column x="30" y="199" width="140" height="221" class="green" data-at="d1" /><text data-at="d1" x="100" y="179" text-anchor="middle" font-weight="500">$12,500</text>
 <text x="100" y="476" text-anchor="middle" class="ax">Day one</text>
-<column x="240" y="243" width="200" height="177" class="gray" data-at="p1" /><text data-at="p1" x="340" y="347" text-anchor="middle">$10,000</text>
-<text x="340" y="476" text-anchor="middle" class="ax">Year 1</text>
-<column x="480" y="314" width="200" height="106" class="gray" data-at="p2" /><text data-at="p2" x="580" y="383" text-anchor="middle">$6,000</text>
-<text x="580" y="476" text-anchor="middle" class="ax">Year 2</text>
-<text data-at="d2" x="1100" y="400" text-anchor="middle">$0</text>
-<text x="1100" y="476" text-anchor="middle" class="ax">Day one</text>
-<column x="1240" y="243" width="200" height="177" class="gray" data-at="k1" /><text data-at="k1" x="1340" y="347" text-anchor="middle">$10,000</text>
-<column x="1240" y="110" width="200" height="133" class="green" data-at="k1p" /><text data-at="k1p" x="1340" y="192" text-anchor="middle" font-weight="500">$7,500</text>
-<text x="1340" y="476" text-anchor="middle" class="ax">Year 1</text>
-<column x="1480" y="314" width="200" height="106" class="gray" data-at="k2" /><text data-at="k2" x="1580" y="383" text-anchor="middle">$6,000</text>
-<column x="1480" y="225" width="200" height="89" class="green" data-at="k2" /><text data-at="k2" x="1580" y="285" text-anchor="middle" font-weight="500">$5,000</text>
-<text x="1580" y="476" text-anchor="middle" class="ax">Year 2</text>
-<path d="M0 421H680M1000 421H1680" stroke="var(--text)" stroke-width="3" />
-<text x="340" y="546" text-anchor="middle" font-weight="500">Panda</text><text x="1340" y="546" text-anchor="middle" font-weight="500">Koala</text>
+<column x="240" y="243" width="140" height="177" class="gray" data-at="p1" /><text data-at="p1" x="310" y="223" text-anchor="middle">$10,000</text>
+<text x="310" y="476" text-anchor="middle" class="ax">Year 1</text>
+<column x="450" y="314" width="140" height="106" class="gray" data-at="p2" /><text data-at="p2" x="520" y="294" text-anchor="middle">$6,000</text>
+<text x="520" y="476" text-anchor="middle" class="ax">Year 2</text>
+<text data-at="d2" x="880" y="400" text-anchor="middle">$0</text>
+<text x="880" y="476" text-anchor="middle" class="ax">Day one</text>
+<column x="1000" y="243" width="140" height="177" class="gray" data-at="k1" /><text data-at="k1" x="1160" y="347">$10,000</text>
+<column x="1000" y="110" width="140" height="133" class="green" data-at="k1p" /><text data-at="k1p" x="1160" y="192" font-weight="500">$7,500</text>
+<text x="1070" y="476" text-anchor="middle" class="ax">Year 1</text>
+<column x="1360" y="314" width="140" height="106" class="gray" data-at="k2" /><text data-at="k2" x="1520" y="383">$6,000</text>
+<column x="1360" y="225" width="140" height="89" class="green" data-at="k2" /><text data-at="k2" x="1520" y="285" font-weight="500">$5,000</text>
+<text x="1430" y="476" text-anchor="middle" class="ax">Year 2</text>
+<path d="M0 421H620M780 421H1680" stroke="var(--text)" stroke-width="3" />
+<text x="310" y="546" text-anchor="middle" font-weight="500">Panda</text><text x="1230" y="546" text-anchor="middle" font-weight="500">Koala</text>
 ```
 
 Here are the two leases, side by side. [d1] With Panda, the whole profit is there on day one. [p1] [p2] After that, there's only interest, $10,000 and then $6,000. [d2] With Koala, there's nothing on day one. But look at Year 1. Its interest is $17,500. [k1] $10,000 of that is what the lease would've earned anyway, [k1p] and $7,500 is profit coming in. [k2] In Year 2, it's $5,000 more. And $7,500 plus $5,000 is our $12,500. It was never lost. It was just late. And on the income statement, all of Koala's is called interest income.

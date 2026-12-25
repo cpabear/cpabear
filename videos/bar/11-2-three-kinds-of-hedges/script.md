@@ -46,7 +46,7 @@ Let's start with the simplest answer. Nobody wrote down a reason. Then you get t
 # Hedge accounting is a choice, and you earn it
 list numbers
 - @n1 Write it down on the first day ;; What, why, and how it is tested
-- @n2 Protect something that qualifies ;; An item, a firm commitment, or a likely sale
+- @n2 Protect something that qualifies ;; An item, a firm commitment, or a probable sale
 - @n3 Use a derivative ;; With a few exceptions for currency
 - @n4 Expect it to work ;; Checked at least every three months
 --- @eff
@@ -137,7 +137,7 @@ Those are the three. But there's a detail if the derivative is an option. An opt
 table tight | Protected | Derivative
 - @q1 1 | A fixed-rate note that it owes | A swap
 - @q2 2 | Fuel that it will buy next year | A forward
-- @q3 3 | Rent that it expects, no memo | A swap
+- @q3 3 | Rent in euros, with no memo | A forward
 [right]
 countdown Name the hedge and the place
 --- @done
@@ -145,10 +145,10 @@ countdown Name the hedge and the place
 table Protected | Kind of hedge | The gain goes to
 - @a1 A fixed-rate note | Fair value | Earnings
 - @a2 Fuel for next year | Cash flow | OCI, then earnings
-- @a3 Rent, but no memo | None | Earnings
+- @a3 Rent in euros, but no memo | None | Earnings
 ```
 
-Now you name them. Each of these derivatives has a gain. [q1] The first one protects a fixed-rate note. [q2] The second protects the price of fuel that a company will buy next year. [q3] The third is on rent that somebody expects to collect, but nobody wrote a memo. Which hedge is it, and where does the gain go? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] A fixed-rate note is on the books, and it's the value that moves. That's a fair value hedge, so the gain goes to earnings, with the change in the note beside it. [a2] The fuel hasn't been bought. That's a cash flow hedge, so the gain goes to OCI first. [a3] And the third isn't a hedge at all, as far as the books go. No memo, no hedge accounting. It all goes to earnings.
+Now you name them. Each of these derivatives has a gain. [q1] The first one protects a fixed-rate note. [q2] The second protects the price of fuel that a company will buy next year. [q3] The third is on rent that somebody expects to collect in euros, but nobody wrote a memo. Which hedge is it, and where does the gain go? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] A fixed-rate note is on the books, and it's the value that moves. That's a fair value hedge, so the gain goes to earnings, with the change in the note beside it. [a2] The fuel hasn't been bought. That's a cash flow hedge, so the gain goes to OCI first. [a3] And the third isn't a hedge at all, as far as the books go. No memo, no hedge accounting. It all goes to earnings.
 
 ## The whole grid (recap)
 
@@ -198,4 +198,4 @@ answers
 
 ## Where to go next (outro)
 
-So when you see a gain on a derivative, don't start with the entry. Start with the memo. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll follow the first of these hedges through real entries, and you'll see a company's debt go down without a single payment. [date] See you there.
+So when you see a gain on a derivative, don't start with the entry. Start with the memo. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll follow the first of these hedges through real entries, and you'll see a company's debt go down before it pays back a dollar. [date] See you there.

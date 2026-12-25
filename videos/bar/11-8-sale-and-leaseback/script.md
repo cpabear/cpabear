@@ -28,9 +28,9 @@ On Monday, Polar Inc. sells its headquarters. [a] The buyer pays $500,000 in cas
 svg h=470
 <building x="60" y="70" width="340" height="250" /><text x="230" y="386" text-anchor="middle" font-weight="500">Polar</text><text x="230" y="438" text-anchor="middle" class="ax">Seller-lessee</text>
 <building x="1280" y="70" width="340" height="250" /><text x="1450" y="386" text-anchor="middle" font-weight="500">Kodiak</text><text x="1450" y="438" text-anchor="middle" class="ax">Buyer-lessor</text>
-<g data-at="t" data-fx="fade"><text x="840" y="70" text-anchor="middle">Title</text></g><road y="104" from="470" to="1210" data-at="t" />
-<g data-at="m" data-fx="fade"><text x="840" y="172" text-anchor="middle" font-weight="500">$500,000 today</text></g><road y="206" from="1210" to="470" class="green" data-at="m" />
-<g data-at="r" data-fx="fade"><text x="840" y="274" text-anchor="middle">$40,000 a year, for 5 years</text></g><road y="308" from="470" to="1210" data-at="r" />
+<g data-at="t" data-fx="fade"><text x="840" y="46" text-anchor="middle">Title</text></g><road y="76" from="470" to="1210" data-at="t" />
+<g data-at="m" data-fx="fade"><text x="840" y="164" text-anchor="middle" font-weight="500">$500,000 today</text></g><road y="194" from="1210" to="470" class="green" data-at="m" />
+<g data-at="r" data-fx="fade"><text x="840" y="282" text-anchor="middle">$40,000 a year, for 5 years</text></g><road y="312" from="470" to="1210" data-at="r" />
 ```
 
 There are really two deals here, on the same day. First, the sale. [t] The title goes to Kodiak Partners, [m] and $500,000 comes back. That's just what the building is worth. Then, the lease. [r] Polar rents the whole building back for 5 years, at $40,000 a year. This is called a sale and leaseback. Polar is the seller, and the lessee. Kodiak is the buyer, and the lessor. Why would anybody do this? Polar gets a lot of cash, and it never has to move.

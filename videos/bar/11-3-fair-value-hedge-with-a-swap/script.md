@@ -132,10 +132,10 @@ At 4%, the bank pays 5% and gets only 4%, [a] so Bear is the one that's ahead. [
 
 ```screen
 # The $18,000 does not go back at once
-chart h=520 x=1..3 y=970000..1005000:10000 $ xt="1 December 31 Year 1, 2 Year 2, 3 Year 3" right=250
+chart h=520 x=1..3 y=970000..1005000:10000 $ xt="1 End of Year 1, 2 Year 2, 3 Year 3" right=250
 - @go line green 1,982000 3,1000000
-- @s dot dark 1,982000 at=1.06,979500 ;; $982,000
-- @m dot dark 2,991000 at=2.06,988500 ;; $991,000
+- @s dot dark 1,982000 at=1.06,976000 ;; $982,000
+- @m dot dark 2,991000 at=2.06,986000 ;; $991,000
 - @e dot dark 3,1000000 at=3.05,1000500 ;; $1,000,000
 note @ie Amortized to earnings ;; $9,000 a year, over the two years that are left
 ```

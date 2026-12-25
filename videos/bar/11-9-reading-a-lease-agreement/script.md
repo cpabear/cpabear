@@ -63,11 +63,11 @@ timeline 0..7 pad=90
 - @t2 6 6 years
 - @t3 7 The freezer wears out
 list plain
-- @w1 The rent ;; Far below the market, if Polar renews
+- @w1 The rent ;; Stays at $50,000, far below the market
 - @w2 The cold room ;; Polar built it around this freezer
 ```
 
-Now, how long is this lease? [t1] Polar has to stay for 4 years. [t2] After that, it can renew for 2 more. You count those 2 years only if Polar is reasonably certain to renew. That's a high bar, and it isn't about what Polar says it'll do. It's about what Polar would lose by leaving. [w1] So read the clause. If Polar renews, the rent is far below the market. That's one good reason to stay. [w2] And Polar's spending a lot of money on a cold room, built around this freezer. If it left, it'd walk away from that. With both of those, Polar's going to renew. So the term isn't 4 years. It's 6. [t3] Keep that in mind, because the freezer lasts for 7.
+Now, how long is this lease? [t1] Polar has to stay for 4 years. [t2] After that, it can renew for 2 more. You count those 2 years only if Polar is reasonably certain to renew. That's a high bar, and it isn't about what Polar says it'll do. It's about what Polar would lose by leaving. [w1] So read the clause. If Polar renews, the rent stays at $50,000, and that's far below the market. That's one good reason to stay. [w2] And Polar's spending a lot of money on a cold room, built around this freezer. If it left, it'd walk away from that. With both of those, Polar's going to renew. So the term isn't 4 years. It's 6. [t3] Keep that in mind, because the freezer lasts for 7.
 
 ## What counts as a reason (reasons)
 

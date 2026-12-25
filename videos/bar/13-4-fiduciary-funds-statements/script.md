@@ -53,7 +53,7 @@ Think of city hall with four purses inside. The city carries them, but what's in
 flow
 - @q1 Does the city control it? | @n1 No > Not on its books
 - @q2 Is it the city's tax, grant, or gift? | @n2 Yes > The city's own funds
-- @q3 Is it for others, with no say by the city? | @n3 No > The city's own funds
+- @q3 Is it really for someone else? | @n3 No > The city's own funds
 - (end) @f Fiduciary
 --- @pen
 # For a pension, the trust decides
@@ -62,7 +62,7 @@ table Money for retired workers | Fund
 - @p2 Set aside, with no trust | The city's own funds
 ```
 
-So how do you know that money belongs in a purse? [q1] First, does the city control it? That means it holds the money, or can say how it's used. [n1] If it doesn't, there's nothing to report. [q2] Next, where did it come from? [n2] If it's the city's own taxes or fees, or a grant or a gift to the city, then it's the city's money. There's one exception, and we'll get to it. [q3] And who is it for? It can be in a trust, where the city isn't one of the people who benefit. Or it can be for outsiders, as long as the city stays out of it. [n3] If the city picks who gets it, or watches how it's spent, or adds money of its own, it's the city's program. [f] If the money makes it past all three, it's fiduciary. [pen] Pensions have a shorter test. [p1] The money has to be in a real trust, one that the city can't take back, and that its creditors can't reach. [p2] Without that, it stays in the city's own funds, even if everybody calls it retirement money.
+So how do you know that money belongs in a purse? [q1] First, does the city control it? That means it holds the money, or can say how it's used. [n1] If it doesn't, there's nothing to report. [q2] Next, where did it come from? [n2] If it's the city's own taxes or fees, or a grant or a gift to the city, then it's the city's money. There's one exception, and we'll get to it. [q3] And who is it for? It can be in a trust, where the city isn't one of the people who benefit. Or, with no trust, it can be for outsiders, as long as the city stays out of it. [n3] If the city picks who gets it, or watches how it's spent, or adds money of its own, it's the city's program. [f] If the money makes it past all three, it's fiduciary. [pen] Pensions have a shorter test. [p1] The money has to be in a real trust, one that the city can't take back, and that its creditors can't reach. [p2] Without that, it stays in the city's own funds, even if everybody calls it retirement money.
 
 ## A gift, and a grant (gift)
 

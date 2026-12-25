@@ -115,7 +115,7 @@ list plain
 - @more After that ;; In five-year blocks
 ```
 
-Next, the notes. Nothing in the report explains more. [n1] The first one is almost always the accounting policies. Which organizations are in the report? How soon do taxes have to come in to count? What's the smallest purchase that goes on the books as a capital asset? [n2] Then there are the long ones, on capital assets and on long-term debt. [roll] Here's the county's debt note, in millions. [b] It starts with what the county owed, $40 million. [i] It adds what was borrowed, [d] takes off what was paid, [e] and ends at $42 million. [one] Then it says how much of that is due within one year, because that's what a lender wants to know. [five] After that, it lists the payments, principal and interest. Each of the next five years gets its own line, [more] and later years go in blocks of five.
+Next, the notes. [n1] The first one is almost always the accounting policies. Which organizations are in the report? How soon do taxes have to come in to count? What's the smallest purchase that goes on the books as a capital asset? [n2] Then there are the long ones, on capital assets and on long-term debt. [roll] Here's the county's debt note, in millions. [b] It starts with what the county owed, $40 million. [i] It adds what was borrowed, [d] takes off what was paid, [e] and ends at $42 million. [one] Then it says how much of that is due within one year, because that's what a lender wants to know. [five] After that, it lists the payments, principal and interest. Each of the next five years gets its own line, [more] and later years go in blocks of five.
 
 ## What comes after the notes (rsi)
 

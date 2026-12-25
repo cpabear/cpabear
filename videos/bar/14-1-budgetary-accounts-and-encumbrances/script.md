@@ -143,7 +143,7 @@ table Parks department | Amount
 note @gaap Under GAAP: $76,700 ;; @gaap2 Without the $3,600 still on order
 ```
 
-People want to know if the city kept to its budget. So the annual report sets the two side by side, as required supplementary information. [b1] It shows the original budget, [b2] the final one, [b3] and what was actually spent. And it has to show two differences. [v1] How much did the council change the budget? [v2] And how close did the department come? Older books say that you could leave those out. You can't anymore. Now look at the $80,300. Bear City's budget counts an open order as if it were spent, so the actual column does, too. [gaap] GAAP says $76,700, [gaap2] because the four tables never came. When the two don't match, the city has to explain the difference.
+People want to know if the city kept to its budget. So the annual report sets the two side by side, as required supplementary information. [b1] It shows the original budget, [b2] the final one, [b3] and what was actually spent. And it has to show two differences. [v1] How much did the council change the budget? [v2] And how close did the department come? Older books say that you could leave those out. You can't anymore. Now look at the $80,300. Bear City's budget counts an open order as if it were spent, so the actual column does, too. [gaap] GAAP says $76,700, [gaap2] because the four tables never came. When the two don't match, the city has to reconcile one to the other.
 
 ## Which number goes where? (recap)
 

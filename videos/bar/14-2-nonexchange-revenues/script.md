@@ -31,10 +31,10 @@ table What it is | Examples | When it's revenue
 - @d Tax on a deal between other people | Sales, income, fuel | When the deal happens
 - @i A charge on people or property | Property tax | The year it's levied for
 - @g Money from a government or a donor | Grants, gifts | When every requirement is met
-small @names Derived taxes, imposed charges, and mandated or voluntary aid
+small @names Derived tax revenues, imposed nonexchange revenues, and mandated or voluntary aid
 ```
 
-When a city sells water, that's an ordinary sale. The customer pays, and the customer gets water. But when you pay your property tax, you don't get anything back that's worth the same amount. So there's no sale to point to, and you need another way to decide when it's revenue. It depends on what kind of money it is. [d] If the tax falls on a deal between other people, like a store and a shopper, it's revenue when that deal happens. [i] If it's a charge on people or their property, look at the year it's levied for. A court fine is a little different. That's revenue once the city has a legal right to it. [g] And if another government or a donor is giving the money, it's revenue when every requirement has been met. [names] The standard has a name for each kind, and the choices on the exam will use those names.
+When a city sells water, the customer pays, and gets water. That's an ordinary sale. But when you pay your property tax, you don't get anything back that's worth the same amount. So there's no sale to point to, and you need another way to decide when it's revenue. It depends on what kind of money it is. [d] If the tax falls on a deal between other people, like a store and a shopper, it's revenue when that deal happens. [i] If it's a charge on people or their property, look at the year it's levied for. A court fine is a little different. That's revenue once the city has a legal right to it. [g] And if another government or a donor is giving the money, it's revenue when every requirement has been met. [names] The standard has a name for each kind, and the choices on the exam will use those names.
 
 ## One tax bill, two amounts (calendar)
 
@@ -52,11 +52,11 @@ svg h=610
 <g data-at="y3" data-fx="fade"><text x="1360" y="198" text-anchor="middle" font-weight="500">$64,000</text></g>
 <bar x="0" y="330" width="1640" class="green" data-at="gov" />
 <bar x="0" y="484" width="1100" class="gray" data-at="fund" />
-<g data-at="gov" data-fx="fade"><text x="0" y="446" font-weight="500">The city: $784,000</text></g>
-<g data-at="fund" data-fx="fade"><text x="0" y="600" font-weight="500">The fund: $720,000</text></g>
+<g data-at="gov" data-fx="fade"><text x="0" y="446" font-weight="500">The city counts it all: $784,000</text></g>
+<g data-at="fund" data-fx="fade"><text x="0" y="600" font-weight="500">The fund stops here: $720,000</text></g>
 ```
 
-In FAR, you saw a property tax counted in two ways. Let's do that again with bigger numbers. Panda Bay sends out $800,000 of property tax bills for Year 1, and it expects that $16,000 will never be paid. [y1] It collects $600,000 during the year. [y2] It gets another $120,000 in January and February. [y3] And the last $64,000 comes in later than that. The tax was levied for Year 1. [gov] So for the city as a whole, all $784,000 is revenue of Year 1. It doesn't matter when the checks come. [fund] The General Fund has to pass one more test. The money has to come soon enough to pay this year's bills. For property tax, that means within 60 days of year-end. So the fund counts only $720,000.
+In FAR, you saw a property tax counted in two ways. Let's do that again, one step at a time. Panda Bay sends out $800,000 of property tax bills for Year 1, and it expects that $16,000 will never be paid. [y1] It collects $600,000 during the year. [y2] It gets another $120,000 in January and February. [y3] And the last $64,000 comes in later than that. The tax was levied for Year 1. [gov] So for the city as a whole, all $784,000 is revenue of Year 1. It doesn't matter when the checks come. [fund] The General Fund has to pass one more test. The money has to come soon enough to pay this year's bills. For property tax, that means within 60 days of year-end. So the fund counts only $720,000.
 
 ## Where does the other $64,000 go? (entry)
 
@@ -71,10 +71,10 @@ journal The tax bills go out
 journal December 31, in the fund only
 - @k1 Dr Property tax revenue | 64,000
 - @k2 Cr Deferred inflow: unavailable revenue | 64,000
-eq $800,000 - $16,000 - $64,000 | @k3 **= $720,000**
+eq @e1 $800,000 | @e2 - $16,000 | @e3 - $64,000 | @k3 **= $720,000**
 ```
 
-Here's how that looks in the entries. [j1] When the bills go out, debit the receivable for all $800,000. [j2] Put the $16,000 in an allowance. [j3] The rest is revenue, and it's already net. There's no bad debt expense here. [late] At year-end, [k1] the fund takes the late $64,000 back out of revenue, [k2] and puts it in a deferred inflow. It's called unavailable revenue. The homeowners still owe it, so the receivable stays. When the money comes in next year, the fund moves it into revenue then. If you want the fund's number in a hurry, take the bills, subtract what won't be paid, and subtract what comes in too late. [k3] Here, that's $720,000.
+Here's how that looks in the entries. [j1] When the bills go out, debit the receivable for all $800,000. [j2] Put the $16,000 in an allowance. [j3] The rest is revenue, and it's already net. There's no bad debt expense here. [late] At year-end, [k1] the fund takes the late $64,000 back out of revenue, [k2] and puts it in a deferred inflow. It's called unavailable revenue. The homeowners still owe it, so the receivable stays. When the money comes in next year, the fund moves it into revenue then. If you want the fund's number in a hurry, [e1] take the bills, [e2] subtract what won't be paid, [e3] and subtract what comes in too late. [k3] Here, that's $720,000.
 
 ## Sales tax follows the sale (sales)
 
@@ -96,6 +96,7 @@ Sales tax belongs to the sale. [s1] In December, shoppers in Panda Bay buy $3 mi
 ```screen
 # You earn it by spending it
 text @rule The job training grant pays back **costs that qualify**
+text @lia Until then, the $50,000 advance is a **liability**
 stack max=120000 Year 2 costs, and Year 2 revenue: $120,000
 - @adv gray 50000 $50,000 ;; Covered by the advance
 - @rec green 70000 $70,000 ;; The government owes it
@@ -107,12 +108,12 @@ journal Year 2, after $120,000 of classes
 - @g3 Cr Grant revenue | 120,000
 ```
 
-Now let's look at that grant. The federal government will pay Panda Bay back for what it spends on job training, [rule] as long as the costs qualify. So the city has to spend before the money is its own. In December, it got a $50,000 advance, and it hadn't trained anybody yet. If it never does, it has to send that back. So the advance is a liability, called unearned revenue. In Year 2, the city spends $120,000 on classes. Now the requirement is met, for exactly that much. [adv] $50,000 of it uses up the advance, [rec] and the government owes the city the other $70,000. [ent] In the entry, [g1] the liability goes away, [g2] the receivable goes on, [g3] and revenue is $120,000. It follows the spending, and not the checks.
+Now let's look at that grant. The federal government will pay Panda Bay back for what it spends on job training, [rule] as long as the costs qualify. So the city has to spend before the money is its own. In December, it got a $50,000 advance, and it hadn't trained anybody yet. If it never does, it has to send that back. [lia] So the advance is a liability, called unearned revenue. In Year 2, the city spends $120,000 on classes. Now the requirement is met, for exactly that much. [adv] $50,000 of it uses up the advance, [rec] and the government owes the city the other $70,000. [ent] In the entry, [g1] the liability goes away, [g2] the receivable goes on, [g3] and revenue is $120,000. It follows the spending, and not the checks.
 
 ## A rule about what it's for (purpose)
 
 ```screen
-# Must do first, or may only use for?
+# A purpose doesn't hold up the revenue
 buckets
 - @q Holds up the revenue
   - @q1 The city has to qualify

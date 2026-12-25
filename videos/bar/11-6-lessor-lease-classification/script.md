@@ -60,7 +60,7 @@ svg h=600
 
 ```screen
 # Gate 1: the same five tests as in FAR
-table tight | Test | Truck 7 | Passes?
+table tight | Test | This truck | Passes?
 - @t1 1 | Panda gets title | It goes back | No
 - @t2 2 | A purchase option that is a sure thing | Only at market price | No
 - @t3 3 | Most of the life, 75% or more | @t3a 5 of 10 years | No

@@ -67,7 +67,7 @@ statement Koala Bay Water Utility ;; In millions | Year 2
 - (total) @inc Increase in net position | $2.2
 ```
 
-[o] Below operating income come the subsidies. [t] Every year, the utility sends $500,000 to the city's general fund, and gets nothing back for it. That's a transfer, and a transfer counts as a subsidy, unless it's restricted to buying capital assets. [sub] Then there's a second stop, a subtotal that GASB added not long ago: [mark] operating income and noncapital subsidies. It's $1.5 million. Why? It shows whether the utility can carry its running costs, after the help that it gets, or gives, every year. The rest of the list comes after that. [i] Interest on the bonds, [v] and interest that it earned. [g] And the state gave it $1.2 million to build a new water tower. That's a grant for capital, so it isn't up there with the noncapital subsidies. It's down here. [inc] Net position went up by $2.2 million. If you've seen older notes, with capital grants and transfers at the very bottom, that's the format this one replaced.
+[o] Below operating income come the subsidies. [t] Every year, the utility sends $500,000 to the city's general fund, and gets nothing back for it. That's a transfer, and a transfer counts as a noncapital subsidy, unless it's restricted to buying capital assets. [sub] Then there's a second stop, a subtotal that GASB added not long ago: [mark] operating income and noncapital subsidies. It's $1.5 million. Why? It shows whether the utility can carry its running costs, after the help that it gets, or gives, every year. The rest of the list comes after that. [i] Interest on the bonds, [v] and interest that it earned. [g] And the state gave it $1.2 million to build a new water tower. That's a grant for capital, so it isn't up there with the noncapital subsidies. It's down here. [inc] Net position went up by $2.2 million. If you've seen older notes, with capital grants and transfers at the very bottom, that's the format this one replaced.
 
 ## Four jars for the cash (jars)
 
@@ -99,7 +99,7 @@ svg h=520
 <text x="1515" y="470" text-anchor="middle" data-at="inv+0.6" data-fx="fade">+$0.1</text>
 ```
 
-Now take the same year in cash. A company sorts its cash flows into three categories. A proprietary fund has four, so picture four jars. [op] The first is operating. [cu] Cash from customers goes in, [em] and cash for employees [su] and suppliers comes out. [nop] It ends up with $3.4 million. [nc] The second is noncapital financing. [tr] That's the $500,000 that went to the general fund. Grants for operations would go here, too, and so would a loan that isn't for a capital asset. [cp] The third one is capital and related financing, and it's the big one. Anything to do with the utility's pipes, pumps, and buildings goes in here. [gr] The state grant for the tower. [tw] The tower. [bo] The bonds that helped pay for it. [pi] And the principal, and the interest, that it pays on those bonds. [ncp] Together, $1.8 million went out. [iv] The last jar is investing, [inv] and here, it only has the $100,000 of interest that the utility earned.
+Now take the same year in cash. A company sorts its cash flows into three categories. A proprietary fund has four, so picture four jars. [op] The first is operating. [cu] Cash from customers goes in, [em] and cash for employees [su] and suppliers comes out. [nop] It ends up with $3.4 million. [nc] The second is noncapital financing. [tr] That's the $500,000 that went to the general fund. Grants for operations would go here, too, and so would a loan that isn't for a capital asset. [cp] The third one is capital and related financing, and it's the big one. Buying pipes, pumps, and buildings goes in here, along with the money that pays for them. [gr] The state grant for the tower. [tw] The tower. [bo] The bonds that helped pay for it. [pi] And the principal, and the interest, that it pays on those bonds. [ncp] Together, $1.8 million went out. [iv] The last jar is investing, [inv] and here, it only has the $100,000 of interest that the utility earned.
 
 ## Three that move (move)
 
@@ -109,10 +109,10 @@ table | Company | Water utility
 - @m1 Interest on its bonds | Operating | Capital and related financing
 - @m2 Buying a water tower | Investing | Capital and related financing
 - @m3 Interest it earns | Operating | Investing
-note @tip Is it about a capital asset, or the debt that paid for it? ;; @tip2 Then it goes with capital and related financing
+note @tip Is it about buying a capital asset, or the debt that paid for it? ;; @tip2 Then it goes with capital and related financing
 ```
 
-So this is where candidates slip. They know the company's rules, and they use them here. [m1] A company puts interest that it pays in operating. The utility's bonds paid for its plant, so their interest goes in capital financing. [m2] A company calls a new tower investing. Here, it's capital financing again. [m3] And interest that you earn is operating for a company, but it's investing here. [tip] So before you pick a jar, ask one thing. Is this about a capital asset, or the debt that paid for it? [tip2] If it is, you know which jar. Oh, and the utility has to use the direct method. It has no choice about that.
+So this is where candidates slip. They know the company's rules, and they use them here. [m1] A company puts interest that it pays in operating. The utility's bonds paid for its plant, so their interest goes in capital financing. [m2] A company calls a new tower investing. Here, it's capital financing again. [m3] And interest that you earn is operating for a company, but it's investing here. [tip] So before you pick a jar, ask one thing. Is this about buying a capital asset, or the debt that paid for it? [tip2] If it is, you know which jar. Oh, and the utility has to use the direct method. It has no choice about that.
 
 ## Your turn with the reconciliation (try)
 

@@ -65,7 +65,7 @@ list plain
 note @biz A building, and a debt? ;; @trap The fund shows neither one
 ```
 
-Now the fire station. The town sold $6 million of bonds. [b] Buyers paid a little extra for them, a premium, so $6.2 million came in. [biz] A business would record cash and a debt. But a governmental fund only looks at money that it can spend soon, and this is money that it can spend. So fund balance goes up. It isn't revenue, though. Nobody paid a tax or a fee. [b1] It's called an other financing source. [cost] Selling the bonds cost $100,000, [cost2] and that's a debt service expenditure. [st] Then the town paid the builder $4.9 million. [st1] All of it is an expenditure, right now, called capital outlay. [trap] So the fund never shows a building or a bond, and there's nothing to depreciate. [rest] It just has $1.2 million left to finish the job.
+Now the fire station. The town sold $6 million of bonds. [b] Buyers paid a little extra for them, a premium, so $6.2 million came in. [biz] A business would record cash and a debt. But a governmental fund only looks at money that it can spend soon, and this is money that it can spend. So fund balance goes up. It isn't revenue, though. Nobody paid a tax or a fee. [b1] It's called an other financing source. [cost] Selling the bonds cost $100,000, [cost2] and that's a debt service expenditure. [st] Then the builder's bills for the year came to $4.9 million. [st1] All of it is an expenditure, right now, called capital outlay. [trap] So the fund never shows a building or a bond, and there's nothing to depreciate. [rest] It just has $1.2 million left to finish the job.
 
 ## Paying the debt (due)
 
@@ -127,7 +127,7 @@ eq @rv $14.4 - $18.6 | @o **+ $6.2** | @tot **= $2.0**
 small Revenues, less expenditures, plus the bonds, in millions
 ```
 
-Let's finish the columns. [t1] The general fund sends $1.2 million to the debt service fund. It's a transfer out here, and a transfer in there. [p] Debt service pays the principal and the interest. [b] And the fire station has the three amounts that we just did. [ch] Add up each column, and you have its change in fund balance. So here's the answer to that puzzle. [rv] The town had $14.4 million of revenue, and $18.6 million of expenditures. That's $4.2 million short. [o] But it borrowed 6.2, [tot] so fund balances went up by $2 million. Nobody got richer. The town took out a loan, and hasn't spent all of it.
+Let's finish the columns. [t1] The general fund sends $1.2 million to the debt service fund. It's a transfer out here, and a transfer in there. [p] Debt service pays the principal and the interest. [b] And the fire station has the three amounts that we just did. [ch] Add up each column, and you have its change in fund balance. So here's the answer to that puzzle. [rv] The town had $14.4 million of revenue, and $18.6 million of expenditures. That's $4.2 million short. [o] But the bonds brought in $6.2 million, [tot] so fund balances went up by $2 million. Nobody got richer. The town took out a loan, and hasn't spent all of it.
 
 ## Which funds get a column? (major)
 
@@ -151,7 +151,7 @@ table Library fund | Needs 10% | Needs 5%
 note @no Not major ;; ==@no2 The same number== has to pass both
 ```
 
-On the real statement, only a major fund gets a column of its own. [gen] The general fund is always one. For the others, there's a size test. You take one number: assets, liabilities, revenues, or expenditures. [m1] It has to be at least 10% of that number for all the governmental funds. The fire station's spending is 27%. [m2] And the same number has to be at least 5% for the governmental and enterprise funds together. That's 23%. So it's major. [mgmt] The town can also choose to show a fund as major, if it thinks that people care about it. [yours] Now you test one. This is the library fund, [a] with its assets [r] and its revenues. Its liabilities and expenditures are too small to pass. Is it major? [stop] Stop the video here, and work it out. [pause 8] [back] Let's see. [a1] Its assets are 14% of the governmental funds, so that passes, [a2] but only 2.5% with the enterprise funds, so that fails. [r1] Its revenues are 6%, which fails, [r2] and then 5%, which passes. [no] So it isn't major. It passed each part once, [no2] but never with the same number.
+On the real statement, only a major fund gets a column of its own. [gen] The general fund is always one. For the others, there's a size test. You take one number: assets, liabilities, revenues, or expenditures. Deferred outflows count with the assets, and deferred inflows with the liabilities. [m1] It has to be at least 10% of that number for all the governmental funds. The fire station's spending is 27%. [m2] And the same number has to be at least 5% for the governmental and enterprise funds together. That's 23%. So it's major. [mgmt] The town can also choose to show a fund as major, if it thinks that people care about it. [yours] Now you test one. This is the library fund, [a] with its assets [r] and its revenues. Its liabilities and expenditures are too small to pass. Is it major? [stop] Stop the video here, and work it out. [pause 8] [back] Let's see. [a1] Its assets are 14% of the governmental funds, so that passes, [a2] but only 2.5% with the enterprise funds, so that fails. [r1] Its revenues are 6%, which fails, [r2] and then 5%, which passes. [no] So it isn't major. It passed each part once, [no2] but never with the same number.
 
 ## The two statements (pages)
 
@@ -174,7 +174,7 @@ table tight In millions | General | Fire station | Other | Total
 - @li Liabilities | (0.4) | (0.7) | (0.1) | (1.2)
 - @di Deferred inflows | (0.2) | | | (0.2)
 - (total) @fb Fund balances | $3.3 | $1.2 | $1.2 | $5.7
-note @not Not here ;; The fire station, and the $6 million that it owes
+note @not Not here ;; The fire station, and the $6 million of bonds
 ```
 
 Debt service isn't major either, so it joins the library in one column for the other funds. And now you can read the first statement, from top to bottom. [rev] Revenues. [cur] Then expenditures: day-to-day services, [ds] debt service, [cap] and capital outlay. [ex] Then the excess or deficiency. [bo] Only after that come the other financing sources, [tr] and the transfers, which add up to zero. [net] The last line is the net change. [bs] The other statement is the balance sheet. [cash] It has cash, [rec] and taxes that are on their way. [li] It takes off the bills, [di] and a deferred inflow, for the taxes that will come in too late to count. [fb] What's left is fund balance, $5.7 million. [not] And look at what's missing. There's no fire station here, and no $6 million of bonds.

@@ -30,7 +30,7 @@ Here's what's in the contracts drawer at Kodiak Corp. [a] There's a forward with
 chart h=560 x=3.7..4.3 y=-30000..30000:15000 $ xt="3.7 $3.70, 4 $4.00, 4.3 $4.30 a pound" right=60
 - @line line green 3.7,-30000 4.3,30000
 - @zero dot dark 4,0 at=4.02,-9000 ;; October 1
-- @now dot dark 4.3,30000 at=3.98,28500 ;; December 31
+- @now dot dark 4.3,30000 at=3.98,22000 ;; December 31
 [right]
 list plain
 - @under Underlying ;; The price of copper
@@ -80,7 +80,7 @@ table | Bank forward | Factory order
 note @nm! Normal purchases and normal sales
 ```
 
-So look at the two copper contracts side by side. [p] The price is the same, [q] and so are the pounds. If the first one's a derivative, why isn't the second? [w] Ask what happens in March. The bank and Kodiak will settle up in cash. [w2] But the supplier will send a truck, and the factory will use what's on it. [so] A forward with a bank goes on the balance sheet at fair value. [so2] An order for something that you'll use in the normal course of business is left out of these rules. [nm] It's called the normal purchases and normal sales exclusion. So when a question gives you a manufacturer, a raw material, and a fixed price, check whether it's really going to use the stuff.
+So look at the two copper contracts side by side. [p] The price is the same, [q] and so are the pounds. If the first one's a derivative, why isn't the second? [w] Ask what happens in March. The bank and Kodiak will settle up in cash. [w2] But the supplier will send a truck, and the factory will use what's on it. [so] A forward with a bank goes on the balance sheet at fair value. [so2] An order for something that you'll use in the normal course of business is left out of these rules, as long as the company documents it. [nm] It's called the normal purchases and normal sales exclusion. So when a question gives you a manufacturer, a raw material, and a fixed price, check whether it's really going to use the stuff.
 
 ## Four that you will meet (kinds)
 
@@ -93,7 +93,7 @@ cards
 - @sw :arrow-left-right: Swap ;; Fixed interest for variable
 ```
 
-You'll see four kinds of derivatives on the exam. [fo] You know the forward. It's a private promise to buy or sell later. [fu] Futures do the same job, but they're standardized, they trade on an exchange, and they're settled every day. [op] An option isn't a promise. It's a right. You pay a premium for it, and if the price goes the wrong way, you just let it go. [sw] And an interest rate swap trades one kind of interest for another, fixed for variable, on an amount that nobody ever borrows. We'll spend the next few videos on that one.
+You'll see four kinds of derivatives on the exam. [fo] You know the forward. It's a private promise to buy or sell later. [fu] Futures do the same job, but they're standardized, they trade on an exchange, and they're settled every day. [op] An option isn't a promise. It's a right. You pay a premium for it, and if the price goes the wrong way, you just let it go. [sw] And an interest rate swap trades one kind of interest for another, fixed for variable, on an amount that never changes hands. We'll spend a few videos on that one.
 
 ## A loan with something inside (hidden)
 

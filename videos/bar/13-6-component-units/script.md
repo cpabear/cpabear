@@ -46,7 +46,7 @@ svg h=545
 <text class="ax" x="1430" y="506" text-anchor="middle" data-at="s" data-fx="fade">Voters pick its board</text>
 ```
 
-Here they are. [w] The water authority sells water to homes and shops, and the mayor picks 5 of its 7 board members. [h] The hospital treats anyone, and the mayor picks 4 of its 7. [b] The building authority puts up city buildings, and the city council itself is its board. [p] The parks foundation raises money for the city's parks, and it picks its own board. [s] And the school district's board is elected by the voters. In FAR, you looked at the city's own statements. In {BAR|bar}, you also decide who gets in them. If the city leaves out a board that it answers for, it could hide its debts there. If it puts in one that it doesn't, it looks richer than it is.
+Here they are. [w] The water authority sells water to homes and shops, and the mayor picks 5 of its 7 board members. [h] The hospital treats anyone, and the mayor picks 4 of its 7. [b] The building authority puts up city buildings, and the city council itself is its board. [p] The parks foundation raises money for the city's parks, and it picks its own board. [s] And the school district's board is elected by the voters. In FAR, you looked at the city's own statements. In BAR, you also decide who gets in them. If the city leaves out a board that it answers for, it could hide its debts there. If it puts in one that it doesn't, it looks richer than it is.
 
 ## Is it separate? (separate)
 
@@ -138,14 +138,14 @@ table Cub Lake pays $1 million to | It is
 - @y2 The water authority | An expense, as if to an outsider
 ```
 
-Now we can draw it. [in] The building authority goes inside. Its funds become the city's funds, so it's in both sets of statements. The city still has just one general fund. If the authority has one, it becomes a special revenue fund. [side] The water authority and the parks foundation go beside the city. That's called discretely presented. A foundation like this one goes there, even if helping the city is all it does. These two are only in the government-wide statements, to the right of the city's total, and each major one gets its own column. [out] And the last two are out, except for the note. [pay] It changes how you see money that moves between them, too. Say the city pays out $1 million. [y1] If it goes to the building authority, it just moved inside the city. [y2] If it goes to the water authority, it's an expense, as if the city had paid a stranger.
+Now we can draw it. [in] The building authority goes inside. Its funds become the city's funds, so it's in both sets of statements. The city still has just one general fund. If the authority has one, it becomes a special revenue fund. [side] The water authority and the parks foundation go beside the city. That's called discretely presented. A foundation like this one goes there, even if helping the city is all it does. These two are only in the government-wide statements, to the right of the city's total, and each major one gets its own column. [out] And the last two are out, except for the note. [pay] It changes how you see money that moves between them, too. Say the city pays out $1 million. [y1] If it goes to the building authority, it just moved inside the city. [y2] If it goes to the water authority, it's an expense in the government-wide statements, as if the city had paid a stranger.
 
 ## Your turn (try)
 
 ```screen
 # Where does the arena go?
 [left 62]
-list check
+list
 - Can own property, and can sue
 - The mayor picks 4 of 7 members
 - The council approves its budget
@@ -161,7 +161,7 @@ flow
 - (end) @f Set beside
 ```
 
-Your turn. Cub Lake has a sports arena, with a board of its own. The facts are on the screen. Ask the three questions, and say where it goes. [stop] Stop the video here, and work it out. [pause 8] [done] [q1] Is it separate? Yes. [n1] So keep going. [q2] Does the city answer for it? The mayor picks most of the board, and the council approves the budget, so there's control. [n2] It's a component unit. [q3] Is it really the city? It serves the public and pays its own debt, [n3] so no. [f] It goes beside the city, in the government-wide statements only.
+Your turn. Cub Lake has a sports arena, with a board of its own. The facts are on the screen. Ask the three questions, and say where it goes. [stop] Stop the video here, and work it out. [pause 8] [done] [q1] Is it separate? [n1] If it weren't, we'd stop there. But it can own property, and it can sue, so keep going. [q2] Does the city answer for it? The mayor picks most of the board, and the council approves the budget, so there's control. [n2] So it isn't out. It's a component unit. [q3] Is it really the city? [n3] If it were, we'd blend it. But it serves the public and pays its own debt, so no. [f] It goes beside the city, in the government-wide statements only.
 
 ## Three questions to keep (recap)
 

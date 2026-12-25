@@ -87,7 +87,7 @@ bridge h=380 $
 note @ln! The line is -$120,000 ;; @bv The same as the book value of what was sold
 --- @land
 strip done 1 @tot +$530,000
-# Nobody paid for the land, and it still counts
+# The land was free, and it still counts
 [left 54]
 doc Deed to Maple Hollow County ;; June 20
 - @d1 Land for a park | 12 acres
@@ -124,7 +124,7 @@ table Interest on these bonds | Cost
 - (total) @i3 The line | @i4! +12,000
 ```
 
-Now the bonds. The county issued $6 million of them at 104. [f] So it got the $6 million, [p] and a premium of 4%, which is $240,000. [r] What did the funds do? [r1] They took in all of it, as other financing sources. [r2] And government-wide? Borrowing doesn't make anybody richer, so nothing. [r3] The line takes out the whole $6,240,000. The line on the screen even says "including the premium," so don't stop at the $6 million. [am] The next line is the premium, a year later. Straight-line, it's $240,000 over 20 years, [y1] or $12,000 a year. [i1] In the funds, interest is just what was paid. [i2] Government-wide, the premium makes interest $12,000 less. [i3] If the cost is smaller, the year is better, [i4] so it's plus $12,000. Did you look for accrued interest on these bonds? There isn't any. They paid on June 30, the last day of the year. [tot] That's negative $6,228,000 for the bonds.
+Now the bonds. The county issued $6 million of them at 104. [f] So it got the $6 million, [p] and a premium of 4%, which is $240,000. [r] What did the funds do? [r1] They took in all of it, as other financing sources. [r2] And government-wide? Borrowing doesn't make anybody richer, so nothing. [r3] The line takes out the whole $6,240,000. The line in the simulation even says "including the premium," so don't stop at the $6 million. [am] The next line is the premium, a year later. Straight-line, it's $240,000 over 20 years, [y1] or $12,000 a year. [i1] In the funds, interest is just what was paid. [i2] Government-wide, the premium makes interest $12,000 less. [i3] If the cost is smaller, the year is better, [i4] so it's plus $12,000. Did you look for accrued interest on these bonds? There isn't any. They paid on June 30, the last day of the year. [tot] That's negative $6,228,000 for the bonds.
 
 ## The two zeros (zeros)
 
@@ -149,12 +149,12 @@ table Unused leave | Amount
 - @l2 June 30 | $3,275,000
 - @l1 A year before | 3,120,000
 - (total) @l3 The line | @l4! -$155,000
+note @why Use the change for the year ;; @why2 The rest was counted before
 [right]
 table Pensions | Amount
 - @p1 Paid in, in the funds | $2,900,000
 - @p2 Pension expense | 3,380,000
 - (total) @p3 The line | @p4! -$480,000
-note @why Use the change for the year ;; @why2 The rest was counted before
 ```
 
 Next, the people who work there. First, the leave that they've earned and haven't used. [l1] A year ago, the county owed $3,120,000 for it. [l2] Now it owes $3,275,000. None of that is due yet, so the funds left it out. [l3] Government-wide, the extra $155,000 is a cost, [l4] so the line is negative $155,000. [why] Notice that we don't use the whole $3,275,000. This is a reconciliation of the year, and [why2] most of that was counted in earlier years. If you're given two balances, use the change. Now pensions. [p1] The funds counted what the county paid into the plan, $2,900,000. [p2] Government-wide, pension expense was $3,380,000. [p3] The funds already have the first $2,900,000, so only the rest is missing. [p4] That's negative $480,000. [tot] Together, workers take off another $635,000.
@@ -198,7 +198,7 @@ table If you got | What happened
 - @x3 $4,647,000 | Next year's taxes were added
 ```
 
-Now add it up. [s] The funds went up by $4,555,000. [g] The lines that were done for us add about $6 million, mostly for the assets that the county bought. [a] Our two assets add $530,000. [b] The bonds take away more than $6 million. [w] Workers take off $635,000, [t] and taxes add $120,000. [e] That's $4,347,000, the change in net position. The two ends look close, but that's luck. There was $6 million going up and $6 million coming down in between. [fix] If your total's different, it can tell you which line to check. [x1] If you got $4,432,000, you put in only the loss on the equipment. [x2] If you got $4,587,000, you took out the bonds and left the premium in. [x3] And $4,647,000 means that you added next year's taxes.
+Now add it up. [s] The funds went up by $4,555,000. [g] The lines that were done for us add about $6 million, mostly for the assets that the county bought. [a] Our two assets add $530,000. [b] The bonds take away more than $6 million. [w] Workers take off $635,000, [t] and taxes add $120,000. [e] That's $4,347,000, the change in net position. The two ends look close, but that's luck. There was more than $6 million going up, and more than $6 million coming down, in between. [fix] If your total's different, it can tell you which line to check. [x1] If you got $4,432,000, you put in only the loss on the equipment. [x2] If you got $4,587,000, you took out the bonds and left the premium in. [x3] And $4,647,000 means that you added next year's taxes.
 
 ## The habits to keep (recap)
 
