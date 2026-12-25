@@ -1,4 +1,4 @@
-import { useSyncExternalStore } from "react";
+import { createChoice, createSetting } from "@site/src/components/setting";
 import {
   LENGTHS,
   PRACTICE_KINDS,
@@ -32,53 +32,6 @@ import {
 export type PracticeView = "exam" | "book";
 
 const VIEW_ATTRIBUTE = "data-practice-view";
-
-/** A choice kept in localStorage: one of `values`, whose first is the
- *  default. */
-const createChoice = <T extends string>(key: string, values: readonly T[]) =>
-  createSetting<T>(key, values[0], (saved) => values.find((value) => value === saved) ?? null);
-
-/** Something kept in localStorage. `parse` gives null for a saved value that
- *  is not one. */
-function createSetting<T extends string>(
-  key: string,
-  byDefault: T,
-  parse: (saved: string) => T | null,
-) {
-  const listeners = new Set<() => void>();
-  /** The choice for this visit: another tab's change does not reach a test in
-   *  progress here. */
-  let current: T | null = null;
-
-  const read = (): T => {
-    if (current === null) {
-      try {
-        current = parse(localStorage.getItem(key) ?? "") ?? byDefault;
-      } catch {
-        current = byDefault;
-      }
-    }
-    return current;
-  };
-  const subscribe = (listener: () => void) => {
-    listeners.add(listener);
-    return () => listeners.delete(listener);
-  };
-
-  return {
-    set(value: T): void {
-      current = value;
-      try {
-        localStorage.setItem(key, value);
-      } catch {
-        // Storage is blocked: the choice lasts until the page is reloaded.
-      }
-      listeners.forEach((listener) => listener());
-    },
-    /** The choice. The static page shows the default. */
-    use: (): T => useSyncExternalStore(subscribe, read, () => byDefault),
-  };
-}
 
 const view = createChoice<PracticeView>("cpabear-practice-view", ["exam", "book"]);
 const textbook = createChoice("cpabear-practice-textbook", ["on", "off"]);
