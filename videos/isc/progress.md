@@ -10,7 +10,7 @@ One row for each unit of [the plan](plan.md). "Written" means that the script bu
 | 3. Change management | 5 |  |  |
 | 4. Data and databases | 4 | All | All |
 | 5. SQL and combined data | 5 | 5.2 | 5.2 |
-| 6. Business processes | 4 |  |  |
+| 6. Business processes | 4 | All | All |
 | 7. Laws and frameworks | 6 |  |  |
 | 8. Threats and attacks | 5 |  |  |
 | 9. Defenses, and how to test them | 10 | 9.3, 9.4 | 9.3, 9.4 |
