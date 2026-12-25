@@ -81,6 +81,7 @@ So what about the friend's advice? [w1] With the raise, Ivy's tax is $6,152. [w2
 ```screen
 # A long-term gain sits on top of the pile
 svg h=620
+<path d="M440 596.5H900" stroke="var(--text)" stroke-width="3" />
 <g data-at="ord" data-fx="fade"><column x="520" y="224" width="300" height="371" class="gray" /></g>
 <g data-at="ord"><text x="480" y="400" text-anchor="end" font-weight="500">$39,450</text><text class="ax" x="480" y="448" text-anchor="end">Ordinary income</text></g>
 <g data-at="gain" data-fx="fade"><column x="520" y="30" width="300" height="188" class="green" /></g>
