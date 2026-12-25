@@ -37,11 +37,11 @@ What is written, checked by somebody other than its writer, and looked at on its
 
 | No. | Video | Written | Checked | Sheets |
 |---|---|---|---|---|
-| 3.1 | At risk: how much you could actually lose |  |  |  |
-| 3.2 | Do you materially participate? Hours, grouping, and real estate |  |  |  |
-| 3.3 | Netting passive activities, and the rental that turns against you |  |  |  |
-| 3.4 | Review a loss through four limits, and the NOL that is left |  |  |  |
-| 3.5 | What frees a suspended loss: a sale, a gift, or a death |  |  |  |
+| 3.1 | At risk: how much you could actually lose | Yes | Yes | Yes |
+| 3.2 | Do you materially participate? Hours, grouping, and real estate | Yes | Yes | Yes |
+| 3.3 | Netting passive activities, and the rental that turns against you | Yes | Yes | Yes |
+| 3.4 | Review a loss through four limits, and the NOL that is left | Yes | Yes | Yes |
+| 3.5 | What frees a suspended loss: a sale, a gift, or a death | Yes | Yes | Yes |
 
 ## 4. Gifts and family finances
 
@@ -155,3 +155,6 @@ Points in the chapters that look wrong, shorter questions that test the same poi
 - **1.5, question:** MCQ-TCP-00022 is long to read on a screen, as the plan notes. No shorter question in the chapter or its practice set tests the same point.
 - **1.3** has no picture placeholder, since a drawn return opens it, and **1.5** has none, since a drawing does.
 - **Kit:** `%` on a chart's axis makes the board's text smaller, so 1.6's chart has plain numbers there. The `xt` labels of a chart split at commas, so they cannot hold one.
+- **3.2** calls Carmen's garden center passive on her 460 hours, and does not rule out the last test, facts and circumstances, aloud. The chapter does not say how a paid manager affects that test.
+- **3.4** has no picture placeholder, since the draft schedule opens it. **3.5** says "he should add basis before he sells", which follows from the rule but is not in the chapter.
+- **Kit:** a `stack` part cannot have a cue on its label, a narrow first part has no room for one, and a mark runs through the labels under the bar. Those bars are drawn as `svg` in 3.1, 3.4, and unit 5.
