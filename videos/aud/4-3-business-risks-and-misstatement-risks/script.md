@@ -23,14 +23,14 @@ Panda Industries makes electric bikes. You spend a morning there, and you hear t
 ## Two kinds of risk (kinds)
 
 ```screen
-# Most business risks never reach the statements
+# Many business risks never reach the statements
 svg h=574
 <circle cx="300" cy="280" r="272" fill="var(--track)" />
 <g data-at="rmm" data-fx="fade"><circle cx="350" cy="345" r="128" fill="var(--tint)" stroke="var(--green)" stroke-width="5" /></g>
 <path data-at="br" d="M540 150H690" stroke="var(--quiet)" stroke-width="3" /><circle data-at="br" cx="540" cy="150" r="7" fill="var(--quiet)" />
 <text data-at="br" x="720" y="146" font-weight="500">Business risks</text><text data-at="br" class="ax" x="720" y="192">Anything that could keep Panda from its goals</text>
-<path data-at="rmm" d="M430 370H690" stroke="var(--quiet)" stroke-width="3" /><circle data-at="rmm" cx="430" cy="370" r="7" fill="var(--quiet)" />
-<text data-at="rmm" x="720" y="366" font-weight="500">Risks of material misstatement</text><text data-at="rmm" class="ax" x="720" y="412">They could make the statements wrong</text>
+<path data-at="rmm" d="M440 306H690" stroke="var(--quiet)" stroke-width="3" /><circle data-at="rmm" cx="440" cy="306" r="7" fill="var(--quiet)" />
+<text data-at="rmm" x="720" y="302" font-weight="500">Risks of material misstatement</text><text data-at="rmm" class="ax" x="720" y="348">They could make the statements wrong</text>
 <path data-at="ds" d="M310 512H690" stroke="var(--quiet)" stroke-width="3" /><circle data-at="ds" cx="310" cy="512" r="11" fill="var(--text)" />
 <text data-at="ds" x="720" y="508" font-weight="500">The designer retires in 3 years</text><text data-at="ds" class="ax" x="720" y="554">No number is wrong this year</text>
 ```

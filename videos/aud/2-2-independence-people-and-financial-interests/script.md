@@ -119,7 +119,7 @@ table @ey Ernst & Young, 2016 | It paid
 small @adm Without admitting or denying the SEC's findings
 ```
 
-What about a friend? The Code has no specific rule for that, so you're back to the last video. Name the threat, and weigh it. And weigh it honestly, because this one has cost real money. [ey] In 2016, the SEC charged Ernst and Young over two of its audits of public companies. [fr] In one, it found that a senior partner had an improperly close friendship with the client's CFO. They stayed at each other's homes, and they took trips together with their families. [ro] In the other, a partner had a romantic relationship with a finance executive at the client. The firm had asked its people about family, jobs, and money. It hadn't specifically asked about this. [adm] It paid about $9.3 million in all, without admitting or denying the findings.
+What about a friend? The Code has no specific rule for that, so you're back to the last video. Name the threat, and weigh it. And weigh it honestly, because this one has cost real money. [ey] In 2016, the SEC settled with Ernst and Young over its audits of two public companies. [fr] In one, it found that a senior partner had an improperly close friendship with the client's CFO. They stayed at each other's homes, and they took trips together with their families. [ro] In the other, a partner had a romantic relationship with a finance executive at the client. The firm had asked its people about family, jobs, and money. It hadn't specifically asked about close relationships outside the family. [adm] It paid about $9.3 million in all, without admitting or denying the findings.
 
 ## Sold in September (period)
 

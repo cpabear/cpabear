@@ -42,10 +42,10 @@ Who's this page for? It's not for you, and it's not for your manager. The standa
 svg h=744
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="874" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="num" data-fx="sweep" x="285.5" y="288.8" width="75.4" height="13.1" fill="var(--marker)" />
-<rect data-at="num" data-fx="sweep" x="285.5" y="332.8" width="75.4" height="13.1" fill="var(--marker)" />
-<rect data-at="num" data-fx="sweep" x="285.5" y="376.8" width="75.4" height="13.1" fill="var(--marker)" />
-<rect data-at="num" data-fx="sweep" x="285.5" y="420.8" width="75.4" height="13.1" fill="var(--marker)" />
+<rect data-at="num" data-fx="sweep" x="281.5" y="288.8" width="75.4" height="13.1" fill="var(--marker)" />
+<rect data-at="num" data-fx="sweep" x="281.5" y="332.8" width="75.4" height="13.1" fill="var(--marker)" />
+<rect data-at="num" data-fx="sweep" x="281.5" y="376.8" width="75.4" height="13.1" fill="var(--marker)" />
+<rect data-at="num" data-fx="sweep" x="281.5" y="420.8" width="75.4" height="13.1" fill="var(--marker)" />
 <path class="gr" d="M36 74H838" />
 <path data-at="items" data-fx="fade" class="gr" d="M36 256H838" />
 <text x="36" y="52" font-weight="500">Grizzly Inc.</text>
@@ -53,24 +53,24 @@ svg h=744
 <text data-at="test" x="36" y="120">Compared every purchase over $50,000 with its</text>
 <text data-at="test" x="36" y="162">invoice and its delivery receipt.</text>
 <text data-at="items" x="36" y="238" font-weight="500">Item</text>
-<text data-at="items" x="290" y="238" font-weight="500">Invoice</text>
-<text data-at="items" x="420" y="238" font-weight="500">Delivered</text>
+<text data-at="items" x="286" y="238" font-weight="500">Invoice</text>
+<text data-at="items" x="446" y="238" font-weight="500">Delivered</text>
 <text data-at="items" x="838" y="238" text-anchor="end" font-weight="500">Amount</text>
 <text data-at="i1" x="36" y="300">Canoe mold</text>
-<text data-at="i1" x="290" y="300">4471</text>
-<text data-at="i1" x="420" y="300">March 9</text>
+<text data-at="i1" x="286" y="300">4471</text>
+<text data-at="i1" x="446" y="300">March 9</text>
 <text data-at="i1" x="838" y="300" text-anchor="end">$180,000</text>
 <text data-at="i1" x="36" y="344">Paint booth</text>
-<text data-at="i1" x="290" y="344">4502</text>
-<text data-at="i1" x="420" y="344">May 20</text>
+<text data-at="i1" x="286" y="344">4502</text>
+<text data-at="i1" x="446" y="344">May 20</text>
 <text data-at="i1" x="838" y="344" text-anchor="end">140,000</text>
 <text data-at="i1" x="36" y="388">Drying oven</text>
-<text data-at="i1" x="290" y="388">4688</text>
-<text data-at="i1" x="420" y="388">August 3</text>
+<text data-at="i1" x="286" y="388">4688</text>
+<text data-at="i1" x="446" y="388">August 3</text>
 <text data-at="i1" x="838" y="388" text-anchor="end">75,000</text>
 <text data-at="i1" x="36" y="432">Forklift</text>
-<text data-at="i1" x="290" y="432">4713</text>
-<text data-at="i1" x="420" y="432">January 8, Year 2</text>
+<text data-at="i1" x="286" y="432">4713</text>
+<text data-at="i1" x="446" y="432">January 8, Year 2</text>
 <text data-at="i1" x="838" y="432" text-anchor="end">55,000</text>
 </g>
 [right]
@@ -89,7 +89,7 @@ svg h=744
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="874" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect data-at="fork" data-fx="sweep" x="31.5" y="420.8" width="120.7" height="13.1" fill="var(--marker)" />
-<rect data-at="fork" data-fx="sweep" x="415.5" y="420.8" width="256.1" height="13.1" fill="var(--marker)" />
+<rect data-at="fork" data-fx="sweep" x="441.5" y="420.8" width="256.1" height="13.1" fill="var(--marker)" />
 <path class="gr" d="M36 74H838" />
 <path class="gr" d="M36 256H838" />
 <text x="36" y="52" font-weight="500">Grizzly Inc.</text>
@@ -97,24 +97,24 @@ svg h=744
 <text x="36" y="120">Compared every purchase over $50,000 with its</text>
 <text x="36" y="162">invoice and its delivery receipt.</text>
 <text x="36" y="238" font-weight="500">Item</text>
-<text x="290" y="238" font-weight="500">Invoice</text>
-<text x="420" y="238" font-weight="500">Delivered</text>
+<text x="286" y="238" font-weight="500">Invoice</text>
+<text x="446" y="238" font-weight="500">Delivered</text>
 <text x="838" y="238" text-anchor="end" font-weight="500">Amount</text>
 <text x="36" y="300">Canoe mold</text>
-<text x="290" y="300">4471</text>
-<text x="420" y="300">March 9</text>
+<text x="286" y="300">4471</text>
+<text x="446" y="300">March 9</text>
 <text x="838" y="300" text-anchor="end">$180,000</text>
 <text x="36" y="344">Paint booth</text>
-<text x="290" y="344">4502</text>
-<text x="420" y="344">May 20</text>
+<text x="286" y="344">4502</text>
+<text x="446" y="344">May 20</text>
 <text x="838" y="344" text-anchor="end">140,000</text>
 <text x="36" y="388">Drying oven</text>
-<text x="290" y="388">4688</text>
-<text x="420" y="388">August 3</text>
+<text x="286" y="388">4688</text>
+<text x="446" y="388">August 3</text>
 <text x="838" y="388" text-anchor="end">75,000</text>
 <text x="36" y="432">Forklift</text>
-<text x="290" y="432">4713</text>
-<text x="420" y="432">January 8, Year 2</text>
+<text x="286" y="432">4713</text>
+<text x="446" y="432">January 8, Year 2</text>
 <text x="838" y="432" text-anchor="end">55,000</text>
 <text data-at="found" x="36" y="520">Forklift: arrived after year-end.</text>
 <text data-at="found" x="838" y="520" text-anchor="end">Take out $55,000</text>
@@ -142,24 +142,24 @@ svg h=744
 <text x="36" y="120">Compared every purchase over $50,000 with its</text>
 <text x="36" y="162">invoice and its delivery receipt.</text>
 <text x="36" y="238" font-weight="500">Item</text>
-<text x="290" y="238" font-weight="500">Invoice</text>
-<text x="420" y="238" font-weight="500">Delivered</text>
+<text x="286" y="238" font-weight="500">Invoice</text>
+<text x="446" y="238" font-weight="500">Delivered</text>
 <text x="838" y="238" text-anchor="end" font-weight="500">Amount</text>
 <text x="36" y="300">Canoe mold</text>
-<text x="290" y="300">4471</text>
-<text x="420" y="300">March 9</text>
+<text x="286" y="300">4471</text>
+<text x="446" y="300">March 9</text>
 <text x="838" y="300" text-anchor="end">$180,000</text>
 <text x="36" y="344">Paint booth</text>
-<text x="290" y="344">4502</text>
-<text x="420" y="344">May 20</text>
+<text x="286" y="344">4502</text>
+<text x="446" y="344">May 20</text>
 <text x="838" y="344" text-anchor="end">140,000</text>
 <text x="36" y="388">Drying oven</text>
-<text x="290" y="388">4688</text>
-<text x="420" y="388">August 3</text>
+<text x="286" y="388">4688</text>
+<text x="446" y="388">August 3</text>
 <text x="838" y="388" text-anchor="end">75,000</text>
 <text x="36" y="432">Forklift</text>
-<text x="290" y="432">4713</text>
-<text x="420" y="432">January 8, Year 2</text>
+<text x="286" y="432">4713</text>
+<text x="446" y="432">January 8, Year 2</text>
 <text x="838" y="432" text-anchor="end">55,000</text>
 <text x="36" y="520">Forklift: arrived after year-end.</text>
 <text x="838" y="520" text-anchor="end">Take out $55,000</text>

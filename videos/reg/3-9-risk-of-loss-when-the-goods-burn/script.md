@@ -45,12 +45,12 @@ svg h=610
 <g data-at="start+0.4" data-fx="fade">
 <path class="gr" d="M300 150H1640" fill="none" style="stroke:var(--track);stroke-width:40;stroke-linecap:round" />
 <path class="gr" d="M300 150H1640" fill="none" style="stroke:#ffffff;stroke-width:4;stroke-dasharray:22 20" />
-<g class="icon" transform="translate(338 32) scale(3.7)" style="stroke-width:1.4"><path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11" /><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z" /><path d="M6 13h12" /><path d="M6 17h12" /></g>
-<g class="icon" transform="translate(1448 32) scale(3.7)" style="stroke-width:1.4"><path d="M10 22v-6.57" /><path d="M12 11h.01" /><path d="M12 7h.01" /><path d="M14 15.43V22" /><path d="M15 16a5 5 0 0 0-6 0" /><path d="M16 11h.01" /><path d="M16 7h.01" /><path d="M8 11h.01" /><path d="M8 7h.01" /><rect x="4" y="2" width="16" height="20" rx="2" /></g>
+<icon name="warehouse" x="382.4" y="32" size="88.8" />
+<icon name="hotel" x="1492.4" y="32" size="88.8" />
 <text x="382" y="218" text-anchor="middle" font-weight="500">Polar</text>
 <text x="1492" y="218" text-anchor="middle" font-weight="500">Grizzly</text>
 </g>
-<g data-at="start+0.8" data-fx="fade"><g class="icon" transform="translate(892 44) scale(3.7)" style="stroke-width:1.4"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" /><path d="M15 18H9" /><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" /><circle cx="17" cy="18" r="2" /><circle cx="7" cy="18" r="2" /></g></g>
+<g data-at="start+0.8" data-fx="fade"><icon name="truck" x="936.4" y="44" size="88.8" /></g>
 <g data-at="ship"><text x="0" y="306" font-weight="500">Shipment</text><text x="0" y="350" font-weight="500">contract</text></g>
 <g data-at="ship" data-fx="fade"><bar x="300" y="270" width="82" height="76" class="gray" /></g>
 <g data-at="shipb" data-fx="fade"><bar x="400" y="270" width="1240" height="76" class="green" /><text x="400" y="394">Grizzly's risk</text></g>

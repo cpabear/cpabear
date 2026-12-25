@@ -11,7 +11,7 @@ question: MCQ-FAR-00765
 ```screen
 # Panda Nature Center's trial balance
 svg h=330
-<g class="icon" transform="translate(720 10) scale(10)" style="stroke-width:0.50"><path d="M12 3v18" /><path d="m19 8 3 8a5 5 0 0 1-6 0zV7" /><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" /><path d="m5 8 3 8a5 5 0 0 1-6 0zV7" /><path d="M7 21h10" /></g>
+<icon name="scale" x="840" y="10" size="240" />
 <g data-at="d"><text x="640" y="110" text-anchor="end" style="font-weight: 500">Debits</text><text x="640" y="172" text-anchor="end" style="font-size:52px;font-weight: 500">$1,490,000</text></g>
 <g data-at="c"><text x="1040" y="110" style="font-weight: 500">Credits</text><text x="1040" y="172" style="font-size:52px;font-weight: 500">$1,490,000</text></g>
 list plain

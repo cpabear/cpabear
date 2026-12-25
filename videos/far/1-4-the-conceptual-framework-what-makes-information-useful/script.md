@@ -109,10 +109,10 @@ Now back to the controller, who wanted $60,000 in place of 40. Say that Bear rea
 ```screen
 # Four more qualities make it better
 svg h=290
-<g data-at="c1"><icon name="chart-column" x="50" y="4" size="100" /><text x="0" y="172" font-weight="500">Comparability</text><text class="ax" x="0" y="220">With other companies,</text><text class="ax" x="0" y="266">and other years</text></g>
-<g data-at="c2"><icon name="overlap" x="487" y="4" size="100" /><text x="437" y="172" font-weight="500">Verifiability</text><text class="ax" x="437" y="220">Independent experts</text><text class="ax" x="437" y="266">could mostly agree</text></g>
-<g data-at="c3"><icon name="clock" x="924" y="4" size="100" /><text x="874" y="172" font-weight="500">Timeliness</text><text class="ax" x="874" y="220">It comes before</text><text class="ax" x="874" y="266">the decision</text></g>
-<g data-at="c4"><icon name="file-text" x="1361" y="4" size="100" /><text x="1311" y="172" font-weight="500">Understandability</text><text class="ax" x="1311" y="220">Clear and concise</text></g>
+<g data-at="c1"><icon name="chart-column-increasing" x="42" y="4" size="100" /><text x="0" y="172" font-weight="500">Comparability</text><text class="ax" x="0" y="220">With other companies,</text><text class="ax" x="0" y="266">and other years</text></g>
+<g data-at="c2"><icon name="users" x="479" y="4" size="100" /><text x="437" y="172" font-weight="500">Verifiability</text><text class="ax" x="437" y="220">Independent experts</text><text class="ax" x="437" y="266">could mostly agree</text></g>
+<g data-at="c3"><icon name="clock" x="916" y="4" size="100" /><text x="874" y="172" font-weight="500">Timeliness</text><text class="ax" x="874" y="220">It comes before</text><text class="ax" x="874" y="266">the decision</text></g>
+<g data-at="c4"><icon name="book-open-text" x="1353" y="4" size="100" /><text x="1311" y="172" font-weight="500">Understandability</text><text class="ax" x="1311" y="220">Clear and concise</text></g>
 note @only Enhancing, not required ;; They can't rescue a number that isn't relevant and faithful.
 --- @cons
 # Consistent isn't the same as comparable

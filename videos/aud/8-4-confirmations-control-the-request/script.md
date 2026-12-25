@@ -15,7 +15,7 @@ links: External Confirmations: the chapter, practice questions, and simulations
 image letter 4:3 ;; An auditor at a desk holding an official-looking letter up to the light, with a telephone and an open file beside it
 [right]
 table tight Parmalat, 2002 |
-- @sub In the account | $4.9 billion
+- @sub In the account | About $4.9 billion
 - @bank At | Bank of America
 - @proof The evidence | A confirmation
 note @fake! The SEC alleged ;; No account, and a forged letter
@@ -141,7 +141,7 @@ list numbers
 text @doc Write down which one it is, and why.
 ```
 
-Do you have to confirm at all? It depends on the client. [rec] Start with receivables. [recA] For a company that isn't public, the answer's yes, unless you have a reason not to. I'll show you those in a second. [recP] For a public company, you confirm, or you use direct access. That means that you, not the client, go into the bank's or the customer's records and look. [cash] Now cash. [cashP] For a public company, it's the same. [cashA] For the others, there's no rule yet, even though almost everybody does it. A new standard adds one, for years ending on or after December 15, 2028. [un] So when can you skip the receivables? [u1] When they're immaterial. [u2] When it wouldn't work, because you know that these customers don't reply. [u3] Or when the risk is low, and your other tests take care of it. [doc] And you have to document your reason.
+Do you have to confirm at all? It depends on the client. [rec] Start with receivables. [recA] For a company that isn't public, the answer's yes, unless you have a reason not to. I'll show you those in a second. [recP] For a public company, you confirm, or you use direct access. That means that you, not the client, go into the bank's or the customer's records and look. And if neither one is possible for the receivables, you do other tests. [cash] Now cash. [cashP] For a public company, it's the same. [cashA] For the others, there's no rule yet, even though almost everybody does it. A new standard adds one, for years ending on or after December 15, 2028. [un] So when can you skip the receivables? [u1] When they're immaterial. [u2] When it wouldn't work, because you know that these customers don't reply. [u3] Or when the risk is low, and your other tests take care of it. [doc] And you have to document your reason.
 
 ## Find the weak links (try)
 
@@ -152,7 +152,7 @@ list numbers
 - @t1 Kodiak signs the request
 - @t2 Ash hands the envelope to the mail carrier
 - @t3 You call a number from the bank's website
-- @t4 The bank emails Ash, who forwards it to you
+- @t4 Ash forwards the bank's reply to you
 [right]
 countdown
 --- @done

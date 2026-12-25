@@ -1,6 +1,6 @@
 ---
 number: 2.3
-title: Independence 2: extra services, // fees, gifts, and lawsuits
+title: Independence 2: // extra services, fees, // gifts, and lawsuits
 subtitle: Six messages from one client
 bear: birthday-cake
 question: MCQ-AUD-00018
@@ -35,13 +35,13 @@ svg h=440
 <g data-at="p3"><icon name="notebook-text" x="1050" y="100" size="60" /><text x="1050" y="286" text-anchor="middle" font-weight="500">Post it</text><text x="1050" y="334" text-anchor="middle" class="ax">The firm</text></g>
 <g data-at="p4"><icon name="signature" x="1470" y="100" size="60" /><text x="1470" y="286" text-anchor="middle" font-weight="500">Answer for it</text><text x="1470" y="334" text-anchor="middle" style="fill:var(--green-text)">Panda</text></g>
 --- @set
-# What has to be true before the work starts
+# What makes the books all right
 list ticks
 - @l1 Panda makes the management decisions
 - @l2 Somebody at Panda has the skill to oversee the work
 - @l3 Panda takes responsibility for the results
 - @l4 All of it is in writing
-- (x@chk+0.4) @chk The firm never signs Panda's checks
+- (x@chk+0.4) @chk Signing Panda's checks is management's job
 ```
 
 Keeping the books is a nonattest service, which means that it isn't an audit or a review. A firm can do a lot of those for a private client. What matters is who decides. [p1] The firm can suggest a journal entry. [p2] But somebody at Panda has to approve it. [p3] Then the firm can post it. [p4] And Panda answers for its own books. So the firm does the work, and Panda makes the decisions. [set] Before any of that starts, a few things have to be true. [l1] Panda agrees to make the management decisions. [l2] It picks somebody to oversee the work, a person with the skill, knowledge, or experience to do it. [l3] And Panda takes responsibility for how it turns out. [l4] The firm should put all of that in writing first. So the books are a yes. And the checks? [chk] That's a no. If you sign the checks, you decide where Panda's money goes. That's management's job, even if it's only for the summer.
@@ -49,6 +49,12 @@ Keeping the books is a nonattest service, which means that it isn't an audit or 
 ## What is our brand worth? (value)
 
 ```screen
+# Who checks the number?
+svg h=400
+<trail y="188" stops="fall 420, win 1260" />
+<g data-at="fall"><icon name="scale" x="420" y="80" size="60" /><text x="420" y="266" text-anchor="middle" font-weight="500">In the fall</text><text x="420" y="314" text-anchor="middle" class="ax">The firm picks the number</text></g>
+<g data-at="win"><icon name="search-check" x="1260" y="80" size="60" /><text x="1260" y="266" text-anchor="middle" font-weight="500">In the winter</text><text x="1260" y="314" text-anchor="middle" class="ax">The firm audits the number</text></g>
+--- @two
 # Two tests, and it takes both to fail
 table Panda wants a value for | Material? | Lots of judgment? | Independence
 - @v1 A brand that it bought | @v1a Yes | @v1b Yes | @v1c Impaired
@@ -56,17 +62,17 @@ table Panda wants a value for | Material? | Lots of judgment? | Independence
 - @v3 Its pension liability | @v3a Yes | @v3b No | @v3c Not impaired
 ```
 
-Now, the brand. Panda bought another company, and it needs a value for that company's brand. Here's the trouble. If the firm comes up with the number in the fall, it has to audit its own number in the winter. That's self-review. So the Code has a rule with two tests. Is the result material to the statements? And does it take a lot of judgment to get there? If it's yes to both, independence is impaired, and a safeguard won't help. [v1] So take the brand. [v1a] It's material, [v1b] and two experts could come up with very different numbers. [v1c] That's a no. [v2] What about a small trademark? [v2b] It takes just as much judgment, [v2a] but it isn't material, [v2c] so it's allowed. [v3] And then there's the pension, which surprises people. [v3a] The liability is huge. [v3b] But actuaries use established methods, and they come out close to each other. [v3c] So the firm can do that one, as long as Panda still makes the decisions.
+Now, the brand. Panda bought another company, and it needs a value for that company's brand. Here's the trouble. [fall] If the firm comes up with the number in the fall, [win] it has to audit its own number in the winter. That's self-review, and nobody likes to find their own mistakes. [two] So the Code has a rule with two tests. Is the result material to the statements? And does it take a lot of judgment to get there? If it's yes to both, independence is impaired, and a safeguard won't help. [v1] So take the brand. [v1a] It's material, [v1b] and two experts could come up with very different numbers. [v1c] That's a no. [v2] What about a small trademark? [v2b] It takes just as much judgment, [v2a] but it isn't material, [v2c] so it's allowed. [v3] And then there's the pension, which surprises people. [v3a] The liability is huge. [v3b] But actuaries use established methods, and they come out close to each other. [v3c] So the firm can do that one, as long as Panda still makes the decisions.
 
 ## The bill will have to wait (bill)
 
 ```screen
 # Unpaid when the Year 2 report goes out
-[left 60]
+[left 66]
 table tight The work | Was done in | Fee
-- @w1 Year 1 audit | February, Year 2 | $40,000
-- @w2 Year 1 tax return | September, Year 2 | $9,000
-- @w3 Early Year 2 audit work | December, Year 2 | $15,000
+- @w1 Year 1 audit | Feb., Year 2 | $40,000
+- @w2 Year 1 tax return | Sept., Year 2 | $9,000
+- @w3 Year 2, early work | Dec., Year 2 | $15,000
 text @date The report is dated ==March 15, Year 3==
 [right]
 countdown What is over a year old?
@@ -105,13 +111,13 @@ Then there's the bicycle. [g] Eli's on the audit team, and this is a gift. [g1] 
 ```screen
 # Who is suing, and over what?
 flow
-- @s1 Are the firm and Panda on opposite sides? | No > @s1b Not by itself
-- @s2 Is it about the audit? | No > @s2b Ordinarily fine, if it's small
+- @s1 Are they on opposite sides? | No > @s1b Not impaired by itself
+- @s2 Is it about the audit? | No > @s2b Ordinarily fine if it's small
 - @s3 Is it filed, or probable? | No > @s3b Not yet
 - @s4 (end) Independence is impaired
 ```
 
-And now the last one. Ben says that he's going to sue. Does that end it? [s1] First, are you on opposite sides? Sometimes the shareholders sue the company and its auditor together. [s1b] Then you're on the same side, and that doesn't impair independence by itself. [s2] Second, what's it about? If it's a small fight over the bill for some tax work, [s2b] that's ordinarily fine. If it's about the audit, keep going. [s3] Third, has it been filed? If it hasn't, does the firm think that it probably will be? Ben says that the audit was careless, and he's hired a law firm. That's probable. [s4] So independence is impaired, before anybody has filed anything. And it works the other way, too. If the firm sues Panda's management for fraud, it isn't independent anymore.
+And now the last one. Ben says that he's going to sue. Does that end it? [s1] First, are you on opposite sides? Sometimes the shareholders sue the company and its auditor together. [s1b] Then you're on the same side, and that doesn't impair independence by itself. [s2] Second, what's it about? If it's a small fight over the bill for some tax work, [s2b] that's ordinarily fine. If it's about the audit, keep going. [s3] Third, has it been filed? If it hasn't, does the firm think that it probably will be? [s3b] If not, there's no lawsuit to worry about yet. But Ben says that the audit was careless, and he's hired a law firm. The firm believes him. [s4] So independence is impaired, before anybody has filed anything. And it works the other way, too. If the firm sues Panda's management for fraud, it isn't independent anymore.
 
 ## Maya's answers (recap)
 

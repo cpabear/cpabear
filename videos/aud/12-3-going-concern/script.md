@@ -74,11 +74,11 @@ So we draw it. [beg] Koala has $900,000 on March 15, [l1] and it loses $70,000 a
 
 ```screen
 # Which of these plans would you count?
-[left 68]
+[left 72]
 table tight Plan | What we find
-- @p1 Extend the loan | <The bank will think about it
-- @p2 Sell a store | <For sale a year, and no buyer
-- @p3 Owner pays in $400,000 | <A signed letter
+- @p1 Extend the loan | <The bank is thinking it over
+- @p2 Sell a store | <No buyer in a year
+- @p3 The owner pays in | <A signed letter for $400,000
 - @p4 (quiet) What she has | <$1,000,000 in shares
 [right]
 countdown
@@ -91,7 +91,7 @@ table Plan | Will it happen? | Is it enough?
 text @rule Both have to be **probable**
 ```
 
-A plan only helps if it passes two tests. It has to be probable that the plan will really happen. And it has to be probable that it's enough to get Koala through the year. Management has three plans. [p1] It'll ask the bank to extend the loan, and the bank says that it'll think about it. [p2] It'll sell one of its stores for $500,000. The store has been for sale for a year, and nobody has made an offer. [p3] And the owner will put in $400,000. She signed a letter that says so, and she'll pay by October 15. [p4] We looked at her finances, too. She has a million dollars in shares, and she hasn't pledged them to anybody. Which of these would you count? [stop] Stop the video here, and work it out. [pause 8] [done] Let's see. [r1] The bank hasn't agreed to anything. [a1] A talk isn't a commitment. [r2] The store has no buyer, [a2] so we can't count on that, either. [r3] The owner is different. When somebody promises support, look for two things: that they mean it, and that they can do it. [a3] Her letter shows the first, and her shares show the second. [b3] Now, is it enough? Koala was going to be $340,000 short. With her $400,000, it has $60,000 left at the end. [rule] So this plan passes both tests.
+A plan only helps if it passes two tests. It has to be probable that the plan will really happen. And it has to be probable that it's enough to get Koala through the year. Management has three plans. [p1] It'll ask the bank to extend the loan, and the bank is thinking it over. [p2] It'll sell one of its stores for $500,000. The store has been for sale for a year, and nobody has made an offer. [p3] And the owner will put in $400,000. She signed a letter that says so, and she'll pay by October 15. [p4] We looked at her finances, too. She has a million dollars in shares, and she hasn't pledged them to anybody. Which of these would you count? [stop] Stop the video here, and work it out. [pause 8] [done] Let's see. [r1] The bank hasn't agreed to anything. [a1] A talk isn't a commitment. [r2] The store has no buyer, [a2] so we can't count on that, either. [r3] The owner is different. When somebody promises support, look for two things: that they mean it, and that they can do it. [a3] Her letter shows the first, and her shares show the second. [b3] Now, is it enough? Koala was going to be $340,000 short. With her $400,000, it has $60,000 left at the end. [rule] So this plan passes both tests.
 
 ## The same chart, twice (lift)
 
@@ -119,8 +119,9 @@ Here it is on the chart. [old] This is the cash without her money. [up] And this
 # If the doubt remains, the report says so
 [left 62]
 doc Substantial Doubt About the Company's Ability to Continue as a Going Concern
-- @d2 (hl@words) substantial doubt exists about the Company's
-- @d2+0.2 (hl@words+0.4) ability to continue as a going concern...
+- @d2 (hl@words) ...substantial doubt exists about the
+- @d2+0.2 (hl@words+0.4) Company's ability to continue as a
+- @d2+0.4 (hl@words+0.7) going concern...
 - @d3 Our opinion is not modified with respect
 - @d3+0.2 to this matter.
 [right]

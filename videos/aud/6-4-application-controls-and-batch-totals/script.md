@@ -242,7 +242,7 @@ This one's from the book. An auditor has a file of Grizzly's invoices, and is wo
 table Before and after | Changes?
 - @k1 Number of invoices | No
 - @k2 Dollars | No
-- @k3 List of customers | Maybe not
+- @k3 List of customers | Not always
 - @k4 Sum of customer numbers | **Yes**
 [right]
 answers
