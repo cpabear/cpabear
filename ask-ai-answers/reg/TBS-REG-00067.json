@@ -3,45 +3,45 @@
   "hash": "b0d14a81eeeb",
   "answers": [
     {
-      "id": "TBS-REG-00067.tbs-concept.v2",
+      "id": "TBS-REG-00067.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "The Additional Medicare Tax and the net investment income tax are separate surtaxes, and estimated tax has its own safe harbors.\n\n- **Additional Medicare Tax.** It is 0.9% on wages and self-employment earnings above the threshold, which wages use up first. Employers withhold above $200,000 regardless.\n- **Net investment income tax.** It is 3.8% on the lesser of net investment income or modified AGI over the threshold.\n- **Estimated tax.** The required payment is the lesser of 90% of this year's tax or 100% of last year's. The 100% becomes 110% if last year's AGI topped $150,000 on a joint return.\n\nHere, the couple's wages, business earnings, and investments feed each rule. See [Additional Medicare Tax](/reg/taxation-of-individuals/other-individual-taxes#additional-medicare-tax).",
+      "text": "Two surtaxes sit on top of the regular income tax for people with high incomes, one on earnings and one on investment income. They share a $250,000 threshold on a joint return but measure different things. Estimated tax is a separate matter: it sets how much must be paid during the year to avoid a penalty.\n\n- **Additional Medicare Tax.** It is 0.9% of wages and self-employment earnings above the threshold, using the couple's combined amounts on a joint return. Wages use up the threshold first, and self-employment earnings are measured against what is left. Those earnings are 92.35% of the business's net profit.\n- **Employer withholding.** An employer cannot see a spouse's income or the filing status, so it must withhold the 0.9% on wages above $200,000 for everyone. The true tax is worked out on the return, so what was withheld and what is owed can differ either way.\n- **Net investment income tax.** It is 3.8% of the lesser of net investment income or modified AGI above the threshold. Interest, dividends, capital gains, and rents count. Tax-exempt interest, wages, and income from a business in which the taxpayer materially participates do not.\n- **Estimated tax.** The required annual payment is the lesser of 90% of this year's tax or 100% of last year's. The 100% becomes 110% if last year's AGI was over $150,000. Withholding counts toward the requirement and is treated as paid evenly through the year.\n\nFor the Nybergs, keep three things apart: each spouse's kind of earnings, the source of each investment item, and which year's figures belong to each safe harbor. See [Additional Medicare Tax](/reg/taxation-of-individuals/other-individual-taxes#additional-medicare-tax).",
       "followups": [
-        "Why can withholding exceed the tax actually owed?",
-        "Which income counts as net investment income?",
-        "Can extra withholding replace estimated tax payments?"
+        "What if Ottilie's practice had shown a loss?",
+        "Which taxes on earnings can a self-employed person deduct?",
+        "Can extra withholding late in the year fix earlier shortfalls?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00067.tbs-steps.v2",
+      "id": "TBS-REG-00067.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Wage tax (first table, B2).** Soren's $215,000 is below the $250,000 joint threshold, so enter 0.\n2. **Self-employment tax (B3).** Wages use up part of the threshold, leaving $250,000 - $215,000 = $35,000. Ottilie's excess earnings are $55,410 - $35,000 = $20,410, and 0.9% × $20,410 is $184.\n3. **Withholding (B4).** The employer withheld on wages over $200,000: 0.9% × $15,000 = $135. The couple claims it as a payment.\n4. **Net investment income (B5).** Add taxable interest, qualified dividends, the capital gain, and the rental income, which counts because the duplex is a passive activity: $3,880 + $9,000 + $22,000 + $11,000 = $45,880. Municipal bond interest is tax-exempt, and Ottilie works in her practice, so neither counts.\n5. **Investment tax (B6).** Income over the threshold is $316,641 - $250,000 = $66,641. Use the smaller $45,880: 3.8% × $45,880 = $1,743.\n6. **Basis (second table, B2).** AGI tops $150,000, so compare 90% × $76,000 = $68,400 with 110% × $58,400 = $64,240. Choose 110% of the 2026 tax.\n7. **Annual payment (B3).** The required annual payment is the smaller of those two figures, which is $64,240.\n8. **Quarterly (B4).** The withholding counts toward the required payment, so subtract it: $64,240 - $30,000 = $34,240. Split that balance into four installments: $34,240 ÷ 4 = $8,560.",
+      "text": "1. **Tax on Soren's wages (first table, B2).** The joint threshold applies to the couple's combined wages. Soren's $215,000 is the only wage income, and it is below $250,000. Enter **0**, even though the employer had to withhold.\n2. **Tax on Ottilie's earnings (B3).** Wages use up part of the threshold: $250,000 - $215,000 = $35,000 is left. Use her net earnings from self-employment, not the $60,000 net profit: $55,410 - $35,000 = $20,410. The tax is 0.9% × $20,410 = $183.69, or **$184**.\n3. **Withholding claimed (B4).** The employer withheld on wages above $200,000: 0.9% × ($215,000 - $200,000) = **$135**. Box 6 agrees. Regular Medicare tax is 1.45% × $215,000 = $3,117.50, and $3,252.50 - $3,117.50 = $135. The couple claims the $135 as a payment, although no tax was due on the wages themselves.\n4. **Net investment income (B5).** From the Investment Income exhibit, add taxable interest, dividends, the capital gain, and the duplex: $3,880 + $9,000 + $22,000 + $11,000 = **$45,880**. The duplex counts because it is a rental that a management company runs. Municipal bond interest is excluded from gross income, and Ottilie works in her practice, so neither of those counts.\n5. **Net investment income tax (B6).** Modified AGI above the threshold is $316,641 - $250,000 = $66,641. The $45,880 is smaller, so the tax is 3.8% × $45,880 = $1,743.44, or **$1,743**.\n6. **Basis for estimated tax (second table, B2).** For 2027, last year is 2026, and its AGI of $316,641 is over $150,000. So the prior-year amount uses 110%: 110% × $58,400 = $64,240. The current-year amount is 90% × $76,000 = $68,400. The smaller is **110% of the 2026 tax**. The $58,400 based on 100% would be too little for this couple.\n7. **Required annual payment (B3).** Enter the smaller amount, **$64,240**.\n8. **Each quarter (B4).** Halberg's withholding covers part of it: $64,240 - $30,000 = $34,240. Four equal payments are $34,240 ÷ 4 = **$8,560**. Dividing the whole $64,240 by four gives $16,060, which ignores the withholding.",
       "followups": [
-        "Why is the threshold reduced by wages?",
-        "What if the couple's 2027 tax turns out lower?",
-        "How is withholding spread across the year?"
+        "What if Ottilie materially participated in the duplex rental?",
+        "What if the couple's 2026 AGI had been $140,000?",
+        "What if Soren's wages were $260,000?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00067.tbs-exhibits.v2",
+      "id": "TBS-REG-00067.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Wage and Business Income.** This is for the Additional Medicare Tax rows. Use Soren's wages and withholding, and Ottilie's net earnings from self-employment rather than her net profit. The note below the table explains what Halberg withheld.\n\n**Investment Income.** This is for the net investment income rows. Decide which items count, using the management company fact to judge the duplex. Note which interest is from municipal bonds, and use the adjusted gross income for the threshold test. You need that same income figure again in the second table, to decide which percentage of the 2026 tax applies.\n\n**2027 Planning Notes.** These are for the second table. Use the 2026 total tax, the projected 2027 tax, the expected withholding, and the four installments. The solo 401(k) plan changes no response.",
+      "text": "**Wage and Business Income.** This is for the three rows on the Additional Medicare Tax.\n\n- **Soren's wages.** Compare them with the joint threshold for the tax itself. Compare them with the employer's $200,000 level for the withholding.\n- **Medicare tax withheld.** Box 6 mixes two taxes, the regular 1.45% and the additional 0.9%. Separate them to check the amount the couple can claim.\n- **Ottilie's three lines.** Choose between net profit and net earnings from self-employment by asking which one the tax is figured on. The self-employment tax itself enters no computation here.\n- **The note under the table.** It gives the rates and the level at which withholding starts.\n\n**Investment Income.** This is for the two rows on net investment income, and one figure returns in the second table.\n\n- **The table.** Go line by line and ask whether each item is in gross income and whether it is investment income. The two kinds of interest are not treated alike.\n- **The duplex.** The first bullet tells you who runs it. Use that to decide whether anything takes the rent out of the usual treatment.\n- **Expenses.** There were none to deduct from the income.\n- **Adjusted gross income.** Compare it with the threshold. With no foreign income to add back, it is also modified AGI. You need it again to choose the prior-year percentage for estimated tax.\n\n**2027 Planning Notes.** This is for the second table.\n\n- **2026 total tax and projected 2027 tax.** Each belongs to one of the two safe harbors. Work out both and compare them.\n- **Withholding.** Decide how it affects what the couple must send in themselves.\n- **Four equal installments.** This tells you how to divide what remains.\n- **Solo 401(k) plan.** It changes no answer.",
       "followups": [
-        "What is material participation?",
-        "How does withholding count toward estimated tax?",
-        "Which taxes are included in total tax?"
+        "How does net profit become net earnings from self-employment?",
+        "What are the thresholds for a single filer?",
+        "When are the four estimated payments due?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00067.tbs-concept": 2,
-    "TBS-REG-00067.tbs-steps": 2,
-    "TBS-REG-00067.tbs-exhibits": 2
+    "TBS-REG-00067.tbs-concept": 3,
+    "TBS-REG-00067.tbs-steps": 3,
+    "TBS-REG-00067.tbs-exhibits": 3
   }
 }

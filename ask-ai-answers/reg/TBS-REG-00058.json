@@ -3,45 +3,45 @@
   "hash": "eb6657767c1c",
   "answers": [
     {
-      "id": "TBS-REG-00058.tbs-concept.v1",
+      "id": "TBS-REG-00058.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A state may tax income only if it has nexus and federal law allows it. A state with that power then taxes its share of business income, found by a formula.\n\n- **Nexus.** Enough sales in a state can create it without any physical presence.\n- **P.L. 86-272.** It blocks net income tax when the only activity is soliciting orders for tangible goods, approved and shipped from outside. It does not cover services or sales tax.\n- **Apportionment.** Business income is split using property, payroll, and sales factors.\n- **Throwback and allocation.** Under a throwback rule, goods shipped to a state that cannot tax the seller count as the origin state's sales. Nonbusiness income is assigned to one state.\n\nBrightwater's activities must be tested state by state. See [Nexus](/reg/taxation-of-entities/state-and-local-taxation#nexus).",
+      "text": "A company that sells in several states has to answer two questions for each one: may this state tax us, and if so, on how much? The first is about connection and federal limits. The second is about dividing one income fairly, so that it is neither taxed twice nor missed.\n\n- **Nexus.** A state needs a connection to the company. Employees or property create one, and so can sales above a set amount, even with no one there.\n- **P.L. 86-272.** This federal law blocks a state's net income tax when the only activity there is asking for orders of goods, and the orders are approved and filled from outside. It does not cover other kinds of work in the state, other kinds of sales, or other kinds of tax. It also gives more room to an independent contractor who sells for several companies than to the seller's own employees.\n- **Business income.** It is apportioned by a formula that compares property, payroll, and sales in the state with the totals everywhere. Only property used in the business and pay to employees belong in the factors.\n- **Throwback.** Goods shipped to a state that cannot tax the seller would escape every state's sales factor. Under this rule, they count as sales of the state they were shipped from.\n- **Nonbusiness income.** It is not divided. Interest goes to the state of commercial domicile, and rent from real property goes to the state where the property is.\n\nFor Brightwater the order matters: which states can tax it decides which sales are thrown back, and that changes the income taxed in State A. See [Nexus](/reg/taxation-of-entities/state-and-local-taxation#nexus).",
       "followups": [
-        "What activities go beyond soliciting orders?",
-        "How does a throwback rule work?",
-        "What makes income nonbusiness income?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-REG-00058.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **State B (first table, B2).** The representative only solicits pump orders, approved and shipped from State A. P.L. 86-272 protects Brightwater despite $2,000,000 of sales.\n2. **State C (B3).** Collecting accounts and repairing from a rented shop go beyond solicitation, so it is taxable.\n3. **State D (B4).** Ridgeline serves several principals, so it is an independent contractor. Its work and office do not remove Brightwater's protection.\n4. **State E (B5).** P.L. 86-272 covers only tangible goods, and Brightwater sells design services there. Its $800,000 of sales exceeds the $500,000 threshold, so State E can tax it.\n5. **State B sales tax (second table, B2).** P.L. 86-272 limits only net income taxes, so it does not help here. Sales exceed $100,000 and are not for resale, so Brightwater must register and collect.\n6. **Property factor (third table, B2).** Leave out the investment land, and value the rented shop at 8 × $30,000 = $240,000. State A's share is $7,680,000 ÷ $8,000,000 = 96%.\n7. **Sales factor (B3).** States B and D cannot tax Brightwater, so throw back the pumps shipped there to State A: $5,000,000 + $2,000,000 + $1,400,000 = $8,400,000. Divided by $14,000,000 of total sales, that is 60%.\n8. **Apportionment (B4).** Payroll is $3,600,000 ÷ $4,000,000 = 90%, leaving out commissions. Weighting the factors gives (25% × 96%) + (25% × 90%) + (50% × 60%) = 76.5%.\n9. **Apportioned income (B5).** Business income is federal taxable income without the nonbusiness interest and rent: $5,010,000 - $150,000 - $60,000 = $4,800,000. Then $4,800,000 × 76.5% = $3,672,000.\n10. **Taxable income (B6).** State A is the commercial domicile, so add back the interest: $3,672,000 + $150,000 = $3,822,000. The rent belongs to State C.",
-      "followups": [
-        "Why aren't Ridgeline's commissions in the payroll factor?",
-        "What would change if State B could tax Brightwater?",
-        "Why is the investment land left out?"
+        "How does a single sales factor change the result?",
+        "What is combined reporting?",
+        "When does a buyer owe use tax?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00058.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Operations by State.** Use each state's bullet for the first table. Note who is there, what they do, what is sold, and where orders are approved. The State B bullet and the customers' use of pumps also feed the sales tax row. You can skip the federal income tax paid and next year's office plan.\n\n**Factor and Income Data.** These figures feed the third table. Decide which property, pay, and sales belong in each factor and which State they count for. The paragraph below the table identifies the nonbusiness income.\n\n**Statutes and State Rules.** Use P.L. 86-272 and the nexus standards for the first two tables, including what counts beyond solicitation. The State A rules give the weights, rented property treatment, throwback, sales of services, and where nonbusiness income goes.",
+      "id": "TBS-REG-00058.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **State B (first table, B2).** In the tax director's memo, the representative only takes orders for pumps, which are approved in State A and shipped from there. Choose **Not taxable: protected by P.L. 86-272**. Sales of $2,000,000 pass the state's threshold, but the federal law still controls.\n2. **State C (B3).** The representatives collect past-due accounts, and a technician repairs pumps from a rented shop. The state rules list both as beyond solicitation. Choose **Taxable: in-state activities go beyond soliciting orders**.\n3. **State D (B4).** Ridgeline sells for five manufacturers on commission, so it is an independent contractor, and its office there is not Brightwater's. Choose **Not taxable: protected by P.L. 86-272**.\n4. **State E (B5).** No one visits, but $800,000 of sales passes the $500,000 threshold, and design work is a service, not goods. Choose **Taxable: P.L. 86-272 does not cover what is sold**.\n5. **State B sales tax (second table, B2).** P.L. 86-272 limits only net income taxes. Sales are over $100,000, and customers use the pumps themselves. Choose **Must register and collect State B sales tax**.\n6. **Property factor (third table, B2).** The rented shop counts at 8 times its rent: 8 × $30,000 = $240,000. The investment land is not used in the business. The total is $7,760,000 + $240,000 = $8,000,000, and $7,680,000 ÷ $8,000,000 × 100 = **96.00**.\n7. **Sales factor (B3).** States B and D cannot tax Brightwater, so their pumps are thrown back: $5,000,000 + $2,000,000 + $1,400,000 = $8,400,000. Total sales are $13,200,000 + $800,000 = $14,000,000, and $8,400,000 ÷ $14,000,000 × 100 = **60.00**. State C and State E can tax it, so their sales stay there.\n8. **Apportionment percentage (B4).** Payroll is $3,600,000 ÷ $4,000,000 × 100 = 90, without Ridgeline's commissions, which are not employee pay. Then apply the weights: 25% × 96 + 25% × 90 + 50% × 60 = 24 + 22.5 + 30 = **76.50**.\n9. **Apportioned business income (B5).** Take the nonbusiness interest and rent out first: $5,010,000 - $150,000 - $60,000 = $4,800,000. Then $4,800,000 × 76.5% = **$3,672,000**.\n10. **State A taxable income (B6).** Interest goes to the commercial domicile, State A: $3,672,000 + $150,000 = **$3,822,000**. The land rent goes to State C, where the land is.",
       "followups": [
-        "What is an independent contractor under P.L. 86-272?",
-        "How is rented property valued in the property factor?",
-        "Where is nonbusiness rent allocated?"
+        "What if the new State B sales office were already open?",
+        "What if State A used a single sales factor?",
+        "What if State A had no throwback rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00058.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Operations by State.** This decides the first two tables. Read each state's bullet with the same questions in mind.\n\n- **Who acts there.** Is it an employee, an independent firm, or no one?\n- **What they do.** Separate asking for orders from every other task.\n- **What is sold.** Goods and services are not treated alike.\n- **Where orders are approved and filled.** The opening paragraph gives this for all pump orders.\n- **How customers use the pumps.** You need this for the State B sales tax.\n- **The last paragraph.** Neither the federal income tax nor next year's plan changes an answer for 2026.\n\n**Factor and Income Data.** This feeds the third table.\n\n- **Property rows.** Decide which are used in the business, and how to value the rented one.\n- **Wages and commissions.** Decide whether both are pay to employees.\n- **Sales rows.** Pumps are shown by delivery and services by use. Your first table tells you whether any pumps move to another state's numerator.\n- **Income paragraph.** It gives federal taxable income and names the two nonbusiness items. No other changes apply.\n\n**Statutes and State Rules.** This holds the tests and the formula.\n\n- **P.L. 86-272.** Subsection (a) gives the protection, and subsection (c) deals with independent contractors. Subsection (b) concerns the state of incorporation, so check which state that is.\n- **Nexus standards.** There are separate sales thresholds for income tax and sales tax, and a list of activities that go beyond solicitation.\n- **State A rules.** These give the weights, the value of rented property, the throwback rule, and where each kind of nonbusiness income goes. The factors are not weighted equally.",
+      "followups": [
+        "What makes income business income?",
+        "What is the cost of performance rule for services?",
+        "Is a gain on selling a business warehouse apportioned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00058.tbs-concept": 1,
-    "TBS-REG-00058.tbs-steps": 2,
-    "TBS-REG-00058.tbs-exhibits": 1
+    "TBS-REG-00058.tbs-concept": 2,
+    "TBS-REG-00058.tbs-steps": 3,
+    "TBS-REG-00058.tbs-exhibits": 2
   }
 }

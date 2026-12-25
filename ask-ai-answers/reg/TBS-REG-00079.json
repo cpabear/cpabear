@@ -3,45 +3,45 @@
   "hash": "9769b69040ba",
   "answers": [
     {
-      "id": "TBS-REG-00079.tbs-concept.v1",
+      "id": "TBS-REG-00079.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An S corporation shareholder who owns more than 2% of the stock is treated like a partner for fringe benefits, so benefits that are tax free to other employees become wages.\n\n- **The 2% test.** Owning more than 2% on any day of the year is enough. Stock owned by a spouse, children, grandchildren, or parents counts, but not a sibling's.\n- **The benefits.** Health and group-term life premiums and on-premises meals are wages to such a shareholder, who may then deduct the health premiums as self-employed health insurance if no other employer's plan is available.\n- **Pay and distributions.** A shareholder who works must receive reasonable compensation, and distributions are never deducted.\n\nHalewood's five employees differ in shares, dates, and family ties. See [Fringe benefits for more-than-2% shareholders](/reg/taxation-of-entities/s-corporation#fringe-benefits-for-more-than-2-shareholders).",
+      "text": "Fringe benefits such as health insurance are tax free to employees, but a partner is not an employee of the partnership and does not get that treatment. The law did not want owners to gain it just by choosing an S corporation. So a shareholder with more than 2% of the stock is treated like a partner for fringe benefits, even while working on the payroll.\n\n- **The 2% test.** The line is more than 2%, on any day of the year. One day is enough for the whole year. The test also looks through the family: a person is treated as owning the stock of a spouse, children, grandchildren, and parents, but not that of a sibling or a grandparent.\n- **What the status changes.** Health premiums, group-term life premiums, and meals on the premises become wages in box 1. For any other employee, employer-paid health insurance is tax free, and so is the cost of the first $50,000 of group-term life coverage.\n- **What the owner gets back.** A shareholder whose health premiums are in wages may deduct them as self-employed health insurance if no other employer's plan is available. Life insurance has no such deduction.\n- **The corporation's side.** It deducts wages and premiums either way. It does not deduct distributions, fines, or half of business meals, and it states interest and charitable gifts separately.\n- **Reasonable compensation.** A shareholder who works for the corporation must be paid what the work is worth. Wages bear payroll taxes and distributions do not, so the line between the two matters.\n\nFor Halewood, go person by person: shares in each part of the year, then family ties. The benefits follow from that. See [Fringe benefits for more-than-2% shareholders](/reg/taxation-of-entities/s-corporation#fringe-benefits-for-more-than-2-shareholders).",
       "followups": [
-        "Which items are separately stated on Form 1120-S?",
-        "Do an S corporation's profits bear self-employment tax?",
-        "How do distributions affect a shareholder's stock basis?"
+        "Is an S corporation's pass-through income subject to payroll taxes?",
+        "How do shareholder distributions affect stock basis?",
+        "Which items are separately stated on Form 1120-S?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00079.tbs-steps.v1",
+      "id": "TBS-REG-00079.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Matthias (first table, B2, C2).** Matthias held far more than 2% on every day of 2026, so all premiums are wages: $96,000 + $19,200 + $540 = $115,740.\n2. **Cosima (B3, C3).** Cosima is treated as owning a spouse's shares. The life premiums are wages: $38,000 + $180 = $38,180.\n3. **Rolf (B4, C4).** A sibling's shares are not attributed, so Rolf is an ordinary employee and the premiums are tax free. Box 1 is $61,000.\n4. **Rosvold (B5, C5).** Rosvold's 20 shares are exactly 2%, and the rule needs more than 2%. The premiums stay tax free, so box 1 is the salary alone, $52,000.\n5. **Nyland (B6, C6).** Nyland owned more than 2% directly on some days of 2026, holding 38% until March 31. Any day is enough, so the whole year's premiums are wages: $84,000 + $9,000 + $240 = $93,240.\n6. **Ordinary business income (second table, B2).** Start with net income of $182,700 in the Income Statement. Add back the $90,000 of distributions, the $1,500 fine, and half of the meals, $3,000, which are not deductible. Add back the $5,000 of gifts and subtract the $3,200 of interest, which are separately stated. The result is $279,000.\n7. **Self-employed health insurance (B3).** Matthias's $19,200 of health premiums is in wages, and no other employer's plan is available, so all of it is deductible. The life premiums are not.\n8. **Salary cut (third table, B2).** The job is worth about $95,000, so $24,000 is not reasonable compensation. The IRS may treat part of the distributions as wages and collect payroll taxes.\n9. **Lunches (B3).** Meals for the employer's convenience are tax free for Rolf. They are wages for Matthias, who is treated like a partner.",
+      "text": "1. **Matthias (first table, B2 and C2).** The register shows 600 shares, then 980, out of 1,000. Choose **Yes: owned more than 2% directly on every day of 2026**. Both premiums are wages: $96,000 + $19,200 + $540 = **$115,740**.\n2. **Cosima (B3 and C3).** Cosima holds no shares but is Matthias's spouse. Choose **Yes: is treated as owning a relative's shares**. The life premiums become wages, with no exclusion for the first $50,000 of coverage: $38,000 + $180 = **$38,180**. The family health premiums are already in Matthias's wages.\n3. **Rolf (B4 and C4).** A sibling's stock does not count. Choose **No: is not treated as owning a relative's shares**. Both benefits are tax free, so box 1 is the salary, **$61,000**.\n4. **Rosvold (B5 and C5).** The holding is 20 ÷ 1,000 = 2%, and the rule needs more than that. Choose **No: owned exactly 2%, which is not enough**. Box 1 is **$52,000**.\n5. **Nyland (B6 and C6).** Nyland held 380 shares until March 31. Choose **Yes: owned more than 2% directly on some days of 2026**. The status covers the whole year, so all of the year's premiums count, not only those for the first three months: $84,000 + $9,000 + $240 = **$93,240**.\n6. **Ordinary business income (second table, B2).** Start with net income in the Income Statement and correct it:\n   - Add back what is not deductible, the distributions, the fine, and half of the meals: $182,700 + $90,000 + $1,500 + $3,000 = $277,200\n   - Add back the gifts and remove the interest, which are separately stated: $277,200 + $5,000 - $3,200 = **$279,000**\n\n   The premiums need no change, because the corporation deducts them whether they are wages or tax-free benefits.\n7. **Matthias's health insurance deduction (B3).** The $19,200 is in wages, and the payroll notes say that no other employer's plan is available. The deduction is **$19,200**. The $540 of life premiums cannot be deducted.\n8. **Salary cut (third table, B2).** The email says that the job pays about $95,000, so $24,000 is not reasonable compensation for the same full-time work. Choose **\"The IRS may treat part of the distributions as wages and collect payroll taxes.\"**\n9. **Lunches (B3).** Meals on the premises for the employer's convenience are tax free to an ordinary employee, but not to a more-than-2% shareholder. Choose **\"The meals are tax free for Rolf, but they are wages for Matthias.\"**",
       "followups": [
-        "What if Nyland had sold the shares in December 2025?",
-        "Would a child of Matthias be treated the same as Cosima?",
-        "Why are charitable gifts left out of ordinary income?"
+        "What if Rosvold bought one more share in December?",
+        "What if Rolf were Matthias's child, not a sibling?",
+        "What if Nyland had sold on December 31, 2025?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00079.tbs-exhibits.v1",
+      "id": "TBS-REG-00079.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Shareholder Register.** This settles the second column of the first table. For each person, work out the percentage from the 1,000 shares, look at both periods of the year, and then read the family relationships. You must decide which relatives' shares count.\n\n**Payroll and Benefits Summary.** This supplies the third column. Salary is the starting point, and the two premium columns matter only for people whose benefits you decide are wages. The note about other employers' health plans is for the health insurance row of the second table.\n\n**Income Statement.** Use this for ordinary business income. Start from net income and test each account: is it deductible, is it separately stated, or is it not an expense at all? The sales, cost, wage, and rent lines need no change.\n\n**Email from President.** The two ideas are the two rows of the third table. For the first, compare the proposed salary with what the job is worth. For the second, ask why the meals are provided, and then go back to your answers about who is a more-than-2% shareholder.",
+      "text": "**Shareholder Register.** This decides the second column of the first table.\n\n- **Shares.** Turn each holding into a percentage of the 1,000 shares, and compare it with the exact wording of the test.\n- **Two periods.** Holdings changed on March 31. Decide whether the test looks at the year's end, the average, or any day.\n- **Family relationships.** Two employees hold no shares of their own. For each, find the relationship to a shareholder, and check whether the law attributes stock through it.\n\n**Payroll and Benefits Summary.** This supplies the third column.\n\n- **Salary.** It is the starting point for everyone, and it does not include the premiums.\n- **The two premium columns.** Add them only where your answer in the second column makes the benefits taxable.\n- **Family coverage.** The note says whose plan covers Cosima, so that you count the health premiums once.\n- **$50,000 of life insurance.** This matters for employees who may exclude the cost of coverage.\n- **Other employers' plans.** Use this note for the health insurance deduction. The last note, on retirement plans, means that nothing else changes box 1.\n\n**Income Statement.** This is for ordinary business income. Start from net income and look for accounts that do not belong.\n\n- **What to ask of each account.** Is it deductible, separately stated, or not an expense at all? The note under the table deals with one of them.\n- **Accounts to leave alone.** Sales, cost of goods sold, wages, payroll taxes, rent, and utilities need no adjustment.\n\n**Email from President.** Each idea is a row of the third table.\n\n- **Salary.** Compare the proposed pay with the market figure for the same work.\n- **Lunches.** Note why and where the meals would be served, then check your first table for the two people.",
       "followups": [
+        "What benefits stay tax free for ordinary employees?",
         "What is reasonable compensation for a shareholder-employee?",
-        "Whose stock does an individual constructively own?",
-        "Which benefits stay tax free for ordinary employees?"
+        "Does partial-year ownership count in the 2% test?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00079.tbs-concept": 1,
-    "TBS-REG-00079.tbs-steps": 1,
-    "TBS-REG-00079.tbs-exhibits": 1
+    "TBS-REG-00079.tbs-concept": 2,
+    "TBS-REG-00079.tbs-steps": 2,
+    "TBS-REG-00079.tbs-exhibits": 2
   }
 }

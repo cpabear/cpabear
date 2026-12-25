@@ -3,45 +3,45 @@
   "hash": "4b87cbb42269",
   "answers": [
     {
-      "id": "TBS-REG-00036.tbs-concept.v2",
+      "id": "TBS-REG-00036.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Schedule C takes only ordinary and necessary business expenses, and several kinds are limited or barred.\n\n- **Meals and entertainment.** Client meals are 50% deductible, a party for all employees is fully deductible, and entertainment is not.\n- **Gifts.** The limit is $25 per recipient per year, apart from incidental costs.\n- **Car.** The standard mileage rate replaces operating costs, but business parking and tolls add to it.\n- **Personal items.** The owner's health insurance can be an adjustment to income, and charity is an itemized deduction. Federal income tax is not deductible.\n- **Bad debts.** A business bad debt arises from the business, and the amount must have been lent or already included in income. A worthless personal loan is a short-term capital loss.\n\nTest each of Noor's accounts line by line, not by its title. See [Deductible business expenses](/reg/taxation-of-entities/sole-proprietorship#deductible-business-expenses).",
+      "text": "A sole proprietor and the business are one taxpayer, so business and personal costs pass through the same bank account and often the same ledger. Schedule C takes only the ordinary and necessary costs of the business. Personal costs stay out, although some can be deducted elsewhere on the return.\n\n- **Meals and entertainment.** Business meals with the owner present are 50% deductible. A holiday party for all employees is fully deductible, and entertainment is not deductible at all.\n- **Gifts.** The limit is $25 per recipient per year. Incidental costs, such as shipping, do not count toward it, and cheap imprinted items handed out widely are not treated as gifts.\n- **Car.** The standard mileage rate takes the place of operating costs. Business parking and tolls are added to it.\n- **Payments to governments.** Payroll taxes on employees and licenses are business costs. Federal income tax and penalties are not deductible.\n- **Bad debts.** A loss needs a basis: cash that was lent, or income that was already reported. A loan made for business gives an ordinary deduction. A personal loan gets less, and nothing until it is wholly worthless.\n- **Home office.** The simplified method allows a flat amount per square foot, up to a set size, in place of the home's actual costs.\n\nOther parts of the return take what belongs to the owner rather than the business: adjustments to income on Schedule 1, itemized deductions on Schedule A, and capital losses on Schedule D. For health premiums, it matters whether the owner or a spouse could join an employer's plan.\n\nNoor's account titles do not settle anything, since one account can hold several kinds of cost. Test each line by what it was for. See [Deductible business expenses](/reg/taxation-of-entities/sole-proprietorship#deductible-business-expenses).",
       "followups": [
-        "What limits the self-employed health insurance deduction?",
-        "Can a partly worthless personal loan be deducted?",
-        "What is the simplified home office method?"
+        "How does the regular home office method work?",
+        "What records must support travel, gifts, and car costs?",
+        "How is self-employment tax figured from Schedule C?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00036.tbs-steps.v2",
+      "id": "TBS-REG-00036.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Meals and entertainment (B2 of the first table).** From the General Ledger Expense Detail, take half the client meals plus the whole staff dinner: 50% × $4,600 + $900 = $3,200. Leave out the concert tickets, because entertainment is not deductible.\n2. **Gifts (B3).** Baskets are capped at $25 for each of 15 clients, $375. Shipping of $105 is outside the cap. So are the $400 of imprinted pens, because each cost $4 or less and they were handed out widely. The total is $880.\n3. **Car (B4).** From the notes and rates, business mileage is 5,800 × $0.725 = $4,205. Add parking and tolls: $4,205 + $260 = $4,465. Leave out the parking ticket, because a fine is not deductible.\n4. **Insurance (B5).** The business liability premium, $2,100, is deductible. Life insurance that would pay Noor's husband is a personal expense.\n5. **Taxes and licenses (B6).** Add the employer payroll taxes and the license: $3,825 + $250 = $4,075. Income tax and penalties are not deductible.\n6. **Bad debts (B7).** The unpaid fee was never income to a cash-method taxpayer, so there is nothing to deduct. The cash advanced to the supplier was for a business reason, so its loss is a business bad debt: $2,000.\n7. **Home office (B8).** The simplified method caps space at 300 square feet: 300 × $5 = $1,500.\n8. **Health insurance (B2 of the second table).** Neither spouse had an employer plan, so choose an adjustment to income on Schedule 1.\n9. **Food bank gift (B3).** A charitable gift is personal, not a business cost, so choose itemized deduction on Schedule A.\n10. **Brother-in-law loan (B4).** A worthless personal loan is a short-term capital loss on Schedule D.",
+      "text": "1. **Meals and entertainment (first table, B2).** From the General Ledger Expense Detail, take half of the client meals and all of the employees' holiday dinner: $4,600 × 50% + $900 = **$3,200**. The concert tickets are entertainment, so none of the $1,200 counts.\n2. **Gifts (B3).** The $45 baskets are limited to $25 for each client: 15 × $25 = $375. Shipping is outside the limit, and so are the pens, which cost under $4 each, carry the studio's name, and were handed out widely: $375 + $105 + $400 = **$880**.\n3. **Car and truck expenses (B4).** The notes show 5,800 business miles, and the rate is 72.5 cents: 5,800 × $0.725 = $4,205. Add parking and tolls: $4,205 + $260 = **$4,465**. The rate already covers the $4,300 of gasoline, insurance, and repairs. The parking ticket is a fine.\n4. **Insurance (B5).** Only the business liability policy belongs here: **$2,100**. The life insurance would pay Noor's husband, so it is personal.\n5. **Taxes and licenses (B6).** Add the employer's payroll taxes and the license: $3,825 + $250 = **$4,075**. Federal income tax and the penalty are not deductible.\n6. **Bad debts (B7).** On the cash method, the unpaid $3,800 fee was never income, so there is no basis to deduct. The advance to the supplier was cash lent for a business reason, and it is lost: **$2,000**.\n7. **Business use of home (B8).** The office is 360 square feet, but the simplified method stops at 300: 300 × $5 = **$1,500**. The mortgage interest and real estate taxes are not split. They stay on Schedule A.\n8. **Health insurance (second table, B2).** Neither spouse was eligible for an employer's plan, so choose **Adjustment to income on Schedule 1**. It is a common mistake to put it on Schedule C, where it would wrongly lower self-employment income.\n9. **Food bank (B3).** A sole proprietor's gift to charity is the owner's own, even when paid from the business. Noor itemizes, so choose **Itemized deduction on Schedule A**.\n10. **Loan to the brother-in-law (B4).** It was a real loan, under a signed note, but for a personal reason. Now that it is wholly worthless, choose **Short-term capital loss on Schedule D**.",
       "followups": [
-        "Could an accrual-method owner deduct the uncollected fee?",
-        "What happens to Noor's mortgage interest and property taxes?",
-        "Does the health insurance deduction reduce self-employment tax?"
+        "What if Noor used the accrual method?",
+        "What if the brother-in-law could repay half the loan?",
+        "How do these deductions affect Noor's QBI deduction?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00036.tbs-exhibits.v1",
+      "id": "TBS-REG-00036.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**General Ledger Expense Detail.** Judge each line under its account on its own, since one account can mix deductible and other items. Note who was present, who received each gift and at what price, and whether a payment or loan was for the business or personal. These drive both tables.\n\n**Notes from Noor Haddad.** The cash method bears on bad debts. Business miles drive car expense, and office size drives the home office. Health plan eligibility and itemizing matter for the second table. Decide what her chosen home office method does with the mortgage interest and real estate taxes.\n\n**2026 Rates and Limits.** Use the mileage rate for car expense and the square-foot rate and cap for the home office.",
+      "text": "**General Ledger Expense Detail.** This is the source of nearly every amount. Work through it line by line, because most accounts mix costs that are treated differently.\n\n- **Meals and gifts.** Note who was there, how many people received something, and the cost of each item. The unit prices matter more than the totals.\n- **Car and truck.** Decide which lines the mileage rate already covers and which it does not.\n- **Insurance and taxes.** Ask whether each payment protects or taxes the business, or Noor.\n- **Bad debts and loans receivable.** For each of the three, ask whether cash went out or income was reported, and whether the reason was business or personal.\n- **Contributions.** This has no row in the first table. It belongs to the second.\n\n**Notes from Noor Haddad.** These settle the choices that the ledger cannot.\n\n- **Cash method.** Apply it to the bad debts.\n- **Mileage log and history of the car.** Use the business miles only. The rest of the note confirms that the rate is allowed.\n- **Home office.** Compare the size of the office with the limit in the last exhibit. The size of the whole home matters only under the other method. Decide what the simplified method does with the interest and taxes.\n- **Health plan and itemizing.** Both are for the second table.\n- **Gross income.** It is high enough that no income limit applies.\n\n**2026 Rates and Limits.** Use the mileage rate and the square-foot rate from here, and do not miss the cap on the office's size. The limits on meals and gifts are not listed, so you must supply those rules yourself.",
       "followups": [
-        "Which meals are fully deductible?",
-        "What does the standard mileage rate cover?",
-        "How is a gift limit applied?"
+        "When is an office a principal place of business?",
+        "Are meals while traveling on business deductible?",
+        "Which employee meals are no longer deductible in 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00036.tbs-concept": 2,
-    "TBS-REG-00036.tbs-steps": 2,
-    "TBS-REG-00036.tbs-exhibits": 1
+    "TBS-REG-00036.tbs-concept": 3,
+    "TBS-REG-00036.tbs-steps": 3,
+    "TBS-REG-00036.tbs-exhibits": 2
   }
 }

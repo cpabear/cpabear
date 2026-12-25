@@ -3,45 +3,45 @@
   "hash": "d1dca8c14b64",
   "answers": [
     {
-      "id": "TBS-REG-00032.tbs-concept.v1",
+      "id": "TBS-REG-00032.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The estimated tax penalty works like interest, charged separately on each quarterly installment that is paid short or late.\n\n- **Required annual payment.** It is the lesser of 90% of this year's tax or 100% of last year's. Last year's figure becomes 110% if last year's AGI exceeded $150,000. The prior year must have covered 12 months.\n- **Installments.** Under the regular method, one fourth is due on each of four dates.\n- **Order of payments.** A payment first cures earlier shortfalls, then covers the current installment.\n- **Withholding.** It is treated as paid evenly across the four dates, unless the taxpayer elects actual dates. Estimated payments count when made.\n\nSo test the Laurents' payments date by date, not only by the year's total. See [Estimated Tax and the Underpayment Penalty](/reg/taxation-of-individuals/other-individual-taxes#estimated-tax-and-the-underpayment-penalty).",
+      "text": "The tax system expects payment as income is earned, not in one sum with the return. The underpayment penalty is in effect interest on each quarterly installment that was paid short or late, so paying enough by the end of the year is not always enough. The penalty is figured one due date at a time.\n\n- **Required annual payment.** It is the lesser of 90% of this year's tax or a percentage of last year's. That percentage is 100%, or 110% if last year's AGI was over $150,000 ($75,000 for a married person filing separately). The prior-year test is available only if last year's return covered 12 months. No penalty applies when the tax owed after withholding is under $1,000.\n- **Installments.** Under the regular method, a quarter of the required amount is due on April 15, June 15, September 15, and January 15.\n- **Order of payments.** Each payment first makes up earlier shortfalls and only then counts toward the current installment. So one missed amount can leave a later installment short too.\n- **Timing of payments.** An estimated payment counts on the day it is made. Withholding is different: it is treated as paid in equal parts on the four dates, whenever it was really withheld, unless the taxpayer elects to use the actual dates.\n- **How long the charge runs.** Interest on a shortfall runs from the due date it missed until a later payment makes it up. A large payment near the end stops the charge but does not erase what has built up.\n\nFor the Laurents, look at last year's AGI, at how much counts as paid by each date, and at which of their payments were withholding. See [Estimated Tax and the Underpayment Penalty](/reg/taxation-of-individuals/other-individual-taxes#estimated-tax-and-the-underpayment-penalty).",
       "followups": [
-        "When does no estimated tax penalty apply at all?",
-        "What is the annualized income installment method?",
-        "How are farmers and fishermen treated differently?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-REG-00032.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Basis and required payment (B2 of the first table, B2 of the second).** The 2025 Return Summary shows AGI of $172,000, above $150,000, so the prior-year test is 110% × $30,000 = $33,000. That is less than 90% × $38,400 = $34,560. Choose 110% of the 2025 tax and enter $33,000.\n2. **Installment (B3).** Each of the four due dates requires one fourth of the annual payment: $33,000 ÷ 4 = $8,250.\n3. **April (B4).** Withholding of $12,000 counts as $3,000 on each date. With the $4,000 payment, April has $7,000, so the shortfall is $8,250 - $7,000 = $1,250.\n4. **June (B5).** The $7,000 paid for June first cures April's $1,250, leaving $5,750. The June shortfall is $8,250 - $5,750 = $2,500.\n5. **September (B6).** September has $3,000 + $6,000 = $9,000. After curing $2,500, $6,500 remains, so the shortfall is $8,250 - $6,500 = $1,750.\n6. **January (B7).** The $12,000 counted in January cures September's $1,750 and covers the whole $8,250 installment, so enter 0.\n7. **Penalty (B8).** Charge 7% on each shortfall until the next payment cures it. April is $1,250 × 7% × 61 ÷ 365 = $15. June is $2,500 × 7% × 92 ÷ 365 = $44. September is $1,750 × 7% × 122 ÷ 365 = $41. The total is $100.\n8. **More withholding, no January payment (third table, B2).** Withholding is now $12,000 + $9,000 = $21,000, which counts as $5,250 on each date, even though the extra was withheld in December. Cumulative payments then meet every cumulative requirement, so there is no penalty, because withholding is treated as paid in equal parts.",
-      "followups": [
-        "Why doesn't the large January payment remove the penalty?",
-        "Would electing actual withholding dates help the Laurents?",
-        "When would the 100% prior-year test apply instead?"
+        "How are farmers and fishermen treated differently?",
+        "What if I had no tax liability last year?",
+        "Can I deduct the underpayment penalty?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00032.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**2025 Return Summary.** Use total tax for the prior-year test, and AGI to decide which percentage of that tax applies. The note about a 12-month year shows whether that test is available. Last year's withholding and estimates change no answer.\n\n**2026 Draft Return Summary.** Use total tax for the current-year test, and Mia's withholding for the installment schedule. The balance due changes no answer.\n\n**Record of 2026 Payments.** Match each estimated payment to its due date. The paragraph under the table gives withholding by period and says no election was made. Decide from that when withholding counts.\n\n**Email from Theo Laurent.** It explains why Theo expects no penalty, which the installment figures test. His question about 2027 payments changes no answer.",
+      "id": "TBS-REG-00032.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Which test sets the requirement (first table, B2, and second table, B2).** The 2025 Return Summary shows AGI of $172,000, over $150,000, and a full 12-month year. So the prior-year amount is 110% × $30,000 = $33,000. The current-year amount is 90% × $38,400 = $34,560. The lesser is **110% of the 2025 tax**, so enter **$33,000**.\n2. **Each installment (second table, B3).** A quarter is due on each date: $33,000 ÷ 4 = **$8,250**.\n3. **April 15 (B4).** Withholding counts in equal parts, so $12,000 ÷ 4 = $3,000 belongs to each date, although $5,000 came out of December paychecks. With the $4,000 estimate, $7,000 was paid. The shortfall is $8,250 - $7,000 = **$1,250**.\n4. **June 15 (B5).** June's payments are $3,000 + $4,000 = $7,000. The first $1,250 makes up April, leaving $5,750. The shortfall is $8,250 - $5,750 = **$2,500**.\n5. **September 15 (B6).** Payments are $3,000 + $6,000 = $9,000. After $2,500 for June, $6,500 is left. The shortfall is $8,250 - $6,500 = **$1,750**.\n6. **January 15 (B7).** Payments are $3,000 + $9,000 = $12,000. They make up September's $1,750 and cover the $8,250 installment, with $2,000 to spare. Enter **0**.\n7. **Penalty (B8).** Each shortfall lasts until the next due date, when the next payments make it up:\n   - April: $1,250 × 7% × 61 ÷ 365 = $15\n   - June: $2,500 × 7% × 92 ÷ 365 = $44\n   - September: $1,750 × 7% × 122 ÷ 365 = $41\n\n   The total is $15 + $44 + $41 = **$100**. Theo's email reasons that total payments of $35,000 were more than enough. For the full year they were, but the penalty is figured installment by installment.\n8. **More withholding and no January payment (third table, B2).** Withholding of $21,000 counts as $21,000 ÷ 4 = $5,250 on each date. The running totals paid are $9,250, $18,500, $29,750, and $35,000. The running totals required are $8,250, $16,500, $24,750, and $33,000. Every date is covered, so choose **\"No penalty, because withholding is treated as paid in equal parts on the four due dates.\"** The same $9,000 paid as an estimate in January could not reach back this way.",
       "followups": [
-        "Which two amounts set the required annual payment?",
-        "How is withholding timed for the penalty?",
-        "How is each payment applied to the installments?"
+        "What if the Laurents' 2025 AGI had been $140,000?",
+        "What if their balance due after withholding were only $900?",
+        "Should Theo base 2027 payments on 2026 or 2027 tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00032.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**2025 Return Summary.** This is for the prior-year test.\n\n- **Total tax.** Apply a percentage to this line, not to taxable income.\n- **Adjusted gross income.** Compare it with the $150,000 line to choose the percentage.\n- **The note under the table.** It tells you whether the prior-year test is available at all.\n- **Withholding and estimated payments.** What was paid for 2025 changes no answer.\n\n**2026 Draft Return Summary.** This is for the current-year test.\n\n- **Total tax.** Take 90% of it and compare the result with the prior-year amount. It already includes self-employment tax, so add nothing.\n- **Withholding.** Use the year's total in the installment schedule.\n- **AGI and balance due.** Neither changes an answer. The AGI that sets the percentage is last year's.\n\n**Record of 2026 Payments.** This drives every row on underpayments and the penalty.\n\n- **The four payments.** Match each to a due date, add the withholding that counts on that date, and use the sum for earlier shortfalls first.\n- **The paragraph under the table.** It says when Mia's withholding came out of her pay and whether the couple made an election. Decide which of the two controls how much counts on each date. The same rule decides the last table, where the withholding is larger and the January payment is missing.\n\n**Email from Theo Laurent.** This gives Theo's reason for expecting no penalty. Test it by comparing what was paid with what was due at each date, not only in total. What he says about 2027 changes no answer.",
+      "followups": [
+        "Which AGI line applies to married people filing separately?",
+        "Which months of income does each installment cover?",
+        "Is there a penalty when I owe under $1,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00032.tbs-concept": 1,
-    "TBS-REG-00032.tbs-steps": 2,
-    "TBS-REG-00032.tbs-exhibits": 1
+    "TBS-REG-00032.tbs-concept": 2,
+    "TBS-REG-00032.tbs-steps": 3,
+    "TBS-REG-00032.tbs-exhibits": 2
   }
 }

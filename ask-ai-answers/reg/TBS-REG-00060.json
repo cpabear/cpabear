@@ -3,45 +3,45 @@
   "hash": "6f3251e8f3e4",
   "answers": [
     {
-      "id": "TBS-REG-00060.tbs-concept.v2",
+      "id": "TBS-REG-00060.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "An exempt organization's purpose sets its type, and its type and size set its annual return.\n\n- **501(c)(3).** Charities with broad public support, and churches, are public charities. A family-funded grant maker is usually a private foundation.\n- **Other types.** A 501(c)(4) promotes social welfare and may lobby freely. A 501(c)(6) is a business league, and a 501(c)(7) is a social club.\n- **Returns.** Size decides between Form 990-N, 990-EZ, and 990. Private foundations always file 990-PF, and churches need not file.\n- **Gifts.** Gifts to 501(c)(3) organizations are deductible, less any benefit received. Gifts to the other types here are not. Itemizers deduct only the total above 0.5% of AGI.\n\nThe Orsinis' foundation also owes an excise tax on investment income. See [Public charities](/reg/taxation-of-entities/tax-exempt-organizations#public-charities).",
+      "text": "Congress exempts many kinds of organizations from income tax, but not all for the same reason. What an organization mainly does sets its type. The type then decides which restrictions it accepts, what it files, and whether people who pay it can deduct a gift.\n\n- **Section 501(c)(3).** These have religious, charitable, educational, or similar purposes. They may lobby only a little and may not back candidates. Those with broad public support are public charities, and some qualify by what they are, whatever their support. The rest, usually funded by a few people, are private foundations.\n- **Other types.** Section 501(c)(4) covers groups that promote the welfare of the community, which may lobby freely. Section 501(c)(5) covers labor and farm groups, 501(c)(6) business leagues, and 501(c)(7) social clubs. Section 527 is for groups that work to elect candidates.\n- **Annual returns.** Size decides among Forms 990-N, 990-EZ, and 990, and each has its own test. Two kinds of organization follow separate rules whatever their size. A Form 990-T reports business income and does not replace the annual return.\n- **Foundation tax.** A private foundation pays an excise tax on its net investment income, after the costs of earning it.\n- **Charitable deduction.** Of the types here, only gifts to Section 501(c)(3) organizations count, less the value of anything received in return. The value of a person's time is never deductible. Starting in 2026, only the total above 0.5% of AGI is allowed, within the percentage limits.\n\nSettle the type of each client first, because the returns and the Orsinis' deduction both depend on it. See [Section 501(c)(3) Organizations](/reg/taxation-of-entities/tax-exempt-organizations#section-501c3-organizations).",
       "followups": [
-        "What separates a private foundation from a public charity?",
-        "How much lobbying may a 501(c)(3) organization do?",
-        "When does an exempt organization owe tax on business income?"
+        "What is a private operating foundation?",
+        "What other rules must a private foundation follow?",
+        "Which gifts outside Section 501(c)(3) are deductible?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00060.tbs-steps.v2",
+      "id": "TBS-REG-00060.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Larkhaven (first table, B2, C2).** Education with broad support makes it a 501(c)(3) public charity. Receipts under $200,000 and assets under $500,000 allow Form 990-EZ.\n2. **Orsini foundation (B3, C3).** One family funds it and it only makes grants, so it is a private foundation filing Form 990-PF.\n3. **Bayside (B4, C4).** Its main activity is lobbying for the community. A 501(c)(3) may lobby only a little, but a 501(c)(4) social welfare organization may lobby without limit, so it is a 501(c)(4). Its three-year average is ($38,000 + $44,000 + $57,000) ÷ 3 = $46,333, within $50,000, so Form 990-N.\n4. **Roofing association (B5, C5).** A trade association is a 501(c)(6) business league. Its $640,000 of receipts require Form 990.\n5. **Racquet club (B6, C6).** Member recreation makes it a 501(c)(7) social club. Its $1,900,000 of assets exceed the Form 990-EZ limit, so Form 990.\n6. **Church (B7, C7).** A church is a 501(c)(3) public charity and is not required to file.\n7. **Excise tax (second table, B2).** Net investment income is interest, dividends, and net gain less fees: $7,500 + $11,000 + $4,500 - $3,000 = $20,000. Then $20,000 × 1.39% = $278.\n8. **Orsini deduction (B3).** The tickets count only above the value received: $500 - (2 × $90) = $320. Add the foundation, Larkhaven, and church gifts: $60,000 + $5,000 + $3,000 + $320 = $68,320. Subtract the floor, 0.5% × $900,000 = $4,500, leaving $63,820. Leave out the club dues, the Bayside gift, and the business dues, because those groups are not 501(c)(3) organizations. The value of Gina's tutoring time does not count either.",
+      "text": "1. **Larkhaven (first table, B2 and C2).** Teaching adults to read is educational, and support comes from about 900 donors and the county. Choose **Section 501(c)(3) public charity**. Receipts of $164,000 are under $200,000 and assets of $410,000 are under $500,000: **Form 990-EZ**.\n2. **Orsini Family Foundation (B3 and C3).** One family funds it, and it only makes grants. Choose **Section 501(c)(3) private foundation**. Its size would fit Form 990-EZ, but private foundations may not use that form: **Form 990-PF**.\n3. **Bayside (B4 and C4).** Its main activity is lobbying for the neighborhood, too much for a Section 501(c)(3) organization. It backs no candidates, so Section 527 is wrong too. Choose **Section 501(c)(4) social welfare organization**. Receipts for 2026 are above $50,000, but the test is a three-year average: ($38,000 + $44,000 + $57,000) ÷ 3 = $46,333. Choose **Form 990-N**.\n4. **Roofing association (B5 and C5).** It serves the common interests of roofing businesses, not workers: **Section 501(c)(6) business league**. Receipts of $640,000 are too high for Form 990-EZ: **Form 990**.\n5. **Racquet club (B6 and C6).** It exists for its members' recreation: **Section 501(c)(7) social club**. Receipts of $185,000 pass the Form 990-EZ test, but assets of $1,900,000 do not: **Form 990**. Form 990-T, for the court rentals, would be an extra return.\n6. **Church (B7 and C7).** A church is a **Section 501(c)(3) public charity** by definition, and its return is **Not required**, whatever its size.\n7. **Excise tax (second table, B2).** From the foundation's 2026 activity, net investment income is interest, dividends, and net gain, less management fees: $7,500 + $11,000 + $4,500 - $3,000 = $20,000. The tax is $20,000 × 1.39% = **$278**. Gifts received and the $38,000 of gross proceeds are not investment income, and grants are not a cost of earning it.\n8. **Charitable deduction (B3).** From Orsini Payments, count the gifts to the three Section 501(c)(3) organizations.\n   - The dinner tickets count only above the value of two dinners: $500 - 2 × $90 = $320\n   - The total is $60,000 + $5,000 + $3,000 + $320 = $68,320\n   - The floor is $900,000 × 0.5% = $4,500\n   - The deduction is $68,320 - $4,500 = **$63,820**\n\n   The 30% limit, $900,000 × 30% = $270,000, is far away. The club dues, the Bayside gift, and the roofing dues go to other types of organization, and Gina's time is not a gift of money or property.",
       "followups": [
-        "Why can't Gina deduct the value of tutoring?",
-        "Why does the foundation's size not matter for its return?",
-        "Where are the roofing dues deducted instead?"
+        "What if the Orsinis had given the foundation $300,000?",
+        "What if Bayside began supporting a city council candidate?",
+        "What if the foundation ran its own museum?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00060.tbs-exhibits.v1",
+      "id": "TBS-REG-00060.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Client Organizations.** Use each purpose, activity, and source of support for the type column in the first table. Weigh who funds it and what it mainly does.\n\n**2026 Financial Data.** Receipts and year-end assets decide the return column, and for a small organization you may need more than one year. The Orsini activity table feeds the excise tax. Decide which items are investment income and which costs reduce it.\n\n**Annual Return Requirements.** Take each form's test from here, noting which types are excluded. The other amounts give the excise rate, the deduction floor, and the percentage limits.\n\n**Orsini Payments.** Each line matters for the deduction. Check each recipient's type, any benefit received in return, and whether the payment is a gift at all. The note about Gina's tutoring also needs a decision.",
+      "text": "**Client Organizations.** This decides the type of each client.\n\n- **Purpose and activities.** Ask what the organization mainly does, and for whom: the public, an industry, or its own members. Where lobbying is mentioned, note how large a part it plays.\n- **Main sources of support.** This separates the two kinds of Section 501(c)(3) organization.\n- **Side activities.** Larkhaven's book fair and the club's court rentals do not change either one's type.\n\n**2026 Financial Data.** This has two uses.\n\n- **Receipts and assets.** Test them against the return requirements. One form looks at an average of several years, and another has two limits that must both be met.\n- **The foundation's activity.** Sort the items into investment income, costs of earning it, and everything else. Watch the difference between a gain and gross proceeds.\n\n**Annual Return Requirements.** Read each form's test for who may use it as well as for size.\n\n- **Private foundations and churches.** Look for the lines that name them before you apply any size test.\n- **Form 990-T.** Decide whether it can answer the question, which asks for an information return.\n- **Other 2026 amounts.** These give the excise tax rate, the floor on charitable gifts, and the percentage limits.\n\n**Orsini Payments.** This is for the deduction.\n\n- **Who was paid.** Match each payment to the type you chose in the first table.\n- **What came back.** One receipt puts a value on something the Orsinis received.\n- **AGI.** Use it for the floor and to check the percentage limits.\n- **Dante's business dues and Gina's hours.** Ask whether each is a charitable gift at all.",
       "followups": [
-        "Which gifts qualify for a charitable deduction?",
-        "What counts as net investment income?",
-        "How is gross receipts \"normally\" measured?"
+        "When does an exempt organization pay tax on business income?",
+        "Can business league dues be a business expense?",
+        "How do deduction limits differ for gifts to private foundations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00060.tbs-concept": 2,
-    "TBS-REG-00060.tbs-steps": 2,
-    "TBS-REG-00060.tbs-exhibits": 1
+    "TBS-REG-00060.tbs-concept": 3,
+    "TBS-REG-00060.tbs-steps": 3,
+    "TBS-REG-00060.tbs-exhibits": 2
   }
 }
