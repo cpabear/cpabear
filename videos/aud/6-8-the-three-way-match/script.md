@@ -49,7 +49,7 @@ svg h=500
 <g data-at="d2" data-fx="fade"><rect x="600" y="0" width="480" height="450" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <g style="font-family:'Source Serif 4',serif"><text x="640" y="68" font-weight="500">Receiving report</text><text x="640" y="114" class="ax">What came</text><path class="gr" d="M640 144H1040" /></g></g>
 <g data-at="m1" style="font-family:'Source Serif 4',serif"><text x="640" y="216">Flour</text></g>
-<rect data-at="bags" data-fx="sweep" x="636" y="287.4" width="172" height="14.8" fill="var(--marker)" />
+<rect data-at="bags" data-fx="sweep" x="635.5" y="287.4" width="149.4" height="14.8" fill="var(--marker)" />
 <g data-at="m2" style="font-family:'Source Serif 4',serif"><text x="640" y="300">280 bags</text></g>
 <g data-at="d2" style="font-family:'Source Serif 4',serif"><text x="640" y="384" class="ax">No price here</text></g>
 <g data-at="d3" data-fx="fade"><rect x="1200" y="0" width="480" height="450" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />

@@ -27,7 +27,7 @@ Grizzly Inc. sells mountain bikes, and we've found two problems with its control
 table Level | What it means
 - @d Deficiency | A control is missing, or it does not work
 - @s Significant deficiency | The board should know about it
-- @m Material weakness | A material error could well get through
+- @m Material weakness | More than a remote chance of a material error
 [left 50]
 note @des Wrong design ;; Nobody was asked to check
 [right]

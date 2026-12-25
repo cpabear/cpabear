@@ -76,9 +76,9 @@ Nobody made Polar change. [vol] So management has to show that the new method is
 svg h=250
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="1680" height="236" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="em+0.4" data-fx="sweep" x="51.5" y="61.4" width="339.4" height="14.7" fill="var(--marker)" />
-<rect data-at="pt+0.2" data-fx="sweep" x="51.5" y="125.4" width="843.9" height="14.7" fill="var(--marker)" />
-<rect data-at="nm+0.4" data-fx="sweep" x="641.8" y="181.4" width="935.3" height="14.7" fill="var(--marker)" />
+<rect data-at="em+0.4" data-fx="sweep" x="51.5" y="61.4" width="335" height="14.7" fill="var(--marker)" />
+<rect data-at="pt+0.2" data-fx="sweep" x="51.5" y="125.4" width="827.1" height="14.7" fill="var(--marker)" />
+<rect data-at="nm+0.4" data-fx="sweep" x="635.8" y="181.4" width="925.8" height="14.7" fill="var(--marker)" />
 <text x="56" y="74" font-weight="500" style="font-size:36px">Emphasis of Matter</text>
 <text x="56" y="138" style="font-size:36px">As discussed in Note 4 to the financial statements, in Year 2 the Company changed its method</text>
 <text x="56" y="194" style="font-size:36px">of accounting for warehouse costs. Our opinion is not modified with respect to this matter.</text>
@@ -117,7 +117,7 @@ list
 [right]
 note @no Their report is not issued again ;; We add an ==@no+1 other-matter== paragraph
 list
-- @m1 Another auditor did it ;; We don't name them
+- @m1 Another auditor did it ;; Usually without the name
 - @m2 The date and the opinion ;; And the reasons, if it was modified
 ```
 

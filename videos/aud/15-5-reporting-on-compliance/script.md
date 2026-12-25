@@ -44,7 +44,7 @@ stack max=7 Bear Co.'s net worth, audited
 - @nw green 6.2 $6.2 million
 - (mark) @min 5 The loan requires $5 million
 [left 50]
-note @cn1 Unmodified or qualified opinion ;; Nothing after an adverse opinion or a disclaimer
+note @cn1 Unmodified or qualified opinion ;; Not after an adverse opinion or a disclaimer
 [right]
 note @cn2 Only accounting covenants ;; Not whether Bear carries insurance
 ```
@@ -61,12 +61,12 @@ svg h=560
 <rect x="0" y="0" width="842" height="550" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="48" y="70" class="ax" style="font-size:34px">Honeycomb &amp; Hollow LLP</text>
 <path class="gr" d="M48 104H794" />
-<rect data-at="n1+0.3" data-fx="sweep" x="78.6" y="162.1" width="485.9" height="13.9" fill="var(--marker)" /><rect data-at="n2" data-fx="sweep" x="311.1" y="258.1" width="382" height="13.9" fill="var(--marker)" /><rect data-at="n2" data-fx="sweep" x="43.2" y="306.1" width="319.2" height="13.9" fill="var(--marker)" />
+<rect data-at="n1+0.3" data-fx="sweep" x="77.8" y="162.1" width="478" height="13.9" fill="var(--marker)" /><rect data-at="n2" data-fx="sweep" x="306.8" y="258.1" width="375.2" height="13.9" fill="var(--marker)" /><rect data-at="n2" data-fx="sweep" x="43.5" y="306.1" width="313.5" height="13.9" fill="var(--marker)" />
 <text data-at="n1" data-fx="fade" x="48" y="174" style="font-size:34px">... nothing came to our attention that caused</text>
 <text data-at="n1" data-fx="fade" x="48" y="222" style="font-size:34px">us to believe that Bear Co. failed to comply</text>
 <text data-at="n1" data-fx="fade" x="48" y="270" style="font-size:34px">with the terms... insofar as they relate to</text>
 <text data-at="n1" data-fx="fade" x="48" y="318" style="font-size:34px">accounting matters.</text>
-<rect data-at="n3+0.3" data-fx="sweep" x="425.5" y="388.1" width="364.6" height="13.9" fill="var(--marker)" />
+<rect data-at="n3+0.3" data-fx="sweep" x="419.9" y="388.1" width="358.6" height="13.9" fill="var(--marker)" />
 <text data-at="n3" data-fx="fade" x="48" y="400" style="font-size:34px">However, our audit was not directed primarily</text>
 <text data-at="n3" data-fx="fade" x="48" y="448" style="font-size:34px">toward obtaining knowledge of such</text>
 <text data-at="n3" data-fx="fade" x="48" y="496" style="font-size:34px">noncompliance...</text>

@@ -3,6 +3,7 @@ number: 4.1
 title: Audit strategy and audit plan: // fix last year's file
 subtitle: What changed, and which paper does it go on?
 bear: books
+links: Planning the Audit: the chapter, practice questions, and a simulation
 question: MCQ-AUD-00177
 ---
 
@@ -53,7 +54,7 @@ note @nte Nature, timing, and extent ;; Of each procedure
 # Ask what is different this year
 timeline 0..12
 - @last 1.5 February ;; We find 3 sales in the wrong year
-- @sys 4.3 May 1 ;; Koala gets a new accounting system
+- @sys 4.3 May 1 ;; Koala gets // a new system
 - @cub 7.1 August 1 ;; Koala buys Cub Toys
 - @now 9.9 October ;; You open the file
 note @same And ask what did not change ;; Koala has the same bank, and the same two accounts.

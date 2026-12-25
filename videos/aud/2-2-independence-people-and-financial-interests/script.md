@@ -3,6 +3,7 @@ number: 2.2
 title: Independence 1: who is covered, // and what they may own
 subtitle: One firm, two offices, and ten shares each
 bear: camera
+links: Code of Professional Conduct: the chapter, practice questions, and a simulation
 question: MCQ-AUD-00016
 ---
 
@@ -91,7 +92,7 @@ What if you never wanted the shares? Vera's uncle dies, and he leaves her some P
 # Two circles of family
 tree
 - Eli, on the audit team
-  - @imm Immediate family ;; Spouse or equivalent, and dependents
+  - @imm Immediate family ;; Spouse or equivalent, // and dependents
     - @imm2 Treated ==like Eli==
   - @rel Close relatives ;; Parents, siblings, // and nondependent children
     - @key A key position at Polar

@@ -3,6 +3,7 @@ number: 5.5
 title: Management override: // three tests in every audit
 subtitle: What do you do when the boss can skip the rules?
 bear: flag
+links: Limitations of Controls and Management Override: the chapter, practice questions, and a simulation
 question: MCQ-AUD-00326
 ---
 
@@ -87,7 +88,7 @@ doc Journal entry 38,214 ;; Cub Entertainment
 - @c4 By | L. Reyes, accountant
 - @c5 Amount | $1,652,400
 [right]
-table tight Ask | What's odd
+table tight Ask | What would be odd
 - @c1 When? | After closing
 - @c2 Where? | Rarely used
 - @c3 Why? | No reason given

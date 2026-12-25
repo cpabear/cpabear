@@ -3,6 +3,7 @@ number: 4.5
 title: Materiality 1: // from a benchmark to a number
 subtitle: How big does a mistake have to be?
 bear: birthday-cake
+links: Materiality: the chapter, practice questions, and a simulation
 question: MCQ-AUD-00224
 ---
 
@@ -134,7 +135,7 @@ table A bad year at Grizzly | Reported | Correction | Corrected
 - (total) @n1 Income before taxes | $30,000 | @n2 ($50,000) | @n3! [g:($20,000)]
 note @hf Materiality: 0.5% of revenue, or $200,000 ;; The mistake is only a quarter of it
 --- @more
-# A small mistake can be material when it...
+# A small misstatement can be material when it...
 table What it does | Why you would want to know
 - @o1 Hides a broken loan covenant | <The bank could ask for its money
 - @o2 Is a fraud, or illegal | <Management may not be honest

@@ -3,6 +3,7 @@ number: 5.4
 title: The fraud triangle // and the clerk who paid himself
 subtitle: A reason, a chance, and an excuse
 bear: camera
+links: Fraud Risk: the chapter, practice questions, and a simulation
 question: MCQ-AUD-00258
 ---
 

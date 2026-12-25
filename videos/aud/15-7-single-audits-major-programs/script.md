@@ -34,7 +34,7 @@ note @c4 $1,000,000 or more ;; Federal money spent in the year
 note @c5 Who it covers ;; Governments, colleges, and nonprofits, but not businesses
 ```
 
-First, who needs a single audit at all? Forget Bruin for a second, and take a small nonprofit, Cub Community Kitchen. [c1] It was awarded a federal grant of $2.4 million. [c2] So far, $1.3 million has come in. [c3] And this year, it spent $900,000. [c4] The rule is $1,000,000 or more of federal money, and it only looks at what you spent. So the kitchen doesn't need one this year. Next year, it might. [c5] It's for states, cities, tribes, colleges, and nonprofits, and not for a business that's out to make a profit. And it doesn't matter if the money came through your state first. If you ran the program, it's federal money that you spent.
+First, who needs a single audit at all? Forget Bruin for a second, and take a small nonprofit, Cub Community Kitchen. [c1] It was awarded a federal grant of $2.4 million. [c2] So far, $1.3 million has come in. [c3] And this year, it spent $900,000. [c4] The rule is $1,000,000 or more of federal money, and it only looks at what you spent. So the kitchen doesn't need one this year. Next year, it might. [c5] The rule is for states, cities, tribes, colleges, and nonprofits, and not for a business that's out to make a profit. And it doesn't matter if the money came through your state first. If you ran the program, it's federal money that you spent.
 
 ## What Bruin spent (list)
 
@@ -160,7 +160,7 @@ list ticks
 - @g3 No material weakness, and no going concern doubt
 - @g4 No serious trouble in any Type A program
 [right]
-note @g5 A low-risk auditee ;; 20% of $20 million is $4 million, and two programs cover it
+note @g5 A low-risk auditee ;; 20% is $4 million here, and two programs cover it
 ```
 
 There's a break for groups that keep out of trouble. It's called being a low-risk auditee, and you have to earn it in each of the last two years. [g1] You had your single audits, and you filed them on time. [g2] Your opinions were clean. [g3] There wasn't a material weakness, or any doubt that you'd stay in business. [g4] And none of your Type A programs had serious trouble. Bruin doesn't get this, because of that qualified opinion at the health centers. [g5] If it did, it'd only have to cover 20%. That's $4 million, and our first two programs would've been enough. Notice what it changes, though. It changes how much we cover. It doesn't move the Type A line at all.

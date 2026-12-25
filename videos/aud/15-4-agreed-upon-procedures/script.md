@@ -18,7 +18,7 @@ svg h=330
 <rect x="0" y="0" width="811" height="320" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="48" y="76" class="ax" style="font-size:36px">Draft report to Kodiak Bank</text>
 <path class="gr" d="M48 112H763" />
-<rect data-at="why" data-fx="sweep" x="272.9" y="175.4" width="361.1" height="14.8" fill="var(--marker)" />
+<rect data-at="why" data-fx="sweep" x="270.1" y="175.4" width="354.5" height="14.8" fill="var(--marker)" />
 <text x="48" y="188" style="font-size:36px">The balances appeared reasonable, except</text>
 <text x="48" y="238" style="font-size:36px">for a few small differences.</text>
 </g>
@@ -39,7 +39,7 @@ svg h=600
 <text data-at="none" data-fx="fade" x="840" y="570" text-anchor="middle">No opinion, no conclusion, and no assurance</text>
 ```
 
-Here's who's involved. [bk] Kodiak Bank may lend money to [pa] Panda Industries. Panda's customers owe it $240,000, and the bank wants to know if it can rely on that list. It doesn't need an audit. It has a couple of specific questions, so it hires [us] us to go and look. That's an agreed-upon procedures engagement. [eng] The bank is the engaging party. It agrees to the steps, and it acknowledges that they're right for what it needs. [res] Panda is the responsible party, because these are its receivables. [ind] So who do we have to be independent of? Only Panda. Not the bank. That one surprises people. [none] And what does the bank get from us? No opinion, no conclusion, and no assurance. It gets a list of what we did, and what we found.
+Here's who's involved. [bk] Kodiak Bank may lend money to [pa] Panda Industries. Panda has a list of what its customers owe, $240,000 in all, and the bank wants to know if it can rely on it. It doesn't need an audit. It has a couple of specific questions, so it hires [us] us to go and look. That's an agreed-upon procedures engagement. [eng] The bank is the engaging party. It agrees to the steps, and it acknowledges that they're right for what it needs. [res] Panda is the responsible party, because these are its receivables. [ind] So who do we have to be independent of? Only Panda. Not the bank. That one surprises people. [none] And what does the bank get from us? No opinion, no conclusion, and no assurance. It gets a list of what we did, and what we found.
 
 ## Say exactly what you'll do (steps)
 
@@ -64,7 +64,7 @@ table tight Customer | Panda's list | Invoices | Difference
 - @d5 Polar Inc. | 9,300 | 7,000 | 2,300
 ```
 
-So we do those two things, and nothing else. The aging schedule adds up, and it agrees with the ledger. Then we take the 30 balances. 25 of them match the invoices, and five don't. [d1] Koala is off by $40. [d2] Cub, by $60. [d3] Grizzly, by $95. [d4] Sloth, by $180. [d5] And Polar's balance is too high by $2,300. What does that mean for the loan? We don't say. That's for the bank to decide.
+So we do those two things, and nothing else. The aging schedule adds up, and it agrees with the ledger. Then we take the 30 balances. 25 of them match the invoices, and five don't. [d1] Koala is off by $40. [d2] Cub, by $60. [d3] Grizzly, by $95. [d4] Sloth, by $180. [d5] And Polar, by $2,300. What does that mean for the loan? We don't say. That's for the bank to decide.
 
 ## Cross it out (rewrite)
 
@@ -134,16 +134,16 @@ svg h=650
 <rect x="0" y="0" width="811" height="640" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="405" y="60" text-anchor="middle" font-weight="500">Independent Accountant's Report</text>
 <path class="gr" d="M40 90H771" />
-<rect data-at="a1+0.3" data-fx="sweep" x="560.5" y="180.8" width="186.3" height="13.1" fill="var(--marker)" /><rect data-at="a1+0.3" data-fx="sweep" x="210.6" y="222.8" width="302.6" height="13.1" fill="var(--marker)" />
+<rect data-at="a1+0.3" data-fx="sweep" x="551.8" y="180.8" width="182.9" height="13.1" fill="var(--marker)" /><rect data-at="a1+0.3" data-fx="sweep" x="207.5" y="222.8" width="297.8" height="13.1" fill="var(--marker)" />
 <text data-at="a1" data-fx="fade" x="40" y="150">Kodiak Bank has agreed to and acknowledged</text>
 <text data-at="a1" data-fx="fade" x="40" y="192">that the procedures performed are appropriate...</text>
 <text data-at="a1" data-fx="fade" x="40" y="234">This report may not be suitable for any other</text>
 <text data-at="a1" data-fx="fade" x="40" y="276">purpose.</text>
-<rect data-at="a2+0.3" data-fx="sweep" x="652.4" y="374.8" width="104" height="13.1" fill="var(--marker)" /><rect data-at="a2+0.3" data-fx="sweep" x="35.5" y="416.8" width="583.3" height="13.1" fill="var(--marker)" />
+<rect data-at="a2+0.3" data-fx="sweep" x="642" y="374.8" width="102.5" height="13.1" fill="var(--marker)" /><rect data-at="a2+0.3" data-fx="sweep" x="35.5" y="416.8" width="573.9" height="13.1" fill="var(--marker)" />
 <text data-at="a2" data-fx="fade" x="40" y="344">We were not engaged to and did not conduct an</text>
 <text data-at="a2" data-fx="fade" x="40" y="386">examination or review... Accordingly, we do not</text>
 <text data-at="a2" data-fx="fade" x="40" y="428">express such an opinion or conclusion.</text>
-<rect data-at="a3+0.3" data-fx="sweep" x="35.5" y="484.8" width="628.9" height="13.1" fill="var(--marker)" />
+<rect data-at="a3+0.3" data-fx="sweep" x="35.5" y="484.8" width="618.7" height="13.1" fill="var(--marker)" />
 <text data-at="a3" data-fx="fade" x="40" y="496">Had we performed additional procedures, other</text>
 <text data-at="a3" data-fx="fade" x="40" y="538">matters might have come to our attention that</text>
 <text data-at="a3" data-fx="fade" x="40" y="580">would have been reported to you.</text>
@@ -174,8 +174,8 @@ countdown
 # The first and the third are facts
 table | Finding?
 - "We found no exceptions." | <@o1 Yes
-- "The differences were not significant." | <@o2 No, who says so?
-- "Two unit costs were above the invoice price, by $1.20 and $0.85." | <@o3 Yes
+- "The differences were not significant." | <@o2 No, a judgment
+- "Two unit costs were above the // invoice price, by $1.20 and $0.85." | <@o3 Yes
 - "The records were generally in good order." | <@o4 No, a conclusion
 ```
 

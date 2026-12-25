@@ -115,7 +115,7 @@ table Who goes to Bear | As its | Hours | Caught by the rule?
 - @w1 A senior | Plant manager | 300 | @w1b No: not that kind of job
 - @w2 A staff auditor | Controller | 9 | @w2b No: 10 or fewer
 - (hl@w3b) @w3 The quality reviewer | CFO | 7 | @w3b Yes, at any number of hours
-note @cut And everybody cuts the money ties ;; No say in the firm, no capital in it, and only fixed payments
+note @cut Anybody taking an accounting job cuts their ties ;; No say in the firm, no capital in it, and only fixed payments
 ```
 
 That rule doesn't catch everybody. Look at the job first. [w1] A senior who goes to run a plant [w1b] isn't covered, because a plant manager doesn't shape the statements. It's for jobs like CEO, CFO, or controller. Then look at the hours. [w2] A staff auditor who did nine hours in that year [w2b] isn't covered either. The line is 10. [w3] But that doesn't help the two people at the top. The lead partner and the quality reviewer [w3b] are covered even if they only did seven. [cut] And there's a second rule, with no clock at all. Anybody who leaves the firm for an accounting job at the client has to cut their ties. They can't have a say in the firm, or any capital in it. And with narrow exceptions, all that it can pay them is a fixed retirement, already funded.

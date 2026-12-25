@@ -42,7 +42,7 @@ flow
 - (end) @c4 Don't test them. Report them. ;; Control risk goes to the maximum
 ```
 
-Next, the controls. In an audit of financial statements, you can often leave them alone, and just test the numbers. Here, you can't. [c1] For each of those rules, [c2] we have to plan on low control risk, and then test the controls. There's one way out. If the controls probably don't work, there's no point in testing them. [c4] We report them as a deficiency, put control risk at the maximum, and think about testing more of the spending. That's what happens here. The program has a new manager, who approves their own purchases. Nobody else looks.
+Next, the controls. In an audit of financial statements, you can often skip testing them, and just test the numbers. Here, you can't. [c1] For each of those rules, [c2] we have to plan on low control risk, and then test the controls. There's one way out. If the controls probably don't work, there's no point in testing them. [c4] We report a significant deficiency or a material weakness, put control risk at the maximum, and think about testing more of the spending. That's what happens here. The program has a new manager, who approves their own purchases. Nobody else looks.
 
 ## One payment at a time (items)
 
@@ -90,7 +90,7 @@ svg h=700
 <text data-at="s4" data-fx="fade" x="40" y="464">Of $150,000 tested, $9,000 was not allowed, not</text>
 <text data-at="s4" data-fx="fade" x="40" y="506">supported, or not reasonable. The manager</text>
 <text data-at="s4" data-fx="fade" x="40" y="548">approved their own purchases.</text>
-<rect data-at="s5+0.3" data-fx="sweep" x="35.5" y="588.8" width="372.5" height="13.1" fill="var(--marker)" />
+<rect data-at="s5+0.3" data-fx="sweep" x="35.5" y="588.8" width="366.5" height="13.1" fill="var(--marker)" />
 <text data-at="s5" data-fx="fade" x="40" y="600">Questioned costs: $9,000</text>
 <rect data-at="s6+0.3" data-fx="sweep" x="35.5" y="640.8" width="287" height="13.1" fill="var(--marker)" />
 <text data-at="s6" data-fx="fade" x="40" y="652">Repeat finding: No</text>
@@ -133,7 +133,7 @@ table The report | Does it give an opinion?
 - @o4 Internal control over compliance | <No, just what we found
 ```
 
-So what does Bruin get from us in the end? Four reports. [o1] The first is on the financial statements, and it also says whether the SEFA is fairly stated in relation to them. That's an opinion. [o2] The second is the Yellow Book report. It's on internal control and compliance for the statements, and it doesn't have an opinion. [o3] The third is on compliance for each major program, and it does. [o4] And the fourth is on the controls over that compliance. No opinion there, either. It's usually combined with the third one. If you mix them up, ask yourself two things. Is it about controls? Then there's no opinion. Is it from the Yellow Book? No opinion.
+So what does Bruin get from us in the end? Four reports. [o1] The first is on the financial statements, and it also says whether the SEFA, Bruin's list of what it spent, is fairly stated in relation to them. That's an opinion. [o2] The second is the Yellow Book report. It's on internal control and compliance for the statements, and it doesn't have an opinion. [o3] The third is on compliance for each major program, and it does. [o4] And the fourth is on the controls over that compliance. No opinion there, either. It's usually combined with the third one. If you mix them up, ask yourself two things. Is it about controls? Then there's no opinion. Is it from the Yellow Book? No opinion.
 
 ## Sending it in (filing)
 
@@ -172,8 +172,8 @@ Now here's a county at the end of its single audit. Its auditor has already give
 ## The answer (answer)
 
 ```screen
-# Look for the one that isn't about controls
-[left 47]
+# Two are about controls, and one is just a list
+[left 54]
 table What it's about | An opinion?
 - @x1 The Yellow Book | <No
 - @x2 Controls | <No

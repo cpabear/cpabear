@@ -52,7 +52,7 @@ flow
 - @fin (end) A subsequently discovered fact: we have to respond
 ```
 
-Does every phone call count? No. There are two tests. [q1] First, did it exist on the date of our report? Let's say that the controller calls because a warehouse burned down yesterday. That's bad news, but it wasn't true on March 5. There was nothing for us to miss. [a1] We have no duty to act on it. [q2] Second, if we'd known about it then, might it have changed our report? [a2] A $300 mistake wouldn't have. Now try the made-up customer. It was made up on March 5, too, and $300,000 is material to Bear. So it passes both tests. [fin] That's called a subsequently discovered fact, and we have to respond to it. Bear isn't a public company, so these are the AICPA's rules. The PCAOB's work the same way.
+Does every phone call count? No. There are two tests. [q1] First, did it exist on the date of our report? Let's say that the controller calls because a warehouse burned down yesterday. That's bad news, but it wasn't true on March 5. There was nothing for us to miss. [a1] And now that the report is out, we have no duty to act on it. [q2] Second, if we'd known about it then, might it have changed our report? [a2] A $300 mistake wouldn't have. Now try the made-up customer. It was made up on March 5, too, and $300,000 is material to Bear. So it passes both tests. [fin] That's called a subsequently discovered fact, and we have to respond to it. Bear isn't a public company, so these are the AICPA's rules. The PCAOB's work the same way.
 
 ## Before the report goes out (before)
 
@@ -97,7 +97,7 @@ note @costs One date costs more work ;; More questions, more minutes, new letter
 note @usual Dual dating is the usual choice ;; We answer for one note
 ```
 
-So how do you date it again? [firm] Here's the end of our report. [one] We can leave March 5 where it is, [two] and add, "except for Note 15, as to which the date is March 10." [why] It's called dual dating. [reach] The date tells the reader how far our work reaches. [dg] With two dates, nearly everything still stops at March 5. [dn] Only the new note goes to March 10. [all] Or we could put one date on the whole report, March 10. But then we're saying that we searched for everything up to March 10. [costs] So we'd have to ask the questions again, read any new minutes, get a new representation letter, and usually hear from the lawyer again. [usual] That's why most auditors dual date. The extra work stops at one note.
+So how do you date it again? [firm] Here's the end of our report. [one] We can leave March 5 where it is, [two] and add, "except for Note 15, as to which the date is March 10." [why] It's called dual dating. We could do the same for something brand new, like a flood on March 9, if Bear adds a note about it before the report goes out. [reach] The date tells the reader how far our work reaches. [dg] With two dates, nearly everything still stops at March 5. [dn] Only the new note goes to March 10. [all] Or we could put one date on the whole report, March 10. But then we're saying that we searched for everything up to March 10. [costs] So we'd have to ask the questions again, read any new minutes, get a new representation letter, and usually hear from the lawyer again. [usual] That's why most auditors dual date. The extra work stops at one note.
 
 ## After the report goes out (after)
 
@@ -141,10 +141,10 @@ table tight Date | What we learn
 countdown
 --- @done
 # Ask what was true on March 5
-table | True on March 5? | So we
-- @s1 The loan | @y1 Yes, and we still have the report | @w1 Revise, or modify the opinion
-- @s2 The flood | @y2 No | @w2 Do nothing
-- @s3 The count | @y3 Yes, and the bank has the report | @w3 See that readers are told
+table | True on March 5? | What happens
+- @s1 The loan | @y1 Yes, and we still have the report | @w1 Bear revises, or we modify
+- @s2 The flood | @y2 No | @w2 No duty to act
+- @s3 The count | @y3 Yes, and the bank has the report | @w3 Bear restates, and tells readers
 ```
 
 Your turn. We learn three things about Bear, and all of them are material. Our report still has the same dates. [p1] On March 9, we learn that the bank called Bear's loan on March 1. [p2] On March 20, we hear about a flood, two days before. [p3] And on May 2, we find out that a truckload of goods was counted twice at year-end. Which ones do we have to act on, and how? [stop] Stop the video here, and work it out. [pause 8] [done] Look at what was true on March 5. [s1] The bank had already called the loan, [y1] and our report hasn't gone out. [w1] So Bear revises, or we modify our opinion. [s2] The flood hadn't happened yet. [y2] [w2] We have no duty to act. [s3] The goods were counted twice on December 31, so that was true on March 5. [y3] But now the bank has our report. [w3] So Bear restates, and the people who are relying on the old one have to be told.
@@ -161,7 +161,7 @@ recap
 - @r5 One new note | Dual date the report
 ```
 
-So here's the whole line. [r1] Up to the date of our report, we search. [r2] After that, we only respond, and only to things that were already true by then. [r3] If the report hasn't gone out, Bear revises, or we modify the opinion. [r4] If it has gone out, the statements have to be fixed, and the readers have to know. [r5] And if one note is all that changed, dual date it.
+So here's the whole line. [r1] Up to the date of our report, we search. [r2] After that, we stop searching, but we respond to what was already true by then. [r3] If the report hasn't gone out, Bear revises, or we modify the opinion. [r4] If it has gone out, the statements have to be fixed, and the readers have to know. [r5] And if one note is all that changed, dual date it.
 
 ## Your turn (question)
 
