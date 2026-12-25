@@ -501,38 +501,33 @@ And $50,000 would be right only if
 Polar had failed the first step.
 
 113
-00:06:35,280 --> 00:06:37,920
-That's the last of the income tax videos.
-
-114
-00:06:37,920 --> 00:06:43,360
+00:06:35,280 --> 00:06:40,640
 Two steps, one table, and you stop
 at the first number over 50%.
 
-115
-00:06:43,360 --> 00:06:47,896
+114
+00:06:40,800 --> 00:06:45,336
 The full chapter is free on cpabear.com,
 along with practice questions,
 
-116
-00:06:47,896 --> 00:06:52,243
+115
+00:06:45,336 --> 00:06:49,683
 and a simulation that takes you
 through a valuation allowance and an
 
-117
-00:06:52,243 --> 00:06:53,920
+116
+00:06:49,683 --> 00:06:51,280
 uncertain position.
 
+117
+00:06:51,440 --> 00:06:54,160
+That's all the income tax rules you need.
+
 118
-00:06:53,920 --> 00:06:58,300
-In the next video, we'll look at what
-happens when a company changes its
+00:06:54,160 --> 00:06:58,240
+In the next video, we'll put them
+to work on four short problems.
 
 119
-00:06:58,300 --> 00:07:02,080
-accounting, and when it has to
-go back and change the past.
-
-120
-00:07:02,080 --> 00:07:03,164
+00:06:58,240 --> 00:06:59,239
 See you there.

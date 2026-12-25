@@ -3,7 +3,7 @@ number: 2.6
 title: Cash flows 1: operating, // investing, or financing?
 subtitle: Three buckets, and the items that land in the wrong one
 bear: piggy
-question: MCQ-FAR-01001
+question: MCQ-FAR-01054
 ---
 
 ## Three theaters (hook)
@@ -158,29 +158,29 @@ Here it is on one screen. [r1] Interest, paid or received, and taxes: [r1b] oper
 
 ## Your turn (question)
 
-Now you try one. This question is from the book. Before you can sort Bear Co.'s cash flows, you need to know how much of a change the statement has to explain. So go down the balance sheet, and decide what counts. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one. This question is from the book. Panda Industries gets one check from its insurance company, and it's for two different things. Think about what each part replaces. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Bear: $20,000 to explain
-[left 56]
-stack max=180 January 1
-- @c1 gray 120 $120,000 ;; Cash, equivalents
-- @r1 green 40 $40,000 ;; Restricted
-stack max=180 December 31
-- @c2 gray 150 $150,000 ;; Cash, equivalents
-- @r2 green 30 $30,000 ;; Restricted
-eq @d $180,000 - $160,000 | @ok **= $20,000**
+# Panda: $150,000 operating, $320,000 investing
+[left 54]
+stack max=470 One check for $470,000
+- @inv gray 150 $150,000 ;; Operating
+- @wh green 320 $320,000 ;; Investing
+stack max=470 The warehouse, for $320,000
+- @bv gray 260 $260,000 ;; Carrying amount
+- @gain gray 60 $60,000 ;; Gain
+text @all All $320,000 is cash that came in
 [right]
 answers
-- @ok $20,000
-- @w1 $30,000 ;; Leaves out restricted cash
-- @w2 $45,000 ;; Counts the stock
-- @w3 $85,000 ;; Net income
+- @w1 $0; $470,000 ;; Follows the bigger part
+- @w2 $150,000; $260,000 ;; Uses the carrying amount
+- @ok $150,000; $320,000
+- @w3 $470,000; $0 ;; Uses the default
 ```
 
-Three things count: cash, cash equivalents, and restricted cash. [c1] On January 1, Bear has $120,000 of the first two, [r1] and $40,000 that's restricted under a loan agreement. That's $160,000. [c2] On December 31, it has $150,000, [r2] and $30,000 that's restricted. That's $180,000. [d] So take one from the other, [ok] and the statement has $20,000 to explain. Now the wrong answers. [w1] $30,000 leaves out the restricted cash. That went down by $10,000, and it belongs in the total. [w2] $45,000 counts Bear's investments in stock. Those went up by $25,000, but stock isn't a cash equivalent. If Bear bought more of it, that's an investing outflow, so it helps to explain the change. It isn't part of it. [w3] And $85,000 is net income. That tells you what Bear earned, not how much its cash went up.
+It's one check, but it doesn't have to go in one section. Ask what each part was for. $150,000 replaces inventory. Buying and selling that is Panda's everyday business, [inv] so that part is operating. The other $320,000 replaces a warehouse. That's a long-term asset, so it goes where the cash from selling the warehouse would go: [wh] investing. What about the $260,000? [bv] That's what the warehouse was carried at, [gain] so there's a $60,000 gain. But the statement doesn't care about either one. [all] It shows the cash that came in, all $320,000. [ok] So it's $150,000 operating, and $320,000 investing. Now the wrong answers. [w1] The first one puts the whole check in investing, because the warehouse is the bigger part. [w2] The second one splits it, but it stops at the carrying amount, and leaves out the gain. [w3] And the last one puts everything in operating. Operating is the default, but only for cash that isn't investing or financing. The warehouse is investing.
 
 ## Where to go next (outro)
 

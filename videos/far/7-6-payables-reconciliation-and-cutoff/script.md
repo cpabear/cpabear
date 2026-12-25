@@ -156,16 +156,16 @@ Now you try one from the book. Grizzly Inc. mailed a check in one year, and reco
 ```screen
 # Both are $12,000 too high
 [left 52]
-table fit In December | Cash | Payables
-- @a What happened | @a1 $(12,000) | $(12,000)
-- @b What Grizzly recorded | @b1 $0 | $0
+table fit In Year 2 | Cash | Payables
+- @a Paid | @a1 $(12,000) | $(12,000)
+- @b Recorded | @b1 $0 | $0
 - @ok (total) (hl@ok) Too high by | $12,000 | $12,000
 [right]
 answers
 - @x1 Overstated; no effect ;; Misses the payable
 - @x2 No effect; overstated ;; Uses the bank's cash
 - @ok Overstated; overstated
-- @x3 Understated; understated ;; Recorded in December, but never mailed
+- @x3 Understated; understated ;; The opposite error
 ```
 
 A check pays the vendor when it leaves the building, and this one left on December 30. So that's the date that matters. [a] In December, Grizzly paid $12,000. [a1] Cash went down, and what it owed went down, too. [b] But the books don't show that until January. [b1] On December 31, nothing's been recorded. [ok] So cash and payables are both $12,000 too high. Now the wrong answers. [x1] The first one sees that the cash is gone, but forgets that the bill is paid. [x2] The second one looks at the bank, where the money was still sitting at year-end. But cash on the balance sheet comes from the books. The check is only outstanding. [x3] And the last one has it backward. That's what happens when a check is recorded in December, but stays in the office until January.

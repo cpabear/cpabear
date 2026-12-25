@@ -3,6 +3,7 @@ number: 3.3
 title: The allowance for // credit losses (CECL)
 subtitle: From the aging schedule to the entry
 bear: watering-can
+question: MCQ-FAR-00185
 links: Cash and Receivables: the chapter, practice questions, and simulations
 ---
 
@@ -146,29 +147,29 @@ Here it is on one screen. [r1] An aging schedule, or a single rate, [r1b] gives 
 
 ## Your turn (question)
 
-Now you try one from the book. It has everything we just used: a beginning balance, write-offs, a recovery, and an aging schedule. Draw the account first. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book, with no numbers this time. It has two parts: when does Bear Co. first record a loss, and how much of the loss? Both parts of your answer have to be right. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Grizzly: $27,000
-[left 56]
-tacct Allowance for credit losses
-- @s1 right Start | 20,000
-- @s2 left Write-offs | 26,000
-- @s3 right Recoveries | 4,000
-- @ok right ==@ok+0.4 Expense== | 27,000
-- @s4 right (total) End | 25,000
-text @s5 Before the adjustment, it has a **$2,000 debit** balance.
-[right]
+# Four choices, and four moments
+timeline 0..10
+- @d1 0 The sale ;; Bear records a receivable
+- @d2 3.5 Past due ;; 30 days later
+- @d3 6.8 Probable ;; A loss is likely
+- @d4 10 Failure ;; Bear writes it off
+- @life span green 0..10 Lifetime expected losses, recorded on day one
+text @same The sale and its expected losses land in **the same year**
+--- @ans
+# When the receivable is recognized
 answers
-- @x1 $22,000 ;; Direct write-off method
-- @x2 $25,000 ;; That is the balance
-- @ok $27,000
-- @x3 $31,000 ;; Leaves out the recoveries
+- @x1 When a loss on the receivable becomes probable... ;; The rule before CECL
+- @x2 When the customer fails to pay... ;; The direct write-off method
+- @x3 When the receivable becomes past due... ;; The right losses, but too late
+- @ok When the receivable is recognized... ;; Lifetime losses, from day one
 ```
 
-Put it all in the account. [s1] It opens at $20,000. [s2] Write-offs take out $26,000, [s3] and recoveries put back $4,000. [s5] Add those up, and you have a debit balance of $2,000. [s4] The aging schedule says that it has to end at $25,000. [ok] So the expense is $27,000. That's $2,000 to get back to zero, and then $25,000. Now the wrong answers. [x1] $22,000 is just the write-offs less the recoveries, as if there were no allowance at all. [x2] $25,000 mistakes the ending balance for the expense. [x3] And $31,000 forgets that the recoveries went back into the account.
+Each choice is really a moment in the life of one receivable, so put them on a line. [d1] Bear makes a sale, and records a receivable. [d2] If the customer doesn't pay in 30 days, it's past due. [d3] After a while, a loss looks probable. [d4] And in the end, the customer fails, and Bear writes off the account. CECL doesn't wait for any of that. [life] On the very first day, Bear records the losses that it expects over the receivable's whole life, [same] so they land in the same year as the sale. [ans] So here are the choices. [x1] Waiting for a loss to become probable was the old rule. CECL has no such test. [x2] Waiting for the customer to fail is the direct write-off method, and that puts the loss in the wrong year. [x3] The third one has the right amount, lifetime losses, but the wrong day. By the time an account is past due, Bear should have recorded a loss already. [ok] And that leaves the last one: on the day it's recognized, for the losses over its lifetime. Even a receivable that isn't due yet gets an allowance. That's why the first row of the aging schedule had a 1% rate.
 
 ## Where to go next (outro)
 

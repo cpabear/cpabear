@@ -3,6 +3,7 @@ number: 4.1
 title: Whose inventory is it? // Shipping terms and consignment
 subtitle: Do not ask where the goods are. Ask who owns them
 bear: biplane
+question: MCQ-FAR-00210
 links: Inventory: the chapter, practice questions, and simulations
 ---
 
@@ -156,30 +157,26 @@ Here it is on one screen. [r1] On the road, FOB shipping point, [r1b] it's the b
 
 ## Your turn (question)
 
-Now you try one from the book. It has a count, and four shipments that the count missed. For each one, ask whose it is, not where it is. And read the first sentence twice. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. There's nothing on the road this time. All four groups of goods are sitting in Panda's own warehouse, but only one of them belongs in Panda's inventory. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Bear Co.: $535,000
-[left 58]
-table tight What Bear has | Cost
-- @a0 The count | $500,000
-- @a1 Held on consignment | (35,000)
-- @a2 Bought, FOB shipping point | 40,000
-- @a3 Bought, FOB destination | 0
-- @a4 Sold, FOB destination | 18,000
-- @a5 Out on consignment | 12,000
-- @ok (total) Inventory | $535,000
-[right]
+# Two questions for anything in the building
+flow
+- @f1 Does somebody else own it? | Yes > Leave it out
+- @f2 Billed and held, // with all four conditions true? | Yes > Leave it out
+- @f3 (end) It is Panda's inventory
+--- @ans
+# Panda's: the goods it can still ship elsewhere
 answers
-- @x1 $495,000 ;; Misses the $40,000 bought
-- @x2 $517,000 ;; Misses the $18,000 sold
-- @x3 $523,000 ;; Misses the $12,000 at the retailer
-- @ok $535,000
+- @x1 Goods billed to a customer at its request, set aside... ;; All four conditions are true
+- @x2 Goods another manufacturer consigned... ;; Panda is only the consignee
+- @x3 Goods a customer sent back... ;; They still belong to the customer
+- @ok Goods billed to a customer at its request but still... ;; The fourth condition fails
 ```
 
-[a0] Start with the count, $500,000. [a1] That first sentence says that $35,000 of it is on consignment from another company. Bear is only the consignee, so take it out. [a2] The $40,000 it bought FOB shipping point left on December 29, so it's Bear's. Add it. [a3] The $25,000 it bought FOB destination didn't arrive until January, so it's still the supplier's. Nothing to add. [a4] The $18,000 it sold FOB destination hasn't been delivered yet, so it's still Bear's. [a5] And the $12,000 at the retailer hasn't been sold, so that's Bear's, too. [ok] That comes to $535,000. Now the wrong answers. Each one is missing one item. [x1] $495,000 leaves out the goods on their way in. [x2] $517,000 leaves out the goods on their way to a customer. [x3] And $523,000 leaves out the goods at the retailer. So go through the list one line at a time, and give every line an answer, even when the answer is zero.
+A count would pick up all four, because they're all in the building. So ask two questions. [f1] First, does somebody else own the goods? If so, they come out, wherever they are. [f2] Second, has Panda billed a customer, and held on to the goods? Then check the four conditions. If they're all true, the goods are the customer's. [f3] If not, they're still in Panda's inventory. [ans] Now take the choices in order. [x1] The first group is billed at the customer's request, set aside in its name, and ready to ship. That's a good bill-and-hold sale, so those goods belong to the customer. [x2] The second group is on consignment, and Panda is only the consignee. Those belong to the other manufacturer. [x3] The third group came back for repairs. The customer bought those goods, and it's getting them back in January, so they were never Panda's to count. [ok] That leaves the last one. These were billed at the customer's request, too, but Panda can still use them for somebody else's order. So the customer doesn't control them yet, and Panda does. One condition fails, and that's enough.
 
 ## Where to go next (outro)
 

@@ -454,115 +454,115 @@ And every time, the other
 side is income tax expense.
 
 102
-00:06:07,371 --> 00:06:09,451
+00:06:07,371 --> 00:06:09,447
 Now you try one from the book.
 
 103
-00:06:09,451 --> 00:06:13,771
-This one has a rate change, and
-it's a liability this time.
+00:06:09,447 --> 00:06:14,407
+It goes back to the second question,
+whether the asset will ever be used.
 
 104
-00:06:13,771 --> 00:06:18,011
-Before you start, sort out which
-rate goes with which year.
+00:06:14,407 --> 00:06:17,167
+Kodiak has four pieces of evidence.
 
 105
-00:06:18,011 --> 00:06:20,509
-Stop the video here, and work it out.
+00:06:17,167 --> 00:06:19,927
+Three of them help, and one doesn't.
 
 106
-00:06:29,209 --> 00:06:32,009
-Start with the balance
-at the end of the year.
+00:06:19,927 --> 00:06:22,437
+Stop the video here, and work it out.
 
 107
-00:06:32,009 --> 00:06:38,849
-The whole $90,000 reverses in Year
-3 or later, when the rate is 25%.
+00:06:31,137 --> 00:06:34,946
+To use the asset, Kodiak
+needs taxable income.
 
 108
-00:06:38,849 --> 00:06:43,129
-So the liability is $22,500.
+00:06:34,946 --> 00:06:38,706
+So for each one, ask whether
+it helps to find some.
 
 109
-00:06:43,129 --> 00:06:46,649
-At the start of the year, it was $12,000.
+00:06:38,866 --> 00:06:43,074
+When taxable differences reverse,
+they bring in taxable income,
 
 110
-00:06:46,649 --> 00:06:52,729
-The change is $10,500, and
-that's the deferred tax expense.
+00:06:43,074 --> 00:06:45,586
+and the deductions can go against it.
 
 111
-00:06:52,729 --> 00:06:57,821
-$7,500 of it is the new difference,
-and $3,000 is the old one,
+00:06:45,586 --> 00:06:46,786
+That helps.
 
 112
-00:06:57,821 --> 00:07:01,049
-measured again at the higher rate.
+00:06:46,786 --> 00:06:50,946
+A plan to use the benefit
+before it expires helps, too.
 
 113
-00:07:01,049 --> 00:07:02,809
-Now the wrong ones.
+00:06:50,946 --> 00:06:55,906
+So does taxable income in earlier
+years, wherever a carryback is allowed.
 
 114
-00:07:02,809 --> 00:07:09,049
-$6,000 keeps the old rate, 20%, but
-that's only for this year's return.
+00:06:55,906 --> 00:06:59,346
+But losses in recent years
+point the other way.
 
 115
-00:07:09,049 --> 00:07:12,682
-$7,500 uses the new rate
-for the new difference,
+00:06:59,346 --> 00:07:01,506
+And they're hard to argue with.
 
 116
-00:07:12,682 --> 00:07:15,209
-and leaves the old balance alone.
+00:07:01,506 --> 00:07:04,706
+A forecast says that
+Kodiak might make money.
 
 117
-00:07:15,209 --> 00:07:20,249
-And $22,500 is the
-balance, not the expense.
+00:07:04,706 --> 00:07:07,866
+The losses are something
+that it's already done.
 
 118
-00:07:20,249 --> 00:07:25,602
-The $400,000 of taxable income
-is only there for current tax.
+00:07:07,866 --> 00:07:11,340
+That's why this kind of evidence
+carries so much weight.
 
 119
-00:07:26,302 --> 00:07:30,719
+00:07:12,040 --> 00:07:16,457
 So a deferred tax asset is worth
 only what you'll really save,
 
 120
-00:07:30,719 --> 00:07:33,102
+00:07:16,457 --> 00:07:18,840
 at the rate you'll really pay.
 
 121
-00:07:33,102 --> 00:07:37,498
+00:07:18,840 --> 00:07:23,236
 The full chapter is free on cpabear.com,
 along with practice questions,
 
 122
-00:07:37,498 --> 00:07:40,462
+00:07:23,236 --> 00:07:26,200
 and a simulation with a rate change in it.
 
 123
-00:07:40,462 --> 00:07:43,662
+00:07:26,200 --> 00:07:29,400
 In the next video, we'll
 ask a harder question.
 
 124
-00:07:43,822 --> 00:07:46,527
+00:07:29,560 --> 00:07:32,266
 What if the IRS doesn't
 agree with a deduction
 
 125
-00:07:46,527 --> 00:07:48,942
+00:07:32,266 --> 00:07:34,680
 that the company has already taken?
 
 126
-00:07:49,102 --> 00:07:50,202
+00:07:34,840 --> 00:07:35,941
 See you there.

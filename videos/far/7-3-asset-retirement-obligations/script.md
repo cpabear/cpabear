@@ -148,20 +148,23 @@ Now you try one from the book. Panda Industries has four duties to clean up or t
 
 ```screen
 # The leak is not an ARO
-[left 50]
-table The duty | ARO | Remediation
-- @a1 Comes from | Normal use | @a2 Something // going wrong
-- @b1 Its cost | Added to // the asset | @b2 An expense
-- @c1 Expensed | Over the // asset's life | @c2 When it is probable // and estimable
+[left 46]
+table fit The duty | Comes from
+- @x1 Capping the landfill | Normal use
+- (hl@ok) @ok Cleaning up the leak | A mishap
+- @x2 Taking down the plant | Normal use
+- @x3 Removing the platform | Normal use
+text @b1 **ARO:** add the cost to the asset
+text @b2 **Remediation:** expense it
 [right]
 answers
-- @x1 Capping a landfill... ;; Its permit requires it
+- @x1 Capping a landfill... ;; An ARO: it fills up in normal use
 - @ok Cleaning up solvent that leaked...
-- @x2 Dismantling a nuclear plant... ;; The law requires it
-- @x3 Removing an offshore platform... ;; The lease requires it
+- @x2 Dismantling a nuclear plant... ;; An ARO: its normal life is over
+- @x3 Removing an offshore platform... ;; An ARO: a lease can create the duty
 ```
 
-All four are legal duties, so that won't help you. Look at where each one comes from. [a1] An ARO comes from using an asset the way it's meant to be used. [a2] Remediation is for when something goes wrong. [ok] And a tank that leaks solvent is something going wrong. That's the one. [b1] For an ARO, Panda adds the cost to the asset, [c1] and it turns into expense over the asset's life. [b2] The cost of cleaning up a leak never goes on an asset. [c2] It's an expense as soon as it's probable, and Panda can estimate it. Now the others. [x1] A landfill fills up, and its permit says that it has to be capped. [x2] A nuclear plant reaches the end of its license, and the law says to take it down. [x3] And a lease ends, so the platform has to go. A contract can create the duty, too. Nothing went wrong in any of those three, so they're all AROs.
+All four are legal duties, so that won't help you. Look at where each one comes from. An ARO comes from using an asset the way it's meant to be used. [x1] A landfill fills up, and its permit says that it has to be capped. That's normal use. [ok] But a tank that leaks solvent is something going wrong. That's the one. [x2] A nuclear plant reaches the end of its license, and the law says to take it down. Normal use. [x3] And a lease ends, so the platform has to go. A contract can create the duty, too, and it's still normal use. So why does it matter? [b1] For an ARO, Panda adds the cost to the asset, and it turns into expense over the asset's life. [b2] The cost of a cleanup never goes on an asset. It's an expense, as soon as it's probable and Panda can estimate it.
 
 ## Where to go next (outro)
 

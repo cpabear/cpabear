@@ -3,6 +3,7 @@ number: 3.6
 title: Receivables rollforward: // ledger against subledger
 subtitle: Two records, and the balance they should both show
 bear: fishing
+question: MCQ-FAR-00930
 links: Reconciliations and Rollforwards: the chapter and practice questions
 ---
 
@@ -154,30 +155,27 @@ Here it is on one screen. When two records don't match, ask whose mistake it is.
 
 ## Your turn (question)
 
-Now you try one from the book. Panda has a ledger, a subledger, and three mistakes. For each one, decide which side it's on before you touch a number. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Polar Co.'s ledger is higher than its subledger this time. You have four possible mistakes. For each one, ask which record it changes, which way, and by how much. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Panda: $84,000
-[left 56]
-table tight
-- @s0 **General ledger** | **$87,600**
-- @s1 Payment sent to sales | (2,100)
-- @s2 Credit memo not posted | (1,500)
-- @ok (total) Corrected | $84,000
-- @t0 **Subledger** | **$84,900**
-- @t1 Invoice entered twice | (900)
-- @t2 (total) Corrected | $84,000
-[right]
+# Which mistake puts the ledger $1,700 higher?
+table The mistake | Ledger | Subledger | The ledger is
+- @a1 Credit memo, in the ledger only | (1,700) | Right | @a2 1,700 lower
+- @b1 Invoice twice in the subledger | Right | +850 | @b2 850 lower
+- @c1 Payment, in the ledger only | (850) | Right | @c2 850 lower
+- @d1 Credit memo posted as a debit | @d2 +1,700 | @d2 Right | @d3 **1,700 higher**
+--- @ans
+# Polar: the credit memo posted as a debit
 answers
-- @x1 $83,100 ;; Takes the $900 from the ledger
-- @ok $84,000
-- @x2 $84,900 ;; Trusts the subledger
-- @x3 $85,500 ;; Reverses the credit memo
+- @x1 A $1,700 credit memo... ;; The right size, but the wrong way
+- @x2 An $850 invoice... ;; Makes the subledger higher
+- @x3 An $850 customer payment... ;; Makes the ledger lower
+- @ok An $850 credit memo... ;; Up $850, when it should go down $850
 ```
 
-Do one side at a time. [s0] The ledger starts at $87,600. [s1] A customer paid $2,100, and the ledger put it in sales revenue, so the receivable is still sitting there. Take it out. [s2] The $1,500 credit memo never got to the ledger. Take that out, too. [ok] That's $84,000. [t0] Now check it against the subledger, at $84,900. [t1] One invoice is in there twice, so take out $900, [t2] and you're at $84,000 again. Now the wrong answers. [x1] $83,100 takes the $900 out of the ledger, where the invoice was right. [x2] $84,900 trusts the subledger, duplicate and all. [x3] And $85,500 takes the credit memo back from the customer, so that the two records agree. They would, and both would be wrong.
+Take them one at a time. [a1] A credit memo brings receivables down. If it only reached the ledger, [a2] the ledger would be $1,700 lower, not higher. [b1] An invoice entered twice makes the subledger too high by $850, [b2] so again, the ledger is the lower one. [c1] A payment brings receivables down, too. If it only reached the ledger, [c2] the ledger would be $850 lower. [d1] That leaves the last one. This credit memo did get posted, but as a debit. The ledger should have gone down by $850, and it went up by $850. [d2] That's off by twice the amount, [d3] so the ledger is $1,700 too high. [ans] Now look at the wrong answers again. [x1] The first one is there to tempt you, because it has the same $1,700 in it. The size is right, but the direction is wrong. [x2] The second one changes the subledger, and in the wrong direction for us. [x3] The third one is the wrong way, too, and only half the size. [ok] So it's the credit memo posted as a debit. When a difference is an even number, cut it in half, and look for an item of that size. Somebody may have put it on the wrong side.
 
 ## Where to go next (outro)
 

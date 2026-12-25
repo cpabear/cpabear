@@ -4,6 +4,7 @@ title: Debt covenants
 subtitle: How to default without missing a payment
 bear: checklist
 links: Long-Term Liabilities and Bonds Payable: the chapter, practice questions, and simulations
+question: MCQ-FAR-00857
 ---
 
 ## Never late, and still in default (hook)
@@ -144,29 +145,28 @@ Here it is on one screen. [r1] Read [r1b] the agreement's definitions first. [r2
 
 ## Your turn (question)
 
-Now you try one from the book. Kodiak's agreement asks for times interest earned of at least 3, and it tells you how to define it. The question gives you more numbers than you need, so choose carefully. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Sloth Security wants to know its times interest earned, which is the ratio that Bear failed. You get four numbers, and you don't need all of them. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Kodiak passes, at 4.00
-[left 54]
-table Earnings before interest and taxes | Year 1
-- @n Net income | $180,000
-- @t Income tax expense | 60,000
-- @i Interest expense | 80,000
-- (total) @e EBIT | $320,000
-- @i2 ÷ Interest expense | $80,000
-- (total) @ok Times interest earned | 4.00
+# Sloth covers its interest 8 times
+[left 56]
+bridge h=430 $
+- @n (start) Net income | 210
+- @t Income tax | +70
+- @i Interest | +40
+- @e (total) EBIT | 320
+eq @d $320,000 ÷ $40,000 | @ok **= 8.00**
 [right]
 answers
-- @x1 2.25 ;; Uses net income
-- @x2 3.00 ;; Leaves out the interest
-- @x3 3.25 ;; Leaves out the tax
-- @ok 4.00
+- @x1 5.25 times ;; Uses net income
+- @x2 7.00 times ;; Leaves out the interest
+- @ok 8.00 times
+- @x3 8.75 times ;; Adds back depreciation, too
 ```
 
-The agreement says earnings before interest and taxes, and the question gives you net income. So build it. [n] Net income is $180,000. [t] Add back the income tax, $60,000. [i] Add back the interest, $80,000. [e] That's $320,000. [i2] Divide by the interest, [ok] and you get 4. The minimum is 3, so Kodiak passes. Now the wrong answers. [x1] 2.25 uses net income as it is, and Kodiak would look like it failed. [x2] 3 adds back the tax, but not the interest. [x3] And 3.25 adds back the interest, but not the tax. The dividends and the current ratio are only there to distract you. This covenant doesn't use them.
+You need earnings before interest and taxes, so build it up from net income. [n] That's $210,000. [t] Add back the income tax, $70,000. [i] Add back the interest, $40,000. [e] That's $320,000. [d] Divide by the interest, [ok] and you get 8. If a lender asked Sloth for at least 3, it would pass easily. Now the wrong answers. [x1] {5.25|five point two five} uses net income as it is. [x2] 7 adds back the tax, but not the interest. [x3] And 8.75 adds back depreciation, too. Depreciation isn't interest, and it isn't a tax. It's a regular expense, so it stays in, unless the loan agreement says something else.
 
 ## Where to go next (outro)
 

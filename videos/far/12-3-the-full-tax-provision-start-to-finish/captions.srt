@@ -491,118 +491,115 @@ is the current tax,
 minus what's already been paid.
 
 110
-00:06:48,057 --> 00:06:50,051
+00:06:48,057 --> 00:06:50,055
 Now you try one from the book.
 
 111
-00:06:50,291 --> 00:06:55,571
-Polar has three differences, and you
-need its total income tax expense.
+00:06:50,375 --> 00:06:53,326
+Panda has been sending in
+its estimated payments,
 
 112
-00:06:55,811 --> 00:06:58,691
-One of the other numbers
-in there doesn't belong.
+00:06:53,326 --> 00:06:56,615
+and you need to know whether
+it gets anything back.
 
 113
-00:06:58,851 --> 00:07:01,226
-Stop the video here, and work it out.
+00:06:56,615 --> 00:06:59,415
+Think about which column that depends on.
 
 114
-00:07:09,926 --> 00:07:12,166
-Use the same two columns.
+00:06:59,415 --> 00:07:01,816
+Stop the video here, and work it out.
 
 115
-00:07:12,166 --> 00:07:14,806
-Start with $900,000.
+00:07:10,516 --> 00:07:13,850
+A refund depends only on
+this year's tax return,
 
 116
-00:07:14,806 --> 00:07:19,126
-The bond interest is never
-taxed, so it's gone from both.
+00:07:13,850 --> 00:07:16,371
+so work down the first column.
 
 117
-00:07:19,126 --> 00:07:24,006
-The extra depreciation comes off this
-year, and goes in the later column.
+00:07:16,371 --> 00:07:18,931
+Start with $400,000.
 
 118
-00:07:24,006 --> 00:07:28,806
-The rent is taxed now, so add it
-this year, and take it off later.
+00:07:18,931 --> 00:07:20,611
+Take out the bond interest.
 
 119
-00:07:28,806 --> 00:07:34,406
-That's $825,000 this
-year, and $45,000 later.
+00:07:20,611 --> 00:07:23,011
+Take out the extra depreciation.
 
 120
-00:07:34,406 --> 00:07:41,766
-The tax is $173,250, plus $9,450.
+00:07:23,011 --> 00:07:30,291
+That's $280,000 of taxable
+income, and $58,800 of tax.
 
 121
-00:07:41,766 --> 00:07:46,326
-Together, that's $182,700.
+00:07:30,291 --> 00:07:34,411
+But Panda has already paid $75,000.
 
 122
-00:07:46,326 --> 00:07:47,926
-Now the wrong ones.
+00:07:34,411 --> 00:07:40,531
+So it overpaid by $16,200,
+and that's a receivable.
 
 123
-00:07:47,926 --> 00:07:53,366
-$163,800 has the deferred taxes backward.
+00:07:41,171 --> 00:07:42,931
+Now the wrong ones.
 
 124
-00:07:53,366 --> 00:07:56,939
-$168,000 remembers the asset for the rent,
+00:07:42,931 --> 00:07:46,691
+$0 compares the payments
+with the total expense.
 
 125
-00:07:56,939 --> 00:08:00,886
-but forgets the liability
-for the depreciation.
+00:07:46,691 --> 00:07:52,211
+That includes $21,000 of deferred
+tax, which Panda doesn't owe yet.
 
 126
-00:08:00,886 --> 00:08:06,326
-And $173,250 stops at the tax return.
+00:07:52,211 --> 00:07:56,051
+$12,000 forgets to take
+out the bond interest.
 
 127
-00:08:06,326 --> 00:08:09,206
-The number that didn't
-belong was the dividends.
+00:07:56,051 --> 00:08:01,453
+And $58,800 is the tax for the
+year, before the payments.
 
 128
-00:08:09,206 --> 00:08:11,582
-They don't affect tax expense at all.
-
-129
-00:08:12,282 --> 00:08:15,802
+00:08:02,153 --> 00:08:05,673
 One worksheet, two columns, and one entry.
 
-130
-00:08:15,802 --> 00:08:20,418
+129
+00:08:05,673 --> 00:08:10,289
 The full chapter is free on cpabear.com,
 along with practice questions,
 
-131
-00:08:20,418 --> 00:08:25,242
+130
+00:08:10,289 --> 00:08:15,113
 and a simulation where you work through
 a whole year and record the entry.
 
-132
-00:08:25,242 --> 00:08:30,002
+131
+00:08:15,113 --> 00:08:19,873
 It uses a loss carryforward, so watch
 the next video before you try it.
 
-133
-00:08:30,002 --> 00:08:34,302
+132
+00:08:19,873 --> 00:08:24,173
 That's where we'll find out what
 happens when a deferred tax asset isn't
 
-134
-00:08:34,302 --> 00:08:37,562
+133
+00:08:24,173 --> 00:08:27,433
 worth what it says, or when
 Congress changes the rate.
 
-135
-00:08:37,562 --> 00:08:38,598
+134
+00:08:27,433 --> 00:08:28,469
 See you there.

@@ -3,6 +3,7 @@ number: 3.1
 title: What counts as cash
 subtitle: One list, and what has to come off it
 bear: piggy
+question: MCQ-FAR-01001
 links: Cash and Receivables: the chapter, practice questions, and simulations
 ---
 
@@ -159,30 +160,29 @@ Here it is on one screen. [r1] If the company can spend it today, it's cash. [r2
 
 ## Your turn (question)
 
-Now you try one from the book. Polar Co. has six things that might be cash. Two of them come with dates, so be sure to start the clock on the right day. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Bear Co. gives you three lines from its balance sheets, and the question is about its statement of cash flows. Decide which lines belong in that statement's totals. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Polar: $90,400
-[left 58]
-table tight | In | Out
-- @s1 Checking account | $62,000 |
-- @s2 Petty cash | 400 |
-- @s3 Commercial paper, 2 months | 20,000 |
-- @s4 Money market fund | 8,000 |
-- @s5 Compensating balance | | $10,000
-- @s6 6-month certificate of deposit | | 25,000
-- @ok (double) Cash and cash equivalents | $90,400 |
+# Bear: cash went up by $20,000
+[left 56]
+stack max=180 January 1
+- @c1 gray 120 $120,000 ;; Cash, equivalents
+- @r1 green 40 $40,000 ;; Restricted
+stack max=180 December 31
+- @c2 gray 150 $150,000 ;; Cash, equivalents
+- @r2 green 30 $30,000 ;; Restricted
+eq @d $180,000 - $160,000 | @ok **= $20,000**
 [right]
 answers
-- @x1 $70,400 ;; Leaves out the commercial paper
-- @ok $90,400
-- @x2 $100,400 ;; Adds the restricted savings
-- @x3 $115,400 ;; Adds the certificate of deposit
+- @ok $20,000
+- @x1 $30,000 ;; Leaves out restricted cash
+- @x2 $45,000 ;; Counts the stock
+- @x3 $85,000 ;; Net income
 ```
 
-Go down the list. [s1] Checking is cash, at the balance after the bank reconciliation. [s2] So is petty cash. [s3] The commercial paper was issued for nine months, but Polar bought it on December 15, and it's paid on February 15. That's two months, so it's in. [s4] The money market fund is in, because Polar's policy says so. [s5] The compensating balance is restricted by a loan, so it's out. [s6] And Polar bought the certificate of deposit for six months, so that's out too. [ok] That leaves $90,400. Now the wrong answers. [x1] $70,400 starts the clock when the commercial paper was issued. [x2] $100,400 adds the restricted savings. [x3] And $115,400 adds the certificate of deposit, because it has only three months left at year-end. That's the wrong clock again.
+The balance sheet keeps restricted cash apart, but the statement of cash flows puts it back in. So two of the three lines count. [c1] On January 1, Bear has $120,000 of cash and cash equivalents, [r1] and $40,000 that's restricted. That's $160,000. [c2] On December 31, it has $150,000, [r2] and $30,000 that's restricted. That's $180,000. [d] Take one from the other, [ok] and the statement has a $20,000 increase to explain. Now the wrong answers. [x1] $30,000 is the increase without the restricted cash. That went down by $10,000. [x2] $45,000 counts the equity securities, too. But stock is never a cash equivalent. Nobody can tell you today what it will sell for. [x3] And $85,000 is net income, which is what Bear earned, not how much more cash it has.
 
 ## Where to go next (outro)
 

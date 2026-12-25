@@ -157,7 +157,7 @@ td .sub { display: block; }
 .ta .te > span:first-child { color: var(--quiet); } .ta .te.total { margin-top: 0.3em; padding-top: 0.4em; border-top: 2px solid var(--text); font-weight: 600; } .ta .te.total > span:first-child { color: inherit; }
 .ta .te .hl { position: absolute; inset: 0 -0.3em; z-index: -1; background: var(--tint); border-radius: 0.2em; }
 .recap { grid-template-columns: max-content 1fr 1fr; } .recap.wide { grid-template-columns: max-content 1fr; }
-.recap .res { font-weight: 600; }
+.recap b { font-weight: inherit; } /* the two columns are enough to tell a step from its result */
 
 /* A paper document, the one thing with an outline, for when the lesson is what a document says */
 .doc { position: relative; z-index: 0; padding: 1.1em 1.3em; border-radius: 8px; box-shadow: 0 6px 34px rgb(28 30 33 / 14%); font-family: "Source Serif 4", serif; background: #ffffff; }

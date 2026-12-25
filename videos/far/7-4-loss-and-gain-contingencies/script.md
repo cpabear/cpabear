@@ -176,7 +176,7 @@ answers
 - @x3 A loss is remote... ;; Usually nothing
 ```
 
-Take them one at a time. [a] For the first suit, [a1] a loss is probable. [a2] There's a range, and a range counts as an estimate. So it passes both tests. [ok] There's no best number in it, so Bear accrues the low end, $80,000, and discloses up to $120,000 more. [b] The second suit has a good estimate, [b1] but the loss is only reasonably possible. It fails the first test. [x1] So Bear discloses it, and records nothing. [c] In the third, the loss is probable, [c1] but nobody can put a number on it, so it fails the second test. [x2] Bear discloses that one, too, and says there's no estimate. [d] And the fourth is remote. [x3] The $2,000,000 is only what the plaintiff wants, so don't let the size of it worry you. Usually, Bear doesn't even disclose it.
+Take them one at a time. [a] For the first suit, [a1] a loss is probable. [a2] There's a range, and a range counts as an estimate. So it passes both tests. [ok] There's no best number in it, so Bear accrues the low end, $80,000, and discloses up to $120,000 more. [b] The second suit has a good estimate, [b1] but the loss is only reasonably possible. It fails the first test. [x1] So Bear discloses it, and records nothing. [c] In the third, the loss is probable, [c1] but nobody can put a number on it, so it fails the second test. [x2] Bear discloses that one, too, and says there's no estimate. [d] And the fourth [d1] is remote. [x3] The $2,000,000 is only what the plaintiff wants, so don't let the size of it worry you. Usually, Bear doesn't even disclose it.
 
 ## Where to go next (outro)
 

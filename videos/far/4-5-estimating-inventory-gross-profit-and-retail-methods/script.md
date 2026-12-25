@@ -3,6 +3,7 @@ number: 4.5
 title: Estimating inventory: // gross profit and retail methods
 subtitle: How much was there, when nobody can count it?
 bear: calculator
+question: MCQ-FAR-01122
 ---
 
 ## After the flood (hook)
@@ -150,30 +151,37 @@ Here it is on one screen. [c1] Take the goods you had, less the cost of what was
 
 ## Your turn (question)
 
-Now you try one from the book. It's a fire this time, and it's Polar's inventory. Look carefully at how the question describes the 25%, and at exactly what it asks for. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. It's a store with two columns again, cost and retail. The first sentence tells you which version of the method to use, so read that one twice. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Polar Co.: $36,000
-[left 56]
-table tight To June 30 | Amount
-- @a1 Beginning inventory | $80,000
-- @a2 Purchases, less returns | 314,000
-- @a3 Freight-in | 10,000
-- @a4 (total) Goods available | $404,000
-- @a5 Sold: $450,000 ÷ 1.25 | (360,000)
-- @a6 Saved from the fire | (8,000)
-- @ok (double) Destroyed | $36,000
+# For average cost, markdowns go in the ratio
+table Polar's records | Cost | Retail
+- @a1 Beginning inventory | $45,000 | $75,000
+- @a2 Purchases | 189,000 | 290,000
+- @a3 Net markups | | 15,000
+- @a4 Net markdowns | | (20,000)
+- @a5 (total) Goods available | $234,000 | $360,000
+eq @a6 $234,000 ÷ $360,000 | @a7 **= 65%** cost-to-retail ratio
+--- @shelf
+# Polar Co.: $52,000
+[left 54]
+table tight What is left | Amount
+- @b1 Goods available, at retail | $360,000
+- @b2 Net sales | (280,000)
+- @b3 (total) On the shelves, at retail | $80,000
+- @b4 Cost-to-retail ratio | × 65%
+- @ok (double) Inventory, at cost | $52,000
 [right]
 answers
-- @ok $36,000
-- @w1 $42,000 ;; Forgets the returns
-- @w2 $44,000 ;; Forgets what was saved
-- @w3 $58,500 ;; Takes 25% of sales
+- @w1 $44,087 ;; Forgets the markups
+- @w2 $49,263 ;; The conventional method
+- @ok $52,000
+- @w3 $65,000 ;; Markdowns still on the shelves
 ```
 
-First, find what Polar had. [a1] $80,000 to begin with, [a2] and $320,000 of purchases, less the $6,000 that it sent back. [a3] Freight-in is part of the cost, so add $10,000. [a4] That's $404,000. [a5] Now, the 25% is a markup on cost. So divide the $450,000 of sales by 1.25, and the cost of what was sold is $360,000. That leaves $44,000 in the building. [a6] But the question asks what the fire destroyed, and $8,000 was saved. [ok] So the answer is $36,000. Now the wrong answers. [w1] $42,000 leaves out the purchase returns. [w2] $44,000 is everything that was in the building, saved or not. [w3] And $58,500 treats the markup as 25% of sales. That's the trap from earlier.
+Polar wants average cost, so the markdowns go in the ratio. [a1] Start with what it had, [a2] and add what it bought. [a3] Then the markups raise the retail column, [a4] and the markdowns lower it. [a5] That's $234,000 at cost, and $360,000 at retail. [a6] Divide one by the other, [a7] and cost is 65% of retail. [shelf] Now find what's still on the shelves. [b1] The $360,000 already has the markdowns taken off, [b2] so just take off the $280,000 of sales. [b3] That leaves $80,000, at retail. [b4] Take 65% of that, [ok] and the inventory is $52,000 at cost. Now the wrong answers. [w1] $44,087 forgets the markups, both in the ratio and on the shelves. [w2] $49,263 is the conventional method, which leaves the markdowns out of the ratio. It's a real method, but it isn't the one that Polar uses. [w3] And $65,000 has the right ratio, but it never takes the markdowns off the shelves. They come off whichever version you use.
 
 ## Where to go next (outro)
 

@@ -4,6 +4,7 @@ title: Cash flows 3: a full statement // from two balance sheets
 subtitle: Find the missing number in every account
 bear: journal
 strip: Investing | Financing | Operating | Cash
+question: MCQ-FAR-00986
 ---
 
 ## An $80,000 question (hook)
@@ -228,29 +229,36 @@ Here it is on one screen. [r1] For equipment you bought, [r1b] solve the T accou
 
 ## Your turn (question)
 
-Now you try one. This question is from the book. Kodiak Corp. sells its old delivery trucks at a loss. You need two numbers: the adjustment to net income, and the investing inflow. This time it's a loss and not a gain, so think about which way it goes. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one. This question is from the book. Polar Inc. sold some equipment, and you want the gain or the loss. One number is missing, so start by drawing the T account that it's hiding in. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Kodiak: add back $6,000, and report $16,000
-[left 46]
-table The old trucks
-- @a1 Carrying amount | $22,000
-- @a2 Sold for | 16,000
-- @a3 (total) Loss | $6,000
-list
-- @a4 Operating: ==@a4b add back $6,000==
-- @a5 Investing: $16,000 in
+# First, the depreciation that went out with the sale
+tacct Accumulated depreciation
+- @beg right Start | 960,000
+- @dep right Expense | 180,000
+- @old left Sold | @old2! [g:150,000]
+- @adend right (total) End | 990,000
+eq @calc $960,000 + $180,000 - $990,000 | @old2 **= $150,000**
+--- @sale
+# Polar: a gain of $15,000
+[left 54]
+table The equipment |
+- @cost Cost | $200,000
+- @ad Accumulated depreciation | (150,000)
+- @bv (total) Carrying amount | $50,000
+- @cash Sold for | 65,000
+- @gain (double) Gain | $15,000
 [right]
 answers
-- @w1 ($6,000); $16,000 ;; Subtracts the loss, like a gain
-- @w2 $0; $16,000 ;; Leaves the loss in net income
-- @ok $6,000; $16,000
-- @w3 $6,000; $22,000 ;; Uses the carrying amount
+- @w1 Loss of $135,000 ;; Uses the cost
+- @w2 Loss of $105,000 ;; Uses the change in the account
+- @ok Gain of $15,000
+- @w3 Gain of $45,000 ;; Uses this year's expense
 ```
 
-Here's how it works. [a1] The trucks were carried at $22,000, [a2] and Kodiak sold them for $16,000. [a3] That's a $6,000 loss. [a4] The loss brought net income down, but it didn't use any cash. So in operating, [a4b] add it back. [a5] The cash that came in was $16,000, and that's the investing inflow. [ok] So the answer is $6,000, and $16,000. Now the wrong ones. [w1] The first one subtracts the loss, as if it were a gain. [w2] The second one forgets the adjustment, so operating is $6,000 too low. [w3] And the last one reports the carrying amount, but nobody paid Kodiak $22,000. What about the $90,000 it spent on new trucks? That's a line of its own.
+The missing number is the depreciation on the equipment that was sold. So draw accumulated depreciation. [beg] It starts at $960,000, [dep] and this year's expense adds $180,000. [adend] But it ends at only $990,000. [old] So something came out. [calc] Add the first two, take away the ending balance, [old2] and that's $150,000. [sale] Now the sale. [cost] The equipment cost $200,000. [ad] Take off the $150,000, [bv] and it was carried at $50,000. [cash] Polar sold it for $65,000, [gain] so there's a gain of [ok] $15,000. Now the wrong answers. [w1] A loss of $135,000 compares the cash with the full cost, as if the equipment had never been depreciated. [w2] A loss of $105,000 takes off $30,000. That's how much the account changed, not what came out of it. It's the same mistake as saying that Sun Bear spent $80,000. [w3] And a gain of $45,000 takes off the $180,000 of expense. But that's this year's depreciation on everything Polar owns.
 
 ## Where to go next (outro)
 

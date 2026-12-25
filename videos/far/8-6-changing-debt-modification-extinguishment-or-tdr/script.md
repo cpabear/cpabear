@@ -4,6 +4,7 @@ title: Changing debt: modification, // extinguishment, or TDR?
 subtitle: Two questions, asked in order
 bear: idea
 links: Long-Term Liabilities and Bonds Payable: the chapter, practice questions, and simulations
+question: MCQ-FAR-00432
 ---
 
 ## Good news from the bank (hook)
@@ -148,28 +149,29 @@ Here it is on one screen. [r1] If Polar is in trouble, and the terms change, [r1
 
 ## Your turn (question)
 
-Now you try one from the book. Grizzly's lender lowers its rate, and the question gives you two values for the new payments. Ask the two questions in order, and you'll know which value to use. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Panda Industries is in trouble, and its bank takes some land and calls the debt settled. There are two gains hiding in there. Read the last sentence, and make sure that you give them the right one. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Grizzly has no gain
+# The restructuring gain is $180,000
 [left 56]
-table Two questions | Grizzly
-- @q1 In financial difficulty? | @q1a No
-- @q2 Old payments, at 9% | $1,000,000
-- @q3 New payments, at 9% | 919,000
-- (total) @q4 Difference | $81,000
-- @q5 Is it 10% or more? | @q5a No, 8.1%
+stack max=660 The debt, with interest: $660,000
+- @book gray 350 $350,000 ;; Land
+- @g1 dark 130 $130,000 ;; Gain
+- @g2 green 180 $180,000 ;; Gain
+table fit How |
+- @g1 $480,000 - $350,000 | $130,000
+- @g2 $660,000 - $480,000 | **$180,000**
 [right]
 answers
-- @ok $0 ;; A modification
-- @x1 $17,000 ;; Uses the fair value
-- @x2 $81,000 ;; The test, not a gain
-- @x3 $100,000 ;; The interest saved
+- @x1 $120,000 ;; Forgets the interest it owes
+- @x2 $130,000 ;; The gain on the land
+- @ok $180,000
+- @x3 $310,000 ;; Both gains together
 ```
 
-[q1] First, is Grizzly in financial difficulty? [q1a] The question says that it isn't, so this isn't a troubled debt restructuring. Now the 10% test. [q2] The note was issued at par, so at the original 9%, the old payments are worth $1 million. [q3] At the same 9%, the new ones are worth $919,000. [q4] They differ by $81,000. [q5] [q5a] That's 8.1%, and it's under the line. [ok] So this is a modification, and the gain is zero. Now the wrong answers. [x1] $17,000 uses the fair value of the note, which only matters in an extinguishment. [x2] $81,000 is the difference in the test. It tells you which path to take, and it isn't a gain. [x3] And $100,000 is the interest that Grizzly will save, 2.5% a year for four years. It shows up as lower interest expense, one year at a time.
+Panda is in financial difficulty, and it's giving up an asset, so use the fair value. Start with what it owes. The note is $600,000, and there's $60,000 of interest, so that's $660,000. [book] The land is on Panda's books at $350,000. [g1] First, bring it up to its fair value of $480,000. That's a $130,000 gain on the land. [g2] Then compare that $480,000 with the debt. The other $180,000 is the gain on restructuring, [ok] and that's the one they asked for. Now the wrong answers. [x1] $120,000 leaves out the $60,000 of interest. Panda owed that, too, and now it doesn't. [x2] $130,000 is a real gain, but it's the one on the land. [x3] And $310,000 adds the two together. They're reported separately, so keep them apart.
 
 ## Where to go next (outro)
 

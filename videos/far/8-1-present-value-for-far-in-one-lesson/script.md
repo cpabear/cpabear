@@ -3,7 +3,7 @@ number: 8.1
 title: Present value for FAR, // in one lesson
 subtitle: What a promise to pay is worth today
 bear: hourglass
-question: MCQ-FAR-00192
+question: MCQ-FAR-01217
 ---
 
 ## Two offers for the same land (hook)
@@ -154,26 +154,26 @@ Here it is on one screen. [r1] For one amount, use the present value of $1. [r2]
 
 ## Your turn (question)
 
-Now you try one from the book. Panda Industries sells some merchandise, and takes a note that pays only 2%, when the market wants 10%. How much revenue is that sale worth? [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Polar Co. borrows with a note that pays nothing until the end. The effective interest method means that interest builds on what the note is worth, like the account that you just saw. And they're asking about Year 2, so pick your factor with care. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Panda's sale is worth $86,116
-[left 58]
-table What Panda gets | Factor | Worth today
-- @p1 $100,000 ;; Once, at the end | @p1f 0.826446 | @p1n $82,645
-- @p2 $2,000 of interest ;; Each December 31 | @p2f 1.735537 | @p2n 3,471
-- (total) @ok Sales revenue | | $86,116
+# Year 2's interest is $13,717
+[left 56]
+table fit The note | Factor | Worth
+- @d0 Day one ;; 3 years to go | 0.793832 | $158,766
+- @d1 Start of Year 2 ;; 2 years to go | @d1f 0.857339 | @d1n $171,468
+eq @i $171,468 × 8% | @ok **= $13,717**
 [right]
 answers
-- @x1 $82,645 ;; Leaves out the interest
-- @ok $86,116
-- @x2 $86,463 ;; Uses the annuity due factor
-- @x3 $100,000 ;; Uses the face amount
+- @ok $13,717
+- @x1 $13,745 ;; The same interest every year
+- @x2 $14,815 ;; Uses the value at the end of Year 2
+- @x3 $16,000 ;; 8% of the $200,000
 ```
 
-The merchandise has no cash price, so the sale is worth whatever the note is worth today. Ask what Panda will get. [p1] First, $100,000, once, in two years. [p1f] That takes the present value of $1, [p1n] and it's worth $82,645. [p2] Second, 2% interest, which is $2,000 every December 31. [p2f] Those are at the end of each year, so use the ordinary annuity factor. [p2n] They're worth $3,471. [ok] Together, that's $86,116. Now the wrong answers. [x1] $82,645 forgets the interest. [x2] $86,463 uses the annuity due factor, as if the interest came at the start of each year. [x3] And $100,000 is the face amount. Panda won't see that for two years, and 2% doesn't make up for the wait.
+There's one payment, $200,000, so this is one amount and one factor. [d0] On day one, it's three years away, and it's worth $158,766. That's the cash that Polar gets. [d1] By the start of Year 2, it's only two years away. [d1f] So use the factor for two periods, [d1n] and it's worth $171,468. That's what Polar owes when Year 2 begins. [i] It pays 8% on that, [ok] and the interest is $13,717. Now the wrong answers. [x1] $13,745 takes all of the interest, and splits it evenly over three years. But Polar owes a little more each year, so the interest grows, too. [x2] $14,815 folds the payment back only one year. That's what the note is worth at the end of Year 2, and interest builds on what you owed during the year. [x3] And $16,000 is 8% of $200,000. Polar won't owe that much until the last day.
 
 ## Where to go next (outro)
 

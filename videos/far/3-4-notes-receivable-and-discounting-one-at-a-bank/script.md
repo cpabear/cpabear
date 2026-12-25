@@ -3,6 +3,7 @@ number: 3.4
 title: Notes receivable, and discounting one at a bank
 subtitle: What a note is worth today, and what a bank will pay for it
 bear: bicycle
+question: MCQ-FAR-01108
 links: Cash and Receivables: the chapter and practice questions
 ---
 
@@ -142,29 +143,38 @@ Here it is on one screen. [r1] Start with the maturity value: [r1b] the face amo
 
 ## Your turn (question)
 
-Now you try one from the book. It's a nine-month note this time, so count the months before you start. And watch for the recourse. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. It's a six-month note this time, so count the months before you start. There's no recourse, but there are two interest rates, so be sure to use each one in the right place. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Polar: a loss of $590
-[left 56]
+# The bank pays $61,692
+timeline 0..6 w=260
+- @t1 0 August 1 ;; $60,000 at 12%
+- @t2 2 October 1 ;; To the bank
+- @t3 6 February 1 ;; $63,600
+- @bk span green 2..6 The bank waits 4 months
 table tight
-- @s1 Maturity value | $31,800
-- @s2 Bank discount | (1,590)
-- @s3 (total) Proceeds | $30,210
-- @s4 Recourse liability | (200)
-- @s5 Carrying amount | (30,600)
-- @ok (double) Loss | $(590)
+- @m1 Maturity value | $60,000 + $3,600 of interest | $63,600
+- @m2 Bank discount | $63,600 × 9% × 4/12 | (1,908)
+- @m3 (total) Proceeds | | $61,692
+--- @cmp
+# Bear: a gain of $492
+[left 56]
+table October 1 |
+- @p Proceeds | $61,692
+- @f Face amount | (60,000)
+- @i Interest earned, 2 months | (1,200)
+- @g (double) Gain | $492
 [right]
 answers
-- @x1 $390 ;; Leaves out the recourse
-- @x2 $500 ;; Discounts the face amount
-- @ok $590
-- @x3 $1,790 ;; The whole bank discount, plus $200
+- @ok $492 gain
+- @x1 $600 gain ;; Discounts the face amount
+- @x2 $1,692 gain ;; Forgets the interest earned
+- @x3 $1,908 loss ;; The whole bank discount
 ```
 
-Take the four steps. [s1] Nine months of interest at 8% is $1,800, so the maturity value is $31,800. [s2] The bank takes 10% of that for the six months left, which is $1,590. [s3] The proceeds are $30,210. [s4] The recourse is a liability of $200, so take it off. [s5] And the carrying amount is $30,600, the face amount plus three months of interest. [ok] The loss is $590. Now the wrong answers. [x1] $390 forgets the recourse. [x2] $500 takes the bank's 10% on the $30,000 face amount, not on the maturity value. [x3] And $1,790 adds the recourse to the bank's whole charge. But most of that charge is covered by interest that Polar hadn't earned yet.
+Take the four steps. [t1] The note earns 12% a year for six months. [m1] That's $3,600 of interest, [t3] so the maturity value is $63,600. [t2] Bear goes to the bank on October 1, [bk] so the bank waits four months. [m2] It takes 9% of the maturity value for four months, which is $1,908. [m3] The proceeds are $61,692. [cmp] Now compare them [p] with the carrying amount. [f] That's the $60,000 face amount, [i] plus two months of interest that Bear has already earned, $1,200. [g] The proceeds are higher, so this one's a gain, [ok] of $492. It's a gain because the bank wants only 9% on a note that pays 12%. Now the wrong answers. [x1] $600 takes the bank's 9% on the $60,000 face amount, not on the maturity value. [x2] $1,692 compares the proceeds with the face amount alone. It forgets the interest that's already on the books. [x3] And $1,908 is the bank's whole charge. But the note still has $2,400 of interest to come, and that more than covers it.
 
 ## Where to go next (outro)
 

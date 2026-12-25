@@ -4,7 +4,7 @@ title: Commitments, guarantees, // warranties, and premiums
 subtitle: Four promises, and which ones are liabilities
 bear: star
 strip: Commitment | Guarantee | Warranty | Premium
-question: MCQ-FAR-01206
+question: MCQ-FAR-01197
 ---
 
 ## Four promises (hook)
@@ -148,27 +148,27 @@ Let's put the four side by side. [r1] A commitment [r1b] isn't on the balance sh
 
 ## Your turn (question)
 
-Now you try one from the book. Kodiak Corp. has four promises to buy raw materials, and only one of them belongs on this year's income statement. For each one, ask whether Kodiak can get out of it, and what the materials are worth now. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Polar Co. guarantees somebody else's loan, and it charges a fee. This time, the loan is for five years, and the question is about the end of Year 2. Work out one year first. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Stuck, and paying more than market
-[left 52]
-table fit Contract | Stuck with it? | Price is... | Loss?
-- @a First | @a1 No | Above market | @a2 No
-- @b Second | Yes | @b1 Below market | @b2 No
-- @c Third | Yes | @c1 At market | @c2 No
-- @d (hl@ok) Fourth | @d1 Yes | @d2 Above market | @ok Yes
+# $6,000 a year, and $18,000 left
+[left 54]
+columns h=400 $ bare
+- @d0 Day one // $30,000 | 30000
+- @d1 Year 1 // $24,000 | 24000
+- @ok green Year 2 // $18,000 | 18000
+eq @fee $30,000 ÷ 5 | **= $6,000 a year**
 [right]
 answers
-- @x1 A purchase order that Kodiak may cancel... ;; It can walk away
-- @x2 A noncancelable contract priced below... ;; A good deal, not a loss
-- @x3 A noncancelable contract priced at... ;; The price has not fallen yet
-- @ok A noncancelable contract priced above...
+- @x1 $0; $0 ;; Takes the whole fee in Year 1
+- @x2 $0; $30,000 ;; Never releases any of it
+- @ok $6,000; $18,000
+- @x3 $6,000; $24,000 ;; Takes off only one year
 ```
 
-A commitment puts a loss on the books when two things are true. Kodiak is stuck with it, and the price is higher than the market. [a] Take the first one. The price is above the market, [a1] but Kodiak can cancel. [x1] [a2] It'll just walk away, so there's no loss. [b] It's stuck with the second one, [b1] but the price is below the market. [x2] [b2] That's a good deal, and you don't record a gain on it. [c] The third [c1] is right at the market today. [x3] Kodiak thinks that prices will fall next year, but they haven't yet. [c2] So there's no loss this year. [d] And the fourth one? [d1] Kodiak can't cancel, [d2] and the price is above the market. No customer has agreed to a price that would cover it, either. [ok] So Kodiak records the loss now, just like Polar did with its copper.
+[d0] On day one, the liability is the fair value of standing ready. Polar charged an unrelated company $30,000, so that's the number. [fee] Spread it over five years, and Polar earns $6,000 a year. That's the first half of the answer. [d1] At the end of Year 1, $24,000 is left. [ok] At the end of Year 2, $18,000 is left. The $600,000 is the most that Polar could have to pay. It goes in the notes, not in this answer. Now the wrong ones. [x1] Two zeros would mean that Polar took the whole fee as income in Year 1. But it hasn't earned it yet. It still has to stand ready for four more years. [x2] The second one records the liability, and then never brings it down. [x3] And $24,000 takes off only one year, when two have gone by.
 
 ## Where to go next (outro)
 

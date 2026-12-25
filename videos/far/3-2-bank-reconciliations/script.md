@@ -3,6 +3,7 @@ number: 3.2
 title: Bank reconciliations
 subtitle: Two records of the same cash, and how they meet
 bear: high-five
+question: MCQ-FAR-00200
 links: Cash and Receivables: the chapter, practice questions, and simulations
 ---
 
@@ -189,31 +190,28 @@ Here it is on one screen. For every item, ask who doesn't know about it yet. [ba
 
 ## Your turn (question)
 
-Now you try one from the book. This time, Polar Co. only gives you its own balance, not the bank's. That tells you which side to work on, and which items to leave alone. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. You know where Bear Co. ended up, but not where the bank statement started. So this time, you're going backward. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Polar: $63,700
-[left 54]
-table tight
-- @s0 Balance per books | $65,210
-- @s1 Service charge | (100)
-- @s2 Returned check | (1,800)
-- @s3 Interest | 300
-- @s4 Check recorded too high | 90
-- @ok (double) Cash to report | $63,700
-- @s5 (quiet) Deposit in transit | Bank side
-- @s6 (quiet) Outstanding checks | Bank side
+# The bank statement said $41,150
+[left 64]
+table | Usually | Backward
+- @s0 Adjusted balance | | $38,600
+- @s1 Deposits in transit | Add | @b1 (4,200)
+- @s2 Outstanding checks | Subtract | @b2 7,100
+- @s3 Bank's error | Add back | @b3 (350)
+- @fin (double) Balance per bank | | $41,150
 [right]
 answers
-- @x1 $58,500 ;; Uses the bank-side items, too
-- @x2 $63,400 ;; Leaves out the interest
-- @x3 $63,520 ;; Subtracts the $90
-- @ok $63,700
+- @x1 $35,350 ;; Two wrong signs
+- @ok $41,150
+- @x2 $41,500 ;; Leaves out the error
+- @x3 $41,850 ;; Adds the error
 ```
 
-[s0] Start with the books, at $65,210. [s1] Subtract the $100 service charge, [s2] and the $1,800 check that came back. [s3] Add the $300 of interest. [s4] Now the error. The check was really $2,450, but Polar recorded $2,540. That's $90 too much, so add it back. [ok] And you're at $63,700. [s5] You don't need the deposit in transit [s6] or the outstanding checks. Polar already recorded both of them. Now the wrong answers. [x1] $58,500 uses them anyway, so it counts them twice. [x2] $63,400 leaves out the interest. [x3] And $63,520 subtracts the $90. When you see an error, stop and ask what the books should have said.
+[s0] Start where the reconciliation ends, at $38,600. All three items are ones that the bank didn't know about, or got wrong, so they're all on the bank side. [s1] Usually, you'd add the deposits in transit. [b1] Going backward, take $4,200 off. [s2] You'd subtract the outstanding checks. [b2] So put $7,100 back. [s3] And the bank charged Bear for somebody else's check. Usually, you'd add that back, [b3] so here, subtract $350. [fin] That's [ok] $41,150. You can check it by going forward again. Now the wrong answers. [x1] $35,350 still adds the deposits in transit, and still subtracts the outstanding checks. That's the way forward, not back. [x2] $41,500 leaves out the bank's error. [x3] And $41,850 adds the $350. But the bank had already taken that money out, so its balance was too low, not too high.
 
 ## Where to go next (outro)
 

@@ -3,6 +3,7 @@ number: 8.3
 title: Bonds 1: price, discount, // premium, and issue costs
 subtitle: Why a bond sells for more or less than its face
 bear: coins
+question: MCQ-FAR-01219
 ---
 
 ## $461,391 for $500,000 (hook)
@@ -174,26 +175,29 @@ Here it is on one screen. [r1] If the bond pays less than the market, [r1b] it s
 
 ## Your turn (question)
 
-Now you try one from the book. Panda's bonds pay 10%, and the market rate is 8%. Before you calculate anything, decide whether the price should be above or below the face. Then pick your factors. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Grizzly Inc. issues some bonds at par, so there's no discount and no premium. But it does pay $25,000 in fees. You need two answers: where the fees go, and what they do to the rate. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Panda receives $216,222
-[left 58]
-table 4%, 10 periods | Factor | Worth today
-- @f1 Face ;; $200,000 | @f1f 0.675564 | @f1n $135,113
-- @f2 Coupons ;; $10,000 | @f2f 8.110896 | @f2n 81,109
-- (total) @ok Price | | $216,222
+# Off the debt, and up goes the rate
+[left 50]
+table fit On day one | Amount
+- @a1 Bonds payable | $1,000,000
+- @a2 Less: Issue costs | (25,000)
+- (total) @a3 Carrying amount | $975,000
+text @b1 Grizzly keeps **less** cash
+text @b2 It pays back **the same**
+text @b3 So its rate is **higher**
 [right]
 answers
-- @x1 $200,000 ;; Only if the two rates match
-- @x2 $215,971 ;; Uses annual payments
-- @ok $216,222
-- @x3 $219,466 ;; Uses the annuity due factor
+- @ok As a deduction from the debt; increases...
+- @x1 As a deduction from the debt; no effect... ;; Right place, wrong rate
+- @x2 As a deferred asset... ;; Right rate, wrong place
+- @x3 As an expense when paid... ;; Wrong on both
 ```
 
-These bonds pay more than the market, so the price has to be above $200,000. That rules out one answer before you start. Interest is paid twice a year, so use 4%, for ten periods. [f1] The face is $200,000. [f1f] Times the present value of $1, [f1n] that's $135,113. [f2] Each coupon is $200,000, times 10%, for half a year, or $10,000. [f2f] Times the ordinary annuity factor, [f2n] that's $81,109. [ok] Together, Panda receives $216,222. Now the wrong answers. [x1] $200,000 is the price only when the two rates match. [x2] $215,971 treats the bonds as if they paid once a year, at 8% for five periods. [x3] And $219,466 uses the annuity due factor. Bond interest is paid at the end of each period, not at the start.
+Start with where the fees go. [a1] The bonds are on the books at $1,000,000. [a2] Issue costs come off that, just like a discount, [a3] so the carrying amount is $975,000. Now the rate. [b1] After the fees, Grizzly keeps less cash. [b2] But it still pays the same interest, and the same $1,000,000 at the end. [b3] Paying the same for less money means a higher rate. [ok] So it's the first choice. Now the wrong ones. [x1] The second choice has the fees in the right place. But they turn into interest expense over the ten years, so the rate can't stay the same. [x2] The third has the rate right, but issue costs aren't an asset. [x3] And the last one is wrong twice. The fees aren't an expense when they're paid, and they do change the rate.
 
 ## Where to go next (outro)
 
