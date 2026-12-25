@@ -500,9 +500,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.high-low-points.card-matters.v2",
+          "id": "bar-managerial-and-cost-accounting.high-low-points.card-matters.v3",
           "preset": "card-matters",
-          "text": "The rate from this method gets used for a year or more: in budgets, in price quotes, and in deciding whether an extra shift is worth running. Say a broken pump makes July the costliest month, but not the busiest. Pick July, and the repair is built into all of them.\n\nIf that lifts the rate from $2.00 to $3.50 an hour, a job that takes 1,000 hours is quoted $1,500 too high, and the customer goes elsewhere. Budgets for busy months are padded too, so real waste can hide inside them.",
+          "text": "The rate from this method gets used for a year or more: in budgets, in price quotes, and in deciding whether an extra shift is worth running. Say a broken pump makes July the costliest month, but not the busiest. Pick July, and the repair is built into all of them.\n\nIf that lifts the rate from $2.00 to $3.67 an hour, a job that takes 1,000 hours is quoted about $1,670 too high, and the customer goes elsewhere. Budgets for busy months are padded too, so real waste can hide inside them.",
           "followups": [
             "How do I check whether my cost formula is reasonable?",
             "What makes regression more reliable here?",
@@ -515,7 +515,7 @@
       "versions": {
         "bar-managerial-and-cost-accounting.high-low-points.card-plain": 1,
         "bar-managerial-and-cost-accounting.high-low-points.card-example": 1,
-        "bar-managerial-and-cost-accounting.high-low-points.card-matters": 2
+        "bar-managerial-and-cost-accounting.high-low-points.card-matters": 3
       }
     },
     {

@@ -1554,10 +1554,10 @@
     },
     {
       "question": "far-long-term-liabilities-and-bonds.in-substance-defeasance",
-      "hash": "f126baafd1b6",
+      "hash": "2b63a9b05b3f",
       "answers": [
         {
-          "id": "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-plain.v1",
+          "id": "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-plain.v2",
           "preset": "card-plain",
           "text": "Imagine putting enough money in a locked box to cover every remaining payment on your mortgage. You might feel debt-free, but the bank has not been paid and has not let you off. If something happened to the box, you would still owe the money.\n\nPolar did the same with its bonds. It set aside safe investments to make the payments, but the bondholders never agreed to look only to the box. So the debt is still Polar's, and the investments are still Polar's too. Nothing has ended, and with nothing ended there is no profit or loss to report.",
           "followups": [
@@ -1566,10 +1566,10 @@
             "How are the trust's securities classified?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-example.v1",
+          "id": "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-example.v2",
           "preset": "card-example",
           "text": "Cub Co. has $200,000 of bonds with a carrying amount of $198,000. It puts $210,000 of U.S. Treasury securities in an irrevocable trust that will make every remaining payment.\n\nCub still reports **$198,000 of bonds payable** and **$210,000 of securities**, and it records no gain or loss.\n\nNow suppose Cub used the $210,000 to buy the bonds back from their holders. The creditors would have been paid, so the debt would come off the books, with a loss of $210,000 - $198,000 = $12,000. The cost is the same. What differs is whether the bondholders were paid or gave up their claim.",
           "followups": [
@@ -1578,10 +1578,10 @@
             "What if the bondholders legally released Cub?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-matters.v2",
+          "id": "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-matters.v3",
           "preset": "card-matters",
           "text": "Here Polar puts securities in a trust that will pay its bonds. Taking both off the balance sheet would make a heavily indebted company look nearly debt-free without the lenders' agreement. It could also create income on demand: when interest rates have risen, a trust that covers old low-rate bonds costs less than their carrying amount, and the difference would be reported as a gain.\n\nA bank thinking of lending to Polar needs to see the real position. The bonds are still Polar's obligation if the trust falls short, and the securities cannot pay anyone else.",
           "followups": [
@@ -1594,9 +1594,9 @@
         }
       ],
       "versions": {
-        "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-plain": 1,
-        "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-example": 1,
-        "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-matters": 2
+        "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-plain": 2,
+        "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-example": 2,
+        "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-matters": 3
       }
     },
     {
