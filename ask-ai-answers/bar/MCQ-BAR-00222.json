@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00222.mcq-steps.v1",
+      "id": "MCQ-BAR-00222.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the contribution margin ratio.** $600,000 ÷ $1,500,000 = 40%.\n2. **Find breakeven sales.** $450,000 ÷ 40% = $1,125,000.\n3. **Find the margin of safety in dollars.** $1,500,000 - $1,125,000 = $375,000.\n4. **Express it as a percentage of budgeted sales.** $375,000 ÷ $1,500,000 = 25%.\n5. **Check with DOL.** Operating income is $600,000 - $450,000 = $150,000. DOL = $600,000 ÷ $150,000 = 4.0, and 1 ÷ 4.0 = 25%.\n\nThe answer is 25%.\n\nOn the exam, the DOL route is often faster: when a stem gives contribution margin and fixed costs, the margin of safety percentage is operating income ÷ contribution margin, here $150,000 ÷ $600,000 = 25%.",
+      "text": "1. **Contribution margin ratio.** The budget is in dollars, not units, so find what each sales dollar leaves after variable costs: $600,000 ÷ $1,500,000 = 40%.\n2. **Breakeven sales.** Cub breaks even when that 40% just covers the fixed costs: $450,000 ÷ 40% = $1,125,000.\n3. **Margin of safety in dollars.** This is how far sales can fall before operating income reaches zero: $1,500,000 - $1,125,000 = $375,000.\n4. **As a percentage.** Measure the drop from where Cub starts, budgeted sales: $375,000 ÷ $1,500,000 = **25%**.\n5. **Check with operating leverage.** Operating income is $600,000 - $450,000 = $150,000, so the degree of operating leverage is $600,000 ÷ $150,000 = 4.0. The margin of safety percentage is its reciprocal: 1 ÷ 4.0 = 25%.\n\nOne slip is to stop at breakeven sales as a share of the budget, which is 75%, the part that must not be lost. Another is to divide operating income by sales. That gives 10%, the operating margin.",
       "followups": [
         "What if budgeted sales were $1,800,000 at the same ratio?",
         "How would I find the margin of safety in units?",
         "What DOL goes with a 20% margin of safety?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00222.mcq-explain-choices": 1,
     "MCQ-BAR-00222.mcq-concept": 3,
-    "MCQ-BAR-00222.mcq-steps": 1
+    "MCQ-BAR-00222.mcq-steps": 2
   }
 }

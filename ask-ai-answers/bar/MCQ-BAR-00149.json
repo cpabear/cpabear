@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00149.mcq-steps.v1",
+      "id": "MCQ-BAR-00149.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the standard materials cost.** $100,000 + $60,000 + $240,000 = $400,000.\n2. **Find cost of goods sold's share.** $240,000 ÷ $400,000 = 60%.\n3. **Apply it to the variance.** 60% × $40,000 = $24,000.\n4. **Check the rest.** Work in process: 25% × $40,000 = $10,000. Finished goods: 15% × $40,000 = $6,000. $10,000 + $6,000 + $24,000 = $40,000.\n\nThe answer is $24,000, added to cost of goods sold because the variance is unfavorable.\n\nOn the exam, check first whether the variance is material. Immaterial means closing all of it to cost of goods sold; material means prorating it, work in process included.",
+      "text": "1. **Prorate or close.** The variance is material, so it is shared among the accounts that hold the year's production. Otherwise inventory would stay at a standard far from actual cost.\n2. **Total standard materials cost.** Units in process, finished, and sold all used materials: $100,000 + $60,000 + $240,000 = $400,000.\n3. **Share of cost of goods sold.** $240,000 ÷ $400,000 = 60%.\n4. **Amount to add.** 60% × $40,000 = **$24,000**. The variance is unfavorable, so actual cost was above standard and cost of goods sold rises.\n5. **Check.** Work in process takes 25%, or $10,000, and finished goods 15%, or $6,000. Together, $24,000 + $10,000 + $6,000 = $40,000.\n\nThe most common slip is to forget work in process and prorate over the other two accounts, which gives $32,000. Closing the whole $40,000 to cost of goods sold would be right only for an immaterial variance.",
       "followups": [
         "What if the variance had been $40,000 favorable?",
-        "How much of the variance stays in finished goods?",
-        "What if the variance had been immaterial?"
+        "What journal entry records the proration?",
+        "How does prorating change income compared with closing it all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00149.mcq-explain-choices": 1,
     "MCQ-BAR-00149.mcq-concept": 3,
-    "MCQ-BAR-00149.mcq-steps": 1
+    "MCQ-BAR-00149.mcq-steps": 2
   }
 }

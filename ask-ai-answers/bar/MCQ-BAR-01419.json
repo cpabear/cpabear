@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01419.mcq-steps.v1",
+      "id": "MCQ-BAR-01419.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the permanent level.** The lowest quarter is $6,000,000, the level Kodiak never drops below.\n2. **Find each quarter's seasonal amount.** $6,000,000 - $6,000,000 = $0; $7,200,000 - $6,000,000 = $1,200,000; $9,600,000 - $6,000,000 = $3,600,000; $7,200,000 - $6,000,000 = $1,200,000.\n3. **Apply the matching strategy.** Short-term borrowing equals the seasonal amount each quarter. The permanent $6,000,000 and the $12,000,000 of fixed assets are financed long term.\n4. **Average over four quarters.** ($0 + $1,200,000 + $3,600,000 + $1,200,000) ÷ 4 = $6,000,000 ÷ 4 = $1,500,000.\n\nAverage short-term borrowing is $1,500,000. On the exam, count the zero quarter when you average: a self-liquidating line spends part of the year fully repaid.",
+      "text": "1. **Permanent current assets.** Current assets never fall below the first quarter's $6,000,000. Kodiak needs that amount all year, so matching finances it with long-term funds, like the $12,000,000 of fixed assets.\n2. **Seasonal amounts.** Only what rises above that floor is borrowed short term, because it turns back into cash when the season ends. First quarter: $0. Second and fourth: $7,200,000 - $6,000,000 = $1,200,000 each. Third: $9,600,000 - $6,000,000 = $3,600,000.\n3. **Total of the four quarters.** $0 + $1,200,000 + $3,600,000 + $1,200,000 = $6,000,000.\n4. **Average borrowing.** The year has four quarters, including the one with no loan: $6,000,000 ÷ 4 = **$1,500,000**.\n\nThe most common slip is to divide by three because one quarter has no borrowing, which gives $2,000,000. Averaging total current assets gives $7,500,000, as if the permanent $6,000,000 were borrowed short term too. The third quarter's $3,600,000 is the peak, not the average.",
       "followups": [
-        "What is Kodiak's peak short-term borrowing?",
+        "How would a conservative strategy change the borrowing?",
         "How much interest would the line cost at 6%?",
         "What if the first quarter's current assets were $6,600,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01419.mcq-explain-choices": 3,
     "MCQ-BAR-01419.mcq-concept": 3,
-    "MCQ-BAR-01419.mcq-steps": 1
+    "MCQ-BAR-01419.mcq-steps": 2
   }
 }

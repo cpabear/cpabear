@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00140.mcq-steps.v1",
+      "id": "MCQ-BAR-00140.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Standard hours allowed.** 3,000 units × 1.5 = 4,500 hours.\n2. **Price them at standard.** 4,500 × $24 = $108,000. This is the debit to Work in Process.\n3. **Check the variances.** Rate: 4,400 × ($23 - $24) = -$4,400, or $4,400 F. Efficiency: (4,400 - 4,500) × $24 = -$2,400, or $2,400 F.\n4. **Check that the entry balances.** Credits: $101,200 payroll + $4,400 + $2,400 = $108,000, equal to the debit.\n\nThe answer is $108,000.\n\nOn the exam, the debit to Work in Process uses neither the actual hours nor the actual rate: only the actual output, the standard hours per unit, and the standard rate.",
+      "text": "1. **Standard hours allowed.** Work in Process carries what the output should have cost, so begin with the units made: 3,000 × 1.5 = 4,500 hours.\n2. **Debit to Work in Process.** Price those hours at the standard rate: 4,500 × $24 = **$108,000**.\n3. **What stays out.** The 4,400 hours worked and the $23 wage do not enter the debit. They explain why the payroll was different, and that difference goes to the variance accounts.\n4. **Check that the entry balances.** Rate variance: 4,400 × $1 = $4,400 favorable, because the wage was $1 below standard. Efficiency variance: 100 hours saved × $24 = $2,400 favorable. The credits are $101,200 + $4,400 + $2,400 = $108,000, equal to the debit.\n\nThe most common slip is to debit the payroll itself, $101,200, which is the credit to Wages Payable. Pricing the hours actually worked at $24 gives $105,600. That amount only separates the two variances.",
       "followups": [
         "What would the entry be at a $25 actual rate?",
         "Is $108,000 the flexible budget for labor?",
-        "What is the total labor variance for October?"
+        "What if the crews had worked 4,600 hours?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00140.mcq-explain-choices": 1,
     "MCQ-BAR-00140.mcq-concept": 3,
-    "MCQ-BAR-00140.mcq-steps": 1
+    "MCQ-BAR-00140.mcq-steps": 2
   }
 }

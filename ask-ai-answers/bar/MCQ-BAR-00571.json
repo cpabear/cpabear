@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00571.mcq-steps.v1",
+      "id": "MCQ-BAR-00571.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Measure total cost.** 12,000 × $5 = $60,000.\n2. **Find cost recognized so far.** $15,000 in each of Years 1 and 2: $30,000.\n3. **Name the event.** Grizzly canceled the options with no replacement and no payment, and the employees stayed. That is a cancellation, not a forfeiture.\n4. **Apply the rule.** The cost not yet recognized is recognized immediately at the cancellation date.\n5. **Compute Year 3 cost.** $60,000 - $30,000 = $30,000.\n\nThe answer is $30,000.\n\nOn the exam, ask who ended the award. If the employee did, by leaving, reverse; if the employer did, without a replacement, accelerate.",
+      "text": "1. **Total cost of the award.** It is fixed at the grant date, and the later fall in the share price does not change it: 12,000 × $5 = $60,000.\n2. **Cost recognized so far.** Two of the four years have passed: 2 × $15,000 = $30,000.\n3. **What kind of event this is.** The employees all stayed, so nobody forfeited anything. Grizzly itself ended the award and gave nothing in return.\n4. **The rule.** When the employer cancels an award without a replacement, no more service is needed to earn it. The cost not yet recognized can no longer be spread over future years, so it is recognized at once.\n5. **Year 3 cost.** $60,000 - $30,000 = **$30,000**.\n\nThe most common slip is to treat the cancellation as a forfeiture and reverse the earlier cost, which gives a benefit of ($30,000). Stopping the cost at the cancellation gives $0, and continuing the old schedule gives $15,000.",
       "followups": [
         "What if the cancellation came on January 1, Year 2?",
         "How does a cancellation differ from a repricing?",
         "What if 2,000 options had been forfeited earlier?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00571.mcq-explain-choices": 3,
     "MCQ-BAR-00571.mcq-concept": 3,
-    "MCQ-BAR-00571.mcq-steps": 1
+    "MCQ-BAR-00571.mcq-steps": 2
   }
 }

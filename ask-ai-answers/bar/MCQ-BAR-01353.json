@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01353.mcq-steps.v1",
+      "id": "MCQ-BAR-01353.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Spot the kind of target.** Operating income of 15% of sales grows with sales, so it acts like a variable cost.\n2. **Adjust the ratio.** 35% - 15% = 20% of each sales dollar is left for fixed costs.\n3. **Divide fixed costs.** $480,000 ÷ 20% = $2,400,000.\n4. **Check.** $2,400,000 × 35% = $840,000; $840,000 - $480,000 = $360,000; $360,000 ÷ $2,400,000 = 15%.\n5. **Ignore last year's sales.** The $2,000,000 is not part of the calculation.\n\nKodiak needs sales of $2,400,000. On the exam, subtract a percentage-of-sales target from the CM ratio, and add only fixed-dollar targets to fixed costs.",
+      "text": "1. **Kind of target.** Operating income of 15% of sales is not a fixed amount. It grows with every dollar sold, so it behaves like a variable cost.\n2. **What is left for fixed costs.** Each sales dollar leaves 35 cents after variable costs, and 15 of those cents must be kept as profit: 35% - 15% = 20%.\n3. **Sales needed.** That 20% has to cover the fixed costs: $480,000 ÷ 20% = **$2,400,000**.\n4. **Check.** Contribution margin is $2,400,000 × 35% = $840,000. Operating income is $840,000 - $480,000 = $360,000, and $360,000 ÷ $2,400,000 = 15%.\n5. **Last year's sales.** The $2,000,000 stays out, because the target is a share of the sales Kodiak is solving for.\n\nThe most common slip is to use last year's sales to turn the target into dollars: 15% × $2,000,000 = $300,000 added to fixed costs gives $2,228,571, where income is only about 13.5% of sales. Adding the 15% to the ratio gives $960,000.",
       "followups": [
         "What sales give operating income of 10% of sales?",
-        "How would a 25% tax rate change the answer?",
+        "What if the 15% target were net income, taxed at 25%?",
         "What is Kodiak's breakeven point in sales dollars?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01353.mcq-explain-choices": 1,
     "MCQ-BAR-01353.mcq-concept": 1,
-    "MCQ-BAR-01353.mcq-steps": 1
+    "MCQ-BAR-01353.mcq-steps": 2
   }
 }

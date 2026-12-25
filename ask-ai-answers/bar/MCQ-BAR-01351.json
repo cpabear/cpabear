@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01351.mcq-steps.v1",
+      "id": "MCQ-BAR-01351.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Use the new mix.** After the shift, 40% of grills are Basic and 60% Deluxe.\n2. **Weight the margins.** 0.40 × $30 = $12 and 0.60 × $80 = $48, so the weighted-average CM is $60 a grill.\n3. **Divide fixed costs.** $990,000 ÷ $60 = 16,500 grills.\n4. **Split by the mix.** 16,500 × 40% = 6,600 Basic and 16,500 × 60% = 9,900 Deluxe.\n5. **Check.** 6,600 × $30 + 9,900 × $80 = $198,000 + $792,000 = $990,000.\n\nBreakeven is 16,500 grills. On the exam, recompute the weighted margin whenever the mix changes instead of reusing the old breakeven.",
+      "text": "1. **Which mix to use.** A breakeven point holds only for the mix behind it. The question asks about the new mix, 40% Basic and 60% Deluxe, so the 70/30 budget stays out.\n2. **Weighted-average contribution margin.** Weight each grill's margin by its share of the units sold: 0.40 × $30 + 0.60 × $80 = $12 + $48 = $60 a grill.\n3. **Breakeven.** The average grill now leaves $60 toward fixed costs: $990,000 ÷ $60 = **16,500 grills**.\n4. **Check.** Split the total by the mix: 6,600 Basic and 9,900 Deluxe. Their margins are 6,600 × $30 + 9,900 × $80 = $198,000 + $792,000 = $990,000, exactly the fixed costs.\n\nThe most common slip is to keep the budgeted mix. Its average margin is only $45, which gives 22,000 grills. The answer should be lower than that, because customers are moving to the grill that earns more. Reversing the new weights gives an average of $50 and 19,800 grills.",
       "followups": [
-        "What was breakeven at the budgeted mix?",
         "How many grills earn $120,000 at the new mix?",
-        "How would I use a composite unit here?"
+        "How would I use a composite unit here?",
+        "What if Grizzly sold only the Deluxe?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01351.mcq-explain-choices": 3,
     "MCQ-BAR-01351.mcq-concept": 3,
-    "MCQ-BAR-01351.mcq-steps": 1
+    "MCQ-BAR-01351.mcq-steps": 2
   }
 }

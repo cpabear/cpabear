@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01373.mcq-steps.v1",
+      "id": "MCQ-BAR-01373.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Drop the sunk cost.** The $20,000 study is already paid; the investment is $300,000.\n2. **Compute after-tax savings.** $110,000 × 75% = $82,500.\n3. **Compute the depreciation tax shield.** $60,000 × 25% = $15,000.\n4. **Add them.** $82,500 + $15,000 = $97,500 a year. As a check, net income of $37,500 plus depreciation of $60,000 is also $97,500.\n5. **Discount.** $97,500 × 3.790787 = $369,602.\n6. **Subtract the investment.** $369,602 - $300,000 = $69,602.\n\nThe correct NPV is $69,602. On the exam, when you see net income in an NPV, add back depreciation, and strike out any cost already paid.",
+      "text": "1. **Investment.** Panda already paid the $20,000 for the study, and declining the machine would not bring it back. It is a sunk cost, so only the $300,000 price counts.\n2. **Savings after tax.** NPV discounts cash, not net income. The savings are cash and raise taxable income: $110,000 × 75% = $82,500.\n3. **Tax saved by depreciation.** The analyst treated depreciation as if it were paid out. It uses no cash, but it lowers the tax bill: $60,000 × 25% = $15,000.\n4. **Annual cash flow.** $82,500 + $15,000 = $97,500. The analyst's $37,500 of net income plus the $60,000 of depreciation gives the same figure.\n5. **Present value.** $97,500 × 3.790787 = $369,602.\n6. **NPV.** $369,602 - $300,000 = **$69,602**.\n\nThe usual slip is to correct only one of the two mistakes. Keeping the study in the investment gives $49,602, and still discounting net income gives ($157,845). Ignoring tax altogether gives $116,987.",
       "followups": [
         "At what annual savings would the NPV be zero?",
         "Which assumption should the controller stress first?",
-        "Why is the feasibility study irrelevant if it was useful?"
+        "How would I find the machine's payback period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01373.mcq-explain-choices": 3,
     "MCQ-BAR-01373.mcq-concept": 3,
-    "MCQ-BAR-01373.mcq-steps": 1
+    "MCQ-BAR-01373.mcq-steps": 2
   }
 }

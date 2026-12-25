@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00220.mcq-steps.v1",
+      "id": "MCQ-BAR-00220.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the contribution margin.** $40 - $24 = $16 a lantern.\n2. **Gross up the target.** $84,000 ÷ (1 - 30%) = $84,000 ÷ 0.70 = $120,000 of pretax income.\n3. **Add the target to fixed costs.** $240,000 + $120,000 = $360,000.\n4. **Divide by the contribution margin.** $360,000 ÷ $16 = 22,500 lanterns.\n5. **Check.** 22,500 × $16 = $360,000; less $240,000 of fixed costs is $120,000; less tax of $36,000 is $84,000.\n\nThe answer is 22,500 lanterns.\n\nOn the exam, whenever a stem gives a tax rate and a net income target, divide by (1 - tax rate) before you do anything else.",
+      "text": "1. **Contribution margin per lantern.** Each sale leaves its price less its variable costs: $40 - $24 = $16.\n2. **Pretax income needed.** The target is after tax, but contribution margin and fixed costs are pretax amounts. Net income is the 70% of pretax income that is left after tax, so divide: $84,000 ÷ (1 - 30%) = $120,000.\n3. **Total contribution margin needed.** The lanterns must first cover the fixed costs and then earn the profit: $240,000 + $120,000 = $360,000.\n4. **Lanterns to sell.** $360,000 ÷ $16 = **22,500 lanterns**.\n5. **Check.** Run it forward: $360,000 - $240,000 = $120,000 before tax, and tax of 30% × $120,000 = $36,000 leaves $84,000.\n\nThe most common slip is to add the $84,000 straight to fixed costs, which gives 20,250 lanterns. Multiplying the target by 1.30 instead of dividing by 0.70 gives 21,825, because it charges the 30% on net income rather than on pretax income.",
       "followups": [
         "What if Panda's fixed costs rose by $16,000?",
-        "How many lanterns earn $84,000 before tax?",
-        "What is the answer in sales dollars?"
+        "Would a higher tax rate change the breakeven point?",
+        "How would I solve this in sales dollars?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00220.mcq-explain-choices": 1,
     "MCQ-BAR-00220.mcq-concept": 3,
-    "MCQ-BAR-00220.mcq-steps": 1
+    "MCQ-BAR-00220.mcq-steps": 2
   }
 }

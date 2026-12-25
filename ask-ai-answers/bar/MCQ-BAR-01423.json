@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01423.mcq-steps.v1",
+      "id": "MCQ-BAR-01423.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Saving from holding less.** $1,000,000 × 8% = $80,000 of long-term interest.\n2. **Saving from cheaper financing.** $2,000,000 × (8% - 6%) = $40,000.\n3. **Total pretax advantage.** $80,000 + $40,000 = $120,000.\n4. **Contribution margin lost per dollar of sales.** 20 cents.\n5. **Break-even lost sales.** $120,000 ÷ 20% = $600,000.\n6. **Check after tax.** Saving: $120,000 × 75% = $90,000. Lost margin: $600,000 × 20% × 75% = $90,000. They match.\n\nLosing $600,000 of sales would erase the advantage. On the exam, keep both sides before tax or both after tax, never one of each.",
+      "text": "1. **Saving from holding less.** With $1,000,000 less in current assets, Sun Bear needs that much less long-term debt: $1,000,000 × 8% = $80,000.\n2. **Saving from cheaper financing.** The $2,000,000 is still borrowed, but at 6% instead of 8%. Only the difference is saved: $2,000,000 × 2% = $40,000.\n3. **Total advantage before tax.** $80,000 + $40,000 = $120,000.\n4. **Cost of a lost sale.** Sun Bear does not lose the whole sales dollar, because it also avoids the variable costs. It loses the 20% contribution margin.\n5. **Sales that erase the advantage.** $120,000 ÷ 20% = **$600,000**.\n6. **Tax rate.** The 25% stays out. It takes the same share of the interest saved and of the margin lost, so it cancels.\n\nThe most common slip is to take tax from one side only. The after-tax saving of $90,000 divided by 20% gives $450,000. Counting only the cheaper financing gives $200,000.",
       "followups": [
         "What share of Sun Bear's sales is $600,000?",
         "What if the aggressive plan saved $150,000 instead?",
         "Which risks does the matching strategy avoid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01423.mcq-explain-choices": 3,
     "MCQ-BAR-01423.mcq-concept": 3,
-    "MCQ-BAR-01423.mcq-steps": 1
+    "MCQ-BAR-01423.mcq-steps": 2
   }
 }

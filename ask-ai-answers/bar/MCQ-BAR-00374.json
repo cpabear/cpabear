@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00374.mcq-steps.v1",
+      "id": "MCQ-BAR-00374.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Idle balances now.** 5 accounts × $120,000 = $600,000.\n2. **Cash freed.** $600,000 - $100,000 left in the accounts = $500,000.\n3. **Pick the rate.** Polar has nothing drawn on its bank line, so the cash is invested in Treasury bills at 4%, not used to save 7% interest.\n4. **Annual earnings.** $500,000 × 4% = $20,000.\n5. **Net benefit.** $20,000 - $7,500 = $12,500.\n\nThe answer is $12,500.\n\nOn the exam, check whether the company owes anything before using a borrowing rate. Freed cash is worth the borrowing rate when it repays debt, and the investment rate when there is nothing to repay.",
+      "text": "1. **Idle balances now.** 5 × $120,000 = $600,000 sits in the regional accounts.\n2. **Cash freed.** The sweeps cannot empty the accounts. They still need $100,000 in total: $600,000 - $100,000 = $500,000.\n3. **What the cash is worth.** Freed cash saves the borrowing rate only when it repays a loan. Nothing is drawn on the 7% line, so Polar earns the 4% Treasury bill rate instead: $500,000 × 4% = $20,000 a year.\n4. **Net benefit.** The transfers have their own cost: $20,000 - $7,500 = **$12,500**.\n\nThe most common slip is to use the 7% bank rate, which gives $27,500. A rate in the question is not always a rate the company pays. Another is to treat the whole $600,000 as freed, which gives $16,500. Stopping at $20,000 leaves out what the bank charges for the sweeps.",
       "followups": [
         "What if the sweeps cost $25,000 a year?",
         "What if the accounts could run with $50,000 in total?",
         "How would zero-balance accounts free cash on the payment side?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00374.mcq-explain-choices": 1,
     "MCQ-BAR-00374.mcq-concept": 3,
-    "MCQ-BAR-00374.mcq-steps": 1
+    "MCQ-BAR-00374.mcq-steps": 2
   }
 }

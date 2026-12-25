@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00134.mcq-steps.v1",
+      "id": "MCQ-BAR-00134.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Materials.** 2 pounds × $4.00 = $8.00.\n2. **Labor.** 0.4 hours × $20.00 = $8.00.\n3. **Variable overhead.** 0.4 hours × $6.00 = $2.40.\n4. **Fixed overhead rate.** $48,000 ÷ 2,000 denominator hours = $24 per hour. (2,000 hours ÷ 5,000 chairs = 0.4 hours a chair, which matches the card.)\n5. **Fixed overhead per chair.** 0.4 hours × $24 = $9.60.\n6. **Add.** $8.00 + $8.00 + $2.40 + $9.60 = $28.00.\n\nThe answer is $28.00.\n\nOn the exam, overhead rates are usually per hour, not per unit. Multiply each by the hours per unit, and set the fixed rate from the denominator level, never from the period's actual output.",
+      "text": "1. **Material.** 2 × $4.00 = $8.00.\n2. **Labor.** 0.4 × $20.00 = $8.00.\n3. **Variable overhead.** The rate is per labor hour, not per chair, so multiply by the hours a chair takes: 0.4 × $6.00 = $2.40.\n4. **Fixed overhead rate.** The rate is set before the month begins, from the budget and the denominator level: $48,000 ÷ 2,000 = $24.00 an hour.\n5. **Fixed overhead.** 0.4 × $24.00 = $9.60.\n6. **Standard cost of one chair.** $8.00 + $8.00 + $2.40 + $9.60 = **$28.00**.\n7. **March's output.** The 4,500 chairs stay out. A standard is what a chair should cost, so it does not move with one month's volume.\n\nThe most common slip is to set the fixed rate from the 1,800 hours that March's output allows, which gives $29.07. Leaving fixed overhead off the card gives $18.40. Adding the $6 and $24 rates as if they were per chair gives $46.00.",
       "followups": [
         "What standard cost does March's output allow?",
         "How is the production volume variance computed here?",
         "What if Moon Bear made 5,000 chairs in March?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00134.mcq-explain-choices": 3,
     "MCQ-BAR-00134.mcq-concept": 3,
-    "MCQ-BAR-00134.mcq-steps": 1
+    "MCQ-BAR-00134.mcq-steps": 2
   }
 }

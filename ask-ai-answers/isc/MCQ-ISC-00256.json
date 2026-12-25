@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00256.mcq-steps.v1",
+      "id": "MCQ-ISC-00256.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Work out the subquery first.** It has no `WHERE` clause, so it averages all six claims: $300 + $850 + $650 + $1,400 + $1,500 + $700 = $5,400, and $5,400 ÷ 6 = $900.\n2. **Apply the outer filters.** Keep rows where Department = 'Sales' and Amount > $900. The Sales claims are $300 (no), $850 (no), $650 (no), and $1,400 (yes).\n3. **Sum what is left.** Only $1,400 remains.\n4. **Answer.** The query returns $1,400.\n\nOn the exam, work out the subquery's value on its own, using only its own `WHERE` clause, before you look at the outer query.",
+      "text": "1. **Run the subquery first.** The outer query needs a number to compare with, so the database works out the average before it filters any rows.\n2. **What the subquery averages.** It has no `WHERE` clause of its own, and the outer `WHERE` does not reach inside it. So it uses all six claims, Finance included: $300 + $850 + $650 + $1,400 + $1,500 + $700 = $5,400, and $5,400 ÷ 6 = $900.\n3. **Filter the rows.** `AND` means that a claim must be from Sales and above $900. The Sales claims of $300, $850, and $650 fail the second test. Only $1,400 passes both.\n4. **Add what is left.** `SUM` has one row to add, so the query returns **$1,400**.\n\nThe most common slip is to average only the Sales claims, $800, which lets the $850 claim through and gives $2,250. Another is to forget the department test and add Finance's $1,500, which gives $2,900.",
       "followups": [
         "What would the query return for Finance claims?",
-        "How does the Sales-only average change the answer?",
+        "Why does an aggregate work in this WHERE clause?",
         "What if a claim equaled exactly $900?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00256.mcq-explain-choices": 1,
     "MCQ-ISC-00256.mcq-concept": 3,
-    "MCQ-ISC-00256.mcq-steps": 1
+    "MCQ-ISC-00256.mcq-steps": 2
   }
 }

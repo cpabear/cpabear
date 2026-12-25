@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01372.mcq-steps.v1",
+      "id": "MCQ-BAR-01372.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the misses at each cutoff.** Current: 60 - 40 = 20. Lower: 60 - 48 = 12.\n2. **Write each total cost, with M as the cost of a lost customer.** Current: 50 × $400 + 20M = $20,000 + 20M. Lower: 90 × $400 + 12M = $36,000 + 12M.\n3. **Set them equal.** $20,000 + 20M = $36,000 + 12M.\n4. **Solve.** 8M = $16,000, so M = $2,000.\n5. **Check with the differences.** 40 added calls × $400 = $16,000 buys 8 fewer misses: $16,000 ÷ 8 = $2,000.\n\nThe break-even cost is $2,000. On the exam, charge the call cost to every flag, not only to the false alarms.",
+      "text": "1. **Added calls.** Every flagged customer gets a call, whether or not the flag is right. The lower cutoff flags 90 - 50 = 40 more customers.\n2. **Cost of the added calls.** 40 × $400 = $16,000.\n3. **Customers lost at each cutoff.** A customer who would cancel and is not flagged is lost. Current: 60 - 40 = 20. Lower: 60 - 48 = 12.\n4. **Added customers kept.** 20 - 12 = 8.\n5. **Break-even cost.** The two cutoffs cost the same when keeping those 8 customers is worth exactly the price of the added calls: $16,000 ÷ 8 = **$2,000** each. If a lost customer costs more than that, the lower cutoff is cheaper.\n6. **Check.** Current: 50 × $400 + 20 × $2,000 = $60,000. Lower: 90 × $400 + 12 × $2,000 = $60,000.\n\nThe most common slip is to charge calls only for false alarms, which gives $1,600. Charging all 90 calls to the 8 customers gives $4,500, although 50 of them are made either way.",
       "followups": [
         "Which cutoff is cheaper if a lost customer costs $1,500?",
         "What are the two cutoffs' recall rates?",
-        "How many false alarms does the lower cutoff add?"
+        "What if a call kept only half of those customers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01372.mcq-explain-choices": 3,
     "MCQ-BAR-01372.mcq-concept": 3,
-    "MCQ-BAR-01372.mcq-steps": 1
+    "MCQ-BAR-01372.mcq-steps": 2
   }
 }

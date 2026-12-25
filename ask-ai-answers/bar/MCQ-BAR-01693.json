@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01693.mcq-steps.v1",
+      "id": "MCQ-BAR-01693.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort each item.** Connection fees only recover hookup costs, so they are operating revenue. The payment in lieu of taxes is a transfer not for capital, so it is a noncapital subsidy. Investment income, the system development fees (capital contributions), the transfer for water mains, and interest expense are other nonoperating items.\n2. **Add the nonoperating revenues.** $120,000 + $700,000 + $300,000 = $1,120,000.\n3. **Subtract the nonoperating expense.** $1,120,000 - $480,000 = $640,000.\n\nThe answer is $640,000. On the exam, classify every line before adding anything, and remember that transfers split by purpose: capital transfers here, other transfers as noncapital subsidies.",
+      "text": "1. **Operating item.** The connection fees only recover the cost of hooking up customers, so the utility is being paid for a service. The $150,000 is operating revenue and stays out.\n2. **Noncapital subsidy.** The $200,000 payment in lieu of taxes is a transfer that has nothing to do with capital assets. It is reported higher up, before the subtotal operating income (loss) and noncapital subsidies.\n3. **Other nonoperating revenues.** Three items are left on this side: investment income, the system development fees, which help pay for plant capacity and so are capital contributions, and the transfer restricted for water mains: $120,000 + $700,000 + $300,000 = $1,120,000.\n4. **Other nonoperating expense.** Interest is a cost of financing, even when the bonds paid for the plant: $1,120,000 - $480,000 = **$640,000**.\n\nThe most common slip is to place the payment in lieu of taxes here too, which gives $440,000. Counting the connection fees as capital contributions gives $790,000.",
       "followups": [
         "What would operating income and noncapital subsidies include here?",
         "Where does a gain on selling equipment go?",
         "What if the connection fees also helped pay for capacity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01693.mcq-explain-choices": 3,
     "MCQ-BAR-01693.mcq-concept": 3,
-    "MCQ-BAR-01693.mcq-steps": 1
+    "MCQ-BAR-01693.mcq-steps": 2
   }
 }

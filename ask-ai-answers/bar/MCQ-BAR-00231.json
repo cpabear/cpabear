@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00231.mcq-steps.v1",
+      "id": "MCQ-BAR-00231.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Discount Year 1.** $60,000 × 0.909091 = $54,545.\n2. **Discount Year 2.** $110,000 × 0.826446 = $90,909.\n3. **Discount Year 3.** $130,000 × 0.751315 = $97,671.\n4. **Add the present values.** $54,545 + $90,909 + $97,671 = $243,125.\n5. **Subtract the cost.** $243,125 - $250,000 = ($6,875).\n6. **Leave out the feasibility study.** The $12,000 was spent last year and is sunk.\n\nThe answer is ($6,875).\n\nOn the exam, a table with both present value of $1 and annuity factors tempts you to use the annuity row. Use it only when every year's cash flow is the same.",
+      "text": "1. **Which factors to use.** The benefits differ from year to year, so each needs its own present value of $1 factor. The annuity factors fit only equal yearly amounts.\n2. **Year 1.** $60,000 × 0.909091 = $54,545.\n3. **Year 2.** $110,000 × 0.826446 = $90,909.\n4. **Year 3.** $130,000 × 0.751315 = $97,671. The largest benefit arrives last, so it loses the most to discounting.\n5. **Present value of the benefits.** $54,545 + $90,909 + $97,671 = $243,125.\n6. **Net present value.** The $250,000 is spent today, so it is not discounted. It exceeds the benefits by $250,000 - $243,125 = $6,875, so the NPV is **($6,875)** and the system earns less than 10%.\n7. **Feasibility study.** The $12,000 was spent last year whatever Panda decides now. It is a sunk cost and stays out.\n\nThe tempting slip is to average the benefits at $100,000 and use the three-year annuity factor, which gives ($1,315). Stopping at step 5 gives $243,125, which leaves out the cost.",
       "followups": [
-        "What would the NPV be if each year brought $100,000?",
-        "How would including the study change the NPV?",
-        "What would the NPV be if the order of benefits reversed?"
+        "What is the system's benefit-cost ratio?",
+        "What would the NPV be if the order of benefits reversed?",
+        "Would a lower required return make the NPV positive?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00231.mcq-explain-choices": 1,
     "MCQ-BAR-00231.mcq-concept": 3,
-    "MCQ-BAR-00231.mcq-steps": 1
+    "MCQ-BAR-00231.mcq-steps": 2
   }
 }

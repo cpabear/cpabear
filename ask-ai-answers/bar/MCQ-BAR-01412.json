@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01412.mcq-steps.v1",
+      "id": "MCQ-BAR-01412.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List every rate Grizzly pays.** Loan: SOFR + 1.5% = 5% + 1.5% = 6.5%. Swap fixed leg: 4.25%.\n2. **List every rate it receives.** Swap variable leg: SOFR, 5%.\n3. **Net them.** 6.5% + 4.25% - 5% = 5.75%.\n4. **Apply the net rate to the notional.** 5.75% × $8,000,000 = $460,000.\n5. **Check with the shortcut.** For a pay-fixed swap on a SOFR loan, net cost = fixed rate + spread = 4.25% + 1.5% = 5.75%.\n\nThe net interest cost is $460,000. On the exam, write the pay and receive legs in a small table before multiplying, and ignore SOFR on the swap's start date.",
+      "text": "1. **Loan rate.** The loan follows SOFR for the year, so use the 5% average: 5% + 1.5% = 6.5%.\n2. **Swap legs.** Grizzly pays the fixed 4.25% and receives SOFR, 5%.\n3. **Net rate.** Add what it pays and subtract what it receives: 6.5% + 4.25% - 5% = 5.75%.\n4. **Net interest cost.** $8,000,000 × 5.75% = **$460,000**.\n5. **Shortcut.** SOFR is paid on the loan and received on the swap, so it cancels. What is left is the fixed rate plus the loan's spread: 4.25% + 1.5% = 5.75%, whatever SOFR does.\n6. **Starting SOFR.** The 3.5% stays out. It was the rate on the day of the swap, not the rate for the year's payments.\n\nThe most common slip is to take the swap's fixed rate as the whole cost, which gives $340,000. The swap does not cover the 1.5% spread, so Grizzly still pays it. Ignoring the swap gives $520,000.",
       "followups": [
-        "What if SOFR averaged 3% instead?",
-        "Why does SOFR cancel out of the net cost?",
+        "When would Grizzly have been better off without the swap?",
+        "What if the swap covered only $5,000,000 of the loan?",
         "How would a 2% loan spread change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01412.mcq-explain-choices": 3,
     "MCQ-BAR-01412.mcq-concept": 1,
-    "MCQ-BAR-01412.mcq-steps": 1
+    "MCQ-BAR-01412.mcq-steps": 2
   }
 }

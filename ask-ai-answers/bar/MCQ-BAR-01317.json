@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01317.mcq-steps.v1",
+      "id": "MCQ-BAR-01317.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Fixed overhead rate.** $72,000 ÷ 9,000 = $8 per hour, so the total rate is $3 + $8 = $11.\n2. **Extra hours.** 8,700 worked - 8,400 allowed = 300 hours.\n3. **Efficiency variance.** 300 × $3 = $900 unfavorable, using only the variable rate.\n4. **Check the other pieces.** Spending: $99,600 - ($72,000 + 8,700 × $3) = $1,500 U. Volume: $72,000 - 8,400 × $8 = $4,800 U.\n5. **Check the total.** Applied: 8,400 × $11 = $92,400. Underapplied: $99,600 - $92,400 = $7,200 = $1,500 + $900 + $4,800.\n\nThe three-way efficiency variance is $900 unfavorable. On the exam, compute every piece and make sure they add to the total underapplied or overapplied overhead.",
+      "text": "1. **What the variance asks.** The efficiency variance is the overhead caused by taking more hours than the output should have needed.\n2. **Extra hours.** 8,700 - 8,400 = 300 hours.\n3. **Which rate applies.** An extra labor hour brings extra variable overhead, such as power and supplies. It does not change fixed overhead, which is $72,000 for the month either way. So use only the $3.\n4. **Efficiency variance.** 300 × $3 = $900. More hours than allowed means **$900 unfavorable**.\n5. **Check with two flexible budgets.** At the hours worked, the budget is $72,000 + 8,700 × $3 = $98,100. At the hours allowed, it is $72,000 + 8,400 × $3 = $97,200. The difference is $98,100 - $97,200 = $900.\n\nThe fixed rate is $72,000 ÷ 9,000 = $8, so the full rate is $11. Pricing the extra hours at $11 is the most common slip, and it gives $3,300. Another is to answer with the spending variance, $99,600 - $98,100 = $1,500.",
       "followups": [
         "What is the two-way budget variance here?",
         "What if employees had worked 8,200 hours?",
-        "Why isn't the $8 fixed rate used for efficiency?"
+        "What is the production volume variance for March?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01317.mcq-explain-choices": 3,
     "MCQ-BAR-01317.mcq-concept": 3,
-    "MCQ-BAR-01317.mcq-steps": 1
+    "MCQ-BAR-01317.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00218.mcq-steps.v1",
+      "id": "MCQ-BAR-00218.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find each chair's contribution margin.** Basic: $80 - $50 = $30. Pro: $150 - $80 = $70.\n2. **Weight by the actual mix.** 0.75 × $30 + 0.25 × $70 = $22.50 + $17.50 = $40 a chair.\n3. **Find total contribution margin.** 12,000 × $40 = $480,000.\n4. **Subtract fixed costs.** $480,000 - $450,000 = $30,000.\n5. **Compare with the budget.** At the 60/40 mix, the weighted CM is $46 and income is $102,000, so the shift costs $72,000.\n\nThe answer is $30,000.\n\nOn the exam, use the mix that actually happened to compute actual income. The budgeted mix's result usually shows up as a wrong choice.",
+      "text": "1. **Contribution margin of each chair.** This is what each sale leaves to cover fixed costs. Basic: $80 - $50 = $30. Pro: $150 - $80 = $70.\n2. **Weighted-average margin.** The two chairs earn different amounts, so weight each margin by its share of the chairs actually sold: 0.75 × $30 + 0.25 × $70 = $22.50 + $17.50 = $40 a chair.\n3. **Total contribution margin.** Kodiak still sells the budgeted 12,000 chairs: 12,000 × $40 = $480,000.\n4. **Operating income.** Fixed costs do not change with the mix: $480,000 - $450,000 = **$30,000**.\n5. **What the shift cost.** At the 60/40 budget, the average margin was 0.60 × $30 + 0.40 × $70 = $46. Losing $6 on each of 12,000 chairs costs $72,000, although unit sales met the budget.\n\nThe usual slip is to keep the budgeted mix, which gives $102,000. A simple average of the two margins, $50, ignores the mix altogether and gives $150,000.",
       "followups": [
-        "What if the mix shifted to 50/50 instead?",
+        "What if the mix shifted to 90% Basic instead?",
         "How many chairs must Kodiak sell to break even now?",
         "How would I compute this with bundles?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00218.mcq-explain-choices": 1,
     "MCQ-BAR-00218.mcq-concept": 3,
-    "MCQ-BAR-00218.mcq-steps": 1
+    "MCQ-BAR-00218.mcq-steps": 2
   }
 }

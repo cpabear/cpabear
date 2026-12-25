@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01523.mcq-steps.v1",
+      "id": "MCQ-BAR-01523.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Cost recognized through Year 3.** Expected options: 90% × 20,000 = 18,000. Cumulative cost: 18,000 × $5 × 3/4 = $67,500.\n2. **Total cost at vesting.** Actual options that vest: 18,800. Total: 18,800 × $5 = $94,000.\n3. **Year 4 expense.** $94,000 - $67,500 = $26,500.\n4. **Check.** A normal year on the actual count is 18,800 × $5 × 1/4 = $23,500, plus a catch-up of 800 × $5 × 3/4 = $3,000, for $26,500.\n\nYear 4 expense is $26,500. On the exam, always compute cumulative cost to date and subtract what was already recognized; that handles any change in the estimate automatically.",
+      "text": "1. **Options expected to vest.** Through Year 3, Grizzly expected to lose 10%: 90% × 20,000 = 18,000.\n2. **Cost recognized through Year 3.** Three of the four years of service were complete: 18,000 × $5 × 3/4 = $67,500.\n3. **Total cost at vesting.** The estimate now gives way to the actual count, because cost is recognized for every option that vests: 18,800 × $5 = $94,000.\n4. **Year 4 expense.** The difference is Year 4's cost plus the correction for earlier years: $94,000 - $67,500 = **$26,500**.\n5. **Check.** Year 4's own quarter is 18,800 × $5 × 1/4 = $23,500. The 800 extra options also need three years of catch-up: 800 × $5 × 3/4 = $3,000. Together, $23,500 + $3,000 = $26,500.\n\nThe most common slip is to stop at the $23,500 and leave out the catch-up. Keeping the 10% estimate to the end gives $22,500, and ignoring forfeitures altogether gives $25,000.",
       "followups": [
-        "What if exactly 18,000 options had vested as expected?",
+        "What if Grizzly accounted for forfeitures as they occur?",
         "How would a lower actual count change Year 4 expense?",
         "What is the journal entry for Year 4 expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01523.mcq-explain-choices": 3,
     "MCQ-BAR-01523.mcq-concept": 3,
-    "MCQ-BAR-01523.mcq-steps": 1
+    "MCQ-BAR-01523.mcq-steps": 2
   }
 }

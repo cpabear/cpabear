@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01749.mcq-steps.v1",
+      "id": "MCQ-BAR-01749.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the beginning liability.** $12,000,000.\n2. **Add the increases.** Service cost, interest, and the experience difference: $750,000 + $550,000 + $100,000 = $1,400,000.\n3. **Subtract benefit payments.** $12,000,000 + $1,400,000 - $800,000 = $12,600,000 ending total OPEB liability.\n4. **Divide by covered-employee payroll.** $12,600,000 ÷ $18,000,000 = 70.0%.\n5. **Ignore what the ratio does not use.** The 4.0% discount rate was already used to measure the liability.\n\nThe answer is 70.0%. Exam habit: roll the liability forward to year-end before computing any ratio, and read the sign on each line.",
+      "text": "1. **Which liability.** No trust holds assets for this plan, so there is nothing to subtract. Polar reports the total OPEB liability, and the ratio uses its balance at the end of the year.\n2. **Increases.** Another year of service, interest, and the experience difference, which has no parentheses and so raises the liability: $750,000 + $550,000 + $100,000 = $1,400,000.\n3. **Ending liability.** Benefits paid from the general fund still settle part of what is owed, so subtract them: $12,000,000 + $1,400,000 - $800,000 = $12,600,000.\n4. **Ratio.** $12,600,000 ÷ $18,000,000 = **70.0%**.\n5. **Discount rate.** The 4.0% stays out, because the actuary already used it to measure the liability.\n\nThe most common slip is to divide the beginning liability by payroll, which gives 66.7%. Another is to leave out the benefit payments because no trust pays them, which gives 74.4%.",
       "followups": [
         "What would the ratio be with a $100,000 experience gain?",
         "What changes if Polar sets up a qualifying trust?",
-        "Why are benefit payments subtracted without a trust?"
+        "Where is the sensitivity to the discount rate disclosed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01749.mcq-explain-choices": 3,
     "MCQ-BAR-01749.mcq-concept": 1,
-    "MCQ-BAR-01749.mcq-steps": 1
+    "MCQ-BAR-01749.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01421.mcq-steps.v1",
+      "id": "MCQ-BAR-01421.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Long-term interest.** $2,000,000 × 8% = $160,000.\n2. **Short-term interest, on the average balance.** $4,000,000 × 6% = $240,000. The $1,000,000 low and $7,000,000 peak are not used.\n3. **Total interest.** $160,000 + $240,000 = $400,000.\n4. **Income before tax.** $2,400,000 - $400,000 = $2,000,000.\n5. **Net income.** $2,000,000 × (1 - 25%) = $1,500,000.\n6. **Return on equity.** $1,500,000 ÷ $9,000,000 = 16.7%.\n\nReturn on equity is 16.7%. On the exam, use average balances for a year's interest, and check the denominator: equity for ROE, total assets for ROA.",
+      "text": "1. **Long-term interest.** $2,000,000 × 8% = $160,000.\n2. **Short-term interest.** Interest builds up on whatever is owed during the year, so use the average balance: $4,000,000 × 6% = $240,000. The $1,000,000 low and the $7,000,000 peak stay out, because the average already reflects them.\n3. **Income before tax.** Payables and accruals carry no interest, so only the two debts count: $2,400,000 - $160,000 - $240,000 = $2,000,000.\n4. **Net income.** $2,000,000 × (1 - 25%) = $1,500,000.\n5. **Return on equity.** It measures what the owners earn on their own money, so divide by equity, not total assets: $1,500,000 ÷ $9,000,000 = **16.7%**.\n\nThe most common slip is to charge interest on the $7,000,000 peak for the whole year, which gives 15.2%. Dividing the $2,000,000 before tax by equity gives 22.2%.",
       "followups": [
         "What would Grizzly's return on assets be?",
         "How much would ROE fall if EBIT dropped $400,000?",
         "What if Grizzly replaced the short-term debt with long-term debt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01421.mcq-explain-choices": 1,
     "MCQ-BAR-01421.mcq-concept": 3,
-    "MCQ-BAR-01421.mcq-steps": 1
+    "MCQ-BAR-01421.mcq-steps": 2
   }
 }

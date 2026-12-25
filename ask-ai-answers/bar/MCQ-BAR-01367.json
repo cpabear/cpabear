@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01367.mcq-steps.v1",
+      "id": "MCQ-BAR-01367.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find R Square in the output.** It is 0.640. Do not confuse it with Multiple R (0.800) or adjusted R Square (0.598).\n2. **Read it as the share explained.** The model explains 64% of the variation in energy cost.\n3. **Subtract from 1.** 1 - 0.640 = 0.360.\n4. **Convert to a percentage.** 36.0% is left unexplained.\n5. **Check with Multiple R.** 0.800 × 0.800 = 0.640, which confirms R Square.\n\nThe answer is 36.0%. On the exam, locate R Square by its label first; three of the four choices come from reading the wrong line.",
+      "text": "1. **The right line of the output.** The question asks about a share of the variation, and only R Square measures that: 0.640.\n2. **What it says.** Energy cost differs from venue to venue. The three drivers together explain 64% of those differences.\n3. **Share left unexplained.** The rest comes from factors the model leaves out: 1 - 0.640 = 0.360, or **36.0%**.\n4. **Check the line.** Multiple R is the square root of R Square, so squaring it should give the same figure: 0.800 × 0.800 = 0.640.\n5. **What stays out.** The standard error of 1,850 is the typical size of a miss in dollars, and the 30 observations are the size of the sample. Neither is a share of the variation.\n\nThe most common slip is to subtract the wrong line from 1. Multiple R gives 20.0%, and adjusted R Square gives 40.2%. Another is to stop at 64.0%, the share that is explained.",
       "followups": [
         "What share would be unexplained if Multiple R were 0.9?",
-        "Why is adjusted R Square lower than R Square?",
+        "What is adjusted R Square used for?",
         "Would dropping a driver raise adjusted R Square?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01367.mcq-explain-choices": 3,
     "MCQ-BAR-01367.mcq-concept": 3,
-    "MCQ-BAR-01367.mcq-steps": 1
+    "MCQ-BAR-01367.mcq-steps": 2
   }
 }

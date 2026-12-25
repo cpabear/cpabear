@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01318.mcq-steps.v1",
+      "id": "MCQ-BAR-01318.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the unfavorable variances.** $3,200 + $2,400 + $600 + $800 + $4,000 = $11,000.\n2. **Total the favorable variances.** $1,800 + $900 + $1,500 = $4,200.\n3. **Net them.** $11,000 - $4,200 = $6,800 unfavorable.\n4. **Add the net to standard cost allowed.** $250,000 + $6,800 = $256,800.\n5. **Check the direction.** The net variance is unfavorable, so actual cost must be above the $250,000 standard, as $256,800 is.\n\nActual manufacturing costs were $256,800. On the exam, total the unfavorable and favorable columns separately before netting, so no sign gets flipped, and keep the volume variance in.",
+      "text": "1. **The idea.** Each variance is one step between what the output should have cost and what was actually spent. Taking every step from $250,000 leads to actual cost.\n2. **Unfavorable steps.** These raise cost above standard: $3,200 + $2,400 + $600 + $800 + $4,000 = $11,000.\n3. **Favorable steps.** These lower it: $1,800 + $900 + $1,500 = $4,200.\n4. **Net variance.** $11,000 - $4,200 = $6,800 unfavorable.\n5. **Actual cost.** Unfavorable on balance means actual was above standard: $250,000 + $6,800 = **$256,800**.\n6. **Why the volume variance counts.** The $250,000 includes only the fixed overhead applied to the output. The $4,000 is budgeted fixed overhead that was not applied, and Kodiak still incurred it.\n\nThe most common slip is to leave out the volume variance because nobody overspent, which gives $252,800. Adding only the unfavorable variances gives $261,000, and adding all eight as if they were unfavorable gives $265,200.",
       "followups": [
         "What if the materials price variance were measured at purchase?",
         "Which variances belong to the purchasing manager?",
         "What would two-way overhead analysis show here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01318.mcq-explain-choices": 4,
     "MCQ-BAR-01318.mcq-concept": 3,
-    "MCQ-BAR-01318.mcq-steps": 1
+    "MCQ-BAR-01318.mcq-steps": 2
   }
 }

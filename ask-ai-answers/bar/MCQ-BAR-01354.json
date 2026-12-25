@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01354.mcq-steps.v1",
+      "id": "MCQ-BAR-01354.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find CM per unit.** $50 - $20 = $30.\n2. **Compute contribution margin at 25,000 units.** 25,000 × $30 = $750,000.\n3. **Compute operating income.** $750,000 - $450,000 = $300,000.\n4. **Divide.** DOL = $750,000 ÷ $300,000 = 2.50.\n5. **Cross-check with the margin of safety.** Breakeven is $450,000 ÷ $30 = 15,000 units; the margin of safety is 10,000 ÷ 25,000 = 40%; 1 ÷ 40% = 2.50.\n\nDOL at 25,000 units is 2.50. On the exam, recompute DOL at the new volume rather than carrying forward the old figure.",
+      "text": "1. **Contribution margin per unit.** $50 - $20 = $30.\n2. **Contribution margin at 25,000 units.** The degree of operating leverage (DOL) belongs to one level of sales, so start over at the new volume: 25,000 × $30 = $750,000.\n3. **Operating income.** Fixed costs stay the same: $750,000 - $450,000 = $300,000.\n4. **DOL.** Divide contribution margin by operating income: $750,000 ÷ $300,000 = **2.50**.\n5. **Check with the margin of safety.** Breakeven is $450,000 ÷ $30 = 15,000 units, so volume could fall by 10,000 of 25,000 units, or 40%. DOL is the reciprocal: 1 ÷ 40% = 2.50.\n6. **Tax rate.** The 25% stays out, because DOL uses operating income, which is before tax.\n\nThe most common slip is to carry forward the 4.00. That figure held at 20,000 units. Further above breakeven, fixed costs take a smaller share of contribution margin, so the multiplier falls. Dividing sales instead of contribution margin by operating income gives 4.17.",
       "followups": [
         "What is DOL at 30,000 units?",
         "How much would income rise if sales grew 10% from here?",
         "What is Sun Bear's margin of safety in sales dollars?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01354.mcq-explain-choices": 1,
     "MCQ-BAR-01354.mcq-concept": 1,
-    "MCQ-BAR-01354.mcq-steps": 1
+    "MCQ-BAR-01354.mcq-steps": 2
   }
 }

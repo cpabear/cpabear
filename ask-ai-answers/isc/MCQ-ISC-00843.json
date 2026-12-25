@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00843.mcq-steps.v1",
+      "id": "MCQ-ISC-00843.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Count the series.** Documents 8401 through 8600 were issued: 8600 - 8401 + 1 = 200. Add the 1, since both ends count.\n2. **Count the different documents billed.** There are 197 invoices, but 8455 appears on two, so they cite 197 - 1 = 196 different documents.\n3. **Find the gaps.** 200 - 196 = 4 numbers appear on no invoice.\n4. **Report the duplicate separately.** Shipping document 8455 is 1 duplicate, not a gap.\n\nThe sequence check reports 4 gaps. On the exam, count the different numbers before subtracting, and keep gaps and duplicates apart.",
+      "text": "1. **Numbers issued.** A sequence check expects one invoice for every shipping document in the series. Both end numbers count, so add 1: 8600 - 8401 + 1 = 200.\n2. **Numbers billed.** A gap is a number that appears on no invoice, so count different numbers, not invoices. Document 8455 appears on two of the 197 invoices, and the second adds nothing new: 197 - 1 = 196.\n3. **Gaps.** 200 - 196 = **4**. Each may be a shipment that was never billed.\n4. **The duplicate.** The check reports 8455 too, but as a duplicate, since that shipment may have been billed twice.\n5. **What stays out.** The average of 40 documents a day plays no part, because the range already gives the count.\n\nThe most common slip is to subtract the invoices themselves, 200 - 197 = 3, which lets the second invoice for 8455 hide one missing number. Another is to add the duplicate to the gaps, which gives 5.",
       "followups": [
         "What if 8455 appeared on three invoices?",
         "How many exceptions should Panda investigate in total?",
         "What might a gap in check numbers mean?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00843.mcq-explain-choices": 3,
     "MCQ-ISC-00843.mcq-concept": 3,
-    "MCQ-ISC-00843.mcq-steps": 1
+    "MCQ-ISC-00843.mcq-steps": 2
   }
 }

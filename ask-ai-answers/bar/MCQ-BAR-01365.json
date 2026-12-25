@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01365.mcq-steps.v1",
+      "id": "MCQ-BAR-01365.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Value launching without the study.** 0.25 × $600,000 + 0.75 × (-$300,000) = $150,000 - $225,000 = -$75,000.\n2. **Choose the best action without the study.** Not launching gives $0, better than -$75,000, so the value of deciding now is $0.\n3. **Value deciding with perfect information.** Launch on success, skip on failure: 0.25 × $600,000 + 0.75 × $0 = $150,000.\n4. **Subtract.** EVPI = $150,000 - $0 = $150,000.\n\nPolar should pay no more than $150,000. On the exam, always compare with the best decision without information, not automatically with launching.",
+      "text": "1. **Launching without the study.** Weight each outcome by its chance: 25% × $600,000 = $150,000 of expected gain and 75% × $300,000 = $225,000 of expected loss. The loss is larger by $225,000 - $150,000 = $75,000, so launching is worth -$75,000.\n2. **Best choice without the study.** Not launching is worth $0, which beats -$75,000. Polar would not launch.\n3. **Deciding with the study.** Polar would launch only when the study says success and otherwise do nothing: 25% × $600,000 + 75% × $0 = $150,000.\n4. **Value of the study.** Information is worth what it adds to the best decision Polar could make without it: $150,000 - $0 = **$150,000**. Paying more would leave Polar worse off than doing nothing.\n\nThe most common slip is to count the loss avoided, $225,000. Polar avoids that loss anyway by not launching, so the study gets no credit for it. What the study adds is the success that Polar would otherwise pass up.",
       "followups": [
         "What would Polar's expected NPV be with a $40,000 study?",
         "How does EVPI change if failure lost only $100,000?",
-        "Why compare with not launching instead of launching?"
+        "Why is a real forecast worth less than this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01365.mcq-explain-choices": 3,
     "MCQ-BAR-01365.mcq-concept": 3,
-    "MCQ-BAR-01365.mcq-steps": 1
+    "MCQ-BAR-01365.mcq-steps": 2
   }
 }

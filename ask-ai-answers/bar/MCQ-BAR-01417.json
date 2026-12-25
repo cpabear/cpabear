@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01417.mcq-steps.v1",
+      "id": "MCQ-BAR-01417.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the shares bought.** $4,000,000 ÷ $80 = 50,000 shares, so 600,000 - 50,000 = 550,000 remain.\n2. **Compute the interest.** $4,000,000 × 9% = $360,000.\n3. **Take it net of tax.** $360,000 × (1 - 25%) = $270,000.\n4. **Find the new net income.** $2,400,000 - $270,000 = $2,130,000.\n5. **Compute the new EPS.** $2,130,000 ÷ 550,000 = $3.87.\n6. **Check the direction.** The 6.75% after-tax rate is above the 5% earnings yield ($4.00 ÷ $80), so EPS should fall from $4.00, and it does.\n\nEPS after the transaction is $3.87. On the exam, run the yield comparison first so you know which way the answer should move.",
+      "text": "1. **Shares left.** The bond proceeds buy shares at the market price: $4,000,000 ÷ $80 = 50,000. That leaves 600,000 - 50,000 = 550,000.\n2. **After-tax interest.** The new bonds cost $4,000,000 × 9% = $360,000 a year. Interest is deductible, so net income bears only $360,000 × (1 - 25%) = $270,000.\n3. **New net income.** $2,400,000 - $270,000 = $2,130,000.\n4. **New EPS.** $2,130,000 ÷ 550,000 = **$3.87**.\n5. **Check the direction.** EPS is now $2,400,000 ÷ 600,000 = $4.00, so each $80 share earns 5%. The bonds cost 9% × 75% = 6.75% after tax. Paying 6.75% to retire shares that earn 5% must lower EPS, and it does.\n\nA buyback changes both parts of EPS, and the common slip is to change only one. Keeping 600,000 shares gives $3.55, and keeping the old net income gives $4.36. Subtracting the interest before tax gives $3.71.",
       "followups": [
         "What if the bonds paid 6% instead?",
         "How would a July 1 buyback change weighted shares?",
-        "Why is the debt-to-equity ratio not needed?"
+        "What if Polar's shares traded at $40?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01417.mcq-explain-choices": 1,
     "MCQ-BAR-01417.mcq-concept": 1,
-    "MCQ-BAR-01417.mcq-steps": 1
+    "MCQ-BAR-01417.mcq-steps": 2
   }
 }

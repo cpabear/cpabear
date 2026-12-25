@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01690.mcq-steps.v1",
+      "id": "MCQ-BAR-01690.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with capital assets, net of depreciation.** $24,000,000.\n2. **Subtract the capital-related debt.** The bonds refunded debt that financed the assets, so subtract all of it, current and noncurrent: $24,000,000 - $9,000,000 = $15,000,000.\n3. **Add the related deferred outflow.** The refunding's deferred outflow relates to that debt: $15,000,000 + $270,000 = $15,270,000.\n4. **Leave out unrelated items.** The operating note and the pension deferred inflows do not relate to capital assets.\n\nThe answer is $15,270,000. On the exam, ask of every debt and deferred item: did it finance capital assets?",
+      "text": "1. **Capital assets.** Start with the amount net of accumulated depreciation, $24,000,000.\n2. **Debt that financed them.** The revenue bonds replaced bonds that had paid for the capital assets, so they count as capital debt too. Subtract all of it, including the $600,000 due within a year: $24,000,000 - $9,000,000 = $15,000,000.\n3. **Deferred outflow from the refunding.** It is tied to the same debt, so it follows the debt into this line. A deferred outflow raises net position, as an asset does, so add it: $15,000,000 + $270,000 = **$15,270,000**.\n4. **Operating note.** The $400,000 covered a cash shortfall, not capital assets, so it stays out.\n5. **Pension deferred inflows.** The $350,000 has nothing to do with capital assets either. Both reduce unrestricted net position.\n\nThe most common slip is to leave out the deferred outflow, which gives $15,000,000. Subtracting it, as if it were more debt, gives $14,730,000. Subtracting the operating note as well gives $14,870,000.",
       "followups": [
-        "What would unrestricted net position include here?",
+        "What if some bond proceeds were still unspent?",
         "What if the refunding had produced a deferred inflow?",
-        "Where does the operating note appear in net position?"
+        "What makes a part of net position restricted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01690.mcq-explain-choices": 1,
     "MCQ-BAR-01690.mcq-concept": 3,
-    "MCQ-BAR-01690.mcq-steps": 1
+    "MCQ-BAR-01690.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01515.mcq-steps.v1",
+      "id": "MCQ-BAR-01515.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the value per option.** Grant-date fair value: $6. Total in APIC (stock options) after vesting: 12,000 × $6 = $72,000.\n2. **Compute the cash received.** 9,000 × $18 = $162,000.\n3. **Close the option account for the exercised options only.** 9,000 × $6 = $54,000.\n4. **Total amount for the shares.** $162,000 + $54,000 = $216,000.\n5. **Credit common stock for par.** 9,000 × $1 = $9,000.\n6. **Credit APIC for the rest.** $216,000 - $9,000 = $207,000.\n\nThe credit to APIC is $207,000. On exercise questions, build the whole entry and make the debits equal the credits; the market price on the exercise date never appears in it.",
+      "text": "1. **Cash received.** Employees pay the exercise price for the options they use: 9,000 × $18 = $162,000.\n2. **Option value to move.** During vesting, compensation cost built up $6 an option in APIC (stock options). That balance has now done its job for the exercised options, so close their part: 9,000 × $6 = $54,000.\n3. **Total recorded for the shares.** Employees paid with cash and with service: $162,000 + $54,000 = $216,000.\n4. **Common stock.** Only par value goes there: 9,000 × $1 = $9,000.\n5. **Additional paid-in capital.** It takes the rest: $216,000 - $9,000 = **$207,000**.\n6. **Market price.** The $30 stays out, because the award was measured at the grant date and is not measured again at exercise.\n\nThe most common slip is to leave out the option value, which gives $153,000. Closing the whole $72,000 balance gives $225,000, although 3,000 options are still outstanding.",
       "followups": [
         "What is left in APIC (stock options) after the exercise?",
         "What if the par value were $2 instead?",
         "How would expiration of the other 3,000 options be recorded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01515.mcq-explain-choices": 3,
     "MCQ-BAR-01515.mcq-concept": 3,
-    "MCQ-BAR-01515.mcq-steps": 1
+    "MCQ-BAR-01515.mcq-steps": 2
   }
 }

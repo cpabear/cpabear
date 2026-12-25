@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00143.mcq-steps.v1",
+      "id": "MCQ-BAR-00143.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Spending variance.** $184,500 actual - $180,000 budget = $4,500. Actual is higher, so unfavorable.\n2. **Applied fixed overhead.** Use standard hours allowed, not actual hours: 12,800 × $15 = $192,000.\n3. **Production volume variance.** $180,000 budget - $192,000 applied = -$12,000, or $12,000 favorable. The same result comes from (12,000 - 12,800) × $15.\n4. **Check the total.** Actual $184,500 - applied $192,000 = -$7,500, overapplied, which equals $12,000 F less $4,500 U.\n\nThe answer is $4,500 U; $12,000 F.\n\nOn the exam, actual hours never enter the fixed overhead variances. The three numbers are actual cost, the budget, and standard hours allowed × the rate.",
+      "text": "1. **Spending variance.** It asks whether Panda paid more for fixed overhead than it planned, so compare actual with the budget: $184,500 - $180,000 = $4,500. Actual is higher, so it is unfavorable.\n2. **Applied fixed overhead.** Overhead is applied on the hours the output should have taken: 12,800 × $15 = $192,000.\n3. **Production volume variance.** Compare applied with the budget: $192,000 - $180,000 = $12,000. Output used more capacity than the 12,000-hour denominator, so it is favorable.\n4. **Answer.** **$4,500 U; $12,000 F**.\n5. **Check.** Applied exceeds actual by $192,000 - $184,500 = $7,500, and $12,000 - $4,500 = $7,500.\n\nThe most common slip is to apply overhead to the 13,100 hours the plant actually ran, which gives a volume variance of $16,500 F. Those hours matter for variable overhead efficiency, not here. Another is to call the volume variance unfavorable because costs were over budget.",
       "followups": [
         "How would variable costing report November's fixed overhead?",
         "What if actual fixed overhead had been $178,000?",
         "How is the $7,500 overapplied closed at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00143.mcq-explain-choices": 1,
     "MCQ-BAR-00143.mcq-concept": 1,
-    "MCQ-BAR-00143.mcq-steps": 1
+    "MCQ-BAR-00143.mcq-steps": 2
   }
 }

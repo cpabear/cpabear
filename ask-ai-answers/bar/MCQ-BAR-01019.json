@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01019.mcq-steps.v1",
+      "id": "MCQ-BAR-01019.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the items.** Service cost, interest, changes of benefit terms, experience differences, changes of assumptions, and benefit payments change the total pension liability. Employer contributions and net investment income change plan fiduciary net position, so set them aside.\n2. **Add the increases.** $2,800,000 + $4,200,000 + $600,000 + $1,200,000 = $8,800,000.\n3. **Subtract the decreases.** The experience difference is in parentheses, a decrease of $500,000, and benefit payments are $3,500,000: $8,800,000 - $500,000 - $3,500,000 = $4,800,000.\n\nThe answer is $4,800,000.\n\nOn the exam, read the parentheses. Each wrong choice here comes from one line handled wrong: a line dropped or a sign reversed.",
+      "text": "1. **Lines that belong.** The total pension liability measures benefits earned, so only items that change what is owed count. Employer contributions of $2,500,000 and investment income of $3,000,000 change the plan's assets, so they stay out.\n2. **Increases.** Another year of service, interest on the liability, better benefit terms, and new assumptions all raise it: $2,800,000 + $4,200,000 + $600,000 + $1,200,000 = $8,800,000.\n3. **Decreases.** The experience difference is in parentheses, so events turned out cheaper than the actuary expected. Benefit payments settle part of the liability: $500,000 + $3,500,000 = $4,000,000.\n4. **Net change.** $8,800,000 - $4,000,000 = **$4,800,000**.\n\nA common slip is to leave out the benefit payments, as if they touched only the assets, which gives $8,300,000. Missing the parentheses and adding the experience difference gives $5,800,000. Dropping the change of assumptions gives $3,600,000, although the schedule has a line for it.",
       "followups": [
         "What if benefit terms had been reduced instead?",
         "Where do employer contributions show up in the schedule?",
         "What is the ending liability if it began at $60,000,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01019.mcq-explain-choices": 1,
     "MCQ-BAR-01019.mcq-concept": 3,
-    "MCQ-BAR-01019.mcq-steps": 1
+    "MCQ-BAR-01019.mcq-steps": 2
   }
 }

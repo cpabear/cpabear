@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00150.mcq-steps.v1",
+      "id": "MCQ-BAR-00150.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sign each variance.** Unfavorable is a debit (+), favorable a credit (-): materials price +$6,000, labor efficiency -$4,000, variable overhead spending +$3,000.\n2. **Net them.** $6,000 - $4,000 + $3,000 = $5,000, a net debit, or unfavorable.\n3. **Close to cost of goods sold.** The variances are immaterial, so the net debit goes to cost of goods sold, which rises by $5,000.\n\nThe answer is a $5,000 increase.\n\nOn the exam, net the variances with their signs before closing. The wrong choices here come from reversing the direction, dropping the favorable variance, or adding it as if it were unfavorable.",
+      "text": "1. **Unfavorable variances.** They are debit balances, because Polar spent more than its standards allowed: $6,000 + $3,000 = $9,000.\n2. **Favorable variance.** The labor efficiency variance is a credit balance of $4,000, because the crews needed fewer hours than standard.\n3. **Net balance.** Closing the accounts moves all three into cost of goods sold, so set the credit against the debits: $9,000 - $4,000 = $5,000, a net debit.\n4. **Effect.** Goods were sold at standard cost, and the year cost $5,000 more than standard on balance. Cost of goods sold is an expense with a debit balance, so a net debit raises it: **$5,000 increase**.\n5. **Why no proration.** The variances are immaterial together, so inventory takes no share.\n\nThe most common slip is to close only the unfavorable variances, which gives a $9,000 increase. Adding the favorable one as if it were unfavorable gives $13,000. Reversing the direction gives a $5,000 decrease.",
       "followups": [
         "What if labor efficiency had been $4,000 unfavorable?",
         "What if the net variance were material?",
         "How does closing affect gross margin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00150.mcq-explain-choices": 1,
     "MCQ-BAR-00150.mcq-concept": 3,
-    "MCQ-BAR-00150.mcq-steps": 1
+    "MCQ-BAR-00150.mcq-steps": 2
   }
 }

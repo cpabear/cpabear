@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00322.mcq-steps.v1",
+      "id": "MCQ-ISC-00322.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Annual purchases on discount terms.** $600,000 × 12 = $7,200,000.\n2. **Purchases paid within 10 days.** 75% × $7,200,000 = $5,400,000.\n3. **Discounts earned.** 2% × $5,400,000 = $108,000 a year.\n4. **Clerk time saved.** 200 hours × $40 = $8,000 a year.\n5. **Net annual benefit.** $108,000 + $8,000 - $9,000 fee = $107,000.\n6. **Three years.** 3 × $107,000 = $321,000.\n7. **3-year net benefit.** $321,000 - $25,000 setup cost = $296,000.\n\nDo not skip the 75%: only the invoices actually paid within 10 days earn the discount. On the exam, list every benefit and every recurring cost in one column before multiplying by the years, so none is dropped.",
+      "text": "1. **Invoices paid in time.** The terms give 2% off only if Grizzly pays within 10 days, and the module gets 75% of invoices there: $600,000 × 12 = $7,200,000 a year, and 75% × $7,200,000 = $5,400,000.\n2. **Discounts gained.** Grizzly takes none now, so all of this is new: 2% × $5,400,000 = $108,000 a year.\n3. **Clerk time saved.** 200 × $40 = $8,000 a year.\n4. **Net benefit per year.** The fee comes back every year: $108,000 + $8,000 - $9,000 = $107,000.\n5. **Three years.** 3 × $107,000 = $321,000.\n6. **Setup cost.** It is paid only once, so subtract it at the end: $321,000 - $25,000 = **$296,000**.\n\nThe most common slip is to assume that every invoice earns the discount, which gives $404,000. The opposite slip is to count only the clerk time, which is easy to see. That gives ($28,000) and would reject a module that pays for itself many times over.",
       "followups": [
         "What if 90% of invoices were paid within 10 days?",
         "How long would the module take to pay back?",
         "Why does the 18-day approval time matter here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00322.mcq-explain-choices": 3,
     "MCQ-ISC-00322.mcq-concept": 3,
-    "MCQ-ISC-00322.mcq-steps": 1
+    "MCQ-ISC-00322.mcq-steps": 2
   }
 }

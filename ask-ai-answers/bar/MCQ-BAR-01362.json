@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01362.mcq-steps.v1",
+      "id": "MCQ-BAR-01362.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List the worst-case assumptions.** Volume 7,000 units, saving $18 a unit, contract $30,000 (fixed price); the mix does not affect the savings.\n2. **Compute pre-tax savings net of the contract.** 7,000 × $18 = $126,000; $126,000 - $30,000 = $96,000.\n3. **Take out tax.** $96,000 × 75% = $72,000.\n4. **Add the depreciation tax shield.** $400,000 ÷ 5 = $80,000; $80,000 × 25% = $20,000. Cash flow = $92,000.\n5. **Discount.** $92,000 × 3.790787 = $348,752.\n6. **Subtract the investment.** $348,752 - $400,000 = ($51,248).\n\nThe worst-case NPV is ($51,248). On the exam, change every assumption the scenario names before computing, and skip the ones that do not touch the cash flow.",
+      "text": "1. **Labor saving.** The recession changes volume and the saving per unit together: 7,000 × $18 = $126,000. The mix stays out, because the machine saves the same on either product.\n2. **Pretax saving.** The service contract has a fixed price, so it does not fall with volume: $126,000 - $30,000 = $96,000.\n3. **After tax.** $96,000 × (1 - 25%) = $72,000.\n4. **Tax saved by depreciation.** Depreciation uses no cash but lowers taxable income: $400,000 ÷ 5 = $80,000, and $80,000 × 25% = $20,000.\n5. **Annual cash flow.** $72,000 + $20,000 = $92,000.\n6. **Present value.** It is the same each year, so use the annuity factor: $92,000 × 3.790787 = $348,752.\n7. **NPV.** The $400,000 cost is larger by $400,000 - $348,752 = $51,248, so the NPV is **($51,248)**.\n\nThe most common slip is to change only one assumption. Keeping the $20 saving gives ($11,444), and keeping 9,000 units gives $51,104, which would wrongly suggest that the machine survives a recession.",
       "followups": [
         "What is the base-case NPV of the machine?",
         "What volume would make the worst case break even?",
         "How would a per-unit contract change the worst case?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01362.mcq-explain-choices": 3,
     "MCQ-BAR-01362.mcq-concept": 3,
-    "MCQ-BAR-01362.mcq-steps": 1
+    "MCQ-BAR-01362.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00230.mcq-steps.v1",
+      "id": "MCQ-BAR-00230.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute depreciation.** $320,000 ÷ 4 = $80,000 a year.\n2. **Find the pretax cash savings.** $140,000 of labor savings - $30,000 of maintenance = $110,000. Leave out the $25,000 of allocated overhead, which is not incremental.\n3. **Tax the savings.** $110,000 × (1 - 25%) = $82,500.\n4. **Add the depreciation tax shield.** $80,000 × 25% = $20,000.\n5. **Find the annual cash flow.** $82,500 + $20,000 = $102,500.\n6. **Compute payback.** $320,000 ÷ $102,500 = 3.12 years.\n\nThe answer is 3.12 years.\n\nOn the exam, check the cash flow a second way: net income rises ($110,000 - $80,000) × 75% = $22,500, and adding back the $80,000 of depreciation gives $102,500.",
+      "text": "1. **Pretax cash savings.** Count only cash flows that change if Grizzly buys the welder: $140,000 - $30,000 = $110,000. The $25,000 of allocated overhead stays out, because the plant pays it either way.\n2. **Savings after tax.** Lower costs mean higher taxable income: $110,000 × (1 - 25%) = $82,500.\n3. **Depreciation.** $320,000 ÷ 4 = $80,000 a year.\n4. **Tax saved by depreciation.** Depreciation is not a cash flow, but it is deductible, so it lowers the tax bill: $80,000 × 25% = $20,000.\n5. **Annual cash flow.** $82,500 + $20,000 = $102,500.\n6. **Payback.** The cash flow is the same every year, so divide: $320,000 ÷ $102,500 = **3.12 years**.\n\nThe most common slip is to add back the whole $80,000 of depreciation to the after-tax savings, which gives 1.97 years. The full add-back belongs with net income, where depreciation has already been deducted. Ignoring taxes gives 2.91 years.",
       "followups": [
         "What if the tax rate were 40%?",
         "What if maintenance cost $50,000 a year?",
         "How much does the welder add to net income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00230.mcq-explain-choices": 1,
     "MCQ-BAR-00230.mcq-concept": 3,
-    "MCQ-BAR-00230.mcq-steps": 1
+    "MCQ-BAR-00230.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01314.mcq-steps.v1",
+      "id": "MCQ-BAR-01314.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Budget for actual hours.** 5,850 × $7.50 = $43,875.\n2. **Spending variance.** $45,045 - $43,875 = $1,170, unfavorable because actual is higher.\n3. **Check with efficiency.** Standard hours allowed: 3,000 × 2 = 6,000. Efficiency: (5,850 - 6,000) × $7.50 = -$1,125, favorable.\n4. **Check the total.** Applied overhead: 6,000 × $7.50 = $45,000. Then $45,045 - $45,000 = $45 U, and $1,170 U - $1,125 F = $45 U.\n\nThe variable overhead spending variance is $1,170 unfavorable. On the exam, use actual hours in the spending variance and standard hours only in the efficiency variance.",
+      "text": "1. **Budget for the hours worked.** The spending variance asks what overhead should have cost for the hours the crews really worked: 5,850 × $7.50 = $43,875.\n2. **Spending variance.** $45,045 - $43,875 = $1,170. Actual is higher, so it is **$1,170 unfavorable**.\n3. **Why the output stays out.** The 3,000 units decide how many hours should have been worked. That is a question for the efficiency variance: 3,000 × 2 = 6,000 hours allowed, 150 more than were used, and 150 × $7.50 = $1,125 favorable.\n4. **Check with the total.** Applied overhead is 6,000 × $7.50 = $45,000, so the total variance is $45,045 - $45,000 = $45 unfavorable. The parts agree: $1,170 - $1,125 = $45.\n\nThe most common slip is to compare actual overhead with the budget for the standard hours. That gives $45 unfavorable, the total variance, and hides the overspending behind the hours saved. Applying the extra $0.20 an hour to 6,000 hours gives $1,200.",
       "followups": [
-        "What was the actual variable overhead rate per hour?",
+        "What might cause a spending variance like this one?",
         "How would two-way analysis treat these amounts?",
         "What if Grizzly had worked 6,200 hours?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01314.mcq-explain-choices": 3,
     "MCQ-BAR-01314.mcq-concept": 3,
-    "MCQ-BAR-01314.mcq-steps": 1
+    "MCQ-BAR-01314.mcq-steps": 2
   }
 }

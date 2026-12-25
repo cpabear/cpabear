@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00277.mcq-steps.v1",
+      "id": "MCQ-ISC-00277.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Test each row against `CreditLimit < 30000`.** Polar, $50,000: false. Grizzly, $60,000: false. Panda, $30,000: false, since equal is not less. Kodiak, $20,000: true. Sun Bear, NULL: unknown.\n2. **Change only the true rows.** Kodiak becomes $40,000.\n3. **Sum the limits afterward.** $50,000 + $60,000 + $30,000 + $40,000 = $180,000; `SUM` skips Sun Bear's NULL.\n4. **Check.** $160,000 before plus Kodiak's $20,000 increase = $180,000.\n\nOn the exam, test the boundary value and the NULL separately: `<` leaves out a value equal to the limit, and every comparison leaves out a NULL.",
+      "text": "1. **Test each limit against the condition.** `UPDATE` changes a row only when its `WHERE` condition is true. Polar's $50,000 and Grizzly's $60,000 are too high.\n2. **The boundary value.** Panda has exactly $30,000. The sign `<` means strictly less than, so Panda does not qualify.\n3. **The NULL.** Sun Bear has no limit recorded. Comparing NULL with a number gives unknown, not true, so the row is skipped.\n4. **The one change.** Kodiak's $20,000 is below $30,000, so it becomes $40,000.\n5. **Add the limits.** `SUM` ignores Sun Bear's NULL: $50,000 + $60,000 + $30,000 + $40,000 = **$180,000**.\n\nThe most common slip is to read the NULL as zero and raise it too, which gives $220,000. Raising Panda as well, as `<=` would, gives $190,000. The statement misses the one customer with no limit at all, so the manager's clean-up is not finished.",
       "followups": [
         "What if Sun Bear's limit had been $10,000?",
         "What would COUNT(CreditLimit) return afterward?",
-        "What if the statement had no WHERE clause?"
+        "How would I find the customers with no limit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00277.mcq-explain-choices": 1,
     "MCQ-ISC-00277.mcq-concept": 1,
-    "MCQ-ISC-00277.mcq-steps": 1
+    "MCQ-ISC-00277.mcq-steps": 2
   }
 }

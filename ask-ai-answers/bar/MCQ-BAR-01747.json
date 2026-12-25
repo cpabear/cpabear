@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01747.mcq-steps.v1",
+      "id": "MCQ-BAR-01747.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the collective net pension liability.** $1,200,000,000 - $840,000,000 = $360,000,000.\n2. **Apply Panda's proportion.** 0.5% × $360,000,000 = $1,800,000.\n3. **Compute the plan's funded ratio.** $840,000,000 ÷ $1,200,000,000 = 70.0%.\n4. **Set aside the payroll ratio.** $1,800,000 ÷ $2,400,000 = 75.0% is a separate column of the same schedule, Panda's own ratio, not the one asked for.\n\nThe answer is $1,800,000; 70.0%. Exam habit: apply the proportion to the net liability, never the total, and remember that the funded ratio describes the whole plan.",
+      "text": "1. **Collective net pension liability.** Employers in the plan share only the part that its assets do not cover: $1,200,000,000 - $840,000,000 = $360,000,000.\n2. **Panda's proportionate share.** 0.5% × $360,000,000 = $1,800,000.\n3. **Funded ratio.** The column asks how much of the total pension liability the plan's assets cover. It describes the whole plan, so Panda's 0.5% plays no part: $840,000,000 ÷ $1,200,000,000 = 70.0%.\n4. **Answer.** **$1,800,000; 70.0%**.\n5. **Covered payroll.** The $2,400,000 stays out. It is used for a different column, Panda's share as a percentage of its payroll: $1,800,000 ÷ $2,400,000 = 75.0%.\n\nThe most common slip on the first amount is to apply 0.5% to the total pension liability. That gives $6,000,000 and ignores the assets already set aside. On the second, the 75.0% payroll ratio is easy to pick by mistake, and so is 30.0%, the uncovered part of the liability.",
       "followups": [
         "What would Panda's share be at a 0.6% proportion?",
         "How would lower plan assets change both amounts?",
-        "Why is the funded ratio the same for every employer?"
+        "What does the schedule of employer contributions show?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01747.mcq-explain-choices": 3,
     "MCQ-BAR-01747.mcq-concept": 3,
-    "MCQ-BAR-01747.mcq-steps": 1
+    "MCQ-BAR-01747.mcq-steps": 2
   }
 }

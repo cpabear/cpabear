@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01313.mcq-steps.v1",
+      "id": "MCQ-BAR-01313.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Standard hours allowed.** 1,500 × 2 = 3,000 hours.\n2. **Rate variance.** 3,150 × ($19.60 - $20.00) = -$1,260, favorable, so a credit.\n3. **Efficiency variance.** (3,150 - 3,000) × $20.00 = $3,000, unfavorable, so a debit.\n4. **Work in Process.** 3,000 × $20.00 = $60,000, a debit.\n5. **Check the entry.** Debits: $60,000 + $3,000 = $63,000. Credits: $1,260 + $61,740 = $63,000.\n\nThe answer is $1,260 credit; $3,000 debit. On the exam, find each variance's sign first, then record it: unfavorable is a debit and favorable is a credit.",
+      "text": "1. **Standard hours allowed.** 1,500 × 2 = 3,000 hours.\n2. **Labor rate variance.** Polar saved $20.00 - $19.60 = $0.40 on every hour it paid for: 3,150 × $0.40 = $1,260 favorable. A favorable variance works like a cost saved, so it is a credit.\n3. **Labor efficiency variance.** The crews took 3,150 - 3,000 = 150 hours too many, priced at the standard rate: 150 × $20.00 = $3,000 unfavorable. It works like an added cost, so it is a debit.\n4. **Answer in order.** Rate first: **$1,260 credit; $3,000 debit**.\n5. **Check that the entry balances.** Work in Process is debited for 3,000 × $20.00 = $60,000, so the debits are $60,000 + $3,000 = $63,000. The credits are $1,260 + $61,740 = $63,000.\n\nThe most common slip is to apply the $0.40 to the standard hours, which gives $1,200, although Polar saved it on all the hours worked. Pricing the extra hours at $19.60 gives $2,940, and the entry would no longer balance.",
       "followups": [
         "What if the crew had been paid $20.40 an hour?",
-        "Why is the rate variance based on 3,150 hours?",
+        "How are these variances closed at year-end?",
         "Where does the $63,000 check come from?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01313.mcq-explain-choices": 3,
     "MCQ-BAR-01313.mcq-concept": 3,
-    "MCQ-BAR-01313.mcq-steps": 1
+    "MCQ-BAR-01313.mcq-steps": 2
   }
 }

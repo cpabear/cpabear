@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01431.mcq-steps.v1",
+      "id": "MCQ-BAR-01431.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Write the condition for equal after-tax yields.** 5.0% × (1 - tax rate) = 3.6%.\n2. **Divide.** 1 - tax rate = 3.6 ÷ 5.0 = 0.72.\n3. **Solve.** Tax rate = 1 - 0.72 = 0.28, or 28%.\n4. **Check at 28%.** 5.0% × 0.72 = 3.6%, the same as the fund.\n5. **Check the direction.** At a higher rate, say 30%, the commercial paper yields 5.0% × 0.70 = 3.5%, below 3.6%, so the fund wins above 28%.\n\nThe break-even tax rate is 28.0%. On the exam, set the after-tax yields equal and solve, then test one rate on each side to confirm which way the answer runs.",
+      "text": "1. **What to compare.** The fund's 3.6% is already after tax, because its interest is exempt. The commercial paper pays 5.0% before tax. The choice changes at the tax rate that brings the 5.0% down to 3.6%.\n2. **Share of the yield Sun Bear must keep.** 3.6 ÷ 5.0 = 0.72, or 72%.\n3. **Break-even tax rate.** Tax can take the rest: 1 - 0.72 = 0.28, or **28.0%**.\n4. **Check the direction.** At 30%, the commercial paper keeps 5.0% × 0.70 = 3.5%, less than the fund's 3.6%. So the fund wins above 28%.\n5. **What stays out.** Sun Bear's own 21%, the $1,000,000, and the six months do not affect the break-even rate.\n\nThe most common slip is to stop at 72.0%, the share kept rather than the share taxed. Another is to divide the 1.4-point gap by the fund's yield, 1.4 ÷ 3.6, which gives 38.9%. Tax applies to the 5.0%, so that is the right base.",
       "followups": [
         "Which investment wins at Sun Bear's 21% rate?",
         "What if the fund yielded 4.0% instead?",
         "How much would each earn on $1,000,000 in six months?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01431.mcq-explain-choices": 3,
     "MCQ-BAR-01431.mcq-concept": 3,
-    "MCQ-BAR-01431.mcq-steps": 1
+    "MCQ-BAR-01431.mcq-steps": 2
   }
 }

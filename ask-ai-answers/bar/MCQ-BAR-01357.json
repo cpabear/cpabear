@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01357.mcq-steps.v1",
+      "id": "MCQ-BAR-01357.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the current margin.** $40 - $24 = $16 a lantern, and 15,000 × $16 = $240,000 of contribution margin.\n2. **Find current operating income.** $240,000 - $120,000 = $120,000.\n3. **Find the new margin.** $36 - $24 = $12 a lantern.\n4. **Add the new fixed cost.** Moon Bear must earn $240,000 + $24,000 = $264,000 of contribution margin.\n5. **Divide.** $264,000 ÷ $12 = 22,000 lanterns.\n6. **Check.** 22,000 × $12 - ($120,000 + $24,000) = $120,000.\n\nMoon Bear must sell 22,000 lanterns. On the exam, put any fixed cost that comes with the price change in the numerator before dividing.",
+      "text": "1. **Current contribution margin.** Each lantern leaves $40 - $24 = $16, so 15,000 × $16 = $240,000. This covers today's fixed costs and today's operating income.\n2. **Contribution margin needed.** To keep operating income where it is, Moon Bear needs that $240,000 again, plus enough to pay for the campaign: $240,000 + $24,000 = $264,000.\n3. **New margin per lantern.** The price cut comes straight out of the margin, because variable cost does not change: $36 - $24 = $12.\n4. **Lanterns needed.** $264,000 ÷ $12 = **22,000 lanterns**.\n5. **Check.** Operating income now is $240,000 - $120,000 = $120,000. At the new price, it is 22,000 × $12 - $144,000 = $120,000.\n\nThe most common slip is to divide by the old $16 margin, which gives 16,500 lanterns. A 10% price cut lowers the margin by 25%, so volume has to rise far more than the price fell. Leaving out the campaign gives 20,000.",
       "followups": [
         "How much would income change at 20,000 lanterns?",
-        "What percentage increase in volume does the cut need?",
+        "What is the new breakeven volume at the $36 price?",
         "What if variable cost also fell $2 a lantern?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01357.mcq-explain-choices": 3,
     "MCQ-BAR-01357.mcq-concept": 1,
-    "MCQ-BAR-01357.mcq-steps": 1
+    "MCQ-BAR-01357.mcq-steps": 2
   }
 }

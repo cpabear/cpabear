@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01745.mcq-steps.v1",
+      "id": "MCQ-BAR-01745.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the items.** Service cost and interest belong to the total pension liability; set them aside. The other five items change plan fiduciary net position.\n2. **Add the inflows.** Employer contributions, employee contributions, and net investment income: $2,300,000 + $900,000 + $2,700,000 = $5,900,000.\n3. **Add the outflows.** Benefit payments and administrative expense: $3,100,000 + $60,000 = $3,160,000.\n4. **Net them.** $5,900,000 - $3,160,000 = $2,740,000.\n\nThe net change in plan fiduciary net position is $2,740,000. Exam habit: before adding anything, mark each line as liability side or asset side, and remember that benefit payments go on both.",
+      "text": "1. **Lines that belong.** Plan fiduciary net position is the plan's assets, so count only what flows into or out of the plan. Service cost of $2,600,000 and interest of $3,900,000 raise the total pension liability and bring in no money, so they stay out.\n2. **Additions.** Contributions from the city and from its employees both go into the plan, and its investments earn income: $2,300,000 + $900,000 + $2,700,000 = $5,900,000.\n3. **Deductions.** The plan pays benefits and its own running costs from its assets: $3,100,000 + $60,000 = $3,160,000.\n4. **Net change.** $5,900,000 - $3,160,000 = **$2,740,000**.\n\nThe most common slip is to leave out the benefit payments, which gives $5,840,000. They appear in both halves of the schedule, because each payment settles part of the liability and uses assets. Another is to drop the employees' contributions, which gives $1,840,000, by confusing this schedule with the one limited to employer contributions.",
       "followups": [
         "What if net investment income were a loss?",
         "How does this change feed into the net pension liability?",
         "Which ratio in this schedule uses covered payroll?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01745.mcq-explain-choices": 3,
     "MCQ-BAR-01745.mcq-concept": 3,
-    "MCQ-BAR-01745.mcq-steps": 1
+    "MCQ-BAR-01745.mcq-steps": 2
   }
 }

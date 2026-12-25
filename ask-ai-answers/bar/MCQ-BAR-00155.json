@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00155.mcq-steps.v1",
+      "id": "MCQ-BAR-00155.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Convert the labor efficiency variance to hours.** $3,600 ÷ $24 standard wage = 150 hours. It is unfavorable, so these are hours beyond the standard.\n2. **Set aside the rate variance.** It measures the wage per hour, not the number of hours.\n3. **Price the extra hours at the overhead rate.** 150 × $10 = $1,500.\n4. **Label it.** More hours than standard means unfavorable.\n\nThe answer is $1,500 unfavorable.\n\nOn the exam, when labor and variable overhead share a base, the two efficiency variances stand in the ratio of their rates: $1,500 ÷ $3,600 = $10 ÷ $24.",
+      "text": "1. **The link.** Cub applies variable overhead on labor hours, so each extra labor hour also brings extra overhead. The labor variance shows how many extra hours there were.\n2. **Extra hours.** The labor efficiency variance prices those hours at the standard wage, so divide it out: $3,600 ÷ $24 = 150 hours over standard.\n3. **Variable overhead efficiency variance.** Price the same hours at the overhead rate: 150 × $10 = $1,500. More hours than standard means **$1,500 unfavorable**.\n4. **Labor rate variance.** The $2,400 favorable stays out. It says that Cub paid less per hour, not that it used fewer hours.\n\nThe most common slip is to net the two labor variances first. That leaves $1,200, or 50 hours, and gives $500 unfavorable. Another is to charge $20 an hour, the overhead for a whole bed (2 × $10), which gives $3,000 unfavorable.",
       "followups": [
         "What if overhead were applied at $12 per labor hour?",
         "What if the labor efficiency variance were favorable?",
         "What is the total labor variance for August?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00155.mcq-explain-choices": 1,
     "MCQ-BAR-00155.mcq-concept": 3,
-    "MCQ-BAR-00155.mcq-steps": 1
+    "MCQ-BAR-00155.mcq-steps": 2
   }
 }

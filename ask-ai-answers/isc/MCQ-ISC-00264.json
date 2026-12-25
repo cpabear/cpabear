@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00264.mcq-steps.v1",
+      "id": "MCQ-ISC-00264.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the rows the statement changes.** There is no `WHERE` clause, so it changes all five rows of Customers.\n2. **Apply the `SET`.** Every CreditLimit becomes $75,000, including Sun Bear Sporting's NULL, since `SET` replaces the value without comparing it to anything.\n3. **Sum.** 5 × $75,000 = $375,000. No NULL is left for `SUM` to skip.\n4. **Compare with the intended result.** With `WHERE CustomerID = 102`, only Grizzly would change: $160,000 - $60,000 + $75,000 = $175,000.\n\nOn the exam, read an `UPDATE` statement's `WHERE` clause first. If there is none, every row changes.",
+      "text": "1. **Which rows change.** The `WHERE` clause is the only thing that limits an `UPDATE`. Without one, the statement runs on every row, and the database gives no warning. Customers has five rows, so all five change.\n2. **What happens to the NULL.** Sun Bear Sporting had no credit limit. `SET` writes a new value without comparing it to the old one, so its NULL becomes $75,000 too.\n3. **Add the limits.** `SUM` skips NULLs, but none are left: 5 × $75,000 = **$375,000**.\n4. **The intended result.** Adding `WHERE CustomerID = 102` would have changed only Grizzly's $60,000 limit: $160,000 - $60,000 + $75,000 = $175,000.\n\nThe most common slip is to skip the NULL row and count four customers, which gives $300,000. That mixes up a comparison, which a NULL never passes, with an assignment, which replaces it. Another is to expect the database to refuse the statement, which leaves the total at $160,000.",
       "followups": [
         "What would the sum be with WHERE CreditLimit IS NULL?",
         "How would a transaction have helped here?",
-        "What does COUNT(CreditLimit) return afterward?"
+        "Which controls would prevent a mistake like this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00264.mcq-explain-choices": 1,
     "MCQ-ISC-00264.mcq-concept": 3,
-    "MCQ-ISC-00264.mcq-steps": 1
+    "MCQ-ISC-00264.mcq-steps": 2
   }
 }

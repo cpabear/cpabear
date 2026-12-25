@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01319.mcq-steps.v1",
+      "id": "MCQ-BAR-01319.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Decide between closing and prorating.** The variance is material, so prorate it.\n2. **Choose the accounts.** It is a price variance recorded at purchase, so include Raw Materials along with work in process, finished goods, and cost of goods sold.\n3. **Total the base.** $50,000 + $25,000 + $75,000 + $150,000 = $300,000.\n4. **Find cost of goods sold's share.** $150,000 ÷ $300,000 = 50%.\n5. **Apply it.** $30,000 × 50% = $15,000.\n\nPolar adds $15,000 to cost of goods sold. On the exam, check first whether the variance is a materials price variance taken at purchase; that decides whether Raw Materials joins the base.",
+      "text": "1. **Prorate or close.** The variance is material, so it is shared among accounts. Closing all of it would leave inventory at a standard that is far from actual cost.\n2. **Which accounts share it.** Polar records the price variance when it buys, so the variance covers every pound bought, including materials still in the storeroom. Raw Materials belongs in the base with the other three accounts.\n3. **Base.** $50,000 + $25,000 + $75,000 + $150,000 = $300,000.\n4. **Share of cost of goods sold.** $150,000 ÷ $300,000 = 50%.\n5. **Amount to add.** 50% × $30,000 = **$15,000**. The variance is unfavorable, so cost of goods sold rises. The other half stays in inventory.\n\nThe most common slip is to leave out Raw Materials, which gives $18,000. That base would fit a quantity variance, which arises only when materials are used. Leaving out work in process too gives $20,000, and closing the whole variance gives $30,000.",
       "followups": [
         "How much of the variance goes to Raw Materials?",
         "What if the variance were immaterial?",
         "How would the base differ for a labor variance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01319.mcq-explain-choices": 4,
     "MCQ-BAR-01319.mcq-concept": 3,
-    "MCQ-BAR-01319.mcq-steps": 1
+    "MCQ-BAR-01319.mcq-steps": 2
   }
 }

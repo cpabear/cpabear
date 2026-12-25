@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00146.mcq-steps.v1",
+      "id": "MCQ-BAR-00146.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Fixed overhead rate.** $90,000 ÷ 6,000 hours = $15 per hour. Combined rate: $15 + $4 = $19.\n2. **Flexible budget for standard hours allowed.** $90,000 + 5,500 × $4 = $90,000 + $22,000 = $112,000.\n3. **Budget variance.** $116,500 - $112,000 = $4,500. Actual is higher, so unfavorable.\n4. **Check against the total.** Applied: 5,500 × $19 = $104,500. Underapplied: $116,500 - $104,500 = $12,000. Volume variance: $112,000 - $104,500 = $7,500 U, and $4,500 + $7,500 = $12,000.\n\nThe answer is $4,500 U.\n\nOn the exam, the two-way budget variance uses standard hours, and the three-way spending variance uses actual hours. Neither flexes fixed overhead.",
+      "text": "1. **Flexible budget for the output.** Two-way analysis asks what overhead should have been for the work actually done. Variable overhead follows the 5,500 standard hours, and fixed overhead stays at its budget: 5,500 × $4 = $22,000, and $90,000 + $22,000 = $112,000.\n2. **Budget variance.** Compare total actual overhead with that budget: $116,500 - $112,000 = $4,500. Actual is higher, so it is **$4,500 U**.\n3. **What stays out.** The 5,800 hours worked are not needed. They would only split this variance into spending and efficiency parts, as three-way analysis does.\n4. **Check with the total.** The fixed rate is $90,000 ÷ 6,000 = $15, so overhead is applied at $19 an hour: 5,500 × $19 = $104,500. The volume variance is $112,000 - $104,500 = $7,500 U. Then $4,500 + $7,500 = $12,000, all of the underapplied overhead ($116,500 - $104,500).\n\nThe most common slip is to answer with that whole $12,000. Applying the $19 rate to the 5,800 actual hours gives $6,300 U.",
       "followups": [
         "What is the three-way spending variance here?",
         "What is the variable overhead efficiency variance?",
         "What if output had allowed 6,000 standard hours?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00146.mcq-explain-choices": 1,
     "MCQ-BAR-00146.mcq-concept": 3,
-    "MCQ-BAR-00146.mcq-steps": 1
+    "MCQ-BAR-00146.mcq-steps": 2
   }
 }

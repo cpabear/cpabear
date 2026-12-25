@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00229.mcq-steps.v1",
+      "id": "MCQ-BAR-00229.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the contribution margin.** $60 - $36 = $24 a tent.\n2. **Remove the noncash fixed costs.** $900,000 - $300,000 of depreciation = $600,000 of cash fixed costs.\n3. **Divide.** $600,000 ÷ $24 = 25,000 tents.\n4. **Set aside the tax rate.** Accounting breakeven is $900,000 ÷ $24 = 37,500 tents. At 25,000 tents Kodiak has an operating loss, so there is no tax to pay.\n\nThe answer is 25,000 tents.\n\nOn the exam, cash breakeven is always below accounting breakeven when there is depreciation. If an answer comes out higher, a tax adjustment or a misplaced amount has crept in.",
+      "text": "1. **Contribution margin per tent.** Each sale brings in $60 and uses $36 of variable costs: $60 - $36 = $24.\n2. **Cash fixed costs.** Cash breakeven asks what sales cover the costs Kodiak must pay in cash. Depreciation spreads the cost of assets already bought and uses no cash now, so take it out: $900,000 - $300,000 = $600,000.\n3. **Cash breakeven.** $600,000 ÷ $24 = **25,000 tents**.\n4. **Tax rate.** Accounting breakeven, with depreciation left in, is $900,000 ÷ $24 = 37,500 tents. At 25,000 tents Kodiak is below it and reports an operating loss, so there is no income to tax and the 25% stays out.\n\nThe slip to expect is answering with accounting breakeven, 37,500 tents, by leaving the depreciation in. Another is to apply the tax rate to the margin. Dividing by $24 × 75% = $18 gives 33,333 tents and charges tax on income that Kodiak does not have.",
       "followups": [
         "What is the cash breakeven in sales dollars?",
         "What if depreciation were $420,000?",
         "What operating loss does Kodiak report at 25,000 tents?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00229.mcq-explain-choices": 1,
     "MCQ-BAR-00229.mcq-concept": 3,
-    "MCQ-BAR-00229.mcq-steps": 1
+    "MCQ-BAR-00229.mcq-steps": 2
   }
 }

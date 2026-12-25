@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00342.mcq-steps.v1",
+      "id": "MCQ-BAR-00342.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the premium.** €2,000,000 × $0.02 = $40,000.\n2. **Decide whether to exercise.** The option lets Grizzly sell at $1.08; the market pays $1.02. Selling at $1.08 is better, so Grizzly exercises.\n3. **Compute the proceeds.** €2,000,000 × $1.08 = $2,160,000.\n4. **Subtract the premium.** $2,160,000 - $40,000 = $2,120,000.\n5. **Set aside the forward.** Grizzly did not choose the $1.09 forward, so it does not enter the calculation.\n\nThe answer is $2,120,000.\n\nOn the exam, compare the option's rate with the spot rate before computing anything. Exercise only if the option gives the better deal, and subtract the premium either way.",
+      "text": "1. **Exercise or not.** The option is a right to sell at $1.08, not a duty. The market pays only $1.02, so Grizzly uses its right.\n2. **Proceeds.** €2,000,000 × $1.08 = $2,160,000.\n3. **Premium.** Grizzly paid it when it bought the option, and it is gone whether or not the option is used: €2,000,000 × $0.02 = $40,000.\n4. **Net amount received.** $2,160,000 - $40,000 = **$2,120,000**, or $1.06 for each euro.\n5. **Forward contract.** The $1.09 rate stays out, because Grizzly never entered into the forward. It matters only for judging the choice afterward.\n\nThe most common slip is to stop at the proceeds, $2,160,000, and leave out what the protection cost. Another is to sell at the spot rate and still subtract the premium, which gives $2,000,000. That pays for protection and then does not use it on the very day it is worth something.",
       "followups": [
         "What would Grizzly net if the spot rate were $1.12?",
-        "Why is the premium subtracted even when exercised?",
-        "What would the forward have locked in for Grizzly?"
+        "At what spot rate would the option beat the forward?",
+        "Why would a company choose an option over a forward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00342.mcq-explain-choices": 1,
     "MCQ-BAR-00342.mcq-concept": 3,
-    "MCQ-BAR-00342.mcq-steps": 1
+    "MCQ-BAR-00342.mcq-steps": 2
   }
 }

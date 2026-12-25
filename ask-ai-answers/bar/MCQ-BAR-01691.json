@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01691.mcq-steps.v1",
+      "id": "MCQ-BAR-01691.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick out resources received with nothing in return.** The state grant keeps fares lower: +$800,000.\n2. **Add transfers not restricted for capital.** Transfer in for operations: +$300,000. Transfer out as a payment in lieu of taxes: -$100,000.\n3. **Exclude capital items.** The $500,000 transfer for buses goes to other nonoperating revenues.\n4. **Exclude exchanges.** The school district gets bus passes, so the $250,000 is operating revenue.\n5. **Total.** $800,000 + $300,000 - $100,000 = $1,000,000.\n\nThe answer is $1,000,000. On the exam, ask two questions of each item: did the payer get something back, and is it for capital?",
+      "text": "1. **State grant.** The state gets nothing in return, and the money keeps fares lower. That is a subsidy received: $800,000.\n2. **Transfer in for operating costs.** GASB 103 treats transfers as subsidies unless they are restricted for capital assets: $300,000 more.\n3. **Transfer out.** Subsidies include those the fund provides as well as those it receives, so the $100,000 payment in lieu of taxes is subtracted.\n4. **Transfer for buses.** It is restricted for capital assets, so the $500,000 goes with the other nonoperating revenues.\n5. **Bus pass fees.** The school district gets bus passes for its $250,000. That is an exchange, so the fees are operating revenue.\n6. **Total noncapital subsidies.** $800,000 + $300,000 - $100,000 = **$1,000,000**.\n\nThe most common slip is to count only what came in and leave out the transfer to the General Fund, which gives $1,100,000. Including the transfer for buses gives $1,500,000, because it overlooks the word \"noncapital\".",
       "followups": [
         "How would the fund report a federal capital grant?",
         "Where do the transfers appear in the statement of cash flows?",
         "Why isn't the payment in lieu of taxes an operating expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01691.mcq-explain-choices": 3,
     "MCQ-BAR-01691.mcq-concept": 3,
-    "MCQ-BAR-01691.mcq-steps": 1
+    "MCQ-BAR-01691.mcq-steps": 2
   }
 }

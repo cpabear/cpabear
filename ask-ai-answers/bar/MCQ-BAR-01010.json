@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01010.mcq-steps.v1",
+      "id": "MCQ-BAR-01010.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the collective net pension liability.** $900,000,000 - $700,000,000 = $200,000,000.\n2. **Find Grizzly's proportionate share.** 1.5% × $200,000,000 = $3,000,000.\n3. **Divide by covered payroll.** $3,000,000 ÷ $2,500,000 = 120.0%.\n4. **Set aside the contributions.** The $350,000 belongs to the schedule of employer contributions, where it is 14.0% of covered payroll.\n\nThe answer is 120.0%.\n\nOn the exam, apply the proportion to the collective net pension liability, not to the total pension liability. And do not be put off by a ratio above 100%: a pension liability can easily exceed a year's payroll.",
+      "text": "1. **Collective net pension liability.** The plan is shared by many employers, so start with the shortfall of the whole plan: $900,000,000 - $700,000,000 = $200,000,000.\n2. **Grizzly's proportionate share.** A cost-sharing employer reports only its own part of that shortfall: 1.5% × $200,000,000 = $3,000,000.\n3. **Ratio to covered payroll.** The ratio shows how heavy the share is next to what Grizzly pays its covered employees: $3,000,000 ÷ $2,500,000 = **120.0%**. A figure above 100% is not a sign of a mistake, since the liability built up over many years and the payroll is for one.\n4. **Contributions.** The $350,000 stays out. It belongs in the schedule of employer contributions.\n\nOne slip is to turn the ratio upside down, which gives 83.3%. Another is to answer with a neighboring ratio. Contributions over covered payroll give 14.0%, and the plan's assets over its total pension liability give 77.8%.",
       "followups": [
-        "Where does the $350,000 contribution appear?",
-        "How is the plan's 77.8% funded ratio computed?",
+        "How does a single employer's schedule differ from this one?",
+        "What does the schedule of employer contributions show?",
         "What if the plan's fiduciary net position fell to $600,000,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01010.mcq-explain-choices": 1,
     "MCQ-BAR-01010.mcq-concept": 3,
-    "MCQ-BAR-01010.mcq-steps": 1
+    "MCQ-BAR-01010.mcq-steps": 2
   }
 }

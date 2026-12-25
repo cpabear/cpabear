@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01695.mcq-steps.v1",
+      "id": "MCQ-BAR-01695.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify operating revenues.** Charges for services of $8,000,000 plus connection fees of $200,000: $8,000,000 + $200,000 = $8,200,000. The system development fees are capital contributions, so leave them out.\n2. **Adjust for receivables.** An increase means some billings were not collected: $8,200,000 - $250,000 = $7,950,000.\n3. **Ignore the payables change.** It belongs in cash paid to suppliers.\n\nThe answer is $7,950,000. On the exam, pair each operating revenue or expense with its own balance sheet account, and adjust only for that account's change.",
+      "text": "1. **Operating revenue from customers.** The direct method converts each operating revenue to cash. Connection fees that only recover hookup costs are payment for a service, so they belong with the charges: $8,000,000 + $200,000 = $8,200,000.\n2. **Increase in receivables.** Both amounts are billed to customers' accounts. Receivables grew, so $250,000 of the billings was not collected this year: $8,200,000 - $250,000 = **$7,950,000**.\n3. **System development fees.** Developers paid the $600,000 toward plant capacity, so it is a capital contribution. The cash goes under capital and related financing activities, although it was collected.\n4. **Accounts payable.** The $90,000 increase concerns what the utility owes suppliers. It changes cash paid to suppliers, not cash received from customers.\n\nThe most common slip is to report the revenue as if all of it had been collected, which gives $8,200,000. Another is to count the developers' $600,000 as customer receipts, which gives $8,550,000. Leaving out the connection fees gives $7,750,000.",
       "followups": [
-        "How would the system development fees appear in the statement?",
         "What would cash received be if receivables fell $250,000?",
-        "How does this tie to the reconciliation schedule?"
+        "How does this tie to the reconciliation schedule?",
+        "How is cash paid to suppliers computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01695.mcq-explain-choices": 1,
     "MCQ-BAR-01695.mcq-concept": 3,
-    "MCQ-BAR-01695.mcq-steps": 1
+    "MCQ-BAR-01695.mcq-steps": 2
   }
 }

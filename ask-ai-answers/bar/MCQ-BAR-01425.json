@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01425.mcq-steps.v1",
+      "id": "MCQ-BAR-01425.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sales per day.** $29,200,000 ÷ 365 = $80,000.\n2. **Cost of goods sold per day.** $21,900,000 ÷ 365 = $60,000.\n3. **Receivables.** 30 days × $80,000 = $2,400,000.\n4. **Inventory.** 50 days × $60,000 = $3,000,000.\n5. **Payables.** 25 days × $60,000 = $1,500,000.\n6. **Net investment.** $2,400,000 + $3,000,000 - $1,500,000 = $3,900,000.\n\nPolar has $3,900,000 tied up. On the exam, never multiply the whole cycle by one daily figure: convert DSO at sales per day and DIO and DPO at cost of goods sold per day, then add.",
+      "text": "1. **Sales per day.** Receivables are recorded at selling prices, so their days convert at sales: $29,200,000 ÷ 365 = $80,000.\n2. **Cost of goods sold per day.** Inventory and accounts payable are recorded at cost, so their days convert at cost: $21,900,000 ÷ 365 = $60,000.\n3. **Receivables.** 30 × $80,000 = $2,400,000.\n4. **Inventory.** 50 × $60,000 = $3,000,000.\n5. **Accounts payable.** Suppliers finance part of this for 25 days: 25 × $60,000 = $1,500,000.\n6. **Polar's own money tied up.** $2,400,000 + $3,000,000 - $1,500,000 = **$3,900,000**.\n\nThe most common slip is to find the cash conversion cycle, 50 + 30 - 25 = 55 days, and multiply it by one daily figure. Sales per day give $4,400,000, and cost per day gives $3,300,000. Neither fits, because the 55 days mix two bases. Leaving out payables gives $5,400,000.",
       "followups": [
-        "What is Polar's cash conversion cycle in days?",
         "How much would collecting 5 days faster free?",
-        "What if Polar paid suppliers in 35 days?"
+        "What if Polar paid suppliers in 35 days?",
+        "What if days inventory outstanding fell to 40?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01425.mcq-explain-choices": 3,
     "MCQ-BAR-01425.mcq-concept": 3,
-    "MCQ-BAR-01425.mcq-steps": 1
+    "MCQ-BAR-01425.mcq-steps": 2
   }
 }

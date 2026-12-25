@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01350.mcq-steps.v1",
+      "id": "MCQ-BAR-01350.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Note the weights.** The mix is given as shares of revenue: tents 60%, sleeping bags 40%.\n2. **Weight the ratios.** 0.60 × 30% = 18% and 0.40 × 45% = 18%, so the weighted-average CM ratio is 36%.\n3. **Divide fixed costs.** $432,000 ÷ 36% = $1,200,000.\n4. **Split and check.** Tents: 60% × $1,200,000 = $720,000, with CM of $216,000. Sleeping bags: $480,000, with CM of $216,000. Total CM of $432,000 equals fixed costs.\n5. **Ignore the tax rate.** There is no income to tax at breakeven.\n\nBreakeven sales are $1,200,000. On the exam, weight CM ratios by revenue shares, never by a simple average.",
+      "text": "1. **Weights.** A contribution margin ratio applies to sales dollars, so weight each product's ratio by its share of revenue: 60% tents and 40% sleeping bags.\n2. **Weighted-average ratio.** 60% × 30% = 18% and 40% × 45% = 18%. Together, each sales dollar leaves 36 cents to cover fixed costs.\n3. **Breakeven sales.** Find the sales at which that 36% equals the fixed costs: $432,000 ÷ 36% = **$1,200,000**.\n4. **Check by product.** Tents: 60% × $1,200,000 = $720,000 of sales, and 30% of that is $216,000. Sleeping bags: 40% × $1,200,000 = $480,000, and 45% of that is $216,000. The two add up to $432,000, exactly the fixed costs.\n5. **Tax rate.** The 25% stays out, because at breakeven there is no income to tax.\n\nThe most common slip is a simple average of the two ratios, 37.5%, which gives $1,152,000. It would be right only if each product brought in half of the revenue. Stopping at the tents' share gives $720,000.",
       "followups": [
         "What sales would earn $90,000 before tax here?",
         "How would I weight the ratios given a unit mix?",
         "What if sleeping bags became 60% of revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01350.mcq-explain-choices": 1,
     "MCQ-BAR-01350.mcq-concept": 1,
-    "MCQ-BAR-01350.mcq-steps": 1
+    "MCQ-BAR-01350.mcq-steps": 2
   }
 }

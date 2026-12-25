@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01696.mcq-steps.v1",
+      "id": "MCQ-BAR-01696.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Test each purchase for cash-equivalent status.** The certificate of deposit had a six-month original maturity: an investment. The Treasury bill had a 60-day original maturity: a cash equivalent.\n2. **Record the investing outflow.** Buying the certificate of deposit: $500,000.\n3. **Drop the moves inside cash.** The Treasury bill purchase and the $400,000 deposit into the restricted reserve stay inside cash and cash equivalents.\n4. **Add investing inflows.** Interest received: $20,000.\n5. **Net them.** $500,000 - $20,000 = $480,000 used.\n\nThe answer is $480,000. On the exam, measure maturity from the purchase date, not from year-end.",
+      "text": "1. **Certificate of deposit.** The statement explains changes in cash and cash equivalents, so first ask whether each purchase left that group. A cash equivalent has a maturity of three months or less when bought. This certificate had six months, so it is an investment: $500,000 used.\n2. **Treasury bill.** Its maturity was 60 days, so it is a cash equivalent. Buying it only changed the form of the fund's cash, and the $300,000 stays out.\n3. **Debt service reserve.** Restricted cash counts as cash in this statement. Moving $400,000 between two of the fund's own accounts is not a cash flow.\n4. **Interest received.** For a proprietary fund, this is an investing inflow: $20,000.\n5. **Net cash used.** $500,000 - $20,000 = **$480,000**.\n\nThe most common slip is to leave out the interest by following the FASB rule, which calls it operating. That gives $500,000. Treating the Treasury bill as an investment gives $780,000.",
       "followups": [
         "What if the certificate of deposit had matured during Year 2?",
         "How would the reserve show on the statement of net position?",
-        "What would FASB report as net cash used by investing?"
+        "Where does a proprietary fund report interest paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01696.mcq-explain-choices": 3,
     "MCQ-BAR-01696.mcq-concept": 3,
-    "MCQ-BAR-01696.mcq-steps": 1
+    "MCQ-BAR-01696.mcq-steps": 2
   }
 }

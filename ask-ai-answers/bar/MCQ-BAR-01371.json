@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01371.mcq-steps.v1",
+      "id": "MCQ-BAR-01371.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the true positives.** Flagged and canceled: 42.\n2. **Find the total flagged.** 42 + 28 = 70.\n3. **Compute precision.** 42 ÷ 70 = 60.0%.\n4. **Find the total who canceled.** 42 + 18 = 60.\n5. **Compute recall.** 42 ÷ 60 = 70.0%.\n6. **Order the answer.** The question asks for precision, then recall: 60.0%; 70.0%.\n\nOn the exam, precision divides by the row of flags and recall by the column of actual cases. Write both denominators down before dividing.",
+      "text": "1. **Members caught.** Both measures count the members the model flagged who really canceled: 42.\n2. **Precision.** It asks how often a flag is right, so divide by everyone flagged, the total of the first row: 42 ÷ 70 = 60.0%. The other 28 flags were false alarms.\n3. **Recall.** It asks how many of the real cancellations the model caught, so divide by everyone who canceled, the total of the first column: 42 ÷ 60 = 70.0%. The model missed the other 18.\n4. **Answer in order.** The question asks for precision first: **60.0%; 70.0%**.\n5. **What stays out.** The 712 members who were not flagged and renewed enter neither measure.\n\nThe most common slip is to swap the two denominators, which gives 70.0%; 60.0%. Another is to use accuracy, (42 + 712) ÷ 800 = 94.3%, for recall. Most members renew, so accuracy is high even for a model that finds few cancellations.",
       "followups": [
-        "What is the model's accuracy?",
-        "How many members who canceled did the model miss?",
+        "How would a lower cutoff change precision and recall?",
+        "What accuracy would a model that flags no one have?",
         "What would precision be if 35 flagged members canceled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01371.mcq-explain-choices": 3,
     "MCQ-BAR-01371.mcq-concept": 3,
-    "MCQ-BAR-01371.mcq-steps": 1
+    "MCQ-BAR-01371.mcq-steps": 2
   }
 }

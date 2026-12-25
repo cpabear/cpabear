@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01428.mcq-steps.v1",
+      "id": "MCQ-BAR-01428.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Daily receipts with float.** Only checks: $100,000 a day. The $60,000 of electronic transfers is already available.\n2. **Cash freed.** 3 days × $100,000 = $300,000.\n3. **Annual earnings on the cash.** $300,000 × 5% = $15,000.\n4. **Checks a year.** 50 × 365 = 18,250.\n5. **Fees.** 18,250 × $0.20 = $3,650, plus $5,000 fixed = $8,650.\n6. **Net benefit.** $15,000 - $8,650 = $6,350.\n\nThe net annual benefit is $6,350. On the exam, apply the days saved only to the receipts that actually travel by mail, and subtract every fee.",
+      "text": "1. **Receipts the lockbox can speed up.** It shortens mail and processing time, which only checks have. The $60,000 of electronic transfers is available the same day already, so count $100,000 a day.\n2. **Cash freed.** 3 × $100,000 = $300,000. Polar gains this amount once and keeps it as long as the lockbox runs.\n3. **Annual earnings.** $300,000 × 5% = $15,000.\n4. **Fees per check.** 50 × 365 = 18,250 checks a year, and 18,250 × $0.20 = $3,650.\n5. **Total fees.** $3,650 + $5,000 = $8,650.\n6. **Net benefit.** $15,000 - $8,650 = **$6,350**.\n\nThe most common slip is to apply the 3 days to all $160,000 of daily receipts, which gives $15,350. Another is to subtract only the $5,000 fixed fee, which gives $10,000. Twenty cents a check looks too small to matter, but it adds up over 18,250 checks.",
       "followups": [
         "What float reduction would just break even?",
         "What if the bank charged $0.30 a check?",
         "What if Polar could save 8% on its bank line?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01428.mcq-explain-choices": 3,
     "MCQ-BAR-01428.mcq-concept": 3,
-    "MCQ-BAR-01428.mcq-steps": 1
+    "MCQ-BAR-01428.mcq-steps": 2
   }
 }

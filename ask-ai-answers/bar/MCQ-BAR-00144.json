@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00144.mcq-steps.v1",
+      "id": "MCQ-BAR-00144.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick the denominator.** Cub uses practical capacity, 40,000 machine hours. Normal capacity utilization is a distractor.\n2. **Set the rate.** $480,000 ÷ 40,000 = $12 per machine hour.\n3. **Apply to standard hours allowed.** 30,000 × $12 = $360,000.\n4. **Compute the volume variance.** $480,000 budget - $360,000 applied = $120,000. Less was applied than budgeted, so unfavorable.\n5. **Check.** (40,000 - 30,000) × $12 = $120,000.\n\nThe answer is $120,000 unfavorable.\n\nOn the exam, the volume variance uses the budget, never actual fixed overhead. A choice equal to actual minus budget is the spending variance.",
+      "text": "1. **Denominator.** The rate depends on the level of activity Cub chose, practical capacity of 40,000 hours. The 32,000 hours of normal utilization stay out.\n2. **Fixed overhead rate.** $480,000 ÷ 40,000 = $12 per machine hour.\n3. **Fixed overhead applied.** Cub charges its output for the hours it allowed: 30,000 × $12 = $360,000.\n4. **Production volume variance.** The rest of the budget was not charged to any output: $480,000 - $360,000 = $120,000. Less was applied than budgeted, so it is **$120,000 unfavorable**.\n5. **What it means.** It is the cost of the capacity Cub had and did not use: (40,000 - 30,000) × $12 = $120,000.\n\nThe most tempting slip is to set the rate on normal utilization, $15 an hour, which gives $30,000 unfavorable and hides much of the idle capacity. Subtracting the budget from actual fixed overhead gives $6,000 unfavorable. That is the spending variance, which is why the $486,000 stays out here.",
       "followups": [
         "What is Cub's total underapplied fixed overhead?",
         "What if output had allowed 40,000 hours?",
         "How does a lower rate affect the standard cost per unit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00144.mcq-explain-choices": 1,
     "MCQ-BAR-00144.mcq-concept": 3,
-    "MCQ-BAR-00144.mcq-steps": 1
+    "MCQ-BAR-00144.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00263.mcq-steps.v1",
+      "id": "MCQ-BAR-00263.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the worst-case volume.** 10,000 × (1 - 20%) = 8,000 lamps.\n2. **Find the worst-case weighted contribution margin.** 75% × $20 + 25% × $60 = $15 + $15 = $30 a lamp.\n3. **Compute contribution margin.** 8,000 × $30 = $240,000.\n4. **Subtract fixed costs.** $240,000 - $250,000 = ($10,000).\n5. **Check against the base case.** 50% × $20 + 50% × $60 = $40 a lamp, and 10,000 × $40 - $250,000 = $150,000, which matches the stem.\n\nThe answer is ($10,000).\n\nOn the exam, recompute the weighted margin whenever the mix changes, then apply it to the new volume. Fixed costs stay fixed unless the scenario says otherwise.",
+      "text": "1. **Volume.** A scenario changes several assumptions at once, so take each in turn. Unit sales fall 20%: 10,000 × 80% = 8,000 lamps.\n2. **Weighted contribution margin.** The mix also moves toward the lamp that earns less: 75% × $20 + 25% × $60 = $15 + $15 = $30 a lamp. In the 50/50 base case it was $40.\n3. **Contribution margin.** 8,000 × $30 = $240,000.\n4. **Operating income.** Fixed costs do not fall with sales. They exceed contribution margin: $250,000 - $240,000 = $10,000, so the result is a loss, **($10,000)**.\n\nThe most common slip is to change only one assumption. Cutting volume but keeping the $40 margin gives $70,000, and changing the mix but keeping 10,000 lamps gives $50,000. Another is to cut operating income by the same 20% as volume, which gives $120,000 and treats fixed costs as if they varied.",
       "followups": [
         "What is Panda's breakeven volume at the recession mix?",
         "What if the mix shifted only to 60/40?",
-        "How much of the drop comes from the mix shift alone?"
+        "What does this show that a one-variable sensitivity test misses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00263.mcq-explain-choices": 1,
     "MCQ-BAR-00263.mcq-concept": 3,
-    "MCQ-BAR-00263.mcq-steps": 1
+    "MCQ-BAR-00263.mcq-steps": 2
   }
 }

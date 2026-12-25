@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01689.mcq-steps.v1",
+      "id": "MCQ-BAR-01689.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the old bonds' net carrying amount.** Face less unamortized discount: $5,000,000 - $120,000 = $4,880,000.\n2. **Compare it with the reacquisition price.** $5,240,000 - $4,880,000 = $360,000. The price is higher, so this is a deferred outflow.\n3. **Pick the amortization period.** The shorter of the old bonds' remaining 15 years and the new bonds' 12 years: 12 years.\n4. **Amortize straight-line.** $360,000 ÷ 12 = $30,000 added to interest expense for Year 2.\n\nThe answer is $30,000. On the exam, write down both lives and circle the shorter before you divide.",
+      "text": "1. **Net carrying amount of the old bonds.** An unamortized discount lowers what the books show for the debt: $5,000,000 - $120,000 = $4,880,000.\n2. **Refunding difference.** Compare that with the reacquisition price, the amount placed in escrow: $5,240,000 - $4,880,000 = $360,000. The fund paid more than the carrying amount, so this is a deferred outflow of resources, not a loss.\n3. **Amortization period.** Use the shorter of the old bonds' remaining life (15 years) and the new bonds' life (12 years): 12 years.\n4. **Year 2 amount.** Straight-line: $360,000 ÷ 12 = **$30,000**, added to interest expense.\n5. **Interest rate.** The 3% stays out, because it sets the interest on the new bonds, not the amortization.\n\nThe most common slip is to amortize over the old bonds' 15 years, which gives $24,000. Another is to measure the difference from the face amount. That ignores the discount and gives $240,000 ÷ 12 = $20,000.",
       "followups": [
         "What is the deferred outflow balance after Year 2?",
-        "What if the new bonds matured in 20 years?",
+        "What if the escrow deposit had been $4,700,000?",
         "Where does the deferred outflow appear in net position?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01689.mcq-explain-choices": 1,
     "MCQ-BAR-01689.mcq-concept": 3,
-    "MCQ-BAR-01689.mcq-steps": 1
+    "MCQ-BAR-01689.mcq-steps": 2
   }
 }
