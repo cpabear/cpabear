@@ -8,7 +8,7 @@ The video series that teaches the textbook, section by section: FAR first, then 
 | `far/<video>/captions.srt` | Its captions, to upload beside it |
 | `far/plan.md` (and the others) | The plan of each section's series: what every video covers, and what stays in the text |
 | `WRITING.md` | The brief for writing a script, and for checking one |
-| `PROGRESS.md` | Which scripts are written and checked, and who has which section |
+| `PROGRESS.md` | Which videos still need the voice, what it takes, and how to do it |
 | `tools/` | `check.py` builds a draft and lists what to fix in it, `sim.mjs` opens a simulation to take its picture, and `voices.py` makes a small copy of the recordings |
 | `narrate.py` | Voices a script, times it, and writes the captions |
 | `build.mjs` | Lays the screens out to the narration's times, checks them, and writes a [HyperFrames](https://hyperframes.heygen.com/) composition |
