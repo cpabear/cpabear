@@ -96,11 +96,11 @@ What is written, checked by somebody other than its writer, and looked at on its
 
 | No. | Video | Written | Checked | Sheets |
 |---|---|---|---|---|
-| 8.1 | Who is who in a trust, and who pays the tax |  |  |  |
-| 8.2 | From accounting income to DNI |  |  |  |
-| 8.3 | Simulation: a complex trust's distribution deduction |  |  |  |
-| 8.4 | Winning an exemption and keeping it |  |  |  |
-| 8.5 | When a charity runs a business |  |  |  |
+| 8.1 | Who is who in a trust, and who pays the tax | Yes | Yes | Yes |
+| 8.2 | From accounting income to DNI | Yes | Yes | Yes |
+| 8.3 | Simulation: a complex trust's distribution deduction | Yes | Yes | Yes |
+| 8.4 | Winning an exemption and keeping it | Yes | Yes | Yes |
+| 8.5 | When a charity runs a business | Yes | Yes | Yes |
 
 ## 9. Choosing, forming, and closing an entity
 
@@ -184,3 +184,8 @@ Points in the chapters that look wrong, shorter questions that test the same poi
 - **9.4** goes a little past the simulation. It says that a small state tax on the company could flip the $9,144 lead (a rate of about 0.55% does), and that the buyer deducts $108,000 of goodwill a year. It runs 10.9 minutes.
 - **9.4** has no picture to make. It uses a screenshot of its simulation.
 - **Kit:** stacked `columns` print "$0" for an empty value in the middle, and a `flow` with five questions runs past the page. Both were worked around.
+- **8.4** opens with Bob Jones University v. United States (1983). It says what the school's rule was, and that the Court called it racial discrimination. The facts come from the opinion, not the chapter. Read the opening once before it is voiced, since it is a sensitive subject.
+- **8.1 and 8.2** follow "Ruth's trust", with Black Bear Bank as the trustee, because the chapter uses The Bear Family Trust with other facts.
+- **8.1 and 8.2** each have one board with small text (36px): the people in a trust, and the three columns side by side.
+- **8.3** has no picture to make. It uses a screenshot of its simulation.
+- **Kit:** a table's headings and a `stack`'s labels cannot take a cue, and `[left NN]` needs a whole number. All were worked around.
