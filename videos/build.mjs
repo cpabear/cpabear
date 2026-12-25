@@ -839,10 +839,14 @@ const sizes = await ruler.evaluate((ROOMY) => {
     const head = box.querySelector(".head");
     const wraps = head && head.getBoundingClientRect().height > 90;
     let used = 0;
-    const own = asked ? [] : [...body.children].filter((el) => !el.matches(".wave")), box2 = own.map((el) => el.getBoundingClientRect());
-    const roomy = own.length > 0 && body.clientHeight - (Math.max(...box2.map((r) => r.bottom)) - Math.min(...box2.map((r) => r.top))) >= ROOMY;
+    const own = asked ? [] : [...body.children].filter((el) => !el.matches(".wave")), at = own.map((el) => el.getBoundingClientRect());
+    const roomy = own.length > 0 && body.clientHeight - (Math.max(...at.map((r) => r.bottom)) - Math.min(...at.map((r) => r.top))) >= ROOMY;
     // One wave to a board: across it above the last part, or else upright between two sections side by side.
-    const waved = !roomy ? "" : own.length < body.children.length ? " waved" : [...body.querySelectorAll(".row.alike, .buckets")].some((el) => el.children.length === 2) ? " upright" : "";
+    let waved = !roomy ? "" : own.length < body.children.length ? " waved" : [...body.querySelectorAll(".row.alike, .buckets")].some((el) => el.children.length === 2) ? " upright" : "";
+    if (waved) { // the wave takes room of its own, so the board has to fit with it too
+      body.classList.add(waved.trim());
+      if (!fits()) { body.classList.remove(waved.trim()); waved = ""; }
+    }
     for (const el of own) used += el.getBoundingClientRect().height + 60;
     const why = [];
     if (k < bottom) { // say what does not fit

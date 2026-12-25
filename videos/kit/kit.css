@@ -33,10 +33,11 @@ em, i { font-style: normal; }
 .headless .body { top: 120px; }
 /* The room that is left goes a third above and two thirds below, and nothing is ever cut off at the top. */
 .body::before { content: ""; flex: 1 0 0; margin-bottom: -1.5em; } .body::after { content: ""; flex: 2 0 0; margin-top: -1.5em; } .headless .body::after { flex-grow: 1; }
-.wave { display: none; width: 176px; height: 18px; overflow: visible; fill: none; stroke: #bcc2c9; stroke-width: 1.5; stroke-linecap: round; } .waved > .wave { display: block; }
-/* The same wave upright, in place of the thin line between two sections. */
-.upright .row.alike > .col + .col::before, .upright .bucket:nth-child(2):last-child::before { width: 18px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 15.334' fill='none' stroke='%23bcc2c9' stroke-width='1.5'%3E%3Cpath d='M4 -7.667q-6.5 3.83 0 7.667t0 7.667t0 7.667t0 7.667'/%3E%3C/svg%3E") center top / 18px 34.3px round; }
-.upright .row.alike > .col + .col::before { left: -69px; } .upright .bucket:nth-child(2):last-child::before { left: calc(-1.5em - 9px); }
+.wave { display: none; width: 176px; height: 18px; overflow: visible; fill: none; stroke: #bcc2c9; stroke-width: 1.5; stroke-linecap: round; } .waved > .wave { display: block; margin: 0.4em 0; }
+/* The same wave upright and thinner, in place of the thin line between two sections. A wave needs more room around it than a line: here the sections move apart, and it stands a little nearer the first, whose lines rarely fill their width. */
+.upright .row.alike, .upright .buckets:has(> :nth-child(2):last-child) { column-gap: 180px; }
+.upright .row.alike > .col + .col::before, .upright .bucket:nth-child(2):last-child::before { width: 18px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 15.334' fill='none' stroke='%23bcc2c9' stroke-width='0.9'%3E%3Cpath d='M4 -7.667q-6.5 3.83 0 7.667t0 7.667t0 7.667t0 7.667'/%3E%3C/svg%3E") center top / 18px 34.3px round; }
+.upright .row.alike > .col + .col::before, .upright .bucket:nth-child(2):last-child::before { left: -109px; }
 .striped .head { top: 210px; }
 .striped .body { top: 312px; }
 .striped.headless .body { top: 212px; }
@@ -101,7 +102,7 @@ mark > span { position: relative; }
 .spot { position: relative; flex: none; height: 1.25em; } .spot > i { position: absolute; left: 0; top: 0.05em; width: 1.25em; height: 1.25em; border-radius: 50%; background: #8d949e; } /* where a mark will go */
 /* Numbered lines and the recap: a table of a number, a line, and what goes with it */
 .rows { display: grid; grid-template-columns: max-content 1fr; width: 100%; } .rows.three { grid-template-columns: max-content fit-content(64%) 1fr; }
-.rows > div { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; column-gap: 1em; align-items: baseline; padding: 0.5em 0 calc(0.5em - 1px); border-bottom: 2px solid var(--line); }
+.rows > div { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; column-gap: 1em; align-items: baseline; padding: 0.5em 0; border-bottom: 1px solid var(--line); }
 .rows.tight > div { padding: 0.35em 0; } .rows > div:first-child { padding-top: 0; } .rows > div:last-child { padding-bottom: 0; border-bottom: 0; } .rows.three .q { padding-left: 1em; }
 .rows .n { color: var(--quiet); } .rows .sub { display: block; }
 .dot { flex: none; width: 0.3em; height: 0.3em; margin: 0.53em 0.1em 0 0.1em; border-radius: 50%; background: var(--text); } .list:has(.mk) .dot { margin-left: 0.47em; margin-right: 0.48em; }
@@ -136,7 +137,7 @@ td:not(:first-child), .te > span:last-child, svg.line .ax { font-variant-numeric
 .te > span:last-child { white-space: nowrap; }
 thead th { border-bottom: 2px solid var(--text); }
 tbody tr { position: relative; }
-tbody td { padding-bottom: calc(0.5em - 1px); border-bottom: 2px solid var(--line); } tbody tr:last-child td { border-bottom: 0; } /* none under the last row */
+tbody td { border-bottom: 1px solid var(--line); } tbody tr:last-child td { border-bottom: 0; } /* none under the last row */
 tr.total td, tr.double td { font-weight: 600; border-top: 2px solid var(--text); } tr.double td, tbody tr.double.last td { border-bottom: 6px double var(--text); }
 tr:has(+ tr.total) td, tr:has(+ tr.double) td { border-bottom: 0; }
 tr.label td { font-weight: 600; } tr.quiet td { color: var(--quiet); }
