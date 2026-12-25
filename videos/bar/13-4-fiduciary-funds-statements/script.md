@@ -26,10 +26,10 @@ Panda City has $60 million in its bank and investment accounts. [a] So when the 
 # City hall carries four purses that are not its own
 svg h=530
 <building x="0" y="0" width="1680" height="330" />
-<icon name="handbag" x="210" y="240" size="72" data-at="p" />
-<icon name="handbag" x="630" y="240" size="72" data-at="i" />
-<icon name="handbag" x="1050" y="240" size="72" data-at="e" />
-<icon name="handbag" x="1470" y="240" size="72" data-at="c" />
+<icon name="handbag" x="210" y="222" size="96" data-at="p" />
+<icon name="handbag" x="630" y="222" size="96" data-at="i" />
+<icon name="handbag" x="1050" y="222" size="96" data-at="e" />
+<icon name="handbag" x="1470" y="222" size="96" data-at="c" />
 <text x="210" y="390" text-anchor="middle" font-weight="500" data-at="p2" data-fx="fade">Pension trust</text>
 <text class="ax" x="210" y="438" text-anchor="middle" data-at="p" data-fx="fade">Retired workers</text>
 <text x="210" y="486" text-anchor="middle" data-at="p" data-fx="fade">$40 million</text>
@@ -55,10 +55,14 @@ flow
 - @q2 Is it the city's tax, grant, or gift? | @n2 Yes > The city's own funds
 - @q3 Is it for others, with no say by the city? | @n3 No > The city's own funds
 - (end) @f Fiduciary
-small @pen For pensions, one thing decides it: a trust that the city cannot take back
+--- @pen
+# For a pension, the trust decides
+table Money for retired workers | Fund
+- @p1 In a trust that the city cannot take back | Pension trust fund
+- @p2 Set aside, with no trust | The city's own funds
 ```
 
-So how do you know that money belongs in a purse? [q1] First, does the city control it? That means it holds the money, or can say how it's used. [n1] If it doesn't, there's nothing to report. [q2] Next, where did it come from? [n2] If it's the city's own taxes or fees, or a grant or a gift to the city, then it's the city's money. [q3] And who is it for? It can be in a trust, where the city isn't one of the people who benefit. Or it can be for outsiders, as long as the city stays out of it. [n3] If the city picks who gets it, or watches how it's spent, or adds money of its own, it's the city's program. [f] If the money makes it past all three, it's fiduciary. [pen] Pensions have a shorter test. The money has to be in a real trust, one that the city can't take back, and that its creditors can't reach. Without that, it stays in the city's own funds, even if everybody calls it retirement money.
+So how do you know that money belongs in a purse? [q1] First, does the city control it? That means it holds the money, or can say how it's used. [n1] If it doesn't, there's nothing to report. [q2] Next, where did it come from? [n2] If it's the city's own taxes or fees, or a grant or a gift to the city, then it's the city's money. There's one exception, and we'll get to it. [q3] And who is it for? It can be in a trust, where the city isn't one of the people who benefit. Or it can be for outsiders, as long as the city stays out of it. [n3] If the city picks who gets it, or watches how it's spent, or adds money of its own, it's the city's program. [f] If the money makes it past all three, it's fiduciary. [pen] Pensions have a shorter test. [p1] The money has to be in a real trust, one that the city can't take back, and that its creditors can't reach. [p2] Without that, it stays in the city's own funds, even if everybody calls it retirement money.
 
 ## A gift, and a grant (gift)
 
@@ -76,13 +80,14 @@ list plain
 - @s If the gift itself may be spent ;; Special revenue fund
 --- @grant
 # A grant to pass on can go either way
-table State grant for a library district | Only passes it on | Gets involved
+cap State grant for a library district
+table | Only passes it on | Gets involved
 - @k1 What the city does | Forwards the cash | Picks, monitors, or matches
 - @k2 Fund | Custodial | Special revenue
 - @k3 Reported as | Additions and deductions | Revenue and expenditures
 ```
 
-The second question is where candidates get caught. [g1] Say that a resident gives the city $500,000, [g2] for free swim lessons. [g3] It has to stay invested, and only the earnings can be spent. It sounds like a trust for the kids. [o] In fact, older books used a gift like this as their example of a private-purpose trust. But the rules changed. It was a gift to the city, so it's the city's own money. [w] Only the earnings can be spent, so it's a permanent fund. [s] If the gift itself could be spent, it'd be a special revenue fund. [grant] There's one exception to the rule about grants. Say that the state sends a grant that's really for a library district. [k1] If the city just forwards the cash, [k2] it's a custodial fund. But if the city chooses who gets it, or checks up on them, or puts in matching money, it's the city's grant. That's usually a special revenue fund, [k3] with revenue and expenditures of its own.
+The second question is where candidates get caught. [g1] Say that a resident gives the city $500,000, [g2] for free swim lessons. [g3] It has to stay invested, and only the earnings can be spent. It sounds like a trust for the kids. [o] In fact, older books used a gift like this as their example of a private-purpose trust. But the rules changed. It was a gift to the city, so it's the city's own money. [w] Only the earnings can be spent, so it's a permanent fund. [s] If the gift itself could be spent, it'd be a special revenue fund. [grant] Now that exception. Say that the state sends a grant that's really for a library district. [k1] If the city just forwards the cash, [k2] it's a custodial fund. But if the city chooses who gets it, or checks up on them, or puts in matching money, it's the city's grant. That's usually a special revenue fund, [k3] with revenue and expenditures of its own.
 
 ## What the statements say (words)
 
@@ -128,7 +133,7 @@ The custodial fund has the same two statements. [p] The city collected $14 milli
 list numbers
 - State grant for shelters that the city picks
 - Taxes collected for the county
-- Money set aside for retiree health care, with no trust
+- Money for retiree health care, with no trust
 [right]
 countdown
 --- @done

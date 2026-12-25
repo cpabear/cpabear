@@ -36,14 +36,14 @@ Normally, a road is like any other asset. [d] Kodiak County thinks that its road
 
 ```screen
 # The repairs hold the score up
-svg h=560
+svg h=580
 <g data-at="line" data-fx="fade"><path d="M0 196H1640" stroke="var(--text)" stroke-width="3" /><text x="1640" y="240" class="sm" text-anchor="end" font-weight="500">The promise: 70</text></g>
 <path d="M4 66L230 157" fill="none" stroke="var(--green)" stroke-width="6" data-at="wear" data-fx="draw" pathLength="1000" style="stroke-dasharray:1000" />
 <path d="M230 157L238 79L464 157L472 79L698 144L706 66L932 144L940 66L1166 157L1174 79L1400 170L1408 79L1634 157" fill="none" stroke="var(--green)" stroke-width="6" data-at="fix" data-fx="draw" pathLength="1000" style="stroke-dasharray:1000" />
 <g data-at="fix" data-fx="up"><column x="72" y="280" width="90" height="120" class="gray" /><column x="306" y="280" width="90" height="120" class="gray" /><column x="540" y="280" width="90" height="120" class="gray" /><column x="774" y="280" width="90" height="120" class="gray" /><column x="1008" y="280" width="90" height="120" class="gray" /><column x="1242" y="280" width="90" height="120" class="gray" /><column x="1476" y="280" width="90" height="120" class="gray" /></g>
 <rect x="0" y="400" width="1640" height="64" fill="var(--road)" /><rect x="40" y="429" width="56" height="6" fill="#ffffff" /><rect x="150" y="429" width="56" height="6" fill="#ffffff" /><rect x="260" y="429" width="56" height="6" fill="#ffffff" /><rect x="370" y="429" width="56" height="6" fill="#ffffff" /><rect x="480" y="429" width="56" height="6" fill="#ffffff" /><rect x="590" y="429" width="56" height="6" fill="#ffffff" /><rect x="700" y="429" width="56" height="6" fill="#ffffff" /><rect x="810" y="429" width="56" height="6" fill="#ffffff" /><rect x="920" y="429" width="56" height="6" fill="#ffffff" /><rect x="1030" y="429" width="56" height="6" fill="#ffffff" /><rect x="1140" y="429" width="56" height="6" fill="#ffffff" /><rect x="1250" y="429" width="56" height="6" fill="#ffffff" /><rect x="1360" y="429" width="56" height="6" fill="#ffffff" /><rect x="1470" y="429" width="56" height="6" fill="#ffffff" /><rect x="1580" y="429" width="56" height="6" fill="#ffffff" />
 <text x="117" y="510" class="ax" text-anchor="middle">Year 1</text><text x="351" y="510" class="ax" text-anchor="middle">Year 2</text><text x="585" y="510" class="ax" text-anchor="middle">Year 3</text><text x="819" y="510" class="ax" text-anchor="middle">Year 4</text><text x="1053" y="510" class="ax" text-anchor="middle">Year 5</text><text x="1287" y="510" class="ax" text-anchor="middle">Year 6</text><text x="1521" y="510" class="ax" text-anchor="middle">Year 7</text>
-<g data-at="fix" data-fx="fade"><text x="0" y="556" class="sm" font-weight="500">$3 million a year of repairs</text></g>
+<g data-at="fix" data-fx="fade"><text x="0" y="572" class="sm" font-weight="500">$3 million a year of repairs</text></g>
 <g data-at="score" data-fx="fade"><text x="246" y="52" class="ax">Score</text></g>
 ```
 
@@ -77,6 +77,21 @@ table | Repairs, $3 million | New lane, $8 million
 
 So under this method, there's one question for every dollar that goes into the road. Did it keep the road up, or make it better than it was? [keep] Filling cracks and repaving just keep it the way it was. [c1] So that $3 million is an expense. [add] Now, suppose the county adds a lane, and more cars can get through. That's more road than it had before. [c2] So the $8 million gets added to the asset. [c3] After that, the roads are at $68 million, and there's still no depreciation. Be careful with that last part. Skipping depreciation doesn't mean that every cost is an expense. If it adds capacity, or makes the road work better, you capitalize it.
 
+## The roads join everything else (net)
+
+```screen
+# Net capital assets, in one total
+table Sun Bear County, in millions | Cost | Used up | Net
+- @n1 Roads | $68 | | $68
+- @n2 Land | 5 | | 5
+- @n3 Under construction | 3 | | 3
+- @n4 Buildings | 40 | (12) | 28
+- @n5 Leased equipment | 2 | (1) | 1
+- (total) @n6 Net capital assets | $118 | ($13) | $105
+```
+
+The exam might ask you for a total called net capital assets. It's everything that the county owns or leases, less what's been used up. [n1] The roads go in at cost, because they aren't depreciated. [n2] Land isn't either, [n3] and neither is anything that's still being built. [n4] For the buildings, take off the depreciation. [n5] For the leased equipment, take off the amortization. [n6] That's $105 million. And remember, you'll only see it in the government-wide statements. The General Fund doesn't report roads at all.
+
 ## Where the proof goes (rsi)
 
 ```screen
@@ -85,10 +100,10 @@ table Assessment | Promised | Score
 - @a1 Year 4 | 70 | 76
 - @a2 Year 7 | 70 | 73
 - @a3 Year 10 | 70 | 75
-note @lv 3 assessments ;; @lv2 Then 5 years of spending
+text @lv Remember **3 and 5**
 --- @sp
 # Then the last 5 years of spending
-columns h=500 $ Repairs, in millions
+columns h=500 Repairs, in $ millions
 - (legend) gray Estimated
 - (legend) green Spent
 - @y1 Year 6 | 3.0 | 3.1
@@ -98,7 +113,7 @@ columns h=500 $ Repairs, in millions
 - @y1 Year 10 | 3.3 | 3.4
 ```
 
-How would somebody outside the county know if it's keeping the promise? They look in the required supplementary information, after the notes. There are two schedules, and the numbers to remember [lv] are 3 [lv2] and 5. The first one has the last three assessments. [a1] Here they're from Year 4, [a2] Year 7, [a3] and Year 10. And you can compare each one to the promise. [sp] The second one covers the last five years. [y1] It puts what the county thought it would need next to what it really spent. If the green bars start coming up short, the score will probably be next.
+How would somebody outside the county know if it's keeping the promise? They look in the required supplementary information, after the notes. There are two schedules, and the numbers to remember [lv] are 3 and 5. The first one has the last three assessments. [a1] Here they're from Year 4, [a2] Year 7, [a3] and Year 10. And you can compare each one to the promise. [sp] The second one covers the last five years. [y1] It puts what the county thought it would need next to what it really spent. If the green bars start coming up short, the score will probably be next.
 
 ## When the promise breaks (break)
 
@@ -115,7 +130,7 @@ table From Year 13 on | Amount
 - (total) @d3 Depreciation each year | $2 million
 ```
 
-Now suppose that things go wrong. [b1] Sun Bear County has used this method since Year 1. [b2] For 12 years, it works. Then the money gets cut, and the crews stop coming. [b3] In Year 13, the score falls well below 70, and there's no plan to get it back. The county can't use the modified approach anymore. So what does it do about all of those years without depreciation? Nothing. The roads really were in good shape then. It just starts depreciating now. [d1] The roads are on the books at $68 million. [d2] The engineers think that they have [b4] 34 years left. [d3] So that's $2 million a year from here on. It's a change in estimate, and you don't restate the past.
+Now suppose that things go wrong. [b1] Sun Bear County has used this method since Year 1. [b2] For 12 years, it works. Then the money gets cut, and the crews stop coming. [b3] In Year 13, the score falls well below 70, and there's no plan to get it back. The county can't use the modified approach anymore. So what does it do about all of those years without depreciation? Nothing. The roads really were in good shape then. It just starts depreciating now. [d1] With that new lane, the roads are on the books at $68 million. [d2] The engineers think that they have [b4] 34 years left. [d3] So that's $2 million a year from here on. It's a change in estimate, and you don't restate the past.
 
 ## A flood is something else (flood)
 

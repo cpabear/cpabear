@@ -91,7 +91,7 @@ Now the entries. [a] Cash comes in for $500,000. [b] The building leaves, at $30
 stack max=560000 Kodiak pays $560,000
 - @b gray 300000 $300,000 ;; Book value
 - @g green 200000 $200,000 ;; Gain
-- @x hatch 60000 $60,000 ;; Loan
+- @x dark 60000 $60,000 ;; Loan
 journal The sale, at $560,000
 - @j1 Dr Cash | 560,000
 - @j1 Cr Building | 300,000
@@ -174,19 +174,20 @@ Here's one from the book. Panda sells a warehouse, and leases it back. The buyer
 ```screen
 # Start from the fair value, not the price
 [left 50]
-stack max=1100000 Kodiak pays $1,100,000
-- @b gray 700000 $700,000 ;; Book value
-- @g green 300000 $300,000 ;; Gain
-- @x hatch 100000 $100,000 ;; Loan
+table Kodiak pays $1,100,000
+- @w Fair value | $1,000,000
+- @b Carrying amount | 700,000
+- (total) (hl@g+0.6) @g Gain | $300,000
+- (quiet) @x Extra, a loan | 100,000
 [right]
 answers
-- @x1 \$0 ;; Only if it were not a sale
-- @x2 \$80,000 ;; Spreads the gain over 5 years
-- @ok \$300,000
-- @x3 \$400,000 ;; Starts from the price
+- @x1 $0 ;; Only if it were not a sale
+- @x2 $80,000 ;; Spreads the gain over 5 years
+- @ok $300,000
+- @x3 $400,000 ;; Starts from the price
 ```
 
-The warehouse is worth $1,000,000, [b] and it's on the books for $700,000. [g] [ok] So the gain is $300,000. [x] The other $100,000 is what Kodiak paid on top of the fair value, and that's a loan. [x3] $400,000 is what you get if you start from the price, so the loan ends up in the gain. [x2] $80,000 takes that same $400,000, and spreads it over the 5 years of the lease. The old rules did something like that. [x1] And $0 would be right if this weren't a sale, but it is.
+[w] The warehouse is worth $1,000,000, [b] and it's on the books for $700,000. [g] [ok] So the gain is $300,000. [x] The other $100,000 is what Kodiak paid on top of the fair value, and that's a loan. [x3] $400,000 is what you get if you start from the price, so the loan ends up in the gain. [x2] $80,000 takes that same $400,000, and spreads it over the 5 years of the lease. The old rules did something like that. [x1] And $0 would be right if this weren't a sale, but it is.
 
 ## Where to go next (outro)
 
