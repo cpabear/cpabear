@@ -83,14 +83,14 @@ What is written, checked by somebody other than its writer, and looked at on its
 
 | No. | Video | Written | Checked | Sheets |
 |---|---|---|---|---|
-| 7.1 | Property into and out of an S corporation |  |  |  |
-| 7.2 | An owner sells midyear: who is taxed on the year |  |  |  |
-| 7.3 | Review a shareholder's Form 7203 |  |  |  |
-| 7.4 | Cash and property out of a partnership |  |  |  |
-| 7.5 | Cashing a partner out: liquidating distributions |  |  |  |
-| 7.6 | Selling a partnership interest: the gain and the hot assets |  |  |  |
-| 7.7 | The buyer's side: the Section 754 election |  |  |  |
-| 7.8 | Review a partner's basis schedule |  |  |  |
+| 7.1 | Property into and out of an S corporation | Yes | Yes | Yes |
+| 7.2 | An owner sells midyear: who is taxed on the year | Yes | Yes | Yes |
+| 7.3 | Review a shareholder's Form 7203 | Yes | Yes | Yes |
+| 7.4 | Cash and property out of a partnership | Yes | Yes | Yes |
+| 7.5 | Cashing a partner out: liquidating distributions | Yes | Yes | Yes |
+| 7.6 | Selling a partnership interest: the gain and the hot assets | Yes | Yes | Yes |
+| 7.7 | The buyer's side: the Section 754 election | Yes | Yes | Yes |
+| 7.8 | Review a partner's basis schedule | Yes | Yes | Yes |
 
 ## 8. Trusts and exempt organizations
 
@@ -168,3 +168,8 @@ Points in the chapters that look wrong, shorter questions that test the same poi
 - **5.6** opens with *Generes* (1972). Its figures come from the opinion.
 - **5.8** brings the savings back to today at 8%. The rate is an assumption, and the board says so.
 - **5.3:** the answer board has the smallest text of the unit (36px), because the question has seven steps.
+- **7.3, chapter:** `docs/tcp/entity-tax-compliance/how-to-review-basis-schedules.md:36` and `:38` (MCQ-TCP-00391) say that the K-1 does not report loans from shareholders. The 2026 Schedule K-1 (Form 1120-S) has item I, "Loans from shareholder". The answer stands, because item I does not show debt basis. The video says that a K-1 cannot prove debt basis.
+- **7.2** teaches the closing of the books when a shareholder gives up every share. A second election, for a sale of at least 20% of the stock (Reg. 1.1368-1(g)), is not in the chapter. The checker recalled it and did not look it up, and the video leaves it out.
+- **7.6** opens with *Tufts* (1983). The gain of $395,760 is the Court's own figure, in its footnote 2.
+- **7.8** runs 9.0 minutes, and `list.json` planned 11. Its gift to charity is in box 13 of the K-1, from the IRS instructions, since the chapters do not say where it goes.
+- **Kit:** `data-at` cannot take an offset and `!` together, so `m1+0.8!` is a FIX.
