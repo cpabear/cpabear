@@ -38,7 +38,7 @@ note @bar BAR ;; Here is the contract. What kind of lease is it, and did the com
 text @just Practice saying **why** a number is what it is
 ```
 
-BAR stands for Business Analysis and Reporting. It's one of the three Disciplines. Everybody takes FAR, AUD, and REG, and then you choose one Discipline: BAR, {ISC|I S C}, or {TCP|T C P}. BAR fits you if you're headed for financial reporting, analysis, or technical accounting. A lot of people think that it's just more FAR. It isn't. Take a lease. [far] FAR may ask you for the lessee's liability, so you work out a number. [bar] BAR is more likely to hand you the contract. What kind of lease is it for the lessor? Or, did the lessee get it right? [just] So don't just practice getting the number. Practice saying why it's what it is.
+BAR stands for Business Analysis and Reporting. It's one of the three Disciplines. Everybody takes FAR, AUD, and REG, and then you choose one Discipline: BAR, ISC, or TCP. BAR fits you if you're headed for financial reporting, analysis, or technical accounting. A lot of people think that it's just more FAR. It isn't. Take a lease. [far] FAR may ask you for the lessee's liability, so you work out a number. [bar] BAR is more likely to hand you the contract. What kind of lease is it for the lessor? Or, did the lessee get it right? [just] So don't just practice getting the number. Practice saying why it's what it is.
 
 ## Three areas (areas)
 

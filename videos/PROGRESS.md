@@ -6,8 +6,8 @@ As of December 25, 2026. Update this page when a unit is finished, and take it o
 |---|---:|---|---|
 | FAR | 112 | All | All |
 | AUD | 98 | All | All |
-| REG | 100 | All | Units 0 to 8 and 10 to 12 |
-| BAR | 94 | 1.7, 3.2, 11.4, 11.5, 13.7, with units 0 to 5 under way | Those five |
+| REG | 100 | All | Units 0 to 12 |
+| BAR | 94 | 1.7, 3.2, 11.4, 11.5, 13.7, with units 0 to 9 under way | Those five |
 | ISC | 78 | 2.2, 5.2, 9.3, 9.4, 11.8 | Those five |
 | TCP | 79 | 1.1, 5.4, 9.3, 12.2, 12.3 | Those five |
 

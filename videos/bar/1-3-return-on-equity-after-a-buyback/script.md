@@ -48,7 +48,7 @@ table tight Piece | It asks | Before
 - @p2 Interest burden | How much is left after interest? | @p2b 0.80
 - @p3 Operating margin | How much of each sale is profit? | @p3b 12%
 - @p4 Asset turnover | How hard do the assets work? | @p4b 1.25
-- @p5 Leverage | How much do assets exceed equity? | @p5b 2.0
+- @p5 Leverage | How many times equity are assets? | @p5b 2.0
 - (total) @p6 Return on equity | | @p6b 18%
 ```
 

@@ -25,17 +25,16 @@ Here's Kodiak's Mixing Department again, at the end of April. [n1] It worked on 
 
 ```screen
 # The first 400 gallons are a problem
-[left 58]
-table What came into April | March | April
-- @a 400 gallons, 75% done | $3,800 | @a2 ?
-- @b 600 new gallons | $0 | @b2 ?
-- (total) @c What each month spent | $3,800 | $8,400
-[right]
+stack @s0 max=12.2 To account for, $12,200
+- @a dark 3.8 $3,800 ;; March, in the old 400 gallons
+- @c green 8.4 $8,400 ;; April, in all 1,000
+[left 50]
 note @wa Weighted average ;; Blends the months
+[right]
 note @fi FIFO ;; Keeps them apart
 ```
 
-It all comes down to 400 gallons. [a] They were started in March, they came into April 75% done, and they brought $3,800 of March's cost with them. [a2] Then April finished them. [b] The other 600 were started in April, [b2] so everything in them is April's. [c] So when you ask what a gallon costs, whose costs do you mean? [wa] The weighted average doesn't ask. It blends the two months, and acts as if all of the work was done in April. [fi] FIFO does ask. It stands for first in, first out, and it says that March's work belongs to March. Leave it there, with March's $3,800, and look at April by itself.
+[s0] It all comes down to 400 gallons. They were started in March, they came into April 75% done, [a] and they brought $3,800 of March's cost with them. [c] Then April spent another $8,400. Some of it went into finishing those 400, and the rest went into the 600 new ones. So when you ask what a gallon costs, whose costs do you mean? [wa] The weighted average doesn't ask. It blends the two months, and acts as if all of the work was done in April. [fi] FIFO does ask. It stands for first in, first out, and it says that March's work belongs to March. Leave it there, with March's $3,800, and look at April by itself.
 
 ## Only April's work (work)
 
@@ -106,7 +105,7 @@ When we assign the cost, there are three groups. [o1] The old gallons go first. 
 
 ```screen
 # Conversion got more expensive in April
-[left 62]
+[left 66]
 columns h=470 $
 - @w1 gray March | 6
 - @w2 gray Blended | 8
