@@ -332,7 +332,7 @@ const BLOCKS = {
   code: (args, items, t) => {
     // code The query, then: - @a SELECT customer_id and - @b (hl@c) > , SUM(total), where each > is an indent of two spaces
     const times = step(items, t + 0.2, 0.08);
-    return `<div class="code">${args ? `<div class="cap"${fx(t)}>${inline(args)}</div>` : ""}${items.map((item, n) => {
+    return `<div class="query">${args ? `<div class="cap"${fx(t)}>${inline(args)}</div>` : ""}${items.map((item, n) => {
       const [, indent, line] = /^((?:> )*)(.*)$/.exec(item.rest);
       if (indent.length + line.replace(/==(?:@\w+(?:[+-][\d.]+)?!? )?/g, "").length > 56) fail(`${scene.id}: a line of code this long is hard to read (56 characters at most): ${line}`);
       const lit = item.flags.hl === true ? times[n] + 0.4 : item.flags.hl;
