@@ -37,18 +37,6 @@ This page lists the changes worth knowing about, newest first. Small corrections
 - **All of a chapter's questions in one place.** A practice set now includes the multiple-choice questions from its chapter, beside its own. To practice only questions that are not in the textbook, turn off "Include questions from the textbook" on a section's practice page.
 - **An About page.** The new [About page](/about) says what CPA Bear is and where it stands.
 - **Flashcards.** Every chapter now has flashcards: its key ideas as short cards, with a term or a short question on the front and the answer on the back. Open them from Flashcards in the top bar, then study a whole section, a few chapters, or just one, in order or shuffled. Click a card to turn it over, and drag it aside, or use the arrow keys, to go on to the next.
-- **Corrected: more REG rules.** We checked the scripts for our REG videos against the Code, the regulations, and the UCC, and fixed what the chapters had wrong or incomplete:
-  - A shareholder's loan that is really equity can be a second class of stock, which ends an S election, but not when all the shareholders hold such loans in the same proportions as their stock.
-  - Gifts to a group that tests for public safety are not deductible, even though the group is exempt under Section 501(c)(3).
-  - A corporation's gift of appreciated property to a private nonoperating foundation counts only at basis, unless the property is publicly traded stock. An individual's gift of a painting or similar property does too, when the charity puts it to an unrelated use.
-  - Life insurance proceeds on an employee are fully excluded only if the employee was told about the policy and consented in writing before it was issued.
-  - The five extra employees added to the \$1 million limit on pay after 2026 are picked again each year, and do not stay covered.
-  - Farm fences are 7-year property. Cost deducted as bonus depreciation still counts in the 40% test for the mid-quarter convention, and the Section 179 income limit is figured after bonus depreciation.
-  - Dental and vision coverage does not disqualify a taxpayer from an HSA, and the telehealth rule covers plan years beginning after 2024.
-  - A seller with a purchase-money interest in inventory comes first only if the earlier secured party gets notice before the goods arrive.
-  - A refund suit has to wait for the IRS to deny the claim or for 6 months to pass, and must be filed within 2 years after the denial is mailed.
-  - The mailbox rule has three limits, and two agency rules, on death and on undisclosed principals, are the traditional ones, which newer law changes.
-  - The later date an executor may choose for valuing an estate is the alternate valuation date.
 - **Filled in: rules the REG, TCP, and BAR chapters left out or stated too broadly.** Each was checked against the Code, the regulations, or FASB's text:
   - When a corporation takes over a shareholder's debt that exceeds the basis of the property transferred, the excess is gain, and stock received for services is ordinary income, even when the rest of the formation is tax-free.
   - A federal court held in 2014 that the IRS cannot enforce its ban on contingent fees for a refund claim filed before any examination. The AICPA Code still prohibits those fees for CPAs. One wrong choice in a practice question is replaced.
@@ -61,6 +49,18 @@ This page lists the changes worth knowing about, newest first. Small corrections
   - When Section 351 fails, a transferor who owns more than half of the stock cannot deduct a loss on the exchange.
   - A payment for a retiring partner's share of partnership property usually brings capital gain or loss, but the hot asset rules can make part of it ordinary.
   - Only a health FSA has to make the full year's election available on the first day. A dependent care FSA generally pays only what the employee has contributed so far.
+- **Corrected: more REG rules.** We checked the scripts for our REG videos against the Code, the regulations, and the UCC, and fixed what the chapters had wrong or incomplete:
+  - A shareholder's loan that is really equity can be a second class of stock, which ends an S election, but not when all the shareholders hold such loans in the same proportions as their stock.
+  - Gifts to a group that tests for public safety are not deductible, even though the group is exempt under Section 501(c)(3).
+  - A corporation's gift of appreciated property to a private nonoperating foundation counts only at basis, unless the property is publicly traded stock. An individual's gift of a painting or similar property does too, when the charity puts it to an unrelated use.
+  - Life insurance proceeds on an employee are fully excluded only if the employee was told about the policy and consented in writing before it was issued.
+  - The five extra employees added to the \$1 million limit on pay after 2026 are picked again each year, and do not stay covered.
+  - Farm fences are 7-year property. Cost deducted as bonus depreciation still counts in the 40% test for the mid-quarter convention, and the Section 179 income limit is figured after bonus depreciation.
+  - Dental and vision coverage does not disqualify a taxpayer from an HSA, and the telehealth rule covers plan years beginning after 2024.
+  - A seller with a purchase-money interest in inventory comes first only if the earlier secured party gets notice before the goods arrive.
+  - A refund suit has to wait for the IRS to deny the claim or for 6 months to pass, and must be filed within 2 years after the denial is mailed.
+  - The mailbox rule has three limits, and two agency rules, on death and on undisclosed principals, are the traditional ones, which newer law changes.
+  - The later date an executor may choose for valuing an estate is the alternate valuation date.
 - **Corrected: unpaid fees, conflicts of interest, and other rules.** We read every flashcard's Ask AI answers a second time, and checked what looked doubtful against the standards, the Code, and the AICPA's ethics rules. The chapters had these wrong, incomplete, or out of date:
   - Under the AICPA Code, significant fees unpaid for more than a year impair independence only if the firm applies no safeguards that bring the threat down, such as a payment schedule. Two practice questions now ask about the threat.
   - A member discloses a conflict of interest to the affected clients and obtains their consent even when the threat is at an acceptable level.
