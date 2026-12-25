@@ -29,7 +29,7 @@ chart h=500 x=0..5 y=0..75000:25000 $ xt="0 Start, 1 2026, 2 2027, 3 2028, 4 202
 - @ret line gray 0,0 1,50000 5,50000 at=2,62500 ;; Deducted on the return so far
 - @bk line green 0,0 5,50000 at=2.7,12500 ;; Deducted on the books so far
 - @g1 dot gray 1,50000 at=1.1,40000 ;; $50,000
-- @g2 dot green 1,10000 at=1.12,5500 ;; $10,000
+- @g2 dot green 1,10000 at=1.2,6000 ;; $10,000
 - @meet dot dark 5,50000 at=5.08,50000 ;; $50,000
 small @ret Each point is a total at the end of the year.
 --- @tab

@@ -669,7 +669,9 @@ const BLOCKS = {
       if (![+a.x, +a.y, size].every(Number.isFinite) || !a.name) return fail(`${scene.id}: an icon needs name, x, and y`), "";
       const line = size < 62 ? 3.9 : 4.8, tone = a.class ? `;color:${{ green: "var(--green-text)", gray: "#a4abb3" }[a.class]}` : ""; // lines about as thick at every size
       return icon(a.name).replace("<svg ", `<svg x="${+a.x - size / 2}" y="${a.y}" width="${size}" height="${size}" style="stroke-width:${+(line * 24 / size).toFixed(2)}${tone}"${a["data-at"] ? ` data-at="${a["data-at"]}"` : ""} `);
-    }).replace(/<arrow\b([^>]*?)\/>/g, (_, attrs) => {
+    // <wave y="355" data-at="r1" />, the short wave between two parts of a drawing, at the size it has between two blocks
+    }).replace(/<wave y="(\d+)" ([^>]*?)\/>/g, (_, y, attrs) => `<g ${attrs} data-fx="fade"><path aria-hidden="true" transform="translate(0 ${y - 9}) scale(2.237)" d="M1 4q3.83-6.5 7.667 0${"t7.667 0".repeat(9)}" style="fill:none;stroke:#bcc2c9;stroke-width:1.5;stroke-linecap:round" /></g>`)
+    .replace(/<arrow\b([^>]*?)\/>/g, (_, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
       const [x, y, w, tall, color, back] = [+a.x, +a.y, +a.width, +(a.height ?? 82), a.class ?? "gray", a.way === "back"], waits = /!$/.test(a["data-at"] ?? ""); // data-at="cue!" keeps it out of sight until its turn
       if (![x, y, w, tall].every(Number.isFinite) || !a["data-at"]) return fail(`${scene.id}: an arrow needs x, y, width, and data-at`), "";

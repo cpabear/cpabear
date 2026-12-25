@@ -9,7 +9,7 @@ bear: fishing
 
 ```screen
 [left 44]
-image wedding-photos 4:3 ;; A bear with a camera at an outdoor wedding, with a teenage bear beside them holding up a flash
+image wedding-photos 4:3 ;; A bear with a camera at an outdoor wedding, taking a picture of two bears under an arch of flowers
 [right]
 # Can Kit pay the tax on this?
 table One wedding: $6,000 | Rate | Tax
@@ -63,11 +63,11 @@ So here's a way to remember it. [t] Think of Ines as a tree. She does the work, 
 table What Ines does with her Polar stock | Whose income?
 - @a Keeps it, and has the dividends sent to Kit | @a1 Ines's
 - @b Gives Kit the stock, and later dividends come in | @b1 Kit's
-- @c Gives Kit the stock, just after a dividend is declared | @c1 That one is Ines's
+- @c Gives Kit the stock, after a dividend is already hers | @c1 That one is Ines's
 text @d On the exam: who owned the property ==@d+2 when the income was earned?==
 ```
 
-Is there anything that Ines could do? There is, but it costs her more. Property can be a tree, too. Say that she owns some stock in Polar, and it pays a dividend every year. [a] If she keeps the stock, and tells Polar to send the dividends to Kit, that's the same thing again. [a1] They're taxed to Ines. [b] But if she gives Kit the stock, then she's given away the tree. [b1] The dividends after that belong to Kit, and they're taxed to Kit. And Ines can't get the stock back. [c] One trap is the timing. If a dividend was already declared, that fruit was ripe before the tree changed hands. [c1] So it's still taxed to Ines. [d] So when you see something given away, ask who owned the property when the income was earned.
+Is there anything that Ines could do? There is, but it costs her more. Property can be a tree, too. Say that she owns some stock in Polar, and it pays a dividend every year. [a] If she keeps the stock, and tells Polar to send the dividends to Kit, that's the same thing again. [a1] They're taxed to Ines. [b] But if she gives Kit the stock, then she's given away the tree. [b1] The dividends after that belong to Kit, and they're taxed to Kit. And Ines can't get the stock back. [c] One trap is the timing. For every dividend, there's a day that decides who gets paid. If Ines still owned the stock on that day, the fruit was hers before the tree changed hands. [c1] So it's still taxed to Ines, even if the check goes to Kit. [d] So when you see something given away, ask who owned the property when the income was earned.
 
 ## Nine states with their own rule (state)
 
@@ -106,7 +106,7 @@ Now for the second half. Ines is a cash-method taxpayer, like most people, so it
 # What is Ines's income for 2026?
 [left 66]
 table tight
-- @a Weddings, paid to her in 2026 | $110,000
+- @a 2026 weddings, paid to Ines | $110,000
 - @b The wedding, paid to Kit | $6,000
 - @c Check ready December 29, picked up January 4 | $3,000
 - @d Paid on December 20 for a wedding in May | $2,000
@@ -116,7 +116,7 @@ countdown
 --- @done
 # Ines has $121,000 of income
 table | 2026
-- @w1 Weddings, paid to her | $110,000
+- @w1 2026 weddings, paid to Ines | $110,000
 - @w2 Paid to Kit | 6,000
 - @w3 The check she left there | 3,000
 - @w4 Paid early | 2,000
@@ -124,7 +124,7 @@ table | 2026
 - (total) @w6 Income | $121,000
 ```
 
-So put the two halves together. Here's what happened in 2026. [a] Couples paid Ines $110,000. [b] There's the wedding where the check went to Kit. [c] There's the check that she left until January. [d] One couple paid her in December, for a wedding next May. [e] And there's the bonus from the school. What's her income for 2026? [stop] Stop the video here, and work it out. [pause 8] [done] [w1] Start with $110,000. [w2] Add Kit's $6,000, because Ines earned it. [w3] Add the $3,000, because she could've had it in December. [w4] Did you leave out the $2,000? The work isn't done yet, but she has the money, so it's in. [w5] The bonus waits for 2027. [w6] That's $121,000.
+So put the two halves together. Here's what happened in 2026. [a] For that year's weddings, couples paid Ines $110,000. [b] There's the wedding where the check went to Kit. [c] There's the check that she left until January. [d] One couple paid her in December, for a wedding next May. [e] And there's the bonus from the school. What's her income for 2026? [stop] Stop the video here, and work it out. [pause 8] [done] [w1] Start with $110,000. [w2] Add Kit's $6,000, because Ines earned it. [w3] Add the $3,000, because she could've had it in December. [w4] Did you leave out the $2,000? The work isn't done yet, but she has the money, so it's in. [w5] The bonus waits for 2027. [w6] That's $121,000.
 
 ## Money that comes back (refund)
 

@@ -85,8 +85,8 @@ Now the odd part. Suppose that business was worse, and Kodiak had only $50,000 o
 ```screen
 # Less income, and a bigger deduction
 chart h=560 x=0..110000 y=0..60000:20000 $ xt="0 Less income, 110000 More income"
-- @lim vline gray 80000 at=81500,3000 ;; $80,000
-- @los vline gray 52000 at=53500,3000 ;; $52,000
+- @lim vline gray 80000 at=81500,8000 ;; Income: $80,000
+- @los vline gray 52000 at=27500,8000 ;; Income: $52,000
 - @ln line green 0,52000 52000,52000 52000,33800 80000,52000 110000,52000
 - @p3 dot dark 97000,52000 at=94000,44800 ;; $52,000
 - @p1 dot dark 70000,45500 at=63000,28500 ;; $45,500

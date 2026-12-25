@@ -80,7 +80,7 @@ There's a question of when, too. [y] Say that Polar's books show a bonus on Dece
 
 ```screen
 # The return only looks at the write-offs
-[left 50]
+[left 58]
 tacct Allowance
 - @o right Start | 60,000
 - @x right Expense | 80,000

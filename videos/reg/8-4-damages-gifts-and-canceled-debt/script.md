@@ -48,7 +48,7 @@ table @c If she sued over something else | Taxed?
 - @d Back pay, or lost profits | @d1 Yes
 ```
 
-So is there a rule for Nora? There's one for part of it. [all] [inj] Money for a physical injury isn't taxed. It makes up for what she lost, and that includes any pay that she missed while her leg healed. So the $180,000 is out. [pun] The punitive part doesn't make up for anything. It's there to punish somebody else. So it's always taxed, even when the case is about an injury. Now change the case. [c] Say her old boss had harassed her, and she got money for the distress. That's real, but nobody hurt her body. [c1] So it's taxed. [d] [d1] And if nobody's hurt, and a lawsuit gets you your back pay, or your lost profits, that's taxed, because the pay would've been, too. So don't ask what kind of lawsuit it is. Ask what each part of the money is for.
+So is there a rule for Nora? There's one for part of it. [all] [inj] Money for a physical injury isn't taxed. It makes up for what the injury cost her, whether that's her health, or her pay. So the $180,000 is out. [pun] The punitive part doesn't make up for anything. It's there to punish somebody else. So it's always taxed, even when the case is about an injury. Now change the case. [c] Say her old boss had harassed her, and she got money for the distress. That's real, but nobody hurt her body. [c1] So it's taxed. [d] [d1] And if nobody's hurt, and a lawsuit gets you your back pay, or your lost profits, that's taxed, because the pay would've been, too. So don't ask what kind of lawsuit it is. Ask what each part of the money is for.
 
 ## The rest of her year (gifts)
 
@@ -83,7 +83,7 @@ Here's one that surprises people. [o] While Nora was off work, she ran up $12,00
 
 ```screen
 # Some canceled debts are out
-table The canceled debt | Out?
+table tight The canceled debt | Out?
 - @a Canceled in bankruptcy | @a1 All of it
 - @b She owes more than she owns | @b1 Up to that difference
 - @c Student loan, after death or total disability | @c1 Yes

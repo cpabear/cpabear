@@ -244,7 +244,7 @@ cpabear/
 ├── LICENSE                   # MIT License, for the source code
 ├── LICENSE-CONTENT           # CC BY-NC 4.0, for the book's content
 ├── tsconfig.json             # TypeScript configuration
-├── videos/                   # The video series: each video's script and captions, and the scripts that voice, build, check, and render them with HyperFrames (see its README)
+├── videos/                   # The video series: each video's script and captions, and the scripts that voice, build, check, and render them with HyperFrames (see its README, its WRITING.md for the brief, and its PROGRESS.md for what is left)
 │   ├── far/                  # A folder for each video, by its number in the series (10-1-five-steps-of-revenue), and list.json, the series in order
 │   ├── aud/                  # The AUD series, laid out the same way
 │   ├── reg/                  # The REG series, laid out the same way

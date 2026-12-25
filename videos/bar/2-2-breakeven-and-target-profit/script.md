@@ -10,12 +10,12 @@ question: MCQ-BAR-00067
 
 ```screen
 # Koala wants to double its profit
-[left 48]
-image hammocks 4:3 ;; A koala in a small workshop hangs a striped hammock in the window, with a stack of folded hammocks and an open account book on the bench
+[left 42]
+image hammocks 4:3 ;; The owner of a small workshop hangs a striped hammock in the window, with a stack of folded hammocks on the bench
 [right]
 table  | This year | Next year
 - @p Profit | $20,000 | $40,000
-- @h Hammocks sold | 2,500 | @q ?
+- @h Sold | 2,500 | @q ?
 ```
 
 Koala Inc. makes hammocks. [h] This year it sold 2,500 of them, [p] and it made a profit of $20,000. Next year, it wants to make $40,000. [q] So how many hammocks does it have to sell? Twice the profit, twice the hammocks? That would be 5,000, and it's much too high. Koala needs only 500 more. That's 20% more hammocks, for 100% more profit. [title] In this video, we'll put it all on one chart, and you'll see why the last few sales do so much of the work.
@@ -24,17 +24,18 @@ Koala Inc. makes hammocks. [h] This year it sold 2,500 of them, [p] and it made 
 
 ```screen
 # One hammock sells for $100, and $40 is left
-stack max=100 The price of one hammock
-- @v1 gray 50 $50 ;; Cloth, rope, and labor
-- @v2 gray 10 $10 ;; Commission
-- @cm green 40 $40 ;; Contribution margin
+bridge h=340 $
+- @pr (start) Price | 100
+- @v1 Cloth, rope, and labor | -50
+- @v2 Sales commission | -10
+- @cm (total) green Contribution margin | 40
 [left 50]
 note @ratio As a ratio ;; $40 ÷ $100 = 40%
 [right]
-note @fixed Still to pay: $80,000 a year ;; Fixed costs, for the shop and the office
+note @fixed Still to pay: $80,000 a year ;; Fixed costs: shop and office
 ```
 
-In the last video, we split costs into fixed and variable. Now we'll use that split. Koala sells a hammock for $100. What does it cost to sell one more? [v1] There's $50 for the cloth, the rope, and the labor. [v2] And there's a $10 commission for the salesperson. Watch out for that one. It isn't a cost of making the hammock, but it goes up with every sale, so it's a variable cost, too. [cm] That leaves $40. It's called the contribution margin, because it's what each hammock contributes. [ratio] You can also say it as a ratio. 40 cents of every dollar of sales. [fixed] And what does it contribute to? First, the fixed costs. Koala has $80,000 of those, for the shop and the office, and they come every year, even if it doesn't sell a single hammock.
+In the last video, we split costs into fixed and variable. Now we'll use that split. [pr] Koala sells a hammock for $100. What does it cost to sell one more? [v1] There's $50 for the cloth, the rope, and the labor. [v2] And there's a $10 commission for the salesperson. Watch out for that one. It isn't a cost of making the hammock, but it goes up with every sale, so it's a variable cost, too. [cm] That leaves $40. It's called the contribution margin, because it's what each hammock contributes. [ratio] You can also say it as a ratio. 40 cents of every dollar of sales. [fixed] And what does it contribute to? First, the fixed costs. Koala has $80,000 of those, for the shop and the office, and they come every year, even if it doesn't sell a single hammock.
 
 ## Where the lines cross (chart)
 
@@ -81,7 +82,7 @@ chart h=700 x=0..3500 y=0..400000:100000 $ xt="0 0, 2000 2 thousand, 3000 3 thou
 - @gap area green 2000,200000 3500,350000 3500,290000
 - @back line dark 0,80000 3500,290000 ;; Total costs
 - @back line green 0,0 3500,350000 ;; Sales
-- @now dot dark 2500,250000 at=1700,292000 ;; $20,000 profit
+- @now dot dark 2500,250000 at=1590,254000 ;; $20,000 profit
 - @goal dot green 3000,300000 at=2200,350000 ;; $40,000 profit
 ```
 
@@ -127,14 +128,14 @@ A normal income statement won't show you any of this. [t1] Here's Koala's. [t2] 
 
 ```screen
 # Koala moves to a bigger shop
-[left 58]
+[left 62]
 table tight  | Now | Bigger shop
 - @a Contribution margin | $40 | $40
 - @b Fixed costs | $80,000 | $100,000
 - @c Breakeven | 2,000 | @c2! 2,500
-- @d For a $40,000 profit | 3,000 | @d2! 3,500
+- @d $40,000 profit | 3,000 | @d2! 3,500
 [right]
-countdown Find the two new numbers
+countdown Find both numbers
 ```
 
 Now you try one. Koala is thinking about a bigger shop. [a] The price and the variable costs stay the same, so each hammock still brings in $40. [b] But the fixed costs go up by $20,000. [c] What's the new breakeven point? [d] And how many hammocks would it take now to make $40,000? [stop] Stop the video here, and work it out. [pause 8] The fixed costs are now $100,000. [c2] Divide by $40, and breakeven is 2,500 hammocks. That's exactly what Koala sold this year, so in the bigger shop, it would've made nothing. [d2] For the $40,000, it's $140,000 divided by $40. 3,500. The bigger rent costs $20,000, and every $20,000 takes 500 more hammocks.

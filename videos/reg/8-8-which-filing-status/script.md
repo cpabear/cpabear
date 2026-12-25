@@ -109,7 +109,7 @@ list tight
 text @n What if he left on August 15? ==@n2 Married, filing separately==
 ```
 
-Then there's Gwen. She and her husband have split up, but there's no divorce, and he won't sign a joint return. So she's stuck with married, filing separately, and that's the worst one. Unless she can be treated as if she weren't married. [m] He moved out on April 10. [j] The line is July 1. [s] He can't have lived in the home at any time in the last six months of the year. He was long gone. [g1] She files a return of her own. [g2] She pays more than half of what the home costs. [g3] And their daughter lived there for more than half the year, and she's Gwen's dependent. So Gwen is head of household. Now change one date. [n] Say he moved out on August 15. He was there in July, so it doesn't work. [n2] She's married, filing separately.
+Then there's Gwen. She and her husband have split up, but no court has divorced them, or legally separated them, so she's still married. And he won't sign a joint return. So she's stuck with married, filing separately, and that's the worst one. Unless she can be treated as if she weren't married. [m] He moved out on April 10. [j] The line is July 1. [s] He can't have lived in the home at any time in the last six months of the year. He was long gone. [g1] She files a return of her own. [g2] She pays more than half of what the home costs. [g3] And their daughter lived there for more than half the year, and she's Gwen's dependent. So Gwen is head of household. Now change one date. [n] Say he moved out on August 15. He was there in July, so it doesn't work. [n2] She's married, filing separately.
 
 ## Toby lives alone (toby)
 

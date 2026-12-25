@@ -95,7 +95,7 @@ table What the couple gets for 2026 | <
 --- @two
 # But first, ask two questions
 flow
-- @q1 Unmarried on December 31? | @n1 No > No joint return with Otis
+- @q1 Did she marry again by December 31? | @n1 Yes > No joint return with Otis | No
 - @q2 Is there an executor by the due date? | @n2 No > She can file it by herself
 - (end) @q3 The executor decides if Otis joins
 ```

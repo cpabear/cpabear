@@ -1,0 +1,653 @@
+1
+00:00:00,600 --> 00:00:01,587
+Kodiak Corp.
+
+2
+00:00:01,587 --> 00:00:03,080
+is being sued.
+
+3
+00:00:03,080 --> 00:00:06,905
+You're the auditor, so you've
+written to its lawyers, and today,
+
+4
+00:00:06,905 --> 00:00:08,600
+you got a letter back.
+
+5
+00:00:08,600 --> 00:00:11,364
+It says, "Kodiak will be able to assert
+
+6
+00:00:11,364 --> 00:00:14,200
+meritorious defenses to this action."
+
+7
+00:00:14,200 --> 00:00:16,120
+That sounds good, doesn't it?
+
+8
+00:00:16,120 --> 00:00:18,680
+The chief financial
+officer thinks so, too.
+
+9
+00:00:18,680 --> 00:00:23,000
+The CFO wants to leave the whole thing
+out of the financial statements.
+
+10
+00:00:23,320 --> 00:00:27,480
+In this video, we'll find out
+what that sentence really means.
+
+11
+00:00:27,480 --> 00:00:30,123
+And we'll see how you
+get a letter like this,
+
+12
+00:00:30,123 --> 00:00:33,052
+and what to do with each
+thing that it says.
+
+13
+00:00:33,752 --> 00:00:37,349
+Start with the accounting,
+because that's what's at stake.
+
+14
+00:00:37,509 --> 00:00:40,869
+It's in our FAR videos, but
+here's the short version.
+
+15
+00:00:41,029 --> 00:00:44,485
+If a loss is probable, and
+Kodiak can estimate it,
+
+16
+00:00:44,485 --> 00:00:48,869
+it records a liability, and it
+writes about it in the notes.
+
+17
+00:00:48,869 --> 00:00:53,669
+If a loss is reasonably possible, it
+goes in the notes, and that's all.
+
+18
+00:00:53,669 --> 00:00:57,029
+And if it's remote, there's
+usually nothing to do.
+
+19
+00:00:57,029 --> 00:01:00,149
+Nobody reading the
+statements would ever know.
+
+20
+00:01:00,149 --> 00:01:04,709
+So you can see why a company might
+tell us that everything's remote.
+
+21
+00:01:04,709 --> 00:01:07,069
+We can't just take its word for it.
+
+22
+00:01:07,069 --> 00:01:11,009
+We need to hear it from the
+lawyer, and it has to be clear.
+
+23
+00:01:11,709 --> 00:01:14,428
+But which cases do we ask about?
+
+24
+00:01:14,428 --> 00:01:19,628
+We start by asking Kodiak, and we
+ask its own lawyers on staff, too.
+
+25
+00:01:19,628 --> 00:01:21,228
+It gives us a list.
+
+26
+00:01:21,228 --> 00:01:25,468
+There's an injury at the warehouse,
+a lawsuit over a trademark,
+
+27
+00:01:25,468 --> 00:01:27,708
+and a claim from a supplier.
+
+28
+00:01:27,708 --> 00:01:29,948
+It says that's everything.
+
+29
+00:01:29,948 --> 00:01:33,526
+So how do you find a case
+that nobody told you about?
+
+30
+00:01:34,126 --> 00:01:36,599
+You look at who the company is paying.
+
+31
+00:01:36,599 --> 00:01:38,689
+We go through the legal expenses,
+
+32
+00:01:38,689 --> 00:01:42,919
+and there's a bill from a law
+firm that we've never heard of.
+
+33
+00:01:42,919 --> 00:01:46,679
+It's for work on a wage
+claim, from Kodiak's drivers.
+
+34
+00:01:46,679 --> 00:01:48,679
+That isn't on the list.
+
+35
+00:01:48,679 --> 00:01:53,159
+So now we have a fourth case,
+and another firm to write to.
+
+36
+00:01:53,319 --> 00:01:56,054
+We'd read the board minutes
+for the same reason.
+
+37
+00:01:56,754 --> 00:01:58,674
+Now the letter itself.
+
+38
+00:01:58,674 --> 00:02:01,954
+This one's called a
+letter of audit inquiry.
+
+39
+00:02:01,954 --> 00:02:04,714
+Kodiak writes it, on its own letterhead.
+
+40
+00:02:04,714 --> 00:02:09,394
+A lawyer can't talk about a client's
+cases unless the client says so.
+
+41
+00:02:09,394 --> 00:02:13,714
+Kodiak isn't a public company,
+so we follow AU-C 501,
+
+42
+00:02:13,714 --> 00:02:17,114
+and that means we're the ones who send it.
+
+43
+00:02:17,114 --> 00:02:19,794
+The lawyer goes through
+the cases on the list.
+
+44
+00:02:19,794 --> 00:02:21,434
+How is each one going?
+
+45
+00:02:21,434 --> 00:02:24,754
+How likely is a loss, and
+how much could it be?
+
+46
+00:02:24,754 --> 00:02:26,994
+And is there anything missing?
+
+47
+00:02:26,994 --> 00:02:29,514
+Then the answer comes straight to us.
+
+48
+00:02:29,514 --> 00:02:32,034
+It doesn't stop at Kodiak on the way.
+
+49
+00:02:32,034 --> 00:02:35,617
+If Kodiak were an issuer,
+we'd be under AS 2505,
+
+50
+00:02:35,617 --> 00:02:38,914
+and we'd ask the company
+to send the letter.
+
+51
+00:02:38,914 --> 00:02:41,336
+The answer would still come to us.
+
+52
+00:02:42,036 --> 00:02:43,469
+There's one trap here.
+
+53
+00:02:43,469 --> 00:02:48,269
+We ask about the cases on the
+list, we ask if any are missing,
+
+54
+00:02:48,269 --> 00:02:51,629
+and we ask if anything limited the answer.
+
+55
+00:02:51,629 --> 00:02:54,621
+But we don't ask the
+lawyer to tell us about
+
+56
+00:02:54,621 --> 00:02:56,829
+claims that nobody has made yet.
+
+57
+00:02:56,829 --> 00:03:01,069
+Say that Kodiak has a problem that
+its customers don't know about.
+
+58
+00:03:01,069 --> 00:03:05,284
+If the lawyer wrote that down for
+us, it could break a confidence,
+
+59
+00:03:05,284 --> 00:03:07,629
+and it could even start the lawsuit.
+
+60
+00:03:07,629 --> 00:03:09,239
+So Kodiak lists those,
+
+61
+00:03:09,239 --> 00:03:13,019
+when it's probable that
+somebody will make the claim,
+
+62
+00:03:13,019 --> 00:03:16,069
+and a loss is at least
+reasonably possible.
+
+63
+00:03:16,069 --> 00:03:18,443
+The lawyer can disagree with that list,
+
+64
+00:03:18,443 --> 00:03:21,233
+and confirms that they'd
+tell Kodiak about any
+
+65
+00:03:21,233 --> 00:03:23,473
+claim that had to be disclosed.
+
+66
+00:03:24,173 --> 00:03:27,051
+Two weeks later, the answers come back.
+
+67
+00:03:27,051 --> 00:03:30,251
+Here's what they say about
+the first three cases.
+
+68
+00:03:30,251 --> 00:03:36,820
+"A loss is probable, from $200,000 to
+$350,000," and the lawyer can't say
+
+69
+00:03:36,820 --> 00:03:40,731
+that any amount in there is more likely.
+
+70
+00:03:40,731 --> 00:03:46,091
+"A loss is reasonably
+possible, up to $600,000."
+
+71
+00:03:46,091 --> 00:03:50,491
+And, "This action will not
+result in any liability."
+
+72
+00:03:50,491 --> 00:03:53,051
+What should Kodiak do about each one?
+
+73
+00:03:53,051 --> 00:03:55,150
+Stop the video here, and work it out.
+
+74
+00:04:02,750 --> 00:04:05,065
+The injury is probable.
+
+75
+00:04:05,225 --> 00:04:10,425
+With a range, and no best number
+in it, Kodiak accrues the low end.
+
+76
+00:04:10,425 --> 00:04:16,985
+That's $200,000, and it
+discloses the other $150,000.
+
+77
+00:04:16,985 --> 00:04:21,598
+The trademark lawsuit is reasonably
+possible, so it goes in the notes,
+
+78
+00:04:21,598 --> 00:04:23,545
+and not on the balance sheet.
+
+79
+00:04:23,705 --> 00:04:27,785
+For the supplier, there's no doubt
+about what that sentence means.
+
+80
+00:04:27,785 --> 00:04:31,865
+A loss is remote, so Kodiak
+doesn't need to do anything.
+
+81
+00:04:32,345 --> 00:04:34,665
+And then there's the wage claim.
+
+82
+00:04:34,665 --> 00:04:36,985
+That's the letter you opened this morning.
+
+83
+00:04:36,985 --> 00:04:40,142
+What does it say about
+how likely a loss is?
+
+84
+00:04:41,242 --> 00:04:42,591
+It doesn't.
+
+85
+00:04:43,291 --> 00:04:47,845
+Lawyers pick their words carefully,
+and they're not trying to trick you.
+
+86
+00:04:47,845 --> 00:04:51,909
+"Meritorious defenses" means that
+Kodiak has something to say,
+
+87
+00:04:51,909 --> 00:04:54,245
+and a judge won't laugh at it.
+
+88
+00:04:54,405 --> 00:04:57,045
+It doesn't mean that Kodiak will win.
+
+89
+00:04:57,045 --> 00:05:01,125
+"A reasonable opportunity to
+succeed" is about the same.
+
+90
+00:05:01,125 --> 00:05:05,845
+If you had that much of a chance
+on an exam, you'd keep studying.
+
+91
+00:05:05,845 --> 00:05:07,559
+For a loss to be remote,
+
+92
+00:05:07,559 --> 00:05:11,365
+the lawyer has to say
+something that leaves no room.
+
+93
+00:05:11,365 --> 00:05:13,205
+So we go back and ask.
+
+94
+00:05:13,205 --> 00:05:17,475
+We can write again, or we can meet
+with the lawyer and somebody from
+
+95
+00:05:17,475 --> 00:05:19,925
+Kodiak, and we document what we hear.
+
+96
+00:05:19,925 --> 00:05:24,645
+If the lawyer still can't tell, then
+nobody knows how this one ends.
+
+97
+00:05:24,645 --> 00:05:26,565
+That doesn't make it remote.
+
+98
+00:05:26,565 --> 00:05:30,536
+It has to be disclosed properly,
+and we check that it is.
+
+99
+00:05:31,236 --> 00:05:34,063
+And what if you don't
+get an answer at all?
+
+100
+00:05:34,063 --> 00:05:39,103
+If Kodiak won't let us write to its
+lawyers, that's a serious problem.
+
+101
+00:05:39,263 --> 00:05:41,823
+Management is limiting our audit.
+
+102
+00:05:41,983 --> 00:05:47,343
+AU-C 501 points us to a disclaimer,
+or to leaving the engagement.
+
+103
+00:05:47,503 --> 00:05:52,692
+If the lawyer won't answer, and we
+can't get the evidence any other way,
+
+104
+00:05:52,692 --> 00:05:56,673
+it's a scope limitation too,
+so we qualify the opinion,
+
+105
+00:05:56,673 --> 00:05:58,383
+or we disclaim one.
+
+106
+00:05:58,383 --> 00:06:00,303
+But some limits are fine.
+
+107
+00:06:00,303 --> 00:06:03,600
+A lawyer can say, "I
+only covered cases over
+
+108
+00:06:03,600 --> 00:06:06,783
+$50,000," if we agreed on that number.
+
+109
+00:06:06,943 --> 00:06:10,376
+And if the lawyer says that
+nobody can predict this one,
+
+110
+00:06:10,376 --> 00:06:12,703
+that's not a limit on our audit.
+
+111
+00:06:12,703 --> 00:06:15,103
+That's just how it is with a lawsuit.
+
+112
+00:06:15,263 --> 00:06:17,831
+We look at whether the note explains it.
+
+113
+00:06:18,531 --> 00:06:20,066
+Look at the legal bills,
+
+114
+00:06:20,066 --> 00:06:23,723
+because they can show you a
+case that nobody mentioned.
+
+115
+00:06:23,723 --> 00:06:27,323
+The client writes the letter,
+and the lawyer answers us.
+
+116
+00:06:27,323 --> 00:06:33,003
+A loss is only remote if the lawyer
+says so, in words that leave no doubt.
+
+117
+00:06:33,003 --> 00:06:36,143
+And if nobody will answer,
+that's a scope limitation,
+
+118
+00:06:36,143 --> 00:06:38,287
+and it can change our opinion.
+
+119
+00:06:38,987 --> 00:06:40,574
+Here's one from the book.
+
+120
+00:06:40,814 --> 00:06:44,232
+Grizzly's management says
+that every case is remote,
+
+121
+00:06:44,232 --> 00:06:47,454
+and the auditor has a
+reply from the lawyers.
+
+122
+00:06:47,454 --> 00:06:51,934
+There are four sentences, and only
+one of them backs up management.
+
+123
+00:06:52,174 --> 00:06:54,734
+For each one, ask yourself this.
+
+124
+00:06:54,974 --> 00:06:58,734
+If the lawyer wrote that,
+could Grizzly still lose?
+
+125
+00:06:59,134 --> 00:07:01,353
+Stop the video here, and work it out.
+
+126
+00:07:10,053 --> 00:07:12,693
+There's one that doesn't leave any room,
+
+127
+00:07:12,693 --> 00:07:15,573
+and it's that the case is without merit.
+
+128
+00:07:15,573 --> 00:07:19,733
+There's nothing behind
+it, so a loss is remote.
+
+129
+00:07:19,733 --> 00:07:22,773
+With the others, Grizzly could still lose.
+
+130
+00:07:22,773 --> 00:07:25,546
+You've seen the meritorious
+defenses before.
+
+131
+00:07:25,546 --> 00:07:28,933
+They're worth arguing,
+and that's all it says.
+
+132
+00:07:28,933 --> 00:07:32,533
+A substantial chance of
+prevailing sounds strong.
+
+133
+00:07:32,533 --> 00:07:37,066
+But if you have a chance of winning,
+you have a chance of losing, too.
+
+134
+00:07:37,066 --> 00:07:41,253
+And settling for less than the
+damages claimed is the sneaky one.
+
+135
+00:07:41,253 --> 00:07:43,754
+It sounds like good news about the money,
+
+136
+00:07:43,754 --> 00:07:46,533
+but it means that Grizzly
+would pay something.
+
+137
+00:07:46,533 --> 00:07:49,407
+It doesn't tell you that
+a loss is unlikely.
+
+138
+00:07:50,107 --> 00:07:54,667
+So read what the lawyer wrote, and
+not what you'd like it to say.
+
+139
+00:07:54,667 --> 00:07:59,212
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+140
+00:07:59,212 --> 00:08:03,227
+and simulations where you work
+through a lawyer's reply.
+
+141
+00:08:03,227 --> 00:08:07,833
+In the next video, a company sells
+something for a very good price,
+
+142
+00:08:07,833 --> 00:08:10,987
+and we'll find out who
+the buyer really is.
+
+143
+00:08:10,987 --> 00:08:12,083
+See you there.

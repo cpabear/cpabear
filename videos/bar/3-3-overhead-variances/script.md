@@ -32,7 +32,7 @@ table  | Variable overhead | Fixed overhead
 eq @a Put into crates: | @a1 50 hours × $30 | @a2 **= $1,500**
 ```
 
-In the last video, we did materials and labor. Overhead is different, because you can't see it in a crate. So Panda puts it there with a rate. It goes by labor hours, and each crate should take half an hour. [b] Variable overhead, like glue and power, [b1] should run $10 for each labor hour. Fixed overhead, like the rent, [b2] is $1,400 a week, however many hours people work. So how do you turn a lump sum into a rate? [h] You divide it by a plan. Panda planned to make 140 crates, [h2] and that's 70 hours. [r] So $1,400 over 70 [r2] is $20 an hour. That 70 is called the denominator level, and we'll need it again. [a] What really got made? 100 crates. At half an hour each, they're allowed 50 hours. [a1] 50 hours, at $10 plus $20, [a2] is $1,500. That's what went into the crates.
+In the last video, we did materials and labor. Overhead is different, because you can't see it in a crate. So Panda puts it there with a rate. It goes by labor hours, and each crate should take half an hour. [b] Variable overhead, like glue and power, [b1] should run $10 for each labor hour, [r1] so that's its rate. Fixed overhead, like the rent, [b2] is $1,400 a week, however many hours people work. So how do you turn a lump sum into a rate? [h] You divide it by a plan. Panda planned to make 140 crates, [h2] and that's 70 hours. [r] So $1,400 over 70 [r2] is $20 an hour. That 70 is called the denominator level, and we'll need it again. [a] What really got made? 100 crates. At half an hour each, they're allowed 50 hours. [a1] 50 hours, at $10 plus $20, [a2] is $1,500. That's what went into the crates.
 
 ## Three counts of hours (hours)
 
@@ -81,21 +81,21 @@ stack @st max=1400 The $1,400 budget, at $20 an hour
 - @no (hatch) 400 $400 ;; Was meant for 40 more
 ```
 
-Fixed overhead can't have a strip on the side. The rent is the rent, and nobody uses it faster by working slowly. So it gets two different questions. [q1] First, did Panda spend more than it planned? [q1a] It planned $1,400, and it spent $1,450. [q1b] So the spending variance is $50, unfavorable. [q2] Second, did it make as much as it planned? [st] Here's the $1,400 budget. The rate was set so that 140 crates would use up all of it. [in] But only 100 crates showed up. At 50 hours and $20, they took $1,000 with them. [no] The other $400 was meant for 40 crates that never got made. [q2a] So it's the budget, less what went into crates, [q2b] and that's $400, unfavorable. It's called the production volume variance. Nobody spent it. It's the cost of the empty half of the room. And if Panda makes more than it planned, it turns favorable, and nobody saved anything then, either.
+Fixed overhead can't have a strip on the side. The rent is the rent, and nobody uses it faster by working slowly. So it gets two different questions. [q1] First, did Panda spend more than it planned? [q1a] It planned $1,400, and it spent $1,450. [q1b] So the spending variance is $50, unfavorable. [q2] Second, did it make as much as it planned? [st] Here's the $1,400 budget. The rate was set so that 140 crates would use up all of it. [in] But only 100 crates showed up. At 50 hours and $20, they took $1,000 with them. [no] The other $400 was meant for 40 crates that never got made. [q2a] So it's the budget, less what went into crates, [q2b] and that's $400, unfavorable. It's called the production volume variance. Nobody spent it. It's the cost of a workshop that was bigger than the week. And if Panda makes more than it planned, it turns favorable, and nobody saved anything then, either.
 
 ## From spent to applied (four)
 
 ```screen
 # From what it spent to what it put into crates
 svg h=640
+<g data-at="a"><column x="20" y="90" width="230" height="416" class="gray" /><text x="135" y="68" text-anchor="middle" font-weight="500">$2,080</text><text x="135" y="562" text-anchor="middle">Actual</text></g>
+<g data-at="b"><column x="490" y="106" width="230" height="400" class="gray" /><text x="605" y="84" text-anchor="middle" font-weight="500">$2,000</text><text x="605" y="562" text-anchor="middle">Budget at</text><text x="605" y="608" text-anchor="middle">60 hours</text></g>
+<g data-at="c"><column x="960" y="126" width="230" height="380" class="gray" /><text x="1075" y="104" text-anchor="middle" font-weight="500">$1,900</text><text x="1075" y="562" text-anchor="middle">Budget at</text><text x="1075" y="608" text-anchor="middle">50 hours</text></g>
+<g data-at="d"><column x="1430" y="206" width="230" height="300" class="gray" /><text x="1545" y="184" text-anchor="middle" font-weight="500">$1,500</text><text x="1545" y="562" text-anchor="middle">Applied</text></g>
 <path d="M10 506H1670" stroke="var(--text)" stroke-width="3" />
-<g data-at="a"><column x="30" y="90" width="250" height="416" class="gray" /><text x="155" y="68" text-anchor="middle" font-weight="500">$2,080</text><text x="155" y="562" text-anchor="middle">Actual</text></g>
-<g data-at="b"><column x="486" y="106" width="250" height="400" class="gray" /><text x="611" y="84" text-anchor="middle" font-weight="500">$2,000</text><text x="611" y="562" text-anchor="middle">Budget at</text><text x="611" y="608" text-anchor="middle">60 hours</text></g>
-<g data-at="c"><column x="942" y="126" width="250" height="380" class="gray" /><text x="1067" y="104" text-anchor="middle" font-weight="500">$1,900</text><text x="1067" y="562" text-anchor="middle">Budget at</text><text x="1067" y="608" text-anchor="middle">50 hours</text></g>
-<g data-at="d"><column x="1398" y="206" width="250" height="300" class="gray" /><text x="1523" y="184" text-anchor="middle" font-weight="500">$1,500</text><text x="1523" y="562" text-anchor="middle">Applied</text></g>
-<g data-at="v1" data-fx="fade"><text x="383" y="300" text-anchor="middle" font-weight="500">Spending</text><text x="383" y="346" text-anchor="middle" class="ax">$80 U</text></g>
-<g data-at="v2" data-fx="fade"><text x="839" y="300" text-anchor="middle" font-weight="500">Efficiency</text><text x="839" y="346" text-anchor="middle" class="ax">$100 U</text></g>
-<g data-at="v3" data-fx="fade"><rect x="1216" y="262" width="158" height="104" style="fill:var(--tint)" /><text x="1295" y="300" text-anchor="middle" font-weight="500">Volume</text><text x="1295" y="346" text-anchor="middle">$400 U</text></g>
+<g data-at="v1" data-fx="fade"><text x="370" y="300" text-anchor="middle" font-weight="500">Spending</text><text x="370" y="346" text-anchor="middle" class="ax">$80 U</text></g>
+<g data-at="v2" data-fx="fade"><text x="840" y="300" text-anchor="middle" font-weight="500">Efficiency</text><text x="840" y="346" text-anchor="middle" class="ax">$100 U</text></g>
+<g data-at="v3" data-fx="fade"><rect x="1241" y="287.4" width="138" height="14.8" fill="var(--marker)" /><text x="1310" y="300" text-anchor="middle" font-weight="500">Volume</text><text x="1310" y="346" text-anchor="middle">$400 U</text></g>
 ```
 
 Now put all of it together, and walk from one end to the other. [a] Panda spent $2,080. That's $630 of variable, and $1,450 of fixed. [b] What should it cost for the 60 hours that people worked? $1,400 of fixed, plus 60 times $10. $2,000. [v1] So the first step is spending, $80. [c] Next, what should it cost for the 50 hours that were allowed? $1,400, plus 50 times $10. $1,900. [v2] The second step is efficiency, $100. [d] And last, what did the crates take with them? $1,500. [v3] The third step is volume, $400. 80, and 100, and 400, and there's your $580. Did you notice that the fixed part stayed at $1,400 in both budgets? A budget holds the lump sum still. It only turns into a rate at the very last step.
@@ -154,7 +154,7 @@ recap
 - @r5 Fixed overhead | @r5b Spending and volume only
 ```
 
-So here's how to work any of these. Write down four totals. [r1] The actual overhead. [r2] The budget for the hours worked. [r2b] The step to there is spending. [r3] The budget for the hours allowed. [r3b] That step is efficiency. [r4] And the hours allowed, times the full rate. [r4b] That step is volume. [r5] And remember that fixed overhead [r5b] never has an efficiency variance.
+So here's how to work any of these. Write down four totals. [r1] The actual overhead, [r1b] what was really spent. [r2] The budget for the hours worked. [r2b] The step to there is spending. [r3] The budget for the hours allowed. [r3b] That step is efficiency. [r4] And the hours allowed, times the full rate. [r4b] That step is volume. [r5] And remember that fixed overhead [r5b] never has an efficiency variance.
 
 ## What does the $1,600 mean? (question)
 
@@ -171,7 +171,7 @@ note @c The strip on the side ;; Extra hours, at the standard rate
 answers
 - @x1 Higher prices paid... ;; The spending variance
 - @x2 Supplies and power wasted... ;; Spending again
-- @ok Overhead assumed to be driven by the extra labor hours
+- @ok Overhead assumed to be driven...
 - @x3 Fixed overhead left unabsorbed... ;; The volume variance
 ```
 

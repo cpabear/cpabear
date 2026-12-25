@@ -47,7 +47,7 @@ Panda makes tents. [c1] Its crew counts the canvas and the poles, [c2] the finis
 
 ```screen
 # FOB names the place where title passes
-svg h=692
+svg h=712
 <g data-at="r1"><text x="0" y="32" text-anchor="start" font-weight="500">FOB shipping point</text></g>
 <g data-at="r1" data-fx="fade"><icon name="warehouse" x="54" y="148" size="72" /><icon name="warehouse" x="1626" y="148" size="72" /><text x="54" y="258" text-anchor="middle" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="1626" y="258" text-anchor="middle" style="font-size:32px;fill:var(--quiet)">Panda</text></g>
 <road y="184" from="172" to="1508" around="840" data-at="r1" />
@@ -57,14 +57,15 @@ svg h=692
 <arrow x="140" y="74" width="620" height="64" class="green" data-at="m1!" size="34" text="Title passes here" date="December 29" />
 <path d="M143 74V218" pathLength="1000" data-at="m1!" data-fx="draw" data-d="0.6" style="stroke-dasharray:1000;stroke:var(--green);stroke-width:6;fill:none" />
 <g data-at="y1" data-hide=""><text x="1680" y="32" text-anchor="end" font-weight="500">Panda's: add $30,000</text></g>
-<g data-at="r2"><text x="0" y="456" text-anchor="start" font-weight="500">FOB destination</text></g>
-<g data-at="r2" data-fx="fade"><icon name="warehouse" x="54" y="572" size="72" /><icon name="warehouse" x="1626" y="572" size="72" /><text x="54" y="682" text-anchor="middle" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="1626" y="682" text-anchor="middle" style="font-size:32px;fill:var(--quiet)">Panda</text></g>
-<road y="608" from="172" to="1508" around="840" data-at="r2" />
-<g data-at="r2+0.4" data-fx="left"><icon name="truck" x="840" y="568" size="78" /></g>
-<g data-at="r2+0.4"><text x="840" y="682" text-anchor="middle" style="font-size:32px;fill:var(--quiet)">$20,000 of poles</text></g>
-<path d="M1537 530V642" pathLength="1000" data-at="m2!+1.0" data-fx="draw" data-d="0.5" style="stroke-dasharray:1000;stroke:var(--green);stroke-width:6;fill:none" />
-<arrow x="920" y="498" width="620" height="64" class="green" data-at="m2!" size="34" text="Title passes here" date="January 3" tip="plain" />
-<g data-at="y2" data-hide=""><text x="1680" y="456" text-anchor="end" font-weight="500">The supplier's: leave it out</text></g>
+<wave y="357" data-at="r1" />
+<g data-at="r2"><text x="0" y="476" text-anchor="start" font-weight="500">FOB destination</text></g>
+<g data-at="r2" data-fx="fade"><icon name="warehouse" x="54" y="592" size="72" /><icon name="warehouse" x="1626" y="592" size="72" /><text x="54" y="702" text-anchor="middle" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="1626" y="702" text-anchor="middle" style="font-size:32px;fill:var(--quiet)">Panda</text></g>
+<road y="628" from="172" to="1508" around="840" data-at="r2" />
+<g data-at="r2+0.4" data-fx="left"><icon name="truck" x="840" y="588" size="78" /></g>
+<g data-at="r2+0.4"><text x="840" y="702" text-anchor="middle" style="font-size:32px;fill:var(--quiet)">$20,000 of poles</text></g>
+<path d="M1537 550V662" pathLength="1000" data-at="m2!+1.0" data-fx="draw" data-d="0.5" style="stroke-dasharray:1000;stroke:var(--green);stroke-width:6;fill:none" />
+<arrow x="920" y="518" width="620" height="64" class="green" data-at="m2!" size="34" text="Title passes here" date="January 3" tip="plain" />
+<g data-at="y2" data-hide=""><text x="1680" y="476" text-anchor="end" font-weight="500">The supplier's: leave it out</text></g>
 ```
 
 FOB stands for free on board, and the words after it name the place where title passes. [r1] Say the papers read FOB shipping point. The shipping point is where the trip starts. [m1] So title passes right there, at the supplier's dock, when the goods are handed to the trucking company. [g1] From then on, they're Panda's, for the whole trip. That truck left on December 29. So at midnight on the 31st, the canvas belongs to Panda, even though nobody at Panda has seen it yet. [y1] Add the $30,000. [r2] Now here's a second truck, with $20,000 of tent poles. These papers read FOB destination. The destination is where the trip ends. [m2] So title doesn't pass until the poles get to Panda's dock, and that won't be until January 3. [y2] On December 31, they still belong to the supplier. Leave them out.

@@ -18,13 +18,13 @@ columns h=380 $
 [right]
 columns h=380
 - (legend) green Current ratio
-- @c1 Year 1 | 2.0
-- @c2 Year 2 | 1.5
+- @c1 Year 1 | 2.5
+- @c2 Year 2 | 1.75
 [full]
 text @ask FAR asks for the ratio. ==@why BAR asks why it moved.==
 ```
 
-Bear Co. had a good year. [s1] Its sales went from $800,000 [s2] to $1 million. But in the same year, [c1] its current ratio fell from 2.0 [c2] to 1.5. That's current assets over current liabilities, so it looks like Bear has less room to pay its bills. Is Bear in trouble? [ask] In FAR, you'd work out the 1.5, and you'd be close to done. [why] In BAR, the 1.5 is where the question starts. Why did it move, and should anybody worry? We'll come back to Bear before the end. [title] In this video, you'll see what's on the BAR exam, how it's scored, when you can take it, and how to use this series to get ready.
+Bear Co. had a good year. [s1] Its sales went from $800,000 [s2] to $1 million. But in the same year, [c1] its current ratio fell from 2.5 [c2] to 1.75. That's current assets over current liabilities, so it looks like Bear has less room to pay its bills. Is Bear in trouble? [ask] In FAR, you'd work out the 1.75, and you'd be close to done. [why] In BAR, the 1.75 is where the question starts. Why did it move, and should anybody worry? We'll come back to Bear before the end. [title] In this video, you'll see what's on the BAR exam, how it's scored, when you can take it, and how to use this series to get ready.
 
 ## Not more FAR (same)
 
@@ -54,7 +54,7 @@ table | You saw this in FAR | New in BAR
 - @a3b Governments | What a fund is | The full statements, in depth
 ```
 
-The AICPA writes the exam, and its blueprint for 2027 has three areas. [a1] The biggest is business analysis, at 40 to 50%. [a1b] You've seen ratios. But what a product costs, how to build a budget, what it costs to borrow, and how to handle risk are mostly new, and none of it is about journal entries. [a2] Technical accounting is 35 to 45%. [a2b] Some of it you know, such as revenue, but now the contracts are harder. And some of it is only in BAR, like the lessor's side of a lease, hedges, and the accounting for buying a business. [a3] The last area is state and local governments, at 10 to 20%. [a3b] FAR taught you what a fund is. BAR has you build the whole set of statements. It's the smallest area, but if it's new to you, it takes time.
+The AICPA writes the exam, and its blueprint for 2027 has three areas. [a1] The biggest is business analysis, at 40 to 50%. [a1b] You've seen ratios. But what a product costs, how to build a budget, what it costs to borrow, and how to handle risk are mostly new, and very little of it is journal entries. [a2] Technical accounting is 35 to 45%. [a2b] Some of it you know, such as revenue, but now the contracts are harder. And some of it is only in BAR, like the lessor's side of a lease, hedges, and the accounting for buying a business. [a3] The last area is state and local governments, at 10 to 20%. [a3b] FAR taught you what a fund is. BAR has you build the whole set of statements. It's the smallest area, but if it's new to you, it takes time.
 
 ## Four hours, five testlets (hours)
 
@@ -110,7 +110,7 @@ shot exam-view.png w=1080
 small @note CPA Bear's practice screen. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
 ```
 
-Here's a BAR simulation, from the practice pages on cpabear.com. [ex] At the top are the exhibits, which are the papers that you work from. This one has two years of statements, and an email from the chief financial officer. [doc] That's a balance sheet, open on the right. [task] And down here is the job. First, four ratios. Then you'll say what caused two of them to move, and which of two deals would keep the company out of trouble with its bank. We'll work through this one together, at 1.5. [note] Our screen is laid out like the exam's, but we have no connection to the people who make it.
+Here's a BAR simulation, from the practice pages on cpabear.com. [ex] At the top are the exhibits, which are the papers that you work from. This one has two years of statements, and an email from the chief financial officer. [doc] That's a balance sheet, open on the right. [task] And down here is the job. First, four ratios. Then you'll say what caused two of them to move, and which of two deals would keep the company out of trouble with its bank. We'll work through this one together, in video 1.5. [note] Our screen is laid out like the exam's, but we have no connection to the people who make it.
 
 ## How it asks (skills)
 
@@ -122,22 +122,22 @@ stack max=100
 - @ana green 35 30-40% ;; Analysis
 table Level | With Bear's current ratio
 - @rem2 Remembering and understanding | Know what it measures
-- @app2 Application | Work out that it is 1.5
-- (hl@ana3) @ana2 Analysis | Say why it fell from 2.0
+- @app2 Application | Work out that it is 1.75
+- (hl@ana3) @ana2 Analysis | Say why it fell from 2.5
 --- @back
 # Both sides grew by $200,000
 [left 58]
 columns h=430 $
 - (legend) green Current assets
 - (legend) gray Current liabilities
-- @y1 Year 1: 2.0 | 400,000 | 200,000
-- @y2 Year 2: 1.5 | 600,000 | 400,000
+- @y1 Year 1: 2.5 | 500,000 | 200,000
+- @y2 Year 2: 1.75 | 700,000 | 400,000
 [right]
 note @cause The cause ;; A short-term loan of $200,000 paid for more inventory and more sales on credit
 note @so What it means ;; Growth, but the loan comes due within a year
 ```
 
-The blueprint also says how hard the questions push. [rem] Only 10 to 20% of BAR is remembering and understanding. [rem2] You'd know what a current ratio measures. [app] About half is application. [app2] You'd work out the 1.5. [ana] And about a third is analysis. [ana2] You'd say why it fell. [ana3] So let's do that for Bear. [back] Here's what's inside the ratio. [y1] Year 1 had $400,000 of current assets, and $200,000 of current liabilities. [y2] In Year 2, both of them went up by the same $200,000. [cause] Bear was growing, so it bought more inventory and it sold more on credit, and it paid for that with a short-term loan. Add the same amount to both sides of a ratio like this, and the ratio falls. [so] So Bear isn't in trouble yet. It's growing on borrowed money, and it needs its customers to pay before the bank wants the loan back. That's a BAR answer: the number, the cause, and what it means.
+The blueprint also says how hard the questions push. [rem] Only 10 to 20% of BAR is remembering and understanding. [rem2] You'd know what a current ratio measures. [app] About half is application. [app2] You'd work out the 1.75. [ana] And about a third is analysis. [ana2] You'd say why it fell. [ana3] So let's do that for Bear. [back] Here's what's inside the ratio. [y1] Year 1 had $500,000 of current assets, and $200,000 of current liabilities. [y2] In Year 2, both of them went up by the same $200,000. [cause] Bear was growing, so it bought more inventory and it sold more on credit, and it paid for that with a short-term loan. Add the same amount to both sides of a ratio like this, and the ratio falls. [so] So Bear isn't in trouble yet. It's growing on borrowed money, and it needs its customers to pay before the bank wants the loan back. That's a BAR answer: the number, the cause, and what it means.
 
 ## How the series is arranged (series)
 

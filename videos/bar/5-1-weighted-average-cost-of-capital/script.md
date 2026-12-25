@@ -42,8 +42,8 @@ In FAR, you found the interest on one bond. Here, the question is bigger. What d
 ```screen
 # Bonds cost 6%, because interest is deductible
 table Grizzly's bonds | Rate
-- @old ~~@oldx Printed on them years ago~~ | ~~@oldx 10%~~
-- @now What lenders want today | 8%
+- (quiet) @old Printed on them years ago | 10%
+- (hl@yield) @now What lenders want today | 8%
 stack @cut max=8 What lenders want: 8%
 - @net green 6 6% ;; Cost to Grizzly
 - @tax (hatch) 2 2% ;; Saved in tax, at 25%
@@ -55,7 +55,7 @@ table | Pays | Cost to Grizzly
 eq @pe $8 dividend ÷ $100 received | @pe2 **= 8%**
 ```
 
-Bonds first. Grizzly's bonds say 10% on them. [old] They were sold years ago, when rates were higher. Don't use that. [oldx] The question is what it would cost Grizzly to borrow now, [now] and lenders today want 8%. That's the yield. [cut] Then comes a discount. Interest is deductible. Grizzly's tax rate is 25%, so for every $8 of interest, it saves $2 of tax. [tax] The government picks up that part. [net] What's left is 6%, and that's the cost of debt. [pref] Now look at the preferred stock. [pb] The bonds pay 8%, [pb2] and they cost 6. [pp] Preferred stock pays 8%, too. Each share pays a dividend of $8 a year, [pe] and Grizzly got $100 for it. [pe2] So what does it cost? [pp2] The full 8. [same] A dividend isn't an expense, so it saves no tax. On the exam, only the debt gets the tax adjustment.
+Bonds first. Grizzly's bonds say 10% on them. [old] They were sold years ago, when rates were higher. Don't use that. The question is what it would cost Grizzly to borrow now, [now] and lenders today want 8%. [yield] That's the yield. [cut] Then comes a discount. Interest is deductible. Grizzly's tax rate is 25%, so for every $8 of interest, it saves $2 of tax. [tax] The government picks up that part. [net] What's left is 6%, and that's the cost of debt. [pref] Now look at the preferred stock. [pb] The bonds pay 8%, [pb2] and they cost 6. [pp] Preferred stock pays 8%, too. Each share pays a dividend of $8 a year, [pe] and Grizzly got $100 for it. [pe2] So what does it cost? [pp2] The full 8. [same] A dividend isn't an expense, so it saves no tax. On the exam, only the debt gets the tax adjustment.
 
 ## Common stock: nobody sends a bill (capm)
 
@@ -87,10 +87,15 @@ table Grizzly's common stock | Amount
 - @d1 Next year's dividend | @d1b ==@d1b+0.6 $4.20==
 - @p0 Price of a share today | $60
 eq @y $4.20 ÷ $60 = 7% | @y2 + 5% growth | @y3 **= 12%**
-note @new New shares cost a little more ;; Divide by what is left after the costs of selling them
+--- @new
+# New shares cost a little more
+stack max=60 What a buyer pays for a new share: $60
+- @kept gray 56 $56 ;; Grizzly keeps
+- @fee (hatch) 4 $4 ;; Costs of selling it
+eq @n1 $4.20 ÷ $56 = 7.5% | @n2 + 5% growth | @n3 **= 12.5%**
 ```
 
-The other way uses dividends. You'll know it's this one when the question gives you a dividend and a growth rate, and no beta. [d0] Grizzly just paid a dividend of $4 a share. [g] It grows 5% a year. But a buyer today doesn't get the $4. That one's gone. [d1] The first one that they'll get is next year's, [d1b] and that's $4.20. [p0] A share sells for $60. [y] So the dividend gives them 7%, [y2] and the growth gives them 5. [y3] That's 12% again. [new] One more thing. If Grizzly sells new shares, it has to pay somebody to sell them, so it doesn't get the whole $60. Divide by what it keeps, and the cost goes up a little.
+The other way uses dividends. You'll know it's this one when the question gives you a dividend and a growth rate, and no beta. [d0] Grizzly just paid a dividend of $4 a share. [g] It grows 5% a year. But a buyer today doesn't get the $4. That one's gone. [d1] The first one that they'll get is next year's, [d1b] and that's $4.20. [p0] A share sells for $60. [y] So the dividend gives them 7%, [y2] and the growth gives them 5. [y3] That's 12% again. [new] One more thing. If Grizzly sells new shares, it has to pay somebody to sell them. [fee] Say that's $4 a share, [kept] so it keeps only $56. [n1] Divide by that instead, and the dividend part is 7.5%. [n2] Add the growth, [n3] and new stock costs 12.5%. But most of the time, you'll use the price.
 
 ## Blend them (blend)
 
@@ -144,12 +149,12 @@ There's one more place to slip. [m] We used market values. What if somebody take
 # Find Koala's weighted average
 [left 56]
 table tight Koala Inc. | Bonds | Common stock
-- @f1 Share of its capital | 50% | 50%
-- @f2 Yield on its bonds | 8% |
+- @f1 Share | 50% | 50%
+- @f2 Yield | 8% |
+- @f6 Tax rate | 25% |
 - @f3 Risk-free rate | | 4%
 - @f4 Market risk premium | | 5%
 - @f5 Beta | | 1.2
-small @f6 Tax rate: 25%
 [right]
 countdown
 --- @done
@@ -160,7 +165,7 @@ table | Cost | Weight | Weight × cost
 - (total) @a3 Weighted average | | 100% | 8%
 ```
 
-Your turn. [f1] Koala Inc. is half bonds and half common stock. [f2] Its bonds yield 8%. [f3] The risk-free rate is 4%, [f4] the market risk premium is 5%, [f5] and Koala's beta is 1.2. [f6] The tax rate is 25%. What's its weighted average cost of capital? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] The bonds cost 6%, after tax. [a2] For the stock, did you notice that this time, you got the premium? There's nothing to subtract. 1.2 times 5 is 6, plus 4 is 10%. [a3] Half of 6 and half of 10 is 8%.
+Your turn. [f1] Koala Inc. is half bonds and half common stock. [f2] Its bonds yield 8%, [f6] and its tax rate is 25%. [f3] The risk-free rate is 4%, [f4] the market risk premium is 5%, [f5] and Koala's beta is 1.2. What's its weighted average cost of capital? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] The bonds cost 6%, after tax. [a2] For the stock, did you notice that this time, you got the premium? There's nothing to subtract. 1.2 times 5 is 6, plus 4 is 10%. [a3] Half of 6 and half of 10 is 8%.
 
 ## The five steps (recap)
 

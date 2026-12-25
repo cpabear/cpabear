@@ -48,7 +48,7 @@ table The test | Eli
 - @s **S**upport: he can't pay more than half | @s1 He pays for very little
 ```
 
-This one's called a qualifying child, and there are five tests. The first letters spell cares. [c] He has to be a close relative. That's a child, a brother or a sister, or anybody who comes down from them, like a niece. A cousin isn't on the list. [c1] Eli's her son. [a] Then age. Under 19, or under 24, if he's a full-time student. If he's totally disabled, any age is fine. [a1] Eli's 20, and he's in college. [r] He has to live with her for more than half the year. [r1] He's in a dorm, but that's only for school, so it counts as being at home. [e] The next one isn't really a test. There's no limit on income. [e1] He made $9,000 last summer, and it doesn't matter. [s] And he can't pay for more than half of his own support. [s1] He doesn't. So Eli's a yes.
+This one's called a qualifying child, and there are five tests. The first letters spell cares. [c] He has to be a close relative. That's a child, a brother or a sister, or anybody who comes down from them, like a niece. A cousin isn't on the list. [c1] Eli's her son. [a] Then age. He has to be younger than Grace, and under 19, or under 24, if he's a full-time student. If he's permanently and totally disabled, any age is fine. [a1] Eli's 20, and he's in college. [r] He has to live with her for more than half the year. [r1] He's in a dorm, but that's only for school, so it counts as being at home. [e] The next one isn't really a test. There's no limit on income. [e1] He made $9,000 last summer, and it doesn't matter. [s] And he can't pay for more than half of his own support. [s1] He doesn't. So Eli's a yes.
 
 ## Two people, and one child (tess)
 
