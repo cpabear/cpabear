@@ -9,15 +9,15 @@ bear: checklist
 
 ```screen
 # Crazy Eddie counted its inventory in 1986
-big @ten About $10 million of it was not there
+big @ten The count was about $10 million too high
 list
-- @how The count was inflated with false **count sheets or inventory tickets**
+- @how Somebody falsified **count sheets or inventory tickets**
 - @who The former chairman admitted it, under oath
-- @twice A year later, it happened again
+- @twice At the end of the next fiscal year, it happened again
 small @who Source: SEC Litigation Release No. 15251
 ```
 
-On March 2, 1986, at the end of its fiscal year, a company called Crazy Eddie counted its inventory. [ten] The count came out about $10 million too high. [how] Somebody had falsified the count sheets, or the inventory tickets. [who] Its former chairman later pleaded guilty, and admitted, under oath, to causing it. [twice] And at the end of the next year, it happened again. So why would anyone do that to a count sheet? [title] In this video, you'll see what a wrong count does to profit. Then we'll take an honest count that doesn't match the books, and trace every dollar of the difference.
+On March 2, 1986, at the end of its fiscal year, a company called Crazy Eddie counted its inventory. [ten] The count came out about $10 million too high. [how] Somebody had falsified the count sheets, or the inventory tickets. [who] Its former chairman later pleaded guilty, and admitted, under oath, to causing it. [twice] And at the end of the next fiscal year, it happened again. So why would anyone do that to a count sheet? [title] In this video, you'll see what a wrong count does to profit. Then we'll take an honest count that doesn't match the books, and trace every dollar of the difference.
 
 ## Inventory and cost share the same dollars (why)
 
@@ -75,13 +75,13 @@ Start with the count sheet. [s0] It says what was in the building, and that's no
 # Next, correct what the books got wrong
 table | Ledger | Records
 - @k0 Balance | $204,000 | $203,000
-- @k1 Broken lamps, sent back to the vendor | (1,000) | @k1b Already out
+- @k1 Broken lamps, sent back to the vendor | @k1c (1,000) | @k1b Already out
 - @k2 Benches, FOB destination, still on the road | (4,000) | (4,000)
 - @k3 Cushions that arrived with no invoice | 3,000 | 3,000
 - @k4 (total) Corrected | $202,000 | $202,000
 ```
 
-Now the books. [k0] The ledger is $1,000 higher than the perpetual records, so start there. [k1] In December, Sun Bear sent some broken lamps back to the vendor. [k1b] The warehouse took them out of its records, but nobody told the ledger. The debit memo shows that the lamps are gone, so the ledger is the one that's wrong. [k2] The next one is wrong in both. Sun Bear recorded $4,000 of benches when the invoice came in. But they were bought FOB destination, and they were still on the road. They weren't Sun Bear's yet, so take them out. [k3] And $3,000 of cushions showed up on December 30 with no invoice. They got counted, but nobody recorded them. Put them in. [k4] Now both sets of books say $202,000.
+Now the books. [k0] The ledger is $1,000 higher than the perpetual records, so start there. [k1] In December, Sun Bear sent some broken lamps back to the vendor. [k1b] The warehouse took them out of its records, but nobody told the ledger. The debit memo shows that the lamps are gone, [k1c] so the ledger is the one that's wrong. [k2] The next one is wrong in both. Sun Bear recorded $4,000 of benches when the invoice came in. But they were bought FOB destination, and they were still on the road. They weren't Sun Bear's yet, so take them out. [k3] And $3,000 of cushions showed up on December 30 with no invoice. They got counted, but nobody recorded them. Put them in. [k4] Now both sets of books say $202,000.
 
 ## What is left is shrinkage (left)
 

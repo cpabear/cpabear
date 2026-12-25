@@ -19,19 +19,19 @@ buckets
 - @s Some of it? ;; But how much?
 ```
 
-Panda Industries takes a deduction on its tax return, [d] and it saves $100,000 of tax. The rules on this one aren't clear. [i] Panda thinks that it's right, but if the IRS ever looks, it might disagree. So how much of that $100,000 can Panda count in this year's financial statements? [a] All of it, since that's what the return says? [n] None of it, until the IRS makes up its mind? [s] Or something in between? [title] In this video, you'll learn the two steps that answer that question. They're short, but the order matters, and the second one has a table that's easy to read the wrong way.
+Panda Industries takes a deduction on its federal tax return, [d] and it saves $100,000 of tax. The rules on this one aren't clear. [i] Panda thinks that it's right, but if the IRS ever looks, it might disagree. So how much of that $100,000 can Panda count in this year's financial statements? [a] All of it, since that's what the return says? [n] None of it, until the IRS makes up its mind? [s] Or something in between? [title] In this video, you'll learn the two steps that answer that question. They're short, but the order matters, and the second one has a table that's easy to read the wrong way.
 
 ## Step one: would it stand up? (recognize)
 
 ```screen
 # Step 1: would it probably stand up?
 flow
-- @g Is there more than a 50% chance // that the position is sustained? ;; On its technical merits | @no No > Count none of it
+- @g Is there more than a 50% chance // that the position is sustained? ;; @mer On its technical merits | @no No > Count none of it
 - @yes (end) Go to Step 2, and measure
 note @t Assume that the IRS will look ;; And that it knows everything Panda knows
 ```
 
-The first step is a yes or no question. [g] Is it more likely than not, meaning over 50%, that Panda's position would be sustained? And that's judged on its technical merits. What do the law and the rulings say? [no] If the answer's no, Panda can't count any of the benefit, and it stops right here. [yes] If the answer's yes, it goes on to the second step. Now here's the trap. Panda can't say that it'll probably never be audited. [t] It has to assume that the IRS will look, and that it'll know everything. The chance of getting caught isn't part of the test.
+The first step is a yes or no question. [g] Is it more likely than not, meaning over 50%, that Panda's position would be sustained if the tax authority, which here is the IRS, examined it? [mer] And that's judged on its technical merits. What do the law and the rulings say? [no] If the answer's no, Panda can't count any of the benefit, and it stops right here. [yes] If the answer's yes, it goes on to the second step. Now here's the trap. Panda can't say that it'll probably never be audited. [t] It has to assume that the IRS will look, and that it'll know everything. The chance of getting caught isn't part of the test.
 
 ## Step two: add up the chances (measure)
 

@@ -72,7 +72,7 @@ table The contract says | In or out?
 - @p5 Pay a penalty for leaving early | @a5! **Out**, unless the term assumes that it leaves
 ```
 
-Next, the payments. Imagine that the contract had all five of these lines. For each one, say in or out before I do. [p1] A fixed $20,000 a year. [a1] In. That's the easy one. [p2] The rent goes up with a price index. [pause 1.5] [a2] In, but use the index as it stands on the first day. Don't guess where it's going. [p3] 10 cents for every mile. [pause 1.5] [a3] Out. It depends on how much Panda drives, so it's an expense as the miles happen. Rent that's a percent of sales works the same way. [p4] A price to buy the truck. [a4] Out, unless Panda is reasonably certain to pay it. [p5] And a penalty for leaving early [a5] counts only if you set the term as though Panda will leave.
+Next, the payments. Imagine that the contract had all five of these lines. For each one, say in or out before I do. [p1] A fixed $20,000 a year. [a1] In. That's the easy one. [p2] The rent goes up with a price index. [pause 1.5] [a2] In, but use the index as it stands on the first day. Don't guess where it's going. [p3] 10 cents for every mile. [a3] Out. It depends on how much Panda drives, so it's an expense as the miles happen. Rent that's a percent of sales works the same way. [p4] A price to buy the truck. [a4] Out, unless Panda is reasonably certain to pay it. [p5] And a penalty for leaving early [a5] counts only if you set the term as though Panda will leave.
 
 ## The guarantee, again (guarantee)
 
@@ -137,7 +137,7 @@ table Five payments of $20,000, at 6% | Factor | Present value
 note @less That second number is the asset, not the liability ;; Subtract the $20,000 already paid, and Panda owes $69,302.
 ```
 
-Now for the strange part from the beginning. Say that Panda pays each January 1, instead of each December 31. [first] The first $20,000 goes out the door on day one. [owe] So Panda doesn't owe five payments anymore. It owes four. [t1] Paid at the end of the year, both numbers were $84,247. [l2] Now the liability is the present value of only the four that are left, $69,302. [a2] But Panda still gets the truck for five years, so the asset includes the payment it just made. That's $89,302. [fac] There's a factor that gets you there in one step, and the exam will put two of them side by side. [f1] An ordinary annuity is for payments at the end of each year. [f2] An annuity due is for payments at the start. [less] Just remember what the second one gives you. It's all five payments, so it's the asset. For the liability, subtract the one that Panda already made.
+Now for the strange part from the beginning. Say that Panda pays each January 1, instead of each December 31. [first] The first $20,000 goes out the door on day one. [owe] So Panda doesn't owe five payments anymore. It owes four. [t1] Paid at the end of the year, both numbers were $84,247. [l2] Now the liability is the present value of only the four that are left, $69,302. [a2] But Panda still gets the truck for five years, so the asset includes the payment it just made. That's $89,302. [fac] There's a factor that gets you there in one step, and the exam often puts two of them side by side. [f1] An ordinary annuity is for payments at the end of each year. [f2] An annuity due is for payments at the start. [less] Just remember what the second one gives you. It's all five payments, so it's the asset. For the liability, subtract the one that Panda already made.
 
 ## Building the asset (asset)
 
@@ -193,7 +193,7 @@ Now you try one from the book. Grizzly leases some equipment and pays its rent e
 # Grizzly's right-of-use asset is $249,010
 [left 52]
 table
-- @w1 All six payments ;; $50,000 × 5.100197 | $255,010
+- @w1 All six payments ;; $50,000 × 5.100197 | @w1b $255,010
 - @w2 Broker's commission | 4,000
 - @w3 Cash incentive | (10,000)
 - @ok (total) Right-of-use asset | $249,010
@@ -205,7 +205,7 @@ answers
 - @x3 $259,010 ;; Forgets the cash back
 ```
 
-The payments come at the start of each year, so use the annuity due factor. [w1] $50,000, times 5.100197, is $255,010. That one number already holds the first payment and the liability together. [w2] Add the $4,000 commission. [w3] Take away the $10,000 incentive. [ok] And the asset is $249,010. Now the wrong answers. [x1] $205,010 is the lease liability, which leaves out the payment that Grizzly made on the first day. It's a good answer to a different question. [x2] $232,327 uses the ordinary annuity factor, as if the rent came at the end of the year. [x3] And $259,010 adds the commission, but forgets the incentive.
+The payments come at the start of each year, so use the annuity due factor. [w1] $50,000, times 5.100197, is [w1b] $255,010. That one number already holds the first payment and the liability together. [w2] Add the $4,000 commission. [w3] Take away the $10,000 incentive. [ok] And the asset is $249,010. Now the wrong answers. [x1] $205,010 is the lease liability, which leaves out the payment that Grizzly made on the first day. It's a good answer to a different question. [x2] $232,327 uses the ordinary annuity factor, as if the rent came at the end of the year. [x3] And $259,010 adds the commission, but forgets the incentive.
 
 ## Where to go next (outro)
 

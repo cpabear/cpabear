@@ -55,10 +55,10 @@ eq @e2 $20,000 × 21% | @e2 **= $4,200**
 journal December 31, Year 1
 - @j1 Dr Income tax expense | 4,200
 - @j2 Cr Deferred tax liability | 4,200
-note @why Why a liability? ;; The deductions that are left are smaller, so later taxes will be higher
+note @why Why a liability? ;; @more The deductions that are left are smaller, so later taxes will be higher
 ```
 
-Let's put a number on it. [c] The cost is the same on both sides. [d] Take off the first year's depreciation. [k] The books have $80,000 left, and the tax return only has $60,000. [e1] The difference is $20,000. [e2] Multiply it by the tax rate, 21%, and you have $4,200. [j1] So the books record another $4,200 of tax expense, [j2] and a deferred tax liability. Why is it a liability? [why] Because Kodiak has already used up some of the deductions that it would've had later. In the years ahead, its tax return will show more income than its books do. And the tax on that is coming, bill or no bill.
+Let's put a number on it. [c] The cost is the same on both sides. [d] Take off the first year's depreciation. [k] The books have $80,000 left, and the tax return only has $60,000. [e1] The difference is $20,000. [e2] Multiply it by the tax rate, 21%, and you have $4,200. [j1] So the books record another $4,200 of tax expense, [j2] and a deferred tax liability. Why is it a liability? [why] Because Kodiak has already used up some of the deductions that it would've had later. [more] Sooner or later, its tax return will show more income than its books do. And the tax on that is coming, bill or no bill.
 
 ## Year by year (years)
 
@@ -107,12 +107,12 @@ tacct Allowance for credit losses
 - @a4 right (total) Balance | 50,000
 [right]
 table Deferred tax asset |
-- @v1 Year 1: $40,000 × 21% | $8,400
+- @v0 Year 1: $40,000 × 21% | @v1 $8,400
 - @v2 Year 2: $50,000 × 21% | $10,500
 - @v3 (total) Benefit in Year 2 | $2,100
 ```
 
-Now turn it around. Suppose that Kodiak sells on credit, and it expects some customers not to pay. [a1] In Year 1, it records $40,000 of credit loss expense, and an allowance. The tax return waits until Kodiak writes off a specific account, so there's a $40,000 deduction still to come. [v1] At 21%, that's worth $8,400, and it's a deferred tax asset. [a2] In Year 2, Kodiak adds another $30,000, [a3] and it writes off $20,000. Now watch the trap. The asset isn't based on this year's expense. [a4] It's based on what's left in the allowance, $50,000, [v2] so it's $10,500. [v3] And the change, $2,100, is this year's deferred tax benefit.
+Now turn it around. Suppose that Kodiak sells on credit, and it expects some customers not to pay. [a1] In Year 1, it records $40,000 of credit loss expense, and an allowance. The tax return waits until Kodiak writes off a specific account, so there's [v0] a $40,000 deduction still to come. [v1] At 21%, that's worth $8,400, and it's a deferred tax asset. [a2] In Year 2, Kodiak adds another $30,000, [a3] and it writes off $20,000. Now watch the trap. The asset isn't based on this year's expense. [a4] It's based on what's left in the allowance, $50,000, [v2] so it's $10,500. [v3] And the change, $2,100, is this year's deferred tax benefit.
 
 ## Which side has more left? (inventory)
 
@@ -125,10 +125,10 @@ table Kodiak's inventory | Books | Tax return
 - @i4 (total) Basis | $90,000 | $105,000
 buckets
 - @m1 More left in the books ;; Deferred tax liability
-- @m2 More left for tax ;; Deferred tax asset
+- @m2 More left for tax ;; @m3 Deferred tax asset
 ```
 
-The same idea works for inventory. [i1] Say that Kodiak's cost $100,000. [i2] Some of it is obsolete, so the books take off a $10,000 reserve. The tax return doesn't, until the goods are sold or scrapped. [i3] And there are some costs, like warehousing, that the books expensed, but the tax law adds to inventory. That's another $5,000. [i4] So the books have $90,000, and the tax return has $105,000. Which way does that go? [m1] With the machine, the books had more left to deduct, and that was a liability. [m2] Here, the tax return has more left, so Kodiak will deduct more when it sells the goods. It's an asset, $15,000 times 21%.
+The same idea works for inventory. [i1] Say that Kodiak's cost $100,000. [i2] Some of it is obsolete, so the books take off a $10,000 reserve. The tax return doesn't, until the goods are sold or scrapped. [i3] And there are some costs, like warehousing, that the books expensed, but the tax law adds to inventory. That's another $5,000. [i4] So the books have $90,000, and the tax return has $105,000. Which way does that go? [m1] With the machine, the books had more left to deduct, and that was a liability. [m2] Here, the tax return has more left, so Kodiak will deduct more when it sells the goods. [m3] It's an asset: $15,000 times 21%, or $3,150.
 
 ## The steps (recap)
 
@@ -154,7 +154,7 @@ Now you try one from the book. Grizzly buys equipment, and you need its deferred
 [left 56]
 table End of Year 2 | Books | Tax
 - @w1 Cost | $400,000 | $400,000
-- @w2 Depreciation | (100,000) | (160,000)
+- @w2 Depreciation | (100,000) | @w2t (160,000)
 - @w3 (total) Basis | $300,000 | $240,000
 eq @ok $60,000 × 21% **= $12,600**
 [right]
@@ -165,7 +165,7 @@ answers
 - @x3 $16,800 ;; Adds Year 2's gap
 ```
 
-Go straight to the end of Year 2. [w1] The equipment cost $400,000. [w2] The books take $50,000 a year, so that's $100,000. The tax return has taken $120,000, and then $40,000. That's $160,000. [w3] So there's $300,000 left in the books, and $240,000 left for tax. [ok] The gap is $60,000, and 21% of it is $12,600. Now the wrong ones. [x1] $2,100 is how much the liability changed in Year 2. The question wants the balance. [x2] $14,700 was the balance a year earlier. [x3] And $16,800 adds the second year's $10,000, instead of subtracting it. And the fair value in the question? You never needed it.
+Go straight to the end of Year 2. [w1] The equipment cost $400,000. [w2] The books take $50,000 a year, so that's $100,000. [w2t] The tax return has taken $120,000, and then $40,000. That's $160,000. [w3] So there's $300,000 left in the books, and $240,000 left for tax. [ok] The gap is $60,000, and 21% of it is $12,600. Now the wrong ones. [x1] $2,100 is how much the liability changed in Year 2. The question wants the balance. [x2] $14,700 was the balance a year earlier. [x3] And $16,800 adds the second year's $10,000, instead of subtracting it. And the fair value in the question? You never needed it.
 
 ## Where to go next (outro)
 

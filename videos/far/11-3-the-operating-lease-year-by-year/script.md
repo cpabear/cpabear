@@ -27,14 +27,14 @@ journal December 31, Year 1
 - @e1 Dr Lease expense | 20,000
 - @e2 Cr Cash | 20,000
 --- @then
-# The second entry moves the balance sheet
+# The second entry moves the lease balances
 journal December 31, Year 1
 - @e3 Dr Lease liability | 14,945
 - @e4 Cr Right-of-use asset | 14,945
 note @trick The same amount comes off both sides ;; And it changes every year
 ```
 
-The income statement is the easy part. An operating lease has a single lease cost, spread evenly over the term. [tot] Five payments of $20,000 come to $100,000. [yr] Over five years, that's $20,000 a year. [e1] So at the end of Year 1, Panda debits lease expense, [e2] and credits cash. But if it stopped there, the balance sheet would never change. [then] So there's a second entry. [e3] It takes $14,945 off the liability, [e4] and the same amount off the asset. [trick] That number is the whole trick to an operating lease, so let's see where it comes from.
+The income statement is the easy part. An operating lease has a single lease cost, spread evenly over the term. [tot] Five payments of $20,000 come to $100,000. [yr] Over five years, that's $20,000 a year. [e1] So at the end of Year 1, Panda debits lease expense, [e2] and credits cash. But if it stopped there, the liability and the asset would never change. [then] So there's a second entry. [e3] It takes $14,945 off the liability, [e4] and the same amount off the asset. [trick] That number is the whole trick to an operating lease, so let's see where it comes from.
 
 ## The plug (plug)
 
@@ -58,7 +58,7 @@ eq @plug $20,000 lease cost | @less - $5,055 interest | @less **= $14,945, a plu
 table Year | Interest, 6% | Amortization | Lease cost | Liability | Asset
 - @s0 Start | | | | $84,247 | $84,247
 - @s1 1 | $5,055 | $14,945 | $20,000 | 69,302 | 69,302
-- @s2 2 | 4,158 | 15,842 | 20,000 | 53,460 | 53,460
+- @s2 2 | 4,158 | @s2p 15,842 | @s2p 20,000 | @s2p 53,460 | @s2p 53,460
 - @s3 3 | 3,208 | 16,792 | 20,000 | 36,668 | 36,668
 - @s3+0.4 4 | 2,200 | 17,800 | 20,000 | 18,868 | 18,868
 - @s5 5 | 1,132 | 18,868 | 20,000 | 0 | 0
@@ -70,7 +70,7 @@ chart h=600 x=1..5 y=0..20000:5000 $ xt="1 Year 1, 2 Year 2, 3 Year 3, 4 Year 4,
 - @flat line dark 1,20000 5,20000 at=2.7,17800 ;; Lease cost, $20,000
 ```
 
-Here's the whole lease. [s0] Both numbers start at $84,247. [s1] Year 1, you've just done. [s2] In Year 2, Panda owes less, so the interest drops to $4,158. The lease cost doesn't change, so the plug has to go up, to $15,842. [s3] It keeps going like that. Less interest, more plug. [s5] And after the fifth payment, both numbers land on zero. [pic] Here's the same thing as a picture. [in] The interest shrinks every year. [am] The plug grows by exactly as much. [flat] And so the total never moves. When the rent is level, like this, the liability and the asset stay equal the whole way down.
+Here's the whole lease. [s0] Both numbers start at $84,247. [s1] Year 1, you've just done. [s2] In Year 2, Panda owes less, so the interest drops to $4,158. The lease cost doesn't change, so the plug [s2p] has to go up, to $15,842. [s3] It keeps going like that. Less interest, more plug. [s5] And after the fifth payment, both numbers land on zero. [pic] Here's the same thing as a picture. [in] The interest shrinks every year. [am] The plug grows by exactly as much. [flat] And so the total never moves. When the rent is level, like this, and there's nothing else to spread, the liability and the asset stay equal the whole way down.
 
 ## What goes into the flat number (cost)
 
@@ -85,7 +85,7 @@ table Suppose that Panda | Amount
 - @c6 (double) Lease cost for Year 1 | $22,200
 ```
 
-That flat number isn't always the rent. It spreads the whole fixed cost of the lease. [c1] Say that the rent is still $100,000, [c2] but Panda also paid a $5,000 commission to get the lease. [c3] Now the total is $105,000, [c4] so the flat cost is $21,000 a year. An incentive from Kodiak would bring it down in the same way. [c5] Then add the rent that depends on use. Panda pays 10 cents a mile, and in Year 1 it drove 12,000 miles. You don't spread that part. It goes in the year it happens. [c6] So Year 1's lease cost is $22,200. The exam likes to put all three in one question.
+That flat number isn't always the rent. It spreads the whole fixed cost of the lease. [c1] Say that the rent is still $100,000, [c2] but Panda also paid a $5,000 commission to get the lease. [c3] Now the total is $105,000, [c4] so the flat cost is $21,000 a year. An incentive from Kodiak would bring it down in the same way. [c5] Then add the rent that depends on use. Panda pays 10 cents a mile, and in Year 1 it drove 12,000 miles. You don't spread that part. It goes in the year it happens. [c6] So Year 1's lease cost is $22,200. One question can use all three.
 
 ## When the rent is not level (uneven)
 
@@ -115,7 +115,7 @@ table tight Year 1 | Liability | Asset
 eq @gap $76,704 - $66,704 | @gap **= $10,000 of accrued rent**
 ```
 
-Now for the version that the exam prefers. Same truck, same $100,000, but Kodiak lets Panda start low. [u1] $10,000 in Year 1, [u2] and $5,000 more each year after that. [flat] The cost is still flat, at $20,000 a year. So in Year 1, Panda has an expense of $20,000, but pays only $10,000. [tab] Watch what that does. [v0] At 6%, these payments are worth $81,796, so that's where both numbers start. [v1] The liability grows with interest, [v2] and the payment brings it down. [v3] For the asset, it's the same plug as always. $20,000, minus the interest. [v4] The liability ends at $76,704, [v5] and the asset ends at $66,704. [gap] They're $10,000 apart, which is exactly the rent that Panda has expensed and hasn't paid. It's called accrued rent.
+Now for a harder version. Same truck, same $100,000, but Kodiak lets Panda start low. [u1] $10,000 in Year 1, [u2] and $5,000 more each year after that. [flat] The cost is still flat, at $20,000 a year. So in Year 1, Panda has an expense of $20,000, but pays only $10,000. [tab] Watch what that does. [v0] At 6%, these payments are worth $81,796, so that's where both numbers start. [v1] The liability grows with interest, [v2] and the payment brings it down. [v3] For the asset, it's the same plug as always. $20,000, minus the interest. [v4] The liability ends at $76,704, [v5] and the asset ends at $66,704. [gap] They're $10,000 apart, which is exactly the rent that Panda has expensed and hasn't paid. It's called accrued rent.
 
 ## Which way the gap goes (gap)
 
@@ -138,10 +138,10 @@ That gives you a shortcut for any year. The asset is the liability, with one adj
 
 ```screen
 # An impairment ends the flat cost
-stack max=53460 The asset, after Year 2
+stack @two max=53460 The asset, after Year 2
 - @fv gray 30000 $30,000 ;; Fair value
 - @loss (hatch) 23460 $23,460 ;; Impairment loss
-stack max=53460 The liability, after Year 2
+stack @two max=53460 The liability, after Year 2
 - @li gray 53460 $53,460 ;; Does not change
 --- @next
 # Now the cost has two parts, and it falls
@@ -152,7 +152,7 @@ table Lease cost for Year 3 | Amount
 note @m4 Front-loaded from here on ;; Year 4's interest is lower, and so is Year 4's cost
 ```
 
-One thing can break the pattern. Go back to the level rent. After two years, both balances are $53,460. Then Panda parks the truck for good. Its lease is tested on its own, and it fails the impairment test. [fv] It's worth only $30,000, [loss] so Panda writes it down, and records a loss of $23,460. [li] But it still owes every payment, so the liability doesn't move. [next] From here on, there's no plug. [m1] The asset is amortized straight-line over the three years left. That's $10,000. [m2] Add the interest on the liability, $3,208, [m3] and the Year 3 cost is $13,208. [m4] In Year 4, Panda will owe less, so the interest is lower, and so is the cost. It isn't flat anymore.
+One thing can break the pattern. Go back to the level rent. [two] After two years, both balances are $53,460. Then Panda parks the truck for good. Its lease is tested on its own, and it fails the impairment test. [fv] The asset is worth only $30,000, [loss] so Panda writes it down, and records a loss of $23,460. [li] But it still owes every payment, so the liability doesn't move. [next] From here on, there's no plug. [m1] The asset is amortized straight-line over the three years left. That's $10,000. [m2] Add the interest on the liability, $3,208, [m3] and the Year 3 cost is $13,208. [m4] In Year 4, Panda will owe less, so the interest is lower, and so is the cost. It isn't flat anymore.
 
 ## The whole thing on one screen (recap)
 
@@ -191,8 +191,8 @@ answers
 - @x3 $64,149 ;; No interest taken out
 ```
 
-[w1] The rent adds up to $100,000, so the lease cost is $25,000 a year. [w2] Interest is 6% of $89,149, or $5,349. [w3] That leaves $19,651 for the asset. [w4] Subtract it, and you're at $69,498. [ok] That's the answer. Now check it with the shortcut. Bear paid $40,000 and expensed $25,000, so it has $15,000 of prepaid rent. [li] The liability is $54,498, [pp] and adding $15,000 gets you to the same place. Now the wrong answers. [x1] $39,498 subtracts the $15,000, as if the cost were ahead. [x2] $54,498 is just the liability. [x3] And $64,149 takes the whole $25,000 off the asset, and forgets that the interest is part of it.
+[w1] The rent adds up to $100,000, so the lease cost is $25,000 a year. [w2] Interest is 6% of $89,149, or $5,349. [w3] That leaves $19,651 for the asset. [w4] Subtract it, and you're at $69,498. [ok] That's the answer. Now check it with the shortcut. Bear paid $40,000 and expensed $25,000, so it has $15,000 of prepaid rent. [li] With the interest added and the payment taken off, the liability is $54,498, [pp] and adding $15,000 gets you to the same place. Now the wrong answers. [x1] $39,498 subtracts the $15,000, as if the cost were ahead. [x2] $54,498 is just the liability. [x3] And $64,149 takes the whole $25,000 off the asset, and forgets that the interest is part of it.
 
 ## Where to go next (outro)
 
-So the interest was there all along. It's just hidden inside a flat number. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll take this same truck and make it a finance lease. The interest comes out into the open, and the expense stops being flat. [date] See you there.
+So the interest was there all along. It's just hidden inside a flat number. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll take an identical truck, and make it a finance lease. The interest comes out into the open, and the expense stops being flat. [date] See you there.

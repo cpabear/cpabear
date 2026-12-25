@@ -27,7 +27,7 @@ Panda Industries leases two trucks from Kodiak, and they're identical. Both leas
 buckets
 - @t7 Truck 7: operating lease ;; Panda is renting
   - @t7 One lease cost
-- @t8 Truck 8: finance lease ;; Panda has, in effect, bought it
+- @t8 Truck 8: finance lease ;; @bt Panda has, in effect, bought it
   - @int Interest on the loan
   - @am Amortization of the asset
 --- @je1
@@ -39,7 +39,7 @@ journal December 31, Year 1
 eq @calc $84,247 × 6% **= $5,055**
 ```
 
-There's one difference between the two contracts. For truck 8, Panda guarantees part of its value at the end. [t7] Truck 7 has no guarantee, so it's an operating lease, like in the last video. [t8] But the guarantee pushes truck 8 over the 90% line, so it's a finance lease. The accounting treats it as if Panda had borrowed money, and bought the truck. [int] So there are two expenses: the interest on the loan, [am] and the cost of using up what you bought. So here's Year 1. [je1] The interest is the same $5,055 as before, [calc] 6% of the opening liability. But this time, it gets its own line. [je2] The rest of the payment comes off the liability, [je3] and the cash goes out.
+There's one difference between the two contracts. For truck 8, Panda guarantees part of its value at the end. [t7] Truck 7 has no guarantee, so it's an operating lease, like in the last video. [t8] But the guarantee pushes truck 8 over the 90% line, so it's a finance lease. Panda doesn't expect to owe anything on the guarantee, so both leases start at the same $84,247. [bt] The accounting treats it as if Panda had borrowed money, and bought the truck. [int] So there are two expenses: the interest on the loan, [am] and the cost of using up what you bought. So here's Year 1. [je1] The interest is the same $5,055 as before, [calc] 6% of the opening liability. But this time, it gets its own line. [je2] The rest of the payment comes off the liability, [je3] and the cash goes out.
 
 ## Its own amortization (amort)
 
@@ -91,7 +91,7 @@ stack max=20000 Truck 8: finance lease
 - @c3 green 14945 $14,945 ;; Financing activities
 ```
 
-Now the cash flow statement. Panda pays $20,000 for each truck. [c1] With the operating lease, all of it is an operating cash outflow. It's rent. [c2] With the finance lease, you split the payment. The interest, $5,055, is still operating. [c3] But the other $14,945 is paying down debt, so it goes in financing activities. That's why truck 8 looked so cheap at the beginning. The cash didn't go away. It moved to a different section.
+Now the cash flow statement. Panda pays $20,000 for each truck. [c1] With the operating lease, all of it is an operating cash outflow. It's rent. [c2] With the finance lease, you split the payment. The interest, $5,055, is still operating. [c3] But the other $14,945 is paying down debt, so it goes in financing activities. That's why truck 8 looked so cheap at the beginning. The cash didn't go away. It just moved.
 
 ## On the balance sheet (sheet)
 

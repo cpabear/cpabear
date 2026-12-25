@@ -11,14 +11,14 @@ links: Accounting for Income Taxes, with practice questions and simulations
 ```screen
 # Grizzly lost $400,000, and gained an asset
 stack max=100000 Deferred tax asset, end of Year 1
-- @a green 100000 $100,000 ;; From a loss of $400,000
+- @a green 100000 $100,000 ;; @a2 From a loss of $400,000
 list
 - @q1 How much of the loss can it use each year?
 - @q2 Will it earn enough to use it at all?
 - @q3 What will the tax rate be by then?
 ```
 
-Grizzly Inc. had a terrible year. It lost $400,000. And because of that loss, [a] it put a $100,000 asset on its balance sheet. That's because a loss this year can lower the taxes of later years. But is it really worth $100,000? That depends on three things. [q1] How much of the loss can Grizzly use each year? [q2] Will it ever earn enough to use it? [q3] And what will the tax rate be when it does? [title] In this video, we'll take that one asset, and look at the three things that can make it smaller. Each one is a question that the exam can ask.
+Grizzly Inc. had a terrible year. It lost $400,000. And because of that loss, [a] it put a $100,000 asset on its balance sheet. [a2] That's because a loss this year can lower the taxes of later years. But is it really worth $100,000? That depends on three things. [q1] How much of the loss can Grizzly use each year? [q2] Will it ever earn enough to use it? [q3] And what will the tax rate be when it does? [title] In this video, we'll take that one asset, and look at the three things that can make it smaller.
 
 ## The loss becomes an asset (loss)
 

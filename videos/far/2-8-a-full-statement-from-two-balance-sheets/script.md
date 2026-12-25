@@ -13,11 +13,11 @@ strip: Investing | Financing | Operating | Cash
 table Sun Bear Co. | Last year | This year
 - @eq Equipment | $300,000 | $380,000
 table
-- @guess Everyone's first guess | [q:~~@wrong $80,000~~]
+- @guess Everyone's first guess | [q:$80,000]
 - @real What it really spent | [g:**$130,000**]
 ```
 
-Sun Bear Co. rents out surfboards. [eq] Last year, its balance sheet had $300,000 of equipment. This year, it has $380,000. So how much did it spend on new equipment? [guess] It's tempting to say $80,000. [real] It really spent $130,000. So if you put $80,000 on the statement of cash flows, [wrong] you'd be wrong, even though you read both balance sheets correctly. [title] In this video, we'll build a full statement of cash flows from two balance sheets and a few facts, and you'll see where numbers like that one come from.
+Sun Bear Co. rents out surfboards. [eq] Last year, its balance sheet had $300,000 of equipment. This year, it has $380,000. So how much did it spend on new equipment? [guess] It's tempting to say $80,000. [real] It really spent $130,000. So if you put $80,000 on the statement of cash flows, you'd be wrong, even though you read both balance sheets correctly. [title] In this video, we'll build a full statement of cash flows from two balance sheets and a few facts, and you'll see where numbers like that one come from.
 
 ## Why it works (why)
 
@@ -158,7 +158,7 @@ Dividends are the one that takes two steps. [beg] Retained earnings started at $
 strip 3
 strip done 3 @tot +$120,000
 # Everything left over is operating
-bridge h=350 max=135 $
+bridge h=320 max=135 $
 - @ni (start) Net income | 80
 - @dep gray Depre- // ciation | +45
 - @gain dark Gain | -6
@@ -189,7 +189,8 @@ statement Operating
 - @o2 (total) From operating | $120,000
 [right]
 statement Total change
-- @i Used in investing | ($104,000)
+- @o2 From operating | $120,000
+- @i Used in investing | (104,000)
 - @f From financing | 10,000
 - @net (total) Increase in cash | $26,000
 - @c1 Cash, January 1 | 40,000

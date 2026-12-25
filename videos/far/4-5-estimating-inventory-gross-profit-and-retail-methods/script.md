@@ -17,8 +17,8 @@ doc Grizzly's records ;; January 1 to August 31
 [right]
 list plain
 - @pct "We make **25%**"
-- @six 25% of **sales**: $60,000
-- @four 25% of **cost**: $44,000
+- @six Of **sales**? $60,000 was there
+- @four Of **cost**? $44,000 was there
 ```
 
 On August 31, a flood wipes out one of Grizzly Inc.'s stores. There's nothing left to count, and the insurance company wants to know how much was in there. [d1] The office still has its records. They show what the store started the year with, [d2] what it bought, [d3] and what it sold. [pct] And the store's manager adds one more thing: we always make 25%. [six] If that means 25% of sales, there was $60,000 of inventory in the store. [four] If it means 25% of cost, there was $44,000. [title] In this video, you'll learn how to work out inventory without counting it, and why that one word is worth $16,000.
@@ -132,7 +132,7 @@ table Yes: before the ratio | No: after it, like a sale | Leave it out
 - @y4 A break-in or fire [q:both] | |
 ```
 
-Real records have a few more lines, and there's one question that sorts them. Does it change the goods that you had to sell? If it does, it goes in before you work out the ratio. [y1] Freight-in adds to cost, and only to cost, because nobody puts freight on a price tag. [y2] Purchase returns come out of both columns. [y3] Purchase discounts come out of cost. [y4] And an abnormal loss, like a break-in, comes out of both. If it doesn't, it comes off the retail column afterward, just like a sale. [z1] That's employee discounts, [z2] and the normal shrinkage that every store has. And sales discounts don't go anywhere. [k1] The customer paid a little less cash, but what's on the shelves didn't change.
+Real records have a few more lines, and there's one question that sorts them. Does it change the goods that you had to sell? If it does, it goes in before you work out the ratio. [y1] Freight-in adds to cost, and only to cost, because nobody puts freight on a price tag. [y2] Purchase returns come out of both columns. [y3] Purchase discounts come out of cost. [y4] And an abnormal loss, like a break-in, comes out of both. If it doesn't, it comes off the retail column afterward, just like a sale. [z1] That's employee discounts, [z2] and the normal shrinkage that every store has. [k1] And sales discounts don't go anywhere. The customer paid a little less cash, but what's on the shelves didn't change.
 
 ## The whole thing on one screen (recap)
 
@@ -173,7 +173,7 @@ answers
 - @w3 $58,500 ;; Takes 25% of sales
 ```
 
-First, find what Polar had. [a1] $80,000 to begin with, [a2] and $320,000 of purchases, less the $6,000 that it sent back. [a3] Freight-in is part of the cost, so add $10,000. [a4] That's $404,000. [a5] Now, the 25% is a markup on cost. So divide the $450,000 of sales by 1.25, and the cost of what was sold is $360,000. That leaves $44,000 in the building. [a6] But the question asks what the fire destroyed, and $8,000 was saved. [ok] So the answer is $36,000. Now the wrong answers. [w1] $42,000 leaves out the purchase returns. [w2] $44,000 is everything that was in the building, saved or not. [w3] And $58,500 treats the markup as 25% of sales. That's the trap from earlier, and it's in here because so many people fall for it.
+First, find what Polar had. [a1] $80,000 to begin with, [a2] and $320,000 of purchases, less the $6,000 that it sent back. [a3] Freight-in is part of the cost, so add $10,000. [a4] That's $404,000. [a5] Now, the 25% is a markup on cost. So divide the $450,000 of sales by 1.25, and the cost of what was sold is $360,000. That leaves $44,000 in the building. [a6] But the question asks what the fire destroyed, and $8,000 was saved. [ok] So the answer is $36,000. Now the wrong answers. [w1] $42,000 leaves out the purchase returns. [w2] $44,000 is everything that was in the building, saved or not. [w3] And $58,500 treats the markup as 25% of sales. That's the trap from earlier.
 
 ## Where to go next (outro)
 

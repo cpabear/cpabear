@@ -104,12 +104,12 @@ buckets
 - @ee Consignee ;; Holds and sells them for the owner
 ```
 
-Next, goods that are sitting on somebody else's shelf. [shop] In December, Panda sent $18,000 of tents to an outdoor shop, on consignment. That means the shop isn't buying them. It's selling them for Panda. [or] Panda is the consignor. It sends the goods, and it keeps title until the shop sells them to somebody. [ee] The shop is the consignee, and it never puts them in its own inventory. So Panda didn't make a sale when it shipped them. [ours] At year-end, none of them have sold, so add the $18,000. Now turn that one around, too. [ware] Remember the $25,000 of sleeping bags in Panda's own warehouse? [theirs] They belong to Kodiak Partners. Panda is selling them for Kodiak, on consignment. The crew counted them, because they were in the building. But this time, Panda is the consignee, so they have to come out.
+Next, goods that are sitting on somebody else's shelf. [shop] In December, Panda sent some tents that cost $18,000 to an outdoor shop, on consignment. That means the shop isn't buying them. It's selling them for Panda. [or] Panda is the consignor. It sends the goods, and it keeps title until the shop sells them to somebody. [ee] The shop is the consignee, and it never puts them in its own inventory. So Panda didn't make a sale when it shipped them. [ours] At year-end, none of them have sold, so add the $18,000. Now turn that one around, too. [ware] Remember the $25,000 of sleeping bags in Panda's own warehouse? [theirs] They belong to Kodiak Partners. Panda is selling them for Kodiak, on consignment. The crew counted them, because they were in the building. But this time, Panda is the consignee, so they have to come out.
 
 ## When title is not enough (control)
 
 ```screen
-# Twice, ask who controls the goods
+# In two deals, ask who controls the goods
 buckets
 - @rep Repurchase agreement
   - @rep1 Panda sells tents, but must buy them back for the same price or more
@@ -135,10 +135,10 @@ bridge h=440 max=350000 $
 - @b3 Tents // on the road | +14,000
 - @b4 Tents // at the shop | +18,000
 - @b5 (total) Panda's // inventory | 337,000
-text @ap The canvas is owed for, too, so **accounts payable** goes up by $30,000
+text @ap If the bill is not on the books yet, **accounts payable** goes up by $30,000
 ```
 
-Now put it all together. [b0] The count was $300,000. [b1] Take out the $25,000 of sleeping bags that belong to Kodiak. [b2] Add the canvas that's on its way in, $30,000. [b3] Add the tents that are on their way out, FOB destination, $14,000. [b4] And add the tents at the shop, $18,000. [b5] That comes to $337,000. Notice the two loads that didn't change anything: the poles coming in FOB destination, and the tents going out FOB shipping point. The exam puts those in to tempt you. And don't forget the other side. If the canvas is Panda's, [ap] then Panda owes the supplier for it, so accounts payable goes up by $30,000, too.
+Now put it all together. [b0] The count was $300,000. [b1] Take out the $25,000 of sleeping bags that belong to Kodiak. [b2] Add the canvas that's on its way in, $30,000. [b3] Add the tents that are on their way out, FOB destination, $14,000. [b4] And add the tents at the shop, $18,000. [b5] That comes to $337,000. Notice the two loads that didn't change anything: the poles coming in FOB destination, and the tents going out FOB shipping point. The exam puts those in to tempt you. [ap] And don't forget the other side. If the canvas is Panda's, then Panda owes the supplier for it. So if that bill isn't on the books yet, accounts payable goes up by $30,000, too.
 
 ## The whole thing on one screen (recap)
 

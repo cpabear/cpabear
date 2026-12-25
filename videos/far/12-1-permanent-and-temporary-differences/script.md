@@ -58,7 +58,7 @@ bridge h=470 $
 - @b0 (start) Book income | 200000
 - @b1 gray Municipal interest | -20000
 - @b2 gray Fine | +10000
-- @b3 Extra tax depreciation | -60000
+- @b3 green Extra tax depreciation | -60000
 - @b4 green Warranty | +10000
 - @b5 (total) Taxable income | 140000
 ```
@@ -77,7 +77,7 @@ table With only the two permanent differences |
 eq @e1 $39,900 ÷ $200,000 | @e2 **= about 20%** | @eff (the effective tax rate)
 ```
 
-Take the permanent ones first. Suppose that those two were all Grizzly had. [p1] It has $200,000 of book income, [p2] but the net $10,000 is never going to be taxed. [p3] So the tax is on $190,000. [p4] At 21%, that's $39,900. [e1] Now compare that with the income that people see in the income statement. [e2] It's about 20%, and not 21%. [eff] That's called the effective tax rate, and permanent differences are what move it. If a question asks why a company's rate isn't the rate in the law, look for something permanent.
+Take the permanent ones first. Suppose that those two were all Grizzly had. [p1] It has $200,000 of book income, [p2] but the net $10,000 is never going to be taxed. [p3] So the tax is on $190,000. [p4] At 21%, that's $39,900. [e1] Now compare that with the income that people see in the income statement. [e2] It's about 20%, and not 21%. [eff] That's called the effective tax rate, and permanent differences move it. If a question asks why a company's rate isn't the rate in the law, look for something permanent.
 
 ## The temporary ones look ahead (temporary)
 

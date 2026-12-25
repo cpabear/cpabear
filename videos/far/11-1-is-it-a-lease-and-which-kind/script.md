@@ -129,7 +129,7 @@ O is for ownership. Does the title pass to Panda by the end of the lease? [ono] 
 
 ```screen
 strip 3
-strip done 3 @yes Yes, 92%
+strip done 3 @nyes Yes, 92%
 # Is Panda paying for nearly all of the truck?
 stack max=100000 Fair value: $100,000
 - @pay gray 84247 $84,247, or 84% ;; Five payments of $20,000, at present value
@@ -140,12 +140,12 @@ note @prom Panda also guarantees $10,000 at the end ;; @full All of it counts in
 eq @sum! $84,247 + $7,473 = $91,720, | @yes! **or 92%**
 ```
 
-N is for ninety percent. Take the present value of the payments, and compare it with what the asset is worth today. Paying for nearly all of the truck is a lot like buying it. [line] The fair value is $100,000, so the line is at $90,000. [pay] The five payments, discounted at 6%, are worth $84,247. That's 84%, so it falls short, and plenty of people stop right there. But remember the last line of the contract. [prom] Panda guarantees that the truck will be worth $10,000 at the end. If it's worth less, Panda makes up the difference. [full] For this test, you count the whole guarantee, even though Panda expects a truck worth $30,000, and expects to owe nothing. [guar] At present value, the guarantee adds $7,473. [sum] Together, that's $91,720, [yes] or 92% of the fair value. So N is a yes, and Panda has a finance lease. Just don't carry that guarantee into the liability. The liability counts only what Panda expects to owe.
+N is for ninety percent. Take the present value of the payments, and compare it with what the asset is worth today. Paying for nearly all of the truck is a lot like buying it. [line] The fair value is $100,000, so the line is at $90,000. [pay] The five payments, discounted at 6%, are worth $84,247. That's 84%, so it falls short, and plenty of people stop right there. [prom] But remember the last line of the contract. Panda guarantees that the truck will be worth $10,000 at the end. If it's worth less, Panda makes up the difference. [full] For this test, you count the whole guarantee, even though Panda expects a truck worth $30,000, and expects to owe nothing. [guar] At present value, the guarantee adds $7,473. [sum] Together, that's $91,720, [yes] or 92% of the fair value. So [nyes] N is a yes, and Panda has a finance lease. Just don't carry that guarantee into the liability. The liability counts only what Panda expects to owe.
 
 ## E: economic life (e)
 
 ```screen
-strip 4
+strip 4 @eco
 strip done 4 @no No, 50%
 # How much of its remaining life does Panda use?
 blocks 10 ;; Today | The lease ends | Worn out
@@ -154,7 +154,7 @@ eq @five 5 ÷ 10 years | @no **= 50%** | @need  [q:and the line is 75%]
 note @skip Skip this test for an old asset ;; When a lease begins in about the last 25% of the asset's life
 ```
 
-One yes is enough, so you could stop there. But a question can turn on any of the five, so let's finish. E is for economic life. Does the lease cover the major part of the life the asset has left? [five] Panda has the truck for five of its 10 remaining years. [no] That's 50%, [need] and the usual line is 75%, so E is a no. For a used truck, count the years it has left, and not the years it had when it was new. [skip] And if the lease begins near the end of the asset's life, commonly the last 25%, skip this test altogether.
+One yes is enough, so you could stop there. But a question can turn on any of the five, so let's finish. [eco] E is for economic life. Does the lease cover the major part of the life the asset has left? [five] Panda has the truck for five of its 10 remaining years. [no] That's 50%, [need] and the usual line is 75%, so E is a no. For a used truck, count the years it has left, and not the years it had when it was new. [skip] And if the lease begins near the end of the asset's life, commonly the last 25%, skip this test altogether.
 
 ## S: specialized asset (s)
 
@@ -168,7 +168,7 @@ cards
 note @verdict Truck 7 is a finance lease ;; @without Without the guarantee, it would be an operating lease.
 ```
 
-Last one. S is for specialized. When the lease is over, does the asset have any other use to its owner? [plain] Truck 7 is a normal truck. Somebody else can drive it the next day, [sno] so S is a no. [odd] It would be a yes if Kodiak had built something so unusual that only Panda could ever use it. [verdict] So that's four times no, and once yes. Truck 7 is a finance lease. [without] Take away the guarantee, and the same truck, at the same price, is an operating lease. Both kinds go on the balance sheet. The kind of lease decides how the cost shows up in the income statement.
+Last one. S is for specialized. When the lease is over, does the asset have any other use to its owner? [plain] Truck 7 is a normal truck. Somebody else can drive it the next day, [sno] so S is a no. [odd] It would be a yes if Kodiak had built something so unusual that only Panda could ever use it. [verdict] So that's four no's, and one yes. Truck 7 is a finance lease. [without] Take away the guarantee, and the same truck, at the same price, is an operating lease. Both kinds go on the balance sheet. The kind of lease decides how the cost shows up in the income statement.
 
 ## The whole thing on one screen (recap)
 

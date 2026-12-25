@@ -17,8 +17,8 @@ svg h=400
 <g data-at="n2"><text x="860" y="194" style="font-size:44px">Work in process</text><text x="1540" y="194" style="font-size:44px" text-anchor="end">110,000</text></g>
 <g data-at="n3"><text x="860" y="260" style="font-size:44px">Finished goods</text><text x="1540" y="260" style="font-size:44px" text-anchor="end">180,000</text></g>
 <g data-at="n4"><line x1="1310" y1="282" x2="1540" y2="282" style="stroke:var(--text);stroke-width:3" /><text x="860" y="348" style="font-size:44px" font-weight="600">Total</text><text x="1540" y="348" style="font-size:44px" text-anchor="end" font-weight="600">$380,000</text></g>
-<g data-at="circ" data-hide="1"><ellipse cx="594" cy="114" rx="140" ry="40" fill="none" style="stroke:var(--text);stroke-width:5" /></g>
-<g data-at="circ" data-hide="1"><ellipse cx="1446" cy="333" rx="140" ry="40" fill="none" style="stroke:var(--text);stroke-width:5" /></g>
+<g data-at="circ" data-hide="1"><ellipse cx="579" cy="114" rx="140" ry="40" fill="none" style="stroke:var(--text);stroke-width:5" /></g>
+<g data-at="circ" data-hide="1"><ellipse cx="1435" cy="333" rx="140" ry="40" fill="none" style="stroke:var(--text);stroke-width:5" /></g>
 ```
 
 Bruin Co. makes rocking chairs, and this is a draft of its financial statements. [bs] The balance sheet says it has $400,000 of inventory. Now turn to the note about inventory. [n1] Raw materials, $90,000. [n2] Work in process, $110,000. [n3] Finished goods, $180,000. [n4] The total is $380,000. [circ] It's the same company, the same date, and the same inventory. So one of these is wrong. [title] In this video, you'll learn what the main notes have to say, and how to check them against the statements. And we'll find out where that $20,000 went.
@@ -131,7 +131,7 @@ svg h=470
 [left 46]
 doc Note 3 ;; Inventories
 - @fix Finished goods | $180,000
-- @doc2 (hl@dhl) After a write-down of | $20,000
+- @doc2 (hl@dhl) Written down by | $20,000
 [right]
 journal Never recorded
 - @e1 Dr Cost of goods sold | 20,000

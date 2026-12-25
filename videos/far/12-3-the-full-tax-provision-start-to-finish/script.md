@@ -21,7 +21,7 @@ note @n2 $74,550 ;; The tax on its tax return
 note @n3 $79,800 ;; Neither of those
 ```
 
-Bear Co. made $400,000 before tax, [inc] and the tax rate is 21%. [tax] So what goes on this line? [n1] You could take 21% of $400,000, and write $84,000. [n2] Or you could look at the tax return, which says that Bear owes $74,550. [n3] But the right answer is $79,800, and it isn't either one. [title] In this video, we'll build that number from the beginning. It takes one worksheet, and it ends with one journal entry. Most tax questions ask for one piece of it.
+Bear Co. made $400,000 before tax, [inc] and the tax rate is 21%. [tax] So what goes on this line? [n1] You could take 21% of $400,000, and write $84,000. [n2] Or you could look at the tax return, which says that Bear owes $74,550. [n3] But the right answer is $79,800, and it isn't either one. [title] In this video, we'll build that number from the beginning. It takes one worksheet, and it ends with one journal entry.
 
 ## This year's column (current)
 
@@ -100,15 +100,15 @@ One more thing about that payable. Companies don't wait until the end of the yea
 
 ```screen
 # Only permanent differences change the total
-table Check it in one line |
+table Bear Co., Year 3 |
 - @k1 Book income | $400,000
 - @k2 Municipal bond interest | (20,000)
 - @k3 (total) Taxed sooner or later | $380,000
 - @k4 (double) Total tax expense, at 21% | $79,800
-note @k5 Why it works ;; Temporary differences only move tax between years
+note @k5 Why it works ;; @k6 Temporary differences only move tax between years
 ```
 
-Here's a way to check your answer in ten seconds. [k1] Take the book income, [k2] and adjust it for the permanent differences only. [k3] That's $380,000. [k4] Times 21%, and there it is, $79,800. If a question wants only the total expense, this might be all you need. [k5] It works because the temporary differences only move tax from one year to another. What they take out of one column, they put in the other. That does need the tax rate to stay the same, and we'll get to that in the next video.
+Here's a way to check your answer in ten seconds. [k1] Take the book income, [k2] and adjust it for the permanent differences only. [k3] That's $380,000. [k4] Times 21%, and there it is, $79,800. If a question wants only the total expense, this might be all you need. [k5] It works because the temporary differences [k6] only move tax from one year to another. What they take out of one column, they put in the other. That does need the tax rate to stay the same, and we'll get to that in the next video.
 
 ## Where the tax goes (intraperiod)
 
@@ -118,7 +118,7 @@ statement Bear Co. ;; Income Statement, Year 3
 - @m1 Income before income taxes | $400,000
 - @m2 Income tax expense | (79,800)
 - @m3 (total) Income from continuing operations | 320,200
-- @m4 Discontinued operations, net of $10,500 tax | (39,500)
+- @m4 Discontinued operations, net of $10,500 tax | @m4b (39,500)
 - @m5 (double) Net income | $280,700
 --- @m6
 # Other comprehensive income carries its own, too
@@ -129,7 +129,7 @@ table A gain on bonds available for sale |
 note @m7 Intraperiod tax allocation ;; The tax follows whatever caused it
 ```
 
-Last thing. That $79,800 is only the tax on Bear's continuing operations. [m1] Suppose that in the same year, it also lost $50,000 on a business that it's getting rid of. That loss saves $10,500 of tax. Where does the saving go? [m2] Not up here, in tax expense. [m3] Continuing operations carry only their own tax. [m4] The saving goes with the loss, so the discontinued operations show up as $39,500, net of tax. [m5] Then you get to net income. [m6] Other comprehensive income works that way, too. Say that Bear has a $30,000 gain on some bonds that are available for sale. [m8] The $6,300 of deferred tax comes out of the gain, [m9] and never touches income tax expense. [m7] The name for this is intraperiod tax allocation. It just means that the tax follows whatever caused it.
+Last thing. That $79,800 is only the tax on Bear's continuing operations. [m1] Suppose that in the same year, it also lost $50,000 on a business that it's getting rid of. [m4] That loss saves $10,500 of tax. Where does the saving go? [m2] Not up here, in tax expense. [m3] Continuing operations carry only their own tax. The saving goes with the loss, so the discontinued operations show up as [m4b] $39,500, net of tax. [m5] Then you get to net income. [m6] Other comprehensive income works that way, too. Say that Bear has a $30,000 gain on some bonds that are available for sale. [m8] The $6,300 of deferred tax comes out of the gain, [m9] and never touches income tax expense. [m7] The name for this is intraperiod tax allocation. It just means that the tax follows whatever caused it.
 
 ## The whole path (recap)
 
@@ -172,4 +172,4 @@ Use the same two columns. [w1] Start with $900,000. [w2] The bond interest is ne
 
 ## Where to go next (outro)
 
-One worksheet, two columns, and one entry. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you work through a whole year and record the entry. [next] In the next video, we'll find out what happens when a deferred tax asset isn't worth what it says, or when Congress changes the rate. [date] See you there.
+One worksheet, two columns, and one entry. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you work through a whole year and record the entry. It uses a loss carryforward, so watch the next video before you try it. [next] That's where we'll find out what happens when a deferred tax asset isn't worth what it says, or when Congress changes the rate. [date] See you there.

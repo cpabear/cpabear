@@ -30,7 +30,7 @@ table How cost is measured | The test
 - @t2 LIFO, and the // retail inventory method | Lower of cost // or **market**
 ```
 
-Inventory starts out at cost. But things happen to goods on a shelf. They get damaged, they go out of date, or their prices just fall. [w0] And you shouldn't carry inventory at more than you can get back by selling it. So at year-end, you test it. The test depends on how the company measures cost. [t1] If it uses FIFO, or average cost, or almost anything else, it's the lower of cost and net realizable value, or NRV. [t2] If it uses LIFO, or the retail inventory method, it's an older test, the lower of cost or market. They sound the same, and they aren't. So on the exam, before you look at any prices, find the method. Let's take the easier one first.
+Inventory starts out at cost. But things happen to goods on a shelf. They get damaged, they go out of date, or their prices just fall. [w0] And you shouldn't carry inventory at more than you can get back by selling it. So at year-end, you test it. The test depends on how the company measures cost. [t1] If it uses FIFO, or average cost, or almost anything else, it's the lower of cost and net realizable value, or NRV. [t2] If it uses LIFO, or the retail inventory method, which is in the next video, it's an older test, the lower of cost or market. They sound the same, and they aren't. So on the exam, before you look at any prices, find the method. Let's take the easier one first.
 
 ## What will it really bring in? (nrv)
 
@@ -38,7 +38,7 @@ Inventory starts out at cost. But things happen to goods on a shelf. They get da
 # NRV is what is left after the selling is done
 stack max=40 Cub's speakers cost $40 each
 - @n0 gray 40 $40
-stack max=40 They will sell for $36, after $6 of boxes and shipping
+stack max=40 They will sell for $36, and boxes and shipping take $6
 - @n3 green 30 $30 ;; NRV
 - @n1 (hatch) 6 $6
 text @low The lower one goes on the balance sheet: **$30**
@@ -78,7 +78,7 @@ table | Cost | NRV | Lower
 text @bad Comparing only the totals would hide a $10,000 loss
 ```
 
-Watch how a question tells you to group things, too. Say that Cub tests each product separately. [p1] The speakers cost $40,000, and their NRV is $30,000. [q1] Use $30,000. [p2] It also has cameras that cost $25,000, and their NRV is $45,000. [q2] Those stay at $25,000. [p3] Now look at the totals. [bad] If you compared $65,000 of cost with $75,000 of NRV, you'd say that everything is fine. But the profit on the cameras hasn't happened yet, and it can't cover the loss on the speakers. [p4] So the answer is $55,000.
+Watch how a question tells you to group things, too. Go back to the end of Year 1, and say that Cub tests each product separately. [p1] The speakers cost $40,000, and their NRV is $30,000. [q1] Use $30,000. [p2] It also has cameras that cost $25,000, and their NRV is $45,000. [q2] Those stay at $25,000. [p3] Now look at the totals. [bad] If you compared $65,000 of cost with $75,000 of NRV, you'd say that everything is fine. But the profit on the cameras hasn't happened yet, and it can't cover the loss on the speakers. [p4] So the answer is $55,000.
 
 ## A ceiling and a floor (market)
 
@@ -160,7 +160,7 @@ answers
 - @x3 $60,000 ;; Brings the old cost back
 ```
 
-Panda uses FIFO, so the test is the lower of cost and NRV. [s1] The lanterns cost $60,000. [s2] But at the end of Year 1, they were written down to $52,000, and from then on, that's their cost. [s3] A year later, NRV is $58,000. [s4] The question also gives you a replacement cost of $50,000, and with FIFO, you don't use it. [ok] So compare $52,000 with $58,000, and the lower one is $52,000. The lanterns don't move. Now the wrong answers. [x1] $50,000 is that replacement cost. It would only matter for LIFO or the retail method. [x2] $58,000 writes the lanterns back up, and annual statements can't do that. [x3] And $60,000 goes all the way back to the original cost, as if the write-down never happened. So when a question mentions last year's write-down, that's the first number to write on your scratch paper.
+Panda uses FIFO, so the test is the lower of cost and NRV. [s1] The lanterns cost $60,000. [s2] But at the end of Year 1, they were written down to $52,000, and from then on, that's their cost. [s3] A year later, NRV is $58,000. [s4] The question also gives you a replacement cost of $50,000, and with FIFO, you don't use it. [ok] So compare $52,000 with $58,000, and the lower one is $52,000. The lanterns don't move. Now the wrong answers. [x1] $50,000 is that replacement cost. It would only matter for LIFO or the retail method. [x2] $58,000 writes the lanterns back up, and annual statements can't do that. [x3] And $60,000 goes all the way back to the original cost, as if the write-down never happened. So when a question mentions last year's write-down, start from the new cost, not the old one.
 
 ## Where to go next (outro)
 

@@ -1,0 +1,681 @@
+1
+00:00:00,600 --> 00:00:06,146
+Panda Industries buys a bond
+at its face value, $100,000.
+
+2
+00:00:06,146 --> 00:00:08,703
+Over the next year, interest rates go up,
+
+3
+00:00:08,703 --> 00:00:12,426
+and the bond's value drops to $80,000.
+
+4
+00:00:12,426 --> 00:00:18,346
+So how much of that $20,000 does
+Panda report as a loss in net income?
+
+5
+00:00:18,346 --> 00:00:19,866
+It could be all of it.
+
+6
+00:00:19,866 --> 00:00:21,546
+It could be none of it.
+
+7
+00:00:21,546 --> 00:00:25,626
+And both of those can be
+right, for the very same bond.
+
+8
+00:00:25,626 --> 00:00:28,375
+In this video, you'll
+learn the three questions
+
+9
+00:00:28,375 --> 00:00:30,946
+that pick the method for any investment.
+
+10
+00:00:30,946 --> 00:00:35,008
+Together they make a map, and we'll
+use it for the next four videos.
+
+11
+00:00:35,708 --> 00:00:38,567
+The first question is always the same.
+
+12
+00:00:38,727 --> 00:00:40,647
+What did the company buy?
+
+13
+00:00:40,647 --> 00:00:43,726
+If it's a government
+bond, a corporate bond,
+
+14
+00:00:43,726 --> 00:00:46,167
+or commercial paper, it's debt.
+
+15
+00:00:46,167 --> 00:00:49,847
+Panda is a lender, and
+somebody owes it money.
+
+16
+00:00:49,847 --> 00:00:52,407
+If it's stock, it's equity.
+
+17
+00:00:52,407 --> 00:00:54,687
+Nobody owes Panda anything.
+
+18
+00:00:54,687 --> 00:00:56,887
+It owns a piece of a company.
+
+19
+00:00:56,887 --> 00:01:01,847
+That split matters, because the second
+question isn't the same for both.
+
+20
+00:01:01,847 --> 00:01:06,087
+For debt, the question is what
+Panda plans to do with it.
+
+21
+00:01:06,087 --> 00:01:09,607
+A bond pays back a set
+amount on a set date.
+
+22
+00:01:09,607 --> 00:01:12,247
+So if Panda is going
+to wait for that date,
+
+23
+00:01:12,247 --> 00:01:14,967
+the price along the way
+doesn't matter much.
+
+24
+00:01:14,967 --> 00:01:17,567
+Stock has no date like that.
+
+25
+00:01:17,567 --> 00:01:22,519
+For stock, the question is how much
+influence Panda has over the company.
+
+26
+00:01:23,219 --> 00:01:24,461
+Take debt first.
+
+27
+00:01:24,461 --> 00:01:29,501
+There are three plans, and Panda has
+to pick one when it buys the bond.
+
+28
+00:01:29,501 --> 00:01:33,181
+Trading means that it wants a
+quick profit from the price.
+
+29
+00:01:33,181 --> 00:01:37,901
+Available for sale means that it'll
+hold the bond, but it may sell.
+
+30
+00:01:37,901 --> 00:01:42,701
+And held to maturity means that it'll
+keep the bond until it's paid back.
+
+31
+00:01:42,701 --> 00:01:45,501
+That last one is the hardest to earn.
+
+32
+00:01:45,501 --> 00:01:50,221
+Panda has to really intend to hold
+it, and it has to be able to.
+
+33
+00:01:50,221 --> 00:01:54,621
+If it would sell the bond to raise
+cash, then it's available for sale.
+
+34
+00:01:54,621 --> 00:01:59,181
+Now go back to the bond that fell
+to $80,000, and try all three.
+
+35
+00:01:59,181 --> 00:02:02,981
+As a trading security, it's on
+the balance sheet at fair value,
+
+36
+00:02:02,981 --> 00:02:06,701
+and the whole $20,000
+loss goes in net income.
+
+37
+00:02:06,701 --> 00:02:09,309
+Panda bought it to profit from the price,
+
+38
+00:02:09,309 --> 00:02:11,661
+so every move in the price counts.
+
+39
+00:02:11,661 --> 00:02:14,621
+Available for sale is at fair value too.
+
+40
+00:02:14,621 --> 00:02:18,861
+But the loss goes to other
+comprehensive income, or OCI.
+
+41
+00:02:18,861 --> 00:02:20,434
+It stays out of net income,
+
+42
+00:02:20,434 --> 00:02:24,141
+because Panda might hold the
+bond until the price comes back.
+
+43
+00:02:24,141 --> 00:02:29,901
+And held to maturity stays at amortized
+cost, which is still $100,000.
+
+44
+00:02:29,901 --> 00:02:34,621
+Panda is waiting to be paid in full,
+so it doesn't record the drop at all.
+
+45
+00:02:34,621 --> 00:02:37,341
+That's how both answers can be right.
+
+46
+00:02:37,341 --> 00:02:39,261
+One more thing about that drop.
+
+47
+00:02:39,261 --> 00:02:40,948
+It came from interest rates,
+
+48
+00:02:40,948 --> 00:02:44,221
+and Panda still expects
+to collect every dollar.
+
+49
+00:02:44,221 --> 00:02:46,381
+A credit loss is different.
+
+50
+00:02:46,381 --> 00:02:49,741
+That's when Panda expects to
+collect less than it's owed.
+
+51
+00:02:49,741 --> 00:02:53,198
+A credit loss reaches net
+income in all three categories,
+
+52
+00:02:53,198 --> 00:02:55,803
+and the next two videos show you how.
+
+53
+00:02:56,503 --> 00:02:58,903
+Now the other side of the map: equity.
+
+54
+00:02:58,903 --> 00:03:01,583
+How much influence does Panda have?
+
+55
+00:03:01,583 --> 00:03:05,143
+The first clue is how much
+of the company it owns.
+
+56
+00:03:05,143 --> 00:03:10,183
+Under 20%, it usually can't
+tell the company what to do.
+
+57
+00:03:10,183 --> 00:03:14,983
+So the stock is at fair value, and
+every change goes in net income.
+
+58
+00:03:14,983 --> 00:03:19,638
+If the stock has no ready market
+price, there's an alternative,
+
+59
+00:03:19,638 --> 00:03:21,463
+and that's in video 6.4.
+
+60
+00:03:21,463 --> 00:03:27,143
+From 20% to 50%, we presume that
+Panda has significant influence.
+
+61
+00:03:27,143 --> 00:03:30,423
+That means a real say, but not control.
+
+62
+00:03:30,583 --> 00:03:32,167
+It uses the equity method,
+
+63
+00:03:32,167 --> 00:03:35,303
+and records its share of
+what the company earns.
+
+64
+00:03:35,303 --> 00:03:39,463
+Above 50%, we presume
+that Panda has control.
+
+65
+00:03:39,463 --> 00:03:43,463
+Then it consolidates, and the
+two companies report as one.
+
+66
+00:03:43,703 --> 00:03:45,463
+Did you notice what's missing?
+
+67
+00:03:45,463 --> 00:03:46,663
+The plan.
+
+68
+00:03:46,823 --> 00:03:49,831
+Panda could promise to keep
+that stock for ten years,
+
+69
+00:03:49,831 --> 00:03:51,623
+and nothing would change.
+
+70
+00:03:51,783 --> 00:03:56,103
+Stock can't be available for sale,
+and it can't be held to maturity.
+
+71
+00:03:56,103 --> 00:03:58,823
+The exam likes to offer you both.
+
+72
+00:03:58,823 --> 00:04:01,143
+Be careful with the percentages, too.
+
+73
+00:04:01,143 --> 00:04:04,663
+They're where you start, but
+the facts can overrule them.
+
+74
+00:04:04,823 --> 00:04:07,383
+Say that Panda owns 15%.
+
+75
+00:04:07,383 --> 00:04:09,123
+It also has seats on the board,
+
+76
+00:04:09,123 --> 00:04:12,023
+and the company depends
+on Panda's technology.
+
+77
+00:04:12,183 --> 00:04:18,103
+That's significant influence, so use
+the equity method, even under 20%.
+
+78
+00:04:18,103 --> 00:04:20,062
+Now say that Panda owns 25%,
+
+79
+00:04:20,062 --> 00:04:24,423
+but the company has fought off
+every attempt to influence it.
+
+80
+00:04:24,423 --> 00:04:28,183
+The presumption fails, and
+Panda is back to fair value.
+
+81
+00:04:28,343 --> 00:04:31,103
+Watch for the other
+signs of influence, too.
+
+82
+00:04:31,103 --> 00:04:33,626
+Panda might help set
+the company's policies,
+
+83
+00:04:33,626 --> 00:04:37,165
+do a lot of business with it,
+or share managers with it.
+
+84
+00:04:37,865 --> 00:04:42,220
+The third question is quick, but
+it can overrule the other two.
+
+85
+00:04:42,220 --> 00:04:45,420
+Did the company elect
+the fair value option?
+
+86
+00:04:45,420 --> 00:04:48,694
+It can choose to measure an
+investment at fair value,
+
+87
+00:04:48,694 --> 00:04:51,260
+generally on the day it first records it.
+
+88
+00:04:51,260 --> 00:04:56,420
+From then on, every change goes in
+net income, whatever the plan was.
+
+89
+00:04:56,420 --> 00:04:59,540
+Without the election, you
+use the map as usual.
+
+90
+00:04:59,540 --> 00:05:03,340
+Panda can elect it for one
+bond, and not for the next one.
+
+91
+00:05:03,340 --> 00:05:05,839
+It works for any of the
+three kinds of debt,
+
+92
+00:05:05,839 --> 00:05:08,505
+and it can take the place
+of the equity method,
+
+93
+00:05:08,505 --> 00:05:10,460
+though not of consolidation.
+
+94
+00:05:10,620 --> 00:05:12,460
+But there's no way back.
+
+95
+00:05:12,460 --> 00:05:16,900
+Once Panda elects it, that
+investment stays at fair value.
+
+96
+00:05:16,900 --> 00:05:20,380
+So on the exam, ask this question first.
+
+97
+00:05:20,380 --> 00:05:23,926
+If there's an election, the
+plan doesn't matter anymore.
+
+98
+00:05:24,626 --> 00:05:25,923
+Let's practice.
+
+99
+00:05:25,923 --> 00:05:29,923
+I'll name an investment, and
+you say the method before I do.
+
+100
+00:05:30,163 --> 00:05:33,746
+Bonds that Panda wants
+to resell within days.
+
+101
+00:05:34,846 --> 00:05:35,886
+Trading.
+
+102
+00:05:36,046 --> 00:05:39,080
+Bonds that it would
+sell if it needed cash.
+
+103
+00:05:40,180 --> 00:05:41,940
+Available for sale.
+
+104
+00:05:41,940 --> 00:05:45,460
+It has no plan to sell yet, but it might.
+
+105
+00:05:45,860 --> 00:05:49,981
+3% of a listed company,
+to keep for ten years.
+
+106
+00:05:51,081 --> 00:05:53,699
+Fair value, in net income.
+
+107
+00:05:53,699 --> 00:05:56,259
+The ten years are there to fool you.
+
+108
+00:05:56,259 --> 00:05:58,385
+30% of a supplier.
+
+109
+00:05:59,485 --> 00:06:02,351
+The equity method, unless
+the facts say that
+
+110
+00:06:02,351 --> 00:06:05,044
+Panda's influence isn't significant.
+
+111
+00:06:05,204 --> 00:06:08,032
+And 80% of a competitor.
+
+112
+00:06:09,132 --> 00:06:10,717
+Consolidate it.
+
+113
+00:06:11,417 --> 00:06:13,874
+Here's the whole map, from the top.
+
+114
+00:06:14,034 --> 00:06:16,834
+Did the company elect
+the fair value option?
+
+115
+00:06:16,834 --> 00:06:20,754
+If it did, you're done: fair
+value, through net income.
+
+116
+00:06:20,914 --> 00:06:23,474
+If it didn't, ask what it bought.
+
+117
+00:06:23,634 --> 00:06:26,274
+For debt, ask about the plan.
+
+118
+00:06:26,274 --> 00:06:29,314
+Trading is at fair value,
+through net income.
+
+119
+00:06:29,314 --> 00:06:33,154
+Available for sale is at
+fair value, through OCI.
+
+120
+00:06:33,154 --> 00:06:36,434
+And held to maturity is at amortized cost.
+
+121
+00:06:36,594 --> 00:06:39,314
+For equity, ask about influence.
+
+122
+00:06:39,314 --> 00:06:43,154
+If it isn't significant, use
+fair value, through net income.
+
+123
+00:06:43,154 --> 00:06:45,714
+If it is, use the equity method.
+
+124
+00:06:45,714 --> 00:06:48,349
+And if there's control, consolidate.
+
+125
+00:06:49,049 --> 00:06:51,289
+Now you try one from the book.
+
+126
+00:06:51,289 --> 00:06:54,604
+Bear Co. buys some bonds,
+makes an election,
+
+127
+00:06:54,604 --> 00:06:57,609
+and has second thoughts a year later.
+
+128
+00:06:57,609 --> 00:07:01,529
+Watch out, because some of the
+facts don't change the answer.
+
+129
+00:07:01,689 --> 00:07:04,028
+Stop the video here, and work it out.
+
+130
+00:07:12,728 --> 00:07:14,800
+Look for the election first.
+
+131
+00:07:14,800 --> 00:07:17,116
+Bear made one when it bought the bonds,
+
+132
+00:07:17,116 --> 00:07:19,800
+so they're at fair value
+from the first day.
+
+133
+00:07:19,800 --> 00:07:23,080
+It also intends to hold
+them until they mature.
+
+134
+00:07:23,080 --> 00:07:27,600
+That would matter for held to
+maturity, but not after the election.
+
+135
+00:07:27,600 --> 00:07:31,400
+And in Year 2, the board
+votes for amortized cost.
+
+136
+00:07:31,400 --> 00:07:35,240
+That changes nothing, because
+the election can't be reversed.
+
+137
+00:07:35,240 --> 00:07:39,680
+So the bonds stay at fair value,
+and the change goes in net income.
+
+138
+00:07:40,320 --> 00:07:42,080
+Now the wrong answers.
+
+139
+00:07:42,080 --> 00:07:46,800
+Amortized cost because of Bear's
+intent is the held-to-maturity answer.
+
+140
+00:07:46,800 --> 00:07:48,560
+It skips the election.
+
+141
+00:07:48,560 --> 00:07:51,599
+Amortized cost because
+of the vote lets Bear
+
+142
+00:07:51,599 --> 00:07:53,840
+undo the election, and it can't.
+
+143
+00:07:53,840 --> 00:07:58,160
+And fair value through OCI is
+the available-for-sale answer.
+
+144
+00:07:58,160 --> 00:08:01,323
+Under the election, the
+change goes in net income.
+
+145
+00:08:02,023 --> 00:08:03,023
+That's the map.
+
+146
+00:08:03,023 --> 00:08:06,133
+The full chapter is free on cpabear.com,
+
+147
+00:08:06,133 --> 00:08:09,663
+along with practice
+questions and simulations.
+
+148
+00:08:09,663 --> 00:08:13,212
+In the next video, we'll take
+the first two stops on it,
+
+149
+00:08:13,212 --> 00:08:16,903
+trading and available for sale,
+with the entries for each.
+
+150
+00:08:16,903 --> 00:08:17,919
+See you there.

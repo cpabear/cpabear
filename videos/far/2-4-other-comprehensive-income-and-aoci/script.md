@@ -145,9 +145,7 @@ doc One statement
 - (total) Comprehensive income | 209,000
 [right]
 doc Income statement
-- @f2 Revenues | 900,000
-- Expenses | (700,000)
-- (total) Net income | 200,000
+- @f2 (total) Net income | 200,000
 doc Statement of comprehensive income
 - @f2 Net income | 200,000
 - Other comprehensive income | 9,000

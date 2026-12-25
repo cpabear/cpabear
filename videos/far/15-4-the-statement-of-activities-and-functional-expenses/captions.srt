@@ -1,0 +1,560 @@
+1
+00:00:00,600 --> 00:00:05,718
+Last year, Kodiak Heart
+Fund spent $500,000.
+
+2
+00:00:05,718 --> 00:00:09,238
+78 cents of every dollar
+went to its mission.
+
+3
+00:00:09,238 --> 00:00:12,278
+Or maybe it was 71 cents.
+
+4
+00:00:12,278 --> 00:00:14,638
+Nothing about the spending is different.
+
+5
+00:00:14,638 --> 00:00:18,318
+It all depends on how the
+fund labels one mailing.
+
+6
+00:00:18,318 --> 00:00:20,518
+So which number can it report?
+
+7
+00:00:20,518 --> 00:00:24,118
+Donors look at that
+number, so there's a rule.
+
+8
+00:00:24,118 --> 00:00:27,965
+In this video, we'll build the
+fund's statement of activities,
+
+9
+00:00:27,965 --> 00:00:32,274
+sort every expense two ways, and
+then come back to that mailing.
+
+10
+00:00:32,974 --> 00:00:34,641
+Here's the fund's year.
+
+11
+00:00:34,641 --> 00:00:39,601
+It received $500,000 of
+gifts with no restrictions.
+
+12
+00:00:39,601 --> 00:00:44,481
+One donor gave $150,000
+for free heart screenings,
+
+13
+00:00:44,481 --> 00:00:47,701
+and by the end of the
+year the fund had spent
+
+14
+00:00:47,701 --> 00:00:50,081
+$90,000 of that on screenings.
+
+15
+00:00:50,081 --> 00:00:55,921
+Its investments earned $20,000, after
+fees, and no donor restricted that.
+
+16
+00:00:55,921 --> 00:00:59,681
+And all of its expenses came to $500,000.
+
+17
+00:00:59,681 --> 00:01:01,554
+That includes the screenings.
+
+18
+00:01:02,254 --> 00:01:06,574
+Now build the statement, with
+one column for each class.
+
+19
+00:01:06,574 --> 00:01:09,934
+The $500,000 goes in the first column,
+
+20
+00:01:09,934 --> 00:01:16,054
+and the gift for screenings goes
+in the second, all $150,000 of it.
+
+21
+00:01:16,054 --> 00:01:19,974
+That's $650,000 of contributions.
+
+22
+00:01:19,974 --> 00:01:24,894
+The investment return is
+$20,000, without restrictions.
+
+23
+00:01:24,894 --> 00:01:30,494
+Now the line that people forget: net
+assets released from restrictions.
+
+24
+00:01:30,494 --> 00:01:33,981
+The fund spent $90,000
+the way the donor asked,
+
+25
+00:01:33,981 --> 00:01:37,054
+so that part of the restriction is met.
+
+26
+00:01:37,054 --> 00:01:41,454
+Take $90,000 out of the second
+column, and put it in the first.
+
+27
+00:01:41,454 --> 00:01:45,134
+In total, it's zero,
+because it isn't new money.
+
+28
+00:01:45,134 --> 00:01:51,214
+That's $610,000 in the first
+column, and $60,000 in the second.
+
+29
+00:01:51,214 --> 00:01:57,294
+Then take off the expenses, all
+$500,000, and all in the first column.
+
+30
+00:01:57,294 --> 00:02:02,456
+Net assets went up by $110,000
+without restrictions,
+
+31
+00:02:02,456 --> 00:02:07,240
+by $60,000 with them,
+and by $170,000 in all.
+
+32
+00:02:07,940 --> 00:02:11,538
+Why does the second column
+never have an expense?
+
+33
+00:02:11,538 --> 00:02:13,218
+Follow the gift.
+
+34
+00:02:13,218 --> 00:02:17,058
+$150,000 came in with a restriction.
+
+35
+00:02:17,058 --> 00:02:20,589
+As the fund pays for screenings,
+the restriction is met,
+
+36
+00:02:20,589 --> 00:02:22,418
+so the money is released.
+
+37
+00:02:22,418 --> 00:02:26,098
+By the time it's an expense,
+it isn't restricted anymore.
+
+38
+00:02:26,098 --> 00:02:30,818
+What's left, $60,000, waits
+for next year's screenings.
+
+39
+00:02:31,058 --> 00:02:33,538
+So the exam sets a trap.
+
+40
+00:02:33,538 --> 00:02:38,738
+It puts the $90,000 of screenings in
+the second column, next to the gift.
+
+41
+00:02:38,738 --> 00:02:42,178
+That looks right, and it's always wrong.
+
+42
+00:02:42,338 --> 00:02:44,018
+Do it in this order.
+
+43
+00:02:44,178 --> 00:02:49,021
+First release the money, then record
+the expense in the first column.
+
+44
+00:02:49,721 --> 00:02:53,081
+Now open up that $500,000.
+
+45
+00:02:53,081 --> 00:02:57,561
+A not-for-profit has to show
+its expenses two ways at once.
+
+46
+00:02:57,561 --> 00:03:02,956
+The rows are what kind of cost it
+was: salaries, supplies, printing,
+
+47
+00:03:02,956 --> 00:03:04,921
+rent, depreciation.
+
+48
+00:03:04,921 --> 00:03:06,201
+That's nature.
+
+49
+00:03:06,201 --> 00:03:09,001
+The columns are what the money was for.
+
+50
+00:03:09,001 --> 00:03:10,281
+That's function.
+
+51
+00:03:10,281 --> 00:03:14,841
+Program is the mission: the screenings,
+and the nurses who do them.
+
+52
+00:03:14,841 --> 00:03:17,454
+Management and general is the back office,
+
+53
+00:03:17,454 --> 00:03:20,041
+like accounting and human resources.
+
+54
+00:03:20,041 --> 00:03:22,921
+And fundraising is asking for money.
+
+55
+00:03:23,081 --> 00:03:25,641
+One cost can belong to all three.
+
+56
+00:03:25,641 --> 00:03:30,601
+The rent is $60,000, and it's
+split by who uses the space.
+
+57
+00:03:30,601 --> 00:03:35,154
+Both ways, it adds up to the $500,000
+on the statement of activities,
+
+58
+00:03:35,154 --> 00:03:37,801
+and that's a quick check on the exam.
+
+59
+00:03:37,801 --> 00:03:43,001
+Program is $390,000 out of $500,000.
+
+60
+00:03:43,001 --> 00:03:44,933
+There's our 78 cents.
+
+61
+00:03:45,633 --> 00:03:48,033
+So what about that mailing?
+
+62
+00:03:48,033 --> 00:03:49,873
+Look at the printing line again.
+
+63
+00:03:49,873 --> 00:03:54,033
+It's one letter, and it cost $50,000.
+
+64
+00:03:54,033 --> 00:03:57,313
+It tells people to test their
+blood pressure every week,
+
+65
+00:03:57,313 --> 00:03:59,473
+and to see a doctor if it's high.
+
+66
+00:03:59,473 --> 00:04:00,913
+That's the mission.
+
+67
+00:04:00,913 --> 00:04:03,393
+And at the bottom, it asks for money.
+
+68
+00:04:03,393 --> 00:04:04,913
+That's fundraising.
+
+69
+00:04:05,153 --> 00:04:09,953
+When one activity does both, its
+costs are called joint costs.
+
+70
+00:04:10,193 --> 00:04:14,914
+The fund figures that 70% of
+the letter is health advice,
+
+71
+00:04:14,914 --> 00:04:20,433
+so $35,000 went to program, and the
+other $15,000 went to fundraising.
+
+72
+00:04:20,593 --> 00:04:25,060
+But it can only split the cost if
+the mailing passes three tests.
+
+73
+00:04:25,760 --> 00:04:27,721
+The first test is purpose.
+
+74
+00:04:27,721 --> 00:04:32,222
+The mailing has to ask people to do
+something that helps the mission,
+
+75
+00:04:32,222 --> 00:04:34,921
+and testing your blood pressure does.
+
+76
+00:04:34,921 --> 00:04:37,081
+The second is audience.
+
+77
+00:04:37,081 --> 00:04:39,801
+Who got the letter, and why them?
+
+78
+00:04:39,801 --> 00:04:43,561
+It passes if they were chosen
+because they need the message.
+
+79
+00:04:43,561 --> 00:04:47,241
+If they were chosen because
+they're likely to give, it fails.
+
+80
+00:04:47,401 --> 00:04:49,561
+And the third is content.
+
+81
+00:04:49,561 --> 00:04:53,721
+The letter has to call for that
+action, not just ask for money.
+
+82
+00:04:53,721 --> 00:04:55,712
+This letter went to adults over 60,
+
+83
+00:04:55,712 --> 00:04:58,361
+because they're the ones
+who need the advice.
+
+84
+00:04:58,361 --> 00:05:00,041
+So it passes.
+
+85
+00:05:00,041 --> 00:05:04,521
+But say that the fund had mailed the
+very same letter to its past donors.
+
+86
+00:05:04,521 --> 00:05:08,841
+Now the audience test fails,
+and it only takes one.
+
+87
+00:05:08,841 --> 00:05:12,921
+Before, program was $390,000.
+
+88
+00:05:12,921 --> 00:05:16,921
+Now the $35,000 moves over to fundraising.
+
+89
+00:05:16,921 --> 00:05:22,801
+Program drops to $355,000,
+or 71 cents of every dollar,
+
+90
+00:05:22,801 --> 00:05:27,908
+and fundraising goes
+from $40,000 to $75,000.
+
+91
+00:05:27,908 --> 00:05:29,801
+The health advice didn't change.
+
+92
+00:05:29,801 --> 00:05:31,407
+The mailing list did.
+
+93
+00:05:32,107 --> 00:05:33,766
+Here it is on one screen.
+
+94
+00:05:33,766 --> 00:05:39,286
+Put each gift and each return in the
+right column, by donor restriction.
+
+95
+00:05:39,286 --> 00:05:43,286
+When a restriction is met, release
+the money to the first column.
+
+96
+00:05:43,286 --> 00:05:46,406
+Expenses are always in the first column.
+
+97
+00:05:46,406 --> 00:05:50,113
+Then sort those expenses
+by function and by nature,
+
+98
+00:05:50,113 --> 00:05:53,046
+and make sure that both
+give you the same total.
+
+99
+00:05:53,046 --> 00:05:58,135
+And joint costs can be split only if
+the activity passes all three tests.
+
+100
+00:05:58,835 --> 00:06:00,913
+Now you try one from the book.
+
+101
+00:06:00,913 --> 00:06:03,343
+It's a mailing, it does two jobs,
+
+102
+00:06:03,343 --> 00:06:06,593
+and there's a percentage in the question.
+
+103
+00:06:06,593 --> 00:06:10,273
+Before you use the percentage,
+check the three tests.
+
+104
+00:06:10,273 --> 00:06:12,813
+Stop the video here, and work it out.
+
+105
+00:06:21,513 --> 00:06:23,247
+Run the three tests.
+
+106
+00:06:23,247 --> 00:06:27,527
+The letter asks parents to read
+to their children every day.
+
+107
+00:06:27,527 --> 00:06:31,407
+That can pass the purpose test,
+and the content test, too.
+
+108
+00:06:31,407 --> 00:06:33,647
+But look at the audience.
+
+109
+00:06:33,647 --> 00:06:38,180
+Bruin picked these people only because
+they'd given to similar charities,
+
+110
+00:06:38,180 --> 00:06:40,567
+not because they have young children.
+
+111
+00:06:40,567 --> 00:06:44,127
+That fails, and one failure is enough.
+
+112
+00:06:44,127 --> 00:06:47,087
+So none of it is a program expense.
+
+113
+00:06:47,087 --> 00:06:50,847
+All $90,000 is fundraising.
+
+114
+00:06:50,847 --> 00:06:52,847
+Now the wrong answers.
+
+115
+00:06:52,847 --> 00:06:55,724
+$36,000 takes 40% of the cost,
+
+116
+00:06:55,724 --> 00:06:59,887
+and that's right only
+if the mailing passes.
+
+117
+00:06:59,887 --> 00:07:05,927
+$54,000 takes the other 60%, which
+isn't even the educational part.
+
+118
+00:07:05,927 --> 00:07:09,277
+And $90,000 calls the
+whole mailing a program,
+
+119
+00:07:09,277 --> 00:07:12,101
+even though it asks for donations.
+
+120
+00:07:12,801 --> 00:07:17,260
+So that's how one mailing can move
+the number donors care about.
+
+121
+00:07:17,260 --> 00:07:20,050
+The full chapter is free on cpabear.com,
+
+122
+00:07:20,050 --> 00:07:23,660
+along with practice
+questions and simulations.
+
+123
+00:07:23,660 --> 00:07:27,907
+In the next video, we'll take a trial
+balance that balances perfectly,
+
+124
+00:07:27,907 --> 00:07:30,460
+and find eight things wrong with it.
+
+125
+00:07:30,460 --> 00:07:31,544
+See you there.

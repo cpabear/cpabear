@@ -142,10 +142,10 @@ stack max=459000 At December 31, Year 3
 - @v2 green 115000 $115,000 ;; LIFO reserve
 list
 - @w1 LIFO reserve ;; Inventory at FIFO, or at current cost, less inventory at LIFO
-- @w2 LIFO conformity rule ;; LIFO on the tax return means LIFO in the financial statements, too
+- @w2 LIFO conformity rule ;; LIFO on the tax return means ==@w3 LIFO in the financial statements, too==
 ```
 
-Two more terms, and they're quick ones. [v1] The balance sheet says $344,000, but at today's prices, those goods cost $459,000. [v2] That gap, $115,000, is the LIFO reserve. [w1] It's inventory at FIFO, or at current cost, less inventory at LIFO. LIFO companies commonly disclose it, so that you can see how old their costs are. [w2] The other one is the LIFO conformity rule. When prices are rising, LIFO reports the least income, and that's nice to have on a tax return. The catch is that a company that uses LIFO for its federal taxes has to use it in its financial statements, too. It can't show the IRS one story and its investors another.
+Two more terms, and they're quick ones. [v1] The balance sheet says $344,000, but at today's prices, those goods cost $459,000. [v2] That gap, $115,000, is the LIFO reserve. [w1] It's inventory at FIFO, or at current cost, less inventory at LIFO. LIFO companies commonly disclose it, so that you can see how far their costs are behind today's. [w2] The other one is the LIFO conformity rule. When prices are rising, LIFO reports the least income, and that's nice to have on a tax return. The catch is that a company that uses LIFO for its federal taxes has to use it [w3] in its financial statements, too. It can't show the IRS one story and its investors another.
 
 ## The whole thing on one screen (recap)
 
