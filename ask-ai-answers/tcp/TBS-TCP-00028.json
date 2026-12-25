@@ -3,45 +3,45 @@
   "hash": "52df81e7b9a3",
   "answers": [
     {
-      "id": "TBS-TCP-00028.tbs-concept.v1",
+      "id": "TBS-TCP-00028.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A state can tax a corporation's net income only if it has nexus, and then only its share of that income.\n\n- **P.L. 86-272.** This federal law bars a net income tax on a seller of goods whose only in-state activity is soliciting orders approved and shipped from outside. It does not cover a gross receipts tax.\n- **Apportionment.** Business income is split by each state's factors.\n- **Allocation.** Nonbusiness income goes wholly to one state.\n- **Throwback.** State M counts a sale as its own if the destination state cannot tax the seller's net income.\n\nSo a service team in State P can change more than State P's tax. See [Apportionment](/tcp/entity-tax-planning/tax-planning-for-c-corporations#apportionment).",
+      "text": "A state may tax an out-of-state company only if the company has enough connection with it, called nexus, and then only on the state's fair share of the income. So there are always two questions: can this state impose this tax, and how much income does its formula reach?\n\n- **Nexus.** Property or employees in a state create it. Many states also claim it from sales alone, once they pass a dollar threshold.\n- **P.L. 86-272.** This federal law overrides the state's own standard. It bars a net income tax on a seller of goods whose only activity in the state is soliciting orders that are approved and filled from outside. It covers net income taxes only, and the protection ends when the company does more than solicit.\n- **Business income is apportioned.** A formula splits it among the states. Some use sales alone. Others average sales, payroll, and property, and rented property is counted at eight times its annual rent.\n- **Nonbusiness income is allocated.** It goes whole to one state: rent to the state where the building is, and dividends to the commercial domicile, the place from which the company is managed.\n- **Throwback.** Goods are normally sourced to the state of delivery. If that state cannot tax the seller, a throwback state counts the sale as its own, so that the income does not escape tax everywhere.\n\nThe states are connected by that last rule. A change in what Ardent does in one state can change its tax in another, so compare total tax before and after, not one state alone. Look at what employees do in each state, what kind of tax it is, and which factors the formula uses. See [Apportionment](/tcp/entity-tax-planning/tax-planning-for-c-corporations#apportionment).",
       "followups": [
-        "How can a company manage nexus to save state tax?",
-        "What does a throwout rule do?",
-        "Why does a throwback rule exist?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00028.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Nexus now (first table, B2, B3, B4).** State N has property and staff, so Ardent is taxed for physical presence beyond solicitation. In State P, soliciting is protected by P.L. 86-272. The gross receipts tax still applies, because $6,000,000 of sales exceeds $500,000.\n2. **With the team (B5).** Installing and repairing goes beyond solicitation, so State P's income tax applies.\n3. **State M income (second table, B2).** State P cannot tax Ardent's net income now, so State M throws those sales back to itself. Its factor is $12,000,000 ÷ $20,000,000 = 60%. Then 60% × $5,000,000 + $200,000 dividends = $3,200,000.\n4. **State N (B3, B4).** Average sales of 40%, payroll of 25%, and property of 25% to get 30.00%. The property factor uses original cost plus 8 × rent and omits the investment building: ($1,000,000 + 8 × $250,000) ÷ ($10,000,000 + 8 × $250,000) = 25%. Income is 30% × $5,000,000 + $300,000 rent = $1,800,000.\n5. **Proposed State M tax (third table, B2).** Throwback ends, so the factor is 30%. The tax is 7% × (30% × $5,000,000 + $200,000) = $119,000.\n6. **Proposed State P tax (B3).** Its sales factor is 30%, so the tax is 9% × $1,500,000 = $135,000.\n7. **Net change (B4).** Today's taxes are 7% × $3,200,000 = $224,000 in State M and 6% × $1,800,000 = $108,000 in State N, or $332,000. State N stays at $108,000. The new total is $119,000 + $108,000 + $135,000 = $362,000, an increase of $30,000.",
-      "followups": [
-        "Why does State N's tax stay the same?",
-        "Why is the gross receipts tax not protected?",
-        "When does moving payroll change a state's share?"
+        "How does a throwout rule differ from throwback?",
+        "How are sales of services assigned to states?",
+        "Why do most states now use a single sales factor?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00028.tbs-exhibits.v2",
-      "preset": "tbs-exhibits",
-      "text": "**State Tax Summary.** For each tax, check the nexus standard and whether it is on net income. For amounts, use each state's factor formula and rate, State M's throwback rule, and the notes on how property and nonbusiness income are measured.\n\n**Apportionment Data.** Every state's formula uses the sales row. Payroll and property matter only where the state uses three factors. Decide which of the cost, book value, rent, and investment building lines belong in the property factor.\n\n**Income Summary.** Treat business income separately from the two nonbusiness items, and check where each nonbusiness item is allocated. The note on the office building tells you how it is used.\n\n**Email from Chief Financial Officer.** This gives what Ardent does in each state now, which drives nexus, and what the service team would do. The stated assumptions about sales, total payroll, and property limit what changes.",
+      "id": "TBS-TCP-00028.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **State N income tax now (first table, B2).** The CFO's email says Ardent owns equipment, leases a warehouse, and has 12 employees there. Choose **Subject to the tax: physical presence beyond solicitation**.\n2. **State P income tax now (B3).** Sales of $6,000,000 are far above State P's $500,000 threshold, so its own rule would reach Ardent. But the only activity there is soliciting orders for goods, which are approved in and shipped from State M. Federal law wins: **Not subject to the tax: protected by P.L. 86-272**.\n3. **State P gross receipts tax now (B4).** P.L. 86-272 covers only net income taxes, so it gives no help here. Choose **Subject to the tax: sales exceed the economic nexus threshold**.\n4. **State P income tax with the team (B5).** Installing and repairing valves is more than soliciting orders, so the protection ends: **Subject to the tax: physical presence beyond solicitation**.\n5. **State M taxable income (second table, B2).** State P cannot tax Ardent's income now, so State M throws back those sales: ($6,000,000 + $6,000,000) ÷ $20,000,000 = 60%. Then 60% × $5,000,000 = $3,000,000, plus the $200,000 of dividends allocated to State M, where Ardent is managed: **$3,200,000**. Forgetting throwback gives 30% and $1,700,000.\n6. **State N percentage (B3).** Average three factors. Sales: $8,000,000 ÷ $20,000,000 = 40%. Payroll: $1,000,000 ÷ $4,000,000 = 25%. Property, at original cost plus eight times rent: ($1,000,000 + $2,000,000) ÷ ($10,000,000 + $2,000,000) = 25%. Leave out the investment building, which is not used in the business. (40 + 25 + 25) ÷ 3 = **30.00**.\n7. **State N taxable income (B4).** 30% × $5,000,000 = $1,500,000, plus the $300,000 of rent from the building in State N: **$1,800,000**.\n8. **State M tax with the team (third table, B2).** State P can now tax Ardent, so throwback stops and the factor falls to $6,000,000 ÷ $20,000,000 = 30%. Taxable income is $1,500,000 + $200,000 = $1,700,000, and the tax is 7% × $1,700,000 = **$119,000**. Moving payroll out of State M does nothing by itself, because State M counts only sales.\n9. **State P tax with the team (B3).** Its sales factor is also 30%: $1,500,000 × 9% = **$135,000**. No nonbusiness income belongs to State P.\n10. **Net change (B4).** Now: 7% × $3,200,000 = $224,000 in State M and 6% × $1,800,000 = $108,000 in State N, or $332,000. State N's three factors do not change, so its tax stays the same. With the team: $119,000 + $108,000 + $135,000 = $362,000. The change is $362,000 - $332,000 = **$30,000**, an increase, because income taxed at 7% through throwback is now taxed at 9%.",
       "followups": [
-        "How do single sales factor states apportion income?",
-        "Why do single sales factors matter for planning?",
-        "How can a corporation avoid a throwback rule?"
+        "What if State M used a throwout rule instead?",
+        "What if State M had no throwback rule at all?",
+        "What if State N also used a single sales factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00028.tbs-exhibits.v3",
+      "preset": "tbs-exhibits",
+      "text": "**State Tax Summary.** This has the rules for every answer.\n\n- **Nexus and other taxes.** For the first table, read the standard for the tax named in the row. State P has two taxes, so ask of each whether it is a tax on net income.\n- **Rates and formulas.** Note which states use sales alone and which one averages three factors.\n- **Note 1.** It says how to value owned and rented property and which state gets each kind of nonbusiness income.\n- **Note 2.** State M's throwback rule depends on whether another state can tax Ardent's net income, so your answers in the first table feed the amounts. Test it once for today and once with the service team.\n\n**Apportionment Data.** This supplies the factors.\n\n- **Sales.** Every state's formula needs this row.\n- **Payroll and property.** Decide which state's formula uses them, and skip them for the others.\n- **Two values for owned property.** Note 1 of the first exhibit tells you which one to use.\n- **Warehouse rent.** It must be converted before it joins the property factor, in the numerator and in the denominator.\n- **Office building.** Decide from how it is used whether it belongs in the factor.\n\n**Income Summary.** Keep the three lines apart. Only business income goes through the formulas. Assign the dividends and the rent to one state each, then add each to that state's taxable income. The $5,500,000 total is not the base for any formula.\n\n**Email from Chief Financial Officer.** This has the facts about what Ardent does in each state.\n\n- **First paragraph.** Use it for nexus as Ardent operates now. For State P, look at what the salespeople do and where orders are approved and shipped. The headquarters location settles the commercial domicile.\n- **Second paragraph.** Decide whether the technicians' work is still solicitation. What stays unchanged tells you which factors to leave alone.\n- **The $600,000 of payroll.** Before you use it, check whether the states it moves between count payroll.",
+      "followups": [
+        "When is gain on selling a building business income?",
+        "Why might a company avoid nexus in a high-tax state?",
+        "Can transfer prices between affiliates shift income among states?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00028.tbs-concept": 1,
-    "TBS-TCP-00028.tbs-steps": 2,
-    "TBS-TCP-00028.tbs-exhibits": 2
+    "TBS-TCP-00028.tbs-concept": 2,
+    "TBS-TCP-00028.tbs-steps": 3,
+    "TBS-TCP-00028.tbs-exhibits": 3
   }
 }

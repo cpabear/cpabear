@@ -3,45 +3,45 @@
   "hash": "6a61080c3da2",
   "answers": [
     {
-      "id": "TBS-TCP-00078.tbs-concept.v1",
+      "id": "TBS-TCP-00078.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A partner can leave by selling to the other partners or by being bought out by the partnership, and the same cash can be taxed differently.\n\n- **Sale.** The gain is the cash plus the debt the partner is freed from, less outside basis. The part from untaxed receivables is ordinary, and the rest is capital.\n- **Buyout.** Payments for the partner's share of property are a distribution, taxed as capital gain above basis. Other payments are ordinary income to the partner and reduce the other partners' income.\n- **Service firms.** For a general partner where capital is not a material income-producing factor, receivables are in the second group. So is goodwill, unless the agreement provides for it.\n\nCheck what Cobblewick's agreement says before you classify each payment to Zadie.\n\nSee [Payments to a Retiring or Deceased Partner (§736)](/tcp/entity-tax-planning/tax-planning-for-partnerships#payments-to-a-retiring-or-deceased-partner-736).",
+      "text": "A partner who leaves can sell the interest to the other partners or be bought out by the partnership. The cash may be the same, but the law sees a sale in the first case and a set of payments in the second, and the kind of income can differ.\n\n- **Sale of the interest.** The amount realized is the cash plus the share of partnership debt the seller is freed from. Gain is that amount less outside basis, which already includes the same debt.\n- **Hot assets.** Part of the gain comes from income that has not been taxed yet, such as a cash-method firm's receivables. Section 751 makes that part ordinary, so a partner cannot turn it into capital gain by selling. The rest is capital.\n- **Buyout by the partnership.** Section 736 splits the payments. Those for the partner's share of property are a distribution, which produces capital gain only when money, including debt relief, exceeds basis. Any other payment is ordinary income to the one who leaves, and it reduces the income of those who stay.\n- **Receivables and goodwill.** Which group they fall in depends on three things: whether the retiring partner is a general partner, whether capital is a material income-producing factor in the business, and, for goodwill, whether the agreement provides for a payment.\n\nThe two sides want opposite results. The one who leaves prefers payments for property, and those who stay prefer payments that lower their own income. So the wording of the agreement is worth money.\n\nFor Cobblewick, split Zadie's share asset by asset, and check the facts about the firm and Article 9 before you name the character of each part. See [Payments to a Retiring or Deceased Partner (§736)](/tcp/entity-tax-planning/tax-planning-for-partnerships#payments-to-a-retiring-or-deceased-partner-736).",
       "followups": [
-        "What basis do the buying partners take in the interest?",
-        "Which assets produce ordinary income when an interest is sold?",
-        "How do these rules differ when capital is a material factor?"
+        "Which other assets besides receivables are hot assets?",
+        "Can a sale at a loss still produce ordinary income?",
+        "When does a liquidating distribution produce a loss?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00078.tbs-steps.v1",
+      "id": "TBS-TCP-00078.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"Your amount realized would be ...\"** Debt that Zadie is freed from counts as well as cash. Zadie's share of the note is $90,000 ÷ 3 = $30,000, so change this to $310,000, the cash plus the share of the note.\n2. **\"Your gain would be $190,000.\"** Keep the original text. The gain is the amount realized less the basis of the interest, $310,000 - $120,000 = $190,000.\n3. **\"All of the gain ...\"** The receivables have not been taxed yet, so Zadie's third is ordinary: $180,000 ÷ 3 = $60,000 of ordinary income. The rest is long-term capital gain. Choose the version that says so.\n4. **\"If the firm buys you out ...\"** Keep the original text. This is a service firm, Zadie is a general partner, and the agreement does not mention goodwill. Both the $60,000 for receivables and the $90,000 for goodwill are ordinary, or $150,000.\n5. **\"The rest would be a distribution ...\"** The rest is $130,000 of cash plus the $30,000 of debt, or $160,000. Less the $120,000 basis, the long-term capital gain is $40,000.\n6. **\"Ansgar and Mirela would each report ...\"** Keep the original text. The ordinary payments reduce their income, and $150,000 ÷ 2 = $75,000.\n7. **\"The two proposals would cost you the same ...\"** The sale costs $60,000 × 35% + $130,000 × 20% = $47,000. The buyout costs $150,000 × 35% + $40,000 × 20% = $60,500. So the buyout costs $13,500 more federal income tax than the sale.\n8. **\"Amending Article 9 ...\"** If the agreement provides for goodwill, the $90,000 becomes capital gain. Say that this would bring Zadie's tax down to what the sale would cost.\n9. **\"You could also put off the tax ...\"** Delete the text. A partnership interest cannot be exchanged tax-free, because like-kind treatment covers only real property.",
+      "text": "1. **\"Your amount realized would be ...\"** Debt that a partner is freed from counts like cash. Zadie's third of the note on the balance sheet is $90,000 ÷ 3 = $30,000, so choose **$310,000, the cash plus the share of the note**. Only that share counts, not the whole $90,000.\n2. **\"Your gain would be $190,000.\"** Keep the original text. $310,000 - $120,000 = $190,000. The basis includes the share of the note, so the amount realized must include it too. Leaving it out gives $160,000.\n3. **\"All of the gain ...\"** The firm uses the cash method, so its receivables have a basis of zero and have never been taxed. Zadie's third is $180,000 ÷ 3 = $60,000. Choose **$60,000 of ordinary income, and the rest long-term capital gain**. The rest is $130,000. In a sale, goodwill the firm created is capital.\n4. **\"If the firm buys you out ...\"** Keep the original text. Zadie is a general partner, and the firm earns its fees from people's work, not capital. So payments for receivables are ordinary, and so are payments for goodwill, because Article 9 does not mention goodwill: $60,000 + $270,000 ÷ 3 = $150,000.\n5. **\"The rest would be a distribution ...\"** The rest of the cash is $280,000 - $150,000 = $130,000, and the debt relief adds $30,000: $160,000. Less the $120,000 basis, the gain is **$40,000**, Zadie's third of the land's $120,000 of appreciation. Leaving out the note gives $10,000.\n6. **\"Ansgar and Mirela would each report ...\"** Keep the original text. The $150,000 that is ordinary to Zadie comes out of the income of the two equal partners who stay: $150,000 ÷ 2 = $75,000 each. The $130,000 for property gives them no deduction.\n7. **\"The two proposals would cost you the same ...\"** Income is $190,000 either way, but the mix differs. Sale: 35% × $60,000 + 20% × $130,000 = $21,000 + $26,000 = $47,000. Buyout: 35% × $150,000 + 20% × $40,000 = $52,500 + $8,000 = $60,500. Choose **the buyout costs $13,500 more**.\n8. **\"Amending Article 9 ...\"** If the agreement provides for goodwill, the $90,000 becomes a payment for property. Zadie then has $60,000 of ordinary income and $130,000 of capital gain, as in the sale. Choose the revision that **brings the tax down to what the sale would cost**. The receivables stay ordinary, and the other partners lose a $90,000 reduction, so not everyone gains.\n9. **\"You could also put off the tax ...\"** Choose **[Delete Text]**. Like-kind treatment covers only real property, so no deadline or intermediary can make a partnership interest qualify.",
       "followups": [
-        "What do the other partners lose if the agreement is amended?",
-        "Would a section 754 election help the partners who stay?",
-        "Can a seller of an interest report the gain in installments?"
+        "What if surveying needed expensive equipment and much capital?",
+        "What if the buyers paid Zadie over five years?",
+        "What would a section 754 election do for the buyers?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00078.tbs-exhibits.v1",
+      "id": "TBS-TCP-00078.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Projected Balance Sheet.** Take one-third of each asset's value and basis. Compare the two for each asset to see where Zadie's gain comes from, and ask which of that income has never been taxed. The note matters too, because Zadie is freed from a share of it. The lines on the election and on recapture tell you which complications to leave out.\n\n**Two Proposals.** The cash is the same in both, so look at who pays and what the payment is for. The release from the bank note applies to both. The equal shares afterward are for the sentence on what Ansgar and Mirela would report. The new bank loan changes no answer.\n\n**Partnership Agreement and Facts.** Check the letter's buyout paragraph against Article 9, the kind of partner Zadie is, and the source of the firm's income. Use Zadie's basis for both gains, and the two tax rates for the paragraph that compares the proposals. The date Zadie joined the firm is for the holding period.",
+      "text": "**Projected Balance Sheet.** This shows where Zadie's gain comes from. Take one-third of each line.\n\n- **Value against basis.** Go down the assets and mark those worth more than their basis. For each, ask whether the income has been taxed before and what kind of income it would be. The heading says which accounting method the firm uses, which explains one of the zeros.\n- **Bank note.** Zadie's share matters to both proposals, so decide where it enters each computation.\n- **The sentences below the table.** The missing election and the lack of recapture keep two complications out.\n\n**Two Proposals.** This gives the terms side by side.\n\n- **Who pays.** This decides which set of rules applies, so read it before you look at the cash.\n- **What it pays for.** In the buyout, the payment is made up of a share of each asset less a share of the note. You need that split to give each part its character.\n- **Release from the note.** It applies in both.\n- **Afterward.** The two partners who stay are equal, which you need for the sentence about their income. The new bank loan changes no answer.\n\n**Partnership Agreement and Facts.** This supplies the facts that settle the character of the buyout, and the rates.\n\n- **Article 9.** Read what it says and what it leaves out. The partners' power to amend it matters for one passage in the last paragraph.\n- **Kind of partner and source of the firm's fees.** Test both against the rule for service firms.\n- **Zadie's basis.** Use it once in each proposal, and notice that it already includes a share of the note.\n- **Rates.** For the comparison, multiply each kind of income by its own rate. Do not stop at total income.\n- **2011.** The year Zadie joined settles the holding period, not the character of every part of the gain.",
       "followups": [
-        "How does partnership debt enter a partner's gain?",
-        "Why does it matter how the firm earns its income?",
-        "What counts as a partner's outside basis?"
+        "Do the same buyout rules apply after a partner's death?",
+        "Does a partner's departure end the partnership for tax purposes?",
+        "Which items can a seller report on the installment method?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00078.tbs-concept": 1,
-    "TBS-TCP-00078.tbs-steps": 1,
-    "TBS-TCP-00078.tbs-exhibits": 1
+    "TBS-TCP-00078.tbs-concept": 2,
+    "TBS-TCP-00078.tbs-steps": 2,
+    "TBS-TCP-00078.tbs-exhibits": 2
   }
 }

@@ -3,45 +3,45 @@
   "hash": "716fbe83626d",
   "answers": [
     {
-      "id": "TBS-TCP-00071.tbs-concept.v1",
+      "id": "TBS-TCP-00071.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A loss is worth the tax rate on the gain it offsets, and only if the wash sale rule does not take the loss away.\n\n- **Netting.** Short-term losses offset short-term gains first, and long-term losses offset long-term gains first. What is left on one side then offsets the other.\n- **Rates.** Short-term gains are taxed like wages. Long-term gains have lower rates. The 3.8% net investment income tax can apply on top of both.\n- **Wash sales.** A loss is disallowed to the extent identical shares are bought within 30 days before or after the sale. Purchases by a spouse or in an IRA count.\n\nThe Brandvolds have gains of both kinds, so each loss needs a holding period and a check for purchases near the sale date. Shares that have gained value keep their old basis when given to a child.\n\nSee [Which Loss to Harvest](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#which-loss-to-harvest).",
+      "text": "A capital loss has no fixed value. It saves the tax rate on whatever gain it offsets, so the same dollar of loss can be worth much more in one place than in another, and nothing if a rule takes it away.\n\n- **Netting.** Short-term losses first offset short-term gains, and long-term losses first offset long-term gains. Only a net loss left in one group crosses over to the other.\n- **Rates.** Short-term gain is taxed at ordinary rates. Long-term gain has lower rates that depend on taxable income, and ordinary income fills the brackets first. At high incomes, the 3.8% net investment income tax is added to both.\n- **Holding period.** Long-term means held for more than one year, so exactly one year is not enough.\n- **Wash sales.** A loss is disallowed to the extent that identical shares are bought within 30 days before or after the sale. The rule looks at the taxpayer, the taxpayer's spouse, and their IRAs. If only some of the shares are replaced, only that part of the loss is lost.\n- **Gifts of shares.** A gift is not a sale. For shares that have gained value, the recipient takes over the giver's basis and holding period and pays tax at the recipient's own rate. Shares that have lost value follow a different basis rule when they are later sold at a loss, so look at winners and losers separately.\n\nThe Brandvolds have gains of both kinds this year. For each block, decide first whether the loss is allowed, then which gain it meets, and last what rate that gain bears. See [Which Loss to Harvest](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#which-loss-to-harvest).",
       "followups": [
-        "How long must I wait to buy the shares back?",
-        "When is a long-term loss more useful than a short-term loss?",
-        "What happens to a loss disallowed by a wash sale?"
+        "How much net capital loss can offset wages?",
+        "When does it pay to harvest gains instead?",
+        "How soon can a client buy back shares sold at a gain?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00071.tbs-steps.v1",
+      "id": "TBS-TCP-00071.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Corriden (B2, C2).** No shares were bought near the sale, so the loss is $46,000 - $28,000 = $18,000. The shares were held less than a year, so it is a short-term capital loss.\n2. **Tresk (B3, C3).** Averill's IRA bought 500 shares 15 days before the sale, which replaces every share sold. The loss allowed is 0, so the character is no loss allowed for 2026.\n3. **Velmara (B4, C4).** The loss is $41,000 - $30,000 = $11,000. On December 10, the shares have been held one day less than a year, so it is a short-term capital loss.\n4. **Alderbrook (B5, C5).** The loss is $72,000 - $47,000 = $25,000, or $25 a share. The dividend bought 100 shares 10 days earlier, so $2,500 is disallowed. The other $22,500 is a long-term capital loss.\n5. **Tax saved by the four sales (second table, B2).** The $29,000 of short-term losses offsets gain taxed at 35% + 3.8% = 38.8%, which saves $11,252. Ordinary income alone passes $613,700, so long-term gain is taxed at 20% + 3.8% = 23.8%, and the $22,500 saves $5,355. Together they save $16,607.\n6. **Waiting to sell Tresk (B3).** By December 28, the IRA's purchase is 33 days old, so the $14,000 loss is allowed. Only $2,000 of short-term gain is left, which saves $776. The other $12,000 offsets long-term gain and saves $2,856. The total is $3,632.\n7. **Linnea's tax (B4).** Linnea's basis is $9,000, so the gain is $24,000. The first $49,450 - $38,450 = $11,000 is taxed at 0%, and the other $13,000 at 15%, or $1,950.\n8. **Velmara on December 14 (third table, B2).** The loss becomes long-term and offsets gain taxed 15 points lower, so it saves 15% × $11,000 = $1,650 less tax.\n9. **Giving Corriden (B3).** Linnea's basis for a loss would be the value on the gift date, so the $18,000 decline would never be deducted.",
+      "text": "1. **Corriden (first table, B2, C2).** The call notes show no purchase near the sale: $46,000 - $28,000 = **$18,000**. Bought in March 2026, so it is a **Short-term capital loss**.\n2. **Tresk (B3, C3).** Averill's IRA bought 500 shares on November 25, 15 days before the sale. That replaces every share sold, so the loss is **0** and the character is **No loss allowed for 2026**. The position report alone does not show this purchase.\n3. **Velmara (B4, C4).** $41,000 - $30,000 = **$11,000**. The shares were bought on December 11, 2025, just under one year before, so it is a **Short-term capital loss**.\n4. **Alderbrook (B5, C5).** The loss is $72,000 - $47,000 = $25,000, or $25 a share. The dividend bought 100 shares 10 days before the sale, so 100 × $25 = $2,500 is disallowed: $25,000 - $2,500 = **$22,500**, a **Long-term capital loss**.\n5. **Tax saved by the four sales (second table, B2).** Ordinary income is $757,800 - $22,000 - $64,000 = $671,800, in the 35% bracket and past $613,700 even after the losses. Short-term gain is therefore taxed at 35% + 3.8% = 38.8%, and long-term gain at 20% + 3.8% = 23.8%. The short-term losses, $18,000 + $11,000 = $29,000, fit within the $31,000 short-term gain: $29,000 × 38.8% = $11,252. The long-term loss saves $22,500 × 23.8% = $5,355. $11,252 + $5,355 = **$16,607**.\n6. **Tresk on December 28 (B3).** That is 33 days after the IRA's purchase, so the $14,000 loss is allowed. Only $31,000 - $29,000 = $2,000 of short-term gain is left: $2,000 × 38.8% = $776. The other $12,000 crosses over: $12,000 × 23.8% = $2,856. $776 + $2,856 = **$3,632**. Using 38.8% for all of it overstates the saving.\n7. **Linnea's tax (B4).** Linnea takes the $9,000 basis and the 2016 purchase date, so the gain is $33,000 - $9,000 = $24,000, long-term. The first $49,450 - $38,450 = $11,000 is taxed at 0%. The other $13,000 costs 15% × $13,000 = **$1,950**.\n8. **Velmara on December 14 (third table, B2).** Now held more than a year, the loss offsets gain taxed at 23.8% instead of 38.8%: 15% × $11,000 = $1,650. Choose **The loss becomes long-term, and it saves $1,650 less tax**. The $2,618 is what it would still save.\n9. **Giving Corriden (B3).** Choose **Linnea's basis for a loss would be the value on the gift date, so the $18,000 decline would never be deducted**. The Brandvolds should sell, deduct the loss, and give the cash.",
       "followups": [
-        "Why does an IRA purchase make the loss disappear for good?",
-        "Which gains are subject to the net investment income tax?",
-        "How much net capital loss can offset wages each year?"
+        "What if the Brandvolds had no short-term gains?",
+        "What if Linnea's income were $20,000 lower?",
+        "Could the Brandvolds buy a similar stock right away?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00071.tbs-exhibits.v1",
+      "id": "TBS-TCP-00071.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Position Report.** Use the basis and value of each block to measure its loss, and the purchase date to decide whether it is short-term or long-term. Count the days for Velmara, bought on December 11, 2025. The Pellmoor line gives the basis and holding period that pass to Linnea with a gift. You can skip the money market fund.\n\n**Notes from Client Call.** Look for purchases of the same stocks within 30 days of each sale date, by either spouse or any of their accounts. Compare the number of shares bought with the number sold. Linnea's taxable income is for the row on the Pellmoor gift.\n\n**2026 Projection and Rates.** Use the gains to date to see which gain each loss offsets first. Ordinary income fills the brackets before long-term gain does, so use it to find the rate on each kind of gain. Check adjusted gross income against the threshold for the 3.8% tax. The single column is for Linnea. The standard deduction is already in taxable income.",
+      "text": "**Position Report.** This has the figures for every sale.\n\n- **Basis and value.** The difference is the loss before any limit. For a partial limit, you also need the loss per share.\n- **Acquired.** Measure each holding period to the sale date in the question, which is not the same date throughout.\n- **The two Alderbrook lines.** Only one block is sold. Ask what the other line means for that sale.\n- **Pellmoor.** This is the only gain. Keep its basis and date for the gift.\n- **The money market fund.** It changes no answer.\n\n**Notes from Client Call.** This has the facts that decide whether a loss is allowed.\n\n- **Purchases.** For each one, note the stock, the number of shares, the buyer, and the date. Count the days to each sale date that the task uses. Then compare the shares bought with the shares sold.\n- **No other purchases.** This tells you which stocks need no further check, before or after the sale.\n- **Linnea.** Use Linnea's taxable income and filing status to see how much room is left at each rate. Age and self-support matter for whether a parent's rate could apply.\n- **The gift.** Compare each spouse's half with the annual exclusion.\n\n**2026 Projection and Rates.** This turns losses into tax.\n\n- **The gains to date.** Keep the two kinds separate, and track how much of each is left after every sale.\n- **Taxable income.** Take out the income that has its own rates to see where ordinary income ends. That tells you the rate on each kind of gain. The standard deduction is already subtracted.\n- **Adjusted gross income.** Use it to test for the 3.8% tax. The threshold is not in the exhibit.\n- **The two columns of brackets.** One is for the Brandvolds and the other for Linnea.",
       "followups": [
-        "How do I count one year for a holding period?",
-        "Which purchases count toward the 30-day window?",
-        "How do ordinary income and long-term gain share the brackets?"
+        "When does the kiddie tax reach a grown child?",
+        "Which gifts require a gift tax return?",
+        "How is the net investment income tax computed?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00071.tbs-concept": 1,
-    "TBS-TCP-00071.tbs-steps": 1,
-    "TBS-TCP-00071.tbs-exhibits": 1
+    "TBS-TCP-00071.tbs-concept": 2,
+    "TBS-TCP-00071.tbs-steps": 2,
+    "TBS-TCP-00071.tbs-exhibits": 2
   }
 }
