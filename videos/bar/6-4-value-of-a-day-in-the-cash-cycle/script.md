@@ -141,16 +141,16 @@ What happens if Panda has a great year? [g1] Say that sales go up 20%, and the d
 ```screen
 # How much of it does long-term money cover?
 [left 50]
-svg h=570 w=900
-<rect data-at="perm" data-fx="fade" x="0" y="200" width="900" height="300" fill="var(--building)" />
-<path data-at="seas" data-fx="fade" d="M0 200C200 190 380 80 600 80C760 80 820 130 900 146V200Z" fill="var(--tint)" />
-<path d="M0 502H900" stroke="var(--text)" stroke-width="4" />
-<text data-at="perm" data-fx="fade" x="600" y="420" text-anchor="middle">Always there: $10,000,000</text>
-<text data-at="seas" data-fx="fade" x="600" y="156" text-anchor="middle">Seasonal</text>
-<path data-at="con!" data-fx="fade" d="M0 80H900" stroke="var(--text)" stroke-width="5" /><text data-at="con!" data-fx="fade" x="0" y="60" font-weight="500">Conservative</text>
-<path data-at="mat!" data-fx="fade" d="M0 200H900" stroke="var(--text)" stroke-width="5" /><text data-at="mat!" data-fx="fade" x="0" y="180" font-weight="500">Matching</text>
-<path data-at="agg!" data-fx="fade" d="M0 290H900" stroke="var(--text)" stroke-width="5" /><text data-at="agg!" data-fx="fade" x="20" y="270" font-weight="500">Aggressive</text>
-<text class="ax" x="0" y="552">First quarter</text><text class="ax" x="600" y="552" text-anchor="middle">Third</text><text class="ax" x="900" y="552" text-anchor="end">Fourth</text>
+svg h=570 w=820
+<rect data-at="perm" data-fx="fade" x="0" y="200" width="820" height="300" fill="var(--building)" />
+<path data-at="seas" data-fx="fade" d="M0 200C190 190 350 80 547 80C690 80 750 130 820 146V200Z" fill="var(--tint)" />
+<path d="M0 502H820" stroke="var(--text)" stroke-width="4" />
+<text data-at="perm" data-fx="fade" x="547" y="420" text-anchor="middle">Always there: $10,000,000</text>
+<text data-at="seas" data-fx="fade" x="547" y="156" text-anchor="middle">Seasonal</text>
+<path data-at="con!" data-fx="fade" d="M0 80H820" stroke="var(--text)" stroke-width="5" /><text data-at="con!" data-fx="fade" x="0" y="60" font-weight="500">Conservative</text>
+<path data-at="mat!" data-fx="fade" d="M0 200H820" stroke="var(--text)" stroke-width="5" /><text data-at="mat!" data-fx="fade" x="0" y="180" font-weight="500">Matching</text>
+<path data-at="agg!" data-fx="fade" d="M0 290H820" stroke="var(--text)" stroke-width="5" /><text data-at="agg!" data-fx="fade" x="20" y="270" font-weight="500">Aggressive</text>
+<text class="ax" x="0" y="552">First quarter</text><text class="ax" x="547" y="552" text-anchor="middle">Third</text><text class="ax" x="820" y="552" text-anchor="end">Fourth</text>
 [right]
 table  | Current ratio | Return on equity
 - @con2 Conservative | 3.50 | 17.1%

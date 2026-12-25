@@ -45,7 +45,7 @@ stack max=400000 Grizzly goes from 70% to 80%
 - @g green 320000 $320,000 ;; Grizzly
 - @n gray 80000 $80,000 ;; Everyone else
 [right]
-journal Grizzly buys 10%
+journal Deal 1
 - @j1 Dr NCI | 40,000
 - @j2 Dr APIC | 15,000
 - @j3 Cr Cash | 55,000
@@ -64,7 +64,7 @@ stack max=400000 Grizzly goes from 80% to 60%
 - @g green 240000 $240,000 ;; Grizzly
 - @n gray 160000 $160,000 ;; Everyone else
 [right]
-journal Grizzly sells 20%
+journal Deal 2
 - @j1 Dr Cash | 100,000
 - @j2! Cr NCI | 80,000
 - @j3! Cr APIC | 20,000
@@ -114,7 +114,7 @@ Here's how you measure it. Add up three things. [c] The cash for the 40%, $220,0
 ```screen
 # Koala goes out, and an investment comes in
 [left 58]
-journal Grizzly sells 40%
+journal Deal 3
 - @c Dr Cash | 220,000
 - @i Dr Investment in Koala | 110,000
 - @n Dr NCI | 160,000
@@ -131,17 +131,17 @@ And here's the entry. [c] Debit the cash. [i] Debit the investment, at $110,000.
 
 ```screen
 # First ask whether control is still there
-[left 34]
-image shares 4:3 ;; Two owners of a toy factory trading one gold share certificate across a table inside the factory, while the machines keep running behind them
+[left 37]
+image shares 4:3 ;; Two owners trading a gold share certificate inside a toy factory, while its machines keep running
 [right]
 table | Keeps control | Loses control
 - @r1 The difference | APIC | Net income
-- @r2 Shares it keeps | Not remeasured | Fair value
+- @r2 Shares it keeps | Book value | Fair value
 - @r3 Goodwill | No change | Comes off
-- @r4 Outside owners | At book value | Come off
+- @r4 NCI | Book value | Comes off
 ```
 
-So put the two side by side. [r1] If the parent keeps control, the difference goes to paid-in capital. If it loses control, it goes to net income. [r2] The shares it keeps aren't remeasured, or they go to fair value. [r3] Goodwill doesn't change, or it comes off with everything else. [r4] And the outside owners' share moves at book value, or it's gone. The exam likes to put an appraisal in the question, or today's stock price. If the parent keeps control, you don't need it. It's there to see if you'll use it.
+So put the two side by side. [r1] If the parent keeps control, the difference goes to paid-in capital. If it loses control, it goes to net income. [r2] The shares it keeps stay at book value, or they go to fair value. [r3] Goodwill doesn't change, or it comes off with everything else. [r4] And the outside owners' share moves at book value, or it's gone. The exam likes to put an appraisal in the question, or today's stock price. If the parent keeps control, you don't need it. It's there to see if you'll use it.
 
 ## Before you do any math (recap)
 

@@ -28,7 +28,8 @@ Look at two sales at Northgate Industrial Supply. [a] Both of them were recorded
 shot exam-view.png
 - @exh (until@open) box 39,402,1911,204 ;; 1
 - @open (until@cells) box 2010,230,934,1398 ;; 1
-- @cells box 702,1316,1119,382 ;; 2
+- @cells (until@zero) box 702,1316,1119,382 ;; 2
+- @zero box 1443,1316,378,382 ;; 3
 [right]
 list numbers
 - @exh Exhibits ;; Each opens beside the task

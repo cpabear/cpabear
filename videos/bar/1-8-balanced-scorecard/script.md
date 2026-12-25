@@ -11,7 +11,7 @@ question: MCQ-BAR-00046
 ```screen
 # Here is an easy way to raise profit
 [left 42]
-image empty-class 4:3 ;; An empty training room at a security company: chairs stacked on the tables, a whiteboard half erased, and a coffee cup left on the windowsill
+image empty-class 4:3 ;; An empty training room at a security company, with chairs stacked on the tables and a half-erased whiteboard
 [right]
 table If Sloth cuts training in half | First year
 - @cut Training cost | ($200,000)

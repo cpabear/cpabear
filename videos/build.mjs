@@ -732,7 +732,9 @@ function question() {
   const file = ["docs", "practice"].flatMap((dir) => docs(join(REPO, dir))).find((path) => readFileSync(path, "utf8").includes(`id="${id}"`));
   if (!file) throw new Error(`no question ${id} in docs/ or practice/`);
   const body = new RegExp(`<MultipleChoice id="${id}">([\\s\\S]*?)</MultipleChoice>`).exec(readFileSync(file, "utf8"))[1];
-  const text = (s) => escape(s.trim()).replace(/\\([$%*_|])/g, "$1").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(?<!\w)\*(\S.*?)\*(?!\w)/g, "$1").replace(/&lt;br ?\/?&gt;/g, "<br />").replace(/`/g, "")
+  const text = (s) => escape(s.trim())
+    .replace(/(?<!\\)\$([^$]+?)(?<!\\)\$/g, (math, inside) => { const power = /^([A-Za-z])\^(\d)$/.exec(inside); return power ? `${power[1]}<sup>${power[2]}</sup>` : (fail(`question ${id} has math this script cannot show: ${math}`), ""); }) // $R^2$
+    .replace(/\\([$%*_|])/g, "$1").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(?<!\w)\*(\S.*?)\*(?!\w)/g, "$1").replace(/&lt;br ?\/?&gt;/g, "<br />").replace(/`/g, "")
     .replace(/\b(Years?|Level|Part|Section|Form|Step|January|February|March|April|May|June|July|August|September|October|November|December) (?=\d)/g, "$1\u00a0").replace(/(\d) (?=(million|billion)\b)/g, "$1\u00a0"); // so "Year" and "1" stay on one line
   // What the question asks, its last sentence, goes in a paragraph of its own, so the viewer finds it at a glance.
   const asks = (s) => {

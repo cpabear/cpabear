@@ -90,15 +90,29 @@ The exam likes to use one word on both sides. So don't look for the word. Look f
 
 ```screen
 # Can you use it for anything else?
-small Expense each year, in thousands
-columns h=330 $
-- (legend) dark Only heats this boot
-- (legend) green Works for other projects
-- @k1 Year 1 | 100 | @k2 20
-- @k3 Year 2 | 0 | 20
-- @k3 Year 3 | 0 | 20
-- @k3 Year 4 | 0 | 20
-- @k3 Year 5 | 0 | 20
+svg h=450
+<text data-at="k1" x="0" y="34" font-weight="500">It only heats this boot</text>
+<column data-at="k1" x="0" y="140" width="120" height="240" class="gray" />
+<text class="ax" x="60" y="434" text-anchor="middle" data-at="k1">Year 1</text>
+<text class="ax" x="210" y="434" text-anchor="middle" data-at="k1+0.15">2</text>
+<text class="ax" x="360" y="434" text-anchor="middle" data-at="k1+0.30">3</text>
+<text class="ax" x="510" y="434" text-anchor="middle" data-at="k1+0.45">4</text>
+<text class="ax" x="660" y="434" text-anchor="middle" data-at="k1+0.60">5</text>
+<text x="0" y="118" text-anchor="start" data-at="k1">$100,000, all at once</text>
+<rect x="0" y="380" width="720" height="3" style="fill:var(--text)" />
+<text data-at="k2" x="900" y="34" font-weight="500">It works for other projects</text>
+<column data-at="k2" x="900" y="332" width="120" height="48" class="green" />
+<text class="ax" x="960" y="434" text-anchor="middle" data-at="k2">Year 1</text>
+<column data-at="k3+0.15" x="1050" y="332" width="120" height="48" class="green" />
+<text class="ax" x="1110" y="434" text-anchor="middle" data-at="k3+0.15">2</text>
+<column data-at="k3+0.30" x="1200" y="332" width="120" height="48" class="green" />
+<text class="ax" x="1260" y="434" text-anchor="middle" data-at="k3+0.30">3</text>
+<column data-at="k3+0.45" x="1350" y="332" width="120" height="48" class="green" />
+<text class="ax" x="1410" y="434" text-anchor="middle" data-at="k3+0.45">4</text>
+<column data-at="k3+0.60" x="1500" y="332" width="120" height="48" class="green" />
+<text class="ax" x="1560" y="434" text-anchor="middle" data-at="k3+0.60">5</text>
+<text x="900" y="310" text-anchor="start" data-at="k2">$20,000 a year</text>
+<rect x="900" y="380" width="720" height="3" style="fill:var(--text)" />
 text @n2 The second one has an **alternative future use**
 ```
 

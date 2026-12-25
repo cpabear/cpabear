@@ -11,7 +11,7 @@ question: MCQ-BAR-00025
 ```screen
 # Cub's president calls it a record year
 [left 42]
-image letter 4:3 ;; The president of a movie theater company on a stage in an empty theater, holding up a gold trophy, while one investor in the front row looks at a sheet of paper and frowns
+image letter 4:3 ;; A company president on the stage of a movie theater with a gold trophy, and one investor in the front row frowning at a sheet of paper
 [right]
 table | Last year | This year
 - @roe Return on equity | 18% | @roe2 31.5%
