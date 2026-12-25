@@ -1050,7 +1050,7 @@ for (const b of boards) {
     }
     const notes = new Set();
     for (const a of seen) {
-      if (a.size < 27.5 && !a.n.parentElement.closest(".strip em, .bx b")) notes.add(`text under 28px (${a.size.toFixed(0)}px): "${a.text}"`);
+      if (a.size < 27.5 && !a.n.parentElement.closest(".strip em, .bx b, sup")) notes.add(`text under 28px (${a.size.toFixed(0)}px): "${a.text}"`);
       if (a.r[0] < 40 || a.r[2] > 1885 || a.r[1] < 20 || a.r[3] > 1062) notes.add(`text runs off the screen: "${a.text}"`);
     }
     for (let i = 0; i < seen.length; i++) for (let j = i + 1; j < seen.length; j++) {

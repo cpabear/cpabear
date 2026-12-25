@@ -30,7 +30,7 @@ Here's what's in the contracts drawer at Kodiak Corp. [a] There's a forward with
 chart h=560 x=3.7..4.3 y=-30000..30000:15000 $ xt="3.7 $3.70, 4 $4.00, 4.3 $4.30 a pound" right=60
 - @line line green 3.7,-30000 4.3,30000
 - @zero dot dark 4,0 at=4.02,-9000 ;; October 1
-- @now dot dark 4.3,30000 at=4.12,29000 ;; December 31
+- @now dot dark 4.3,30000 at=3.98,28500 ;; December 31
 [right]
 list plain
 - @under Underlying ;; The price of copper
@@ -76,7 +76,7 @@ table | Bank forward | Factory order
 - @p Price in March | <$4.00 | <$4.00
 - @q Pounds | <100,000 | <100,000
 - @w Then what? | It settles in cash | @w2 The factory uses it
-- (hl@so2) @so On December 31 | At fair value | @so2 No derivative
+- (hl@so2) @so At fair value? | Yes | @so2 No
 note @nm! Normal purchases and normal sales
 ```
 
@@ -112,7 +112,7 @@ list plain
 # Three questions decide if it comes out
 flow
 - @q1 Is gold closely related to a loan? | Yes > Leave it in | No
-- @q2 Is the whole note at fair value through earnings? | Yes > Leave it in | No
+- @q2 Is the whole note at fair value? | Yes > Leave it in | No
 - @q3 Would it be a derivative on its own? | No > Leave it in | Yes
 - @sep (end) Separate it: bifurcate
 ```
@@ -126,8 +126,8 @@ Now for the one that hides. At the back of the drawer, there's a loan. [n1] Kodi
 [left 58]
 table
 - @f1 Cash from the lenders | $1,000,000
-- @f2 The gold feature, January 1 | $40,000
-- @f3 The gold feature, December 31 | $65,000
+- @f2 Gold feature, January 1 | $40,000
+- @f3 Gold feature, December 31 | $65,000
 list numbers
 - @g1 The note's first carrying amount
 - @g2 What the gold does to Year 1 earnings
@@ -144,15 +144,16 @@ You try this one. [f1] Kodiak gets $1,000,000. [f2] On that day, the gold featur
 stack max=1000000 Cash from the lenders: $1,000,000
 - @host gray 960000 $960,000 ;; Note payable
 - @gold green 40000 $40,000 ;; Gold
-[left 62]
+note @disc The $40,000 is a discount ;; It becomes interest expense, over the life of the note
+--- @up
+# Gold went up, so Kodiak has a loss
 journal December 31, Year 1
 - @dr Dr Loss on embedded derivative | 25,000
 - @cr Cr Embedded derivative liability | 25,000
-[right]
-note @disc The $40,000 is a discount ;; It becomes interest expense, over the life of the note
+text @earn All of it goes to **earnings**
 ```
 
-Always measure the derivative first. [gold] That's $40,000, and it's a liability of its own. [host] The loan takes what's left, $960,000. [disc] Kodiak still owes the full $1,000,000 at the end. So that $40,000 is a discount on the note, and it turns into interest expense over the life of the loan. You know how that works from bonds in FAR. [dr] Now the gold. It went from $40,000 to $65,000, and Kodiak is on the losing side. That's a $25,000 loss, [cr] and it goes right into earnings, because nobody has said that it's hedging anything.
+Always measure the derivative first. [gold] That's $40,000, and it's a liability of its own. [host] The loan takes what's left, $960,000. [disc] Kodiak still owes the full $1,000,000 at the end. So that $40,000 is a discount on the note, and it turns into interest expense over the life of the loan. You know how that works from bonds in FAR. [up] Now the gold. By December 31, it went from $40,000 to $65,000, and Kodiak is on the losing side. [dr] That's a $25,000 loss, [cr] and a bigger liability. [earn] The loss goes right into earnings, because nobody has said that this is hedging anything.
 
 ## Change what it follows (change)
 

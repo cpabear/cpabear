@@ -26,14 +26,15 @@ The parks director in Bear City wants to order a playground. [play] It costs $50
 
 ```screen
 # The plan gets an entry of its own
-journal The council adopts the General Fund budget
+text @apd An **appropriation** is the most that a department may spend
+journal The General Fund budget
 - @er Dr Estimated revenues | 3,000,000
 - @ap Cr Appropriations | 2,900,000
 - @fb Cr Budgetary fund balance | 100,000
 note @def A planned surplus is a credit ;; @def2 A planned deficit is a debit
 ```
 
-In FAR, you recorded what happened. Now we'll record what's supposed to happen. For a business, a budget is a plan. For a city, it's the law. When the council adopts it, an appropriation is the most that a department may spend, and going over it can be illegal. So the city puts the budget in its ledger. [er] Debit estimated revenues for the $3 million that it expects to take in. [ap] Credit appropriations for the $2.9 million that it's allowed to spend. [fb] The difference goes to budgetary fund balance. If that feels backward, good. Real revenue is a credit, so the plan for it is a debit. [def] Bear City plans a surplus, so budgetary fund balance is a credit. [def2] If it planned a deficit, that would be a debit. And remember, nothing has happened yet. Nobody has paid a tax, and nobody has spent a dollar.
+In FAR, you recorded what happened. Now we'll record what's supposed to happen. For a business, a budget is a plan. For a city, it's the law. When the council adopts it, [apd] an appropriation is the most that a department may spend, and going over it can be illegal. So the city puts the budget in its ledger. [er] Debit estimated revenues for the $3 million that it expects to take in. [ap] Credit appropriations for the $2.9 million that it's allowed to spend. [fb] The difference goes to budgetary fund balance. If that feels backward, good. Real revenue is a credit, so the plan for it is a debit. [def] Bear City plans a surplus, so budgetary fund balance is a credit. [def2] If it planned a deficit, that would be a debit. And remember, nothing has happened yet. Nobody has paid a tax, and nobody has spent a dollar.
 
 ## The council changes the budget (change)
 
@@ -85,19 +86,15 @@ journal The city orders the benches
 note @not Not an expenditure, and not a liability ;; @not2 Nothing has come, so nothing is owed
 --- @inv
 # The delivery: undo one number, record another
-[left 50]
 journal Undo the estimate
 - @u1 Dr Reserve for encumbrances | 40,000
 - @u2 Cr Encumbrances | 40,000
-[right]
 journal Record the actual cost
 - @r1 Dr Expenditures | 41,000
 - @r2 Cr Vouchers payable | 41,000
-[full]
-text @diff The other $1,000 needs **no entry**
 ```
 
-In the ledger, here's the order. [o1] Debit encumbrances, [o2] and credit the reserve for encumbrances. Books have different names for that credit, but it's always a budgetary account. [not] And an encumbrance isn't an expenditure, and it isn't a liability. [not2] No benches have come, so the city doesn't owe anybody. [inv] When they come, there are two things to do. [u1] First, turn the order around, [u2] at the $40,000 that it went in at. [r1] Then record the expenditure, [r2] at the $41,000 on the bill. So the estimate comes out, and the actual cost goes in. [diff] What about the extra $1,000? You don't need an entry for it. It just uses up a little more of the appropriation.
+In the ledger, here's the order. [o1] Debit encumbrances, [o2] and credit the reserve for encumbrances. Books have different names for that credit, but it's always a budgetary account. [not] And an encumbrance isn't an expenditure, and it isn't a liability. [not2] No benches have come, so the city doesn't owe anybody. [inv] When they come, there are two things to do. [u1] First, turn the order around, [u2] at the $40,000 that it went in at. [r1] Then record the expenditure, [r2] at the $41,000 on the bill. So the estimate comes out, and the actual cost goes in. What about the extra $1,000? You don't need an entry for it. It just uses up a little more of the appropriation.
 
 ## Only part of it arrives (part)
 
@@ -128,19 +125,21 @@ note @op The four tables on order ;; @op2 Not spent, and not owed
 note @fbal In fund balance ;; @asg Usually ==assigned==
 ```
 
-At year-end, the budget has done its job, so you take it out. [k1] Turn around the first entry and the amendment, [k2] all [k3] at once. The real revenues and expenditures get closed on their own. [op] Then there are the four tables that never came. In most places, the authority to spend runs out at year-end. If the city still wants them, it closes the order, and sets it up again next year, against next year's budget. [op2] In the financial statements, an open order is never an expenditure, and it's never a liability. [fbal] It just shows up inside fund balance. [asg] For ordinary General Fund money, it's usually called assigned.
+At year-end, the budget has done its job, so you take it out. [k1] Turn around the first entry and the amendment, [k2] all [k3] at once. The real revenues and expenditures get closed on their own. [op] Then there are the four tables that never came. In most places, the authority to spend runs out at year-end. If the city still wants them, it closes the encumbrance, and sets it up again next year, against next year's budget. [op2] In the financial statements, an open order is never an expenditure, and it's never a liability. [fbal] It just shows up inside fund balance. [asg] For ordinary General Fund money, it's usually called assigned.
 
 ## Did the city keep to its budget? (report)
 
 ```screen
 # The report shows two differences
+[left 62]
 table Parks department | Amount
 - @b1 Original budget | $90,000
 - @b2 Final budget | 100,000
 - (hl@v1) @v1 Original to final | 10,000
-- @b3 Actual, counted the way the budget counts | 80,300
+- @b3 Actual, on the budgetary basis | 80,300
 - (hl@v2) @v2 Final to actual | 19,700
-note @gaap Actual under GAAP: $76,700 ;; @gaap2 It leaves out the $3,600 still on order
+[right]
+note @gaap Under GAAP: $76,700 ;; @gaap2 Without the $3,600 still on order
 ```
 
 People want to know if the city kept to its budget. So the annual report sets the two side by side, as required supplementary information. [b1] It shows the original budget, [b2] the final one, [b3] and what was actually spent. And it has to show two differences. [v1] How much did the council change the budget? [v2] And how close did the department come? Older books say that you could leave those out. You can't anymore. Now look at the $80,300. Bear City's budget counts an open order as if it were spent, so the actual column does, too. [gaap] GAAP says $76,700, [gaap2] because the four tables never came. When the two don't match, the city has to explain the difference.

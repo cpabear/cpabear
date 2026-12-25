@@ -44,16 +44,16 @@ stack max=9 Public safety, $9 million
 - @pay gray 8.1 $8.1 million ;; Pay and supplies
 - @dep green 0.6
 - @pen green 0.3 $0.9 million ;; Not paid in cash
-[left 50]
-table Depreciation on | Goes to
-- @sta The fire station | Public safety
-- @share Police and parks building | Both, split
-- @hall Town hall | No split needed
-[right]
-note @trk New fire truck, $1.2 million ;; ==@trk2 Only its depreciation== is an expense
+note @trk New fire truck, $1.2 million ;; ==@trk2 Only this year's depreciation== is an expense
+--- @dir
+# Each service gets the costs that are clearly its own
+table Depreciation on | Used by | Goes to
+- @sta Fire station | Public safety | Public safety
+- @share Shared building | Police and parks | Split between the two
+- @hall Town hall | Everybody | No split needed
 ```
 
-Start at the left, with expenses. In FAR, you saw that the government-wide statements count the way a business does. So the cost of public safety isn't the cash that it paid out. [pay] There's pay and supplies, $8.1 million. [dep] There's $600,000 of depreciation. [pen] And there's $300,000 of leave and pensions that people earned this year, and will get later. [trk] The town also bought a new fire truck, for $1.2 million. You won't find that here. [trk2] You'll find one year of its depreciation. Each service gets its direct expenses, the ones that clearly belong to it. [sta] The fire station's depreciation is easy. [share] When the police share a building with the parks office, you split it. [hall] Town hall serves everybody, so you don't have to split that one.
+Start at the left, with expenses. In FAR, you saw that the government-wide statements count the way a business does. So the cost of public safety isn't the cash that it paid out. [pay] There's pay and supplies, $8.1 million. [dep] There's $600,000 of depreciation. [pen] And there's $300,000 of leave and pensions that people earned this year, and will get later. [trk] The town also bought a new fire truck, for $1.2 million. You won't find that here. [trk2] You'll find one year of its depreciation. [dir] Each service gets its direct expenses, the ones that clearly belong to it. [sta] The fire station's depreciation is easy. [share] When the police share a building with the parks office, you split it. [hall] Town hall serves everybody, so you don't have to split that one.
 
 ## What the service brings in (program)
 
@@ -135,15 +135,14 @@ Now you try one. This is public works: what it cost, and four things that came i
 
 ```screen
 # The top half, from cost to net cost
-cap Kodiak Falls, in millions
-table tight | Expenses | Charges | Operating grants | Capital grants | Net
-- Public safety | @x $9.0 | @c $0.7 | @o $0.5 | @k - | @n $(7.8)
+table tight In millions | Expenses | Charges | Operating grants | Capital grants | Net
+- Public safety | @x $9.0 | @c $0.7 | @o $0.5 | | @n $(7.8)
 - Public works | @x 6.0 | @c 0.4 | @o 0.9 | @k 2.0 | @n (2.7)
-- Parks | @x 3.0 | @c 2.5 | @o 0.1 | @k - | @n (0.4)
-- Library | @x 1.2 | @c - | @o 0.1 | @k - | @n (1.1)
-- Interest on debt | @i 0.6 | @c - | @o - | @k - | @n (0.6)
+- Parks | @x 3.0 | @c 2.5 | @o 0.1 | | @n (0.4)
+- Library | @x 1.2 | | @o 0.1 | | @n (1.1)
+- Interest on debt | @i 0.6 | | | | @n (0.6)
 - (total) Governmental | @tot 19.8 | @tot 3.6 | @tot 1.6 | @tot 2.0 | @tot (12.6)
-- @w Water utility | @w 5.0 | @w 5.6 | @w - | @w 0.2 | @w2 0.8
+- @w Water utility | @w 5.0 | @w 5.6 | | @w 0.2 | @w2 0.8
 ```
 
 So here's the top half of the statement. [x] Expenses on the left, [i] with interest on the town's debt on a line of its own. [c] Then the charges, [o] the operating grants, [k] and the capital grants. [n] Take those three off, and the last column is the net. The parentheses mean that it costs more than it brings in. [tot] Together, the governmental activities leave $12.6 million for somebody else to pay. [w] The water utility is down here, by itself. Its customers pay for it, so it's a business-type activity. [w2] It brought in $800,000 more than it cost, so there's nothing for the taxpayers to cover.
@@ -152,17 +151,17 @@ So here's the top half of the statement. [x] Expenses on the left, [i] with inte
 
 ```screen
 # The bottom half says who paid
-cap Kodiak Falls, in millions
-table | Governmental | Business-type | Total
+table tight In millions | Governmental | Business-type | Total
 - @n Net (expense) revenue | $(12.6) | $0.8 | $(11.8)
-- @t All taxes | 12.4 | - | 12.4
-- @s State aid for any use | 0.7 | - | 0.7
+- @t All taxes | 12.4 | | 12.4
+- @s State aid for any use | 0.7 | | 0.7
 - @i Investment earnings | 0.2 | 0.1 | 0.3
 - @tr Transfers | 0.3 | (0.3) | 0
+- @u Unusual or infrequent items | | |
 - (total) @ch Change in net position | $1.0 | $0.6 | $1.6
 ```
 
-[n] The bottom half starts with that net cost, and shows what covered it. [t] Taxes, $12.4 million. That's property, sales, and yes, the gasoline tax. [s] State aid that the town can spend on anything, [i] and what it earned on its investments. Those are the general revenues. [tr] Then transfers. The utility sent $300,000 to the town. It's plus in one column and minus in the other, so the total is zero. If there had been a flood, or anything else that's unusual or infrequent, it would get its own line after that. [ch] And the last line is the change in net position. Kodiak Falls ended the year $1.6 million better off.
+[n] The bottom half starts with that net cost, and shows what covered it. [t] Taxes, $12.4 million. That's property, sales, and yes, the gasoline tax. [s] State aid that the town can spend on anything, [i] and what it earned on its investments. Those are the general revenues. [tr] Then transfers. The utility sent $300,000 to the town. It's plus in one column and minus in the other, so the total is zero. If there had been a flood, or anything else that's unusual or infrequent, [u] it would get its own line after that. [ch] And the last line is the change in net position. Kodiak Falls ended the year $1.6 million better off.
 
 ## The columns to keep (recap)
 
