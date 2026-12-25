@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-working-capital-management.buying-inventory-with-cash.card-matters.v1",
+          "id": "bar-working-capital-management.buying-inventory-with-cash.card-matters.v2",
           "preset": "card-matters",
           "text": "A retailer can stock up for the holidays, show the same healthy current ratio as before, and be two weeks from missing payroll. The warning is in the quick ratio, and only someone who computes both will see it.\n\nThe gap between the two ratios tells its own story. When it widens year after year, cash is turning into goods that are not selling. A supplier who checks only the current ratio goes on shipping on credit and joins the line of unpaid creditors, waiting for a clearance sale to bring in whatever it can.",
           "followups": [
-            "What does a falling quick ratio with a steady current ratio mean?",
+            "What other current assets does the quick ratio leave out?",
             "Which strategy holds the most inventory?",
             "How do days of inventory help here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.buying-inventory-with-cash.card-plain": 1,
         "bar-working-capital-management.buying-inventory-with-cash.card-example": 1,
-        "bar-working-capital-management.buying-inventory-with-cash.card-matters": 1
+        "bar-working-capital-management.buying-inventory-with-cash.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-working-capital-management.operating-vs-cash-conversion-cycle.card-matters.v1",
+          "id": "bar-working-capital-management.operating-vs-cash-conversion-cycle.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each cycle points to a different fix. A long operating cycle means that goods or customers are slow, a job for buyers and salespeople. A short operating cycle with a long cash cycle means that the company pays its suppliers too soon, a job for whoever approves the bills.\n\nMix them up and the financing comes out wrong. A company that asks its bank for money to cover the full 90 days borrows for time that its suppliers already cover, free of charge, and pays interest it did not need. One that counts on supplier credit it does not have will be short of cash instead.",
+          "text": "Each cycle points to a different fix. A long operating cycle means that goods or customers are slow, a job for buyers and salespeople. A short operating cycle with a long cash cycle means that the company pays its suppliers too soon, a job for whoever approves the bills.\n\nMix them up and the financing comes out wrong. A company that asks its bank for money to cover its whole operating cycle borrows for time that its suppliers already cover, free of charge, and pays interest it did not need. One that counts on supplier credit it does not have will be short of cash instead.",
           "followups": [
             "Is a longer payables period always better?",
             "What does a rising operating cycle suggest?",
             "How does growth change the cash that is needed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.operating-vs-cash-conversion-cycle.card-plain": 1,
         "bar-working-capital-management.operating-vs-cash-conversion-cycle.card-example": 1,
-        "bar-working-capital-management.operating-vs-cash-conversion-cycle.card-matters": 1
+        "bar-working-capital-management.operating-vs-cash-conversion-cycle.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-working-capital-management.cash-conversion-cycle-computation.card-matters.v1",
+          "id": "bar-working-capital-management.cash-conversion-cycle-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Seventy-five days says that this company has to find money for two and a half months of its own operations before it sees a return. Knowing it in advance decides how large a credit line to ask for. Work it out as 57.5 days by mistake, and the line will be too small; the shortage will show up in the first busy month.\n\nIt also gives managers something to watch. If the figure was 60 last year, cash is going somewhere: slower customers, fuller shelves, or quicker payments. The three parts show which one, well before the bank balance does.",
+          "text": "Seventy-five days says that this company has to find money for two and a half months of its own operations before it sees a return. Knowing it in advance decides how large a credit line to ask for. Divide all three by sales, get 57.5 days, and the line will be too small; the shortage will show up in the first busy month.\n\nIt also gives managers something to watch. If the figure was 60 last year, cash is going somewhere: slower customers, fuller shelves, or quicker payments. The three parts show which one, well before the bank balance does.",
           "followups": [
             "How much cash would a ten-day cut free up?",
             "Which part of this cycle looks easiest to cut?",
             "What happens to cash needs if sales double?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.cash-conversion-cycle-computation.card-plain": 1,
         "bar-working-capital-management.cash-conversion-cycle-computation.card-steps": 1,
-        "bar-working-capital-management.cash-conversion-cycle-computation.card-matters": 1
+        "bar-working-capital-management.cash-conversion-cycle-computation.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-working-capital-management.naming-cash-techniques.card-matters.v1",
+          "id": "bar-working-capital-management.naming-cash-techniques.card-matters.v2",
           "preset": "card-matters",
           "text": "Buying the wrong cure is easy, since banks offer all three. A company with slow-paying mail that signs up for nightly sweeps has tidied its accounts and still waits a week for its checks. One with quick electronic receipts gains nothing from a lockbox and pays for it each month.\n\nEach also touches a different control. With a lockbox, checks never pass through employees' hands, which removes a chance to steal them. A zero-balance payroll account keeps payroll separate and easy to check. A manager who knows which problem each one solves can ask the bank for that one and turn down the rest.",
           "followups": [
-            "How does a lockbox protect against theft?",
+            "How do I decide whether a lockbox is worth its fee?",
             "What does the company still record itself?",
             "What is a master account?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-working-capital-management.naming-cash-techniques.card-plain": 1,
         "bar-working-capital-management.naming-cash-techniques.card-example": 1,
-        "bar-working-capital-management.naming-cash-techniques.card-matters": 1
+        "bar-working-capital-management.naming-cash-techniques.card-matters": 2
       }
     }
   ]

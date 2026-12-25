@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-budgetary-comparison-reporting.four-budget-to-gaap-differences.card-matters.v1",
+          "id": "bar-budgetary-comparison-reporting.four-budget-to-gaap-differences.card-matters.v2",
           "preset": "card-matters",
-          "text": "A reader who sees the budget show $20 million of spending and the statements $23 million needs to know why. If $3 million belongs to a building authority that the budget leaves out, nobody overspent. If it is because bills were left unpaid until next year on a cash-basis budget, the city has covered up a shortfall.\n\nThose are very different facts for a council or a lender, yet the gap is the same size. Sorting it by kind tells them apart. It also keeps the preparer honest: a difference that fits none of the four is probably an error.",
+          "text": "A reader who sees the budget show $20 million of spending and the statements $23 million needs to know why. If $3 million belongs to a building authority that the budget leaves out, nobody overspent. If it is because bills were left unpaid until next year on a cash-basis budget, the city may be hiding a shortfall.\n\nThose are very different facts for a council or a lender, yet the gap is the same size. Sorting it by kind tells them apart. It also keeps the preparer honest: a difference that fits none of the four is probably an error.",
           "followups": [
             "Why do many governments budget on a cash basis?",
             "Which basis does the actual column use?",
             "When must the differences be reconciled?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgetary-comparison-reporting.four-budget-to-gaap-differences.card-plain": 1,
         "bar-budgetary-comparison-reporting.four-budget-to-gaap-differences.card-example": 1,
-        "bar-budgetary-comparison-reporting.four-budget-to-gaap-differences.card-matters": 1
+        "bar-budgetary-comparison-reporting.four-budget-to-gaap-differences.card-matters": 2
       }
     }
   ]

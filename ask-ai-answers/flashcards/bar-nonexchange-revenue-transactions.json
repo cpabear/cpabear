@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-nonexchange-revenue-transactions.eligibility-requirements.card-matters.v1",
+          "id": "bar-nonexchange-revenue-transactions.eligibility-requirements.card-matters.v2",
           "preset": "card-matters",
-          "text": "Money can sit in a city's bank account that the city has no right to keep. If a requirement goes unnoticed, the city reports revenue, perhaps spends it, and then gets a letter asking for it back. General taxpayers end up repaying a grant that was supposed to help them.\n\nRead the terms too strictly, and the harm is the reverse. A city that waits until a library is built to report the gift hides $1,000,000 that it already controls. The four categories give both sides of a grant the same checklist, so the giver's expense and the receiver's revenue appear at the same time.",
+          "text": "Money can sit in a city's bank account that the city has no right to keep. If a requirement goes unnoticed, the city reports revenue, perhaps spends it, and then gets a letter asking for it back. General taxpayers end up repaying a grant that was supposed to help them.\n\nRead the terms too strictly, and the harm is the reverse. Given $1,000,000 for a library, a city that reports nothing until it is built hides money it already controls. The four categories give both sides of a grant the same checklist, so the giver's expense and the receiver's revenue appear at the same time.",
           "followups": [
             "What happens when only time is missing?",
             "How does a reimbursement grant earn revenue?",
             "What is a government-mandated transaction?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-nonexchange-revenue-transactions.eligibility-requirements.card-plain": 2,
         "bar-nonexchange-revenue-transactions.eligibility-requirements.card-example": 1,
-        "bar-nonexchange-revenue-transactions.eligibility-requirements.card-matters": 1
+        "bar-nonexchange-revenue-transactions.eligibility-requirements.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-matters.v1",
+          "id": "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-matters.v2",
           "preset": "card-matters",
-          "text": "Reported on a cash basis, this program would show $200,000 of revenue and no costs last year, then $450,000 of costs against little or no revenue this year. A reader would think that it went from windfall to loss, when it simply broke even.\n\nIt also tells the finance office to send a bill. The $250,000 receivable is money the government has already laid out from its own cash. If nobody records it, the claim may be filed late, and the General Fund carries the program's costs in the meantime.",
+          "text": "Reported on a cash basis, this program would show $200,000 of revenue and no costs last year, then $450,000 of costs against little or no revenue this year. A reader would think that it went from windfall to loss, when it simply broke even.\n\nThe entry also tells the finance office to send a bill. The $250,000 receivable is money the government has already laid out from its own cash. If nobody records it, the claim may be filed late, and the General Fund carries the program's costs in the meantime.",
           "followups": [
             "Which costs count as eligible?",
             "Is unspent advance money ever a deferred inflow?",
             "How does the grantor record its expense?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-plain": 1,
         "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-steps": 1,
-        "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-matters": 1
+        "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-matters": 2
       }
     },
     {

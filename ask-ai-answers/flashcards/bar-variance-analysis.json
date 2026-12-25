@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-variance-analysis.step-cost-flexible-budget.card-matters.v1",
+          "id": "bar-variance-analysis.step-cost-flexible-budget.card-matters.v2",
           "preset": "card-matters",
-          "text": "A manager who is blamed for the second supervisor learns the lesson quickly: turn down extra work at 4,000 units, or run 5,000 with one supervisor and hope that nothing goes wrong. Either costs the company more than the $6,000, in lost sales or in mistakes and injuries.\n\nThe step also belongs in the decision to accept the volume in the first place. The extra 1,000 units have to earn enough to cover $6,000 of added cost. That is a question for whoever took the orders, not for the person who staffed the shift.",
+          "text": "A manager who is blamed for the second supervisor learns the lesson quickly: turn down extra work at 4,000 units, or run 5,000 with one supervisor and hope that nothing goes wrong. Either can cost more than the $6,000, in lost sales or in mistakes and injuries.\n\nThe step also belongs in the decision to accept the volume in the first place. The extra 1,000 units have to earn enough to cover $6,000 of added cost. That is a question for whoever took the orders, not for the person who staffed the shift.",
           "followups": [
             "How much must each extra unit earn to pay for the step?",
             "Does a step make a cost variable?",
             "How would this look in a sales volume variance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-variance-analysis.step-cost-flexible-budget.card-plain": 1,
         "bar-variance-analysis.step-cost-flexible-budget.card-steps": 1,
-        "bar-variance-analysis.step-cost-flexible-budget.card-matters": 1
+        "bar-variance-analysis.step-cost-flexible-budget.card-matters": 2
       }
     },
     {

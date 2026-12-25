@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-research-and-development-costs.rd-equipment-computation.card-matters.v1",
+          "id": "bar-research-and-development-costs.rd-equipment-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Depreciate both, and the company reports $70,000 instead of $160,000, so profit is $90,000 too high, with a machine on the books that nobody else could use or buy. When the project ends, the remainder has to be written off, and the people who relied on last year's profit, or lent against the equipment, learn that it had no value.\n\nThe numbers also help with planning. A research head who knows that the single-purpose machine costs its full $120,000 in January can defend the budget before the year starts, not explain it afterward.",
+          "text": "Depreciate both, and the company reports $30,000 + $40,000 = $70,000 instead of $160,000, so profit is $90,000 too high, with a machine on the books that is useless after this project. When it ends, the remainder is written off, and the people who relied on last year's profit, or lent against the equipment, learn that it had no value.\n\nThe numbers also help with planning. A research head who knows that the single-purpose machine costs its full $120,000 in January can defend the budget before the year starts, not explain it afterward.",
           "followups": [
             "How does each machine affect cash flow?",
             "Could the company redesign the first machine for reuse?",
             "How would the total differ over five years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-research-and-development-costs.rd-equipment-computation.card-plain": 1,
         "bar-research-and-development-costs.rd-equipment-computation.card-steps": 1,
-        "bar-research-and-development-costs.rd-equipment-computation.card-matters": 1
+        "bar-research-and-development-costs.rd-equipment-computation.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-research-and-development-costs.costs-that-are-not-rd.card-matters.v1",
+          "id": "bar-research-and-development-costs.costs-that-are-not-rd.card-matters.v2",
           "preset": "card-matters",
           "text": "The excluded costs often happen next to real research, done by the same people, so they slip in easily. When they do, the R&D figure grows, and cost of sales or marketing shrinks. Gross margin improves on paper, and an investor may pay for efficiency that is only a labeling choice.\n\nSome of these costs may even belong on the balance sheet. Production equipment and patent legal fees can be assets, so calling them R&D and expensing them understates profit and leaves something the company owns out of its books.",
           "followups": [
-            "Which of these costs can be capitalized?",
+            "How does engineering follow-through differ from development?",
             "How should shared engineers track their time?",
             "What would an auditor look at here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-research-and-development-costs.costs-that-are-not-rd.card-plain": 1,
         "bar-research-and-development-costs.costs-that-are-not-rd.card-example": 1,
-        "bar-research-and-development-costs.costs-that-are-not-rd.card-matters": 1
+        "bar-research-and-development-costs.costs-that-are-not-rd.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-research-and-development-costs.rd-for-others.card-matters.v1",
+          "id": "bar-research-and-development-costs.rd-for-others.card-matters.v2",
           "preset": "card-matters",
-          "text": "Mixing the two hides whether the contract business makes money. If the client's $110,000 sits in R&D, the $150,000 of revenue seems to have no cost, and managers may cut the price of the next job to win it, without knowing where the loss begins.\n\nInvestors get a false picture as well: the company appears to be spending heavily on its own future, though the results belong to somebody else. A lab that lives on client work will not own the next product, and its shareholders ought to be able to see that.",
+          "text": "Mixing the two hides whether the contract business makes money. Put the $110,000 cost of a $150,000 job in R&D, and the job seems to cost nothing. Managers may cut the price of the next job to win it, without knowing where the loss begins.\n\nInvestors get a false picture as well: the company appears to be spending heavily on its own future, though the results belong to somebody else. A lab that lives on client work will not own the next product, and its shareholders ought to be able to see that.",
           "followups": [
             "How would a reader spot this misclassification?",
             "Which contract terms show who owns the results?",
             "Could the same work be counted twice as R&D?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-research-and-development-costs.rd-for-others.card-plain": 1,
         "bar-research-and-development-costs.rd-for-others.card-example": 1,
-        "bar-research-and-development-costs.rd-for-others.card-matters": 1
+        "bar-research-and-development-costs.rd-for-others.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-research-and-development-costs.funding-arrangement.card-matters.v1",
+          "id": "bar-research-and-development-costs.funding-arrangement.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company short of money would like to describe a loan as \"partner funding\", because the debt then vanishes from the balance sheet and the research seems to cost it nothing. Its bank, setting the next credit limit, would not know that $400,000 is already owed.\n\nThe question about failure cuts through the wording. It also protects companies that really did pass on the risk: they should not have to report a debt that they will never pay if things go badly. The people who supplied the money can also see whether they are lenders or gamblers.",
+          "text": "A company short of money would like to describe a loan as \"partner funding\", because the debt then vanishes from the balance sheet and the research seems to cost it nothing. Its bank, setting the next credit limit, would not know about the debt.\n\nAsking what is owed on failure cuts through the wording. It also protects companies that really did pass on the risk: they should not have to report a debt that they will never pay if things go badly. The people who supplied the money can also see whether they are lenders or gamblers.",
           "followups": [
             "How do such arrangements affect debt covenants?",
             "What terms reveal a hidden loan?",
             "Is interest recorded on this kind of liability?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-research-and-development-costs.funding-arrangement.card-plain": 1,
         "bar-research-and-development-costs.funding-arrangement.card-example": 1,
-        "bar-research-and-development-costs.funding-arrangement.card-matters": 1
+        "bar-research-and-development-costs.funding-arrangement.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-research-and-development-costs.iprd-asset-group.card-matters.v1",
+          "id": "bar-research-and-development-costs.iprd-asset-group.card-matters.v2",
           "preset": "card-matters",
-          "text": "The split decides how much of the price hits profit today. Every dollar assigned to the equipment is spread over years; every dollar assigned to the research is gone at once. A company worried about this year's result would love to call the equipment worth more, so the shares have to rest on fair values someone can check.\n\nInventing goodwill would be worse. It would leave an asset on the books that stands for nothing, never amortized by a public company, until a later year took the loss that belonged to this one.",
+          "text": "The split decides how much of the price hits profit today. Every dollar assigned to the equipment is spread over years; every dollar assigned to the research is gone at once. A company worried about this year's result would love to call the equipment worth more, so the split has to rest on fair values someone can check.\n\nInventing goodwill would be worse. It would leave an asset on the books that stands for nothing, never amortized by a public company, until a later year took the loss that belonged to this one.",
           "followups": [
             "Who should estimate the fair values?",
             "How is it decided that this isn't a business?",
             "How does the split affect cash flow reporting?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-research-and-development-costs.iprd-asset-group.card-plain": 1,
         "bar-research-and-development-costs.iprd-asset-group.card-steps": 1,
-        "bar-research-and-development-costs.iprd-asset-group.card-matters": 1
+        "bar-research-and-development-costs.iprd-asset-group.card-matters": 2
       }
     }
   ]

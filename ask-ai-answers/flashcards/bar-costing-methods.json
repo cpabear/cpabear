@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-costing-methods.materials-requisition-entry.card-matters.v1",
+          "id": "bar-costing-methods.materials-requisition-entry.card-matters.v2",
           "preset": "card-matters",
           "text": "Put the $4,000 of supplies straight into Work in Process and two things go wrong at once. The jobs are charged for the same glue twice, since the overhead rate covers it too, so they look less profitable than they are.\n\nMeanwhile, the overhead account is missing $4,000 of real cost. At year-end the plant will seem to have applied more than it spent, or to have fallen short by less than it did. A manager could take that as a sign that overhead is under control and set next year's rate too low, when the only thing that happened was a posting error.",
           "followups": [
             "What if a minor material is easy to trace?",
-            "How does this error show up at year-end?",
+            "Is indirect labor recorded the same way?",
             "What does a materials requisition show?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-costing-methods.materials-requisition-entry.card-plain": 1,
         "bar-costing-methods.materials-requisition-entry.card-steps": 1,
-        "bar-costing-methods.materials-requisition-entry.card-matters": 1
+        "bar-costing-methods.materials-requisition-entry.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-costing-methods.disposing-of-overhead-balance.card-matters.v1",
+          "id": "bar-costing-methods.disposing-of-overhead-balance.card-matters.v2",
           "preset": "card-matters",
           "text": "Suppose a large underapplied balance goes entirely to cost of goods sold while much of the year's output is still on hand. This year is charged for goods nobody has bought yet, so its profit is too low, and next year's is too high when those goods sell at a cost that was never corrected. With overapplied overhead, the same shortcut inflates this year's profit instead.\n\nThat can decide whether a manager earns a bonus or a company meets a profit target set by its lender. For a small balance, the shortcut saves work and misleads no one.",
           "followups": [
-            "Which way does overapplied overhead move income?",
+            "How is each account's share of the balance computed?",
             "How does inventory level affect the choice?",
             "What is the entry for an immaterial balance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-costing-methods.disposing-of-overhead-balance.card-plain": 1,
         "bar-costing-methods.disposing-of-overhead-balance.card-example": 1,
-        "bar-costing-methods.disposing-of-overhead-balance.card-matters": 1
+        "bar-costing-methods.disposing-of-overhead-balance.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-costing-methods.prorating-overapplied-overhead.card-matters.v1",
+          "id": "bar-costing-methods.prorating-overapplied-overhead.card-matters.v2",
           "preset": "card-matters",
           "text": "Close all $30,000 to cost of goods sold, and this year's profit goes up by $30,000 rather than $21,000. The extra $9,000 belongs to goods that have not been sold, and inventory stays overstated by the same $9,000.\n\nAn investor would see earnings improved by a bookkeeping shortcut, and next year would quietly pay it back when those overcosted goods are sold. Because an overapplied balance always raises income, there is a temptation to call a large one immaterial and take it all at once. Prorating keeps the correction with the goods it belongs to.",
           "followups": [
             "What might cause overhead to be overapplied?",
             "Could a high rate be set on purpose?",
-            "When does the $9,000 reach income?"
+            "What would the entry be for underapplied overhead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-costing-methods.prorating-overapplied-overhead.card-plain": 1,
         "bar-costing-methods.prorating-overapplied-overhead.card-steps": 2,
-        "bar-costing-methods.prorating-overapplied-overhead.card-matters": 1
+        "bar-costing-methods.prorating-overapplied-overhead.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-costing-methods.departmental-vs-plantwide-rates.card-matters.v1",
+          "id": "bar-costing-methods.departmental-vs-plantwide-rates.card-matters.v2",
           "preset": "card-matters",
           "text": "With one average rate, the shop slowly fills with the wrong work. Jobs that lean on expensive machines look cheap, so they are quoted low and win. Simple assembly jobs look expensive, are quoted high, and go to a competitor. Each quarter the mix shifts further toward jobs that do not cover their real cost.\n\nIt is hard to notice, because the plant's total overhead is the same either way; only the split among jobs is wrong. Managers see profit shrinking while every cost sheet shows a margin. Separate rates cost a little more bookkeeping and show which customers are paying their way.",
           "followups": [
             "How could a manager spot this problem?",
-            "When is a plantwide rate good enough?",
+            "How is a department's overhead rate computed?",
             "Would activity-based costing fix it better?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-costing-methods.departmental-vs-plantwide-rates.card-plain": 1,
         "bar-costing-methods.departmental-vs-plantwide-rates.card-example": 1,
-        "bar-costing-methods.departmental-vs-plantwide-rates.card-matters": 1
+        "bar-costing-methods.departmental-vs-plantwide-rates.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-costing-methods.job-order-or-process.card-matters.v1",
+          "id": "bar-costing-methods.job-order-or-process.card-matters.v2",
           "preset": "card-matters",
-          "text": "Average the costs of a bridge builder's five contracts, and the one that is losing money disappears into the average. The company bids on another just like it, and it cannot show a customer whose contract pays for costs what that one bridge cost.\n\nGo the other way, and a bottler that kept a cost sheet for each case would pay clerks to write down the same number all day. Tracking costs one job at a time is worth its price only when jobs differ. The system should follow the work: separate records where each order has its own cost, averages where every unit shares one.",
+          "text": "Average the costs of a bridge builder's five contracts, and the one that is losing money disappears into the average. The company bids on another just like it. And a customer who agreed to pay cost plus a fee cannot be shown the cost.\n\nGo the other way, and a bottler that kept a cost sheet for each case would pay clerks to write down the same number all day. Tracking costs one job at a time is worth its price only when jobs differ. The system should follow the work: separate records where each order has its own cost, averages where every unit shares one.",
           "followups": [
             "How does each system handle overhead?",
             "Which system fits identical items made in batches?",
             "What records does process costing need?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-costing-methods.job-order-or-process.card-plain": 1,
         "bar-costing-methods.job-order-or-process.card-example": 1,
-        "bar-costing-methods.job-order-or-process.card-matters": 1
+        "bar-costing-methods.job-order-or-process.card-matters": 2
       }
     },
     {

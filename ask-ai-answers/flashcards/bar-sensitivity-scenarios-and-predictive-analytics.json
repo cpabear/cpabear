@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.flip-value-of-discount-rate.card-matters.v1",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.flip-value-of-discount-rate.card-matters.v2",
           "preset": "card-matters",
           "text": "The required return is itself an estimate. It moves with interest rates and with how risky investors think the company is. A project approved at 10% with a flip point of 10.5% can turn into a mistake because of one change in borrowing costs, though nothing about the project went wrong.\n\nKnowing the flip rate tells managers whether arguing over the exact discount rate is worth their time. If the project flips at 17%, a debate over 9% or 11% changes nothing, and the effort belongs on the sales forecast. If it flips at 10.5%, that debate is the decision.",
           "followups": [
-            "How sensitive was Bear Co.'s NPV to the rate?",
+            "What happens to NPV as the discount rate rises?",
             "Which rate should a company discount with?",
             "What other assumptions have flip values?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.flip-value-of-discount-rate.card-plain": 1,
         "bar-sensitivity-scenarios-and-predictive-analytics.flip-value-of-discount-rate.card-example": 1,
-        "bar-sensitivity-scenarios-and-predictive-analytics.flip-value-of-discount-rate.card-matters": 1
+        "bar-sensitivity-scenarios-and-predictive-analytics.flip-value-of-discount-rate.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-matters.v1",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-matters.v2",
           "preset": "card-matters",
           "text": "Compare projects by standard deviation alone and the small ones always look safe. A company that does so ends up with a drawer full of little projects, each of them shaky for what it returns, and turns down the larger, steadier ones that would have done more for its owners.\n\nThe ratio has a limit that managers should know. It says nothing about whether the company can survive a loss of A's size. An investor with enough capital will prefer A. A small company that a $100,000 swing could bankrupt may sensibly take B, poor ratio and all.",
           "followups": [
-            "What was the ratio for Bear Co.'s automation?",
+            "How do I compute a standard deviation from three scenarios?",
             "How do scenarios feed into this measure?",
             "When is it fine to compare standard deviations directly?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-plain": 1,
         "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-steps": 1,
-        "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-matters": 1
+        "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted.card-matters.v1",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted.card-matters.v2",
           "preset": "card-matters",
-          "text": "An analyst who keeps adding variables until R Square looks impressive has built a model of the past. It matches last year's stores closely and misses next year's, and the company orders stock, hires, and sets targets from the misses.\n\nEvery extra variable also has to be collected, checked, and forecast, so a useless one costs money every month. And it invites bad decisions: once \"rep experience\" sits in the approved model, somebody will start using it to decide whom to hire. Watching the adjusted figure is a cheap way to stop the pile from growing.",
+          "text": "An analyst who keeps adding variables until R Square looks impressive has built a model of the past. It matches last year's stores closely and misses next year's, and the company orders stock, hires, and sets targets from the misses.\n\nEvery extra variable also has to be collected, checked, and forecast, so a useless one costs money every month. And it invites bad decisions: once \"sales experience\" sits in the approved model, somebody will start using it to decide whom to hire. Watching the adjusted figure is a cheap way to stop the pile from growing.",
           "followups": [
             "What is overfitting?",
             "What else should I check before dropping a variable?",
             "How does a holdout sample test a model?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted.card-plain": 2,
         "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted.card-example": 1,
-        "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted.card-matters": 1
+        "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-matters.v1",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-matters.v2",
           "preset": "card-matters",
           "text": "Suppose the driver is staff training hours. A manager who sees \"-8\" may conclude that training hurts sales and cancel it. The data said nothing of the kind, and the company has just cut something useful because of random noise.\n\nKeeping such a driver in the model does harm more slowly. Forecasts are pushed up and down by a number that means nothing, and someone spends time each month collecting it. Checking the t statistic before discussing what a coefficient means saves the argument, and it protects the people whose budgets would have been decided by it.",
           "followups": [
-            "What did Bear Co. do about rep experience?",
+            "How does a p-value relate to the t statistic?",
             "Can two real drivers both look insignificant?",
             "What does dropping a weak driver do to R Square?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-plain": 1,
         "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-steps": 1,
-        "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-matters": 1
+        "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-matters.v1",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-matters.v2",
           "preset": "card-matters",
           "text": "Each measure protects someone different. Low precision wastes the credit team's time and insults good customers who are refused for no reason. Low recall means that loans go out to people who will not repay, and the lender takes the loss.\n\nA vendor will quote whichever figure looks best, often accuracy. A buyer who hears \"85% accurate\" and does not ask about recall may expect to avoid most defaults, then watch 40% of them slip through. If each missed default costs $10,000, those 20 cost $200,000, a number the word \"accurate\" never hinted at.",
           "followups": [
             "When is a low precision acceptable?",
             "How does choosing a cutoff change these figures?",
-            "What was the recall of Bear Co.'s dealer model?"
+            "Does a higher recall mean a better model?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-plain": 1,
         "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-steps": 1,
-        "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-matters": 1
+        "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-matters.v1",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-matters.v2",
           "preset": "card-matters",
           "text": "Someone chooses the cutoff, often a programmer who simply left it at 50%. That setting quietly decides who pays: the lender through defaults, or good applicants through refusals they did not deserve.\n\nIf the two errors are treated as equal when one costs 20 times as much, the company loses money every month without seeing why, because the model's accuracy looks fine. And the costs are not only in dollars. In lending, false positives fall on real people who are denied credit, so a cutoff that is cheap for the bank may still be unfair to them. Naming both errors puts that choice in front of managers.",
           "followups": [
             "How do I compute the total cost of a cutoff?",
             "Should every business use the same cutoff?",
-            "How did Bear Co. choose its cutoff for dealers?"
+            "What does a lower cutoff do to precision?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-plain": 1,
         "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-example": 1,
-        "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-matters": 1
+        "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.lowering-the-cutoff.card-matters.v1",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.lowering-the-cutoff.card-matters.v2",
           "preset": "card-matters",
-          "text": "A manager who demands \"catch more of them\" should know what is being ordered. Lowering the cutoff doubles the list, and somebody has to work through it. If the credit team can call 40 customers a week and receives 80 names, half of the calls do not happen, perhaps the most important ones.\n\nThe reverse request, \"stop bothering good customers\", means a higher cutoff and more misses. No setting delivers both, short of a better model. Companies that do not see the trade keep swinging from one complaint to the other, and the losses move back and forth between bad debts and annoyed customers.",
+          "text": "A manager who demands \"catch more of them\" should know what is being ordered. Lowering the cutoff lengthens the list, and somebody has to work through it. If the credit team can call 40 customers a week and receives 80 names, half of the calls do not happen, perhaps the most important ones.\n\nThe reverse request, \"stop bothering good customers\", means a higher cutoff and more misses. No setting delivers both, short of a better model. Companies that do not see the trade keep swinging from one complaint to the other, and the losses move back and forth between bad debts and annoyed customers.",
           "followups": [
             "How do I put a dollar cost on each cutoff?",
             "What makes a model better rather than just jumpier?",
             "When does a low precision not matter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.lowering-the-cutoff.card-plain": 1,
         "bar-sensitivity-scenarios-and-predictive-analytics.lowering-the-cutoff.card-example": 1,
-        "bar-sensitivity-scenarios-and-predictive-analytics.lowering-the-cutoff.card-matters": 1
+        "bar-sensitivity-scenarios-and-predictive-analytics.lowering-the-cutoff.card-matters": 2
       }
     },
     {

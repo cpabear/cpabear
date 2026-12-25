@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.abc-overhead-computation.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.abc-overhead-computation.card-matters.v2",
           "preset": "card-matters",
           "text": "The two rates tell Product A's manager what drives the bill. Running larger batches and cutting 50 setups to 25 would take 25 × $250 = $6,250 off A's cost. A single overhead rate based on labor would never show that, and the manager might chase labor savings that change nothing.\n\nThe figure still needs care. The company saves the $6,250 only if it really spends less on setups, by using fewer hours or people. If the setup crew stays the same size, A's cost falls and the other products' cost rises, and the company as a whole is no better off.",
           "followups": [
-            "When does a lower activity cost become real savings?",
+            "Is a setup a unit-level or a batch-level activity?",
             "How often should activity rates be updated?",
             "How would this number affect A's price?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.abc-overhead-computation.card-plain": 1,
         "bar-activity-based-and-variable-costing.abc-overhead-computation.card-steps": 1,
-        "bar-activity-based-and-variable-costing.abc-overhead-computation.card-matters": 1
+        "bar-activity-based-and-variable-costing.abc-overhead-computation.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.income-under-both-methods.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.income-under-both-methods.card-matters.v2",
           "preset": "card-matters",
           "text": "An owner who sees $130,000 might pay a bonus or a dividend from it. But $40,000 of that is factory cost parked in goods nobody has bought. If those 2,000 units sell, the cost comes out next year and lowers that year's income. If they never sell, the $40,000 will have to be written off along with them.\n\nThe $90,000 answers a plainer question: did this year's sales cover this year's costs, and by how much? Anyone comparing the two figures without knowing about the unsold units would think that one of them must be wrong.",
           "followups": [
             "Which figure is better for judging a manager?",
-            "What happens if the unsold units become obsolete?",
+            "Which method does GAAP require for published statements?",
             "How do I reconcile the two incomes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.income-under-both-methods.card-plain": 1,
         "bar-activity-based-and-variable-costing.income-under-both-methods.card-steps": 2,
-        "bar-activity-based-and-variable-costing.income-under-both-methods.card-matters": 1
+        "bar-activity-based-and-variable-costing.income-under-both-methods.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-matters.v2",
           "preset": "card-matters",
           "text": "A company that manages itself with variable costing has to make this conversion before it reports to outsiders, because GAAP requires absorption costing. Skip it, and inventory and income are both $24,000 too low. A lender testing whether income meets a promised minimum could be told of a breach that never happened.\n\nIt also tells the people inside why the published profit is better than the one they have been watching. The extra $24,000 did not come from customers. It came from 3,000 units still in the warehouse, and it reverses when they are sold.",
           "followups": [
-            "Would selling the 3,000 units reverse it all?",
+            "What if last year's overhead rate had been different?",
             "Should a manager's bonus use the $114,000?",
             "What if those units can never be sold?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-plain": 1,
         "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-steps": 1,
-        "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-matters": 1
+        "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.low-production-overhead.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.low-production-overhead.card-matters.v2",
           "preset": "card-matters",
-          "text": "At $16 a unit, part of the damage hides in the warehouse. If 5,000 of the units were unsold at year-end, inventory would include 5,000 × $4 = $20,000 of the fire's cost, shown to lenders as an asset. This year would look better than it was, and next year would pay for a fire that it did not have.\n\nIt could mislead the company's own pricing as well. A manager who believes that units now cost $4 more might raise prices just when customers have been kept waiting. Expensing the idle time puts the loss in the year it happened.",
+          "text": "Divide by actual output, and the rate becomes $240,000 ÷ 15,000 = $16 a unit, $4 too much. With 5,000 units unsold at year-end, inventory would include 5,000 × $4 = $20,000 of the fire's cost, shown to lenders as an asset. This year would look better than it was, and next year would pay for a fire that it did not have.\n\nIt could mislead pricing as well. A manager who believes that units now cost $4 more might raise prices just when customers have been kept waiting. Expensing the idle time puts the loss in the year it happened.",
           "followups": [
             "What if only 12,000 units had been made?",
             "Does the same rule cover strikes and shutdowns?",
             "What other abnormal costs are expensed at once?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.low-production-overhead.card-plain": 1,
         "bar-activity-based-and-variable-costing.low-production-overhead.card-steps": 1,
-        "bar-activity-based-and-variable-costing.low-production-overhead.card-matters": 1
+        "bar-activity-based-and-variable-costing.low-production-overhead.card-matters": 2
       }
     },
     {

@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-capital-structure.capm-cost-of-equity.card-matters.v1",
+          "id": "bar-capital-structure.capm-cost-of-equity.card-matters.v2",
           "preset": "card-matters",
-          "text": "Nobody sends a company a bill for its equity, so it is easy to treat that money as free. It is not. Shareholders who expect 11% and earn 6% sell, the share price falls, and raising more money becomes harder.\n\nGetting the number wrong hurts in both directions. Use 16.6% and the company rejects nearly everything, including projects its owners would have welcomed. Use too low a figure and it spends shareholders' money on projects that pay them less than they could earn elsewhere at the same risk. Since equity is often the largest part of WACC, this estimate moves the result more than any other.",
+          "text": "Nobody sends a company a bill for its equity, so that money can seem free. It is not. Shareholders who expect 11% and earn 6% sell, the share price falls, and raising money becomes harder.\n\nA wrong number hurts in both directions. Multiply beta by the full 9% (4% + 12.6% = 16.6%), and the company rejects projects its owners would have welcomed. Use too low a figure and it spends shareholders' money on projects that pay them less than they could earn elsewhere at the same risk. Since equity is often the largest part of WACC, this estimate moves the result more than any other.",
           "followups": [
             "Where does beta come from?",
             "How does borrowing change the cost of equity?",
             "How is this used to set a project's rate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-capital-structure.capm-cost-of-equity.card-plain": 1,
         "bar-capital-structure.capm-cost-of-equity.card-steps": 1,
-        "bar-capital-structure.capm-cost-of-equity.card-matters": 1
+        "bar-capital-structure.capm-cost-of-equity.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-capital-structure.capital-break-point.card-matters.v1",
+          "id": "bar-capital-structure.capital-break-point.card-matters.v2",
           "preset": "card-matters",
           "text": "Suppose the company has $5,000,000 of projects to choose from and judges them all at the lower WACC. The last $1,000,000 will be paid for partly with new shares, at a higher cost, so the weakest project on the list may lose value while the report shows a gain.\n\nKnowing the break point helps with timing too. A company that sees it coming can put off a marginal project until next year's profits arrive, or trim the dividend and stay below the line. One that does not know pays flotation costs for a project it could have funded a few months later without them.",
           "followups": [
             "Which projects should be charged the higher rate?",
-            "What did Polar Inc.'s two WACC figures look like?",
+            "How is WACC computed beyond the break point?",
             "Could a layer of debt also run out?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-capital-structure.capital-break-point.card-plain": 1,
         "bar-capital-structure.capital-break-point.card-steps": 1,
-        "bar-capital-structure.capital-break-point.card-matters": 1
+        "bar-capital-structure.capital-break-point.card-matters": 2
       }
     },
     {
@@ -829,22 +829,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-capital-structure.debt-service-coverage.card-matters.v1",
+          "id": "bar-capital-structure.debt-service-coverage.card-matters.v2",
           "preset": "card-matters",
-          "text": "Loans go bad on principal more often than on interest. A company that reports interest coverage of 5.0 can look like a model borrower and still miss a payment, because the $300,000 of principal appears nowhere on its income statement.\n\nAt 1.5, cash flow can fall by a third before the payments are in danger. A lender with a minimum of 1.25 would step in sooner, after a drop of about 17%. Managers who watch only profit may approve a dividend or a new truck in that zone and trip the covenant. The ratio tells both sides how much bad news the loan can take.",
+          "text": "Loans go bad on principal more often than on interest. A company that reports interest coverage of 5.0 can look like a model borrower and still miss a payment, because the $300,000 of principal appears nowhere on its income statement.\n\nAt 1.5, cash flow can fall by a third before the payments are in danger. A lender with a minimum of 1.25 would step in sooner, once EBITDA fell to $500,000. Managers who watch only profit may take out another loan in that zone, and its payments could trip the covenant. The ratio tells both sides how much bad news the loan can take.",
           "followups": [
             "What happens if the ratio falls below the covenant?",
-            "How does this differ from times interest earned?",
+            "Why is depreciation added back to EBIT?",
             "What could a company do to improve this ratio?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-capital-structure.debt-service-coverage.card-plain": 1,
         "bar-capital-structure.debt-service-coverage.card-steps": 1,
-        "bar-capital-structure.debt-service-coverage.card-matters": 1
+        "bar-capital-structure.debt-service-coverage.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-capital-structure.covenant-borrowing-room.card-matters.v1",
+          "id": "bar-capital-structure.covenant-borrowing-room.card-matters.v2",
           "preset": "card-matters",
           "text": "Borrowing right up to the limit leaves no margin for error. If the company takes the $500,000 and then loses $50,000, equity falls to $950,000, the ratio passes 2.1, and it is in technical default although it has not missed a payment. The lender can then ask for everything at once.\n\nA treasurer who works out the room before the board approves a project can plan for part of the money to come from stock, or ask the lender to change the limit while relations are good. One who works it out afterward is asking for a favor with the breach already on the books.",
           "followups": [
-            "What did Kodiak Partners do to stay within its covenants?",
-            "How do losses affect debt-to-equity?",
+            "How do I test the times interest earned covenant?",
+            "How would issuing stock change the borrowing room?",
             "What does a lender want in return for a waiver?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-capital-structure.covenant-borrowing-room.card-plain": 1,
         "bar-capital-structure.covenant-borrowing-room.card-steps": 1,
-        "bar-capital-structure.covenant-borrowing-room.card-matters": 1
+        "bar-capital-structure.covenant-borrowing-room.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-capital-structure.technical-default.card-matters.v1",
+          "id": "bar-capital-structure.technical-default.card-matters.v2",
           "preset": "card-matters",
           "text": "A healthy business can be brought down this way. It has customers, profits, and a perfect payment record, but almost no company can repay a long-term loan on demand. Even if the lender stays patient, other loans may contain a clause that treats a default on one as a default on all.\n\nManagers who follow only the payment schedule do not see it coming. Those who forecast their covenant ratios each quarter can hold back a purchase, collect receivables faster, or call the bank early. A lender is far more willing to bend before a breach than after a surprise.",
           "followups": [
             "How is the debt classified after a violation?",
             "Which covenants are most often broken?",
-            "What does it mean to accelerate a loan?"
+            "Can a waiver keep the loan out of current liabilities?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-capital-structure.technical-default.card-plain": 1,
         "bar-capital-structure.technical-default.card-example": 1,
-        "bar-capital-structure.technical-default.card-matters": 1
+        "bar-capital-structure.technical-default.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-capital-structure.convertible-bonds-trade-off.card-matters.v1",
+          "id": "bar-capital-structure.convertible-bonds-trade-off.card-matters.v2",
           "preset": "card-matters",
-          "text": "A low coupon is easy to mistake for a cheap loan. A manager who reports \"we borrowed at 5% instead of 8%\" has left out what was given in exchange. If the stock soars, the shareholders give up far more than the interest saved, and they may be surprised when their earnings per share fall.\n\nIf the stock goes nowhere, a different problem appears. The company hoped the bonds would turn into equity, and instead it has to find $1,000,000 in cash at maturity. Boards should weigh both endings before being charmed by the coupon.",
+          "text": "A low coupon is easy to mistake for a cheap loan. A manager who reports \"we borrowed at 5% instead of 8%\" has left out what was given in exchange. If the stock soars, the shareholders give up far more than the interest saved, and they may be surprised when their earnings per share fall.\n\nIf the stock goes nowhere, a different problem appears. The company hoped the bonds would turn into equity, and instead it must repay the bonds in cash at maturity. Boards should weigh both endings before being charmed by the coupon.",
           "followups": [
             "When does conversion lower EPS?",
             "Why might a young company choose convertibles?",
             "How does conversion change debt-to-equity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-capital-structure.convertible-bonds-trade-off.card-plain": 1,
         "bar-capital-structure.convertible-bonds-trade-off.card-example": 1,
-        "bar-capital-structure.convertible-bonds-trade-off.card-matters": 1
+        "bar-capital-structure.convertible-bonds-trade-off.card-matters": 2
       }
     },
     {
@@ -1346,22 +1346,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-capital-structure.conversion-effect-on-eps.card-matters.v1",
+          "id": "bar-capital-structure.conversion-effect-on-eps.card-matters.v2",
           "preset": "card-matters",
-          "text": "Investors in a company with convertible bonds own a share of earnings that may be divided further at any time. Someone who values the stock on EPS of $2.00 and does not check may be buying $1.78 instead, about 11% less than they thought they were paying for.\n\nManagers can misread it as well. Conversion makes net income go up, by $45,000 here, so a report that shows only total profit makes it look like good news all round. The current shareholders gave up part of the company to get that saving, and the per-share figure is where they see it.",
+          "text": "Investors in a company with convertible bonds own a share of earnings that may be divided further at any time. Say it earns $400,000 on 200,000 shares, or $2.00 each. After conversion, EPS is $445,000 ÷ 250,000 = $1.78, about 11% less than an unwary buyer expected.\n\nManagers can misread it as well. Conversion makes net income go up, by $45,000 here, so a report that shows only total profit makes it look like good news all round. The current shareholders gave up part of the company to get that saving, and the per-share figure is where they see it.",
           "followups": [
             "How does conversion improve the solvency ratios?",
             "Why issue convertible bonds if they dilute EPS?",
             "Which companies have the most to lose from dilution?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-capital-structure.conversion-effect-on-eps.card-plain": 1,
         "bar-capital-structure.conversion-effect-on-eps.card-steps": 1,
-        "bar-capital-structure.conversion-effect-on-eps.card-matters": 1
+        "bar-capital-structure.conversion-effect-on-eps.card-matters": 2
       }
     },
     {

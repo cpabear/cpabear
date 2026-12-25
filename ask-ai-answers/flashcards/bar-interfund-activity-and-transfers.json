@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-interfund-activity-and-transfers.interfund-loan-entries.card-matters.v1",
+          "id": "bar-interfund-activity-and-transfers.interfund-loan-entries.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the parking fund booked the $80,000 as revenue, it would look like a good year for parking, and the city might put off a rate increase that it needs. The General Fund would show $80,000 of spending on nothing, and next year's repayment would look like a windfall.\n\nKeeping it on the balance sheet also keeps the pressure on. The debt stays visible until it is paid, so nobody can forget that the utility owes the General Fund. That is important to taxpayers, whose money was lent to a service that is supposed to pay for itself through its own charges.",
+          "text": "If the parking fund booked the $80,000 as revenue, it would look like a good year for parking, and the city might put off a rate increase that it needs. The General Fund would show $80,000 of spending on nothing, and next year's repayment would look like a windfall.\n\nKeeping it on the balance sheet also keeps the pressure on. The debt stays visible until it is paid, so nobody forgets that the parking fund owes the General Fund. That is important to taxpayers, whose money was lent to a service that is supposed to pay for itself through its own charges.",
           "followups": [
             "What if the parking fund cannot repay?",
             "What do the notes disclose about interfund balances?",
             "Does the loan affect the change in net position?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-interfund-activity-and-transfers.interfund-loan-entries.card-plain": 1,
         "bar-interfund-activity-and-transfers.interfund-loan-entries.card-example": 1,
-        "bar-interfund-activity-and-transfers.interfund-loan-entries.card-matters": 1
+        "bar-interfund-activity-and-transfers.interfund-loan-entries.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-interfund-activity-and-transfers.interfund-services-government-wide.card-matters.v1",
+          "id": "bar-interfund-activity-and-transfers.interfund-services-government-wide.card-matters.v2",
           "preset": "card-matters",
-          "text": "The statement of activities exists to show what each service costs. Strip out the water bill, and public safety's cost is too low while the utility seems to serve fewer customers than it does. Someone comparing the utility's revenue with its costs might decide that rates must go up, when City Hall and the police station simply dropped out of the sales figures.\n\nMiss the exception, and the error runs the other way. Governmental activities would report the garage's costs twice, services would look far more expensive than they are, and a council could cut a program because of a cost that existed only on paper.",
+          "text": "The statement of activities exists to show what each service costs. Strip out the water bill, and public safety's cost is too low while the utility seems to serve fewer customers than it does. Someone comparing the utility's revenue with its costs might decide that rates must go up, when City Hall and the police station simply dropped out of the sales figures.\n\nMiss the exception, and the error runs the other way. An internal service fund's costs would count twice, services would look far more expensive than they are, and a council could cut a program because of a cost that existed only on paper.",
           "followups": [
             "Are services between two enterprise funds eliminated?",
             "What makes a price equivalent to an external price?",
             "How do interfund loans differ here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-interfund-activity-and-transfers.interfund-services-government-wide.card-plain": 1,
         "bar-interfund-activity-and-transfers.interfund-services-government-wide.card-example": 1,
-        "bar-interfund-activity-and-transfers.interfund-services-government-wide.card-matters": 1
+        "bar-interfund-activity-and-transfers.interfund-services-government-wide.card-matters": 2
       }
     }
   ]

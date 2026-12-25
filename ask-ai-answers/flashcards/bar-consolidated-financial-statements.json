@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-consolidated-financial-statements.consolidating-a-partly-owned-subsidiary.card-matters.v1",
+          "id": "bar-consolidated-financial-statements.consolidating-a-partly-owned-subsidiary.card-matters.v2",
           "preset": "card-matters",
           "text": "Bringing in only 75% would hide a quarter of the subsidiary's debts, although the parent controls the company that owes them. Its creditors, and the bank that lends to the group, would see a lighter load than the real one.\n\nEliminating only 75% of sales between the two would be worse. The group could raise its revenue simply by passing goods back and forth, and the leftover 25% would look like sales to customers. Taking out everything leaves only what outsiders paid, which is the figure investors care about.",
           "followups": [
             "What are elimination entries?",
-            "Does the noncontrolling interest share in comprehensive income?",
+            "Can the noncontrolling interest's balance fall below zero?",
             "How are foreign subsidiaries brought in?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-consolidated-financial-statements.consolidating-a-partly-owned-subsidiary.card-plain": 1,
         "bar-consolidated-financial-statements.consolidating-a-partly-owned-subsidiary.card-example": 1,
-        "bar-consolidated-financial-statements.consolidating-a-partly-owned-subsidiary.card-matters": 1
+        "bar-consolidated-financial-statements.consolidating-a-partly-owned-subsidiary.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-consolidated-financial-statements.rights-classification.card-matters.v1",
+          "id": "bar-consolidated-financial-statements.rights-classification.card-matters.v2",
           "preset": "card-matters",
-          "text": "The label on one clause can move an entire company on or off a balance sheet. Misread a budget veto as routine protection, and the 55% owner reports all of a company it cannot run alone: its sales, its assets, and its loans.\n\nThat misleads lenders in particular. They may count on the subsidiary's cash to repay the parent's debt, when the other owner could refuse the budget that would release it. A CPA who reads each right and asks \"is this an ordinary decision?\" finds the problem before the statements go out.",
+          "text": "The label on one clause can move an entire company on or off a balance sheet. Misread a budget veto as routine protection, and a 55% owner reports all of a company it cannot run alone: its sales, its assets, and its loans.\n\nThat misleads lenders in particular. They may count on the subsidiary's cash to repay the parent's debt, when the other owner could refuse the budget that would release it. A CPA who reads each right and asks \"is this an ordinary decision?\" finds the problem before the statements go out.",
           "followups": [
             "Which rights over asset sales are protective?",
             "How do these rights differ from shared power?",
             "What happens if control is lost partway through?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-consolidated-financial-statements.rights-classification.card-plain": 1,
         "bar-consolidated-financial-statements.rights-classification.card-example": 1,
-        "bar-consolidated-financial-statements.rights-classification.card-matters": 1
+        "bar-consolidated-financial-statements.rights-classification.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-consolidated-financial-statements.equity-at-risk-computation.card-matters.v1",
+          "id": "bar-consolidated-financial-statements.equity-at-risk-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two percentages lead to two different balance sheets. At 12%, everyone counts votes, and a company that guarantees the entity's debt may report nothing. At 9%, the entity is presumed to be a VIE, and that company may have to bring in all $5,000,000 of assets and the debt that goes with them.\n\nSo a $150,000 loan, buried in the entity's records, can decide whether millions in borrowing reach the public. An accountant who takes the equity figure from the balance sheet, without asking how investors paid for it, would miss it, and lenders would pay for the mistake.",
+          "text": "Two percentages lead to two different balance sheets. At 12% ($600,000 ÷ $5,000,000), everyone counts votes, and a company that guarantees the entity's debt may report nothing. At 9%, the entity is presumed to be a VIE, and that company may have to bring in all $5,000,000 of assets and the related debt.\n\nSo a $150,000 loan, buried in the entity's records, can decide whether millions in borrowing reach the public. An accountant who takes the equity figure from the balance sheet, without asking how investors paid for it, would miss it, and lenders would pay for the mistake.",
           "followups": [
             "What else is excluded besides loans to investors?",
             "Who is the primary beneficiary of a VIE?",
             "Do later losses change the entity's VIE status?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-consolidated-financial-statements.equity-at-risk-computation.card-plain": 1,
         "bar-consolidated-financial-statements.equity-at-risk-computation.card-steps": 1,
-        "bar-consolidated-financial-statements.equity-at-risk-computation.card-matters": 1
+        "bar-consolidated-financial-statements.equity-at-risk-computation.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-consolidated-financial-statements.vie-not-a-business.card-matters.v1",
+          "id": "bar-consolidated-financial-statements.vie-not-a-business.card-matters.v2",
           "preset": "card-matters",
           "text": "Goodwill stands for future benefits, and most companies never amortize it. Recording it for an entity that only holds a building would create an asset with nothing behind it, and it would keep a loss out of income.\n\nInvestors comparing two property companies would be misled. One that overpaid would look no worse than one that paid a fair price. Taking the difference to income at once shows who struck a good deal and who did not. The rule also stops a company from creating goodwill just by setting up an entity and moving an asset into it.",
           "followups": [
-            "When does the acquisition method apply to a VIE?",
+            "How is the gain or loss on a VIE computed?",
             "What makes a set of assets a business?",
             "Who is the acquirer when a VIE is a business?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-consolidated-financial-statements.vie-not-a-business.card-plain": 1,
         "bar-consolidated-financial-statements.vie-not-a-business.card-example": 1,
-        "bar-consolidated-financial-statements.vie-not-a-business.card-matters": 1
+        "bar-consolidated-financial-statements.vie-not-a-business.card-matters": 2
       }
     },
     {

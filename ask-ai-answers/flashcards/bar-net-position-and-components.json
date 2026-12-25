@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-net-position-and-components.unspent-debt-proceeds.card-matters.v1",
+          "id": "bar-net-position-and-components.unspent-debt-proceeds.card-matters.v2",
           "preset": "card-matters",
-          "text": "Halfway through a big project is when readers look hardest at a government's borrowing. Charge the whole bond issue against a half-built courthouse, and the county seems to have overpaid for it. At the same time, restricted net position swells with borrowed cash, as if a grantor had handed the county money for construction.\n\nA resident could reasonably ask why the county needs next year's tax increase when it holds millions \"restricted for construction\". The answer is that every dollar of it is owed to bondholders. Keeping the debt beside the cash makes that plain, and the component shows zero.",
+          "text": "Halfway through a big project is when readers look hardest at a government's borrowing. Charge the whole bond issue against a half-built courthouse, and the county seems to have borrowed too much. At the same time, restricted net position swells with borrowed cash, as if a grantor had handed the county money for construction.\n\nA resident could reasonably ask why the county needs next year's tax increase when it holds millions \"restricted for construction\". The answer is that every dollar of it is owed to bondholders. Keeping the debt beside the cash makes that plain, and the component shows zero.",
           "followups": [
             "What else can make net position restricted?",
             "Is the unspent cash part of fund balance?",
             "How do I find the debt behind the spent part?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-net-position-and-components.unspent-debt-proceeds.card-plain": 1,
         "bar-net-position-and-components.unspent-debt-proceeds.card-example": 1,
-        "bar-net-position-and-components.unspent-debt-proceeds.card-matters": 1
+        "bar-net-position-and-components.unspent-debt-proceeds.card-matters": 2
       }
     },
     {
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-net-position-and-components.committed-amounts-in-net-position.card-matters.v1",
+          "id": "bar-net-position-and-components.committed-amounts-in-net-position.card-matters.v2",
           "preset": "card-matters",
           "text": "In a bad year, the first thing everyone asks is how much a government could redirect if it had to. Money committed by ordinance can be redirected with a vote. Money restricted by a grantor cannot.\n\nIf committed amounts were called restricted, a county could tell its unions, or a judge, that it has no free resources when its own commissioners could release them that evening. It would also be easy to make a large surplus look untouchable just by passing resolutions. Holding \"restricted\" to outside or legally enforceable ties keeps the government from drawing that line for itself.",
           "followups": [
             "What makes enabling legislation legally enforceable?",
-            "Where are committed amounts shown instead?",
+            "What does committed mean as a fund balance classification?",
             "Which money is spent first, restricted or unrestricted?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-net-position-and-components.committed-amounts-in-net-position.card-plain": 1,
         "bar-net-position-and-components.committed-amounts-in-net-position.card-example": 1,
-        "bar-net-position-and-components.committed-amounts-in-net-position.card-matters": 1
+        "bar-net-position-and-components.committed-amounts-in-net-position.card-matters": 2
       }
     },
     {

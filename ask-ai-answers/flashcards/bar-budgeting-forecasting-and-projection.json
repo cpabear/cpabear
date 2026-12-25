@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.cleaning-vs-scrubbing.card-matters.v1",
+          "id": "bar-budgeting-forecasting-and-projection.cleaning-vs-scrubbing.card-matters.v2",
           "preset": "card-matters",
           "text": "A team that stops after cleaning has data that looks finished, and that is the danger. Duplicates tend to overstate sales, so the budget calls for too much production and too much hiring. Anomalies that nobody reviews can push the figures either way: unexplained negative quantities may hide a returns problem that will come back next year.\n\nThe damage shows up again at the end of the period. Actual results are compared with a budget built on bad records, and managers have to explain variances that were never real. Tracing a wrong budget back to six odd records is far harder than questioning them at the start.",
           "followups": [
-            "How does bad data affect variance analysis later?",
+            "What kinds of business rules would catch a bad record?",
             "Who should decide what a flagged record means?",
             "What is the difference between structuring and enriching?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.cleaning-vs-scrubbing.card-plain": 1,
         "bar-budgeting-forecasting-and-projection.cleaning-vs-scrubbing.card-example": 1,
-        "bar-budgeting-forecasting-and-projection.cleaning-vs-scrubbing.card-matters": 1
+        "bar-budgeting-forecasting-and-projection.cleaning-vs-scrubbing.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.cash-budget-loan-interest.card-matters.v1",
+          "id": "bar-budgeting-forecasting-and-projection.cash-budget-loan-interest.card-matters.v2",
           "preset": "card-matters",
           "text": "Spread the interest over the months it accrues and two things go wrong. The early months look tighter than they are, and the repayment month looks easier. December already has to find the whole principal, so it is the month with the least room for a surprise.\n\nA company that forgets this may promise the bank a repayment it can only just make, then dip below its minimum cash and have to borrow again to pay the interest. The amounts are often small next to the loan, but they arrive on the worst possible day.",
           "followups": [
             "How does a company know it can repay in December?",
-            "What happens if December cash falls short?",
+            "How do I compute the interest due at repayment?",
             "Which other costs are paid later than they accrue?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.cash-budget-loan-interest.card-plain": 1,
         "bar-budgeting-forecasting-and-projection.cash-budget-loan-interest.card-example": 1,
-        "bar-budgeting-forecasting-and-projection.cash-budget-loan-interest.card-matters": 1
+        "bar-budgeting-forecasting-and-projection.cash-budget-loan-interest.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-matters.v1",
+          "id": "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-matters.v2",
           "preset": "card-matters",
           "text": "A strong season can hide a shrinking business. Suppose the third quarter deseasonalized to $3,200,000. The fourth quarter's $3,000,000 is a drop of about 6%, even though raw sales were the highest of the year. A manager who sees only the raw number may add staff and inventory just before a weak spring.\n\nThe reverse is just as costly. A slow quarter with a good deseasonalized figure is a business that is growing, and cutting advertising or laying people off in response would damage it. Investors and lenders who read quarterly results face the same trap.",
           "followups": [
-            "How far behind forecast can a strong quarter be?",
+            "How can a strong quarter still be behind the forecast?",
             "What if the seasonal pattern itself is changing?",
             "Which other techniques reveal a trend?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-plain": 1,
         "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-steps": 1,
-        "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-matters": 1
+        "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-matters": 2
       }
     },
     {
@@ -1252,22 +1252,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-matters.v1",
+          "id": "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-matters.v2",
           "preset": "card-matters",
-          "text": "Use sales instead of cost and the projection shows about $430,000 of inventory that will never exist. That inflates current assets and the financing the company seems to need, so it may borrow, or issue stock, to pay for goods it is not going to hold.\n\nIt also flatters the ratios. A lender looking at the projected statements sees a better current ratio than the company will really have, and may agree to terms that the actual numbers then breach. The larger the gross margin, the larger the error, so companies with high markups are the ones this hurts most.",
+          "text": "Use sales instead of cost and the projection shows $10,000,000 ÷ 7, or about $1,430,000. Some $430,000 of that inventory will never exist. It inflates current assets and the financing the company seems to need, so it may borrow, or issue stock, to pay for goods it is not going to hold.\n\nIt also flatters the ratios. A lender looking at the projected statements sees a better current ratio than the company will really have, and may agree to terms that the actual numbers then breach. The larger the gross margin, the larger the error.",
           "followups": [
             "How does inventory affect external financing needed?",
             "Why not just use a percentage of sales?",
             "What happens to cash if turnover improves?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-plain": 1,
         "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-steps": 1,
-        "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-matters": 1
+        "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-matters": 2
       }
     },
     {
@@ -1440,22 +1440,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.growth-vs-industry.card-matters.v1",
+          "id": "bar-budgeting-forecasting-and-projection.growth-vs-industry.card-matters.v2",
           "preset": "card-matters",
-          "text": "The hidden assumption is the expensive one. \"Sales grow 15%\" sounds like a modest goal until someone says it aloud as \"we will take customers away from everyone else, this year\". Boards approve the first and would question the second.\n\nIf the share gain never comes, the company has already hired, stocked, and borrowed for it. Its lender sees missed targets, and an investor who paid a price based on 15% growth owns a 4% company. Asking the market share question before approving the plan costs one comparison. Asking it afterward costs jobs and write-downs.",
+          "text": "The hidden assumption is the expensive one. \"Sales grow 15%\" sounds like a modest goal until someone says it aloud as \"we will take customers away from everyone else, this year\". Boards approve the first and would question the second.\n\nIf the share gain never comes, the company has already hired, stocked, and borrowed for it. Its lender sees missed targets, and an investor who paid a price based on 15% growth owns an average company. Asking the market share question before approving the plan costs one comparison. Asking it afterward costs jobs and write-downs.",
           "followups": [
             "Which other indices test a growth assumption?",
             "How does growth affect external financing needed?",
-            "What counts as a supportable reason?"
+            "Does the company's own past growth support the rate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.growth-vs-industry.card-plain": 1,
         "bar-budgeting-forecasting-and-projection.growth-vs-industry.card-example": 1,
-        "bar-budgeting-forecasting-and-projection.growth-vs-industry.card-matters": 1
+        "bar-budgeting-forecasting-and-projection.growth-vs-industry.card-matters": 2
       }
     },
     {

@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-financial-reporting-entity.blended-or-discrete-scenario.card-matters.v1",
+          "id": "bar-financial-reporting-entity.blended-or-discrete-scenario.card-matters.v2",
           "preset": "card-matters",
           "text": "Building authorities are a common way for cities to borrow, often because debt limits or voter approval rules apply to the city itself. If this one were shown as a discretely presented unit, its bonds would sit in a column marked as someone else's, and the city's own column would look lighter on debt than it is.\n\nA rating analyst adding up what taxpayers must repay could miss the city hall bonds entirely. The fund statements would also be silent about the construction spending, since discretely presented units never appear there. Blending puts both the debt and the spending where the city's own are.",
           "followups": [
             "Which statement shows the authority's long-term bonds?",
             "Does it matter who sits on the authority's board?",
-            "Which criterion covers debt the city will repay?"
+            "What other criteria call for blending?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-financial-reporting-entity.blended-or-discrete-scenario.card-plain": 1,
         "bar-financial-reporting-entity.blended-or-discrete-scenario.card-example": 2,
-        "bar-financial-reporting-entity.blended-or-discrete-scenario.card-matters": 1
+        "bar-financial-reporting-entity.blended-or-discrete-scenario.card-matters": 2
       }
     },
     {

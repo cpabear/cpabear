@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-economic-and-market-influences.midpoint-elasticity.card-matters.v1",
+          "id": "bar-economic-and-market-influences.midpoint-elasticity.card-matters.v2",
           "preset": "card-matters",
-          "text": "For a large price change, the simple method can point the wrong way. Suppose a price goes from $10 to $15 and sales go from 100 units to 60. Measured from the start, elasticity is -40% ÷ 50% = -0.8, which says inelastic, so revenue should have grown. It did not: it fell from $1,000 to $900.\n\nThe midpoint method gives -50% ÷ 40% = -1.25, elastic, which matches what happened. A pricing team that relies on the first figure would raise the price again and lose more. The method also keeps two analysts studying the same data from reporting different answers.",
+          "text": "For a large price change, the simple method can point the wrong way. Suppose a price goes from $10 to $15 and sales go from 100 units to 60. Measured from the start, elasticity is -40% ÷ 50% = -0.8, which says inelastic, so revenue should have grown. It fell from $1,000 to $900.\n\nWith the midpoint method, quantity changes by -40 ÷ 80 = -50% and price by $5 ÷ $12.50 = 40%. Elasticity is -50% ÷ 40% = -1.25, elastic, which matches what happened. A pricing team relying on the first figure would raise the price again and lose more.",
           "followups": [
-            "How are the -50% and 40% computed?",
+            "What would revenue do if the price were cut instead?",
             "Is the simple method fine for small changes?",
             "Which method should I use if none is named?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-economic-and-market-influences.midpoint-elasticity.card-plain": 1,
         "bar-economic-and-market-influences.midpoint-elasticity.card-steps": 1,
-        "bar-economic-and-market-influences.midpoint-elasticity.card-matters": 1
+        "bar-economic-and-market-influences.midpoint-elasticity.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-economic-and-market-influences.real-price.card-matters.v1",
+          "id": "bar-economic-and-market-influences.real-price.card-matters.v2",
           "preset": "card-matters",
           "text": "A company can raise its price every year and still be losing ground. Here management sees a price up by $10, or 12.5%, and feels it has pricing power. If its wages and materials rose along with the 20% general increase, its margin has been shrinking the whole time.\n\nThe same illusion affects sales reports. Revenue that grew 12.5% while prices rose 20% is a business getting smaller in real terms. An investor who looks only at nominal growth pays for a growing company and gets a declining one.",
           "followups": [
             "How do I separate price growth from volume growth?",
             "Which price index should a company use?",
-            "Would raising the price to $96 lose customers?"
+            "What price today would match the base-year price?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-economic-and-market-influences.real-price.card-plain": 1,
         "bar-economic-and-market-influences.real-price.card-steps": 1,
-        "bar-economic-and-market-influences.real-price.card-matters": 1
+        "bar-economic-and-market-influences.real-price.card-matters": 2
       }
     },
     {
@@ -829,22 +829,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-economic-and-market-influences.net-monetary-position.card-matters.v1",
+          "id": "bar-economic-and-market-influences.net-monetary-position.card-matters.v2",
           "preset": "card-matters",
           "text": "A cash-rich company looks safe, and its GAAP statements will say so, because they are stated in nominal dollars and never report this $50,000. In a year of high inflation the owners are poorer than the statements suggest, and nobody has to explain why.\n\nA treasurer who measures the position can act on it: collect receivables sooner, and turn spare cash into inventory or equipment the business will need instead of leaving it idle. In a country with 40% inflation, the same calculation would show a loss of about $400,000, enough to wipe out a good year's profit.",
           "followups": [
-            "Why doesn't GAAP record this loss?",
+            "Does inventory count as a monetary asset?",
             "Is it wise to borrow just to gain from inflation?",
             "How does this relate to the real rate of return?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-economic-and-market-influences.net-monetary-position.card-plain": 1,
         "bar-economic-and-market-influences.net-monetary-position.card-steps": 1,
-        "bar-economic-and-market-influences.net-monetary-position.card-matters": 1
+        "bar-economic-and-market-influences.net-monetary-position.card-matters": 2
       }
     },
     {
@@ -1158,22 +1158,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-economic-and-market-influences.special-order-idle-capacity.card-matters.v1",
+          "id": "bar-economic-and-market-influences.special-order-idle-capacity.card-matters.v2",
           "preset": "card-matters",
-          "text": "A sales manager with a cost sheet that says $12 will refuse an $11 offer and feel prudent. The plant stays quiet, the fixed costs are paid just the same, and the owners are $15,000 poorer for it.\n\nThe reasoning has a limit, though. It works for a one-time order that uses spare capacity. If every customer paid $11, nobody would be covering the fixed costs, and the company would fail. Managers also have to ask whether regular customers will hear about the lower price and expect it too, a cost that the $15,000 leaves out.",
+          "text": "A sales manager with a cost sheet that says $12 will refuse an $11 offer and feel prudent. The plant stays quiet, the fixed costs are paid just the same, and the owners are $15,000 poorer for it.\n\nThe reasoning has a limit, though. It works for a one-time order that uses spare capacity. If every customer paid $11, only $2 of every $3 of fixed cost would be covered. Managers also have to ask whether regular customers will hear about the lower price and expect it too, a cost that the $15,000 leaves out.",
           "followups": [
             "When does a special order become too risky?",
             "What other qualitative factors should managers weigh?",
             "How does capacity change the decision?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-economic-and-market-influences.special-order-idle-capacity.card-plain": 1,
         "bar-economic-and-market-influences.special-order-idle-capacity.card-steps": 1,
-        "bar-economic-and-market-influences.special-order-idle-capacity.card-matters": 1
+        "bar-economic-and-market-influences.special-order-idle-capacity.card-matters": 2
       }
     },
     {

@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types.card-matters.v1",
+          "id": "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each group of owners wants to know something different. A retired deputy asks whether there is enough to pay pensions for decades. A town with cash in the pool asks what it earned. A fire district asks when its taxes will arrive. One combined pot would answer none of them.\n\nCalling something a trust that is not one is worse than untidy. The trust funds tell people that their money is legally walled off from the government's creditors. If it is not, and the government goes broke, retirees could find that the protection they were counting on never existed.",
+          "text": "Each group of owners wants to know something different. A retired deputy asks whether there is enough to pay pensions for decades. A town that invests through the county asks what it earned. A fire district asks when its taxes will arrive. One combined pot would answer none of them.\n\nCalling something a trust that is not one is worse than untidy. The trust funds tell people that their money is legally walled off from the government's creditors. If it is not, and the government goes broke, retirees could find that the protection they were counting on never existed.",
           "followups": [
-            "How do I choose between a custodial and a trust fund?",
+            "What makes a trust a qualifying trust?",
             "What do pension plans disclose about their liability?",
             "Do custodial funds report net position?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types.card-plain": 2,
         "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types.card-example": 1,
-        "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types.card-matters": 1
+        "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types.card-matters": 2
       }
     },
     {
