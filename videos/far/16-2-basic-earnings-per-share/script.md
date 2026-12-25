@@ -66,7 +66,7 @@ chart h=640 x=0..12 y=0..150000:50000 xt="0 January 1, 3 April 1, 9 October 1, 1
 - @s1 area gray 0,0 0,100000 3,100000 3,0 ;; 100,000
 - @s2 area dark 3,0 3,140000 9,140000 9,0 ;; 140,000
 - @s3 area green 9,0 9,120000 12,120000 12,0 ;; 120,000
-- @line hline dark 125000 at=0.15,133000 ;; The average?
+- @line hline dark 125000 at=0.15,137000 ;; The average?
 --- @weigh
 # Count each change from its own date
 table Change | Shares | Months | Weighted

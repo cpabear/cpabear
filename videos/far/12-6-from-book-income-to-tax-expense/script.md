@@ -87,14 +87,14 @@ Problem 2 is about those credit losses. [b] Polar's allowance was $40,000 on Jan
 ```screen
 strip 2
 # Use the balance that is left
-[left 58]
+[left 60]
 tacct Allowance
 - @l1 right Start | 40,000
 - @l2 right Expense | 50,000
 - @l3 left Write-offs | 30,000
 - @l4 right (total) End | 60,000
 [right]
-table Deferred tax asset
+table The asset
 - @d1 $60,000 × 21% | $12,600
 - @d2 $40,000 × 21% | $8,400
 - @d3 (total) Up by | $4,200

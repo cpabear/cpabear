@@ -100,7 +100,7 @@ A third way is to put the wrong value on something. Say Rita also gives an old p
 ```screen
 # The bigger the penalty, the better the proof
 svg h=560
-<path class="gr" d="M0 540H1680" />
+<path d="M0 541.5H1680" stroke="var(--text)" stroke-width="3" />
 <g data-at="p1"><column x="0" y="400" width="300" height="140" class="gray" /><text x="0" y="292" font-weight="500">Preponderance of evidence</text><text x="0" y="344" class="ax">Rita, to clear a part of it</text></g>
 <g data-at="p2"><column x="600" y="270" width="300" height="270" class="green" /><text x="600" y="162" font-weight="500">Clear and convincing</text><text x="600" y="214" class="ax">The IRS, for the 75%</text></g>
 <g data-at="p3"><column x="1180" y="130" width="300" height="410" class="gray" /><text x="1180" y="42" font-weight="500">Beyond a reasonable doubt</text><text x="1180" y="94" class="ax">The government, for a crime</text></g>

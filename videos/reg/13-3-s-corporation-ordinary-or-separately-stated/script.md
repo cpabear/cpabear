@@ -169,29 +169,20 @@ Here's the whole thing. [b1] Page 1 gets one total, for the things that work the
 
 ## Your turn (question)
 
-Now you try one from the book. It's Panda Industries, with one shareholder, Lin, who also works there. There are eight items in the list, and you need only some of them. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. It's Grizzly, an S corporation, and it's working out its ordinary business income. There are four limits. Three of them wait for the shareholders, and one doesn't. [stop] Stop the video here, and pick the one that Grizzly uses. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Five of the eight items go on page 1
-[left 54]
-table Panda's page 1 | Amount
-- @a Gross receipts | $800,000
-- @b Cost of goods sold | (300,000)
-- @c Salaries, other employees | (150,000)
-- (hl@e) @d Salary, Lin | (90,000)
-- @f MACRS depreciation | (40,000)
-- (total) @g Ordinary income | $220,000
-[right]
+# Which limit is the same for every owner?
 answers
-- @x1 $150,000 ;; Deducts the distributions
-- @x2 $185,000 ;; Deducts Section 179 and gifts
-- @ok $220,000
-- @x3 $310,000 ;; Leaves out Lin's salary
+- @x1 The limit on deductions for investment interest expense ;; Each owner's investment income
+- @x2 The percentage-of-AGI limits on charitable contributions ;; Each owner's AGI
+- @x3 The passive activity loss limits on rental real estate ;; What each owner does there
+- @ok The 50% limit on deductions for business meals
 ```
 
-[a] Start with the gross receipts, [b] and take off the cost of goods sold. [c] Then the salaries. That's $150,000 for the other employees, [d] and $90,000 for Lin. [e] He owns the whole company, but he works there, and it's reasonable pay, so it's deductible. [f] Then the depreciation. [g] That leaves $220,000. [ok] The other three items aren't on page 1. [x1] $150,000 deducts the $70,000 of distributions. Lin gets that as an owner, not for his work. [x2] $185,000 deducts the Section 179 expense and the gifts, and those are for Lin's own return. [x3] And $310,000 forgets that an owner can have a salary.
+Ask the same question about each one. Could two owners get a different answer? [x1] You can deduct investment interest only up to your own investment income, and every owner has a different amount. [x2] The limit on gifts is a percentage of each person's AGI. [x3] And whether you can use a rental loss depends on what you do there, and on your other income. Grizzly can't know any of that, so the interest, the gifts, and the rental losses each get a line of their own. [ok] But half of a business lunch isn't deductible, whoever owns the company. So Grizzly takes off half of it on page 1, and that's the answer. The other half goes on Schedule K, as something nobody can deduct.
 
 ## Where to go next (outro)
 

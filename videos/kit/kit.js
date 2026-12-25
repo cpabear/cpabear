@@ -56,8 +56,11 @@
     tl.set(board, { visibility: "visible" }, Number(board.dataset.startAt));
   }
   const faint = new Map(); // each part that waits, and when it wakes
+  const wakes = (el) => { let t = -1; for (let e = el.closest("[data-t]"); e; e = e.parentElement.closest("[data-t]")) if (faint.has(e)) t = Math.max(t, faint.get(e)); return t; };
   const parts = [...document.querySelectorAll("[data-t]")];
   for (const el of parts) {
+    // A highlight waits for its words. One that comes to a whole row reaches each part of it as that part wakes.
+    if (el.matches(".lit, mark > i")) el.dataset.t = Math.max(Number(el.dataset.t), wakes(el.parentElement) + 0.3);
     const t = Number(el.dataset.t), d = Number(el.dataset.d) || 0, fx = el.dataset.fx || "rise";
     const board = el.closest(".board");
     const start = board ? Number(board.dataset.startAt) + 0.35 : 0;
@@ -113,7 +116,6 @@
     });
   }
   // Gray text would be too weak while it waits, so until its time it is as dark as the rest of what waits.
-  const wakes = (el) => { let t = -1; for (let e = el.closest("[data-t]"); e; e = e.parentElement.closest("[data-t]")) if (faint.has(e)) t = Math.max(t, faint.get(e)); return t; };
   const gray = (el) => getComputedStyle(el).color === GRAY;
   const waiting = [...document.querySelectorAll(".board *")].filter((el) => (el.matches("text, tspan") ? getComputedStyle(el).fill === GRAY : !el.closest("svg") && gray(el) && (faint.has(el) || !gray(el.parentElement))) && wakes(el) >= 0);
   // Gray text on a highlight is hard to read, so it darkens as the highlight comes.

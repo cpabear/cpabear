@@ -95,7 +95,7 @@ stack max=60 What a buyer pays for a new share: $60
 eq @n1 $4.20 ÷ $56 = 7.5% | @n2 + 5% growth | @n3 **= 12.5%**
 ```
 
-The other way uses dividends. You'll know it's this one when the question gives you a dividend and a growth rate, and no beta. [d0] Grizzly just paid a dividend of $4 a share. [g] It grows 5% a year. But a buyer today doesn't get the $4. That one's gone. [d1] The first one that they'll get is next year's, [d1b] and that's $4.20. [p0] A share sells for $60. [y] So the dividend gives them 7%, [y2] and the growth gives them 5. [y3] That's 12% again. [new] One more thing. If Grizzly sells new shares, it has to pay somebody to sell them. [fee] Say that's $4 a share, [kept] so it keeps only $56. [n1] Divide by that instead, and the dividend part is 7.5%. [n2] Add the growth, [n3] and new stock costs 12.5%. But most of the time, you'll use the price.
+The other way uses dividends. You'll know it's this one when the question gives you a dividend and a growth rate, and no beta. [d0] Grizzly just paid a dividend of $4 a share. [g] It grows 5% a year. But a buyer today doesn't get the $4. That one's gone. [d1] The first one that they'll get is next year's, [d1b] and that's $4.20. [p0] A share sells for $60. [y] So the dividend gives them 7%, [y2] and the growth gives them 5. [y3] That's 12% again. [new] One more thing. If Grizzly sells new shares, it has to pay somebody to sell them. [fee] Say that's $4 a share, [kept] so it keeps only $56. [n1] Divide by that instead, and the dividend part is 7.5%. [n2] Add the growth, [n3] and new stock costs 12.5%. But that's only for new shares. For profits that Grizzly keeps, divide by the price.
 
 ## Blend them (blend)
 

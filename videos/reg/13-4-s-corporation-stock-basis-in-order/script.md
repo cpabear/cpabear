@@ -78,7 +78,7 @@ You saw at the start that Ruby goes into 2027 with a basis of $30,000. So let's 
 bridge h=470 $
 - @b0 (start) Jan 1 | 40000
 - @b1 1. Business income | +50000
-- @b2 1. Tax-exempt interest | +4000
+- @b2 1. Exempt interest | +4000
 - @b3 2. Cash paid out | -50000
 - @b4 3. Fines | -2000
 - @b5 4. Gifts to charity | -12000
@@ -165,4 +165,4 @@ answers
 
 ## Where to go next (outro)
 
-So income first, then cash, then fines, then losses. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] Ruby still has a loss that she can't use. In the next video, she lends Koala some money of her own, and that gives her a second kind of basis. [date] See you there.
+So income first, then cash, then fines, then losses. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] Ruby couldn't use all of her loss, because her stock basis ran out. In the next video, she lends Koala some money, and that gives her a second kind of basis. [date] See you there.

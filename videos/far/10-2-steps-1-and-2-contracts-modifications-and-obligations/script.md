@@ -87,7 +87,7 @@ list numbers
 - @c1 Negotiated as a package, with one goal
 - @c2 ==@hit The price of one depends on the other==
 - @c3 Together, they make a single obligation
-eq @one! One contract, | **$20,000**
+eq @one! One contract, | @one! **$20,000**
 ```
 
 Now step one. You already know the five tests for a contract. The next question is how many contracts there are. [mon] Say that on Monday, Kodiak sells the hotel that laundry machine for $2,000, when anyone else would pay $15,000. [thu] On Thursday, it sells the maintenance for $18,000, when it's normally $5,000. Neither price makes sense alone. [same] So look at them together. If they're with the same customer, at about the same time, combine them when any one of three things is true. [c1] They were negotiated as a package, with one goal. [c2] The price of one depends on the other. [c3] Or the promises in them make up a single performance obligation. [hit] Here, the price of the machine clearly depends on the maintenance. [one] So it's one contract, for $20,000, and in step four, that price gets split fairly.

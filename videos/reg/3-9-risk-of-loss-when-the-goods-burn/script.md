@@ -43,21 +43,20 @@ When goods are destroyed, and nobody's to blame, somebody still has to take the 
 # The risk passes at one end of the road
 svg h=610
 <g data-at="start+0.4" data-fx="fade">
-<path class="gr" d="M300 150H1640" fill="none" style="stroke:var(--track);stroke-width:40;stroke-linecap:round" />
-<path class="gr" d="M300 150H1640" fill="none" style="stroke:#ffffff;stroke-width:4;stroke-dasharray:22 20" />
-<icon name="warehouse" x="382.4" y="32" size="88.8" />
-<icon name="hotel" x="1492.4" y="32" size="88.8" />
-<text x="382" y="218" text-anchor="middle" font-weight="500">Polar</text>
-<text x="1492" y="218" text-anchor="middle" font-weight="500">Grizzly</text>
+<icon name="warehouse" x="340" y="44" size="72" />
+<icon name="hotel" x="1568" y="44" size="72" />
+<text x="340" y="174" text-anchor="middle" font-weight="500">Polar</text>
+<text x="1568" y="174" text-anchor="middle" font-weight="500">Grizzly</text>
 </g>
-<g data-at="start+0.8" data-fx="fade"><icon name="truck" x="936.4" y="44" size="88.8" /></g>
+<g data-at="start+0.8" data-fx="fade"><icon name="truck" x="954" y="44" size="72" /></g>
+<road y="80" from="420" to="1488" around="954" data-at="start+0.8" />
 <g data-at="ship"><text x="0" y="306" font-weight="500">Shipment</text><text x="0" y="350" font-weight="500">contract</text></g>
 <g data-at="ship" data-fx="fade"><bar x="300" y="270" width="82" height="76" class="gray" /></g>
 <g data-at="shipb" data-fx="fade"><bar x="400" y="270" width="1240" height="76" class="green" /><text x="400" y="394">Grizzly's risk</text></g>
 <g data-at="dest"><text x="0" y="500" font-weight="500">Destination</text><text x="0" y="544" font-weight="500">contract</text></g>
 <g data-at="dest" data-fx="fade"><bar x="300" y="464" width="1180" height="76" class="gray" /><text x="400" y="588">Polar's risk</text></g>
 <g data-at="destb" data-fx="fade"><bar x="1498" y="464" width="142" height="76" class="green" /></g>
-<g data-at="fire" data-fx="fade"><path d="M936 176V560" fill="none" style="stroke:var(--text);stroke-width:4;stroke-dasharray:12 10" /><text x="954" y="224" font-weight="500">The fire</text></g>
+<g data-at="fire" data-fx="fade"><path d="M954 134V560" fill="none" style="stroke:var(--text);stroke-width:4;stroke-dasharray:12 10" /><text x="976" y="174" font-weight="500">The fire</text></g>
 ```
 
 Start with goods that travel by carrier, like these. There are two kinds of contract. [ship] In a shipment contract, Polar's job is to get the sofas to the carrier, and to arrange a reasonable trip. [shipb] Once the carrier has them, the risk passes, and Grizzly bears it the whole way. [dest] In a destination contract, Polar has to get the sofas to a certain place. So it keeps the risk for the whole trip. [destb] The risk passes when the sofas are tendered at the hotel, which means they're there, and ready for Grizzly to take. [fire] Now look at where the fire was. In a shipment contract, the loss is Grizzly's. In a destination contract, it's Polar's. It's the same fire, and the same sofas.

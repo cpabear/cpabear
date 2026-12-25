@@ -10,8 +10,8 @@ question: MCQ-BAR-00025
 
 ```screen
 # Cub's president calls it a record year
-[left 50]
-image letter 4:3 ;; The president of a movie theater company on a stage in an empty theater, holding up a gold trophy, while one investor in the front row looks at a sheet of paper and frowns
+[left 42]
+image letter 4:3 ;; A company president on the stage of a movie theater with a gold trophy, and one investor in the front row frowning at a sheet of paper
 [right]
 table | Last year | This year
 - @roe Return on equity | 18% | @roe2 31.5%
@@ -48,7 +48,7 @@ table tight Piece | It asks | Before
 - @p2 Interest burden | How much is left after interest? | @p2b 0.80
 - @p3 Operating margin | How much of each sale is profit? | @p3b 12%
 - @p4 Asset turnover | How hard do the assets work? | @p4b 1.25
-- @p5 Leverage | How much do assets exceed equity? | @p5b 2.0
+- @p5 Leverage | How many times equity are assets? | @p5b 2.0
 - (total) @p6 Return on equity | | @p6b 18%
 ```
 
@@ -59,7 +59,7 @@ In FAR, we split return on equity into three pieces: margin, turnover, and lever
 ```screen
 # The theaters did nothing new
 svg h=440
-<path class="gr" d="M0 330H1680" />
+<path d="M0 331.5H1680" stroke="var(--text)" stroke-width="3" />
 <g data-at="tax" data-fx="fade"><column x="24" y="200" width="86" height="130" class="gray" /><text x="67" y="184" text-anchor="middle">0.75</text><text x="120" y="386" text-anchor="middle" font-weight="500">Tax</text><text x="120" y="430" text-anchor="middle" font-weight="500">burden</text></g>
 <g data-at="tax2" data-fx="fade"><column x="130" y="200" width="86" height="130" class="gray" /><text x="173" y="184" text-anchor="middle">0.75</text></g>
 <text x="263" y="290" text-anchor="middle" class="ax">×</text>
@@ -82,7 +82,7 @@ list
 - @debt Leverage doubled, and interest took back a little
 ```
 
-Now put this year beside it. [tax] The tax rate [tax2] didn't change. [int] Interest did. Cub used to pay $120,000, and now it pays 180. So it keeps less of its operating income, [int2] 0.70. [op] The operating margin [op2] is the same. [turn] Turnover [turn2] is the same. [lev] And leverage. $4 million of assets, over $1 million of equity. [lev2] It went from 2 to 4. [roe] Multiply again, and 18% becomes [roe2] 31.5%. [same] So nothing about the business got better. [debt] The whole increase came from debt. On the exam, that's what this model is for. If the margin or the turnover moved, the company is running better, or worse. If leverage moved, it's taking on more risk.
+Now put this year beside it. [tax] The tax rate [tax2] didn't change. [int] Interest did. Cub used to pay $120,000, and now it pays 180. So it keeps less of its operating income, [int2] 0.70. [op] The operating margin [op2] is the same. [turn] Turnover [turn2] is the same. [lev] And leverage. $4 million of assets, over $1 million of equity. [lev2] It went from 2 to 4. [roe] Multiply again, and 18% becomes [roe2] 31.5%. [same] So nothing about the business got better. [debt] The whole increase came from debt. On the exam, that's what this model is for. If the margin or the turnover moved, the company is running better, or worse. If leverage went up, it's taking on more risk.
 
 ## When borrowing helps (works)
 

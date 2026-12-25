@@ -43,7 +43,7 @@ timeline 0..12 pad=110
 - 12 December 31
 - @s span gray 0..9 S corporation
 - @c span green 9..12 C corporation
-table
+table It would be the same if
 - @a A nonresident alien buys a share
 - @b A 101st shareholder appears
 - @d Grizzly issues preferred stock
@@ -89,7 +89,7 @@ Say that they get their votes, and file a revocation. When does it take effect? 
 ```screen
 # Three years over 25%, and it ends
 svg h=560
-<path d="M0 440H1680" stroke="var(--text)" stroke-width="3" />
+<path d="M0 441.5H1680" stroke="var(--text)" stroke-width="3" />
 <column x="80" y="216" width="230" height="224" class="gray" data-at="p1" /><text data-at="p1" x="195" y="190" text-anchor="middle" font-weight="500">28%</text><text class="ax" x="195" y="498" text-anchor="middle">2024</text>
 <column x="500" y="192" width="230" height="248" class="gray" data-at="p2" /><text data-at="p2" x="615" y="166" text-anchor="middle" font-weight="500">31%</text><text class="ax" x="615" y="498" text-anchor="middle">2025</text>
 <column x="920" y="160" width="230" height="280" class="gray" data-at="p3" /><text data-at="p3" x="1035" y="134" text-anchor="middle" font-weight="500">35%</text><text class="ax" x="1035" y="498" text-anchor="middle">2026</text>
@@ -126,7 +126,7 @@ text @elect Grizzly generally cannot elect again for **five tax years**
 note @acc If it was an accident, there is a way out ;; The IRS can waive it, when the company fixes the problem quickly
 ```
 
-Could Grizzly just elect again next year? [five] Not without permission. [elect] After an election ends, a corporation generally has to wait five tax years, unless the IRS lets it back in sooner. That's why Lena's sale is so serious. [acc] But she didn't mean to do any of this. When it's an accident, and the company fixes it quickly, the IRS can waive it. So Grizzly's lawyer should buy those shares back from the partnership, and call the IRS.
+Could Grizzly just elect again next year? [five] Not without permission. [elect] After an election ends, a corporation generally has to wait five tax years, unless the IRS lets it back in sooner. That's why Lena's sale is so serious. [acc] But she didn't mean to do any of this. When it's an accident, and the company fixes it quickly, the IRS can waive it. So Grizzly should get those shares back from the partnership right away, and ask the IRS.
 
 ## All of it on one screen (recap)
 

@@ -113,15 +113,16 @@ Now Kodiak's letter. [p1] On the day of the promise, the museum records nothing.
 
 ```screen
 # Spending the gift moves it to the other class
-svg h=520
+svg h=484
 <text x="640" y="38" text-anchor="middle" style="font-weight: 500">With donor restrictions</text>
 <text x="1330" y="38" text-anchor="middle" style="font-weight: 500">Without donor restrictions</text>
 <path class="gr" d="M0 68H1680" fill="none" />
-<g data-at="nod"><text x="0" y="136" style="font-weight: 500">Year 1</text><bar x="440" y="96" width="400" height="56" class="gray" /><text x="640" y="200" text-anchor="middle">$100,000 gift</text></g>
-<text data-at="y2" x="0" y="288" style="font-weight: 500">Year 2</text><g data-at="g2"><bar x="440" y="248" width="400" height="56" class="hatch" /><text x="640" y="352" text-anchor="middle">($100,000)</text></g>
-<arrow x="876" y="244" width="222" height="64" size="34" class="gray" data-at="g3" text="Released" />
-<g data-at="g3"><bar x="1130" y="248" width="400" height="56" class="gray" /><bar x="1130" y="248" width="400" height="56" class="green" data-at="g3" data-fx="fade" data-hide="1" /><text x="1330" y="352" text-anchor="middle">$100,000</text></g>
-<g data-at="g4"><bar x="1130" y="400" width="400" height="56" class="gray" /><text x="1330" y="504" text-anchor="middle">($100,000) school visits</text></g>
+<text data-at="nod" x="0" y="146" style="font-weight: 500">Year 1</text><g data-at="nod"><text x="640" y="146" text-anchor="middle">$100,000</text><text x="640" y="192" text-anchor="middle" class="ax">The gift</text></g>
+<path class="gr" d="M0 224H1680" fill="none" style="stroke-width:1" />
+<text data-at="y2" x="0" y="302" style="font-weight: 500">Year 2</text><g data-at="g2"><text x="640" y="302" text-anchor="middle">($100,000)</text><text x="640" y="348" text-anchor="middle" class="ax">Released</text></g>
+<road y="291" from="776" to="1194" class="green" data-at="g3" />
+<g data-at="g3"><text x="1330" y="302" text-anchor="middle">$100,000</text><text x="1330" y="348" text-anchor="middle" class="ax">Released</text></g>
+<g data-at="g4"><text x="1330" y="424" text-anchor="middle">($100,000)</text><text x="1330" y="470" text-anchor="middle" class="ax">School visits</text></g>
 text @trap The release is **not** new revenue. The money just changes class.
 --- @two
 # Two special cases

@@ -11,12 +11,12 @@ links: Revenue Recognition: the chapter, practice questions, and simulations
 ```screen
 # Where did the profit go?
 svg h=640
-<g transform="translate(4 10) scale(1.35)"><clipPath id="cl1"><path d="M20 260V110H0L210 0L420 110H400V260Z" /></clipPath><path d="M20 260V110H0L210 0L420 110H400V260Z" style="fill:var(--line);opacity:.55" /><g data-at="y1"><rect clip-path="url(#cl1)" x="0" y="182" width="420" height="78" style="fill:var(--tint)" /></g><path d="M20 260V110H0L210 0L420 110H400V260Z" style="fill:none;stroke:var(--text);stroke-width:3.0;stroke-linejoin:round" /><path d="M180 260V180H240V260M70 150H130V200H70ZM290 150H350V200H290ZM210 50V94M188 72H232" style="fill:none;stroke:var(--text);stroke-width:3.0" /></g>
-<g transform="translate(990 10) scale(1.35)"><clipPath id="cl2"><path d="M20 260V110H0L210 0L420 110H400V260Z" /></clipPath><path d="M20 260V110H0L210 0L420 110H400V260Z" style="fill:var(--line);opacity:.55" /><g data-at="y2"><rect clip-path="url(#cl2)" x="0" y="104" width="420" height="156" style="fill:var(--tint)" /></g><path d="M20 260V110H0L210 0L420 110H400V260Z" style="fill:none;stroke:var(--text);stroke-width:3.0;stroke-linejoin:round" /><path d="M180 260V180H240V260M70 150H130V200H70ZM290 150H350V200H290ZM210 50V94M188 72H232" style="fill:none;stroke:var(--text);stroke-width:3.0" /></g>
+<clipPath id="cl1"><path d="M4 78.0L287.5 10L571 78.0V361H4Z" /></clipPath><building x="4" y="10" width="567" height="351" /><g data-at="y1"><rect clip-path="url(#cl1)" x="4" y="256" width="567" height="105" style="fill:var(--tint)" /></g><path d="M287.5 80V132M261.5 106H313.5" fill="none" style="stroke:#ffffff;stroke-width:11;stroke-linecap:round" />
+<clipPath id="cl2"><path d="M990 78.0L1273.5 10L1557 78.0V361H990Z" /></clipPath><building x="990" y="10" width="567" height="351" /><g data-at="y2"><rect clip-path="url(#cl2)" x="990" y="150" width="567" height="211" style="fill:var(--tint)" /></g><path d="M1273.5 80V132M1247.5 106H1299.5" fill="none" style="stroke:#ffffff;stroke-width:11;stroke-linecap:round" />
 <g data-at="y1"><text x="4" y="438" font-weight="500">Year 1: 30% built</text><text x="4" y="512">Revenue</text><text x="571" y="512" text-anchor="end">$300,000</text></g>
 <g data-at="p1"><text x="4" y="580">Profit</text><text x="571" y="580" text-anchor="end" font-weight="500">$60,000</text></g>
 <g data-at="y2"><text x="990" y="438" font-weight="500">Year 2: 60% built</text><text x="990" y="512">Revenue</text><text x="1557" y="512" text-anchor="end">$300,000</text></g>
-<g data-at="zero" data-hide="1"><rect x="974" y="536" width="599" height="62" style="fill:var(--tint)" /><text x="990" y="580">Profit</text><text x="1557" y="580" text-anchor="end" font-weight="500">$0</text></g>
+<rect data-at="zero" data-fx="sweep" x="985" y="569" width="109" height="14.7" fill="var(--marker)" /><rect data-at="zero" data-fx="sweep" x="1512" y="569" width="50" height="14.7" fill="var(--marker)" /><g data-at="zero"><text x="990" y="580">Profit</text><text x="1557" y="580" text-anchor="end" font-weight="500">$0</text></g>
 ```
 
 Kodiak Partners is building a clinic for a hospital, for $1 million. [y1] In Year 1, it builds 30% of the clinic. It records $300,000 of revenue, [p1] and $60,000 of profit. [y2] In Year 2, it builds another 30%, and it records another $300,000 of revenue. [zero] And the profit for Year 2 is zero. The work is on time, and the contract as a whole will still make money. So where did the profit go? [title] In this video, you'll learn when revenue is spread over time, how to measure progress, and what one new estimate can do to a whole year.
@@ -40,7 +40,7 @@ Step five follows control. Most sales happen at a point in time. You buy a coffe
 # Cost shows how far along you are
 [left 38]
 svg h=420
-<g transform="translate(20 40) scale(1.35)"><clipPath id="cl3"><path d="M20 260V110H0L210 0L420 110H400V260Z" /></clipPath><path d="M20 260V110H0L210 0L420 110H400V260Z" style="fill:var(--line);opacity:.55" /><g data-at="c3"><rect clip-path="url(#cl3)" x="0" y="182" width="420" height="78" style="fill:var(--tint)" /></g><path d="M20 260V110H0L210 0L420 110H400V260Z" style="fill:none;stroke:var(--text);stroke-width:3.0;stroke-linejoin:round" /><path d="M180 260V180H240V260M70 150H130V200H70ZM290 150H350V200H290ZM210 50V94M188 72H232" style="fill:none;stroke:var(--text);stroke-width:3.0" /></g>
+<clipPath id="cl3"><path d="M20 108.0L303.5 40L587 108.0V391H20Z" /></clipPath><building x="20" y="40" width="567" height="351" /><g data-at="c3"><rect clip-path="url(#cl3)" x="20" y="286" width="567" height="105" style="fill:var(--tint)" /></g><path d="M303.5 110V162M277.5 136H329.5" fill="none" style="stroke:#ffffff;stroke-width:11;stroke-linecap:round" />
 small @out **Output:** what the customer has received
 small @in **Input:** what you have put in
 [right]
@@ -88,8 +88,8 @@ chart h=470 x=0..3 y=0..1000000:500000 $ xt="0 Start, 1 Year 1, 2 Year 2, 3 Year
 - @gapl area gray 1.5,450000 2,700000 3,1000000 2,600000
 - @rev line green 0,0 1,300000 2,600000 3,1000000 at=0.12,330000 ;; Revenue so far
 - @bill line dark 0,0 1,200000 2,700000 3,1000000 at=1.42,800000 ;; Billed so far
-- @ca vline dark 1 at=1.04,90000 ;; Contract asset, $100,000
-- @cl vline dark 2 at=2.04,300000 ;; Contract liability, $100,000
+- @ca vline dark 1 at=1.3,235000 ;; Contract asset // $100,000
+- @cl vline dark 2 at=2.2,300000 ;; Contract liability // $100,000
 buckets
 - @rec Billed, but not collected ;; A receivable
 - @net Two contracts ;; Never net one against the other

@@ -33,7 +33,7 @@ Cub Entertainment has three arcades, and it wants a loan. So it sends the bank i
 svg h=600
 <g data-at="top" data-fx="fade"><path d="M0 40H1680" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" /><text x="0" y="90" class="ax">A guarantee, which nobody gives</text></g>
 <rect x="0" y="446" width="1680" height="3" fill="var(--text)" />
-<g data-at="none" data-fx="fade"><column x="95" y="441" width="230" height="8" class="gray" /><text x="210" y="416" text-anchor="middle" font-weight="500">None</text><column x="515" y="441" width="230" height="8" class="gray" /><text x="630" y="416" text-anchor="middle" font-weight="500">None</text></g>
+<g data-at="none" data-fx="fade"><text x="210" y="416" text-anchor="middle" font-weight="500">None</text><text x="630" y="416" text-anchor="middle" font-weight="500">None</text></g>
 <g data-at="lim" data-fx="fade"><column x="935" y="296" width="230" height="150" class="gray" /><text x="1050" y="266" text-anchor="middle" font-weight="500">Limited</text></g>
 <g data-at="rea" data-fx="fade"><column x="1355" y="146" width="230" height="300" class="green" /><text x="1470" y="116" text-anchor="middle" font-weight="500">Reasonable</text></g>
 <text data-at="none" x="210" y="502" text-anchor="middle">Preparation</text><text data-at="none" x="630" y="502" text-anchor="middle">Compilation</text><text data-at="lim" x="1050" y="502" text-anchor="middle">Review</text><text data-at="rea" x="1470" y="502" text-anchor="middle">Audit</text>
@@ -136,8 +136,8 @@ Now let's change one thing. Say that Nora's husband owns 10% of Cub. So she isn'
 # Ask who will rely on it, and for what
 svg h=610
 <rect x="0" y="336" width="1680" height="3" fill="var(--text)" />
-<g data-at="r1" data-fx="fade"><column x="95" y="331" width="230" height="8" class="gray" /><text x="210" y="306" text-anchor="middle" font-weight="500">None</text></g>
-<g data-at="r2" data-fx="fade"><column x="515" y="331" width="230" height="8" class="gray" /><text x="630" y="306" text-anchor="middle" font-weight="500">None</text></g>
+<g data-at="r1" data-fx="fade"><text x="210" y="306" text-anchor="middle" font-weight="500">None</text></g>
+<g data-at="r2" data-fx="fade"><text x="630" y="306" text-anchor="middle" font-weight="500">None</text></g>
 <g data-at="r3" data-fx="fade"><column x="935" y="196" width="230" height="140" class="gray" /><text x="1050" y="166" text-anchor="middle" font-weight="500">Limited</text></g>
 <g data-at="r4" data-fx="fade"><column x="1355" y="56" width="230" height="280" class="green" /><text x="1470" y="26" text-anchor="middle" font-weight="500">Reasonable</text></g>
 <g data-at="r1"><text x="210" y="392" text-anchor="middle" font-weight="500">Preparation</text><icon name="user" x="210" y="430" size="60" /><text x="210" y="544" text-anchor="middle">The owner</text><text x="210" y="592" text-anchor="middle" class="ax">No report</text></g>

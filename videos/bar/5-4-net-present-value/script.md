@@ -2,7 +2,7 @@
 number: 5.4
 title: Net present value: // only the cash that changes
 subtitle: What would be different if we said yes?
-bear: piggy
+bear: watering-can
 question: MCQ-BAR-00313
 ---
 
@@ -48,7 +48,7 @@ table Selling the old machine | Kodiak | If its tax basis were $30,000
 - (total) @k Cash that Kodiak keeps | $15,000 | @k2 $22,500
 ```
 
-The old machine needs one more step, and it's the one that the exam loves. [p] Somebody will pay $20,000 for it. But Kodiak doesn't keep all of that. [b] It already took all of its depreciation on that machine, so there's nothing left to deduct. [g] That makes the whole $20,000 a gain, [t] and at 25%, the tax is $5,000. [k] So it keeps $15,000. What if there had been some basis left? [p2] Same price, [b2] but say that the basis is $30,000. [g2] Now it's a loss of $10,000. [t2] A loss is a deduction, so it saves $2,500 of tax. [k2] And Kodiak ends up with more than the buyer paid, $22,500. Notice what we never did. We never put the basis in as cash. It's only there to work out the tax.
+The old machine needs one more step, and it's the one that the exam loves. [p] Somebody will pay $20,000 for it. But Kodiak doesn't keep all of that. [b] It already took all of its depreciation on that machine, so its basis, the part that's still left to deduct, is zero. [g] That makes the whole $20,000 a gain, [t] and at 25%, the tax is $5,000. [k] So it keeps $15,000. What if there had been some basis left? [p2] Same price, [b2] but say that the basis is $30,000. [g2] Now it's a loss of $10,000. [t2] A loss is a deduction, so it saves $2,500 of tax. [k2] And Kodiak ends up with more than the buyer paid, $22,500. Notice what we never did. We never put the basis in as cash. It's only there to work out the tax.
 
 ## What it takes to start (start)
 
@@ -149,7 +149,7 @@ columns h=370 $
 - @y Year 2 | 12500 | 15000
 - @y Year 3 | 12500 | 10000
 - @y Year 4 | 12500 | 5000
-note @s Four years of tax savings: $50,000 either way ;; @w But they are worth $1,883 more today
+note @s Four years of tax savings: $50,000 either way ;; @w But the faster savings are worth $1,883 more today
 ```
 
 One more thing about that tax shield. What if the tax law lets Kodiak take its depreciation faster? [y] It would save more tax in the first two years, and less in the last two. [s] Over four years, it's $50,000 either way. [w] But money that comes sooner is worth more, so the machine is worth about $1,900 more today. The total didn't change at all. The dates did.
@@ -180,8 +180,8 @@ Now one from the book. Panda is replacing a warehouse system, and it wants only 
 table Panda's day one | Amount
 - @a New system, installed | $180,000
 - @b Sale of the old system | (30,000)
-- @c Loss: $50,000 - $30,000 | $20,000
-- @d Tax that it saves, 25% | (5,000)
+- @c (quiet) Loss: $50,000 - $30,000 |
+- @d Tax saved, 25% × $20,000 | (5,000)
 - (total) @e Net initial outlay | $145,000
 [right]
 answers

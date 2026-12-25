@@ -27,10 +27,9 @@ big @ans! $60,000
 # Cub buys half of Panda's share
 [left 50]
 svg h=520 w=830
-<path class="gr" d="M390 320V200" fill="none" style="stroke:var(--track);stroke-width:170" />
-<path class="gr" d="M120 440V80M390 440V320" fill="none" style="stroke:color-mix(in srgb, var(--quiet) 38%, white);stroke-width:170" />
-<path class="gr" data-at="half" data-fx="undraw" data-d="1" data-hide="" pathLength="1000" d="M390 320V200" fill="none" style="stroke:color-mix(in srgb, var(--quiet) 38%, white);stroke-width:170;stroke-dasharray:1000 1000" />
-<path class="gr" data-at="half+0.7" data-fx="draw" data-d="1" data-hide="" pathLength="1000" stroke-dasharray="1000" d="M660 440V320" fill="none" style="stroke:var(--tint);stroke-width:170" />
+<column x="35" y="80" width="170" height="360" class="gray" /><column x="305" y="200" width="170" height="240" class="gray" />
+<rect data-at="half!" data-fx="fade" x="300" y="196" width="180" height="241" fill="#ffffff" /><g data-at="half!" data-fx="fade"><bar x="305" y="200" width="170" height="116" class="hatch" /><column x="305" y="320" width="170" height="120" class="gray" /></g>
+<column x="575" y="320" width="170" height="120" class="green" data-at="half+0.7" data-hide="1" data-fx="fade" />
 <path d="M0 440H790" fill="none" class="gr" style="stroke:var(--text);stroke-width:4" />
 <text x="120" y="62" text-anchor="middle" class="ax">$180,000</text>
 <text x="390" y="182" text-anchor="middle" class="ax">$120,000</text>
@@ -194,15 +193,14 @@ Now say that Cub stays, and all three decide to shut the partnership down. That'
 ```screen
 # If the assets sell for only $170,000
 svg h=560
-<path class="gr" data-at="start+0.4" data-fx="fade" d="M160 350V60M720 374V200M1280 460V360" fill="none" style="stroke:var(--track);stroke-width:200" />
+<column x="60" y="60" width="200" height="400" class="gray" /><column x="620" y="200" width="200" height="260" class="gray" /><column x="1180" y="360" width="200" height="100" class="gray" />
+<rect data-at="loss!" data-fx="fade" x="55" y="56" width="210" height="401" fill="#ffffff" /><g data-at="loss!" data-fx="fade"><bar x="60" y="60" width="200" height="286" class="hatch" /><column x="60" y="350" width="200" height="110" class="gray" /></g>
+<rect data-at="loss+0.8" data-hide="1" data-fx="fade" x="615" y="196" width="210" height="261" fill="#ffffff" /><g data-at="loss+0.8" data-hide="1" data-fx="fade"><bar x="620" y="200" width="200" height="170" class="hatch" /><column x="620" y="374" width="200" height="86" class="gray" /></g>
+<rect data-at="neg-1.2" data-hide="1" data-fx="fade" x="1175" y="356" width="210" height="101" fill="#ffffff" /><g data-at="neg-1.2" data-hide="1" data-fx="fade"><bar x="1180" y="360" width="200" height="96" class="hatch" /></g>
+<g data-at="neg!" data-fx="fade"><rect x="1180" y="462" width="200" height="16" fill="var(--tint)" /><path d="M1180 476H1380" fill="none" style="stroke:var(--green);stroke-width:5" /></g>
 <text data-at="start+0.4" x="160" y="42" text-anchor="middle" class="ax">$200,000</text>
 <text data-at="start+0.4" x="720" y="182" text-anchor="middle" class="ax">$130,000</text>
 <text data-at="start+0.4" x="1280" y="342" text-anchor="middle" class="ax">$50,000</text>
-<path class="gr" d="M160 460V350M720 460V374" fill="none" style="stroke:color-mix(in srgb, var(--quiet) 38%, white);stroke-width:200" />
-<path class="gr" data-at="loss" data-fx="undraw" data-d="1.4" data-hide="" pathLength="1000" d="M160 350V60" fill="none" style="stroke:color-mix(in srgb, var(--quiet) 38%, white);stroke-width:200;stroke-dasharray:1000 1000" />
-<path class="gr" data-at="loss+0.8" data-fx="undraw" data-d="1.2" data-hide="" pathLength="1000" d="M720 374V200" fill="none" style="stroke:color-mix(in srgb, var(--quiet) 38%, white);stroke-width:200;stroke-dasharray:1000 1000" />
-<path class="gr" data-at="neg-1.2" data-fx="undraw" data-d="1" data-hide="" pathLength="1000" d="M1280 460V360" fill="none" style="stroke:color-mix(in srgb, var(--quiet) 38%, white);stroke-width:200;stroke-dasharray:1000 1000" />
-<path class="gr" data-at="neg" data-fx="draw" data-d="0.5" data-hide="" pathLength="1000" stroke-dasharray="1000" d="M1280 460V476" fill="none" style="stroke:var(--green);stroke-width:200" />
 <path d="M0 460H1560" fill="none" class="gr" style="stroke:var(--text);stroke-width:4" />
 <text data-at="loss" x="280" y="350" class="ax">Loss ($145,000)</text>
 <text data-at="loss+0.6" x="280" y="400" font-weight="500">Left $55,000</text>

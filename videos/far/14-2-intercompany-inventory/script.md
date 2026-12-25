@@ -16,9 +16,9 @@ svg h=470
 <text data-at="ring" x="560" y="70" text-anchor="middle" style="fill:var(--quiet)">The group</text>
 <text x="210" y="248" text-anchor="middle" font-weight="500">Grizzly</text>
 <text x="910" y="248" text-anchor="middle" font-weight="500">Cub</text>
-<path data-at="sale" data-fx="draw" d="M320 235H824" pathLength="1000" style="stroke-dasharray:1000 1000;stroke:var(--text);stroke-width:6;fill:none" /><path data-at="sale+0.7" data-fx="fade" d="M802 215L830 235L802 255" fill="none" style="stroke:var(--text);stroke-width:6" />
-<text data-at="sale" x="575" y="208" text-anchor="middle">Price $100,000</text>
-<text data-at="cost" x="575" y="290" text-anchor="middle">Cost $60,000</text>
+<road y="235" from="330" to="822" data-at="sale" />
+<text data-at="sale" x="575" y="194" text-anchor="middle">Price $100,000</text>
+<text data-at="cost" x="575" y="303" text-anchor="middle">Cost $60,000</text>
 eq @earned How much has the group earned? | @zero! **$0**
 ```
 
@@ -33,14 +33,14 @@ svg h=360
 <text data-at="start+0.4" x="560" y="60" text-anchor="middle" style="fill:var(--quiet)">The group</text>
 <text x="210" y="193" text-anchor="middle" font-weight="500">Grizzly</text>
 <text x="910" y="193" text-anchor="middle" font-weight="500">Cub</text>
-<path data-at="start+0.6" data-fx="draw" d="M320 180H824" pathLength="1000" style="stroke-dasharray:1000 1000;stroke:var(--text);stroke-width:6;fill:none" /><path data-at="start+1.3" data-fx="fade" d="M802 160L830 180L802 200" fill="none" style="stroke:var(--text);stroke-width:6" />
-<text data-at="start+0.6" x="575" y="153" text-anchor="middle">Price $100,000</text>
-<text data-at="start+0.6" x="575" y="235" text-anchor="middle">Cost $60,000</text>
+<road y="180" from="330" to="822" data-at="start+0.6" />
+<text data-at="start+0.6" x="575" y="139" text-anchor="middle">Price $100,000</text>
+<text data-at="start+0.6" x="575" y="248" text-anchor="middle">Cost $60,000</text>
 <text data-at="out" x="1560" y="193" text-anchor="middle" font-weight="500">Customers</text>
-<path data-at="out" data-fx="draw" d="M1000 180H1434" pathLength="1000" style="stroke-dasharray:1000 1000;stroke:var(--green);stroke-width:6;fill:none" /><path data-at="out+0.7" data-fx="fade" d="M1412 160L1440 180L1412 200" fill="none" style="stroke:var(--green);stroke-width:6" />
-<text data-at="out" x="1270" y="153" text-anchor="middle">75% sold</text>
-<text data-at="out" x="1270" y="235" text-anchor="middle">for $120,000</text>
-<text data-at="left" x="865" y="275" text-anchor="middle">25% still here</text>
+<road y="180" from="1000" to="1436" class="green" data-at="out" />
+<text data-at="out" x="1278" y="139" text-anchor="middle">75% sold</text>
+<text data-at="out" x="1278" y="248" text-anchor="middle">for $120,000</text>
+<text data-at="left" x="910" y="248" text-anchor="middle">25% still here</text>
 table What the group did | Sales | Cost: 75% × $60,000 | Gross profit
 - To customers | @s $120,000 | @c ($45,000) | @p **$75,000**
 ```

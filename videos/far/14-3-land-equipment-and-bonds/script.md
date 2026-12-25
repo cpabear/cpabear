@@ -81,7 +81,7 @@ Now a year goes by. The machine has four years left, and no salvage value. [x1] 
 ```screen
 # The gain is earned a little each year
 chart h=560 x=0..4 y=0..60000:20000 $ xt="0 Sale, 1 Year 1, 2 Year 2, 3 Year 3, 4 Year 4"
-- @g0 area green 0,60000 4,0 0,40000 at=0.22,42000 ;; Gain still waiting
+- @g0 area green 0,60000 4,0 0,40000 at=0.12,51000 ;; Gain // still waiting
 - @cub line gray 0,60000 4,0 at=1.55,47000 ;; Cub's books
 - @grp line green 0,40000 4,0 at=0.35,13000 ;; The group
 - @one dot green 1,30000 at=0.82,24500 ;; $30,000

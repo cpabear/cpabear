@@ -57,8 +57,8 @@ Cub measures its speakers with FIFO. [n0] They cost $40 each. Then a competitor 
 ```screen
 # After a write-down, $30 is the new cost
 chart h=470 x=0..2 y=20..50:10 $ xt="0 Bought, 1 End of Year 1, 2 End of Year 2"
-- @k1 line dark 0,48 1,30 2,37 at=1.62,37 dur=1.6 ;; NRV
-- @k0 line green 0,40 1,40 1,30 2,30 at=1.62,27 dur=1.6 ;; Inventory
+- @k1 line dark 0,48 1,30 2,37 at=1.5,37.4 dur=1.6 ;; NRV
+- @k0 line green 0,40 1,40 1,30 2,30 at=1.5,27 dur=1.6 ;; Inventory
 - @k2 dot dark 2,37 at=1.93,40.5 ;; $37
 list
 - @nope No write-up at the end of Year 2

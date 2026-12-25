@@ -263,7 +263,7 @@ table Polar's matter | Material account? | Especially hard?
 - @a1 Private investment | No |
 - @a2 The firm's independence | No |
 - @a3 Cash | Yes | @a3b No
-- (hl@a4c) @a4 Goodwill | Yes | @a4b Yes
+- (hl@a4b) @a4 Goodwill | Yes | @a4b Yes
 --- @ok
 # Only goodwill gets through both
 answers
@@ -273,7 +273,7 @@ answers
 - @x2 The firm's independence from Polar... ;; Not about any account
 ```
 
-First filter. Is it about a material account? [a1] The private investment is immaterial, so it stops. [a2] The firm's independence isn't about an account at all. [a3] Cash is material, so it goes on. [a3b] But was it hard? Every bank confirmed it, with no trouble. [a4] And then goodwill, for a material reporting unit, [a4b] where the judgment was especially subjective. [a4c] It passes both. [ok] So goodwill is the CAM. [x1] If you picked the investment, the complex model caught your eye. It's just like our patent. [x3] If you picked cash, you stopped after the first filter. [x2] And independence is something that an auditor has to tell the committee. But that's only the way in the door.
+First filter. Is it about a material account? [a1] The private investment is immaterial, so it stops. [a2] The firm's independence isn't about an account at all. [a3] Cash is material, so it goes on. [a3b] But was it hard? Every bank confirmed it, with no trouble. [a4] And then goodwill, for a material reporting unit, [a4b] where the judgment was especially subjective. It passes both. [ok] So goodwill is the CAM. [x1] If you picked the investment, the complex model caught your eye. It's just like our patent. [x3] If you picked cash, you stopped after the first filter. [x2] And independence is something that an auditor has to tell the committee. But that's only the way in the door.
 
 ## Where to go next (outro)
 

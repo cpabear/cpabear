@@ -90,6 +90,8 @@ const icon = (id) => {
   return `<svg class="icon" viewBox="0 0 24 24">${node.map(([tag, { key, ...a }]) => `<${tag} ${Object.entries(a).map(([k, v]) => `${k}="${v}"`).join(" ")} />`).join("")}</svg>`;
 };
 const escape = (text) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+// Keeps a line from ending inside a word such as self-insurance, in the title, a T account, and a document.
+const whole = (html) => html.replace(/(?<![\w<"=-])\w+(?:-\w+)+(?![^<]*>)/g, `<span style="white-space:nowrap">$&</span>`);
 /** Bold, highlights, strikes, colors, icons, and line breaks. */
 const inline = (text, time = null) => {
   const mark = (tag) => (_, body) => {
@@ -320,7 +322,7 @@ const BLOCKS = {
       const [label, amount] = cells(rest);
       const [ta, value] = takeCue(amount ?? "");
       const lit = f.hl === true ? times[n] + 0.4 : f.hl;
-      return `<div class="te${f.total ? " total" : ""}"${fx(times[n])}><span>${under(inline(label), lit)}</span><span${ta === null ? "" : fx(ta)}>${under(inline(value, times[n]), lit, 1)}</span></div>`;
+      return `<div class="te${f.total ? " total" : ""}"${fx(times[n])}><span>${under(whole(inline(label)), lit)}</span><span${ta === null ? "" : fx(ta)}>${under(inline(value, times[n]), lit, 1)}</span></div>`;
     }).join("");
     return `<div class="ta"><div class="cap"${fx(t)}>${pair(args, { bold: false })}</div><div class="side">${side("left")}</div><div class="side">${side("right")}</div></div>`;
   },
@@ -331,7 +333,7 @@ const BLOCKS = {
       const f = item.flags;
       const lit = f.hl === true ? times[n] + 0.4 : f.hl;
       const own = cells(item.rest);
-      return `<div class="dl${f.total ? " total" : ""}${f.label ? " label" : ""}"${fx(times[n], "fade")}>${own.map((c, place) => { const [tc, r] = takeCue(c); return `<span${tc === null ? "" : fx(tc)}>${under(inline(r, times[n]), lit, place)}</span>`; }).join("")}</div>`;
+      return `<div class="dl${f.total ? " total" : ""}${f.label ? " label" : ""}"${fx(times[n], "fade")}>${own.map((c, place) => { const [tc, r] = takeCue(c); return `<span${tc === null ? "" : fx(tc)}>${under(whole(inline(r, times[n])), lit, place)}</span>`; }).join("")}</div>`;
     }).join("")}</div>`;
   },
   code: (args, items, t) => {
@@ -390,6 +392,8 @@ const BLOCKS = {
     const slot = width / data.length;
     const room = height - LINE - 8;
     const times = step(data, t + 0.35, 0.18);
+    // A part too short for its amount: the amounts of that part go beside the columns, or over them if it is the top part, all of them, so they match.
+    const beside = series.map((_, i) => stacked && values.some((v) => v[i]?.value && (v[i].value / high) * room < LINE + 4));
     let html = "";
     data.forEach((d, n) => {
       const list = values[n];
@@ -403,7 +407,9 @@ const BLOCKS = {
         const when = v.tv ?? times[n] + s * 0.15;
         const color = d.color && !series[s] ? d.color : series[s]?.color ?? "gray";
         html += `<div class="colbar" style="left:${px(x)};width:${px(w)};top:${px(LINE + 8 + room - base - tall)};height:${px(tall)};background:${column(color)}"${fx(when, "up")}></div>`;
-        if (!quiet) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(stacked ? LINE + 8 + room - base - tall / 2 - LINE / 2 : room - tall - 2)}"${fx(after(when, 0.35), "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
+        if (!quiet && beside[s] && s === series.length - 1) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(room - base - tall + 4)}"${fx(after(when, 0.35), "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
+        else if (!quiet && beside[s]) html += `<div class="val" style="left:${px(x + w + 18)};width:${px((slot - wide) / 2 - 18)};text-align:left;top:${px(Math.min(LINE + 8 + room - base - tall / 2 - LINE / 2, height - LINE - 4))}"${fx(after(when, 0.35), "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
+        else if (!quiet) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(stacked ? LINE + 8 + room - base - tall / 2 - LINE / 2 : room - tall - 2)}"${fx(after(when, 0.35), "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
         if (stacked) base += tall;
       });
       html += `<div class="lab" style="left:${px(n * slot + 20)};width:${px(slot - 40)};top:${px(height + GAP)}"${fx(times[n], "fade")}>${inline(d.own[0])}</div>`;
@@ -459,6 +465,21 @@ const BLOCKS = {
     for (let v = Y.low; v <= Y.high + 1e-6; v += Y.by) html += `<path class="gr" d="M${x(X.low)} ${y(v)}H${x(X.high)}" /><text class="ax" x="${leftPad - 18}" y="${y(v) + 15}" text-anchor="end">${money(Math.round(v * 100) / 100, sign)}${words.includes("%") ? "%" : ""}</text>`;
     ticks.forEach(([v, label], n) => (html += `<text class="ax" x="${x(v)}" y="${H - 18}" text-anchor="${n === 0 ? "start" : n === ticks.length - 1 && right < 60 ? "end" : "middle"}">${escape(label)}</text>`));
     html = `<g${fx(t, "fade")}>${html}</g>`;
+    const painted = items.some((i) => /^area\b/.test(i.rest)); // where a label may sit on a color
+    const drawn = items.flatMap((i) => /\bline\s/.exec(i.rest.split(" ;; ")[0]) ? [[...i.rest.split(" ;; ")[0].matchAll(/(?<![\w=.,-])(-?[\d.]+),(-?[\d.]+)/g)].map((m) => [x(+m[1]), y(+m[2])])] : []);
+    // How far to move a label placed with at=, so that its words and the lines have 12 px between them
+    const nudge = (left, base, rows, dash) => {
+      const wide = dash + Math.max(...rows.map(wideOf)), low = /[gjpqy,;()$]/.test(rows.at(-1)) ? 8 : 0, end = base + (rows.length - 1) * LINE;
+      const clear = (by) => drawn.every((line) => line.slice(1).every((b, i) => {
+        const a = line[i], steps = Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 4);
+        for (let k = 0; k <= steps; k++) {
+          const px = a[0] + ((b[0] - a[0]) * k) / (steps || 1), py = a[1] + ((b[1] - a[1]) * k) / (steps || 1);
+          if (Math.hypot(Math.max(left - px, 0, px - left - wide), Math.max(base - 27 + by - py, 0, py - end - low - by)) < 16) return false;
+        }
+        return true;
+      }));
+      return [0, 1, 2, 3, 4, 5, 6, 7, 8].flatMap((k) => (k ? [-k * 4, k * 4] : [0])).find(clear) ?? 0;
+    };
     const times = step(items, t + 0.4, 0.5);
     items.forEach((item, n) => {
       const [spec, text] = item.rest.split(/\s*;;\s*/);
@@ -481,7 +502,8 @@ const BLOCKS = {
         later = Math.max(duration - 0.4, 0.3);
       } else if (kind[1] === "area") {
         html = `<path d="${path}Z" fill="${FILLS[hue]}"${fx(time, "fade", 0.7)} />${html}`;
-        at ??= [points.reduce((s, p) => s + p[0], 0) / points.length, points.reduce((s, p) => s + p[1], 0) / points.length]; anchor = oo.at ? "start" : "middle";
+        at ??= [points.reduce((s, p) => s + p[0], 0) / points.length, (Math.floor((points.reduce((s, p) => s + p[1], 0) / points.length - Y.low) / Y.by) + 0.5) * Y.by + Y.low]; dy = 13; // between two gridlines
+        anchor = oo.at ? "start" : "middle";
       } else if (kind[1] === "dot") {
         html += `<circle cx="${x(points[0][0])}" cy="${y(points[0][1])}" r="13" fill="${HUES[hue]}" stroke="#ffffff" stroke-width="4"${fx(time, "fade")} />`;
         at ??= points[0]; if (!oo.at) { dx = 24; dy = -20; }
@@ -492,7 +514,8 @@ const BLOCKS = {
         html += `<path d="M${x(points[0][0])} ${y(Y.high)}V${y(Y.low)}" stroke="${HUES[hue]}" stroke-width="5" stroke-dasharray="16 12"${fx(time, "fade")} />`;
         at ??= [points[0][0], Y.high]; if (!oo.at) { dx = 16; dy = 30; }
       }
-      if (text) html += `<g${fx(time + later, "fade")}>${kind[1] === "line" && oo.at ? `<rect x="${x(at[0]) - 40}" y="${y(at[1]) - 5}" width="30" height="8" rx="4" fill="${HUES[hue]}" />` : ""}${text.split(" // ").map((line, i) => `<text x="${x(at[0]) + dx}" y="${y(at[1]) + dy + i * LINE}" text-anchor="${anchor}" font-weight="600">${escape(line)}</text>`).join("")}</g>`;
+      const by = text && oo.at && kind[1] !== "area" ? nudge(x(at[0]) + dx - (kind[1] === "line" ? 40 : 0), y(at[1]) + dy, text.split(" // "), kind[1] === "line" ? 40 : 0) : 0;
+      if (text) html += `<g${fx(time + later, "fade")}>${kind[1] === "line" && oo.at ? `<rect x="${x(at[0]) - 40}" y="${y(at[1]) + by - 5}" width="30" height="8" rx="4" fill="${HUES[hue]}" />` : ""}${text.split(" // ").map((line, i) => `<text x="${x(at[0]) + dx}" y="${y(at[1]) + dy + by + i * LINE}" text-anchor="${anchor}" font-weight="500"${kind[1] === "area" || painted ? "" : ' class="clear"'}>${escape(line)}</text>`).join("")}</g>`;
     });
     return `<svg class="line" viewBox="0 0 ${width} ${H}" width="${width}" height="${H}">${html}</svg>`;
   },
@@ -623,23 +646,37 @@ const BLOCKS = {
     // All of it is light gray until black runs along it to reach each dot at its cue.
     // <road y="80" from="166" to="1514" around="840" data-at="truck" />, the same chevrons between two places, with room
     // around what stands on it (around="840 1200" for two). A darker wave keeps running along it. class="green" draws a
-    // green one over it at its cue.
+    // green one over it at its cue. curve="250 250 360 250 340 110 480 110", in place of y, from, and to, bends it: where
+    // it starts, the two points that pull it, and where it ends, as in an SVG path's C.
     let arrows = 0, trails = 0, roads = 0;
+    const along = (p) => { // small chevrons along a curve, about 25 px apart, each turned the way it runs
+      const spot = (t) => [0, 1].map((i) => (1 - t) ** 3 * p[i] + 3 * (1 - t) ** 2 * t * p[2 + i] + 3 * (1 - t) * t ** 2 * p[4 + i] + t ** 3 * p[6 + i]);
+      const spots = Array.from({ length: 401 }, (_, k) => spot(k / 400)), far = [0];
+      spots.slice(1).forEach((q, k) => far.push(far[k] + Math.hypot(q[0] - spots[k][0], q[1] - spots[k][1])));
+      const n = Math.round(far[400] / 24.6);
+      return Array.from({ length: n + 1 }, (_, k) => {
+        const i = Math.min(Math.max(far.findIndex((f) => f >= (far[400] * k) / n - 1e-6), 1), 399), [x, y] = spots[k === 0 ? 0 : k === n ? 400 : i];
+        const turn = Math.atan2(spots[i + 1][1] - spots[i - 1][1], spots[i + 1][0] - spots[i - 1][0]);
+        const point = (dx, dy) => `${+(x + dx * Math.cos(turn) - dy * Math.sin(turn)).toFixed(1)} ${+(y + dx * Math.sin(turn) + dy * Math.cos(turn)).toFixed(1)}`;
+        return `M${point(-3.8, -7)}L${point(3.8, 0)}L${point(-3.8, 7)}`;
+      }).join("");
+    };
     const withRoads = drawn.replace(/<road\b([^>]*?)\/>/g, (_, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
-      const [y, from, to, green] = [+a.y, +a.from, +a.to, a.class === "green"], cue = /^(\w+)([+-][\d.]+)?$/.exec(a["data-at"] ?? "");
-      if (![y, from, to].every(Number.isFinite) || !cue) return fail(`${scene.id}: a road needs y, from, to, and data-at`), "";
+      const bend = a.curve?.split(/[\s,]+/).map(Number), [y, from, to, green] = [...(bend?.length === 8 ? [bend[1], bend[0], bend[6]] : [+a.y, +a.from, +a.to]), a.class === "green"], cue = /^(\w+)([+-][\d.]+)?$/.exec(a["data-at"] ?? "");
+      if (![y, from, to].every(Number.isFinite) || !cue) return fail(`${scene.id}: a road needs y, from, and to, or a curve of eight numbers, and data-at`), "";
       const way = Math.sign(to - from), stands = (a.around ?? "").split(/[\s,]+/).filter(Boolean).map(Number), n = Math.round(Math.abs(to - from) / 24.6), step = (to - from) / n;
-      const d = Array.from({ length: n + 1 }, (_, k) => from + step * k).filter((x) => stands.every((s) => Math.abs(x - s) >= 104))
+      const d = bend ? along(bend) : Array.from({ length: n + 1 }, (_, k) => from + step * k).filter((x) => stands.every((s) => Math.abs(x - s) >= 104))
         .map((x) => `M${+(x - way * 3.8).toFixed(1)} ${y - 7}L${+(x + way * 3.8).toFixed(1)} ${y}L${+(x - way * 3.8).toFixed(1)} ${y + 7}`).join("");
       const id = `${scene.id}-road-${++roads}`, wide = 420, when = (later) => `data-at="${cue[1]}+${+(Number(cue[2] ?? 0) + later).toFixed(2)}"`.replace("+-", "-");
-      const row = (color) => `<path d="${d}" fill="none" stroke="var(--${color})" stroke-width="2.5" />`, room = `maskUnits="userSpaceOnUse" x="${Math.min(from, to) - 12}" y="${y - 12}" width="${Math.abs(to - from) + 24}" height="24"`;
+      const row = (color) => `<path d="${d}" fill="none" stroke="var(--${color})" stroke-width="2.5" />`, [top, tall] = bend ? [Math.min(y, bend[7]) - 12, Math.abs(bend[7] - y) + 24] : [y - 12, 24];
+      const room = `maskUnits="userSpaceOnUse" x="${Math.min(from, to) - 12}" y="${top}" width="${Math.abs(to - from) + 24}" height="${tall}"`;
       const start = way > 0 ? from - wide : from; // the wave starts just before the road and leaves at its end
       return (green
-        ? `<mask id="${id}-in" ${room}><path d="M${from - way * 12} ${y}H${to + way * 12}" stroke="#fff" stroke-width="24" pathLength="1000" stroke-dasharray="1000" ${when(0)} data-fx="draw" data-d="1.1" data-hide="1" /></mask><g mask="url(#${id}-in)">${row("green")}</g>`
+        ? `<mask id="${id}-in" ${room}><path d="${bend ? `M${bend.slice(0, 2).join(" ")}C${bend.slice(2).join(" ")}` : `M${from - way * 12} ${y}H${to + way * 12}`}"${bend ? ` fill="none" stroke-linecap="round"` : ""} stroke="#fff" stroke-width="24" pathLength="1000" stroke-dasharray="1000" ${when(0)} data-fx="draw" data-d="1.1" data-hide="1" /></mask><g mask="url(#${id}-in)">${row("green")}</g>`
         : `<g ${when(0)} data-fx="fade">${row("road")}</g>`)
         + `<linearGradient id="${id}-soft"><stop offset="0" stop-color="#fff" stop-opacity="0" /><stop offset="0.5" stop-color="#fff" /><stop offset="1" stop-color="#fff" stop-opacity="0" /></linearGradient>`
-        + `<mask id="${id}" ${room}><rect x="${start}" y="${y - 12}" width="${wide}" height="24" fill="url(#${id}-soft)" ${when(green ? 1.2 : 0.7)} data-fx="pass" data-run="${to - from + way * wide}" data-hide="1" /></mask><g mask="url(#${id})">${row(green ? "green-text" : "quiet")}</g>`;
+        + `<mask id="${id}" ${room}><rect x="${start}" y="${top}" width="${wide}" height="${tall}" fill="url(#${id}-soft)" ${when(green ? 1.2 : 0.7)} data-fx="pass" data-run="${to - from + way * wide}" data-hide="1" /></mask><g mask="url(#${id})">${row(green ? "green-text" : "quiet")}</g>`;
     });
     const withArrows = withRoads.replace(/<trail\b([^>]*?)\/>/g, (_, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
@@ -732,7 +769,9 @@ function question() {
   const file = ["docs", "practice"].flatMap((dir) => docs(join(REPO, dir))).find((path) => readFileSync(path, "utf8").includes(`id="${id}"`));
   if (!file) throw new Error(`no question ${id} in docs/ or practice/`);
   const body = new RegExp(`<MultipleChoice id="${id}">([\\s\\S]*?)</MultipleChoice>`).exec(readFileSync(file, "utf8"))[1];
-  const text = (s) => escape(s.trim()).replace(/\\([$%*_|])/g, "$1").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(?<!\w)\*(\S.*?)\*(?!\w)/g, "$1").replace(/&lt;br ?\/?&gt;/g, "<br />").replace(/`/g, "")
+  const text = (s) => escape(s.trim())
+    .replace(/(?<!\\)\$([^$]+?)(?<!\\)\$/g, (math, inside) => { const power = /^([A-Za-z])\^(\d)$/.exec(inside); return power ? `${power[1]}<sup>${power[2]}</sup>` : (fail(`question ${id} has math this script cannot show: ${math}`), ""); }) // $R^2$
+    .replace(/\\([$%*_|])/g, "$1").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(?<!\w)\*(\S.*?)\*(?!\w)/g, "$1").replace(/&lt;br ?\/?&gt;/g, "<br />").replace(/`/g, "")
     .replace(/\b(Years?|Level|Part|Section|Form|Step|January|February|March|April|May|June|July|August|September|October|November|December) (?=\d)/g, "$1\u00a0").replace(/(\d) (?=(million|billion)\b)/g, "$1\u00a0"); // so "Year" and "1" stay on one line
   // What the question asks, its last sentence, goes in a paragraph of its own, so the viewer finds it at a glance.
   const asks = (s) => {
@@ -886,7 +925,7 @@ for (const own of scenes) {
     boards.push([lines, from, titled ?? c.end]);
     html = boards.filter(([l]) => l.some((x) => x.trim())).map(([l, a, b], i, all) => board(l, a, b, i === all.length - 1)).join("\n");
     if (titled) {
-      html += `<div class="title" data-t="${titled.toFixed(3)}" data-fx="fade" data-d="0.3" data-out="${(c.end - 0.28).toFixed(3)}"><img src="${bear(meta.bear ?? "far")}" alt=""${fx(titled + 0.15, "pop")} /><h1${fx(titled + 0.3)}>${inline(meta.title)}</h1>${meta.subtitle ? `<p${fx(titled + 0.5)}>${inline(meta.subtitle)}</p>` : ""}</div>`;
+      html += `<div class="title" data-t="${titled.toFixed(3)}" data-fx="fade" data-d="0.3" data-out="${(c.end - 0.28).toFixed(3)}"><img src="${bear(meta.bear ?? "far")}" alt=""${fx(titled + 0.15, "pop")} /><h1${fx(titled + 0.3)}>${whole(inline(meta.title))}</h1>${meta.subtitle ? `<p${fx(titled + 0.5)}>${inline(meta.subtitle)}</p>` : ""}</div>`;
     }
     if (scene.id === "outro") {
       copyFileSync(join(HERE, "kit/bears-building.webp"), join(out, "kit/bears-building.webp"));
@@ -980,7 +1019,17 @@ const sizes = await ruler.evaluate((ROOMY) => {
     // Two sizes of text for the boards, so that they match one another. A long question may go lower.
     const allowed = asked ? [1, 0.91, 0.82, 0.77, 0.73, 0.68] : [1, 0.82];
     const bottom = allowed.at(-1);
-    const k = allowed.find((size) => { body.style.setProperty("--k", size); return fits(); }) ?? 0;
+    let k = allowed.find((size) => { body.style.setProperty("--k", size); return fits(); }) ?? 0, columns = "";
+    if (asked && k < 0.8) { // a long question beside short choices reads larger with more of the width
+      const even = body.style.gridTemplateColumns;
+      for (const wide of ["1.25fr 1fr", "1.5fr 1fr"]) {
+        body.style.gridTemplateColumns = wide;
+        const larger = allowed.find((size) => { body.style.setProperty("--k", size); return fits(); }) ?? 0;
+        if (larger > k) [k, columns] = [larger, wide];
+      }
+      body.style.gridTemplateColumns = columns || even;
+      body.style.setProperty("--k", k);
+    }
     const head = box.querySelector(".head");
     const wraps = head && head.getBoundingClientRect().height > 90;
     let used = 0;
@@ -1002,7 +1051,7 @@ const sizes = await ruler.evaluate((ROOMY) => {
         if (why.length < 3 && ((r.width && (r.right > edge.right + 3 || r.left < edge.left - 14)) || (el.matches(".under > div") && crowds(el)) || (el.matches(".col, .card, .tb, .span, .bucket, .qbox, .out, .te, .ans, td, th, .doc") && el.scrollWidth > el.clientWidth + 2))) why.push(`too wide: "${el.textContent.trim().slice(0, 40)}"`);
       }
     }
-    result[box.id] = [Number(Math.max(k, bottom).toFixed(2)), k >= bottom, box.closest("section").id, wraps, asked || box.classList.contains("outro") ? 1 : used / body.clientHeight, why.join("; "), waved];
+    result[box.id] = [Number(Math.max(k, bottom).toFixed(2)), k >= bottom, box.closest("section").id, wraps, asked || box.classList.contains("outro") ? 1 : used / body.clientHeight, why.join("; "), waved, columns];
   }
   return result;
 }, ROOMY);
@@ -1015,12 +1064,13 @@ const room = await ruler.$$eval(".ans", (all) => all.map((a) => (a.querySelector
 let choice = 0;
 let final = html.replace(/<div class="ans\b(?!wers)/g, (m) => `${m.replace("<div", `<div data-room="${room[choice++]}"`)}`);
 const startOf = Object.fromEntries([...html.matchAll(/id="(b\d+)" data-start-at="([\d.]+)" data-end-at="([\d.]+)"/g)].map((m) => [m[1], [Number(m[2]), Number(m[3])]]));
-for (const [id, [k, ok, scene0, wraps, share, why, waved]] of Object.entries(sizes)) {
+for (const [id, [k, ok, scene0, wraps, share, why, waved, columns]] of Object.entries(sizes)) {
   const where = `${scene0} (${startOf[id].map((t) => t.toFixed(0)).join("-")} s)`;
   if (!ok) fail(`${where}: too much for one screen even at the smallest size; split it or cut it (${why})`);
   if (ok && k < 1 && share < 1 && id !== `b${boardCount}`) console.log(`note: ${where}: small text (${Math.round(44 * k)}px); with fewer words, or a second board, it would match the others`);
   if (wraps) fail(`${where}: the heading runs onto a second line; shorten it`);
   if (share < 0.34 && startOf[id][1] - startOf[id][0] > 9) fail(`${where}: a mostly empty screen for ${(startOf[id][1] - startOf[id][0]).toFixed(0)} seconds; add to it, or put it on the board before or after`);
+  if (columns) final = final.replace(new RegExp(`(id="${id}"[\\s\\S]*?class="qgrid" style="grid-template-columns:)[^"]*`), `$1${columns}`);
   final = final.replace(new RegExp(`(id="${id}"[\\s\\S]*?class="(?:body|qgrid)"(?: style=")?)`), (m) => (m.endsWith('style="') ? `${m}--k:${k};` : m.replace(/class="(body|qgrid)"$/, `class="$1${waved}" style="--k:${k}"`)));
 }
 if (nextSize < 44) final = final.replace(/(<div class="next">[\s\S]*?)(?=<div class="footer">)/, (part) => part.replaceAll("font-size:44px", `font-size:${nextSize}px`));
@@ -1048,9 +1098,10 @@ for (const b of boards) {
     }
     const notes = new Set();
     for (const a of seen) {
-      if (a.size < 27.5 && !a.n.parentElement.closest(".strip em, .bx b")) notes.add(`text under 28px (${a.size.toFixed(0)}px): "${a.text}"`);
+      if (a.size < 27.5 && !a.n.parentElement.closest(".strip em, .bx b, sup")) notes.add(`text under 28px (${a.size.toFixed(0)}px): "${a.text}"`);
       if (a.r[0] < 40 || a.r[2] > 1885 || a.r[1] < 20 || a.r[3] > 1062) notes.add(`text runs off the screen: "${a.text}"`);
     }
+    for (const el of document.querySelectorAll(".picture.empty")) if (visible(el) > 0.5 && el.scrollHeight > el.clientHeight + 1) notes.add(`the words of the image placeholder "${el.querySelector(".q").textContent}" do not fit in it`);
     for (let i = 0; i < seen.length; i++) for (let j = i + 1; j < seen.length; j++) {
       const a = seen[i], b = seen[j];
       if (a.n === b.n || a.n.parentElement.closest(".stop, .strip em") || b.n.parentElement.closest(".stop .n")) continue;

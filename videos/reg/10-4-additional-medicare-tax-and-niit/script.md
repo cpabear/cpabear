@@ -26,14 +26,15 @@ table Clara and Jonas, 2026 | Amount
 ```screen
 # Each tax starts at a line
 svg h=640
+<path d="M0 541.5H1680" stroke="var(--text)" stroke-width="3" />
 <g data-at="w" data-fx="fade"><column x="0" y="180" width="280" height="360" class="gray" /></g>
-<g data-at="w"><text x="0" y="600">Wages: $300,000</text></g>
+<g data-at="w"><text x="0" y="608">Wages: $300,000</text></g>
 <path data-at="l" d="M0 176H1680" stroke="var(--text)" stroke-width="4" /><text data-at="l" x="1680" y="226" text-anchor="end">$250,000 on a joint return</text>
 <g data-at="wo" data-fx="fade"><column x="0" y="104" width="280" height="68" class="green" /></g>
 <g data-at="wo"><text x="312" y="108">$50,000 over</text><text x="312" y="154" class="ax">For the 0.9% tax</text></g>
 <g data-at="m" data-fx="fade"><column x="760" y="180" width="280" height="360" class="gray" /></g>
-<g data-at="m"><text x="760" y="600">All of their income: $340,000</text></g>
-<g data-at="agi"><text x="1072" y="540" class="ax">Modified adjusted gross income</text></g>
+<g data-at="m"><text x="760" y="608">All of their income: $340,000</text></g>
+<g data-at="agi"><text x="1072" y="504" class="ax">Modified adjusted gross income</text></g>
 <g data-at="mo" data-fx="fade"><column x="760" y="46" width="280" height="126" class="green" /></g>
 <g data-at="mo"><text x="1072" y="82">$90,000 over</text><text x="1072" y="128" class="ax">For the 3.8% tax</text></g>
 ```

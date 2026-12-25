@@ -166,4 +166,4 @@ Start with the second loan. [d] It's secured by the house, but it bought a car. 
 
 ## Where to go next (outro)
 
-So before you deduct any interest, follow the money. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you fix somebody's draft of Schedule A. [next] In the next video, we'll finish that form, with gifts to charity, and a storm. [date] See you there.
+So before you deduct any interest, follow the money. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you fix somebody's draft of Schedule A. [next] In the next video, we'll go farther down that form, with gifts to charity, and a storm. [date] See you there.

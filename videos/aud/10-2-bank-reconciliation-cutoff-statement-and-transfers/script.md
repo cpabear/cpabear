@@ -200,7 +200,7 @@ journal Deposit B
 - @ar Dr Accounts receivable | 22,400
 - @ca Cr Cash - Operating | 22,400
 [right]
-journal Checks in the safe
+journal Four checks
 - @cb Dr Cash - Operating | 38,700
 - @ap Cr Accounts payable | 38,700
 --- @third

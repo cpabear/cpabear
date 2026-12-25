@@ -33,7 +33,7 @@ table  | Owes $400 | Owes $40,000
 # Put every dollar in one long line
 svg h=400
 <g data-at="row" data-fx="fade"><bar x="0" y="150" width="54" class="gray" /><text x="0" y="276" text-anchor="start" font-weight="500">1</text><text class="ax" x="0" y="322" text-anchor="start">$4,000</text></g>
-<g data-at="c2" data-fx="fade"><bar x="84" y="150" width="159" class="gray" /><text x="188" y="276" text-anchor="middle" font-weight="500">2</text><text class="ax" x="188" y="322" text-anchor="middle">9,000</text></g>
+<g data-at="c2" data-fx="fade"><bar x="84" y="150" width="159" class="gray" /><text x="199" y="276" text-anchor="middle" font-weight="500">2</text><text class="ax" x="199" y="322" text-anchor="middle">9,000</text></g>
 <g data-at="c3" data-fx="fade"><bar x="273" y="150" width="642" class="gray" /><text x="594" y="276" text-anchor="middle" font-weight="500">3</text><text class="ax" x="594" y="322" text-anchor="middle">32,000</text></g>
 <g data-at="c4" data-fx="fade"><bar x="945" y="150" width="180" class="gray" /><text x="1035" y="276" text-anchor="middle" font-weight="500">4</text><text class="ax" x="1035" y="322" text-anchor="middle">10,000</text></g>
 <g data-at="c4" data-fx="fade"><bar x="1155" y="150" width="138" class="gray" /><text x="1224" y="276" text-anchor="middle" font-weight="500">5</text><text class="ax" x="1224" y="322" text-anchor="middle">8,000</text></g>
@@ -69,7 +69,7 @@ Next, how far apart should the dollars be? [tm] That starts with tolerable misst
 # A random start, and then every 20,000th dollar
 svg h=400
 <g><bar x="0" y="150" width="54" class="gray" /><text x="0" y="276" text-anchor="start" font-weight="500">1</text><text class="ax" x="0" y="322" text-anchor="start">$4,000</text></g>
-<g><bar x="84" y="150" width="159" class="gray" /><text x="188" y="276" text-anchor="middle" font-weight="500">2</text><text class="ax" x="188" y="322" text-anchor="middle">9,000</text></g>
+<g><bar x="84" y="150" width="159" class="gray" /><text x="199" y="276" text-anchor="middle" font-weight="500">2</text><text class="ax" x="199" y="322" text-anchor="middle">9,000</text></g>
 <rect data-at="h1+0.4" data-fx="fade" x="78" y="146" width="171" height="84" fill="#ffffff" /><g data-at="h1+0.4" data-fx="fade"><bar x="84" y="150" width="159" class="green" /></g>
 <g><bar x="273" y="150" width="642" class="gray" /><text x="594" y="276" text-anchor="middle" font-weight="500">3</text><text class="ax" x="594" y="322" text-anchor="middle">32,000</text></g>
 <rect data-at="h2+0.4" data-fx="fade" x="267" y="146" width="654" height="84" fill="#ffffff" /><g data-at="h2+0.4" data-fx="fade"><bar x="273" y="150" width="642" class="green" /></g>

@@ -38,7 +38,7 @@ note @bar BAR ;; Here is the contract. What kind of lease is it, and did the com
 text @just Practice saying **why** a number is what it is
 ```
 
-BAR stands for Business Analysis and Reporting. It's one of the three Disciplines. Everybody takes FAR, AUD, and REG, and then you choose one Discipline: BAR, {ISC|I S C}, or {TCP|T C P}. BAR fits you if you're headed for financial reporting, analysis, or technical accounting. A lot of people think that it's just more FAR. It isn't. Take a lease. [far] FAR may ask you for the lessee's liability, so you work out a number. [bar] BAR is more likely to hand you the contract. What kind of lease is it for the lessor? Or, did the lessee get it right? [just] So don't just practice getting the number. Practice saying why it's what it is.
+BAR stands for Business Analysis and Reporting. It's one of the three Disciplines. Everybody takes FAR, AUD, and REG, and then you choose one Discipline: BAR, ISC, or TCP. BAR fits you if you're headed for financial reporting, analysis, or technical accounting. A lot of people think that it's just more FAR. It isn't. Take a lease. [far] FAR may ask you for the lessee's liability, so you work out a number. [bar] BAR is more likely to hand you the contract. What kind of lease is it for the lessor? Or, did the lessee get it right? [just] So don't just practice getting the number. Practice saying why it's what it is.
 
 ## Three areas (areas)
 
@@ -137,7 +137,7 @@ note @cause The cause ;; A short-term loan of $200,000 paid for more inventory a
 note @so What it means ;; Growth, but the loan comes due within a year
 ```
 
-The blueprint also says how hard the questions push. [rem] Only 10 to 20% of BAR is remembering and understanding. [rem2] You'd know what a current ratio measures. [app] About half is application. [app2] You'd work out the 1.75. [ana] And about a third is analysis. [ana2] You'd say why it fell. [ana3] So let's do that for Bear. [back] Here's what's inside the ratio. [y1] Year 1 had $500,000 of current assets, and $200,000 of current liabilities. [y2] In Year 2, both of them went up by the same $200,000. [cause] Bear was growing, so it bought more inventory and it sold more on credit, and it paid for that with a short-term loan. Add the same amount to both sides of a ratio like this, and the ratio falls. [so] So Bear isn't in trouble yet. It's growing on borrowed money, and it needs its customers to pay before the bank wants the loan back. That's a BAR answer: the number, the cause, and what it means.
+The blueprint also says how hard the questions push. [rem] Only 10 to 20% of BAR is remembering and understanding. [rem2] You'd know what a current ratio measures. [app] About half is application. [app2] You'd work out the 1.75. [ana] And about a third is analysis. [ana2] You'd say why it fell. [ana3] So let's do that for Bear. [back] Here's what's inside the ratio. [y1] Year 1 had $500,000 of current assets, and $200,000 of current liabilities. [y2] In Year 2, both of them went up by the same $200,000. [cause] Bear was growing, so it bought more inventory and it sold more on credit, and it paid for that with a short-term loan. When a ratio is above 1, and you add the same amount to the top and the bottom, it falls. [so] So Bear isn't in trouble yet. It's growing on borrowed money, and it needs its customers to pay before the bank wants the loan back. That's a BAR answer: the number, the cause, and what it means.
 
 ## How the series is arranged (series)
 
