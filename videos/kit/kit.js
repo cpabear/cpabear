@@ -61,6 +61,13 @@
     } else tl.fromTo(el, { opacity: 0 }, { opacity: FAINT, duration: 0.5, ease: "none" }, start);
     tl.fromTo(el, { opacity: FAINT }, { opacity: 1, duration: 0.45, ease: wake, immediateRender: false }, Math.max(t, above ? faint.get(above) + 0.45 : t));
   }
+  // Until its mark comes, a line shows a faint circle where the mark will go. It is plain, so it does not say which mark.
+  for (const spot of document.querySelectorAll(".spot > i")) {
+    const above = spot.closest("[data-t]"), when = Number(spot.nextElementSibling.dataset.t);
+    if (faint.has(above)) tl.fromTo(spot, { opacity: 1 }, { opacity: FAINT, duration: 0.45, ease: rest }, faint.get(above));
+    else gsap.set(spot, { opacity: FAINT });
+    tl.set(spot, { opacity: 0 }, when + 0.5);
+  }
   // The answer choices sit together until an explanation comes, and those below move down to let it in.
   for (const list of document.querySelectorAll(".answers")) {
     const choices = [...list.children];

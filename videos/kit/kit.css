@@ -90,7 +90,12 @@ mark > span { position: relative; }
 .li .sub { display: block; }
 .mk { position: relative; top: 0.05em; flex: none; width: 1.25em; height: 1.25em; padding: 0.27em; border-radius: 50%; background: var(--green); fill: none; stroke: #ffffff; stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; }
 .mk.x { background: #8d949e; } .mk.w { background: var(--text); }
-.num { flex: none; min-width: 0.9em; color: var(--quiet); }
+.spot { position: relative; flex: none; height: 1.25em; } .spot > i { position: absolute; left: 0; top: 0.05em; width: 1.25em; height: 1.25em; border-radius: 50%; background: #8d949e; } /* where a mark will go */
+/* Numbered lines and the recap: a table of a number, a line, and what goes with it */
+.rows { display: grid; grid-template-columns: max-content 1fr; width: 100%; } .rows.three { grid-template-columns: max-content fit-content(64%) 1fr; }
+.rows > div { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; column-gap: 1em; align-items: baseline; padding: 0.6em 0; border-bottom: 1px solid var(--line); }
+.rows.tight > div { padding: 0.4em 0; } .rows > div:last-child { border-bottom: 0; }
+.rows .n { color: var(--quiet); } .rows .sub { display: block; }
 .dot { flex: none; width: 0.3em; height: 0.3em; margin: 0.53em 0.1em 0 0.1em; border-radius: 50%; background: var(--text); } .list:has(.mk) .dot { margin-left: 0.47em; margin-right: 0.48em; }
 
 /* Columns of text: cards and buckets */
@@ -101,8 +106,9 @@ mark > span { position: relative; }
 .headless .card, .joined .card { text-align: center; } .headless .card .icon, .joined .card .icon { margin-left: auto; margin-right: auto; }
 .joint { flex: none; align-self: center; line-height: 1; }
 .joined { gap: 1.2em; }
-.buckets { display: grid; gap: 3em; align-items: start; }
-.bucket { display: flex; flex-direction: column; gap: 0.8em; }
+.buckets { display: grid; gap: 3em; }
+.bucket + .bucket::before { content: ""; position: absolute; left: -1.5em; top: 0; bottom: 0; width: 2px; background: var(--line); } /* a thin line between two columns */
+.bucket { position: relative; display: flex; flex-direction: column; gap: 0.8em; }
 .bucket b { font-weight: 600; } .bucket .sub { display: block; }
 .blocks { display: flex; gap: 8px; }
 .blocks > div { position: relative; flex: 1; height: 1.8em; border-radius: 8px; background: var(--track); overflow: hidden; }
@@ -141,10 +147,8 @@ td .sub { display: block; }
 .ta .te { position: relative; display: flex; justify-content: space-between; gap: 0.6em; padding: 0.25em 0; }
 .ta .te > span:first-child { color: var(--quiet); } .ta .te.total { margin-top: 0.3em; padding-top: 0.4em; border-top: 2px solid var(--text); font-weight: 600; } .ta .te.total > span:first-child { color: inherit; }
 .ta .te .hl { position: absolute; inset: 0 -0.3em; z-index: -1; background: var(--tint); border-radius: 0.2em; }
-.recap { display: flex; flex-direction: column; gap: 1em; }
-.recap > div { display: grid; grid-template-columns: 0.9em 1fr 1fr; gap: 0.7em; align-items: baseline; }
-.recap .n { color: var(--quiet); } .recap .res { font-weight: 600; }
-.recap.wide > div { grid-template-columns: 0.9em 1fr; }
+.recap { grid-template-columns: max-content 1fr 1fr; } .recap.wide { grid-template-columns: max-content 1fr; }
+.recap .res { font-weight: 600; }
 
 /* A paper document, the one thing with an outline, for when the lesson is what a document says */
 .doc { position: relative; z-index: 0; padding: 1.1em 1.3em; border-radius: 8px; box-shadow: 0 6px 34px rgb(28 30 33 / 14%); font-family: "Source Serif 4", serif; background: #ffffff; }
@@ -207,6 +211,9 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 
 /* A picture of the site or the exam view, with boxes drawn over it */
 .shot { position: relative; align-self: center; border-radius: 10px; overflow: hidden; box-shadow: 0 6px 34px rgb(28 30 33 / 14%); } .shot img { display: block; width: 100%; } .shot .bx { position: absolute; border: 6px solid var(--green); border-radius: 10px; } .shot .bx.fillbx { border: 0; background: rgb(0 171 79 / 18%); }
+/* A picture, and the marked place that waits for one */
+.picture { flex: none; } .picture img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.picture.empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5em; padding: 0 1.2em; border: 3px dashed #a7adb5; border-radius: 14px; text-align: center; } .picture.empty .icon { width: 1.8em; height: 1.8em; stroke-width: 1.4; color: var(--quiet); }
 .art { align-self: center; display: block; }
 .eq .q { margin-left: 1.2em; }
 .plot, .legend, .tl, svg.line, .stk .under, .stk .at, .blocks + *, .wire span, .down span, .label { font-size: calc(36px * max(var(--k, 1), 0.89)); }

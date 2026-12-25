@@ -187,7 +187,23 @@ const money = (n, sign) => `${n < 0 ? "-" : ""}${sign ?? ""}${Math.abs(n).toLoca
 const HUES = { green: "#00ab4f", gray: "#a7adb5", dark: "#1c1e21" }; // lines and dots
 const FILLS = { green: "#d3ffd9", gray: "#e4e7eb", dark: "#c3c8ce" }; // bars and areas
 
+/** A picture from the video's folder, or, until its file is there, a marked place that says what goes in it. */
+const image = (args, t, width) => {
+  // image name 4:3 w=900 ;; what it shows. The name goes without its extension.
+  const [o, rest] = options(args);
+  const [, name, across, down, about] = /^([\w-]+)(?:\s+(\d+):(\d+))?\s*(?:;;\s*(.*))?$/.exec(rest) ?? [];
+  if (!name) return fail(`${folder}: cannot read "image ${args}"`), "";
+  const w = Math.round(Math.min(Number(o.w ?? width), width));
+  const h = Math.round((w * Number(down ?? 3)) / Number(across ?? 4));
+  const file = ["webp", "png", "jpg", "jpeg", "svg"].map((ending) => `${name}.${ending}`).find((f) => existsSync(join(folder, f)));
+  if (file) copyFileSync(join(folder, file), join(out, file));
+  else console.log(`note: no picture yet for "${name}" (${w * 2} x ${h * 2} pixels): ${about ?? ""}`);
+  const inside = file ? `<img src="${file}" alt="" />` : `${icon("image")}<span>${inline(about ?? "")}</span><span class="q">${name}, ${across ?? 4}:${down ?? 3}</span>`;
+  return `<div class="picture${file ? "" : " empty"}" style="width:${px(w)};height:${px(h)}"${fx(t)}>${inside}</div>`;
+};
+
 const BLOCKS = {
+  image: (args, items, t, width) => image(args, t, width),
   big: (args, items, t) => `<div class="big"${fx(t)}>${pair(args, { bold: false, time: t })}</div>`,
   text: (args, items, t) => `<div class="text"${fx(t)}>${pair(args, { bold: false, time: t })}</div>`,
   cap: (args, items, t) => `<div class="cap"${fx(t)}>${pair(args, { bold: false, time: t })}</div>`,
@@ -204,17 +220,26 @@ const BLOCKS = {
     const kind = /^(ticks|numbers|plain|x)?\s*(tight)?/.exec(args);
     const times = step(items, t, 0.15);
     let count = Number(options(args)[0].from ?? 1) - 1;
+    if (kind[1] === "numbers") {
+      // Set as a table: the number, the line, and, where every line has one and there is room, its second part in a column.
+      const columns = width > 1200 && items.every((item) => / ;; /.test(item.rest));
+      return `<div class="rows ${columns ? "three" : ""} ${kind[2] ?? ""}">${items.map((item, n) => {
+        const [main, ...more] = columns ? item.rest.split(" ;; ") : [item.rest];
+        const extra = more.map((part) => { const [time, rest] = takeCue(part); return `<span class="q"${fx(time)}>${inline(rest, time ?? times[n])}</span>`; }).join("");
+        return `<div${fx(times[n])}><span class="n">${++count}</span><span>${pair(main, { bold: / ;; /.test(main), time: times[n] })}</span>${extra}</div>`;
+      }).join("")}</div>`;
+    }
     return `<div class="list ${kind[2] ?? ""}">${items.map((item, n) => {
       const f = item.flags;
       const sign = f.x || f.v || f["!"] ? (f.x ? "x" : f["!"] ? "!" : "v") : kind[1] === "ticks" ? "v" : kind[1] === "x" ? "x" : null;
       const when = f.x ?? f.v ?? f["!"];
-      const lead = sign ? symbol(sign, fx(typeof when === "number" ? when : times[n] + 0.25, "pop")) : kind[1] === "numbers" ? `<span class="num">${++count}</span>` : kind[1] === "plain" ? "" : '<i class="dot"></i>';
+      const lead = sign ? `<span class="spot"><i></i>${symbol(sign, fx(typeof when === "number" ? when : times[n] + 0.25, "pop"))}</span>` : kind[1] === "plain" ? "" : '<i class="dot"></i>';
       return `<div class="li"${fx(times[n])}>${lead}<div>${pair(item.rest, { bold: / ;; /.test(item.rest), time: times[n] })}</div></div>`;
     }).join("")}</div>`;
   },
   recap: (args, items, t) => {
     const wide = items.every((item) => cells(item.rest).length < 2);
-    return `<div class="recap${wide ? " wide" : ""}">${items.map((item, n) => {
+    return `<div class="rows recap${wide ? " wide" : ""}">${items.map((item, n) => {
       const [label, result] = cells(item.rest);
       const [time, rest] = takeCue(result ?? "");
       return `<div${fx(item.time ?? t + n * 0.12)}><span class="n">${n + 1}</span><span>${pair(label, { bold: false })}</span>${wide ? "" : `<span class="res"${fx(time ?? t + 0.4 + n * 0.12, "left")}>${inline(rest, time)}</span>`}</div>`;
@@ -229,14 +254,16 @@ const BLOCKS = {
       return `${n && joint ? `<span class="joint"${fx(times[n], "fade")}>${escape(cells(joint)[Math.min(n - 1, cells(joint).length - 1)])}</span>` : ""}<div class="card"${fx(times[n])}>${m ? `<div class="top${item.color === "green" ? " g" : ""}">${icon(m[1])}</div>` : ""}${pair(body, { time: times[n] })}</div>`;
     }).join("")}</div>`;
   },
-  buckets: (args, items, t) => {
+  buckets: (args, items, t, width) => {
     const groups = [];
     for (const item of items) item.depth ? groups.at(-1).inside.push(item) : groups.push({ ...item, inside: [] });
     const [o] = options(args);
+    const shares = o.widths ? o.widths.split(":").map(Number) : groups.map(() => 1);
+    const room = (n) => ((width - 132 * (groups.length - 1)) * shares[n]) / shares.reduce((a, b) => a + b, 0); // 132 is the 3em between two
     return `<div class="buckets" style="grid-template-columns:${o.widths ? o.widths.split(":").map((w) => `${w}fr`).join(" ") : `repeat(${groups.length}, minmax(0, 1fr))`}">${groups.map((group, n) => {
       const start = group.time ?? t + n * 0.12;
       const times = step(group.inside, start + 0.4);
-      return `<div class="bucket"><div class="top"${fx(start)}>${pair(group.rest)}</div>${group.inside.map((item, i) => `<div class="in"${fx(times[i])}>${pair(item.rest, { bold: / ;; /.test(item.rest), time: times[i] })}</div>`).join("")}</div>`;
+      return `<div class="bucket">${group.inside.filter((item) => item.rest.startsWith("image ")).map((item) => image(item.rest.slice(6), item.time ?? start, room(n))).join("")}<div class="top"${fx(start)}>${pair(group.rest)}</div>${group.inside.map((item, i) => item.rest.startsWith("image ") ? "" : `<div class="in"${fx(times[i])}>${pair(item.rest, { bold: / ;; /.test(item.rest), time: times[i] })}</div>`).join("")}</div>`;
     }).join("")}</div>`;
   },
   blocks: (args, items, t) => {
