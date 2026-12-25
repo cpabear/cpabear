@@ -3,45 +3,45 @@
   "hash": "8e87f6cbef08",
   "answers": [
     {
-      "id": "TBS-BAR-00051.tbs-concept.v1",
+      "id": "TBS-BAR-00051.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An investment center is judged on how much it earns on the assets it uses, not only on how much it earns.\n\n- **ROI.** Operating income divided by average operating assets. It also equals operating margin times asset turnover.\n- **Residual income.** Operating income minus the required return on average operating assets. A project earning more than that return raises it, even if the project lowers ROI.\n- **Transfer price floor.** The seller needs its variable cost on the transfer, plus any contribution margin given up on lost outside sales.\n- **Transfer price ceiling.** The buyer should pay no more than an outside supplier charges.\n\nHere, you measure each division this way, then judge a new test line and an internal sale. See [Return on Investment and Residual Income](/bar/business-analysis-historical/financial-statement-analysis#return-on-investment-and-residual-income).",
+      "text": "A division should be judged on what it earns compared with the assets it uses, and a price between two divisions should be judged by what is best for the whole company. Both ideas guard against a manager doing well while the company does worse.\n\n- **Return on investment (ROI).** This is operating income divided by average operating assets. It equals operating margin (income on each dollar of sales) times asset turnover (sales on each dollar of assets). Interest and taxes stay out, because a division manager does not control them.\n- **Residual income.** This is operating income less a required return on average operating assets, in dollars. It asks how much the division earned above the cost of what it uses.\n- **When the two disagree.** A new project raises ROI only if it earns more than the division's present ROI. It raises residual income whenever it earns more than the required return. A manager follows the measure that sets the bonus, so the choice of measure matters.\n- **The seller's lowest transfer price.** Take the variable cost of the internal sale plus any contribution margin given up on outside sales. With idle capacity, nothing is given up. Fixed costs that do not change stay out.\n- **The buyer's highest transfer price.** This is what the same item would cost outside. The transfer price only divides the gain between the divisions. The company's own gain depends on the costs that really change.\n\nFor Kelderwick, check which costs an internal sale avoids, how much capacity is idle, and how the test line's return compares with both the division's ROI and the required return. See [Return on Investment and Residual Income](/bar/business-analysis-historical/financial-statement-analysis#return-on-investment-and-residual-income).",
       "followups": [
-        "Why can ROI and residual income disagree?",
-        "What makes up the DuPont breakdown of ROI?",
-        "Why are allocated costs left out of division performance?"
+        "How can a division raise ROI without earning more income?",
+        "How does economic value added differ from residual income?",
+        "Why is ROI based on average operating assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00051.tbs-steps.v1",
+      "id": "TBS-BAR-00051.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Components margin and turnover (B2, B3).** The Division Performance Report measures on operating income, so the allocated interest and taxes stay out. Margin is $1,800,000 ÷ $12,000,000 = 15.0%. Average operating assets are ($7,400,000 + $8,600,000) ÷ 2 = $8,000,000, so turnover is $12,000,000 ÷ $8,000,000 = 1.50.\n2. **Components ROI and residual income (second table, B2, C2).** ROI is $1,800,000 ÷ $8,000,000 = 22.5%. Residual income subtracts the 12% required return: $1,800,000 - (12% × $8,000,000) = $840,000.\n3. **Systems ROI and residual income (second table, B3, C3).** Average operating assets are $20,000,000. ROI is $2,800,000 ÷ $20,000,000 = 14.0%. Residual income is $2,800,000 - (12% × $20,000,000) = $400,000.\n4. **Test line (third table, B2).** The Email from Systems Division Manager gives $300,000 of income on $2,000,000 of assets. New ROI is ($1,800,000 + $300,000) ÷ ($8,000,000 + $2,000,000) = 21.0%. Residual income rises by $300,000 - (12% × $2,000,000) = $60,000. So the line lowers ROI but adds value, and the ROI bonus discouraged it.\n5. **Minimum price with idle capacity (fourth table, B2).** No outside sale is lost, and internal sales carry no commission. The floor is the variable cost, $38.00.\n6. **Minimum price replacing an outside sale (B3).** Components gives up a contribution margin of $80.00 - $38.00 - $4.00 = $38.00. The floor is $38.00 + $38.00 = $76.00.\n7. **Maximum price (B4).** Systems can buy from Pommery for $74.00, so it should pay no more.\n8. **Company income (B5).** Idle capacity is 100,000 - 85,000 = 15,000 modules, so 5,000 of the 20,000 replace outside sales. Kelderwick saves 20,000 × $74.00 = $1,480,000. It incurs 20,000 × $38.00 = $760,000 of variable cost and loses 5,000 × $38.00 = $190,000 of margin. Income rises by $1,480,000 - $760,000 - $190,000 = $530,000.",
+      "text": "1. **Operating margin (first table, B2).** The note in the Division Performance Report says that the measures use operating income, so the allocated interest and taxes stay out: $1,800,000 ÷ $12,000,000 × 100 = **15.0**. Using net income after allocations would give 9.4.\n2. **Asset turnover (B3).** Average operating assets are ($7,400,000 + $8,600,000) ÷ 2 = $8,000,000. Then $12,000,000 ÷ $8,000,000 = **1.50**.\n3. **Components (second table, B2 and C2).** ROI is $1,800,000 ÷ $8,000,000 × 100 = **22.5**, which is also 15.0 × 1.50. The required return is 12% × $8,000,000 = $960,000, so residual income is $1,800,000 - $960,000 = **$840,000**.\n4. **Systems (B3 and C3).** Average operating assets are ($21,000,000 + $19,000,000) ÷ 2 = $20,000,000. ROI is $2,800,000 ÷ $20,000,000 × 100 = **14.0**. Residual income is $2,800,000 - 12% × $20,000,000 = **$400,000**. Systems earns more income but ties up far more assets.\n5. **Test line (third table, B2).** The manager's email gives $300,000 a year on $2,000,000, or 15%. That is above the 12% required return but below the division's 22.5%. ROI would become ($1,800,000 + $300,000) ÷ ($8,000,000 + $2,000,000) = 21.0%. Residual income would rise by $300,000 - 12% × $2,000,000 = $60,000. Choose **It lowers Components' ROI to 21.0% but adds $60,000 of residual income, so the bonus plan discouraged it**.\n6. **Lowest price with idle capacity (fourth table, B2).** From the SM-40 memo, an internal sale costs only the variable cost, **$38.00**. No commission is paid, and the $14.00 of fixed overhead stays the same either way.\n7. **Lowest price when an outside sale is lost (B3).** That sale would have earned $80.00 - $38.00 - $4.00 = $38.00. Add it to the variable cost: $38.00 + $38.00 = **$76.00**. Forgetting the commission would give $80.00.\n8. **Highest price for Systems (B4).** Pommery sells the same module for **$74.00**, and buying inside would change none of Systems' other costs.\n9. **Effect on Kelderwick (B5).** Idle capacity is 100,000 - 85,000 = 15,000 modules, so 5,000 of the 20,000 replace outside sales. Kelderwick stops paying 20,000 × $74.00 = $1,480,000. It pays 20,000 × $38.00 = $760,000 to make the modules and loses 5,000 × $38.00 = $190,000 of margin. The change is $1,480,000 - $760,000 - $190,000 = **$530,000**. The $57.20 price never enters, because it would only move money between divisions.",
       "followups": [
-        "Why doesn't fixed overhead affect the transfer price?",
-        "Should the two divisions trade all 20,000 modules?",
-        "How would residual income change the manager's decision?"
+        "Would Kelderwick gain more by moving only 15,000 modules?",
+        "What if Components had no outside customers at all?",
+        "What if the test line earned $200,000 a year instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00051.tbs-exhibits.v1",
+      "id": "TBS-BAR-00051.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Division Performance Report.** Use sales, operating income, and operating assets at both dates for the first two tables. Read the note under the table, with the 12% required return, to decide which income figure and which assets the measures use. It also matters for the test line.\n\n**Memo on the SM-40 Module.** This drives the transfer prices and the income change. Take the outside price, the variable costs, the commission and when it is paid, capacity, and expected outside demand. Decide whether fixed overhead changes with a transfer.\n\n**Email from Systems Division Manager.** Use Pommery's price and the quantity needed for the last table. Decide whether Components' full-cost price plays any part. For the test line, take its cost, its added income, and how the manager's bonus is measured.",
+      "text": "**Division Performance Report.** This is for the first two tables, and it gives the starting point for judging the test line.\n\n- **The note under the table.** Read it first. It names the income figure and the asset figure that Kelderwick uses, gives the required return, and says who controls interest and taxes.\n- **Sales and operating income.** You need both for margin and turnover, and operating income again for ROI and residual income.\n- **Operating assets at two dates.** Average them before you divide.\n- **The Field Services column.** No row asks for it, so it changes no answer.\n\n**Memo on the SM-40 Module.** This is for the two lowest transfer prices and the change in company income.\n\n- **The cost table.** Go line by line and ask whether Components would pay that cost on a module sold to Systems, and whether the total would change because of it.\n- **The commission.** Note when it is paid. It affects both an internal sale and the margin on an outside sale.\n- **Capacity and outside demand.** Compare them to find how many modules can be made without giving anything up. Then compare that with what Systems wants.\n\n**Email from Systems Division Manager.** This is for the buyer's side of the price and for the test line.\n\n- **The quantity and Pommery's price.** Use these for the highest price and for what Kelderwick would stop paying.\n- **The sentence about Systems' other costs.** It tells you whether the outside price needs adjusting.\n- **Components' $57.20 price.** Decide whether full cost plus a markup tells you anything about the costs that would change.\n- **The test line.** Take its cost and its yearly income, and compute both measures with and without it. The last sentence says which measure the manager is paid on.",
       "followups": [
-        "How is return on investment calculated?",
-        "What is an opportunity cost in transfer pricing?",
-        "Why compare a project's return with the required return?"
+        "What does asset turnover say about a division?",
+        "What is the opportunity cost of using scarce capacity?",
+        "What does a negative residual income mean?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00051.tbs-concept": 1,
-    "TBS-BAR-00051.tbs-steps": 1,
-    "TBS-BAR-00051.tbs-exhibits": 1
+    "TBS-BAR-00051.tbs-concept": 2,
+    "TBS-BAR-00051.tbs-steps": 2,
+    "TBS-BAR-00051.tbs-exhibits": 2
   }
 }

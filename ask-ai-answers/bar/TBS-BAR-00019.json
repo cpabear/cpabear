@@ -3,45 +3,45 @@
   "hash": "bc2c3e955b65",
   "answers": [
     {
-      "id": "TBS-BAR-00019.tbs-concept.v1",
+      "id": "TBS-BAR-00019.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Elasticity measures how strongly quantity reacts to a change in price, and it tells you what happens to revenue.\n\n- **Price elasticity.** Above 1 in absolute value, demand is elastic, so a price increase lowers revenue. Profit can still rise, because unsold units also save variable cost.\n- **Cross-price elasticity.** Positive means substitutes, and negative means complements.\n- **Shifts.** A supply decrease and a demand increase both raise price, but they move quantity in opposite directions.\n- **Opportunity cost.** It is the benefit of the best alternative given up, not the sum of all. Carrying amounts are sunk.\n\nMarlow's price test, rival history, and bay options each use one of these ideas. See [Price Elasticity of Demand](/bar/business-analysis-prospective/economic-and-market-influences#price-elasticity-of-demand).",
+      "text": "Economics gives a manager a few tools for judging a price, a market, and a use of resources. Each compares a change with what caused it, or a choice with what it gives up.\n\n- **Price elasticity of demand.** This is the percentage change in quantity divided by the percentage change in price, read in absolute value. Above 1, demand is elastic: buyers leave faster than the price rises, so an increase lowers total revenue. Below 1, it is inelastic, and an increase raises revenue. The midpoint method divides each change by the average of its two values, so a rise and a fall give the same result.\n- **Revenue and profit are different.** Elasticity predicts revenue only. A lost sale also saves its variable cost, so contribution margin needs its own computation.\n- **Cross-price elasticity.** This measures how one product's sales respond to another product's price. A positive value means that buyers switch between the two (substitutes). A negative value means that they are used together (complements).\n- **Shifts in the market.** Costs move supply. Tastes, incomes, and the prices of related goods move demand. When both curves shift, take price and quantity one at a time. If the shifts push the same way, the direction is certain. If they push opposite ways, it depends on which shift is larger.\n- **Opportunity cost.** This is the benefit of the best alternative not chosen, and only that one. An amount already spent is sunk and stays out.\n\nFor Marlow, note which method each elasticity asks for, sort next year's events into supply and demand, and rank the uses of the bay before comparing them. See [Price Elasticity of Demand](/bar/business-analysis-prospective/economic-and-market-influences#price-elasticity-of-demand).",
       "followups": [
-        "Why can profit rise when revenue falls?",
-        "How does the midpoint method work?",
-        "What shifts a demand curve?"
+        "What does a negative income elasticity say about a product?",
+        "What moves buyers along a demand curve rather than shifting it?",
+        "What does unit elastic demand mean for revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00019.tbs-steps.v1",
+      "id": "TBS-BAR-00019.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Price elasticity (B2).** From Pricing Test Results, quantity changes -5,000 on an average 19,500, or -25.64%. Price changes $10 on an average $50, or 20%. The ratio is 1.28 in absolute value.\n2. **Revenue (B3).** Monthly revenue was 22,000 × $45 = $990,000 and is now 17,000 × $55 = $935,000, so the change is -$55,000.\n3. **Contribution margin (B4).** Each kettle's margin rose from $20 to $30 over the $25 variable cost. The monthly total rose from 22,000 × $20 = $440,000 to 17,000 × $30 = $510,000, an increase of $70,000.\n4. **Cross-price elasticity (B5).** Marlow's quantity fell 6% when the rival's price fell 20%, so divide -6% by -20% to get 0.30.\n5. **Travel kettle line (B6).** It adds $150,000 - $50,000 = $100,000. The best alternative is the $84,000 lease, so the advantage is $16,000.\n6. **Demand (second table, B2).** It is elastic, because the elasticity of 1.28 is above 1.\n7. **Relationship (B3).** The goods are substitutes, because a positive cross-price elasticity means buyers switched.\n8. **Next year (B4).** Tariffs cut supply and the cooking program raises demand. Price rises, but quantity cannot be determined without the size of each shift.\n9. **Opportunity cost (B5).** Choose the $84,000 of rent, the benefit of the best use not chosen.",
+      "text": "1. **Price elasticity (first table, B2).** The task asks for the midpoint method, so divide each change in Pricing Test Results by an average. Quantity: (22,000 + 17,000) ÷ 2 = 19,500, and -5,000 ÷ 19,500 = -25.64%. Price: ($45 + $55) ÷ 2 = $50, and $10 ÷ $50 = 20.00%. Then -25.64% ÷ 20.00% = -1.28, or **1.28** in absolute value. Dividing by the starting values would give about 1.02.\n2. **Total revenue (B3).** Before: 22,000 × $45 = $990,000. After: 17,000 × $55 = $935,000. The change is $935,000 - $990,000 = **-$55,000**.\n3. **Contribution margin (B4).** Take off the $25 variable cost. Before: 22,000 × $20 = $440,000. After: 17,000 × $30 = $510,000. The change is $510,000 - $440,000 = **$70,000**. Revenue fell, but the 5,000 kettles no longer sold also saved 5,000 × $25 = $125,000 of cost.\n4. **Cross-price elasticity (B5).** Use the rival price cut in the Market Notes. This time the task measures from the starting values. Marlow's quantity: (18,800 - 20,000) ÷ 20,000 = -6%. The rival's price: ($40 - $50) ÷ $50 = -20%. Then -6% ÷ -20% = **0.30**. Marlow's own $45 price did not change, so it plays no part.\n5. **Travel kettle line (B6).** From Assembly Bay Options, the line adds $150,000 - $50,000 = $100,000. The best other use is the lease, at $84,000, so the advantage is $100,000 - $84,000 = **$16,000**. The $600,000 carrying amount is sunk.\n6. **Type of demand (second table, B2).** The 1.28 is above 1, so demand is **Elastic**. The fall in revenue agrees with that.\n7. **The two kettles (B3).** The cross-price elasticity is positive: when the rival cut its price, buyers left Marlow. The goods are **Substitutes**.\n8. **Next year's market (B4).** Tariffs raise every maker's costs, so supply decreases: price up, quantity down. The cooking program changes tastes, so demand increases: price up, quantity up. Both push the price up, but they pull quantity in opposite directions, and nothing says which is larger. The answer is **Rises; cannot be determined**.\n9. **Opportunity cost (B5).** The bay can have only one use, so choosing the travel line gives up the better of the other two: **$84,000 of rent from leasing the bay**. Adding the $40,000 of storage savings would count two uses that could not both happen.",
       "followups": [
-        "Why isn't the opportunity cost the sum of both uses?",
-        "What if demand had been inelastic?",
-        "Why does a positive cross-price elasticity mean substitutes?"
+        "What if the tariffs came while demand was falling?",
+        "What price change would raise revenue if demand is elastic?",
+        "What is the opportunity cost of leasing the bay instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00019.tbs-exhibits.v1",
+      "id": "TBS-BAR-00019.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Pricing Test Results.** Use both prices, both monthly unit sales, and the variable cost for the elasticity, revenue, and margin rows. The note that nothing else changed lets you treat the change in sales as due to price.\n\n**Market Notes.** The rival price cut is for cross-price elasticity, measured from starting values. The next-year note is for the equilibrium question: decide whether each event moves supply or demand. You can skip the income forecast.\n\n**Assembly Bay Options.** Use the annual effects for the travel kettle line and the opportunity cost. Decide whether the bay's carrying amount is relevant, and remember it can have only one use.",
+      "text": "**Pricing Test Results.** This is for the first three measures and the question about the type of demand.\n\n- **Selling price and unit sales.** For elasticity, find the change in each and the average of each, since the task names the midpoint method. For revenue, multiply price by units in each period and compare.\n- **Variable cost.** It enters only the contribution margin row. Work out the margin on one kettle before and after, then multiply by the units.\n- **The marketing comment.** Nothing else changed, so the whole change in sales can be put down to the price.\n- **The periods.** They cover the same months of each year. The dates change no answer.\n\n**Market Notes.** This is for the cross-price elasticity, the relationship between the two kettles, and the market question.\n\n- **Rival price cut.** Take the change in Marlow's units and the change in the rival's price, each measured from its starting value as the task says. Keep both signs, because the sign of the result is what tells you how the goods are related. Marlow's own $45 price did not move.\n- **Next year.** Two events are described. For each, decide whether it moves supply or demand, and in which direction. Then follow price and quantity separately.\n- **Incomes.** The forecast rise of 3% is not part of the question asked, so it changes no answer.\n\n**Assembly Bay Options.** This is for the last row of the first table and the last question.\n\n- **The travel kettle line.** Two amounts are given for it. Net them before you compare it with anything.\n- **The other two uses.** Rank them. The sentence under the table, that the bay can be put to only one use, tells you whether they can be added together.\n- **The carrying amount in the heading.** Ask whether it would change with the choice before you let it into the comparison.",
       "followups": [
-        "How do I tell a supply shift from a demand shift?",
-        "Which amounts are sunk in a use decision?",
-        "When should I use average values for elasticity?"
+        "How are necessities and luxuries told apart by elasticity?",
+        "What is the opportunity cost of a special order at capacity?",
+        "What happens when a price is set above equilibrium?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00019.tbs-concept": 1,
-    "TBS-BAR-00019.tbs-steps": 1,
-    "TBS-BAR-00019.tbs-exhibits": 1
+    "TBS-BAR-00019.tbs-concept": 2,
+    "TBS-BAR-00019.tbs-steps": 2,
+    "TBS-BAR-00019.tbs-exhibits": 2
   }
 }

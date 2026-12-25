@@ -3,45 +3,45 @@
   "hash": "43dbcec91a88",
   "answers": [
     {
-      "id": "TBS-BAR-00044.tbs-concept.v2",
+      "id": "TBS-BAR-00044.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "The reconciliation converts the governmental funds' change in fund balances, a current-resources measure, into governmental activities' change in net position, a full accrual measure.\n\n- **Capital assets.** Add back capital outlay and subtract depreciation. For a sale, take out the proceeds the funds reported and put in the gain or loss. Add donated assets at acquisition value.\n- **Debt.** Remove borrowing, add back principal repaid, and adjust interest for accruals and premium amortization.\n- **Timing.** Recognize revenue when earned and expenses, such as leave and pensions, when incurred.\n- **No adjustment.** Anything treated alike on both bases, or netted within the total, is not a reconciling item.\n\nFor Maple Hollow, enter the effect of each difference on the change in net position, with its sign. See [Reconciling the Change in Fund Balances to the Change in Net Position](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#reconciling-the-change-in-fund-balances-to-the-change-in-net-position).",
+      "text": "Governmental funds and the government-wide statements describe the same year with different measures. The funds count money that can be spent soon, so a purchase of equipment or a payment of bond principal is an expenditure, and borrowing is an inflow. The government-wide statements count every asset and debt, and recognize expenses as they are incurred. The reconciliation explains the gap, one difference at a time.\n\n- **Capital assets.** Capital outlay is added back and depreciation is subtracted. On a sale, the funds show the cash received, while the statement of activities shows a gain or loss against book value, so the item has to replace one with the other. A donated asset never touches the funds. Government-wide, it is revenue at acquisition value, the price to acquire an equivalent asset on the date received.\n- **Debt.** The face amount and any premium raise fund balance, but they are owed, not earned. Paying principal is the reverse. A premium is later amortized as a reduction of interest expense.\n- **Compensated absences and pensions.** The funds record what has matured or was contributed. Government-wide, the expense is what employees earned, or pension expense under GASB 68.\n- **Property taxes.** The funds wait until taxes are available. The accrual basis does not. But taxes levied for a later year are deferred on both bases, because their time has not come.\n\nA difference must exist before you adjust anything. If both statements treat an item alike in the same year, or if it nets out within the total, there is nothing to reconcile.\n\nFor Maple Hollow, ask of each row what the funds recorded, what the statement of activities would record, and which one is higher. See [Reconciling the Change in Fund Balances to the Change in Net Position](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#reconciling-the-change-in-fund-balances-to-the-change-in-net-position).",
       "followups": [
-        "What makes an item a reconciling item?",
-        "How do the two measurement focuses differ?",
-        "How are internal service funds handled in the conversion?"
+        "How does an internal service fund's profit enter the reconciliation?",
+        "How does total fund balance reconcile to net position?",
+        "How is a bond discount reconciled?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00044.tbs-steps.v1",
+      "id": "TBS-BAR-00044.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Equipment sale (B7).** The Capital Asset and Debt Notes give a book value of $410,000 - $290,000 = $120,000. Replacing the $85,000 proceeds with a $35,000 loss gives -120,000.\n2. **Donated land (B8).** The funds recorded nothing. Add the acquisition value, 650,000, not the developer's cost.\n3. **Bonds (B9, B10).** Borrowing is not revenue, so remove the face and premium: -6,240,000. Amortizing the $240,000 premium over 20 years lowers interest expense, adding 12,000.\n4. **Issuance costs and transfers (B11, B12).** Issuance costs are expensed on both bases, and the transfers offset each other. Enter 0 for each.\n5. **Compensated absences (B13).** From the Email from Finance Director, the liability grew by expense the funds did not record: $3,275,000 - $3,120,000 = $155,000. Enter -155,000.\n6. **Pensions (B14).** The funds charged the contributions paid, but government-wide uses the larger pension expense: $2,900,000 - $3,380,000 = -480,000.\n7. **Property taxes (B15).** Taxes unavailable to the funds are still earned revenue. Add the increase: $1,060,000 - $940,000 = 120,000. Early payments for next year are deferred on both bases.\n8. **Change in net position (B16).** Total every line in column B, from the $4,555,000 net change down through property taxes. The result is 4,347,000.",
+      "text": "1. **Road equipment (B7).** The Capital Asset and Debt Notes give a book value of $410,000 - $290,000 = $120,000. It was sold for $85,000, a loss of $120,000 - $85,000 = $35,000. The funds counted the $85,000 as a financing source, so take it out and put the loss in: -$85,000 - $35,000 = **-$120,000**. Entering only the loss would leave the proceeds in the total.\n2. **Donated land (B8).** No money changed hands, so the funds recorded nothing. Government-wide, the county has revenue equal to the land's acquisition value: **$650,000**. The developer's $480,000 cost does not matter.\n3. **Bonds and premium (B9).** The funds reported the $6,000,000 face amount and the $240,000 premium as financing sources. Both are debt government-wide, so remove both: **-$6,240,000**.\n4. **Premium amortization (B10).** The notes give a 20-year term and the straight-line method: $240,000 ÷ 20 = **$12,000**. It is positive, because it makes interest expense lower than the interest the funds recorded.\n5. **Issuance costs (B11).** GASB 65 expenses underwriting and legal fees when incurred, and the funds charged the same $90,000 this year. Nothing differs, so enter **0**. Only prepaid bond insurance would be a reconciling item, and the county bought none.\n6. **Transfers (B12).** The email says they went from the General Fund to the Debt Service Fund. Both are governmental funds, so the $1,350,000 in and the $1,350,000 out cancel in the total: **0**.\n7. **Compensated absences (B13).** None of the leave had matured, so the funds recorded no expenditure for it. The liability grew by $3,275,000 - $3,120,000 = $155,000, which is expense they left out: **-$155,000**.\n8. **Pensions (B14).** Compare what the funds charged with pension expense: $2,900,000 - $3,380,000 = **-$480,000**. The expense was higher, so the item lowers the change in net position.\n9. **Property taxes (B15).** Taxes earned but not available are already revenue government-wide, so add the increase: $1,060,000 - $940,000 = **$120,000**. The $300,000 paid early is for next year's levy. It is deferred on both bases, so it stays out.\n10. **Change in net position (B16).** Add column B. The five lines already entered come to $4,555,000 + $7,800,000 - $4,350,000 + $2,600,000 - $45,000 = $10,560,000. Then $10,560,000 - $120,000 + $650,000 - $6,240,000 + $12,000 - $155,000 - $480,000 + $120,000 = **$4,347,000**.",
       "followups": [
-        "Why is the sale adjustment not just the loss?",
-        "When would issuance costs be a reconciling item?",
-        "Why don't prepaid property taxes need an adjustment?"
+        "What if the equipment had been scrapped for nothing?",
+        "What if the county had also bought bond insurance?",
+        "What worksheet entry records the donated land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00044.tbs-exhibits.v1",
+      "id": "TBS-BAR-00044.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Governmental Funds Operating Statement.** Find what the funds already recorded for the sale, the new bonds, the issuance costs and the transfers. The starting net change is already entered. The individual function expenditures change none of the open rows.\n\n**Capital Asset and Debt Notes.** Use the sale's cost, accumulated depreciation and proceeds, and choose the right value for the donated land. Use the bond price and term for the premium rows. Decide whether the issuance costs are treated differently government-wide. The capital outlay, depreciation and accrued interest lines are already entered.\n\n**Email from Finance Director.** Use the two-year balances for compensated absences and the two pension figures for pensions. For property taxes, decide which deferred amounts are revenue government-wide. The notes on transfers and internal service funds bear on whether anything is left to adjust.",
+      "text": "**Governmental Funds Operating Statement.** This shows what the funds already recorded, which is the starting point for every row.\n\n- **Other financing sources and uses.** Most of the open rows start here: the bonds, the premium, the sale proceeds, and the transfers. For each, ask whether the statement of activities would show the same thing.\n- **Bond issuance costs.** Find the $90,000 among the expenditures, then compare it with the government-wide treatment.\n- **The net change in fund balances.** It is already entered in column B. The revenues, the expenditures by function, and the fund balances at the start and end of the year change no answer.\n\n**Capital Asset and Debt Notes.** This is for the equipment, the land, and the three bond rows.\n\n- **Equipment sale.** Use the cost, the accumulated depreciation, and the price. Think about both what the funds put in and what should be there instead.\n- **Donated land.** Two values are given. Decide which one the government reports, and remember that the funds saw no cash.\n- **The bond issue.** The price of 104 explains the premium, and the term and the method give the yearly amortization. The bonds were outstanding all year.\n- **Issuance costs.** What the $90,000 paid for, and whether any insurance was bought, decides how the costs are treated.\n- **Capital outlay, depreciation, and accrued interest.** Those lines are already filled in.\n\n**Email from Finance Director.** This covers the rest of the rows.\n\n- **Compensated absences.** Compare the two balances, and note that none of the leave had matured.\n- **Pensions.** One figure is what the funds charged, and the other is the government-wide expense. The sign depends on which is larger.\n- **Property taxes.** Two kinds of deferred inflows are described. For each, ask whether the accrual basis would defer it too.\n- **Transfers.** See which funds were on each side, and whether both sit within governmental activities.\n- **Internal service funds.** There are none, so no line is needed for them.",
       "followups": [
-        "Which fund items never appear government-wide?",
-        "How is a donated capital asset measured?",
-        "When are property taxes considered available?"
+        "What makes a tax available to a governmental fund?",
+        "Why are deferred outflows for pensions added to fund balance?",
+        "Which columns does a conversion worksheet usually have?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00044.tbs-concept": 2,
-    "TBS-BAR-00044.tbs-steps": 1,
-    "TBS-BAR-00044.tbs-exhibits": 1
+    "TBS-BAR-00044.tbs-concept": 3,
+    "TBS-BAR-00044.tbs-steps": 2,
+    "TBS-BAR-00044.tbs-exhibits": 2
   }
 }

@@ -3,45 +3,45 @@
   "hash": "ffe73da57e9e",
   "answers": [
     {
-      "id": "TBS-BAR-00021.tbs-concept.v1",
+      "id": "TBS-BAR-00021.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Judge each deal by comparing what Fairhaven gets with what it gives up, using values measured on the same basis.\n\n- **Enterprise and equity value.** An EBITDA multiple values the whole business before financing. Subtract debt and add cash to get the value of the shares.\n- **Value to a buyer.** Add realistic synergies (the extra value from combining) to standalone value. Paying a premium makes sense only if synergies cover it.\n- **Divesting.** Compare the after-tax proceeds with the value of keeping the division. A level cash flow that lasts indefinitely is worth the cash flow divided by the discount rate.\n\nHere Tidewell's value is compared with the price of its shares, and Outdoor Grills' proceeds with its keep value. See [Valuing an Acquisition Target](/bar/business-analysis-prospective/economic-and-market-influences#valuing-an-acquisition-target).",
+      "text": "A deal adds value when what a company receives is worth more than what it gives up. Most mistakes come from comparing two amounts that do not measure the same thing, such as the value of a whole business with the price of its shares.\n\n- **Enterprise value.** An EBITDA multiple prices the whole business, for lenders and owners together, because EBITDA is measured before interest. The multiple comes from comparable companies.\n- **Equity value.** The price of the shares buys only the owners' part. Subtract the target's debt and add its cash to get there. Once the debt has been subtracted, do not count it again as a cost of the deal.\n- **Value to the buyer.** A buyer can pay more than standalone value if combining the two businesses creates synergies. The premium is worth paying only when realistic synergies earn it back. Estimates are often too high, so their source matters.\n- **Selling a division.** Compare the cash kept after tax with the value of keeping the division. Tax falls on the taxable gain, not on the whole price. A level cash flow expected to go on forever is worth one year's cash flow divided by the discount rate.\n- **What stays out.** Carrying amount records past cost, not present value. Cash flows given up in a sale are already part of the value of keeping the division, so they are not a second cost.\n\nFor Fairhaven, bring each price and value to the same basis first: shares with shares for Tidewell, and after-tax cash with present value for Outdoor Grills. Keep the financing question separate from whether each deal is worth doing. See [Valuing an Acquisition Target](/bar/business-analysis-prospective/economic-and-market-influences#valuing-an-acquisition-target).",
       "followups": [
-        "What is the difference between enterprise value and equity value?",
-        "Why are synergy estimates often too high?",
-        "Why is carrying amount ignored when deciding on a sale?"
+        "How does a discounted cash flow valuation work?",
+        "What are good reasons to divest a business unit?",
+        "What risks come with an acquisition?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00021.tbs-steps.v1",
+      "id": "TBS-BAR-00021.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Enterprise value (B2).** The multiple in Tidewell's data applies to EBITDA and values the whole business: $6,000,000 × 8.0 = $48,000,000.\n2. **Standalone equity value (B3).** Shareholders' value excludes the debt and includes the cash: $48,000,000 - $9,000,000 + $1,500,000 = $40,500,000.\n3. **Value to Fairhaven (B4).** The CFO wants the corporate development group's synergies, which are net of integration costs: $40,500,000 + $6,000,000 = $46,500,000.\n4. **Excess over asking price (B5).** Compare that value with the sellers' price by subtracting one from the other: $46,500,000 - $42,000,000 = $4,500,000.\n5. **Sale proceeds (B6).** Tax applies to the gain, not the whole price, so the tax is $12,000,000 × 25% = $3,000,000. Fairhaven keeps $30,000,000 - $3,000,000 = $27,000,000.\n6. **Value of keeping (B7).** The division's cash flow continues indefinitely without growth, so divide it by the discount rate: $2,500,000 ÷ 10% = $25,000,000.\n7. **Additional borrowing (B8).** The proceeds cover part of the asking price: $42,000,000 - $27,000,000 = $15,000,000. Tidewell's debt stays with Tidewell and adds no cash need.\n8. **Tidewell conclusion (second table, B2).** Pursue it, because the shares are worth $4,500,000 more to Fairhaven than the price. Adding Tidewell's debt again would count it twice.\n9. **Outdoor Grills conclusion (second table, B3).** Accept it, because the after-tax proceeds beat the keep value: $27,000,000 - $25,000,000 = $2,000,000. The lost cash flows are already inside the keep value.",
+      "text": "1. **Enterprise value (first table, B2).** The CFO's email asks for the comparable-company EBITDA multiple. From the Tidewell data: $6,000,000 × 8.0 = **$48,000,000**. Revenue and net income are there too, but the multiple belongs to EBITDA.\n2. **Standalone equity value (B3).** The multiple values the whole business, and the shares are only the owners' part. Subtract debt and add cash: $48,000,000 - $9,000,000 + $1,500,000 = **$40,500,000**.\n3. **Value to Fairhaven (B4).** The email says to use the corporate development group's synergies, which are net of integration costs: $40,500,000 + $6,000,000 = **$46,500,000**. The sales team's $11,000,000 is the kind of estimate that has run well ahead of results.\n4. **Excess over the asking price (B5).** Both amounts are for the shares, so they can be compared: $46,500,000 - $42,000,000 = **$4,500,000**. Put another way, Fairhaven pays a premium of $42,000,000 - $40,500,000 = $1,500,000 to get synergies worth $6,000,000.\n5. **After-tax proceeds (B6).** The Outdoor Grills data give a taxable gain of $12,000,000. The tax is $12,000,000 × 25% = $3,000,000, so Fairhaven keeps $30,000,000 - $3,000,000 = **$27,000,000**. Taxing the whole price would give $22,500,000, which is too low.\n6. **Value of keeping the division (B7).** The $2,500,000 a year goes on indefinitely with no growth, so treat it as a perpetuity: $2,500,000 ÷ 10% = **$25,000,000**. It is already after tax. The $21,000,000 carrying amount is not a value.\n7. **Additional borrowing (B8).** The proceeds go toward the price: $42,000,000 - $27,000,000 = **$15,000,000**. The email says Tidewell's debt stays in place, so Fairhaven needs no cash for it.\n8. **Tidewell conclusion (second table, B2).** Choose **Pursue it: Tidewell's shares are worth $4,500,000 more to Fairhaven than the asking price**. The $9,500,000 choice uses the sales team's synergies. The $1,500,000 choice describes the premium, which the synergies more than cover. The last choice adds debt that equity value has already deducted.\n9. **Outdoor Grills conclusion (B3).** Selling beats keeping by $27,000,000 - $25,000,000 = $2,000,000. Choose **Accept it: the after-tax proceeds exceed the value of keeping the division by $2,000,000**. The $9,000,000 excess over carrying amount is a book figure. The lost cash flow of $2,500,000 a year is already counted in the $25,000,000.",
       "followups": [
-        "When would a premium over standalone value be unjustified?",
-        "How would growth change the value of keeping the division?",
-        "Why is tax figured on the gain only?"
+        "What if the synergies turned out to be only $1,000,000?",
+        "What if Tidewell had no debt at closing?",
+        "How would a 12% discount rate change the division's value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00021.tbs-exhibits.v1",
+      "id": "TBS-BAR-00021.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Email from Chief Financial Officer.** It sets the method. Use it to value Tidewell's shares, to pick between the two synergy estimates, and to see that both deals are judged separately before the borrowing is figured.\n\n**Tidewell Cookware Co. Data.** Use EBITDA, the multiple, debt, cash, and one synergy figure for the Tidewell rows. Check whether Tidewell's debt affects the cash Fairhaven must borrow. You can skip revenue and net income.\n\n**Outdoor Grills Division Data.** The cash offer, taxable gain, and tax rate are for the proceeds row. The yearly free cash flow and discount rate are for the value of keeping the division, and note that there is no growth. Decide whether the carrying amount belongs in the comparison. The 410 employees and the division's revenue change no answer.",
+      "text": "**Email from Chief Financial Officer.** This sets the method for both deals, so read it before the data.\n\n- **How to value Tidewell.** It names the multiple to use and says to move from the value of the business to the value of the shares. The asking price is for the shares, so decide which of your amounts to compare it with.\n- **Tidewell's debt.** It would stay in place. Think about what that means for the cash Fairhaven must find.\n- **The two synergy estimates.** The email says which one to use and why. You need that for the value to Fairhaven, and one of the conclusions tests it.\n- **Outdoor Grills.** It names the two amounts to compare. The last sentence tells you how the two deals are financed together, for the borrowing row.\n\n**Tidewell Cookware Co. Data.** This supplies the numbers for the first four rows.\n\n- **EBITDA and the multiple.** The note under the table says that Year 2 is a fair guide to the future, so EBITDA needs no adjustment.\n- **Debt and cash.** One is subtracted and the other added on the way from the business to the shares.\n- **Synergies.** Only one of the two amounts belongs. Check whether integration costs are already taken off.\n- **Revenue and net income.** They change no answer, because the multiple is not applied to them.\n\n**Outdoor Grills Division Data.** This is for selling the division or keeping it.\n\n- **If it is sold.** Use the cash offered, the taxable gain, and the tax rate. Be careful about which amount the tax rate applies to.\n- **If it is kept.** Use the yearly free cash flow, the discount rate, and the note that the cash flow goes on indefinitely with no growth. It is stated after tax.\n- **Carrying amount.** One of the conclusions relies on it. Ask whether it measures what the division is worth.\n- **Revenue and the 410 employees.** These change no answer.",
       "followups": [
-        "How does an EBITDA multiple value a business?",
-        "How is a level perpetual cash flow valued?",
-        "Who bears a target's debt when its shares are bought?"
+        "What does enterprise value include that equity value does not?",
+        "Which synergies do companies hope for in an acquisition?",
+        "What should a seller check about the price for a unit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00021.tbs-concept": 1,
-    "TBS-BAR-00021.tbs-steps": 1,
-    "TBS-BAR-00021.tbs-exhibits": 1
+    "TBS-BAR-00021.tbs-concept": 2,
+    "TBS-BAR-00021.tbs-steps": 2,
+    "TBS-BAR-00021.tbs-exhibits": 2
   }
 }

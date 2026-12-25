@@ -3,45 +3,45 @@
   "hash": "e6ecd5d254fe",
   "answers": [
     {
-      "id": "TBS-BAR-00001.tbs-concept.v1",
+      "id": "TBS-BAR-00001.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A ratio means little on its own. A credit analyst compares it with the company's own history and with its industry, then uses the business facts to explain the change.\n\n- **Same basis.** Compute each ratio the way the comparison figure was computed, or the two cannot be compared.\n- **Balances.** A ratio that mixes an income statement flow with a balance often uses the average of the beginning and ending balances.\n- **Two comparisons.** A measure can get worse than last year and still be better than the industry median.\n- **Causes.** A conclusion needs a cause that could actually move that ratio.\n\nHere the bank sets the basis, and the CFO's email supplies possible causes. See [Key Financial Ratios](/bar/business-analysis-historical/financial-statement-analysis#key-financial-ratios).",
+      "text": "A ratio turns two amounts into one that can be compared, and on its own it says little. An analyst needs three things: the company's own past, the industry, and an explanation that fits the facts. A lender cares because the ratios show whether the loan can be repaid, and the explanation shows whether a change will last.\n\n- **Same basis.** Compute each ratio the way the comparison figures were computed. The bank's basis says which ratios use year-end balances and which use averages. A different basis can create a change that never happened.\n- **Liquidity.** The current ratio counts all current assets. The quick ratio leaves out inventory and prepaid expenses, because they do not turn into cash soon.\n- **Activity.** Days sales outstanding and inventory turnover set a year of sales or cost of goods sold against an average balance. Note the direction: more days is slower, and more turns is faster.\n- **Profitability and coverage.** Return on equity compares net income with the owners' average investment. Times interest earned uses income before interest, because that is what is available to pay interest.\n- **Two comparisons, two answers.** A measure can get worse than last year and still beat the industry, or the reverse. Report both.\n- **Causes.** A good explanation could actually move that ratio, in that direction, by about that much. An event can be true and still explain nothing.\n\nFor Brackenridge, test each cause in the CFO's email against the numbers it would change: credit terms, prices, a large purchase, and new borrowing. See [Key Financial Ratios](/bar/business-analysis-historical/financial-statement-analysis#key-financial-ratios).",
       "followups": [
-        "Why use average balances in some ratios but not others?",
-        "What is the difference between the current and quick ratios?",
-        "How does borrowing on a credit line affect the current ratio?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00001.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Current ratio (B2).** The bank uses year-end balances, so divide current assets by current liabilities from the balance sheet: $1,960,000 ÷ $1,100,000 = 1.78.\n2. **Quick ratio (B3).** Only cash and net receivables count here, because there are no short-term investments: ($150,000 + $720,000) ÷ $1,100,000 = 0.79.\n3. **Days sales outstanding (B4).** The bank averages the two years' balances. Average receivables are ($480,000 + $720,000) ÷ 2 = $600,000. Sales of $6,000,000 turn them over 10 times, and 365 ÷ 10 = 36.5 days.\n4. **Inventory turnover (B5).** Average inventory is ($750,000 + $1,050,000) ÷ 2 = $900,000. Divide cost of goods sold by it: $4,500,000 ÷ $900,000 = 5.00.\n5. **Interest coverage (B6).** The bank uses operating income over interest expense: $480,000 ÷ $80,000 = 6.00.\n6. **Return on equity (B7).** Average equity is ($2,070,000 + $2,300,000) ÷ 2 = $2,185,000. Divide net income by it: $300,000 ÷ $2,185,000 = 13.7%.\n7. **Liquidity (second table, B2).** Choose \"Weaker than in Year 1 and below the industry median\". The current ratio fell from 2.41 to 1.78 and the quick ratio from 1.17 to 0.79. The medians are 1.90 and 0.95. Short-term borrowing helped pay for the inventory.\n8. **Receivables and inventory (second table, B3).** Choose \"Both slowed from Year 1 but remain faster\". Collection days rose from 33.0 to 36.5, against a median of 38.0. That fits Delmont's net 60 terms. Turnover slipped from 5.20 to 5.00, against 4.60, which fits the December stock-up.\n9. **Profitability (second table, B4).** Choose \"Return on equity fell but is still above\". It fell from 16.7% to 13.7%, above the 12.5% median. The main cause is the gross margin, which fell from 28.0% to 25.0% with Delmont's discounted prices.",
-      "followups": [
-        "Why can't a price discount slow collections by itself?",
-        "Why do prepaid expenses stay out of the quick ratio?",
-        "How would DuPont analysis explain the lower return on equity?"
+        "How does DuPont analysis split return on equity?",
+        "What does the cash ratio add to the quick ratio?",
+        "How does LIFO affect a comparison of inventory turnover?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00001.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Comparative Balance Sheets.** Use year-end figures for the current and quick ratios. For receivables, inventory, and equity in the other ratios, you need both years. Compare the line of credit with last year when you judge liquidity.\n\n**Comparative Income Statements.** These give sales, cost of goods sold, operating income, interest expense, and net income. Compare gross profit with sales in each year. The note says all sales are on credit.\n\n**Prior-Year Ratios and Industry Medians.** Read the basis paragraph first: it tells you how to compute each ratio. Then compare each of your results with both columns.\n\n**Email from Chief Financial Officer.** The Delmont terms and pricing, the December stock purchase, and the line draw bear on the three conclusions. You can skip the headcount and warehouse plans. The forklifts were paid from cash, which is already in the balance sheet.",
+      "id": "TBS-BAR-00001.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Current ratio (first table, B2).** The bank uses year-end balances. From the balance sheet: $1,960,000 ÷ $1,100,000 = **1.78**.\n2. **Quick ratio (B3).** Only cash and net receivables count, since there are no short-term investments: ($150,000 + $720,000) ÷ $1,100,000 = **0.79**. Counting the prepaid expenses would give 0.83.\n3. **Days sales outstanding (B4).** Average receivables are ($480,000 + $720,000) ÷ 2 = $600,000. All sales are on credit, so turnover is $6,000,000 ÷ $600,000 = 10.0 and the days are 365 ÷ 10.0 = **36.5**. The ending balance alone would give 43.8.\n4. **Inventory turnover (B5).** Average inventory is ($750,000 + $1,050,000) ÷ 2 = $900,000. Use cost of goods sold, because inventory is carried at cost: $4,500,000 ÷ $900,000 = **5.00**.\n5. **Times interest earned (B6).** The bank uses operating income: $480,000 ÷ $80,000 = **6.00**. Income before taxes would give 5.00, because interest has already been taken out of it.\n6. **Return on equity (B7).** Average equity is ($2,070,000 + $2,300,000) ÷ 2 = $2,185,000. Then $300,000 ÷ $2,185,000 × 100 = **13.7**.\n7. **Liquidity (second table, B2).** The current ratio fell from 2.41 to 1.78, below the 1.90 median, and the quick ratio from 1.17 to 0.79, below 0.95. Current liabilities rose by $1,100,000 - $630,000 = $470,000, including the $300,000 drawn on the line, while receivables and inventory grew and cash fell. Choose **Weaker than in Year 1 and below the industry median, as short-term borrowing financed receivables and inventory**.\n8. **Receivables and inventory (B3).** Collection went from 33.0 to 36.5 days, still quicker than 38.0. Turnover went from 5.20 to 5.00, still above 4.60. Net 60 terms for a customer with 30% of sales explain the first, and $300,000 of stock bought in December explains the second. Choose **Both slowed from Year 1 but remain faster than the industry median, consistent with the Delmont terms and the December purchases**.\n9. **Profitability and coverage (B4).** Return on equity fell from 16.7% to 13.7%, above the 12.5% median. Gross margin fell from 28.0% to $1,500,000 ÷ $6,000,000 = 25.0%, which fits Delmont's prices, about 12% below list. Interest rose by only $80,000 - $72,000 = $8,000, so borrowing is not the main cause. Choose **Return on equity fell but is still above the industry median, mainly because the Delmont discounts cut the gross margin**.",
       "followups": [
-        "Which ratios need average balances under the bank's basis?",
-        "How do longer credit terms affect days sales outstanding?",
-        "What can cause a company's gross margin to change?"
+        "What if Brackenridge had repaid the line just before year-end?",
+        "Which part of the DuPont model explains the lower return?",
+        "How would debt-to-equity compare between the two years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00001.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Comparative Balance Sheets.** This gives the balances behind five of the six ratios.\n\n- **Year-end totals.** Current assets and current liabilities serve the first two ratios. For the quick ratio, go line by line and keep only what turns into cash quickly.\n- **Receivables, inventory, and equity.** Take both years, because the bank averages them.\n- **The line of credit and cash.** Compare the two years when you judge liquidity. Property and the term loan change no answer.\n\n**Comparative Income Statements.** This gives the year's flows.\n\n- **Net sales and cost of goods sold.** Match each to the balance it belongs with. The note that all sales are on credit means that net sales can be used as they are.\n- **Operating income, interest expense, and net income.** The bank's basis says which two make the coverage ratio.\n- **Gross profit.** Work out the gross margin for both years. You will need it for the last conclusion.\n- **Depreciation and dividends.** These change no answer.\n\n**Prior-Year Ratios and Industry Medians.** This holds the rules and both comparisons.\n\n- **The basis paragraph.** Read it before you compute anything. It says which balances to average, what counts as quick, and how many days to use.\n- **The two columns.** Compare each of your ratios with both, and keep track of which direction is better. Every choice in the second table makes a claim about at least one of these columns.\n\n**Email from Chief Financial Officer.** This suggests causes for the second table.\n\n- **Delmont.** The payment terms and the price discount are two facts that work on different ratios. Decide which ratio each one could move.\n- **The December purchase and the draw on the line.** Ask what each did to current assets, current liabilities, and average inventory.\n- **The forklifts.** They were paid from cash, which bears on liquidity.\n- **Headcount and the second warehouse.** These change no answer.",
+      "followups": [
+        "How does vertical analysis show a falling gross margin?",
+        "Which transactions can flatter a year-end current ratio?",
+        "How do longer payment terms change receivables turnover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00001.tbs-concept": 1,
-    "TBS-BAR-00001.tbs-steps": 2,
-    "TBS-BAR-00001.tbs-exhibits": 1
+    "TBS-BAR-00001.tbs-concept": 2,
+    "TBS-BAR-00001.tbs-steps": 3,
+    "TBS-BAR-00001.tbs-exhibits": 2
   }
 }

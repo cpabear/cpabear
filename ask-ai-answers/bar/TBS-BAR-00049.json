@@ -3,45 +3,45 @@
   "hash": "2ffa63acc123",
   "answers": [
     {
-      "id": "TBS-BAR-00049.tbs-concept.v1",
+      "id": "TBS-BAR-00049.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The same lease or subscription looks different in the two sets of statements. A governmental fund tracks current resources, while government-wide statements use accrual accounting.\n\n- **Fund.** At commencement, record a capital outlay expenditure and an other financing source for the initial liability. Each payment is a debt service expenditure.\n- **Government-wide.** Record an asset and a liability. Amortize the asset over the shorter of the term and useful life, and accrue interest.\n- **Short-term.** A maximum term of 12 months or less means no asset or liability.\n- **Subscription costs.** Initial implementation costs are capitalized. Preliminary, training and operating costs are expensed.\n\nHere each contract must be tested before it is measured. See [Short-Term Leases](/bar/governmental-transactions-and-items/expenditures-and-expenses#short-term-leases).",
+      "text": "A lease or a software subscription is a way of getting an asset now and paying for it over time. The two sets of governmental statements show that differently. The General Fund reports the use of current resources. The government-wide statements report the asset, the debt, and the cost of each year's use.\n\n- **In the fund.** At commencement, the fund records a capital outlay expenditure and an equal other financing source for the initial liability, as if the government had borrowed and bought the asset. Each later payment is a debt service expenditure, principal and interest alike.\n- **Government-wide.** The liability is the present value of the payments. The asset starts from the liability, with certain other costs added. It is amortized over the shorter of the term and the useful life, unless a purchase option or a transfer of ownership means the government will keep it. Interest accrues on the liability, and the rest of each payment reduces it.\n- **Short-term contracts.** If the maximum possible term is 12 months or less, counting every option to extend, there is no asset and no liability. The payments are simply reported as they come due.\n- **Subscription costs by stage.** Choosing a vendor belongs to the preliminary stage and is expensed. Getting the system ready for use is initial implementation and is capitalized. Running it is expensed. Training is expensed at any stage.\n\nFor Larkspur, check the longest each contract could last, whether payments fall at the start or the end of a year, and which stage each system cost belongs to. See [Converting Fund Expenditures to Government-Wide Expenses](/bar/governmental-transactions-and-items/expenditures-and-expenses#converting-fund-expenditures-to-government-wide-expenses).",
       "followups": [
-        "What makes a lease short-term for a government?",
-        "Which subscription costs are capitalized?",
-        "How does an expenditure differ from an expense?"
+        "When is debt service recognized for general obligation bonds?",
+        "How does an option to extend affect the lease term?",
+        "What is the difference between an expenditure and an expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00049.tbs-steps.v1",
+      "id": "TBS-BAR-00049.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Lease at commencement (first table, B2).** The Equipment Lease Summary shows five year-end payments, so use the ordinary annuity factor: $125,000 × 4.329477 = $541,185.\n2. **Debt service (B3).** The fund reports the whole $125,000 payment, both interest and principal, as a debt service expenditure.\n3. **Amortization (second table, B2).** The lease asset equals the liability. With no purchase option, amortize it over the five-year term, which is shorter than the useful life: $541,185 ÷ 5 = $108,237.\n4. **Interest and liability (B3, B4).** A full year of interest is $541,185 × 5% = $27,059. The rest of the payment, $125,000 - $27,059 = $97,941, reduces principal and leaves a liability of $443,244.\n5. **Backhoe (B5).** The backhoe contract runs nine months with no extension, so it is short-term. Expense the payments, 9 × $6,000 = $54,000.\n6. **Subscription asset (B6, B7).** The Permitting System Subscription shows three year-end payments, so the liability is $80,000 × 2.723248 = $217,860. Add the $46,140 of configuration, coding and testing, for an asset of $264,000. Amortized over the three-year term, that is $88,000 a year.\n7. **Expensed costs (B8).** Vendor selection, training and post-launch troubleshooting fall outside initial implementation, so they are expensed: $14,000 + $8,500 + $3,000 = $25,500.",
+      "text": "1. **Capital outlay (first table, B2).** The Equipment Lease Summary shows five payments of $125,000, the first on December 31, Year 2. Payments at the end of each year take the ordinary annuity factor: $125,000 × 4.329477 = **$541,185**. The fund records this as an expenditure at commencement, with an equal other financing source. The annuity due factor would be for payments on January 1.\n2. **Debt service (B3).** The fund made one payment, and all of it is debt service: **$125,000**. It covers $27,059 of interest and $97,941 of principal (step 4).\n3. **Amortization of the equipment (second table, B2).** There were no earlier payments, direct costs, or incentives, so the asset equals the liability. Ownership stays with the lessor and there is no purchase option, so use the five-year term, not the 10-year life: $541,185 ÷ 5 = **$108,237**.\n4. **Interest and liability (B3 and B4).** Interest runs on the full balance all year, because nothing was paid until December 31: $541,185 × 5% = **$27,059**. The rest of the payment is principal: $125,000 - $27,059 = $97,941. The liability becomes $541,185 - $97,941 = **$443,244**.\n5. **Backhoe (B5).** The contract runs nine months and cannot be extended, so its maximum possible term is under 12 months. There is no asset or liability, only the payments: 9 × $6,000 = **$54,000**.\n6. **Subscription asset (B6).** The Permitting System exhibit shows three payments at year-end: $80,000 × 2.723248 = $217,860. Add the configuration, coding, and testing, which got the system ready for use: $217,860 + $46,140 = **$264,000**. That work was paid for in Year 1, but its stage decides the treatment, not its date.\n7. **Subscription amortization (B7).** The three-year term is shorter than the system's remaining life of at least five years: $264,000 ÷ 3 = **$88,000**.\n8. **Costs expensed (B8).** Choosing the vendor is preliminary work, training is always expensed, and troubleshooting came after the system went live: $14,000 + $8,500 + $3,000 = **$25,500**.",
       "followups": [
-        "Why is the ordinary annuity factor used here?",
-        "Why are training costs never capitalized?",
-        "How would a purchase option change the amortization period?"
+        "What if the backhoe contract could be extended for six months?",
+        "What if the lease payments were due each January 1?",
+        "How does the General Fund record the subscription at commencement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00049.tbs-exhibits.v1",
+      "id": "TBS-BAR-00049.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Equipment Lease Summary.** Use the payment amount and timing, the term and the rate for the equipment lease rows in both tables. Note who keeps ownership and whether any option exists, then compare the term with the useful life. For the backhoe, check its maximum length and monthly rent, and decide whether it needs an asset and liability. The equipment's fair value changes no amount.\n\n**Permitting System Subscription.** Use the payment pattern and term for the subscription asset. For each listed cost, decide its stage and whether it is capitalized. The servers' remaining life matters for the amortization period.\n\n**Present Value Factors.** You need one factor for the equipment lease and one for the subscription. Match each to its number of periods and to whether payments fall at the start or end of each period.",
+      "text": "**Equipment Lease Summary.** This is for the street maintenance rows in both tables and for the backhoe.\n\n- **Item 1.** The payment, the number of payments, and the date of the first one set the present value. The date also tells you how long the full balance was outstanding in Year 2.\n- **Item 2.** Compare the lease term with the useful life, and check who ends up with the equipment. The statement that there were no other costs or incentives tells you whether the asset differs from the liability. The $590,000 fair value changes no answer.\n- **Item 3.** The implicit rate is unknown, so the borrowing rate is the one to use, for both the present value and the interest.\n- **Item 4.** For the backhoe, find the longest the contract could possibly run, and compare that with the limit for a short-term lease.\n\n**Permitting System Subscription.** This is for the last three rows of the second table.\n\n- **The payments and the term.** Use them for the subscription liability, just as you did for the equipment. Nothing was paid at or before commencement, and there were no incentives.\n- **The remaining life of the servers and software.** Compare it with the subscription term when you amortize.\n- **The table of costs.** Put each line in a stage by its description. Some were paid in Year 1 and some in Year 2, but the date is not what decides. The costs you do not capitalize make up the last row, so every line belongs somewhere.\n\n**Present Value Factors.** You need one factor for the equipment and one for the subscription. Match the number of periods to the number of payments, then match the column to when in the year the payments are made. The backhoe's monthly rent may or may not need a factor, which depends on your decision about item 4.",
       "followups": [
-        "When is an annuity due factor the right one?",
-        "How is a lease liability measured at commencement?",
-        "Which statements show an other financing source?"
+        "How do initial direct costs affect a lease asset?",
+        "What is an ordinary annuity?",
+        "How are maintenance costs of a subscription treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00049.tbs-concept": 1,
-    "TBS-BAR-00049.tbs-steps": 1,
-    "TBS-BAR-00049.tbs-exhibits": 1
+    "TBS-BAR-00049.tbs-concept": 2,
+    "TBS-BAR-00049.tbs-steps": 2,
+    "TBS-BAR-00049.tbs-exhibits": 2
   }
 }

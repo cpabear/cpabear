@@ -3,45 +3,45 @@
   "hash": "c8d587e6e956",
   "answers": [
     {
-      "id": "TBS-BAR-00057.tbs-concept.v1",
+      "id": "TBS-BAR-00057.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A government reports the same debt differently under its two bases of accounting, and the activity that repays it decides where it belongs.\n\n- **Governmental funds.** They record no long-term liability. Bond proceeds are other financing sources, and issuance costs are expenditures.\n- **Government-wide.** Bonds are liabilities at face plus or minus unamortized premium or discount. Interest accrues and the premium is amortized. Issuance costs, except prepaid insurance, are expensed.\n- **General or proprietary.** Debt to be repaid by an enterprise activity belongs to that fund and to business-type activities.\n\nHere, you check a memo on new bonds and other long-term obligations against these rules. See [General vs. Proprietary Long-Term Liabilities](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#general-vs-proprietary-long-term-liabilities).",
+      "text": "A government reports the same debt in two ways, because its two sets of statements answer different questions. A governmental fund shows the money available to spend now. The government-wide statements show everything the government owns and owes.\n\n- **In a governmental fund.** No long-term liability is recorded. The face amount of new bonds and any premium are other financing sources, at their full amounts. Issuance costs are an expenditure, even when the underwriter keeps them back. Nothing is amortized.\n- **Interest and principal in the fund.** They are expenditures when due. A payment due within one month after year-end may be reported in the year before, if the resources went to the debt service fund in that year.\n- **Government-wide.** Bonds are a liability at face plus any unamortized premium or less any unamortized discount. Interest accrues with time, and amortizing a premium reduces interest expense. Issuance costs other than prepaid insurance are an expense at once.\n- **Whose debt it is.** The activity that will repay the debt decides, not the promise that secures it.\n- **Other obligations.** Leave and pensions appear in a governmental fund only for amounts that have matured, which means due and payable. The government-wide statements report the whole liability.\n- **Due within one year.** This is next year's principal and the leave expected to be used, not future interest.\n\nFor Wyckham, read each sentence of the memo with two questions: which statement is it about, and does it use the rules for that statement? Then check its amount against the exhibits. Some sentences may already be right, so do not assume that each one needs a change. See [Bonds: Government-Wide Entries](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#bonds-government-wide-entries).",
       "followups": [
-        "Why don't governmental funds report long-term debt?",
-        "When is debt service reported early in the fund?",
-        "Which liabilities are due within one year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00057.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **\"The capital projects fund recorded\" passage.** A governmental fund records no liability. Replace it: other financing sources of $8,160,000 and an expenditure of $90,000 for issuance costs.\n2. **\"Because the general fund\" passage.** Keep it. Resources were provided for a payment due within one month after year-end, and city policy allows the $160,000 expenditure in Year 2.\n3. **\"Interest expense\" passage.** Change to $156,000: $160,000 of interest less half a year of premium amortization, $4,000.\n4. **\"The $90,000 of issuance costs\" passage.** Replace it, because issuance costs other than prepaid insurance are expensed when incurred. The $90,000 is a Year 2 expense.\n5. **\"The new bonds are reported\" passage.** Report $8,156,000, the face amount of $8,000,000 plus the $160,000 premium less $4,000 amortized.\n6. **\"Water treatment plant\" passage.** Water charges repay these bonds, so report them in the utility fund and business-type activities.\n7. **\"Net pension liability\" passage.** Governmental funds report a liability only for amounts that have matured. Governmental activities' $6,200,000 is therefore reported only in the government-wide statement of net position.\n8. **\"Compensated absences\" passage.** None has matured, so report the whole $1,400,000 government-wide only.\n9. **\"The $700,000\" passage.** Delete it. Money set aside is an asset and does not reduce the debt.\n10. **\"Summary\" total passage.** Keep it. Add $8,156,000, library bonds of $2,955,000 net of discount, absences of $1,400,000, and pensions of $6,200,000: $18,711,000. Current amounts are $400,000 plus $300,000 of principal and $500,000 of leave, or $1,200,000.",
-      "followups": [
-        "Why is the premium amortized only government-wide?",
-        "Where do the water utility's liabilities appear?",
-        "Why aren't the water plant bonds in governmental totals?"
+        "How is a bond discount reported in a governmental fund?",
+        "Which kinds of leave are not accrued until they begin?",
+        "When are bond anticipation notes a fund liability?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00057.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Bond Issue Summary.** Check the passages about the new bonds against this: face amount, issue price, issuance costs and what they cover, interest and principal dates, and the amortization method. The paragraph below the table, on the December transfer and city policy, is for the debt service passage.\n\n**Schedule of Long-Term Obligations.** Check the passages under other long-term liabilities and the summary against this. For each item, note which activity will repay it, whether anything has matured, and what is due in Year 3. The note below covers the cash set aside for the library bonds.",
+      "id": "TBS-BAR-00057.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **\"The capital projects fund recorded\".** A governmental fund records no long-term debt. The face amount and premium are other financing sources, $8,000,000 + $160,000 = $8,160,000, and the withheld costs are an expenditure of $90,000. Choose the version with **other financing sources of $8,160,000** and **an expenditure of $90,000**. Reporting only the $8,070,000 of cash would hide the costs.\n2. **\"Because the general fund provided\".** Six months of interest is $8,000,000 × 4% × 6 ÷ 12 = $160,000. The resources came on December 20, the payment is due January 1, and city policy is to report it early. Keep the **original text**. The $156,000 choice amortizes a premium, which a fund never does.\n3. **\"Interest expense on the new bonds\".** Government-wide, take off half a year of amortization: $8,000 × 6 ÷ 12 = $4,000, and $160,000 - $4,000 = **$156,000**. A premium lowers interest expense, so $164,000 has the wrong sign.\n4. **\"The $90,000 of issuance costs\".** None of it is for bond insurance, so it is **an expense of Year 2**, neither deferred nor netted against the premium.\n5. **\"The new bonds are reported\".** Face plus unamortized premium: $8,000,000 + $160,000 - $4,000 = **$8,156,000**.\n6. **\"The general obligation bonds issued\".** The schedule says that water charges will repay them. Report them **in the water utility fund and with business-type activities**. The city's full faith and credit is only the security.\n7. **\"The governmental activities' share\".** None of the $6,200,000 has matured, so it is reported **only in the government-wide statement of net position**.\n8. **\"Compensated absences of $1,400,000\".** None of the leave has matured, so it is **reported only government-wide**. The $500,000 expected to be used in Year 3 is the part due within one year, not a fund liability.\n9. **\"The $700,000 held\".** Cash set aside is an asset of the debt service fund. It does not reduce the bonds in any statement, and it is not a deferred outflow. No version is right, so choose **Delete Text**.\n10. **\"Long-term liabilities of governmental activities\".** The library bonds are $3,000,000 - $45,000 = $2,955,000. The total is $8,156,000 + $2,955,000 + $1,400,000 + $6,200,000 = $18,711,000. Due within one year are $400,000 + $300,000 + $500,000 = $1,200,000. Keep the **original text**. Adding the water plant bonds would give $20,711,000, and adding accrued interest would give $1,360,000.",
       "followups": [
-        "How are bond proceeds reported in a governmental fund?",
-        "How is premium amortization treated government-wide?",
-        "What decides whether a liability is general or proprietary?"
+        "What if the general fund had transferred nothing in December?",
+        "What will the new bonds' carrying amount be next year?",
+        "What will Year 3 interest expense on the new bonds be?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00057.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Bond Issue Summary.** This is for the memo's paragraphs on governmental funds and on the government-wide statements.\n\n- **Face amount, issue price, and cash received.** Work out why the proceeds and the cash differ before you judge the first sentence.\n- **Issuance costs.** Note who kept them, and whether any part is for bond insurance.\n- **Interest dates and the issue date.** Count the months the bonds were outstanding in Year 2, and find the date of the first payment.\n- **Premium amortization.** The table gives a full year's amount, so adjust it for the time outstanding. Ask which statements use it at all.\n- **Principal.** The first installment is for the summary at the end of the memo.\n- **The paragraph under the table.** It holds a transfer date, a due date, and a policy. Read all three against the rule for reporting debt service early.\n\n**Schedule of Long-Term Obligations.** This is for the paragraph on other liabilities and for the total in the summary.\n\n- **Each line.** Ask which activity will repay it. That tells you whether it belongs in the total for governmental activities.\n- **The library bonds and their discount.** Take the two lines together to get a carrying amount, and note the principal due June 1, Year 3.\n- **Compensated absences.** The line says whether any leave has matured and how much is expected to be used next year. Those two facts are for two different sentences.\n- **The two pension shares.** Keep them apart.\n- **The note on the $700,000.** Decide what kind of item it is before you judge the sentence that uses it.\n- **The bond amount in the first line.** It is the face amount, so check whether that is the figure the total should use.",
+      "followups": [
+        "What are some other long-term liabilities a government reports?",
+        "How is a lease liability split into current and long-term parts?",
+        "How is the net pension liability measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00057.tbs-concept": 1,
-    "TBS-BAR-00057.tbs-steps": 2,
-    "TBS-BAR-00057.tbs-exhibits": 1
+    "TBS-BAR-00057.tbs-concept": 2,
+    "TBS-BAR-00057.tbs-steps": 3,
+    "TBS-BAR-00057.tbs-exhibits": 2
   }
 }
