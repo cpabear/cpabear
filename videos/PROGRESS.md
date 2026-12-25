@@ -15,30 +15,11 @@ A script that is written has a `script.md` in its folder. The folders of the oth
 
 ## Who has what
 
-Two sessions work on this at once, so each keeps to its own folders:
+Several sessions may work on this at once, so each keeps to its own folders:
 
 - **REG and BAR,** with the voice, the renders, and everything the videos share (`kit/`, `build.mjs`, `narrate.py`, `README.md`): the first session, on the branch of [pull request 99](https://github.com/cpabear/cpabear/pull/99).
-- **ISC and TCP:** the second session, on a branch of its own that starts from that one. It writes and checks scripts and builds drafts. It does not voice or render, and it leaves the shared files alone: when something in the kit stands in the way, it says so, and the first session changes it.
+- **ISC** and **TCP:** a session each, on branches of their own that start from that one. They write and check scripts and build drafts. They do not voice or render, and they leave the shared files alone: when something in the kit stands in the way, they say so, and the first session changes it.
 
 ## Starting on ISC and TCP
 
-1. Read [README.md](README.md) (the format, and how to set up a new machine) and [WRITING.md](WRITING.md) (what the book's owner asked for, and how to check).
-2. Each section's `plan.md` says what every video covers, and what stays in the text. `list.json` is the list the build uses.
-3. Go unit by unit. Somebody other than the writer checks each script. Commit and push after every unit.
-
-| ISC, still to write | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Videos | 1 | 6 | 4 | 5 | 4 | 4 | 4 | 6 | 5 | 8 | 9 | 8 | 9 |
-
-| TCP, still to write | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Videos | 1 | 5 | 9 | 5 | 7 | 7 | 6 | 8 | 5 | 3 | 8 | 4 | 6 |
-
-Simulations among them: ISC 2.5, 5.5, 10.9, 12.9; TCP 2.6, 6.3, 8.3, 9.4, 10.2.
-
-From the first five of each:
-
-- **ISC 9.4** needs a link to the Government Accountability Office's report (https://www.gao.gov/products/gao-18-559) in its description.
-- **TCP 1.1** runs 10.4 minutes, a little long.
-- **Words to listen for** once they are voiced: Equifax, Telnet, cleartext, DMZ, "unrecaptured", and people's names.
-- **Easiest to cut,** if a section runs long: ISC 9.8, 10.3, 1.3, 11.9, and 12.5, and TCP 10.8, 5.2, 10.3, and 1.5.
+[KICKOFF.md](KICKOFF.md) has a prompt for each section, the setup, and what is left by unit.

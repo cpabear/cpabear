@@ -77,7 +77,7 @@ table | Guaranteed payment | Distribution
 - @r4 The partner's outside basis | @r4a No direct change | @r4b Goes down
 ```
 
-So when you see a partner getting cash, find out what it's for. [r1] A guaranteed payment is for the partner's work, or the use of the partner's capital. A distribution is just a partner taking out profits, or capital, that already belong to them. [r2] Cub deducts the first one, [r2a] [r2b] and never the second. [r3] The first one is income to the partner. [r3a] [r3b] The second one generally isn't, because the partner already paid tax on the profits. [r4] And basis works the other way around. A guaranteed payment in cash doesn't touch it directly. [r4a] [r4b] A distribution brings it down.
+So when you see a partner getting cash, find out what it's for. [r1] A guaranteed payment is for the partner's work, or the use of the partner's capital. A distribution is just a partner taking out profits, or capital, that already belong to them. [r2] Cub [r2a] deducts the first one, [r2b] and never the second. [r3] The first one [r3a] is income to the partner. [r3b] The second one generally isn't, because the partner already paid tax on the profits. [r4] And basis works the other way around. [r4a] A guaranteed payment in cash doesn't touch it directly. [r4b] A distribution brings it down.
 
 ## His health insurance counts, too (health)
 
@@ -110,7 +110,7 @@ stack max=96000 What Felix has from Cub
 eq @m $90,000 × 92.35% | @m2 = **$83,115**
 ```
 
-Now for the other tax. A partner has no employer to withhold Social Security and Medicare tax, so the partner pays the self-employment tax. But on how much? [a] Pay for work counts, [a1] [a2] for any partner. [b] A share of the business income depends on who's getting it. [b1] For a general partner, it counts, because a general partner is in business. [b2] A limited partner is usually just an investor, so it generally doesn't. [c] And a share of capital gains, interest, or dividends doesn't count for anybody, [c1] [c2] and neither does rent from real estate. [fel] So take Felix, in the good year. He's a general partner. [s1] His pay counts, [s2] and so does his half of the business income. [s3] Cub also sold some stock that year, and his $6,000 of that gain stays out. That's $90,000 of self-employment income. [m] Then, just like for a sole proprietor, multiply by 92.35%, [m2] and he pays the tax on $83,115. A loss counts, too. In the bad year, he'd start from $35,000.
+Now for the other tax. A partner has no employer to withhold Social Security and Medicare tax, so the partner pays the self-employment tax. But on how much? [a] Pay for work counts, [a1] [a2] for any partner, and that includes those insurance premiums. [b] A share of the business income depends on who's getting it. [b1] For a general partner, it counts, because a general partner is in business. [b2] A limited partner is usually just an investor, so it generally doesn't. [c] And a share of capital gains, interest, or dividends doesn't count for anybody, [c1] [c2] and neither does rent from real estate. [fel] So take Felix, in the good year, before there was any insurance. He's a general partner. [s1] His pay counts, [s2] and so does his half of the business income. [s3] Cub also sold some stock that year, and his $6,000 of that gain stays out. That's $90,000 of self-employment income. [m] Then, just like for a sole proprietor, multiply by 92.35%, [m2] and he pays the tax on $83,115. A loss counts, too. In the bad year, he'd start from $35,000.
 
 ## The whole thing on one screen (recap)
 

@@ -26,17 +26,17 @@ Grace and Walt live next door to each other. Their houses are the same, and so a
 # The loan has to be for this home
 flow
 - @q1 Is it secured by the main home, or one other? | No > Not home interest
-- @q2 Did it buy, build, or improve that home? | @q2+0.8 No > Not deductible
+- @q2 Did it buy, build, or improve that home? | @q2+0.8 No > Not home interest
 - @q3 (end) It is home interest
 --- @line
 # Three home equity loans, and only one counts
 table Each one is $50,000, on the house | Home interest?
 - @k :hammer: A new kitchen | @k2 Yes
 - @c :credit-card: Paying off credit cards | @c2 No
-- @s :graduation-cap: A daughter's tuition | @s2 No
+- @s :plane: A trip to Japan | @s2 No
 ```
 
-Start with what counts at all. There are two questions. [q1] First, is the loan secured by your main home, or by one other home? If you have a house, a cabin, and a condo, the third one is out. [q2] Second, what did you do with the money? It has to buy, build, or improve the home that secures the loan. [q3] If it passes both, it's home interest. The second question is where people slip, because of home equity loans. [line] Say that Grace borrows another $50,000 against her house. [k] If she puts in a new kitchen, [k2] it counts. [c] If she pays off her credit cards, [c2] it doesn't. [s] And if she pays her daughter's tuition, it's a good reason, [s2] but it still doesn't count. The bank calls all three of them a home equity loan. The name doesn't matter. Follow the money.
+Start with what counts at all. There are two questions. [q1] First, is the loan secured by your main home, or by one other home? If you have a house, a cabin, and a condo, the third one is out. [q2] Second, what did you do with the money? It has to buy, build, or improve the home that secures the loan. [q3] If it passes both, it's home interest. The second question is where people slip, because of home equity loans. [line] Say that Grace borrows another $50,000 against her house. [k] If she puts in a new kitchen, [k2] it counts. [c] If she pays off her credit cards, [c2] it doesn't. [s] And if she takes a trip to Japan, she'll have a good time, [s2] but it still doesn't count. The bank calls all three of them a home equity loan. The name doesn't matter. Follow the money.
 
 ## Over the line (limit)
 
@@ -134,10 +134,10 @@ recap
 - @r2 When did the home loan begin? | @r2 Sets the line: $750,000 or $1,000,000
 - @r3 Is the balance over the line? | @r3 Cut the interest the same way
 - @r4 Is it an investment? | @r4 Up to net investment income
-- @r5 Is it anything else? | @r5 It is personal, and it's gone
+- @r5 Is it for anything personal? | @r5 None of it counts
 ```
 
-So here's how to look at any loan. [r1] Follow the money. [r2] If it's a home, look at the day the loan began, and find the line. [r3] Add up the loans, and if they're over, cut the interest in the same proportion. [r4] If it's an investment, stop at the investment income, and carry the rest. [r5] And if it's for anything else, it's personal.
+So here's how to look at any loan. [r1] Follow the money. [r2] If it's a home, look at the day the loan began, and find the line. [r3] Add up the loans, and if they're over, cut the interest in the same proportion. [r4] If it's an investment, stop at the investment income, and carry the rest. [r5] And if it's for something personal, like that trip, none of it counts.
 
 ## Your turn (question)
 
@@ -161,7 +161,7 @@ answers
 - @x3 $60,000 ;; No line at all
 ```
 
-Start with the second loan. [d] It's secured by the house, but it bought a car. So that $3,000 is personal interest, and it's out. [a] The mortgage bought the house, so its $60,000 counts. But they borrowed in 2022, so the line is $750,000, [b] and that's 62.5% of the balance. [c] $60,000 times 62.5% is $37,500. [ok] That's the answer. [x1] $40,500 puts the car loan back in. [x2] $50,000 uses the million-dollar line, and that's for loans from 2017 or earlier. [x3] And $60,000 has no line at all.
+Start with the second loan. [d] It's secured by the house, but it bought a car. So that $3,000 is personal interest, and it's out. There's a newer deduction for interest on a car loan, but that loan has to be secured by the car. [a] The mortgage bought the house, so its $60,000 counts. But they borrowed in 2022, so the line is $750,000, [b] and that's 62.5% of the balance. [c] $60,000 times 62.5% is $37,500. [ok] That's the answer. [x1] $40,500 puts the car loan back in. [x2] $50,000 uses the million-dollar line, and that's only for loans made by December 15, 2017. [x3] And $60,000 has no line at all.
 
 ## Where to go next (outro)
 

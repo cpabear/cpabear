@@ -16,11 +16,11 @@ table
 - @a Classroom supplies | $600
 - @b Student loan interest | $3,100
 - @c Checks to her ex-husband | $18,000
-- @d Travel to a conference | $900
+- @d Travel to a hiring fair | $900
 text @ask She is ==@ask+1 not going to itemize==
 ```
 
-Nell teaches fourth grade, and this is her shoebox for 2026. [a] There are supplies for her classroom, [b] and interest on her student loans. [c] There are the checks that she writes to her ex-husband, [d] and a trip to a teachers' conference. [ask] Nell isn't going to itemize this year. So a friend tells her to throw it all away, because without itemizing, receipts are worth nothing. Is that right? [title] No, and it would cost her. In this video, you'll see which of these count for everybody, which ones count for nobody, and how they take Nell from gross income to AGI.
+Nell teaches fourth grade, and this is her shoebox for 2026. [a] There are supplies for her classroom, [b] and interest on her student loans. [c] There are the checks that she writes to her ex-husband, [d] and a trip to a hiring fair, to find new teachers for her school. [ask] Nell isn't going to itemize this year. So a friend tells her to throw it all away, because without itemizing, receipts are worth nothing. Is that right? [title] No, and it would cost her. In this video, you'll see which of these count for everybody, which ones count for nobody, and how they take Nell from gross income to AGI.
 
 ## Above the line (line)
 
@@ -34,13 +34,13 @@ table On the way down the return | Who gets it
 - (total) @ti Taxable income | 
 --- @why
 # A lower AGI moves the limits that come later
-table Nell's | AGI of $77,000 | AGI of $60,600
-- @fl Medical costs count above 7.5% | $5,775 | @fl2 $4,545
-- @ce Cash gifts count up to 60% | $46,200 | @ce2 $36,360
-text @both A lower ==@both floor== helps her, and a lower ceiling can hurt
+table | AGI of $80,000 | AGI of $60,000
+- @fl Medical costs count above 7.5% | $6,000 | @fl2 $4,500
+- @ce Cash gifts count up to 60% | $48,000 | @ce2 $36,000
+text @both A lower ==@both floor== helps you, and a lower ceiling can hurt
 ```
 
-Here's the way down a tax return. [g] You start with gross income. [adj] First, the adjustments come off, and that gets you to [agi] adjusted gross income, or AGI. [ded] Only then do you take the standard deduction, or itemized deductions, [ded2] whichever is larger. [ti] So Nell can have both. She takes her adjustments up here, and her standard deduction down there. People call the adjustments above the line, and AGI is the line. [why] And AGI does more than sit in the middle. Later limits are a percentage of it. Say that Nell's adjustments take her from $77,000 to $60,600. [fl] Medical costs count only above 7.5% of AGI, [fl2] so that floor drops, and that's good for her. [ce] But cash gifts to charity have a ceiling of 60%, [ce2] and that drops, too. [both] So a lower AGI usually helps, but not every time.
+Here's the way down a tax return. [g] You start with gross income. [adj] First, the adjustments come off, and that gets you to [agi] adjusted gross income, or AGI. [ded] Only then do you take the standard deduction, or itemized deductions, [ded2] whichever is larger. [ti] So Nell can have both. She takes her adjustments up here, and her standard deduction down there. People call the adjustments above the line, and AGI is the line. [why] And AGI does more than sit in the middle. Later limits are a percentage of it. Say that adjustments take somebody from $80,000 to $60,000. [fl] Medical costs count only above 7.5% of AGI, [fl2] so that floor drops, and that's good. [ce] But cash gifts to charity have a ceiling of 60%, [ce2] and that drops, too. [both] So a lower AGI usually helps, but not every time.
 
 ## Two with a cap (caps)
 
@@ -124,7 +124,7 @@ table | An adjustment?
 - @mov Moving for a new job | @movn Only for the military ;; And some intelligence workers
 ```
 
-There are two more things to sort. [pen] In March, Nell needed cash, so she closed a certificate of deposit early, and the bank kept $137 of her interest. [peny] That's an adjustment, and there's no cap. She reports all of the interest as income, and then takes the penalty off. [trav] The trip to the conference is different. When you work for somebody else, and they don't pay you back, [travn] it's not an adjustment, and you can't itemize it, either. That deduction is gone for good. [mov] And moving for a new job is gone, too, [movn] except for active-duty military under orders, and some people in the intelligence community.
+There are two more things to sort. [pen] In March, Nell needed cash, so she closed a certificate of deposit early, and the bank kept $137 of her interest. [peny] That's an adjustment, and there's no cap. She reports all of the interest as income, and then takes the penalty off. [trav] The trip to the hiring fair is different. She went for her school. When you work for somebody else, and they don't pay you back, [travn] it's not an adjustment, and you can't itemize it, either. That deduction is gone for good. [mov] And moving for a new job is gone, too, [movn] except for active-duty military under orders, and some people in the intelligence community.
 
 ## Your turn with Nell (try)
 
@@ -138,7 +138,7 @@ table tight
 - @f3 Checks to her ex-husband | $18,000
 - @f4 Self-employment tax | $2,826
 - @f5 Penalty on the CD | $137
-- @f6 Travel to a conference | $900
+- @f6 Travel to a hiring fair | $900
 [right]
 countdown
 ```
@@ -160,7 +160,7 @@ bridge h=470 min=56000 max=78000 $
 small @b0 The bars start at $56,000.
 ```
 
-[b0] Start at $77,000. [b1] The alimony takes off $12,000. That's $1,000 a month, without the child support. [b2] The student loan stops at $2,500. [b3] Half of the self-employment tax is $1,413. [b4] The supplies stop at $350, [b5] and the bank's penalty comes off in full. The conference isn't here at all. [b6] That leaves AGI of $60,600. So the shoebox was worth $16,400, and she still gets her whole standard deduction after this.
+[b0] Start at $77,000. [b1] The alimony takes off $12,000. That's $1,000 a month, without the child support. [b2] The student loan stops at $2,500. [b3] Half of the self-employment tax is $1,413. [b4] The supplies stop at $350, [b5] and the bank's penalty comes off in full. The hiring fair isn't here at all. [b6] That leaves AGI of $60,600. So the shoebox was worth $16,400, and she still gets her whole standard deduction after this.
 
 ## The list on one screen (recap)
 

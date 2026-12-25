@@ -24,7 +24,7 @@ In March, Jon fell off a ladder. By December, he and Mina had [a] $29,200 of med
 ## The number to beat (standard)
 
 ```screen
-# Everybody gets a standard deduction for free
+# The standard deduction needs no receipts
 table For 2026 | Standard deduction
 - @s Single, or married filing separately | $16,100
 - @h Head of household | $24,150
@@ -63,7 +63,7 @@ table tight | Paid | Counts
 - (total) @w6 Total | $29,200 | $24,900
 ```
 
-Now, the medical costs. Here's what they paid themselves, after the insurance. [f1] There's the hospital, [f2] and prescriptions. [f3] They put in a stair lift for $11,000, and it made the house worth $3,000 more. [f4] Jon's surgery was in another city, so they stayed six nights in a hotel, for $1,200. [f5] And there's a gym, and pain pills from the drugstore. Two of these are limited, and one is zero. See if you can tell which. [stop] Stop the video here, and work it out. [pause 8] [work] [w1] The hospital [w2] and the prescriptions count in full. [w3] For the lift, you take off what it added to the house, [w3b] so $8,000 counts. If it had added nothing, like a ramp or grab bars, all of it would. [w4] A hotel counts up to $50 a night for each person who has to be there. That's two people for six nights, [w4b] $600. Their meals don't count. [w5] And the gym and the drugstore pills [w5b] are zero. So is cosmetic surgery. [w6] That leaves $24,900.
+Now, the medical costs. Here's what they paid themselves, after the insurance. [f1] There's the hospital, [f2] and prescriptions. [f3] They put in a stair lift for $11,000, and it made the house worth $3,000 more. [f4] Jon's surgery was in another city, so they stayed six nights in a hotel, for $1,200. [f5] And there's a gym, and pain pills from the drugstore. Two of these are limited, and one is zero. See if you can tell which. [stop] Stop the video here, and work it out. [pause 8] [work] [w1] The hospital [w2] and the prescriptions count in full. [w3] For the lift, you take off what it added to the house, [w3b] so $8,000 counts. If it had added nothing, like a ramp or grab bars, all of it would. [w4] A hotel counts up to $50 a night for each person who has to be there. That's two people for six nights, [w4b] $600. Their meals don't count. [w5] And the gym and the drugstore pills [w5b] are zero. So is most cosmetic surgery. [w6] That leaves $24,900.
 
 ## The first 7.5% is on you (floor)
 
@@ -105,7 +105,7 @@ doc Schedule A ;; Mina and Jon, 2026
 - (total) @l5 Total | 35,200
 [right]
 stack @l1 max=40000 Itemized deductions
-- @l1 green 15900 Medical
+- @l1 gray 15900 Medical
 - @l2 gray 12300 Taxes
 - @l4 green 7000 Interest
 - (mark) @line 32200 $32,200 standard
@@ -141,7 +141,7 @@ table 2026 | Joint | Each, if separate
 - (total) @h5 Kent and Vivian | $22,400 | $11,200
 ```
 
-There's one more limit on taxes, and it's a favorite on the exam. All of these taxes together have a cap. [c1] For 2026, it's $40,400. Mina and Jon are far below it. But if your income is high enough, the cap gets smaller. [c2] Past $505,000, it loses 30% of every extra dollar, [c3] until it stops at $10,000. Take Kent and Vivian. They paid $52,000 of state taxes, and their income is $565,000. That's $60,000 over, and 30% of that is $18,000. [kv] So their cap is $22,400. Now change one fact. Suppose that they file separately, with half of the income each. [s1] Then each of them gets this gray line. It starts lower, [s2] it falls sooner, [s3] and it stops at $5,000. [sv] And each of them can deduct $11,200. [half] It looks new, but it's the same rule, with every number cut in half. [h1] The cap is $20,200. [h2] It begins to shrink at $252,500. [h3] The percentage is still 30%, so each of them loses $9,000. [h4] The bottom is $5,000. [h5] So together, they're right where they were. The usual mistake is to cut the cap in half, and forget the other two.
+There's one more limit on taxes, and it's a favorite on the exam. All of these taxes together have a cap. [c1] For 2026, it's $40,400. Mina and Jon are far below it. But if your income is high enough, the cap gets smaller. [c2] Past $505,000, it loses 30% of every extra dollar, [c3] until it stops at $10,000. Take Kent and Vivian. They paid $52,000 of state taxes, and their income is $565,000. That's $60,000 over, and 30% of that is $18,000. [kv] So their cap is $22,400. Now change one fact. Suppose that they file separately, with half of the income and half of the taxes each. [s1] Then each of them gets this gray line. It starts lower, [s2] it falls sooner, [s3] and it stops at $5,000. [sv] And each of them can deduct $11,200. [half] It looks new, but it's the same rule, with every number cut in half. [h1] The cap is $20,200. [h2] It begins to shrink at $252,500. [h3] The percentage is still 30%, so each of them loses $9,000. [h4] The bottom is $5,000. [h5] So together, they're right where they were. The usual mistake is to cut the cap in half, and forget the other two.
 
 ## From a bill to a deduction (recap)
 

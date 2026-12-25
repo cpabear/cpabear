@@ -124,13 +124,13 @@ list plain
 --- @else
 # Two facts that can change the answer
 buckets
-- @plan A retirement plan at work ;; His, or a spouse's
+- @plan A retirement plan at work ;; Yours, or your spouse's
   - @plan1 The deduction fades out at higher incomes
 - @sp A spouse with no pay ;; On a joint return
   - @sp1 Can use the other spouse's earnings
 ```
 
-Now the IRAs. Bruno has two of them, but there's only one jar. [who] The limit for 2026 is $7,500 for each person, no matter how many accounts there are. At 50 or older, it's a little more. [pay] And you need earned income, like wages. Interest and dividends don't count. [first] So which one goes in first? The traditional IRA. [trad] That's $6,000, and Bruno can deduct it. [roth] The Roth gets whatever room is left. That's $1,500. [over] But he put $2,500 in it, so $1,000 spills, and it's the Roth money that spills. At higher incomes, you can't use a Roth at all, but he's below that. [else] Two facts can change this. [plan] If Bruno or his spouse has a retirement plan at work, [plan1] the deduction fades out at higher incomes. Bruno's job doesn't have one, so he gets all of it. [sp] And on a joint return, [sp1] a spouse who earns nothing can still have an IRA, using the other one's pay.
+Now the IRAs. Bruno has two of them, but there's only one jar. [who] The limit for 2026 is $7,500 for each person, no matter how many accounts there are. At 50 or older, it's a little more. [pay] And you need earned income, like wages. Interest and dividends don't count. [first] So which one goes in first? The traditional IRA. [trad] That's $6,000, and Bruno can deduct it. [roth] The Roth gets whatever room is left. That's $1,500. [over] But he put $2,500 in it, so $1,000 spills, and it's the Roth money that spills. At higher incomes, you can't use a Roth at all, but he's below that. [else] Two facts can change this. [plan] If you or your spouse has a retirement plan at work, [plan1] the deduction fades out at higher incomes. Bruno's job doesn't have one, so he gets all of it. [sp] And on a joint return, [sp1] a spouse who earns nothing can still have an IRA, using the other one's pay.
 
 ## Your turn with a couple (try)
 

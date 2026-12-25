@@ -53,13 +53,13 @@ svg h=430
 table If it sells for $120,000 | Basis | Gain
 - @s1 Hazel's interest | $50,000 | $70,000
 - @s2 Cub's land | $50,000 | $70,000
-timeline 2019..2028 pad=100
+timeline 2019..2026 pad=100
 - @buy 2019 2019 ;; Hazel buys the land
-- @give 2026 2026 ;; It goes to Cub
-- @hold span green 2019..2028 Cub's holding period
+- @give 2024 2024 ;; It goes to Cub
+- @hold span green 2019..2026 Cub's holding period
 ```
 
-[deed] Follow the deed, because it sets two numbers. [out] The first one is Hazel's. She used to own land, and now she owns a piece of a partnership. Her basis in that piece starts at $50,000, the same as her basis in the land. [outn] That's called her outside basis. [in] The second one is Cub's. The partnership owns the land now, and it takes over Hazel's basis, so that's $50,000, too. [inn] That's the inside basis. [why] Notice that nobody wrote down $120,000. If they had, the gain would be gone for good. This way, it's still there. [s1] If Hazel sells her interest for what it's worth, she has a gain of $70,000. [s2] And if Cub sells the land, the $70,000 is in there, too. One more thing comes with the deed. [buy] Hazel bought the land in 2019, [give] and it goes to Cub in 2026. [hold] But Cub gets her holding period along with her basis, so its time starts in 2019.
+[deed] Follow the deed, because it sets two numbers. [out] The first one is Hazel's. She used to own land, and now she owns a piece of a partnership. Her basis in that piece starts at $50,000, the same as her basis in the land. [outn] That's called her outside basis. [in] The second one is Cub's. The partnership owns the land now, and it takes over Hazel's basis, so that's $50,000, too. [inn] That's the inside basis. [why] Notice that nobody wrote down $120,000. If they had, the gain would be gone for good. This way, it's still there. [s1] If Hazel sells her interest for what it's worth, she has a gain of $70,000. [s2] And if Cub sells the land, the $70,000 is in there, too. One more thing comes with the deed. [buy] Hazel bought the land in 2019, [give] and it goes to Cub in 2024. [hold] But Cub gets her holding period along with her basis, so its time starts in 2019.
 
 ## Now the land has a mortgage (debt)
 
@@ -143,7 +143,7 @@ table | Puts in | Gets | Income today
 note @pr If he gets only a share of future profits ;; It generally isn't taxed when he gets it
 ```
 
-And there's one partner who pays tax on the first day. Go back to the smaller mortgage. [ha] Hazel puts in land, [fe] and Felix puts in cash. [mi] Now they bring in Milo to run the place. He doesn't have land or cash. He's putting in his work, and for that, [mg] he gets 10% of everything in Cub, worth $16,000, and it's fully vested. The rule we've been using is for property, and work isn't property. He's being paid. [tax] So he has $16,000 of ordinary income, just as if Cub had written him a check. [pr] Read the facts, though. If all he gets is a share of future profits, it generally isn't taxed when he gets it.
+Here's another way to owe tax on the first day. Go back to the smaller mortgage. [ha] Hazel puts in land, [fe] and Felix puts in cash. [mi] Now say that they bring in Milo, too. He doesn't have land or cash. He's putting in his work, and for that, [mg] he gets 10% of everything in Cub, worth $16,000, and it's fully vested. The rule we've been using is for property, and work isn't property. He's being paid. [tax] So he has $16,000 of ordinary income, just as if Cub had written him a check. [pr] Read the facts, though. If all he gets is a share of future profits, it generally isn't taxed when he gets it.
 
 ## The whole thing on one screen (recap)
 
@@ -186,4 +186,4 @@ answers
 
 ## Where to go next (outro)
 
-So the deed sets two numbers, and the gain waits inside both of them. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on putting property into a partnership. [next] In the next video, Cub Partners finishes its first year, and it files a tax return that says it owes nothing. We'll sort out what goes where. [date] See you there.
+So the deed sets two numbers, and the gain waits inside both of them. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on putting property into a partnership. [next] In the next video, Cub Partners has a good year, and it files a tax return that says it owes nothing. We'll sort out what goes where. [date] See you there.

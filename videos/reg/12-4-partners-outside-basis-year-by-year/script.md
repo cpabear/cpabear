@@ -13,13 +13,13 @@ links: General Partnership: the chapter, its practice questions, and a simulatio
 image kayaks 4:3 ;; A bear on a riverbank, pulling one kayak out of a row of bright kayaks, with a small rental hut behind
 [right]
 # Can $20,000 cover all of this?
-table Ruby, after three years |
+table Ruby, after two years |
 - @a Cash she put in | $20,000
-- @b Cash she took out | $30,000
-- @c Losses she deducted | $50,000
+- @b Cash she took out | $25,000
+- @c Losses she deducted | $36,000
 ```
 
-Ruby owns part of Bruin Partners, which runs kayak tours. [a] She put in $20,000, and that's all the cash she ever put in. [b] Over three years, she took out $30,000, and she didn't pay any tax on those checks. [c] And she deducted $50,000 of losses. She didn't do anything wrong. So how can $20,000 cover all of that? [title] The answer's a number called outside basis, and Ruby has to keep track of it herself. In this video, you'll do that for her, one year at a time.
+Ruby owns part of Bruin Partners, which runs kayak tours. [a] She put in $20,000, and that's all the cash she ever put in. [b] Over two years, she took out $25,000, and she didn't pay any tax on those checks. [c] And she deducted $36,000 of losses. She didn't do anything wrong. So how can $20,000 cover all of that? [title] The answer's a number called outside basis, and Ruby has to keep track of it herself. In this video, you'll do that for her, one year at a time.
 
 ## What goes in, and what comes out (base)
 

@@ -165,7 +165,7 @@ Now you try one from the book. Kodiak Partners has four items, and only one of t
 ## The answer (answer)
 
 ```screen
-# Only one has no limit waiting at home
+# Only one is the same for every partner
 [left 52]
 table Kodiak's item | On a partner's return
 - @a Gain on the land | Nets with others like it

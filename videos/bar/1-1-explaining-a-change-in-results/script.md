@@ -85,8 +85,8 @@ image dock 4:3 ;; A delivery van full of backpacks at the back door of a big sto
 [right]
 table tight | Old customers | New chain
 - @old Backpacks | 100,000 | @new 25,000
-- @price Price of each | $10 | @price2 $8
-- @cost Cost of each | $6 | @cost2 $6
+- @price Price | $10 | @price2 $8
+- @cost Unit cost | $6 | @cost2 $6
 - @del Delivery | Weekly | @del2 Next day
 --- @linked
 # So judge the three changes together
