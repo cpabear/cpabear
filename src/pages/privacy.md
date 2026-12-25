@@ -6,7 +6,7 @@ wrapperClassName: mdx-wrapper legal-page
 
 # Privacy Policy
 
-Last updated: December 25, 2026
+Last updated: December 24, 2026
 
 This policy covers cpabear.com and the services behind it, such as accounts and Ask AI. "We" is CPA Bear, the project that runs the site. The short version:
 
@@ -38,7 +38,7 @@ To show what people agreed to, we keep a record of each choice: what you allowed
 
 ### On your device, and with each request
 
-Your browser keeps a few things on your device: your reader settings, your practice and flashcard options, your privacy choices, where you like the Ask AI panel and how wide, how many of its saved answers you have read today, and, until you close the tab, your chat and a practice test you stepped away from. What you ask Ask AI about a single question, in the exam view or on a flashcard, stays longer, so that it is there when you come back to the question: until you start that chat over or sign out, for the last 200 questions you asked about. Clearing your browser's data for cpabear.com removes them from your device.
+Your browser keeps a few things on your device: your reader settings, your practice and flashcard options, your privacy choices, where you like the Ask AI panel and how wide, how many of its saved answers you have read today, and, until you close the tab, your chat and a practice test you stepped away from. Clearing your browser's data for cpabear.com removes them from your device.
 
 Like any website, ours receives your IP address and browser type with each request. Our host, Cloudflare, uses them to deliver pages and block attacks. Outside the European Economic Area, the United Kingdom, and Switzerland, Cloudflare also counts page views and measures how fast pages load, without cookies and without keeping IP addresses. We use the country that Cloudflare works out from your IP address to tell whether we have to ask you first, and the address itself to limit how much data one address can send, and we keep neither for this.
 

@@ -5,29 +5,20 @@ import type { AssistantMessage, QuestionAttachment } from "./store";
 // It scrolls the page, with Docusaurus's code, which runs only in a build.
 vi.mock("./keepPlace", () => ({ holdReadingPlace: () => () => {} }));
 
-/** The browser's storage, with a limit on its size in characters. */
 class FakeStorage {
   items = new Map<string, string>();
-  constructor(public room = Infinity) {}
   get length() {
     return this.items.size;
   }
   key = (index: number) => [...this.items.keys()][index] ?? null;
   getItem = (key: string) => this.items.get(key) ?? null;
   removeItem = (key: string) => void this.items.delete(key);
-  setItem = (key: string, value: string) => {
-    let size = value.length;
-    for (const [other, text] of this.items) if (other !== key) size += text.length;
-    if (size > this.room) throw new Error("QuotaExceededError");
-    this.items.set(key, value);
-  };
+  setItem = (key: string, value: string) => void this.items.set(key, value);
 }
 
-const PREFIX = "cpabear-ask-ai-chat:";
-let local: FakeStorage;
 let session: FakeStorage;
 
-const user = { id: "reader-1", name: "", email: "", image: null, plan: "free", admin: false, impersonating: false };
+const user = { name: "", email: "", image: null, plan: "free", admin: false, impersonating: false };
 let status: Status;
 /** The live answers asked for, each to stream or refuse. */
 let asked: { body: { conversationId: string | null }; answer: (...events: StreamEvent[]) => void; end: () => void }[];
@@ -35,7 +26,6 @@ let asked: { body: { conversationId: string | null }; answer: (...events: Stream
 beforeEach(() => {
   vi.resetModules();
   vi.useFakeTimers({ toFake: ["setTimeout", "clearTimeout", "Date"] });
-  local = new FakeStorage();
   session = new FakeStorage();
   asked = [];
   status = {
@@ -47,13 +37,18 @@ beforeEach(() => {
     usage: { limit: 10, used: 0, resetsAt: "2027-01-01T00:00:00.000Z" },
   };
   const page = Object.assign(new EventTarget(), {
-    location: { pathname: "/flashcards/study", href: "https://cpabear.com/flashcards/study" },
+    location: {
+      pathname: "/flashcards/study",
+      href: "https://cpabear.com/flashcards/study",
+      assign: () => {},
+    },
+    history: { state: null, replaceState: () => {} },
     matchMedia: () => ({ matches: true }),
     setTimeout: (...args: Parameters<typeof setTimeout>) => setTimeout(...args),
     clearTimeout: (timer: number) => clearTimeout(timer),
   });
   vi.stubGlobal("window", page);
-  vi.stubGlobal("localStorage", local);
+  vi.stubGlobal("localStorage", new FakeStorage());
   vi.stubGlobal("sessionStorage", session);
   vi.stubGlobal("fetch", async (url: string, init?: RequestInit) => {
     if (url === "/api/ask-ai/status") return Response.json(status);
@@ -80,11 +75,10 @@ const settle = async () => {
 };
 
 const load = async () => {
-  const [store, { setAskScreen }, chats] = await Promise.all([
+  const [store, { setAskScreen }] = await Promise.all([
     import("./store"),
     import("./screen"),
-    import("./chats"),
-  ]);
+      ]);
   const show = (id: string | null) => {
     const question: QuestionAttachment | null = id
       ? { id, kind: "flashcard", label: id, calculation: false }
@@ -93,7 +87,7 @@ const load = async () => {
   };
   const leave = () => setAskScreen(null);
   const texts = () => store.getAskState().messages.map((message) => message.text);
-  return { store, chats, show, leave, texts };
+  return { store, show, leave, texts };
 };
 
 const usage = { limit: 10, used: 1, resetsAt: "2027-01-01T00:00:00.000Z" };
@@ -161,59 +155,64 @@ describe("a chat for each question", () => {
     expect((store.getAskState().messages[1] as AssistantMessage).state).toBe("stopped");
   });
 
-  it("comes back after a reload, with an unfinished answer stopped", async () => {
+  it("ends with the page, and leaves the page's own chat for after a reload", async () => {
     const before = await load();
     await before.store.loadStatus();
     before.store.restoreChat();
     before.store.setDraft("About the page");
     before.show("a.one");
-    void before.store.ask({ text: "Why?" });
-    await settle();
-    asked[0].answer(start("one"), { type: "delta", text: "Bec" });
-    await settle();
+    before.store.setDraft("About the card");
+    before.store.openAskAI();
     vi.advanceTimersByTime(500);
+    expect([...session.items.values()].join()).not.toContain("About the card");
 
     vi.resetModules();
     const after = await load();
+    // The card can be on screen before the page's chat is back.
     after.show("a.one");
-    expect(after.store.restoreChat()).toEqual({ open: false });
-    expect(after.texts()).toEqual(["Why?", "Bec"]);
-    expect((after.store.getAskState().messages[1] as AssistantMessage).state).toBe("stopped");
+    vi.advanceTimersByTime(500);
+    expect(after.store.restoreChat()).toEqual({ open: true });
+    expect(after.store.getAskState().draft).toBe("");
     after.leave();
     expect(after.store.getAskState().draft).toBe("About the page");
   });
 
-  it("keeps a chat from another account, and drops all of them on signing out", async () => {
+  it("brings the message box back after signing in, to the question it was for", async () => {
+    const before = await load();
+    before.show("a.one");
+    before.store.askAfterSignIn("Why?");
+
+    vi.resetModules();
+    const after = await load();
+    window.location.href += "?ask-ai=1";
+    after.store.restoreChat();
+    after.store.resumeAfterSignIn();
+    expect(after.store.getAskState()).toMatchObject({ open: true, draft: "" });
+    after.show("a.one");
+    expect(after.store.getAskState().draft).toBe("Why?");
+  });
+
+  it("drops them all when the reader signs out", async () => {
     const { store, show, leave, texts } = await load();
     await store.loadStatus();
+    store.restoreChat();
+    store.setDraft("About the page");
     show("a.one");
     void store.ask({ text: "Why?" });
     await settle();
-    asked[0].answer(start("one"), done);
-    asked[0].end();
-    await settle();
     show("a.two");
-
-    status = { ...status, user: { ...user, id: "reader-2" } };
-    await store.loadStatus();
-    show("a.one");
-    expect(texts()).toEqual([]);
-    status = { ...status, user };
-    await store.loadStatus();
-    show("a.two");
-    show("a.one");
-    expect(texts()).toEqual(["Why?", ""]);
-
-    // The chat on screen goes too when the status says it is someone else's.
-    status = { ...status, user: { ...user, id: "reader-2" } };
-    await store.loadStatus();
-    expect(texts()).toEqual([]);
-    expect(local.getItem(`${PREFIX}a.one`)).not.toBeNull();
-
-    local.setItem("cpabear-color", "kept");
+    store.setDraft("Two");
+    session.setItem("cpabear-other", "kept");
     await store.signOut();
+    vi.advanceTimersByTime(500);
+    expect([...session.items.keys()]).toEqual(["cpabear-other"]);
+    show("a.one");
+    // Its answer was stopped, and has no chat to go on into.
+    asked[0].answer(start("one"), { type: "delta", text: "Because." }, done);
+    await settle();
+    expect(texts()).toEqual([]);
     leave();
-    expect([...local.items.keys()]).toEqual(["cpabear-color"]);
+    expect(store.getAskState().draft).toBe("");
   });
 
   it("starts one question's chat over without touching the others", async () => {
@@ -226,8 +225,8 @@ describe("a chat for each question", () => {
     store.newChat();
     show("a.one");
     expect(store.getAskState().draft).toBe("a.one");
-    expect(local.getItem(`${PREFIX}a.two`)).toBeNull();
-    expect(texts()).toEqual([]);
+    show("a.two");
+    expect(store.getAskState().draft).toBe("");
   });
 
   it("puts a refused question back in its own message box", async () => {
@@ -249,55 +248,5 @@ describe("a chat for each question", () => {
     expect(store.getAskState().draft).toBe("");
     show("a.one");
     expect(store.getAskState()).toMatchObject({ draft: "Why?", messages: [], busy: false });
-  });
-});
-
-describe("keeping chats", () => {
-  const chat = (draft: string) => ({
-    conversationId: null,
-    messages: [],
-    question: null,
-    questionSent: false,
-    used: [],
-    draft,
-    owner: null,
-  });
-
-  it("keeps the ones written to last", async () => {
-    const { chats } = await load();
-    for (let i = 0; i <= chats.MAX_CHATS; i++) {
-      vi.advanceTimersByTime(1);
-      expect(chats.saveChat(`a.${i}`, chat("x"))).toBe(true);
-    }
-    expect(local.length).toBe(chats.MAX_CHATS);
-    expect(chats.loadChat("a.0")).toBeNull();
-    expect(chats.loadChat("a.1")?.draft).toBe("x");
-  });
-
-  it("makes room when the browser's storage is full, and says when it cannot", async () => {
-    const { chats } = await load();
-    for (let i = 0; i < 150; i++) {
-      vi.advanceTimersByTime(1);
-      chats.saveChat(`a.${i}`, chat("x"));
-    }
-    local.room = [...local.items.values()].join("").length;
-    expect(chats.saveChat("a.new", chat("y"))).toBe(true);
-    expect(chats.loadChat("a.new")?.draft).toBe("y");
-    expect(chats.loadChat("a.149")).not.toBeNull();
-    expect(chats.loadChat("a.0")).toBeNull();
-    expect(chats.saveChat("a.huge", chat("z".repeat(local.room)))).toBe(false);
-  });
-
-  it("keeps a chat in memory when the browser stores nothing", async () => {
-    local.room = 0;
-    const { store, show } = await load();
-    await store.loadStatus();
-    show("a.one");
-    store.setDraft("One");
-    show("a.two");
-    show("a.one");
-    show("a.two");
-    show("a.one");
-    expect(store.getAskState().draft).toBe("One");
   });
 });

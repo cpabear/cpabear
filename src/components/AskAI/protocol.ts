@@ -178,9 +178,6 @@ export type Status = {
   /** Questions a reader on the free plan may ask each day. */
   limit: number;
   user: {
-    /** The account's ID, which marks whose chats the browser keeps
-     *  (src/components/AskAI/chats.ts). */
-    id: string;
     name: string;
     email: string;
     image: string | null;

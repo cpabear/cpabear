@@ -11,7 +11,7 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
-- **Ask AI remembers each question.** In the exam view and on flashcards, Ask AI now shows only what you asked about the question or card on your screen. Move on and it starts fresh; come back, even on another day, and your answers are still there. They stay in your browser until you start that chat over or sign out.
+- **Ask AI keeps to the question.** In the exam view and on flashcards, Ask AI now shows only what you asked about the question or card on your screen. Move on and it starts fresh; come back, and your answers are still there, until you reload or close the page.
 - **Longer Ask AI answers.** The saved answers to Ask AI's suggested questions, on practice questions, simulations, and flashcards, now explain more: the reason behind each step, the mistakes to watch for, and what would change the result. On flashcards, "Explain this in more detail" takes the place of "Explain this in plain English".
 - **New pages to start from.** The [textbook](/textbook) is now two shelves of books, the core sections over the disciplines, that open a little as you point at them. [Practice](/practice) has an answer sheet for each section, and [Flashcards](/flashcards) a stack of cards, and each leads to a page of its own, such as [FAR](/flashcards/far). The top bar has one link to each, in place of the menus, and every chapter now ends with links to its practice questions and flashcards.
 - **Flashcards start shuffled.** When you pick flashcards to study, they now come in random order unless you turn Shuffle off. Your browser remembers the choice.

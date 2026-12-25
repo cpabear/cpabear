@@ -33,15 +33,6 @@ import {
 } from "./page";
 import { holdReadingPlace } from "./keepPlace";
 import { getAskScreen, onAskScreen } from "./screen";
-import {
-  dropChats,
-  hasContent,
-  keptParts,
-  loadChat,
-  reviveChat,
-  saveChat,
-  type KeptChat,
-} from "./chats";
 
 // Ask AI's state, shared by the navbar button, the buttons on practice
 // questions, and the panel. It lives in this module rather than in React,
@@ -49,9 +40,9 @@ import {
 // also kept in the tab's sessionStorage, so it survives a reload, or a phone
 // reloading a tab it had put away; closing the tab ends it (the API keeps
 // every message in D1 for ratings). The exam view and the flashcards show one
-// question at a time, and there each question has a chat of its own, kept in
-// localStorage (chats.ts): the panel shows the chat of the question on screen
-// (showChat). A suggested question with a saved answer
+// question at a time, and there each question has a chat of its own, which
+// lasts until the page is reloaded or closed: the panel shows the chat of the
+// question on screen (showChat). A suggested question with a saved answer
 // (saved.ts) is answered here, from a file the build serves, without the
 // API, so a reader who is not signed in can read it too, up to a soft daily
 // limit (LIMITS.guestAnswers).
@@ -202,17 +193,28 @@ export type AskState = {
   /** Whose chat this is: the question's ID in the exam view and the
    *  flashcards (or NO_QUESTION while it loads), or null for the page's. */
   chat: ChatId;
-  /** The account a question's chat belongs to (chats.ts). */
-  owner: string | null;
 };
 
 type ChatId = string | null;
 const PAGE = null;
-/** A screen whose question is still loading. Its chat is not kept. */
+/** A screen whose question is still loading, whose chat goes once it is
+ *  there. */
 const NO_QUESTION = "";
 
 /** The parts of the state that belong to one chat. */
-type Chat = KeptChat & Pick<AskState, "quotes" | "busy" | "notice" | "contextOff">;
+type Chat = Pick<
+  AskState,
+  | "conversationId"
+  | "messages"
+  | "question"
+  | "questionSent"
+  | "quotes"
+  | "draft"
+  | "busy"
+  | "notice"
+  | "used"
+  | "contextOff"
+>;
 
 const emptyChat: Chat = {
   conversationId: null,
@@ -225,7 +227,6 @@ const emptyChat: Chat = {
   notice: null,
   used: [],
   contextOff: null,
-  owner: null,
 };
 
 const initial: AskState = {
@@ -244,7 +245,6 @@ let state: AskState = initial;
 const listeners = new Set<() => void>();
 
 function set(patch: Partial<AskState>): void {
-  if (Object.keys(patch).some((key) => key in emptyChat)) changed = true;
   state = { ...state, ...patch };
   for (const listener of listeners) listener();
   scheduleSave();
@@ -265,19 +265,19 @@ export function useAskAI(): AskState {
 
 /* One chat for the page, or for each question on a screen of its own */
 
-/** The chats that are not in the panel but still in use: the page's while the
- *  exam view or the flashcards are up, and a question's whose answer is still
- *  coming in. The rest are in localStorage. */
+/** The chats that are not in the panel: the page's while the exam view or the
+ *  flashcards are up, and those of questions the reader has moved on from,
+ *  whose answers may still be coming in. */
 const away = new Map<ChatId, Chat>();
 
-/** Whether the chat in the panel changed since it was last kept, so that
- *  looking at one does not make it the newest. */
-let changed = false;
-
-function chatOf(s: AskState): Chat {
-  const { quotes, busy, notice, contextOff } = s;
-  return { ...keptParts(s), quotes, busy, notice, contextOff };
+/** The parts of the state that are the chat in the panel. */
+function currentChat(): Chat {
+  const keys = Object.keys(emptyChat) as (keyof Chat)[];
+  return Object.fromEntries(keys.map((key) => [key, state[key]])) as Chat;
 }
+
+const hasContent = (chat: Chat) =>
+  Boolean(chat.conversationId || chat.messages.length > 0 || chat.draft);
 
 function readChat(id: ChatId): Chat {
   return id === state.chat ? state : (away.get(id) ?? emptyChat);
@@ -293,36 +293,19 @@ function patchChat(id: ChatId, patch: Partial<Chat>): void {
   const chat = away.get(id);
   // Gone, as when the reader signed out.
   if (!chat) return;
-  const next = { ...chat, ...patch };
-  away.set(id, next);
-  if (id === PAGE) scheduleSave();
-  else if (!next.busy && keep(id, next)) away.delete(id);
-}
-
-/** Keeps a question's chat for the next time the reader is on it. */
-function keep(id: string, chat: Chat): boolean {
-  return saveChat(id, { ...chat, owner: state.status?.user?.id ?? chat.owner });
-}
-
-/** Whether a chat is for this reader to see. Unknown until the status is
- *  here, and until then the panel shows none. */
-function isMine(chat: Pick<Chat, "owner">): boolean {
-  return !chat.owner || !state.status || chat.owner === state.status.user?.id;
+  away.set(id, { ...chat, ...patch });
+  scheduleSave();
 }
 
 /** Puts a chat in the panel, and the one there away. */
 function showChat(id: ChatId): void {
   if (id === state.chat) return;
-  saveNow();
-  const from = state.chat;
-  if (from !== NO_QUESTION) {
+  if (state.chat !== NO_QUESTION && hasContent(state)) {
     // Moving on brings back the context the reader took away.
-    away.set(from, { ...chatOf(state), contextOff: null });
-    if (from && !state.busy && keepable) away.delete(from);
+    away.set(state.chat, { ...currentChat(), contextOff: null });
   }
-  const found = away.get(id) ?? (id ? loadChat(id) : null);
-  keepable = !away.delete(id);
-  const chat = found && isMine(found) ? found : null;
+  const chat = away.get(id);
+  away.delete(id);
   // The new question's suggestions come with it, rather than a moment later.
   const question = state.open ? getAskScreen()?.question : null;
   if (question) fetchSaved(question);
@@ -333,8 +316,8 @@ function showChat(id: ChatId): void {
     chat: id,
     target: question ? withFacts(question) : null,
   };
-  changed = false;
   for (const listener of listeners) listener();
+  scheduleSave();
 }
 
 onAskScreen(() => {
@@ -386,9 +369,20 @@ export function workOn(id: string): ReaderWork {
   );
 }
 
-/* Keeping the chat in the browser */
+/* Keeping the page's chat in the tab */
 
 const CHAT_KEY = "cpabear-ask-ai-chat";
+
+type SavedChat = {
+  version: 1;
+  open: boolean;
+  conversationId: string | null;
+  messages: Message[];
+  question: QuestionAttachment | null;
+  questionSent: boolean;
+  used: string[];
+  draft: string;
+};
 
 let saveTimer = 0;
 
@@ -402,60 +396,87 @@ let restored = false;
 function scheduleSave(): void {
   if (typeof window === "undefined") return;
   window.clearTimeout(saveTimer);
-  saveTimer = window.setTimeout(saveNow, 400);
+  saveTimer = window.setTimeout(saveChat, 400);
 }
 
-/** Whether localStorage has the question's chat in the panel. If not, it stays
- *  in memory, for as long as the page does. */
-let keepable = true;
-
-/** Keeps the page's chat in the tab, with whether the panel is open, and the
- *  chat of the question on screen in localStorage. */
-function saveNow(): void {
-  window.clearTimeout(saveTimer);
+function saveChat(): void {
+  if (!restored) return;
   const page = readChat(PAGE);
-  // On a screen with a chat for each question, the panel stays open from one
-  // question to the next, whether or not they have asked about it.
-  const inUse = hasContent(page) || (state.chat !== PAGE && state.open);
+  // On a screen with a chat for each question, only whether the panel is open.
+  const open = state.chat !== PAGE && state.open;
   try {
-    if (!restored) {
-      // Nothing to write yet.
-    } else if (inUse) {
-      sessionStorage.setItem(
-        CHAT_KEY,
-        JSON.stringify({ version: 1, open: state.open, ...keptParts(page) }),
-      );
-    } else {
+    if (!hasContent(page) && !open) {
       sessionStorage.removeItem(CHAT_KEY);
+      return;
     }
+    const saved: SavedChat = {
+      version: 1,
+      open: state.open,
+      conversationId: page.conversationId,
+      messages: page.messages,
+      question: page.question,
+      questionSent: page.questionSent,
+      used: page.used,
+      draft: page.draft,
+    };
+    sessionStorage.setItem(CHAT_KEY, JSON.stringify(saved));
   } catch {
     // Storage is full or blocked: the chat still works, it just does not
     // survive a reload.
   }
-  if (state.chat && changed) {
-    keepable = keep(state.chat, state);
-    changed = false;
-  }
 }
 
 /**
- * Brings back the page's chat after a reload. (A question's comes back with
- * the question.) Returns whether the panel was open, for AskAIRoot to reopen
- * it.
+ * Brings back the page's chat after a reload. An answer that was still
+ * coming in when the page went away is marked as stopped, since the
+ * stream went with the page. Returns whether the panel was open, for
+ * AskAIRoot to reopen it.
  */
 export function restoreChat(): { open: boolean } | null {
   restored = true;
-  let saved: unknown;
+  let saved: SavedChat | null = null;
   try {
-    saved = JSON.parse(sessionStorage.getItem(CHAT_KEY) ?? "null");
+    saved = JSON.parse(sessionStorage.getItem(CHAT_KEY) ?? "null") as SavedChat | null;
   } catch {
     return null;
   }
-  const chat = reviveChat(saved);
-  if (!chat) return null;
-  if (state.chat === PAGE) set(chat);
-  else away.set(PAGE, { ...emptyChat, ...chat });
-  return { open: Boolean((saved as { open?: boolean }).open) };
+  if (!saved || saved.version !== 1 || !Array.isArray(saved.messages)) return null;
+  const messages = saved.messages.map((message): Message => {
+    if (message.role === "user") {
+      return {
+        ...message,
+        about: message.about ?? null,
+        where: message.where ?? null,
+        whereText: message.whereText ?? null,
+      };
+    }
+    const unfinished = message.state === "thinking" || message.state === "streaming";
+    return {
+      ...message,
+      saved: message.saved ?? null,
+      marks: message.marks ?? null,
+      feedback: message.feedback === "asking" ? "none" : message.feedback,
+      ...(unfinished
+        ? message.text
+          ? { state: "stopped" as const }
+          : {
+              state: "error" as const,
+              error: "The page reloaded before the answer came. Try asking again.",
+            }
+        : {}),
+    };
+  });
+  away.set(PAGE, emptyChat);
+  patchChat(PAGE, {
+    conversationId: saved.conversationId ?? null,
+    messages,
+    question: saved.question ?? null,
+    questionSent: Boolean(saved.questionSent),
+    used: Array.isArray(saved.used) ? saved.used : [],
+    draft: typeof saved.draft === "string" ? saved.draft : "",
+  });
+  if (state.chat === PAGE) away.delete(PAGE);
+  return { open: Boolean(saved.open) };
 }
 
 /* Opening and closing */
@@ -634,15 +655,13 @@ export function newChat(): void {
   set({ ...emptyChat, focusRequest: state.focusRequest + 1 });
 }
 
-/** Clears every chat in this browser, for a reader who signs out or deletes
- *  their account. */
+/** Clears every chat, for a reader who signs out or deletes their account. */
 export function forgetChats(): void {
   for (const controller of controllers.values()) controller.abort();
   controllers.clear();
   away.clear();
-  dropChats();
   newChat();
-  saveNow();
+  saveChat();
 }
 
 export function dismissNotice(): void {
@@ -666,11 +685,6 @@ export function loadStatus(): Promise<void> {
       if (!response.ok) throw new Error(String(response.status));
       const status = (await response.json()) as Status;
       set({ status, statusState: "ready", guestPlayed: guestPlayedToday() });
-      // A question's chat from another account on this browser.
-      if (!isMine(state)) {
-        set(emptyChat);
-        changed = false;
-      }
     } catch {
       // The API is not running (a local `npm run start` without the Worker) or
       // not reachable: the panel says Ask AI is unavailable.
@@ -747,15 +761,17 @@ function setUsage(usage: Usage | null | undefined): void {
   set({ status: { ...state.status, usage } });
 }
 
-/** What goToSignIn keeps for the trip to the sign-in page and back. In the
- *  exam view and the flashcards, the question's own chat keeps it. */
+/** What goToSignIn keeps for the trip to the sign-in page and back. */
 type Resume = {
+  /** The chat it is for. */
+  chat: ChatId;
   question: QuestionAttachment | null;
   quotes: AskState["quotes"];
   draft: string;
   /** The question the panel suggested questions for. */
   target: QuestionAttachment | null;
-  place: Place;
+  /** Null in the exam view and the flashcards, which keep their own. */
+  place: Place | null;
 };
 
 /** Where the reader was on the page: the question the panel suggested
@@ -763,7 +779,8 @@ type Resume = {
  *  the page they had scrolled. */
 type Place = { id: string; top: number } | { y: number };
 
-function placeOnPage(): Place {
+function placeOnPage(): Place | null {
+  if (getAskScreen()) return null;
   const root = state.target ? document.getElementById(state.target.id) : null;
   return root
     ? { id: state.target!.id, top: root.getBoundingClientRect().top }
@@ -819,20 +836,16 @@ export function onLeaveToSignIn(keep: () => void): () => void {
  *  with the panel open, what they had attached, and the page where it was. */
 export function goToSignIn(page: "sign-in" | "sign-up"): void {
   for (const keep of [...leaving]) keep();
-  saveNow();
-  const resume: Resume | null =
-    state.chat === PAGE
-      ? {
-          question: state.question,
-          quotes: state.quotes,
-          draft: state.draft,
-          target: state.target,
-          place: placeOnPage(),
-        }
-      : null;
+  const resume: Resume = {
+    chat: state.chat,
+    question: state.question,
+    quotes: state.quotes,
+    draft: state.draft,
+    target: state.target,
+    place: placeOnPage(),
+  };
   try {
-    if (resume) sessionStorage.setItem(RESUME_KEY, JSON.stringify(resume));
-    else sessionStorage.removeItem(RESUME_KEY);
+    sessionStorage.setItem(RESUME_KEY, JSON.stringify(resume));
   } catch {
     // Without storage the panel still opens, just without the attachments.
   }
@@ -871,7 +884,11 @@ export function resumeAfterSignIn(): void {
     sessionStorage.removeItem(RESUME_KEY);
     if (saved) {
       const resume = JSON.parse(saved) as Partial<Resume>;
-      set({
+      const id = resume.chat ?? PAGE;
+      // A question's chat, which starts over, may be here before the question
+      // is on screen.
+      if (id !== state.chat && !away.has(id)) away.set(id, emptyChat);
+      patchChat(id, {
         question: resume.question ?? null,
         questionSent: false,
         quotes: Array.isArray(resume.quotes) ? resume.quotes : [],
@@ -1279,6 +1296,7 @@ export async function ask(input: {
     });
   } catch {
     if (abort.signal.aborted) return;
+    finish();
     withdraw({
       kind: "error",
       message: "Ask AI could not be reached. Check your connection and try again.",
