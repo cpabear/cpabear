@@ -32,7 +32,7 @@ A staff accountant has drafted Schedule M-1 for Tamsin Ridge Manufacturing. [n] 
 # Know where everything is before you start
 [left 68]
 shot exam-view.png
-- @exh (until@open) box 38,400,1912,208 ;; 1 beside
+- @exh (until@open) box 38,400,1912,208 ;; 1
 - @open (until@colb) box 2008,228,940,1404 ;; 1
 - @colb (until@colc) box 1074,1090,280,586 ;; 2
 - @colc box 1354,1090,360,586 ;; 3

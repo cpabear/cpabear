@@ -577,10 +577,10 @@ const BLOCKS = {
     const w = Number(o.w ?? Math.min(width, 1600));
     const k = w / pw;
     return `<div class="shot" style="width:${px(w)};height:${px(ph * k)}"${fx(t)}><img src="${basename(file)}" alt="" />${items.map((item, n) => {
-      // A box is numbered in order, or takes the number of the line it goes with, or none: box 100,200,300,80 ;; 2 (;; 2 beside sets it at the left)
-      const m = /^(box|fill)\s+([\d.]+),([\d.]+),([\d.]+),([\d.]+)(?:\s*;;\s*(\d+|none)\s*(beside)?)?$/.exec(item.rest);
+      // A box is numbered in order, or takes the number of the line it goes with, or none: box 100,200,300,80 ;; 2
+      const m = /^(box|fill)\s+([\d.]+),([\d.]+),([\d.]+),([\d.]+)(?:\s*;;\s*(\d+|none))?$/.exec(item.rest);
       if (!m) return fail(`${scene.id}: a part of a picture should read "box x,y,width,height": ${item.rest}`), "";
-      return `<div class="bx${m[1] === "fill" ? " fillbx" : ""}" style="left:${px(m[2] * k)};top:${px(m[3] * k)};width:${px(m[4] * k)};height:${px(Math.min(m[5], ph - m[3] - 4) * k)}"${fx(item.time ?? t + 1, "fade")}${item.flags.until ? ` data-out="${item.flags.until.toFixed(3)}"` : ""}>${m[1] === "box" && m[6] !== "none" ? `<b${m[7] ? ` class="by"` : ""}>${m[6] ?? n + 1}</b>` : ""}</div>`;
+      return `<div class="bx${m[1] === "fill" ? " fillbx" : ""}" style="left:${px(m[2] * k)};top:${px(m[3] * k)};width:${px(m[4] * k)};height:${px(Math.min(m[5], ph - m[3] - 4) * k)}"${fx(item.time ?? t + 1, "fade")}${item.flags.until ? ` data-out="${item.flags.until.toFixed(3)}"` : ""}>${m[1] === "box" && m[6] !== "none" ? `<b>${m[6] ?? n + 1}</b>` : ""}</div>`;
     }).join("")}</div>`;
   },
   svg: (args, items, t, width, raw) => {

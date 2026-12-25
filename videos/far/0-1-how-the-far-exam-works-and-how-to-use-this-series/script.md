@@ -71,7 +71,7 @@ You get four hours, and the questions come in five groups, called testlets. [t1]
 ```screen
 # A simulation is a small job with documents
 shot exam-view.png w=1080
-- @ex box 36,396,1920,216 ;; 1 beside
+- @ex box 36,396,1920,216 ;; 1
 - @doc box 2006,226,944,1406
 - @task box 122,1218,1728,482
 small @note CPA Bear's practice screen. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.

@@ -27,10 +27,10 @@ Loxley Coatings makes industrial paint, and it had a rough year. Here's what it 
 # The draft note is the task
 [left 68]
 shot exam-view.png
-- @exh (until@open) box 36,400,1916,206 ;; 1 beside
+- @exh (until@open) box 36,400,1916,206 ;; 1
 - @open (until@task) box 2008,228,940,1404 ;; 1
 - @task (until@pass) box 184,1068,1580,624 ;; 2
-- @pass box 182,1264,1584,116 ;; 3 beside
+- @pass box 182,1264,1584,116 ;; 3
 [right]
 list numbers
 - @exh Three exhibits ;; Letter, memo, and entries
@@ -41,9 +41,9 @@ small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, o
 --- @close
 # Keep it, delete it, or replace it
 shot choices.png w=1240
-- @orig (until@del) box 24,314,1522,58 ;; 1 beside
-- @del (until@rest) box 24,376,1522,58 ;; 2 beside
-- @rest box 24,438,1522,184 ;; 3 beside
+- @orig (until@del) box 24,314,1522,58 ;; 1
+- @del (until@rest) box 24,376,1522,58 ;; 2
+- @rest box 24,438,1522,184 ;; 3
 ```
 
 This is the simulation, in our practice exam view. It's linked below the video. [exh] There are three exhibits. [open] The one to know best is this letter from Loxley's lawyers. The others are a memo from management, and the entries you just saw. [task] In part 1, you correct the draft note. [pass] The underlined passages are the ones to check, and there are eight. [close] Click one, and you get a list. [orig] You can keep the original, [del] delete it, [rest] or pick a better one. Below the note, there's a part 2, with two journal entries.

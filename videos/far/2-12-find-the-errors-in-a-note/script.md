@@ -31,10 +31,10 @@ Ashgrove Specialty Foods makes soups and sauces. It buys its jars from a company
 # The draft is the task
 [left 68]
 shot exam-view.png
-- @exh (until@open) box 40,404,1908,150 ;; 1 beside
+- @exh (until@open) box 40,404,1908,150 ;; 1
 - @open (until@task) box 2008,228,940,1404 ;; 1
 - @task (until@pass) box 184,972,1580,720 ;; 2
-- @pass box 192,1566,1512,94 ;; 3 beside
+- @pass box 192,1566,1512,94 ;; 3
 [right]
 list numbers
 - @exh Two exhibits ;; A policies manual and an email
@@ -45,9 +45,9 @@ small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, o
 --- @close
 # Click a passage, and pick from the list
 shot choices.png w=1330
-- @orig (until@del) box 24,228,1522,58 ;; 1 beside
-- @del (until@rest) box 24,290,1522,58 ;; 2 beside
-- @rest box 24,352,1522,186 ;; 3 beside
+- @orig (until@del) box 24,228,1522,58 ;; 1
+- @del (until@rest) box 24,290,1522,58 ;; 2
+- @rest box 24,352,1522,186 ;; 3
 ```
 
 Here it is, in our practice exam view. It's linked below the video. [exh] There are two exhibits. One is the company's policies manual, and the other is that email. [open] They open beside the task. [task] The task is the draft itself, Note 1 and Note 9. [pass] The underlined parts are the passages you check. [close] Click one, and you get a list like this. [orig] The first choice keeps the passage as it is. [del] The second one deletes it. [rest] The others replace it. So "leave it alone" is a real answer, and so is "take it out."

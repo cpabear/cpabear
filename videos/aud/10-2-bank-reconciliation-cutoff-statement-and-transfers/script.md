@@ -30,7 +30,7 @@ Kirkwhistle makes toys, and this is its bank reconciliation. [bank] The balance 
 # Four exhibits, and four parts
 [left 68]
 shot exam-view.png
-- @exh (until@open) box 38,400,1912,208 ;; 1 beside
+- @exh (until@open) box 38,400,1912,208 ;; 1
 - @open (until@cells) box 2010,231,936,1308
 - @cells box 844,1116,1000,408
 [right]

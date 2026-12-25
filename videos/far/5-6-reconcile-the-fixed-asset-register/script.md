@@ -25,7 +25,7 @@ Farrowgate Packaging keeps two records of its machines. The general ledger has t
 # Two records, and the documents behind them
 [left 68]
 shot exam-view.png
-- @exh (until@open) box 36,400,1916,206 ;; 1 beside
+- @exh (until@open) box 36,400,1916,206 ;; 1
 - @open (until@task) box 2008,228,940,1404 ;; 1
 - @task (until@cells) box 160,640,1640,520 ;; 2
 - @cells box 834,1334,1000,344 ;; 3

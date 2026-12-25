@@ -226,8 +226,8 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 .ans b { display: block; font-weight: inherit; } .ans .sub { display: block; }
 
 /* A picture of the site or the exam view, with boxes drawn over it */
-.shot { position: relative; align-self: center; border-radius: 10px; box-shadow: 0 6px 34px rgb(28 30 33 / 14%); } .shot img { display: block; width: 100%; border-radius: 10px; } .shot .bx { position: absolute; border: 3px solid var(--green); border-radius: 8px; } /* Its number hangs outside the corner, or beside a thin box, clear of what the box points at */
-.shot .bx b { position: absolute; left: -28px; top: -28px; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: var(--green); color: #ffffff; font-size: 23px; font-weight: 600; line-height: 1; letter-spacing: 0; } .shot .bx b.by { left: -40px; top: calc(50% - 19px); }
+.shot { position: relative; align-self: center; border-radius: 10px; box-shadow: 0 6px 34px rgb(28 30 33 / 14%); } .shot img { display: block; width: 100%; border-radius: 10px; } .shot .bx { position: absolute; border: 2px solid var(--green); border-radius: 8px; } /* Its number hangs outside the corner, far enough to the left to stay clear of the exam's previous arrow */
+.shot .bx b { position: absolute; left: -37px; top: -23px; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: var(--green); color: #ffffff; font-size: 23px; font-weight: 600; line-height: 1; letter-spacing: 0; }
 .shot .bx.fillbx { border: 0; background: rgb(0 171 79 / 18%); }
 /* A picture, and the marked place that waits for one */
 .picture { flex: none; } .row:has(> .col > .picture:only-child) { align-items: center; } .picture img { display: block; width: 100%; height: 100%; object-fit: contain; }
