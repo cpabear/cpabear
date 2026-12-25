@@ -3,45 +3,45 @@
   "hash": "83881df6922d",
   "answers": [
     {
-      "id": "TBS-ISC-00007.tbs-concept.v1",
+      "id": "TBS-ISC-00007.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Each kind of test answers a different question, and test results are only as good as the controls around them.\n\n- **Unit, integration, system.** One component, components working together, then the whole system against its specifications.\n- **Regression.** Old tests rerun to show nothing broke.\n- **User acceptance.** The business checks the change against criteria agreed before it was built.\n- **Conversion.** Parallel runs old and new side by side. Pilot uses the new one for one group first.\n- **Environments.** Test should mirror production, mask sensitive data, and keep developers from changing production directly.\n\nHere, label each step by what it checks, and test each memo item against these safeguards. See [Types of Testing](/isc/information-systems/change-management#types-of-testing).",
+      "text": "Testing gives evidence that a change is ready, but the evidence is only as good as its conditions. Two things matter: what each test compares, and whether the environment, the people, and the timing let you trust the result.\n\n- **Unit testing.** One component on its own, usually by the developer.\n- **Integration testing.** Components working together, with attention to what passes from one to the next.\n- **System testing.** The complete system against its specifications.\n- **Regression testing.** Earlier tests run again, to see whether the change broke something that used to work.\n- **User acceptance testing.** The business checks that the change does what it needs. IT cannot answer that for the business.\n- **Conversion.** In a parallel conversion, the old and new methods process the same work and are compared. In a pilot, one group or location goes first.\n- **Environments.** Staging should mirror production, or a pass there proves less. Real data may be copied into it only once the sensitive fields are masked. Developers should have no direct way to change production, and someone else moves the tested version there.\n- **Acceptance criteria.** The business owner agrees to them when the change is requested. Criteria written after the build tend to describe whatever was built.\n\nFor Calloway, ask what each step of the test plan compares its results with. For the memo, compare the dates, software versions, access rights, and people with these safeguards. Some items describe a sound practice. See [Types of Testing](/isc/information-systems/change-management#types-of-testing).",
       "followups": [
-        "How do integration and system testing differ?",
-        "When should acceptance criteria be written?",
-        "Why should production data be masked in testing?"
+        "When is a phased conversion a good choice?",
+        "What is a direct cutover, and why is it risky?",
+        "What does a post-implementation review ask?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00007.tbs-steps.v1",
+      "id": "TBS-ISC-00007.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Step 1 (first table, B2).** In the Release R-14 Test Plan, the developer tests the rebate calculation alone, so it is Unit testing.\n2. **Step 2 (B3).** It follows a rebate from billing into receivables and the ledger: Integration testing.\n3. **Step 3 (B4).** The full billing cycle is checked against the functional specification: System testing.\n4. **Step 4 (B5).** Old cases are rerun to confirm existing billing still works: Regression testing.\n5. **Step 5 (B6).** The business owner and billing clerks run acceptance cases: User acceptance testing.\n6. **Step 6 (B7).** Spreadsheet and module both calculate, then are compared: Parallel conversion.\n7. **Memo item 1 (second table, B2).** The IT Environment Notes say a script masks sensitive fields before loading, so there is No weakness.\n8. **Memo item 2 (B3).** Staging runs version 11 and production 12: The test environment does not mirror production.\n9. **Memo item 3 (B4).** Senior developers hold standing update rights to live data: Developers can change production directly.\n10. **Memo item 4 (B5).** The criteria were written September 30, after the September 25 build, from the module's own results: Acceptance criteria were set after the change was built.\n11. **Memo item 5 (B6).** A non-developer deploys the same package that passed staging: No weakness.",
+      "text": "1. **Step 1 (first table, B2).** The Release R-14 Test Plan has the developer feed purchase totals into the calculation alone, in development. One component by itself is **Unit testing**.\n2. **Step 2 (B3).** It follows a rebate from billing into receivables and on to the general ledger. Checking the hand-offs between modules is **Integration testing**.\n3. **Step 3 (B4).** The whole billing cycle runs from order entry to statements, and the results are compared with every requirement in the functional specification: **System testing**.\n4. **Step 4 (B5).** The 340 cases come from earlier releases, and none involves rebates. They show whether existing billing still works: **Regression testing**.\n5. **Step 5 (B6).** The business owner and two billing clerks run the acceptance cases, and she records the result: **User acceptance testing**. Step 3 used the QA team and the specification. This one uses the users and their own criteria.\n6. **Step 6 (B7).** For two months, every customer's rebate is calculated in the old spreadsheet and in the new module, and the two are compared: **Parallel conversion**. A pilot would move only some customers or one location first.\n7. **Memo item 1 (second table, B2).** The IT Environment Notes say that a script replaces names, bank accounts, and tax numbers before the copy is loaded. Production data may be used for testing once it is masked: **No weakness**.\n8. **Memo item 2 (B3).** Production has run version 12 since July, and staging is still on version 11. A change could pass on one and fail on the other: **The test environment does not mirror production**.\n9. **Memo item 3 (B4).** Two developers hold standing rights to update the live billing data without a ticket: **Developers can change production directly**. Good intentions do not cure this. An urgent fix should go through a temporary, logged emergency account.\n10. **Memo item 4 (B5).** The build was finished on September 25 and the criteria were written on September 30, from the amounts the module itself had calculated. A test against them can only pass. Choose **Acceptance criteria were set after the change was built**. The business owner wrote them, so the choice about IT signing off does not fit.\n11. **Memo item 5 (B6).** The release manager writes no code and moves the same build package that passed in staging, after acceptance: **No weakness**.",
       "followups": [
-        "Why isn't step 6 a pilot conversion?",
-        "What should developers use for urgent production fixes?",
-        "Why does a version mismatch weaken test results?"
+        "What should Calloway do about R-14's acceptance criteria now?",
+        "Why is parallel conversion the most expensive method?",
+        "Should R-14 be tested again after staging is upgraded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00007.tbs-exhibits.v1",
+      "id": "TBS-ISC-00007.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Release R-14 Test Plan.** Classify each step by what is tested, who performs it, and what the results are compared with. For step 6, note whether old and new methods both run, and for whom. The change request and build dates also matter for the memo.\n\n**IT Environment Notes.** Each of the first five numbered items is one row of the second table. Check each against who can change production, what data reaches staging, how staging compares with production, and when and by whom acceptance criteria were set. Item 6 has no row, so you can skip it.",
+      "text": "**Release R-14 Test Plan.** This is for the first table, one step for each row.\n\n- **Activity.** Ask two things of each step: how much of the system is involved, and what the results are compared with (tier rules, the next module, a specification, earlier results, or the business's own criteria).\n- **Performed by.** Developers, a QA team, and business users each have a level of testing that belongs to them. Use this to check your choice.\n- **Environment.** Five steps come before go-live. The sixth runs in production, so think about conversion and not testing. Ask how many customers it covers and what happens to the old method meanwhile.\n- **The dates at the top.** Keep them for the memo, where one item depends on the order of events.\n\n**IT Environment Notes.** This is for the second table. Expect both sound practices and weaknesses.\n\n- **Item 1.** Find what happens to the sensitive fields, and whether it happens before or after the data reaches staging.\n- **Item 2.** Compare the two versions, and think about what a passed test in staging is meant to prove.\n- **Item 3.** Ask who holds the rights, for how long, and whether a ticket is needed. Weigh the reason given against the rule.\n- **Item 4.** Set the date beside the dates in the test plan, and note where the listed amounts came from. Check also who wrote them, because one choice concerns that.\n- **Item 5.** Ask whether the person who moves the release could have written it, and whether what is moved is what was tested.\n- **Item 6.** The servers and the nightly backup change no answer.",
       "followups": [
-        "What is user acceptance testing?",
-        "How should test and production environments compare?",
-        "Who should move changes into production?"
+        "What does a rollback procedure do?",
+        "What does version control add to change management?",
+        "Which data conversion totals should be compared?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00007.tbs-concept": 1,
-    "TBS-ISC-00007.tbs-steps": 1,
-    "TBS-ISC-00007.tbs-exhibits": 1
+    "TBS-ISC-00007.tbs-concept": 2,
+    "TBS-ISC-00007.tbs-steps": 2,
+    "TBS-ISC-00007.tbs-exhibits": 2
   }
 }

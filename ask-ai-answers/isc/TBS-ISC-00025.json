@@ -3,45 +3,45 @@
   "hash": "e47a6ff38fc6",
   "answers": [
     {
-      "id": "TBS-ISC-00025.tbs-concept.v2",
+      "id": "TBS-ISC-00025.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Controls can be classified two ways: by when they act relative to a security event, and by what they are made of.\n\n- **Preventive** controls stop an event from happening.\n- **Detective** controls find an event after or while it happens.\n- **Corrective** controls limit the damage and restore a clean state.\n- **Administrative** controls are policies, procedures, and actions by people.\n- **Physical** controls protect places and equipment.\n- **Technical** controls are built into technology.\n\nMany controls can serve more than one purpose. Here, classify each by what its matrix description emphasizes. See [Preventive, Detective, and Corrective Controls](/isc/security/mitigation#preventive-detective-and-corrective-controls).",
+      "text": "A control can be described in two independent ways: when it acts compared with a security event, and what it is made of. Knowing one tells you nothing about the other, so answer the two questions separately.\n\n**When does it act?** Think of protecting a building from fire. Rules about storing fuel keep a fire from starting, an alarm tells you that there is one, and sprinklers limit the damage.\n\n- **Preventive.** It stops the event before it happens.\n- **Detective.** It discovers that an event is happening or has happened, so that someone can act on it. Discovering is all it does: the harm may already have begun.\n- **Corrective.** It acts on an event that has been found, limits the harm, and brings things back to normal.\n\n**What is it made of?**\n\n- **Administrative.** Policies, procedures, and the work of people, such as security training.\n- **Physical.** Protection of places and equipment, such as a locked door or a guard.\n- **Technical.** Built into hardware or software, such as encryption. It works without someone performing it each time.\n\nDecide by who or what does the work, not by the tools or information used along the way.\n\nThe classes help an audit committee see balance. A company with only preventive controls may never learn that one has failed, and a company with only technical controls depends on people it has not trained.\n\nMany controls serve more than one purpose. The description decides which one counts: look for what sets the control off and what it does next, rather than going by its name or by what such tools can do in general.\n\nFor Quarry Hill, apply both questions to the wording of each control in the matrix. See [Preventive, Detective, and Corrective Controls](/isc/security/mitigation#preventive-detective-and-corrective-controls).",
       "followups": [
-        "How do intrusion prevention and intrusion detection systems differ?",
         "What is defense in depth?",
-        "Is an access review administrative or technical?"
+        "When does a patch act as a preventive control?",
+        "What must happen before a log detects anything?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00025.tbs-steps.v1",
+      "id": "TBS-ISC-00025.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Intrusion prevention (C-02; B2, C2).** It sits inline and drops bad traffic before it reaches systems, so its primary purpose is Preventive. It is a device built into the network, so its type is Technical.\n2. **Account comparison (C-04; B3, C3).** It finds, after the fact, active accounts that have no matching employee, so it is Detective. The IT security analyst performs it as a procedure, so it is Administrative, although it uses system lists.\n3. **Dock cameras (C-05; B4, C4).** The footage is reviewed after a shortage to find out what happened, so it is Detective. Cameras watch a physical area, so they are Physical.\n4. **Anti-malware response (C-06; B5, C5).** It acts on malware already running, isolating the laptop and quarantining files, so it is Corrective. The software does this itself, so it is Technical.\n5. **Background checks (C-08; B6, C6).** They screen people before they get access, so they are Preventive. They are a personnel procedure, so they are Administrative.",
+      "text": "1. **C-02, intrusion prevention system (B2, C2): Preventive, Technical.** The matrix says that it sits inline and drops matching traffic before it reaches internal systems. It stops the attack on its way in, so it is preventive. A system that only watched and raised an alert would be detective. It is a device in the network that works by itself, so it is technical.\n2. **C-04, comparison of accounts with HR's roster (B3, C3): Detective, Administrative.** The monthly comparison finds active accounts with no matching employee. By then such an account already exists, perhaps for weeks, so the control discovers the problem and does not stop it. The IT security analyst carries it out as a procedure. The lists come from systems, which makes technical tempting, but the control is the person's review.\n3. **C-05, loading dock cameras (B4, C4): Detective, Physical.** The facilities manager looks at the footage when a count shows a shortage, so the purpose is to find out what happened after goods are gone. Cameras in plain view may discourage a thief, but the description does not stress that, and the director's email says to go by the purpose it emphasizes. Cameras watch over a place, so they are physical, like guards and locked doors.\n4. **C-06, anti-malware isolation (B5, C5): Corrective, Technical.** Anti-malware software can prevent, detect, and correct, which makes this the row to read most closely. The description starts when malware is already running. The software then disconnects the laptop and quarantines the files, which limits the damage and starts the return to a clean state. It does this without a person, so it is technical.\n5. **C-08, background checks (B6, C6): Preventive, Administrative.** The check is finished before the first day of anyone who will have access to customer financial data. It keeps a risky person from ever getting that access, so it is preventive. It is a personnel procedure that HR carries out, so it is administrative.",
       "followups": [
-        "Why is the camera review not classified as preventive?",
-        "What would make a firewall a detective control?",
-        "What are examples of corrective controls?"
+        "How would the nightly ERP backup, C-07, be classified?",
+        "What should happen to access when someone changes jobs?",
+        "What is the main risk of an intrusion prevention system?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00025.tbs-exhibits.v1",
+      "id": "TBS-ISC-00025.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Information Security Control Matrix.** Use the Description of C-02, C-04, C-05, C-06, and C-08. For each, ask when it acts compared with a security event, and whether a person, a physical device, or technology performs it. Owner and Frequency help show who does the work, but timing and method decide. You can skip C-01, C-03, and C-07.\n\n**Email from Internal Audit Director.** It defines the two classifications and tells you to use the purpose each description emphasizes when a control serves several. The count of 31 controls and last year's documentation review change no choice.",
+      "text": "**Information Security Control Matrix.** This has the facts for both columns of the response table. The task asks about C-02, C-04, C-05, C-06, and C-08. The other three controls change no answer, although they are useful practice.\n\n- **Description.** This matters most. Look for the words that place the control in time, such as \"before,\" \"when,\" and \"whenever,\" and ask whether the unwanted event has happened by then. Next look at the verb: does the control block, find, or repair? For the type, ask what does the work: a person following a procedure, something that guards a place, or a device or program acting by itself.\n- **Owner.** This names who is responsible. It can mislead, because every control has an owner, whatever its type.\n- **Frequency.** This is a clue to how the control operates, but it does not decide either column. Compare it with the description before you rely on it.\n\n**Email from Internal Audit Director.** This sets the rules for the classification.\n\n- It names the two sets of classes and says that the first goes by when a control acts relative to a security event.\n- It says what to do when a control serves more than one purpose. Apply that to any control you could argue two ways: find the purpose that the matrix description stresses, and set aside what the control might also do.\n- The audit committee's question explains why the work is being done. It does not suggest what any answer should be.\n- The total of 31 controls, last year's review, and the May meeting change no answer.",
       "followups": [
-        "What makes a control detective rather than preventive?",
-        "What are technical controls?",
-        "What are administrative controls?"
+        "What does anomaly-based detection add to signatures?",
+        "Why do two identical firewalls add little protection?",
+        "Which controls does endpoint security include?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00025.tbs-concept": 2,
-    "TBS-ISC-00025.tbs-steps": 1,
-    "TBS-ISC-00025.tbs-exhibits": 1
+    "TBS-ISC-00025.tbs-concept": 3,
+    "TBS-ISC-00025.tbs-steps": 2,
+    "TBS-ISC-00025.tbs-exhibits": 2
   }
 }

@@ -3,45 +3,45 @@
   "hash": "50558ddb4974",
   "answers": [
     {
-      "id": "TBS-ISC-00034.tbs-concept.v2",
+      "id": "TBS-ISC-00034.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Keep records as long as the retention schedule requires, then dispose of them, unless a legal hold covers them.\n\n- **Retention period.** Count from the starting event the schedule names, such as termination or the message date.\n- **Legal hold.** It overrides the schedule until released. Then the records return to the schedule.\n- **Over-retention.** Keeping data longer than needed only adds risk.\n- **Protect by design.** Collect only what the purpose needs, encrypt data in transit, and dispose of media with a method that works for that media.\n\nEach report item turns on a date and a possible hold, and each observation on where the data is exposed. See [Legal Holds](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#legal-holds).",
+      "text": "Records can be kept too long as well as destroyed too soon. A retention schedule sets the right moment for each class, and a legal hold is the one thing that overrides it.\n\n- **Retention period.** It has a length and a starting event, such as the day a position was filled, the end of a fiscal year, or the date of a message. The right length counted from the wrong event gives a wrong date.\n- **After the period ends.** The records should go. Each one that stays is one more that could be breached, and it no longer serves a purpose.\n- **Legal hold.** Once a lawsuit or government inquiry is pending or expected, relevant records must be kept, whatever the schedule says. A hold covers only what it describes: certain people, records, and dates. Automated deletion has to be told to skip them. When counsel releases the hold, the schedule applies again.\n- **Collect.** The safest data is data you never took. Ask for it only when the purpose arises.\n- **Transmit.** Data that travels over the internet needs protection on the way. Protection where it is stored does not help there.\n- **Delete.** Sanitizing a device depends on what it is made of. A magnetic field does nothing to flash memory, and ordinary overwriting cannot reach every block of a solid-state drive.\n\nFor Halvorsen, compute each disposal date yourself, then look for a hold that matches the records and check whether it is still active. For the walkthrough, ask at which stage the data is exposed. See [Legal Holds](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#legal-holds).",
       "followups": [
-        "When must a company place a legal hold?",
-        "Why is keeping old data a risk?",
-        "How should solid-state drives be sanitized?"
+        "Can a person demand erasure of data under a hold?",
+        "Which SOC 2 criteria cover retention and disposal?",
+        "Why shouldn't a legal hold cover everything?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00034.tbs-steps.v2",
+      "id": "TBS-ISC-00034.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **R-2207 applications (B2).** Applications are kept 1 year after the position is filled, which was February 1, Year 4. The period ended February 1, Year 5, and no hold applies. Dispose of them now.\n2. **Personnel files (B3).** The schedule counts 4 years from termination, not hire. These employees left between March and November, Year 2, so their files are due between March and November, Year 6. Retain them because the period has not ended.\n3. **Dorsey calls (B4).** LH-07 is active and covers them, so retain them despite the 90-day limit.\n4. **Pell billing (B5).** The 3 years after fiscal Year 1 ended December 31, Year 4, and LH-08 was released April 30, Year 5. Dispose of them now.\n5. **Access logs (B6).** Logs are kept 13 months, so these were due in February and March, Year 6. Deleting them on May 15, Year 5, is an exception: disposed of before the retention period ended.\n6. **Quinn's email (B7).** LH-09 was active, so deletion was an exception even though the messages were over 2 years old.\n7. **Other recruiter calls (B8).** They were deleted after 90 days with no hold covering them, so there is no exception.\n8. **Application form (second table, B2).** Collect only the data needed for the stated purpose, because Social Security numbers matter only after a conditional offer.\n9. **Emailed reports (B3).** Encrypt the data in transit, because ordinary attachments can be read on the way.\n10. **Retired laptops (B4).** Purge the drives by cryptographic erase. Overwriting misses spare blocks on solid-state drives, and degaussing works only on magnetic media.",
+      "text": "1. **A-1 (first table, B2).** The Records Retention Schedule keeps these applications for 1 year after the position is filled. February 1, Year 4, plus 1 year is February 1, Year 5, and no hold covers them: **Dispose of the records now**.\n2. **A-2 (B3).** The schedule counts 4 years from termination, but the records system counted from the hire date. Employees who left between March and November, Year 2, have files due between March and November, Year 6: **Retain: the retention period has not ended**.\n3. **A-3 (B4).** The 90 days ended long ago. But the Legal Hold Register shows that LH-07 covers exactly these calls and is active: **Retain: an active legal hold covers the records**. Deleting them would destroy evidence.\n4. **A-4 (B5).** Three years after December 31, Year 1, is December 31, Year 4. LH-08 kept the records past that date, but it was released on April 30, Year 5. They went back to a schedule that had already run out: **Dispose of the records now**.\n5. **B-1 (B6).** Logs are kept 13 months, so January and February, Year 5, logs were due in February and March, Year 6. They were deleted on May 15, Year 5: **Exception: disposed of before the retention period ended**. A job that ran by itself is no excuse, because its settings were wrong.\n6. **B-2 (B7).** The messages were more than 2 years old, so the schedule alone allowed deletion. But LH-09 has covered all of A. Quinn's email since January 15, Year 5, and is active: **Exception: disposed of while a legal hold was active**. IT should have exempted the mailbox.\n7. **B-3 (B8).** Each call was deleted at 90 days, as scheduled. LH-07 covers only Dorsey calls from Year 4, and none of these is one: **No exception: disposed of on schedule**.\n8. **Application form (second table, B2).** Every applicant gives a Social Security number, but only about 1 in 12 reaches the background check that needs it. The fault is at collection: **Collect only the data needed for the stated purpose**. Encryption or tighter access would still leave Halvorsen holding numbers it never needed.\n9. **Emailed reports (B3).** Ordinary attachments can be read on their way across the internet: **Encrypt the data in transit**. Encrypting the stored file at Halvorsen would not protect the copy that travels.\n10. **Retired laptops (B4).** Overwriting misses spare blocks on solid-state drives, so a second pass misses them too, and degaussing works only on magnetic media. These drives encrypt everything they store, so destroying the key makes the data unreadable and leaves the laptops fit for resale: **Purge the drives by cryptographic erase**.",
       "followups": [
-        "Why is deleting held email so serious?",
-        "How could Halvorsen send background reports safely?",
-        "What does a cryptographic erase do?"
+        "What should Halvorsen do about Quinn's deleted email?",
+        "How should the records system be corrected?",
+        "What records should support the laptops' disposal?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00034.tbs-exhibits.v1",
+      "id": "TBS-ISC-00034.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Records Retention Schedule.** For each item, find its record class, the period, and the event the period counts from. The paragraph below the table explains how a legal hold and its release affect the schedule.\n\n**Legal Hold Register.** For each item, check whether a hold matches the records by party, person and dates, and whether it has been released as of June 30, Year 5.\n\n**Retention Exception Report.** Section A lists records still kept, and Section B records already deleted. Do not rely on the disposal dates from the records system without checking how they were measured. Compare each deletion date in Section B with the schedule and the holds. The second table's observations appear in the task itself, not in an exhibit.",
+      "text": "**Records Retention Schedule.** This gives the rule for each row of the first table.\n\n- **Record class.** Match each item in the report to one class before you count anything.\n- **Retention period.** Write down two things: the length, and the event it runs from. For billing records you also need the fiscal year-end below the table.\n- **The paragraph below the table.** It says what a hold does, what happens when it is released, and what IT must do when one is issued.\n- **Disposal.** This tells you which deletions run by themselves. It does not decide whether a deletion was right.\n\n**Legal Hold Register.** Use this after you have counted the period.\n\n- **Records covered.** Match people, dates, and kind of record exactly. Two items can look alike when only one fits the description.\n- **Issued and released.** Compare these with June 30, Year 5, for the records still kept, and with the date of deletion for those already gone.\n\n**Retention Exception Report.** This gives the items to judge.\n\n- **Section A.** These records still exist. The disposal date comes from the records system, so check it against the schedule. One row says how the system counted.\n- **Section B.** These records are gone. For each, ask whether the period had ended on the day of deletion, and whether a hold stood in the way.\n- **The number of records.** How many applications, files, or calls there are changes no answer.\n\nThe second table rests on the observations in the task, not on an exhibit. For each one, ask whether the data is exposed when it is collected, sent, or disposed of. For the laptops, note the type of drive and what will happen to them next.",
       "followups": [
-        "What starts each retention period?",
-        "How does a legal hold affect automated deletion?",
-        "What is spoliation of evidence?"
+        "How do the clear, purge, and destroy levels differ?",
+        "What is crypto-shredding in the cloud?",
+        "How do classification levels guide protection?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00034.tbs-concept": 2,
-    "TBS-ISC-00034.tbs-steps": 2,
-    "TBS-ISC-00034.tbs-exhibits": 1
+    "TBS-ISC-00034.tbs-concept": 3,
+    "TBS-ISC-00034.tbs-steps": 3,
+    "TBS-ISC-00034.tbs-exhibits": 2
   }
 }

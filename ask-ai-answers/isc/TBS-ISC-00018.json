@@ -3,45 +3,45 @@
   "hash": "5115c39da2aa",
   "answers": [
     {
-      "id": "TBS-ISC-00018.tbs-concept.v2",
+      "id": "TBS-ISC-00018.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Before testing an extract, prove that it holds every record it should, once, with values that are right.\n\n- **Completeness.** Records and required fields are all present. Compare counts and totals with an independent report, after removing duplicates.\n- **Uniqueness.** Each real item appears once.\n- **Accuracy.** A value agrees with its source document. A wrong value can still pass a range check.\n- **Validity.** A value fits its required format, type, or range.\n- **Consistency and timeliness.** Consistency means systems agree. Timeliness means data is current enough for its use.\n\nMerriton's extract is checked against a payroll register and HR records. See [Data Quality Dimensions](/isc/data-management/#data-quality-dimensions).",
+      "text": "A test is only as good as the data it runs on. If an extract leaves people out or repeats them, a clean result says nothing about the payroll as a whole. So an auditor who did not run the extraction first compares it with something independent, then checks the values inside it.\n\nData quality has separate dimensions, and the right name points to the right fix.\n\n- **Completeness.** Every required record and every required value is present. For records, compare the count and the total with an independent report. Remove duplicates first, because a repeated row can hide a missing one. Then read the parameters, since a filter can leave out people who belong.\n- **Uniqueness.** Each real person or item is recorded once.\n- **Validity.** The value fits its required format, type, and range.\n- **Accuracy.** The value agrees with the real world, as shown by a source document. A value can pass every rule and still be wrong, so an edit check cannot prove accuracy.\n- **Consistency.** The same fact agrees between systems. When it does not, one side is wrong, but the disagreement alone does not say which.\n- **Timeliness.** The data is current enough for its use.\n\nTo choose a dimension, ask what evidence shows the problem: a blank, a repeat, a broken rule, a source document, or another system.\n\nFor Merriton, the amounts turn on the register's count and total, the parameters the payroll manager used, and any repeated rows. The exceptions turn on the dictionary's rules and the follow-up notes. See [Data Quality Dimensions](/isc/data-management/#data-quality-dimensions).",
       "followups": [
-        "What does profiling a data set look for?",
-        "Why compare an extract with a system report?",
-        "What can extract parameters leave out?"
+        "How is a hash total used to check an extract?",
+        "Can two systems agree and both be wrong?",
+        "When does weekly data fail timeliness?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00018.tbs-steps.v1",
+      "id": "TBS-ISC-00018.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Missing employees (first table, B2).** The Extract Transmittal shows 211 rows, but E-2207 appears twice, so there are 210 people. The register shows 214, leaving 4.\n2. **Missing pay (B3).** Remove the duplicate from the extract's total: $1,479,050 - $5,600 = $1,473,450. The register's $1,486,250 - $1,473,450 = $12,800.\n3. **Overpayment (B4).** E-2114's approved rate is $26.00, but $62.00 was paid, over 160 hours: $36.00 × 160 = $5,760.\n4. **Wrong rate (second table, B2).** The rate is inside the allowed range, but it disagrees with the signed change form. That fails Accuracy.\n5. **No department (B3).** Department is a required field, and it was left empty. That fails Completeness.\n6. **November 31 (B4).** November has only 30 days, so this hire date does not exist. That fails Validity.\n7. **Status conflict (B5).** Payroll and HR disagree, and no source yet settles it: Consistency.\n8. **Repeated row (B6).** The register lists E-2207 once, but the extract records the same pay twice. That fails Uniqueness.\n9. **Terminated employees (B7).** Records that belong are absent from the extract: Completeness.",
+      "text": "1. **Missing employees (first table, B2).** The Extract Transmittal reports 211 rows, one for each employee. The Profiling Results show E-2207 twice, so the file covers 211 - 1 = 210 people. The Payroll Register Summary shows 214 paid: 214 - 210 = **4**. Using 211 would give 3, because the duplicate hides one missing person. The HR report confirms four: they ended employment in December, and the Status = Active parameter left them out.\n2. **Their gross pay (B3).** Take the duplicate out of the extract's total: $1,479,050 - $5,600 = $1,473,450. Compare that with the register: $1,486,250 - $1,473,450 = **$12,800**. Subtracting the uncorrected total gives $7,200, which is $12,800 of missing pay less $5,600 counted twice.\n3. **E-2114's overpayment (B4).** The signed form approves $26.00 an hour, and the clerk keyed $62.00. The difference is $36.00, for 160 hours: $36.00 × 160 = **$5,760**.\n4. **The $62.00 rate (second table, B2).** The dictionary allows $15.00 to $95.00, so the rate passes the range check. It is wrong only when compared with the signed form. That fails **Accuracy**, not validity.\n5. **No department (B3).** Department is a required field and it is blank, which fails **Completeness**. That HR knows the answer does not change this, because the value is still missing from the record.\n6. **November 31 (B4).** November has 30 days, so the value breaks the rule that HireDate must be a real date. That fails **Validity**. No source document is needed to see it.\n7. **E-2178's status (B5).** Payroll says Active and HR says Terminated. No document yet shows which is right, so it is too early to call either one inaccurate. What fails is **Consistency**. Follow it up soon, because this person was paid for 160 hours in December.\n8. **E-2207's two rows (B6).** The register lists this employee once and the extract twice. That fails **Uniqueness**.\n9. **The four terminated employees (B7).** They were paid in December and belong in the population, but their rows are absent. Missing records fail **Completeness**, as a missing value does.",
       "followups": [
-        "Why were the terminated employees left out?",
-        "Why is E-2178 worth prompt follow-up?",
-        "What check would refuse an impossible date?"
+        "What if E-2114's rate had been keyed as $620.00?",
+        "What evidence would settle E-2178's status?",
+        "How should the payroll manager rerun the extract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00018.tbs-exhibits.v1",
+      "id": "TBS-ISC-00018.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Extract Transmittal.** Read the three parameters, especially employee type and status, because they decide which employees can be in the file. Take the row count and gross pay for the first table. Note that each row is meant to be one employee.\n\n**Payroll Register Summary.** This is the independent control total for employees paid and gross pay. Use it for the first table and the last exception. The HR terminations report matters for who should be in the file. You can skip hours paid.\n\n**Profiling Results.** Use the dictionary rules and follow-up column for the second table. Check repeated rows before counting employees. For E-2114, take the approved rate, the keyed rate, and the hours.",
+      "text": "**Extract Transmittal.** This describes the file you are testing.\n\n- **The parameters.** For each one, ask whether it could shut out someone who was paid in December. Compare them with the population the audit needs, which is every hourly employee paid that month.\n- **The row count and gross pay.** These are the extract's side of the first two amounts. Before you use them, check the claim that there is one row for each employee.\n- **The salaried payroll.** It is outside this test and changes no answer.\n\n**Payroll Register Summary.** This is the independent side of the comparison, because internal audit ran it from the system.\n\n- **Employees paid and gross pay.** Set each beside the extract's figure, once you have adjusted that figure for anything the profiling found.\n- **HR terminations report.** Use it to explain the difference in the count, and for the last row of the second table. The date of their final pay tells you whether they belong in December.\n- **Hours paid.** The transmittal gives no hours to compare it with, so it changes no answer.\n\n**Profiling Results.** This supplies the overpayment and most of the second table.\n\n- **The dictionary rules.** Test each flagged value against them first. That separates values that break a rule from values that pass it.\n- **The Follow-up column.** Note what kind of evidence it gives for each employee: a signed document, another system, the register, or common knowledge about dates. The kind of evidence helps to name the dimension.\n- **Rate, hours, and the approval form for E-2114.** Take the two rates and the hours for the overpayment. Check that the approved rate was in force for all of December.\n- **Repeated rows.** Note the gross pay on them, because it affects the extract's total as well as its count.",
       "followups": [
-        "What makes a control total independent?",
-        "What are the data quality dimensions?",
-        "Why does a duplicate row matter for totals?"
+        "Why confirm the parameters an extraction used?",
+        "What other control totals could test an extract?",
+        "Which dimension does a stale record fail?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00018.tbs-concept": 2,
-    "TBS-ISC-00018.tbs-steps": 1,
-    "TBS-ISC-00018.tbs-exhibits": 1
+    "TBS-ISC-00018.tbs-concept": 3,
+    "TBS-ISC-00018.tbs-steps": 2,
+    "TBS-ISC-00018.tbs-exhibits": 2
   }
 }

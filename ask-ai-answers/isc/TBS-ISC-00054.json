@@ -3,45 +3,45 @@
   "hash": "0323d167e88b",
   "answers": [
     {
-      "id": "TBS-ISC-00054.tbs-concept.v2",
+      "id": "TBS-ISC-00054.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Data governance gives each data set clear roles and one authoritative source, and measures its quality on separate dimensions.\n\n- **Owner.** A business manager accountable for the data, who approves access and retention.\n- **Steward.** Looks after definitions and data quality day to day.\n- **Custodian.** Runs the technology and carries out the owner's decisions.\n- **Data dictionary.** Records what each field means and allows. One kept by hand must be updated by hand.\n- **Quality.** Completeness asks whether required values are present, and validity whether they fit the required format. Uniqueness asks whether each item is recorded once, and consistency whether systems agree. Accuracy asks whether a value matches the real world, which format rules cannot show.\n\nHere, check the draft against the council's decisions and these principles. See [Data Quality Dimensions](/isc/data-management/#data-quality-dimensions).",
+      "text": "Shared data stays reliable when one person is accountable for it, one system is its source, and someone keeps measuring its quality. Vendor records matter more than most, because one changed bank account sends every later payment to a new place.\n\n- **Owner, steward, custodian.** The owner is a business manager who is accountable for the data and decides who may use it and how long it is kept. The steward looks after definitions and quality day to day. The custodian runs the technology and carries out the owner's decisions. Holding the data on your servers does not make you its owner.\n- **One source.** When each vendor is created in one system and copied to the others, the copies agree. Every exception opens another way in.\n- **Changes that invite fraud.** Someone other than the person who entered the change confirms it, through contact details the company already had, before it takes effect. Details supplied with a request may come from the person committing the fraud.\n- **Data dictionary.** It holds data about the data: what a field means, its type, its allowed values, and its owner. A dictionary built on the database's own catalog updates itself. One kept by hand drifts unless updating it is part of each change.\n- **Quality.** Completeness asks whether required values are present, validity whether they fit the rules, uniqueness whether each item is recorded once, consistency whether systems agree, and accuracy whether the value matches the real world.\n\nFor Fenwick Hollow, compare each sentence with the council's decisions and with how the systems work today, and look for claims that promise more than a control can do. See [The Data Life Cycle](/isc/data-management/#the-data-life-cycle).",
       "followups": [
-        "How can a company test whether data is accurate?",
-        "What does master data management achieve?",
-        "How is an active data dictionary different from a passive one?"
+        "How can a company test whether vendor data is accurate?",
+        "Why keep vendor maintenance apart from invoice processing?",
+        "What does a system catalog record?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00054.tbs-steps.v2",
+      "id": "TBS-ISC-00054.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **\"The controller is the data owner\".** The council named the controller, with those same approvals, so keep it.\n2. **\"The data steward approves requests\".** Approving access is the owner's job. Choose the version where the steward maintains definitions and quality rules and helps correct errors.\n3. **\"The database team, as data custodian, decides\".** A custodian does not decide who gets access. Choose the version where it runs the database and makes changes only after the controller approves.\n4. **\"Vendors are created and changed only\".** This matches the council's single source, so keep it.\n5. **\"When the ERP is unavailable\".** The council allowed no exceptions, so delete it.\n6. **\"A change to a vendor's bank account\".** The council requires a second person to confirm the change before it takes effect. Choose the version where a second AP specialist calls a number already on file, then approves.\n7. **\"The data dictionary records\".** It already lists the metadata a dictionary should hold, so keep it.\n8. **\"Because the data dictionary is generated\".** It is a hand-kept spreadsheet, so choose the version that makes updating it part of every field change.\n9. **\"Because the ERP will require\".** Required fields and format checks cannot make data accurate, so delete it.\n10. **Findings 1 and 2 (response table, B2, B3).** A blank required field fails completeness. One vendor recorded twice fails uniqueness.\n11. **Findings 3 and 4 (B4, B5).** Letters in a ZIP code fail validity. A status that differs between systems fails consistency.\n12. **Finding 5 (B6).** The numbers pass format rules but do not match the bank letters, so accuracy fails.",
+      "text": "1. **\"The controller is the data owner\".** Decision 1 names the controller and gives her these same two approvals. **Keep the original text.** The database team runs the database, which makes it the custodian, not the owner.\n2. **\"The data steward approves requests\".** Approving access belongs to the owner. Choose the version in which the steward **maintains the definitions of the vendor fields and the data quality rules**, reviews the reports, and helps correct errors. She cannot be the one who enters vendor records, because decision 2 gives her display-only access and she reviews the weekly change report.\n3. **\"The database team, as data custodian, decides\".** A custodian carries out decisions about access and does not make them. Choose the version in which the team runs the database, takes backups, and **makes access changes only after the controller approves them**.\n4. **\"Vendors are created and changed only\".** This is decision 4 almost word for word. **Keep the original text.**\n5. **\"When the ERP is unavailable\".** Decision 4 says there are no exceptions, and every version here creates one. **Delete the text.** Buyers already create about 30 vendors a month outside the ERP, which is the practice the council is ending.\n6. **\"A change to a vendor's bank account\".** Decision 5 wants confirmation before the change takes effect. Choose the version in which **a second AP specialist** calls **a phone number already on file** and approves it in the ERP. The similar version fails twice: the same person enters and confirms, and the number comes from the request, which a fraudster may have written.\n7. **\"The data dictionary records\".** Meaning, type, allowed values, source, and owner are what a dictionary should hold. **Keep the original text.** Names and bank accounts are the vendor data itself.\n8. **\"Because the data dictionary is generated\".** The database team lead's email says it is a spreadsheet updated by hand, so it cannot update itself. Choose the version that makes updating it **a required step of every change request**.\n9. **\"Because the ERP will require every field\".** Required fields and format checks make data complete and valid, not accurate. Finding 5 proves it. Both alternatives keep or widen the claim, so **delete the text**.\n10. **Findings 1 and 2 (response table, B2 and B3).** A required tax ID is blank: **Completeness**. One vendor has two numbers: **Uniqueness**.\n11. **Findings 3 and 4 (B4 and B5).** Letters break the format of a ZIP code: **Validity**. The ERP and the procurement system disagree about a vendor's status: **Consistency**.\n12. **Finding 5 (B6).** The numbers pass every rule but differ from the vendors' signed letters: **Accuracy**.",
       "followups": [
-        "Why shouldn't the steward enter vendor records?",
-        "Why call a number already on file?",
-        "What happens when any system can create vendors?"
+        "What if the same specialist entered and confirmed a change?",
+        "How would an active data dictionary change the standard?",
+        "How could the database itself prevent duplicate tax IDs?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00054.tbs-exhibits.v1",
+      "id": "TBS-ISC-00054.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Data Governance Council Decisions.** Check the role passages against decisions 1 to 3. Check the passages on the single source and bank changes against decisions 4 and 5. Read each condition, such as who confirms and which phone number is used.\n\n**Email from Database Team Lead.** Use the first point for the data dictionary passages and the second for the single source passages. You can skip the backup retention and record counts.\n\n**Vendor Master Profiling Results.** Each finding is a row of the response table. Ask whether the problem is a blank, a repeat, a bad format, a disagreement between systems, or a wrong value. Also test the draft's data quality claim against these findings.",
+      "text": "**Data Governance Council Decisions.** This is the yardstick for the draft standard. A passage that departs from it needs a change, however sensible it sounds.\n\n- **Decisions 1 to 3.** For the three role passages, list who approves, who looks after definitions and quality, and who carries out changes. Then check that each passage gives a duty to the right person. Note the kind of access the steward has.\n- **Decision 4.** Read the last sentence closely, and test both single source passages against it.\n- **Decision 5.** Take its conditions one at a time: when the change takes effect, who confirms it, how, and with which phone number. Two of the choices look alike, so compare them word by word.\n- **Decision 6.** It shows who checks the changes, which helps you see who should not also make them.\n\n**Email from Database Team Lead.** This describes how things work now, so use it to test statements of fact in the draft.\n\n- **First point.** It says how the data dictionary is kept and what it lists today. Compare both with the two dictionary passages.\n- **Second point.** It shows what happens when vendors can enter through another system.\n- **Backups and record counts.** They change no answer.\n\n**Vendor Master Profiling Results.** This supplies the response table, one finding for each row, and evidence for the last passage.\n\n- **For each finding.** Ask what shows that something is wrong: a blank, a repeat, a broken format, another system, or a document from outside.\n- **Findings 3 and 5.** Both are about wrong values, so compare them with care. Ask whether a format check in the ERP would have stopped each one.\n- **For the last passage.** Take what the draft promises and look for a finding that the promised checks would not prevent.",
       "followups": [
-        "What is a data custodian?",
-        "What goes into a data dictionary?",
-        "How is data quality measured?"
+        "What does data governance cover?",
+        "Which controls apply when vendor data is destroyed?",
+        "What belongs in the business half of a data dictionary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00054.tbs-concept": 2,
-    "TBS-ISC-00054.tbs-steps": 2,
-    "TBS-ISC-00054.tbs-exhibits": 1
+    "TBS-ISC-00054.tbs-concept": 3,
+    "TBS-ISC-00054.tbs-steps": 3,
+    "TBS-ISC-00054.tbs-exhibits": 2
   }
 }

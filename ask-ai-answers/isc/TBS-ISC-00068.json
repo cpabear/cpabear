@@ -3,45 +3,45 @@
   "hash": "9ef31865e180",
   "answers": [
     {
-      "id": "TBS-ISC-00068.tbs-concept.v2",
+      "id": "TBS-ISC-00068.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A SOC 2 Type 2 examination asks whether controls were suitably designed and operated effectively over the whole period, so that each criterion is met.\n\n- **Deviations.** The methodology's limits decide whether a sample supports a control or needs extending.\n- **Outside findings.** Deviations learned elsewhere are still evaluated and reported.\n- **Design gaps.** A control that can never reach part of the population fails in design, however well it runs.\n- **Other controls.** Another control can make up for a failed one only if it is in the description, was tested and operated effectively, and addresses the same risk in time to meet the commitment.\n\nWrexley's commitment to remove access by the next business day is the yardstick for departures.\n\nSee [Investigating Deviations](/isc/soc-engagements/evaluating-soc-2-controls#investigating-deviations).",
+      "text": "A Type 2 opinion rests on the criterion, not on any one control. The service auditor concludes on each control first, then asks whether all the controls together met the criterion for the whole period.\n\n- **Deviations in a sample.** The methodology fixes in advance how many are too many. One with an isolated cause may be outweighed by more clean items. Past the limit, more testing cannot rescue the control.\n- **Deviations found elsewhere.** A sample estimates the failures no one has seen. It cannot cancel a failure that is already known, so one learned of from another source is evaluated and reported too. A rate, though, describes only the items tested.\n- **Design or operation.** Ask whether the control would have worked if performed perfectly. If it would, the failure lies in how it was operated. If it would not, the design itself is deficient, and each miss is only a symptom.\n- **Another control in its place.** A second control can support the criterion only if it is in the description, was tested and operated effectively, and deals with the same risk in time to meet the commitment. All of these must hold.\n- **No harm done.** Whether a failure led to any damage is not the test. The opinion is about controls, and a year without damage may only be good fortune.\n\nFor Wrexley, the measure for departures is the commitment itself: access ends by the end of the next business day, for employees and contractors alike. Weekends and Wrexley's holidays move that deadline, so work it out for each person before you call anything late. See [Investigating Deviations](/isc/soc-engagements/evaluating-soc-2-controls#investigating-deviations).",
       "followups": [
         "How does an isolated deviation differ from a systematic one?",
-        "Can a criterion be met despite a deviation?",
-        "Does a clean sign-in log show a control worked?"
+        "What is a compensating control?",
+        "When is an opinion adverse rather than qualified?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00068.tbs-steps.v2",
+      "id": "TBS-ISC-00068.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Accounts tested (first table, B2).** Test 1 in Other Evidence had one isolated deviation in 25, so 15 more were tested: 25 + 15 = 40.\n2. **CC6.2-01 rate (B3).** The one deviation is divided by all 40 accounts tested, not only the first 25: 1 ÷ 40 = 2.5%.\n3. **Sample deviations (B4, B5).** Two items in the Termination Sample missed the next business day. In item 5, the last day was Tuesday, March 10, so the deadline was Wednesday, but the accounts were disabled Thursday. In item 15, it was Friday, August 14, so the deadline was Monday, but they were disabled Tuesday. Items 10, 13, 17, and 22 only look late, because holidays moved their deadlines. That is 2 deviations, and 2 ÷ 25 = 8.0%.\n4. **All deviations (B6).** Add the employee internal audit found, who kept access until June 29 instead of June 16: 2 + 1 = 3.\n5. **CC6.2-01 (second table, B2).** One isolated deviation in 25 and none in the next 15 supports it. Choose Operated effectively.\n6. **CC6.2-02 (B3).** Two deviations in the first 25 mean it did not operate effectively.\n7. **Contractors (third table, B2).** They never reach HR records, so no ticket ever opens. Choose a design deficiency.\n8. **Quarterly review (B3).** It is in the description and was tested with no exceptions, but it runs only once a quarter. Choose No, because it cannot remove access by the end of the next business day.\n9. **CC6.2 (B4).** Removal failed for employees, does not cover contractors, and no other control acts in time. Choose Not met.",
+      "text": "1. **CC6.2-01, accounts tested (first table, B2).** The first note in Other Evidence reports one deviation in the first 25: an account created at 10:05 a.m., before its 1:20 p.m. approval. The cause was isolated, so 15 more were tested: 25 + 15 = **40**.\n2. **CC6.2-01, deviation rate (B3).** Divide by all the accounts tested: 1 ÷ 40 = **2.5%**. Using only the first 25 would give 4.0%.\n3. **CC6.2-02, deviations in the sample (B4): 2.** Find each deadline in the Termination Sample.\n   - Item 5: last day Tuesday, March 10, so due Wednesday, March 11. Disabled Thursday.\n   - Item 15: last day Friday, August 14, so due Monday, August 17. Disabled Tuesday.\n   - Items 10, 13, 17, and 22 look late but are on time, because holidays on May 25, July 3, September 7, and November 26 and 27 moved their deadlines.\n4. **CC6.2-02, sample rate (B5).** 2 ÷ 25 = **8.0%**.\n5. **CC6.2-02, deviations to evaluate and report (B6).** Internal audit found an employee who left on Monday, June 15, and kept access until June 29, although the deadline was June 16. It was outside the sample but still counts: 2 + 1 = **3**. The contractors are a separate matter.\n6. **CC6.2-01, conclusion (second table, B2): Operated effectively.** One isolated deviation in 25 and none in the next 15 is what the methodology asks for. The deviation is still reported.\n7. **CC6.2-02, conclusion (B3): Did not operate effectively.** Two deviations in the first 25 settle it, so testing 15 more is not an option.\n8. **Contractor accounts (third table, B2): a design deficiency.** The control starts when HR records a departure, but contractors are in the procurement system, which does not feed HR. No ticket ever opens, however well the identity team works. The commitment names contractors, so they cannot be left out as no exception.\n9. **Quarterly review (B3): No, because a quarterly review cannot remove access by the end of the next business day.** It is in the description and was tested with no exceptions, but it acts too late. Who performs it does not matter.\n10. **CC6.2 (B4): Not met, because access removal failed for employees and does not reach contractors.** The criterion covers removing access as well as granting it, so CC6.2-01 cannot carry it alone. Unused accounts do not change that, and neither would a later fix.",
       "followups": [
-        "Why aren't contractor lapses counted as operating deviations?",
-        "What if only one of the 25 employees had been late?",
-        "Why doesn't the internal audit finding change the rate?"
+        "How should the results entry for CC6.2-02 be worded?",
+        "Which parts of the opinion does the contractor gap affect?",
+        "What opinion follows if only CC6.2 is not met?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00068.tbs-exhibits.v1",
+      "id": "TBS-ISC-00068.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Controls and Methodology.** Use the commitment and the holiday list to set each disabling deadline. The sampling rules drive the account and employee rows of the first table and the conclusions in the second. The last rule is the test for whether the quarterly review can support the commitment.\n\n**Termination Sample.** For each item, find the deadline from the last day worked, allowing for weekends and holidays. Then compare it with the date the accounts were disabled. The total of 64 departures changes no answer.\n\n**Other Evidence.** Note 1 supplies the account creation facts. Decide how note 2's employee and note 3's contractors count, and how a contractor's departure would reach the control. Note 4 is management's argument, so weigh it against the commitment's timing and the methodology.",
+      "text": "**Controls and Methodology.** This holds both the promise and the rules for judging it.\n\n- **Commitment.** Note the deadline, whom it covers, and the list of holidays. You need all three to test a date.\n- **The three controls.** For each, ask what starts it, whom it reaches, and how quickly it acts. Compare the answers with the commitment.\n- **The methodology.** The second rule turns a number of deviations into a conclusion. The third says what to do with deviations found outside the sample. The fourth lists what another control must satisfy, so go through its conditions one at a time.\n\n**Termination Sample.** This gives the count of deviations.\n\n- For every item, work out the next business day after the last day worked, then compare it with the date the accounts were disabled. Do not count calendar days.\n- Slow down at any gap of more than one day. Check whether a weekend or one of the listed holidays falls inside it.\n- The total of 64 departures changes no answer. Rates are based on the items tested.\n\n**Other Evidence.** Each note serves a different part of the task.\n\n- **Note 1.** Use it for both account creation figures and for the conclusion on that control. Read what caused the deviation and what the further testing found.\n- **Note 2.** Work out this employee's deadline as you did for the sample. Then decide which of the figures this person belongs in.\n- **Note 3.** Trace how a contractor's departure would have to reach the control. The number of accounts and the days they stayed active matter less than that path.\n- **Note 4.** This is management's argument, in two parts. Test the first against the fourth rule of the methodology, and ask of the second whether it says anything about how the controls worked.",
       "followups": [
-        "What makes a deviation isolated rather than systematic?",
-        "How are deviations reported in a Type 2 report?",
-        "What does CC6.2 cover?"
+        "Why does the service auditor read internal audit's reports?",
+        "How could the auditor confirm that all 64 departures are listed?",
+        "When can the auditor rely on internal audit's testing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00068.tbs-concept": 2,
-    "TBS-ISC-00068.tbs-steps": 2,
-    "TBS-ISC-00068.tbs-exhibits": 1
+    "TBS-ISC-00068.tbs-concept": 3,
+    "TBS-ISC-00068.tbs-steps": 3,
+    "TBS-ISC-00068.tbs-exhibits": 2
   }
 }

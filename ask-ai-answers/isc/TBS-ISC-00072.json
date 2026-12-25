@@ -3,45 +3,45 @@
   "hash": "f02780a34cdb",
   "answers": [
     {
-      "id": "TBS-ISC-00072.tbs-concept.v1",
+      "id": "TBS-ISC-00072.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A business impact analysis starts with how much harm an outage does over time, and the recovery plan follows from that.\n\n- **Maximum tolerable downtime (MTD).** The longest that a process can be down before the harm is unacceptable. A legal deadline can set it even when the dollar loss is small.\n- **Recovery time objective (RTO).** The target time to have the system back. It can be no longer than the MTD, and it is usually shorter.\n- **Recovery point objective (RPO).** The most data, measured in time, that the company can afford to lose.\n\nA recovery option must meet both the RTO and the RPO, and paying for more speed than that adds cost for nothing. A recovery test then compares actual times with both objectives. Brindlecombe's own standard says how to set each one. See [Business Impact Analysis (BIA)](/isc/information-systems/availability#business-impact-analysis-bia).",
+      "text": "How much to spend on recovery depends on how fast an outage does harm. A business impact analysis measures that harm for each process, and everything else follows: how quickly the system must be back, how much data it may lose, and which arrangement is worth paying for.\n\n- **Maximum tolerable downtime (MTD).** The time a process can be down before the harm becomes unacceptable. The loss often does not grow at a steady rate. It can jump at a certain hour, or speed up once customers or suppliers give up. A deadline set by law can also end the tolerance, even when the dollars are small.\n- **Recovery time objective (RTO).** The target for having the system back. It is set shorter than the MTD, because work that piled up during the outage still has to be cleared.\n- **Recovery point objective (RPO).** The most data, measured in time, that can be lost. It depends on whether staff could enter the lost work again. It says nothing about speed.\n- **Choosing an option.** An option has to meet the RTO and the RPO. Among those that do, the cheapest is enough, since extra speed buys nothing the process needs.\n- **Testing.** Recovery ends when the people who use the system confirm that it works, not when the server starts. A test that never finished gives no result to compare.\n\nBrindlecombe's standard sets its own rule for each step, so apply those rules and not general ones. The amounts turn on where each loss rate changes and on any legal deadline. See [Business Impact Analysis (BIA)](/isc/information-systems/availability#business-impact-analysis-bia).",
       "followups": [
-        "What is the difference between RTO and RPO?",
         "How does a warm site differ from a hot site?",
-        "How often should a recovery plan be tested?"
+        "What does a full interruption test involve?",
+        "How does a continuity plan differ from a recovery plan?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00072.tbs-steps.v1",
+      "id": "TBS-ISC-00072.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Customer orders MTD (B2).** The first 10 hours cost 10 × $8,000 = $80,000. The other $120,000 lasts $120,000 ÷ $15,000 = 8 hours, so the MTD is 10 + 8 = 18 hours.\n2. **Shipping MTD (B3).** By hour 24, the loss is 24 × $1,000 + $80,000 = $104,000, including the plants. The other $96,000 lasts $96,000 ÷ $4,000 = 24 hours, so the MTD is 48.\n3. **Payroll MTD (B4).** The dollar loss alone would allow $200,000 ÷ $400 = 500 hours. The payday set by law would be missed sooner, so the MTD is 72.\n4. **Supplier payments MTD (B5).** The first 240 hours cost $48,000. The other $152,000 lasts $152,000 ÷ $1,900 = 80 hours, so the MTD is 320.\n5. **Recovery options (second table, B2 to B5).** The RTO is half of the MTD: 9, 24, 36, and 160 hours. Take the cheapest option that meets both the RTO and the RPO.\n   - Customer orders can lose only 15 minutes of data, so they need the hot site with continuous replication.\n   - Shipping can lose 4 hours, which rules out the warm site. Choose cloud recovery with hourly copies.\n   - Payroll fits the warm site with backups every 12 hours, because the cold site takes 144 hours.\n   - Supplier payments fit the cold site with nightly backups.\n6. **Customer orders test (third table, B2).** The manager confirmed the system after 8 hours 45 minutes, and 10 minutes of data was lost. It met both the RTO and the RPO.\n7. **Shipping test (third table, B3).** Recovery took 22 hours, but 8 hours of data was lost against an RPO of 4. It missed the RPO only.\n8. **Payroll test (third table, B4).** Confirmation came after 38 hours 40 minutes, past the 36-hour RTO. Only 6 hours of data was lost, so it missed the RTO only.\n9. **Supplier payments test (third table, B5).** The system never started, and the test ended before its RTO. The result is Not shown: the recovery was not completed.",
+      "text": "1. **Customer orders, MTD (first table, B2).** Point 1 of the standard sets the limit at a loss of $200,000. The first 10 hours cost 10 × $8,000 = $80,000. The other $120,000 lasts $120,000 ÷ $15,000 = 8 hours: 10 + 8 = **18**.\n2. **Shipping, MTD (B3).** By hour 24 the loss is 24 × $1,000 = $24,000, plus $80,000 of live plants, or $104,000. The other $96,000 lasts $96,000 ÷ $4,000 = 24 hours: 24 + 24 = **48**. Forgetting the plants gives 68.\n3. **Payroll, MTD (B4).** In dollars alone, the limit would come at $200,000 ÷ $400 = 500 hours. The payday set by law is missed after 72, and the standard takes a legal deadline when it comes sooner: **72**.\n4. **Supplier payments, MTD (B5).** The first 240 hours cost 240 × $200 = $48,000. The other $152,000 lasts $152,000 ÷ $1,900 = 80 hours: 240 + 80 = **320**.\n5. **The RTOs.** Point 2 makes each RTO half of the MTD: 9 hours for orders, 24 for shipping, 36 for payroll, and 160 for supplier payments. Now take the cheapest option that meets the RTO and the RPO.\n6. **Customer orders, option (second table, B2).** Cloud recovery is back in 8 hours but can lose an hour of orders, against an RPO of 15 minutes. Only the **Hot site with continuous replication** meets both.\n7. **Shipping, option (B3).** The warm site is just fast enough at 24 hours, but it can lose 12 hours of data against an RPO of 4. Choose **Cloud recovery with hourly copies**.\n8. **Payroll, option (B4).** The cold site takes 144 hours, far over 36. The next cheapest passes both tests, at 24 hours and 12 hours of data: **Warm site with backups every 12 hours**.\n9. **Supplier payments, option (B5).** The cheapest option is back within 144 hours, under 160, and loses 24 hours at most, which equals the RPO: **Cold site with nightly backups**.\n10. **Customer orders, test (third table, B2).** The Recovery Test Log shows the system running at 9:10 a.m., but card payments failed. The manager confirmed it at 2:45 p.m., 8 hours 45 minutes in and within 9. Orders were recovered to 5:50 a.m., so 10 minutes were lost. **Met both the RTO and the RPO.**\n11. **Shipping, test (B3).** Confirmed on Sunday at 4:00 a.m., after 22 hours, within 24. The backup was from 10:00 p.m. on Friday, 8 hours before the outage, and the RPO is 4. **Missed the RPO only.**\n12. **Payroll, test (B4).** Confirmed on Sunday at 8:40 p.m., after 38 hours 40 minutes, over 36. Six hours of data were lost, under 24. **Missed the RTO only.** The 12:30 p.m. restore does not count, because the tax tables were missing.\n13. **Supplier payments, test (B5).** The system never started, so there is no time and no data loss to measure. The test ended after 50 hours, before the 160-hour RTO had run out. **Not shown: the recovery was not completed.**",
       "followups": [
-        "Why is the RTO set shorter than the MTD?",
-        "Why does recovery time run until the owner confirms the system?",
-        "Why not put every system at the hot site?"
+        "What if shipping could tolerate 12 hours of lost data?",
+        "What should the next test of supplier payments prove?",
+        "How would a larger loss limit change the options?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00072.tbs-exhibits.v1",
+      "id": "TBS-ISC-00072.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Recovery Planning Standard.** Read this first, because every table uses it. Points 1 and 2 define the MTD and the RTO. Point 4 is the rule for choosing an option in the second table. Point 5 says when recovery time starts and stops and how data loss is measured, for the third table.\n\n**Impact Estimates.** This is for the first table. For each process, look for a loss rate that changes after some hours, a one-time loss, and a deadline set by law. The RPO column is for the second and third tables.\n\n**Recovery Options.** This is for the second table. Compare the second column with each RTO and the third column with each RPO. Look at cost only for the options that pass both.\n\n**Recovery Test Log.** This is for the third table. For each system, find the time that its owner confirmed it, not just the time that it was running. Then find the point to which its data was recovered. Compare both with the new objectives, although the options tested are the old ones.",
+      "text": "**Recovery Planning Standard.** Read this first, because every table depends on it.\n\n- **Point 1.** It gives the dollar limit and the one thing that can override it.\n- **Points 2 and 3.** They tell you how to get the RTO from the MTD, and that the RPO is given, not computed.\n- **Point 4.** Note the order of the tests: both objectives first, then cost.\n- **Point 5.** It says when the clock starts and stops, and between which two moments data loss is measured.\n\n**Impact Estimates.** This is for the first table, and its RPO column is for the other two.\n\n- **Loss while the process is down.** For each process, look for an hour at which the rate changes, a loss that happens once, and a deadline set by law. Work out the loss up to each change before you go past it.\n- **The remark about orders.** It explains why that RPO is so short, but you do not need it for any amount.\n\n**Recovery Options.** This is for the second table. Take one process at a time. Compare \"System usable within\" with the RTO you computed, and \"Data lost, at most\" with the RPO. Look at the annual cost only for the options that pass both. The date of the quotes changes no answer.\n\n**Recovery Test Log.** This is for the third table. The arrangements tested are the old ones, but the task compares them with the new objectives.\n\n- **The start.** Every time is measured from the outage on Saturday morning. Several events fall on Sunday, so count the hours with care.\n- **Two kinds of entries.** For each system, separate the entry that says it was running or restored from the one that point 5 cares about.\n- **The recovery point.** Find the moment the recovered data goes back to, and count from there to the outage.\n- **Monday's entry.** Ask whether it gives you anything to measure.",
       "followups": [
-        "What does a business impact analysis estimate?",
-        "What does a recovery site need besides equipment?",
-        "Who should set the recovery objectives for a process?"
+        "Who should be named in a disaster recovery plan?",
+        "What is a tabletop exercise?",
+        "Why might two backups on one site not be enough?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00072.tbs-concept": 1,
-    "TBS-ISC-00072.tbs-steps": 1,
-    "TBS-ISC-00072.tbs-exhibits": 1
+    "TBS-ISC-00072.tbs-concept": 2,
+    "TBS-ISC-00072.tbs-steps": 2,
+    "TBS-ISC-00072.tbs-exhibits": 2
   }
 }

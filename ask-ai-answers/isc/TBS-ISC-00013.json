@@ -3,45 +3,45 @@
   "hash": "088046bfac25",
   "answers": [
     {
-      "id": "TBS-ISC-00013.tbs-concept.v2",
+      "id": "TBS-ISC-00013.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Each kind of data storage, table design, and control fits a particular job in handling data.\n\n- **Storage.** An operational database records transactions as they happen. A data warehouse holds cleaned, integrated history. A data mart is a subset for one function. A data lake keeps raw data in its native format.\n- **Schema.** A star joins the fact table to single dimension tables. A snowflake splits dimensions into sub-tables, which repeats less data but needs more joins.\n- **Grain.** A summary table can be rolled up to coarser levels, never broken down below its own rows.\n- **Life cycle.** Data is checked as it is created or collected, then stored and used. Archival keeps data that is out of active use but still required. Disposition destroys it once its retention period ends.\n\nHere, you match Corvane's plan, schema, and records notes to these ideas. See [Data Storage Types](/isc/data-management/#data-storage-types).",
+      "text": "Data is stored in different places and designs because each use asks for something different. Running the business takes fast, correct updates. Analysis takes large amounts of clean history. Controls differ too, because each one acts at a certain moment in the data's life.\n\n- **Operational database.** It records and updates many small transactions as they happen, with each fact kept in one place. A large report run here would slow down the people entering orders.\n- **Warehouse, mart, and lake.** A warehouse holds cleaned, integrated history from many sources. A mart is a subset of a warehouse for one function. A lake holds raw data of any type in its native format. A warehouse needs its structure before loading, while a lake applies structure only when someone reads the data.\n- **Star and snowflake schemas.** Both put a fact table of measurements among the dimension tables that describe them. In a star, every dimension is a single table. In a snowflake, a dimension is split into linked sub-tables. The trade-off is between repeated data and the number of joins.\n- **Grain.** This is the level of detail that one row represents. Rows can be added up to a coarser level, but a total can never be broken down into detail that was summed away.\n- **Life cycle.** The stages are creation or collection, storage, active use, archival, and disposition. Archived data is still required, although nobody uses it day to day. Data at disposition is no longer needed.\n\nFor Corvane, look at who uses each data set and how raw it is, how the product tables link, what one row of the weekly table stands for, and what each control does to the data. See [Data Storage Types](/isc/data-management/#data-storage-types).",
       "followups": [
-        "When does a data lake apply structure to its data?",
-        "What does the grain of a table mean?",
-        "How is archiving different from a backup?"
+        "How is an archive different from a backup?",
+        "When does ELT suit a company better than ETL?",
+        "Who decides how long data is kept?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00013.tbs-steps.v1",
+      "id": "TBS-ISC-00013.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Sales as they happen (first table, B2).** The Data Platform Plan's POS and web databases process many small transactions, so this is an Operational database.\n2. **Five-year history (B3).** Cleaned, integrated data from four systems for company-wide reporting is a Data warehouse.\n3. **Merchandising (B4).** A smaller subset for one team, loaded from the central repository, is a Data mart.\n4. **Raw files (B5).** Keeping original formats and deciding structure later describes a Data lake.\n5. **Design (second table, B2).** In the Draft Sales Schema, products split into subcategory and category tables, so it is a Snowflake schema.\n6. **Combining them (B3).** One product table means fewer joins. The effect is Faster queries with fewer joins, but category names repeated on many rows.\n7. **Weekly summary (B4).** WeeklyStoreSales has one row per store per week. Stores roll up to regions and weeks to quarters, so it supports Net sales by region for each fiscal quarter.\n8. **SKU check (third table, B2).** In the Records Management Notes, it acts as the sale is entered: Creation or collection.\n9. **Long-term storage (B3).** Older data is still kept, protected, and retrievable, which is Archival.\n10. **Secure deletion (B4).** Destroying data after its retention period is Disposition.",
+      "text": "1. **Sales as they happen (first table, B2).** Paragraph 1 of the Data Platform Plan describes two systems that record about 40,000 small transactions a day and update inventory at once. That is the work of an **Operational database**. A warehouse is loaded in batches and is not edited by its users, so it could not do this job.\n2. **Five years of history (B3).** Paragraph 2 combines four systems, cleans the data before loading it, and serves company-wide reporting. That describes a **Data warehouse**.\n3. **Merchandising (B4).** Paragraph 3 asks for a smaller repository for one team, loaded from the central one. A subset of a warehouse for one function is a **Data mart**.\n4. **Raw files (B5).** Paragraph 4 keeps logs, photos, and recordings in their original formats and leaves their structure for later. That is a **Data lake**. A warehouse would need the structure settled first, which is what the data scientists want to avoid.\n5. **The design (second table, B2).** In the Draft Sales Schema, most dimensions are single tables, which looks like a star. The product dimension decides it: DimProduct refers to DimSubcategory, which refers to DimCategory. A dimension split into linked sub-tables makes this a **Snowflake schema**.\n6. **Combining the product tables (B3).** Today a query by category needs three joins to get from SalesFact to CategoryName. With one product table it needs one, but the category name is written on every product row. Choose **Faster queries with fewer joins, but category names repeated on many rows**. The grain of SalesFact stays at one line of a sale, because only a dimension changed.\n7. **The weekly table (B4).** One row is one store for one fiscal week. DimStore gives each store's region, and each quarter is made of 13 whole weeks, so the rows add up to **Net sales by region for each fiscal quarter**. The other three analyses need a product, a day, or a customer, and those details were summed away before loading.\n8. **SKU check (third table, B2).** Note (a) of the Records Management Notes acts before a sale is accepted. Checking input as data enters belongs to **Creation or collection**.\n9. **Long-term storage (B3).** In note (c), the detail has left active use but is still required, so it is moved, indexed, protected, and kept retrievable. That is **Archival**. \"Storage\" is tempting, but that stage covers data in the repositories the company works from, as in note (b).\n10. **Secure deletion (B4).** In note (d), the retention period has ended and the data is destroyed, with a certificate to prove it. That is **Disposition**.",
       "followups": [
-        "Why can't the weekly table show sales by category?",
-        "Why keep operational and analytical work separate?",
-        "What controls belong to the disposition stage?"
+        "Could the weekly table show net sales by state?",
+        "What if a lawsuit involved sales detail due for deletion?",
+        "What would adding a product key to the weekly table change?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00013.tbs-exhibits.v1",
+      "id": "TBS-ISC-00013.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Data Platform Plan.** Use paragraphs 1 to 4 for the first table. In each, look at who uses the data, whether it is cleaned or raw, how broad it is, and when its structure is decided. You can skip the cost in paragraph 5.\n\n**Draft Sales Schema.** This is for the second table. Follow how the product tables link to one another. For the weekly table, check what one row stands for and which columns it has, then what the dimension tables can add. The note on the fiscal calendar matters here.\n\n**Records Management Notes.** Only notes (a), (c), and (d) are asked about. For each, ask what is happening to the data at that moment. You can skip notes (b) and (e).",
+      "text": "**Data Platform Plan.** This is for the first table, with one paragraph for each row.\n\n- **Paragraph 1.** Look at how the data arrives, how often it changes, and what has to be updated at the same moment.\n- **Paragraph 2.** Note the number of sources, what is done to the data before it is loaded, how much history is kept, and how widely it is used.\n- **Paragraph 3.** Compare its scope with that of paragraph 2, and check where its data comes from.\n- **Paragraph 4.** Note the kinds of files, the format they are kept in, and when their structure will be decided.\n- **Paragraph 5.** The cost and the budget change no answer.\n\n**Draft Sales Schema.** This is for the second table.\n\n- **The notes on the product tables.** Follow each dimension table back to SalesFact. Does it join directly, or through another table? For the question about combining tables, count the joins and the places a category name is stored, before and after.\n- **WeeklyStoreSales.** Say what one row stands for and list the columns it has. For each analysis offered, ask whether those columns, with a dimension table's help, could produce it.\n- **DimStore and the fiscal calendar note.** These tell you which larger groups the stores and the weeks fit into.\n\n**Records Management Notes.** This is for the third table. For each note, ask what is happening to the data at the moment the control acts.\n\n- **Note (a).** Consider whether the sale has been recorded yet when the terminal runs its check.\n- **Note (c).** Ask whether the data is still needed, and whether anyone still works with it every day.\n- **Note (d).** Look at what has ended by the time this step takes place, and what the certificate is evidence of.\n- **Notes (b) and (e).** These are real controls, but no row asks about them, so they change no answer.",
       "followups": [
-        "What is the difference between star and snowflake schemas?",
-        "What is a data mart?",
-        "What are the stages of the data life cycle?"
+        "Which controls protect data in active use?",
+        "Why is a data lake less controlled than a warehouse?",
+        "What happens when nobody owns a data set?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00013.tbs-concept": 2,
-    "TBS-ISC-00013.tbs-steps": 1,
-    "TBS-ISC-00013.tbs-exhibits": 1
+    "TBS-ISC-00013.tbs-concept": 3,
+    "TBS-ISC-00013.tbs-steps": 2,
+    "TBS-ISC-00013.tbs-exhibits": 2
   }
 }

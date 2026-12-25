@@ -3,45 +3,45 @@
   "hash": "e00c63d5bb12",
   "answers": [
     {
-      "id": "TBS-ISC-00063.tbs-concept.v2",
+      "id": "TBS-ISC-00063.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A backup schedule must meet two separate objectives: how much data can be lost, and how long recovery takes.\n\n- **RPO.** The recovery point objective caps lost data. More frequent backups shrink the loss.\n- **RTO.** The recovery time objective caps restore time. Every set restored adds time.\n- **Differential.** It holds all changes since the last full backup, so only the latest one is needed.\n- **Incremental.** It holds changes since the previous backup, so each one in the chain must be applied.\n- **Off-site copy.** If the appliance is lost, only what has been copied elsewhere survives.\n\nHere each Tansyfield schedule must be tested at its worst moment of the week.\n\nSee [Data Backup Types](/isc/information-systems/availability#data-backup-types).",
+      "text": "A backup schedule has to keep two promises at once: little data is lost, and the system is back soon. The two pull against each other. Backing up more often reduces the loss, but it can leave more sets to restore, and every set takes time.\n\n- **Recovery point objective (RPO).** The most data loss allowed, measured in time. The worst case is a failure just before the next backup, so the longest gap between backups is what has to fit.\n- **Recovery time objective (RTO).** The longest time allowed to restore. Restore time has a part that depends on how much data is read and a part that depends on how many sets are handled. Test it at the point in the week when the total is highest.\n- **Full backup.** The base of every restore.\n- **Incremental backup.** It holds changes since the last backup of any type. Every one taken after the base must be applied, in order.\n- **Differential backup.** It holds all changes since the last full backup, so the latest one replaces every incremental taken before it. It grows through the week.\n- **Where the copies are.** A schedule works only if its backups survive. When the place that holds them is lost, the restore point goes back to the last copy made somewhere else, however often backups ran.\n\nAn objective is met only if it holds in every case, not on an average day.\n\nFor Tansyfield, list the sets each schedule needs at the end of its week, add up reading time and handling time, and then ask what the cloud holds at the moment of the attack. See [Data Backup Types](/isc/information-systems/availability#data-backup-types).",
       "followups": [
-        "How does a business impact analysis set the RPO and RTO?",
-        "Why isn't replication a substitute for backups?",
-        "What does the 3-2-1 backup rule require?"
+        "How does synchronous replication affect data loss?",
+        "What does the 3-2-1 rule require?",
+        "Why should the RTO be shorter than the maximum tolerable downtime?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00063.tbs-steps.v2",
+      "id": "TBS-ISC-00063.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Current sets (first table, B2).** From Backup Schedules, restore Sunday's full backup and each incremental from Monday through Saturday: 1 + 6 = 7 sets.\n2. **Proposed sets (C2).** Restore the full backup, Saturday's 1:00 a.m. differential, and the 11 later incrementals: 1 + 1 + 11 = 13 sets.\n3. **Orders lost (B3, C3).** The current schedule's last backup was 1:00 a.m. Saturday, so the loss to 11:50 p.m. is 22 × 60 + 50 = 1,370 minutes. The proposed schedule backed up at 11:00 p.m., so it loses 50 minutes.\n4. **Current restore (B4).** Restore Test Results show 2 GB of changes an hour, so six daily incrementals hold 6 × 24 × 2 = 288 GB. Reading 600 + 288 = 888 GB at 4 GB a minute takes 222 minutes. Add 10 minutes for each set and the 30-minute check: 222 + 70 + 30 = 322.\n5. **Proposed restore (C4).** Saturday's differential also holds 288 GB. The 11 incrementals each hold 2 hours of changes, 4 GB, or 44 GB in all. Reading 600 + 288 + 44 = 932 GB takes 233 minutes: 233 + 13 × 10 + 30 = 393.\n6. **Current objectives (second table, B2).** Almost 24 hours of orders can be lost, over the 2-hour RPO. The longest restore, 322 minutes, fits the 360-minute RTO. Choose The RTO only.\n7. **Proposed objectives (B3).** Backups every 2 hours meet the RPO, but 393 minutes exceeds 360. Choose The RPO only.\n8. **Revised objectives (B4).** Backups still run every 2 hours. Late on Saturday, the worst case, the 7:00 p.m. differential holds 162 hours of changes, 324 GB, and two incrementals hold 8 GB. With the full backup, that is 932 GB again, but only 4 sets: 233 + 4 × 10 + 30 = 303 minutes. Choose Both.\n9. **Restore point (third table, B2).** The appliance is lost, so use the cloud copy made at 2:00 a.m. Thursday. Its latest backup is Thursday, 1:00 a.m.\n10. **Fix (B3).** Copy each backup to the cloud as soon as it finishes, so no more than about 2 hours of orders are kept only on site.",
+      "text": "1. **Current schedule, sets (first table, B2).** In Backup Schedules, it has one full backup and then incrementals, and every one must be applied: Sunday's full backup and Monday through Saturday, 1 + 6 = **7**.\n2. **Proposed schedule, sets (C2).** Saturday's 1:00 a.m. differential holds every change since the full backup, so the earlier days are not needed. Add the 11 incrementals from 3:00 a.m. to 11:00 p.m.: 1 + 1 + 11 = **13**.\n3. **Orders lost (B3 and C3).** The current schedule last ran on Saturday at 1:00 a.m., 22 hours and 50 minutes before the fault: 22 × 60 + 50 = **1,370**. The proposed one last ran at 11:00 p.m.: **50**.\n4. **Current restore time (B4).** The Restore Test Results give 2 GB of changes an hour, so each daily incremental holds 48 GB, and six hold 288 GB. Reading takes (600 + 288) ÷ 4 = 222 minutes. Add 7 × 10 = 70 for the sets and 30 for the final check: 222 + 70 + 30 = **322**.\n5. **Proposed restore time (C4).** The differential holds six days of changes, 6 × 24 × 2 = 288 GB. Each incremental holds two hours, 4 GB, so 11 hold 44 GB. Reading takes (600 + 288 + 44) ÷ 4 = 233 minutes. Add 13 × 10 = 130 and 30: 233 + 130 + 30 = **393**. Most of the extra time comes from handling more sets.\n6. **Current schedule, objectives (second table, B2).** OrderHub's RPO is 2 hours and its RTO is 6 × 60 = 360 minutes. A failure just before 1:00 a.m. loses almost 24 hours. The longest restore is the 322 minutes above. Choose **The RTO only**.\n7. **Proposed schedule, objectives (B3).** A backup runs every 2 hours, so the RPO is met. The restore late on Saturday takes 393 minutes, over 360. Choose **The RPO only**.\n8. **Revised schedule, objectives (B4).** A backup still runs every 2 hours. Late on Saturday, IT needs the full backup, the 7:00 p.m. differential, and the 9:00 and 11:00 p.m. incrementals. The differential holds 162 hours of changes, 324 GB. Reading takes (600 + 324 + 8) ÷ 4 = 233 minutes, and four sets add 40: 233 + 40 + 30 = 303 minutes. Choose **Both**.\n9. **After the ransomware (third table, B2).** The appliance is lost, so only cloud copies count. The last copy ran on Thursday at 2:00 a.m. and took the 1:00 a.m. differential. Choose **Thursday, 1:00 a.m.** The 3:00 p.m. incremental was only on the appliance.\n10. **The fix (B3).** The weak point is the wait of up to a day before a backup leaves the appliance. Choose **Copy each backup to the cloud storage as soon as it finishes, instead of once a night**. A nightly full backup would still leave most of a day exposed, and a second disk in the appliance is lost with it.",
       "followups": [
-        "How do unchangeable backup copies protect against ransomware?",
-        "Why doesn't a second disk in the appliance help?",
-        "What makes the proposed restore slower than the current one?"
+        "What if the hardware fault had come on a Monday morning?",
+        "How would replication to another site change the RTO?",
+        "What else should the next restore test cover?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00063.tbs-exhibits.v1",
+      "id": "TBS-ISC-00063.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Recovery Objectives.** Use only the OrderHub row: its RPO and RTO are what each schedule in the second table must meet, and the RPO matters again in the third. The warehouse and payroll rows and the maximum tolerable downtime change no answer.\n\n**Backup Schedules.** Work out which backups each schedule's restore needs and when the last one ran before a failure. For ransomware, note when backups are copied to cloud storage and which copies cannot be changed.\n\n**Restore Test Results.** Every restore time in the first table uses the full backup size, the hourly data change, the reading speed, the minutes for each set, and the final check. The note about the March test and the test server is not needed.",
+      "text": "**Recovery Objectives.** This gives the two limits for the second table, and the RPO again for the last question.\n\n- **The OrderHub row.** Turn the RPO and the RTO into minutes, so you can compare them with the first table.\n- **Maximum tolerable downtime.** The questions ask only about the RPO and the RTO, so it changes no answer.\n- **The other two rows.** They belong to other systems.\n\n**Backup Schedules.** This tells you what a restore needs and what would survive.\n\n- **The table.** For each schedule, start at Saturday, 11:50 p.m., and work backward: the last backup of any type, then the last differential if there is one, then the full backup. Count the incrementals after the point where you can stop. For the RPO, find the longest gap between any two backups.\n- **The Revised row.** You have to test it at its own worst moment, although the first table does not ask for its amounts.\n- **The appliance and the cloud copy.** For the ransomware questions, note where the appliance stands, when the nightly copy runs, and which backups it takes. Set that against 4:30 p.m. on a Thursday.\n\n**Restore Test Results.** This supplies every number for the restore times.\n\n- **Full backup size and hourly change.** Together they give the data in each set, once you know how many hours of changes the set holds. The note that each hour changes different records lets you add the hours.\n- **Reading speed.** It applies to the data in all of the sets together.\n- **Minutes a set, and the final check.** One is multiplied by the number of sets, and the other is added once.\n- **The last paragraph.** What the test restored and where the server went change no answer.",
       "followups": [
-        "How is restore time estimated?",
-        "Why test restores regularly?",
-        "Why keep a backup copy off site?"
+        "What does a parallel recovery test involve?",
+        "Which backup type is fastest to restore?",
+        "Why should backup copies be encrypted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00063.tbs-concept": 2,
-    "TBS-ISC-00063.tbs-steps": 2,
-    "TBS-ISC-00063.tbs-exhibits": 1
+    "TBS-ISC-00063.tbs-concept": 3,
+    "TBS-ISC-00063.tbs-steps": 3,
+    "TBS-ISC-00063.tbs-exhibits": 2
   }
 }
