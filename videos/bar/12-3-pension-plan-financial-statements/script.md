@@ -28,12 +28,14 @@ buckets
 - @g Grizzly: defined benefit
   - @g1 Promises $2,000 a month, later
   - @g2 If markets fall, Grizzly pays in more
+  - @g3 **Reports what it has promised**
 - @k Koala: defined contribution
   - @k1 Promises 6% of pay, now
   - @k2 If markets fall, the account shrinks
+  - @k3 **Has no promise to report**
 ```
 
-It comes down to the promise. [g] Grizzly has a defined benefit plan. [g1] It promises a benefit, so much a month, and that usually comes from a formula with your pay and your years on the job. [g2] If the investments do badly, the promise doesn't change. So Grizzly has to put in more. Grizzly has the risk. [k] Koala has a defined contribution plan. A 401(k) is one of those. [k1] It promises a deposit, like 6% of your pay, into an account with your name on it. After that, Koala's done. [k2] If the investments do badly, your account is smaller, and nobody makes it up. You have the risk.
+It comes down to the promise. [g] Grizzly has a defined benefit plan. [g1] It promises a benefit, so much a month, and that usually comes from a formula with your pay and your years on the job. [g2] If the investments do badly, the promise doesn't change. So Grizzly has to put in more. Grizzly has the risk. [k] Koala has a defined contribution plan. A 401(k) is one of those. [k1] It promises a deposit, like 6% of your pay, into an account with your name on it. After that, Koala's done. [k2] If the investments do badly, your account is smaller, and nobody makes it up. You have the risk. That difference is going to show up in the reports. [g3] Only Grizzly's plan has to say what it's promised. [k3] Koala's plan owes you what's in your account, and nothing else.
 
 ## Whose statements are these? (whose)
 
@@ -42,9 +44,9 @@ It comes down to the promise. [g] Grizzly has a defined benefit plan. [g1] It pr
 svg h=470
 <building x="90" y="110" width="240" height="250" /><text x="210" y="424" text-anchor="middle" font-weight="500">Grizzly Inc.</text>
 <road y="236" from="400" to="860" data-at="c" /><text data-at="c" x="630" y="176" text-anchor="middle" class="ax">Contributions</text>
-<g data-at="p"><icon name="piggy-bank" x="990" y="236" size="150" /><text x="990" y="424" text-anchor="middle" font-weight="500">The plan's trust</text></g>
+<g data-at="p"><icon name="piggy-bank" x="990" y="160" size="150" /><text x="990" y="424" text-anchor="middle" font-weight="500">The plan's trust</text></g>
 <road y="236" from="1120" to="1440" data-at="b" /><text data-at="b" x="1280" y="176" text-anchor="middle" class="ax">Benefits</text>
-<g data-at="b"><icon name="users" x="1540" y="236" size="120" /><text x="1540" y="424" text-anchor="middle" font-weight="500">Retirees</text></g>
+<g data-at="b"><icon name="users" x="1540" y="176" size="120" /><text x="1540" y="424" text-anchor="middle" font-weight="500">Retirees</text></g>
 ```
 
 In FAR, you saw a pension from the company's side, as a liability on its balance sheet. This is the other side. [p] A plan is usually a trust, and it's separate from the company. [c] The company puts money in. [b] The trust invests it, and pays the people who've retired. And the trust has financial statements of its own. The people who read them have one question: is there enough in there to pay me?
@@ -81,7 +83,7 @@ stack max=10000000 What it has promised so far
 - @v3 green 800000 $800,000 ;; Not vested
 ```
 
-Now go back to that question. Is there enough? [n] At Grizzly, $9,000,000 doesn't tell you, until you know what's been promised. So a defined benefit plan needs one more number. An actuary takes all the benefits that people have earned so far, and works out what they're worth today. It's called the actuarial present value of accumulated plan benefits. [v1] Part of it goes to people who are already retired. [v2] Part of it belongs to people who are still working, but who've vested. [v3] And part of it isn't vested yet. It's $10,000,000 in all. [u] So the plan is $1,000,000 short. We say that it's underfunded. And at Koala? There's nothing to work out. You get what's in your account, and that's that.
+Now go back to that question. Is there enough? [n] At Grizzly, $9,000,000 doesn't tell you, until you know what's been promised. So a defined benefit plan needs one more number. An actuary takes all the benefits that people have earned so far, and works out what they're worth today. It's called the actuarial present value of accumulated plan benefits. [v1] Part of it goes to people who are already retired. [v2] Part of it belongs to people who are still working, but who've vested. [v3] And part of it isn't vested yet. It's $10,000,000 in all. [u] So the plan is $1,000,000 short. We say that it's underfunded. And at Koala? There's nothing to work out.
 
 ## Where that number goes (where)
 
@@ -131,23 +133,23 @@ There's one more thing about the date. [d3] It's better to measure the benefits 
 ```screen
 # Pension plan, 401(k), both, or neither?
 [left 62]
-table What you find | Whose report?
-- @t1 Notes receivable from participants |
-- @t2 Assumptions about how long people live |
-- @t3 Benefits paid |
-- @t4 A required statement of cash flows |
+list numbers
+- @t1 Notes receivable from participants
+- @t2 How long people are expected to live
+- @t3 Benefits paid
+- @t4 A required statement of cash flows
 [right]
 countdown
 --- @done
 # The promise sorts most of them for you
 table What you find | Whose report?
 - @a1 Notes receivable from participants | The 401(k)
-- @a2 Assumptions about how long people live | The pension plan
+- @a2 How long people are expected to live | The pension plan
 - @a3 Benefits paid | Both
 - @a4 A required statement of cash flows | Neither
 ```
 
-Try sorting a few. Where would you expect to find each of these: in the pension plan's report, in the 401(k)'s, in both, or in neither one? [t1] Notes receivable from the participants. [t2] Assumptions about how long people live. [t3] Benefits paid. [t4] And a statement of cash flows that's required. [stop] Stop the video here, and work it out. [pause 8] [done] [a1] The notes are loans that people took from their own accounts. You need an account for that, so it's the 401(k). [a2] How long people live matters if you've promised them a check for life. That's the pension plan. [a3] Both plans pay benefits. [a4] And neither one has to give you cash flows.
+Try sorting a few. Where would you expect to find each of these: in the pension plan's report, in the 401(k)'s, in both, or in neither one? [t1] Notes receivable from the participants. [t2] How long people are expected to live. [t3] Benefits paid. [t4] And a statement of cash flows that's required. [stop] Stop the video here, and work it out. [pause 8] [done] [a1] The notes are loans that people took from their own accounts. You need an account for that, so it's the 401(k). [a2] How long people live matters if you've promised them a check for life. That's the pension plan. [a3] Both plans pay benefits. [a4] And neither one has to give you cash flows.
 
 ## What the notes add (notes)
 

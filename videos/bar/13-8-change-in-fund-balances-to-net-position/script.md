@@ -118,10 +118,10 @@ strip done 2 @tot -$6,228,000
 # A little of the premium comes back each year
 blocks 20 ;; Year 1 | Year 20
 - @y1 green 1
-table Interest on these bonds | The line
+table Interest on these bonds | Cost
 - @i1 In the funds | What was paid
 - @i2 Government-wide | $12,000 less
-- (total) @i3 Premium amortized | @i4! +12,000
+- (total) @i3 The line | @i4! +12,000
 ```
 
 Now the bonds. The county issued $6 million of them at 104. [f] So it got the $6 million, [p] and a premium of 4%, which is $240,000. [r] What did the funds do? [r1] They took in all of it, as other financing sources. [r2] And government-wide? Borrowing doesn't make anybody richer, so nothing. [r3] The line takes out the whole $6,240,000. The line on the screen even says "including the premium," so don't stop at the $6 million. [am] The next line is the premium, a year later. Straight-line, it's $240,000 over 20 years, [y1] or $12,000 a year. [i1] In the funds, interest is just what was paid. [i2] Government-wide, the premium makes interest $12,000 less. [i3] If the cost is smaller, the year is better, [i4] so it's plus $12,000. Did you look for accrued interest on these bonds? There isn't any. They paid on June 30, the last day of the year. [tot] That's negative $6,228,000 for the bonds.
@@ -129,7 +129,7 @@ Now the bonds. The county issued $6 million of them at 104. [f] So it got the $6
 ## The two zeros (zeros)
 
 ```screen
-strip 3
+strip done 3 @b4 $0
 # If both sides agree, enter zero
 table | The funds | Government-wide | The line
 - @a Bond issuance costs | @a1 -90,000 | @a2 -90,000 | @a3! 0
@@ -143,7 +143,7 @@ The next two are where the directions help you. [a] Bond issuance costs were $90
 
 ```screen
 strip done 4 @tot -$635,000
-# Workers cost more than they were paid
+# Workers cost more than the funds counted
 [left 50]
 table Unused leave | Amount
 - @l2 June 30 | $3,275,000
@@ -163,7 +163,7 @@ Next, the people who work there. First, the leave that they've earned and haven'
 
 ```screen
 strip done 5 @tot +$120,000
-# Two kinds of taxes are held back
+# Two kinds of taxes are held back, in thousands
 columns h=330 $
 - @a1 July 1 | 940
 - @a2 green June 30 | 1060
@@ -175,13 +175,13 @@ note @a Earned, but coming in late ;; The two sets disagree, so ==@a3 +$120,000=
 note @b Next year's, paid early ;; Both sets hold it back, so ==@b3 zero==
 ```
 
-The last item is property taxes, and the email gives you two piles of them. [a] The first pile is taxes for this year and earlier, that won't come in soon enough. The funds hold them back as a deferred inflow. Government-wide, they're already revenue. [a1] The pile was $940,000 at the start, in thousands on the screen, [a2] and it's $1,060,000 at the end. [a3] So government-wide had $120,000 more revenue this year, and the line is plus $120,000. [b] The second pile is next year's taxes, from people who paid early. [b1] There were none a year ago, [b2] and now it's $300,000. It's a deferred inflow, too, so it's easy to add. But next year's taxes aren't revenue yet in either set. [b3] Both sides hold them back, so that's zero. [tot] Plus $120,000 is all.
+The last item is property taxes, and the email gives you two piles of them. [a] The first pile is taxes for this year and earlier, that won't come in soon enough. The funds hold them back as a deferred inflow. Government-wide, they're already revenue. [a1] The pile was $940,000 at the start, [a2] and it's $1,060,000 at the end. [a3] So government-wide had $120,000 more revenue this year, and the line is plus $120,000. [b] The second pile is next year's taxes, from people who paid early. [b1] There were none a year ago, [b2] and now it's $300,000. It's a deferred inflow, too, so it's easy to add. But next year's taxes aren't revenue yet in either set. [b3] Both sides hold them back, so that's zero. [tot] Plus $120,000 is all.
 
 ## Add it up (total)
 
 ```screen
 strip done 6 @e $4,347,000
-# From one change to the other
+# From one change to the other, in millions
 bridge h=430 $
 - @s (start) Change in fund balances | 4.555
 - @g Lines already done | +6.005
@@ -198,7 +198,7 @@ table If you got | What happened
 - @x3 $4,647,000 | Next year's taxes were added
 ```
 
-Now add it up. [s] The funds went up by $4,555,000. [g] The lines that were done for us add about $6 million, mostly the roads and buildings the county bought. [a] Our two assets add $530,000. [b] The bonds take away more than $6 million. [w] Workers take off $635,000, [t] and taxes add $120,000. [e] That's $4,347,000, the change in net position. The two ends look close, but that's luck. There was $6 million going up and $6 million coming down in between. [fix] If your total's different, it can tell you which line to check. [x1] If you got $4,432,000, you put in only the loss on the equipment. [x2] If you got $4,587,000, you took out the bonds and left the premium in. [x3] And $4,647,000 means that you added next year's taxes.
+Now add it up. [s] The funds went up by $4,555,000. [g] The lines that were done for us add about $6 million, mostly for the assets that the county bought. [a] Our two assets add $530,000. [b] The bonds take away more than $6 million. [w] Workers take off $635,000, [t] and taxes add $120,000. [e] That's $4,347,000, the change in net position. The two ends look close, but that's luck. There was $6 million going up and $6 million coming down in between. [fix] If your total's different, it can tell you which line to check. [x1] If you got $4,432,000, you put in only the loss on the equipment. [x2] If you got $4,587,000, you took out the bonds and left the premium in. [x3] And $4,647,000 means that you added next year's taxes.
 
 ## The habits to keep (recap)
 
