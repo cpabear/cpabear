@@ -128,10 +128,10 @@ What is written, checked by somebody other than its writer, and looked at on its
 
 | No. | Video | Written | Checked | Sheets |
 |---|---|---|---|---|
-| 11.1 | Boot and mortgages in a like-kind exchange |  |  |  |
-| 11.2 | 45 days and 180 days |  |  |  |
-| 11.3 | After a fire or a condemnation |  |  |  |
-| 11.4 | Taxable or not: review four files |  |  |  |
+| 11.1 | Boot and mortgages in a like-kind exchange | Yes | Yes | Yes |
+| 11.2 | 45 days and 180 days | Yes | Yes | Yes |
+| 11.3 | After a fire or a condemnation | Yes | Yes | Yes |
+| 11.4 | Taxable or not: review four files | Yes | Yes | Yes |
 
 ## 12. Character of gain, and related parties
 
@@ -189,3 +189,6 @@ Points in the chapters that look wrong, shorter questions that test the same poi
 - **8.1 and 8.2** each have one board with small text (36px): the people in a trust, and the three columns side by side.
 - **8.3** has no picture to make. It uses a screenshot of its simulation.
 - **Kit:** a table's headings and a `stack`'s labels cannot take a cue, and `[left NN]` needs a whole number. All were worked around.
+- **Chapter:** `docs/tcp/property-transactions/nontaxable-disposition-of-assets.md`, lines 282 and 333, give the three-property rule and the 200% rule for naming replacement property, but leave out the 95% rule: a list that breaks both still works if the taxpayer receives at least 95% of the value of everything on it. The practice question's answer does not change. 11.2 follows the chapter.
+- **11.2** opens with Starker v. United States (1979), from the opinion. It says that 10 of the 12 parcels qualified. It leaves out that for nine of them, the government was bound by a case it had lost to Starker's son.
+- **11.4** adds a question to the chapter's two, "Did it go into a corporation they control?", because one of its four files needs it. It says that the question comes from 5.1, and links to that chapter too.
